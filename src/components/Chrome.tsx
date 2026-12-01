@@ -47,7 +47,7 @@ export function SiteHeader() {
         </div>
       </header>
       {memoryOnly && <p role="status" className="storage-notice">
-        {t.memoryOnly} <button type="button" onClick={downloadBackup}>{t.backupExport}</button>
+        {__PROGRESS_URL__ ? t.fileUnavailable : t.memoryOnly} <button type="button" onClick={downloadBackup}>{t.backupExport}</button>
       </p>}
     </>
   );
@@ -60,7 +60,7 @@ const CODE_LICENSE = "https://github.com/repka-school/repka-light/blob/main/LICE
 export function SiteFooter() {
   return (
     <footer className="site-footer">
-      <span>{t.footerNote}</span>
+      <span>{__PROGRESS_URL__ ? t.footerFileNote : t.footerNote}</span>
       {__ANALYTICS__ && <span id="footer-analytics">{t.footerAnalytics}</span>}
       <span className="footer-license">
         {t.footerContent}:{" "}

@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { apply, starter } from "@/homestead/rules";
-import { mergeRun, withRun, type Saved, type SavedRun } from "./storage";
+import { BACKUP_FORMAT, toBackup } from "./backup";
+import { empty, mergeRun, withProfile, withRun, type Saved, type SavedRun } from "./storage";
 
 const KEY = "repka-light.v1";
 const task = { id: "c/l/t", points: 3 };
@@ -59,6 +60,42 @@ async function load(items: Record<string, string> = {}, { broken = false, held =
     listeners.forEach((listener) => listener({ key }));
   };
   return { store, held, otherTab, written: () => JSON.parse(held.get(KEY) ?? "null") };
+}
+
+const progressUrl = "/local-progress";
+
+/** An HTTP progress file another tab can replace between a read and a write. */
+function progressFile(initial: string | null = null) {
+  let text = initial;
+  let revision = 0;
+  const etag = () => `"${revision}"`;
+  const replace = (next: string | null) => {
+    text = next;
+    revision++;
+  };
+  const beforeWrite = vi.fn();
+  const fetch = vi.fn((url: string, init?: RequestInit) => {
+    expect(url).toBe(progressUrl);
+    if (init?.method !== "PUT") return new Response(text, { status: text === null ? 204 : 200, headers: { etag: etag() } });
+    beforeWrite();
+    const headers = new Headers(init.headers);
+    if (headers.get("If-Match") !== etag()) return new Response(null, { status: 412 });
+    expect(headers.get("Content-Type")).toBe("application/json");
+    expect(typeof init.body).toBe("string");
+    replace(String(init.body));
+    return new Response(null, { status: 204 });
+  });
+  return { fetch, replace, beforeWrite, written: () => JSON.parse(text ?? "null") };
+}
+
+async function loadFromFile(file: ReturnType<typeof progressFile>) {
+  vi.stubGlobal("__PROGRESS_URL__", progressUrl);
+  vi.stubGlobal("BroadcastChannel", undefined);
+  vi.stubGlobal("fetch", file.fetch);
+  vi.resetModules();
+  const store = await import("./store");
+  await store.loadProgressFile();
+  return store;
 }
 
 afterEach(() => {
@@ -141,6 +178,51 @@ describe("the saved state", () => {
     expect(await store.resetProgress()).toBe(false);
     expect(store.getSaved()).toEqual(before);
     expect(written()).toEqual(durable);
+  });
+});
+
+describe("the local progress file", () => {
+  it("creates a portable backup with the lesson run, result and XP and reloads it", async () => {
+    const file = progressFile();
+    const first = await loadFromFile(file);
+    const run: SavedRun = { cards: "k", index: 0, phase: "solving", entries: [{ first: null, final: [2], seen: true, opened: true }] };
+    expect(first.isMemoryOnly()).toBe(false);
+    await Promise.all([
+      first.saveResult(task, "first", [2], (saved) => withRun(saved, "c/l", run)),
+      first.saveProfile({ name: "Маша" }),
+    ]);
+    expect(file.written()).toMatchObject({
+      format: BACKUP_FORMAT,
+      profile: { name: "Маша" },
+      courses: { c: { results: { "l/t": ["f", 2] }, xp: { "l/t": 30 }, runs: { l: ["k", 0, 0, [3, 0, [2]]] } } },
+    });
+    const again = await loadFromFile(file);
+    expect(again.getSaved()).toEqual(first.getSaved());
+  });
+
+  it("retries a stale write and keeps both its result and the competing update", async () => {
+    const file = progressFile();
+    const store = await loadFromFile(file);
+    file.beforeWrite.mockImplementationOnce(() => file.replace(JSON.stringify(toBackup(withProfile(empty(), { name: "Петя" })))));
+    expect(await store.saveResult(task, "first", [2])).toEqual({ gained: 30, level: null });
+    expect(file.beforeWrite).toHaveBeenCalledTimes(2);
+    expect(file.written()).toMatchObject({ profile: { name: "Петя" }, courses: { c: { results: { "l/t": ["f", 2] } } } });
+    expect(store.isMemoryOnly()).toBe(false);
+  });
+
+  it("leaves a malformed file alone and saves buffered practice when it becomes readable", async () => {
+    const file = progressFile("{ broken");
+    const store = await loadFromFile(file);
+    expect(store.isMemoryOnly()).toBe(true);
+    await store.saveResult(task, "first", [2]);
+    expect(await store.replaceSaved(empty())).toBe(false);
+    expect(file.beforeWrite).not.toHaveBeenCalled();
+    expect(store.getSaved().xp[task.id]).toBe(30);
+
+    file.replace(JSON.stringify(toBackup(withProfile(empty(), { name: "Аня" }))));
+    await store.grantXp([]);
+    expect(file.written()).toMatchObject({ profile: { name: "Аня" }, courses: { c: { xp: { "l/t": 30 } } } });
+    expect(store.isMemoryOnly()).toBe(false);
   });
 });
 

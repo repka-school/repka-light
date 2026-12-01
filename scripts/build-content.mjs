@@ -3,8 +3,7 @@
 // programs and media/.
 // Fails on anything a lesson could not show: a missing task or picture, a
 // question without a right answer, or MathML outside the supported subset.
-// Fails also on a task that still carries an editorial note: the packs are
-// published as they are, and such notes are not written for readers.
+// Published builds also reject tasks that still carry editorial notes.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -132,9 +131,8 @@ function readPicture(local, where) {
   return bytes;
 }
 
-function readPack(root, packId, base) {
+function readPack(packDir, packId, base, allowEditorialNotes) {
   if (typeof packId !== "string" || !PLAIN_SLUG.test(packId)) throw new Error(`invalid pack name ${packId}`);
-  const packDir = path.join(root, "packs", packId);
   const pack = readYaml(path.join(packDir, "pack.yaml"));
   if (pack.id !== packId) throw new Error(`${packId}: pack.yaml names the pack ${pack.id}`);
   const imported = pack.origin === "scraped";
@@ -196,7 +194,7 @@ function readPack(root, packId, base) {
     if (!fs.existsSync(file)) throw new Error(`${packId}: missing task ${taskId}`);
     const task = readYaml(file);
     const where = `${packId}/${taskId}`;
-    if (task.note !== undefined) throw new Error(`${where}: an editorial note; remove the note field before publishing the task`);
+    if (!allowEditorialNotes && task.note !== undefined) throw new Error(`${where}: an editorial note; remove the note field before publishing the task`);
     if (["draft", "voided", "retired"].includes(task.status)) return null;
     if (task.status !== "active") throw new Error(`${where}: status is ${task.status}, not active`);
     const id = where;
@@ -252,9 +250,9 @@ function readPack(root, packId, base) {
   return { packDir, card, image, body, writeMedia };
 }
 
-function coursesOf(packId, { packDir, image, body }, cardFor) {
+function coursesOf(packId, { packDir, image, body }, cardFor, courseFile) {
   const coursesDir = path.join(packDir, "courses");
-  const courseFiles = fs.existsSync(coursesDir) ? fs.readdirSync(coursesDir) : [];
+  const courseFiles = courseFile ? [courseFile] : fs.existsSync(coursesDir) ? fs.readdirSync(coursesDir) : [];
   return courseFiles.filter((f) => f.endsWith(".yaml")).sort().map((name) => {
     const slug = name.replace(/\.yaml$/, "");
     if (!courseSlug(slug)) throw new Error(`${slug}: invalid course slug`);
@@ -362,25 +360,36 @@ export const basePath = (value) => `/${(value ?? "").replace(/^\/+|\/+$/g, "")}/
  * Builds every pack and program the bundle lists from `root` into `out`; returns the index.
  * Picture addresses start with `base`, so they hold on a page at any depth.
  */
-export function buildContent({ root, out, base = "/" }) {
-  const bundle = readYaml(path.join(root, "bundle.yaml"));
+export function buildContent({ root, out, base = "/", selection, allowEditorialNotes = false }) {
+  const bundle = root ? readYaml(path.join(root, "bundle.yaml")) : {};
   fs.mkdirSync(out, { recursive: true });
   const { put, sweep } = writer(out);
-  const packs = new Map((bundle.packs ?? []).map((packId) => [packId, readPack(root, packId, base)]));
+  const packPaths = new Map((bundle.packs ?? []).map((packId) => {
+    if (typeof packId !== "string" || !PLAIN_SLUG.test(packId)) throw new Error(`invalid pack name ${packId}`);
+    return [packId, path.join(root, "packs", packId)];
+  }));
+  if (selection) packPaths.set(selection.packId, selection.packDir);
+  const packs = new Map();
+  const packFor = (id) => {
+    if (!packs.has(id) && packPaths.has(id)) packs.set(id, readPack(packPaths.get(id), id, base, allowEditorialNotes));
+    return packs.get(id);
+  };
   const cardFor = (coursePack, member) => {
     const [target, ...parts] = member.split(":");
     const packId = parts.length ? target : coursePack;
     const taskId = parts.length ? parts.join("/") : member;
-    const pack = packs.get(packId);
+    const pack = packFor(packId);
     if (!pack) throw new Error(`${coursePack}: unknown pack ${packId} in course member ${member}`);
     const card = pack.card(taskId);
     if (packId !== coursePack && card?.kind === "theory") throw new Error(`${coursePack}: cannot include another pack's theory card ${member}`);
     return card;
   };
-  const courses = [...packs].flatMap(([packId, pack]) => coursesOf(packId, pack, cardFor));
+  const courses = selection
+    ? coursesOf(selection.packId, packFor(selection.packId), cardFor, selection.courseFile)
+    : [...packPaths.keys()].flatMap((packId) => coursesOf(packId, packFor(packId), cardFor));
   if (courses.length === 0) throw new Error("no courses to build");
   if (new Set(courses.map((c) => c.slug)).size !== courses.length) throw new Error("two courses share a slug");
-  const programs = (bundle.programs ?? []).map((slug) => readProgram(root, slug));
+  const programs = selection ? [] : (bundle.programs ?? []).map((slug) => readProgram(root, slug));
   if (new Set(programs.map((p) => p.slug)).size !== programs.length) throw new Error("two programs share a slug");
 
   const index = {
@@ -429,6 +438,30 @@ export function buildContent({ root, out, base = "/" }) {
   put("index.json", JSON.stringify(index));
   sweep();
   return index;
+}
+
+/** Load the same course sources as the site build, starting at a bundle, pack, or course. */
+export function buildLocalContent(input, out) {
+  const options = { out, allowEditorialNotes: true };
+  const source = fs.realpathSync(input);
+  const isDir = fs.statSync(source).isDirectory();
+  const name = path.basename(source);
+  const dir = isDir ? source : path.dirname(source);
+  const isFile = (file) => fs.statSync(file, { throwIfNoEntry: false })?.isFile();
+  if ((isDir && isFile(path.join(dir, "bundle.yaml"))) || (!isDir && name === "bundle.yaml")) {
+    return buildContent({ ...options, root: dir });
+  }
+
+  const courseFile = !isDir && name.endsWith(".yaml") && path.basename(dir) === "courses" ? name : undefined;
+  const packDir = courseFile ? path.dirname(dir) : dir;
+  const manifest = path.join(packDir, "pack.yaml");
+  if ((!isDir && name !== "pack.yaml" && !courseFile) || !isFile(manifest)) {
+    throw new Error(`Expected a bundle, pack, or course YAML inside a pack's courses directory: ${input}`);
+  }
+  const packId = readYaml(manifest)?.id;
+  const parent = path.dirname(packDir);
+  const root = path.basename(parent) === "packs" && isFile(path.join(parent, "..", "bundle.yaml")) ? path.dirname(parent) : undefined;
+  return buildContent({ ...options, root, selection: { packId, packDir, courseFile } });
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

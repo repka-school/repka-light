@@ -7,6 +7,7 @@ import { Page } from "@/components/Chrome";
 import { Loading, NotFound } from "@/components/LoadState";
 import { SecondaryScreen } from "@/components/SecondaryScreen";
 import { LandingScreen } from "@/screens/LandingScreen";
+import { loadProgressFile } from "@/store/store";
 import { illustrationDialogLabels } from "@/strings";
 import "./index.css";
 
@@ -31,7 +32,7 @@ function NavigationScroll() {
 
 // Routes are plain paths under the site's base path. The host serves the
 // same page for every one of them (see the 404.html copy in vite.config.ts).
-createRoot(document.getElementById("root")!).render(
+const app = (
   <StrictMode>
     <Announcer />
     <IllustrationDialogProvider labels={illustrationDialogLabels}>
@@ -72,5 +73,9 @@ createRoot(document.getElementById("root")!).render(
         </Routes>
       </BrowserRouter>
     </IllustrationDialogProvider>
-  </StrictMode>,
+  </StrictMode>
 );
+
+const render = () => createRoot(document.getElementById("root")!).render(app);
+if (__PROGRESS_URL__) void loadProgressFile().then(render);
+else render();

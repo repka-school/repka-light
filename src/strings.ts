@@ -27,7 +27,9 @@ export const t = {
   brandLabel: "Репка — на главную",
   brandNote: "Растём с каждой задачей",
   footerNote: "Прогресс и профиль хранятся только в этом браузере.",
+  footerFileNote: "Прогресс и профиль сохраняются в локальный файл.",
   memoryOnly: "Браузер не может сохранить изменения. Перед выходом или обновлением страницы скачай копию прогресса.",
+  fileUnavailable: "Файл прогресса недоступен. Перед выходом или обновлением страницы скачай копию прогресса.",
   /** Shown only in a build that loads the analytics scripts. */
   footerAnalytics: "Статистика посещений: Google Analytics, Cloudflare.",
   footerContent: "Задания и иллюстрации",

@@ -4,7 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterEach, describe, expect, it } from "vitest";
 import { Transformer } from "@napi-rs/image";
-import { basePath, buildContent, textToHtml, THEORY_PICTURES } from "./build-content.mjs";
+import { basePath, buildContent, buildLocalContent, textToHtml, THEORY_PICTURES } from "./build-content.mjs";
 import { parseMarkup, renderMarkup } from "./content-markup.mjs";
 import { theoryPictureIds } from "../src/ui/pictures/TheoryPicture.tsx";
 import { isCourse, isIndex, isLesson, isProgram } from "../src/content/validate";
@@ -60,6 +60,41 @@ describe("an editorial note", () => {
     const task = question([[1, "a"], [2, "b", true]], { more: "note: Вариант 1 считает лишнее ребро.\n" });
     expect(() => builtCard({ task })).toThrow("demo/a/one: an editorial note");
     expect(() => builtCard({ task: task.replace("status: active", "status: draft") })).toThrow("an editorial note");
+  });
+
+  it("allows local course and bundle previews without showing the note to learners", () => {
+    const task = question([[1, "a"], [2, "b", true]], { more: "note: Revise this example.\n" });
+    const root = fixture({ task });
+    for (const input of [path.join(root, "packs", "demo"), root]) {
+      const out = temp();
+      buildLocalContent(input, out);
+      const card = readLesson(out, "demo", "l").cards[0];
+      expect(card).toMatchObject({ id: "demo/a/one", correct: [2] });
+      expect(JSON.stringify(card)).not.toContain("Revise this example.");
+    }
+  });
+});
+
+describe("local course sources", () => {
+  it("builds one named course with its cross-pack tasks without building unrelated courses", () => {
+    const root = fixture({ lessonTasks: ["other:a:one"], files: { "courses/unrelated.yaml": "title: A course without lessons" } });
+    const pack = path.join(root, "packs", "demo");
+    const other = path.join(root, "packs", "other");
+    fs.cpSync(pack, other, { recursive: true });
+    fs.writeFileSync(path.join(other, "pack.yaml"), "id: other\ntitle: Other\n");
+    fs.appendFileSync(path.join(root, "bundle.yaml"), "  - other\n");
+    const out = temp();
+    const index = buildLocalContent(path.join(pack, "courses", "demo.yaml"), out);
+    expect(index.courses.map(({ slug }) => slug)).toEqual(["demo"]);
+    expect(readLesson(out, "demo", "l").cards[0].id).toBe("other/a/one");
+  });
+
+  it("builds a standalone pack from a directory whose name differs from its manifest id", () => {
+    const root = fixture();
+    const pack = path.join(temp(), "my courses");
+    fs.cpSync(path.join(root, "packs", "demo"), pack, { recursive: true });
+    const out = temp();
+    expect(buildLocalContent(pack, out).courses[0].questions).toEqual(["demo/a/one"]);
   });
 });
 

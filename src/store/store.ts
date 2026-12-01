@@ -3,10 +3,10 @@ import { dayOf, freeXp, starter, type Homestead } from "@/homestead/rules";
 import { drillPaidOn, parse, STORAGE_KEY, toStored, withoutResults, withDrillResult, withPractice, withProfile, withResult, withXp, type Outcome, type Profile, type Saved, type Scored } from "./storage";
 import { standingOf, totalXp } from "./xp";
 import { withWriteLock } from "./writeLock";
+import { readProgressFile, writeProgressFile } from "./progressFile";
 
-// One copy of the saved state for the page, written through to localStorage.
-// A browser that refuses storage (private mode, a full quota) still works:
-// the state then lasts until the page is closed.
+// One copy of the saved state for the page, written through to its storage.
+// If storage fails, ordinary practice lasts until the page is closed.
 
 function readRaw(): string | null | undefined {
   try {
@@ -16,21 +16,23 @@ function readRaw(): string | null | undefined {
   }
 }
 
-let raw = readRaw();
+let raw = __PROGRESS_URL__ ? undefined : readRaw();
 let state = parse(raw ?? null);
 let visible = state;
 let memoryOnly = raw === undefined;
 const listeners = new Set<() => void>();
 type Change = (saved: Saved) => Saved;
-const pending = new Set<{ change: Change; immediate: boolean; durableOnly: boolean }>();
+type Action = { change: Change; immediate: boolean; durableOnly: boolean };
+const pending = new Set<Action>();
 // Reapply unsaved practice to a newer snapshot if another tab writes before
 // this one recovers. Clear the changes only after a successful durable write.
 const unsaved: Change[] = [];
 
-function reconcile(stored: string | null | undefined) {
+function reconcile(stored: string | null | undefined, decode = parse) {
   if (stored === undefined || stored === raw) return state;
   raw = stored;
-  return unsaved.reduce((saved, change) => change(saved), parse(stored));
+  state = unsaved.reduce((saved, change) => change(saved), decode(stored));
+  return state;
 }
 
 function notify(statusChanged = false) {
@@ -41,47 +43,100 @@ function notify(statusChanged = false) {
   listeners.forEach((listener) => listener());
 }
 
-function commit(change: Change, { immediate = false, durableOnly = false } = {}) {
-  const action = { change, immediate, durableOnly };
-  pending.add(action);
-  const write = withWriteLock((persistent) => {
+const needsWrite = (action: Action, before: Saved, after: Saved) => after !== before || unsaved.length > 0 || (action.durableOnly && memoryOnly);
+
+function settle(action: Action, before: Saved, after: Saved, persisted: boolean, written?: string) {
+  pending.delete(action);
+  const previousStatus = memoryOnly;
+  if (written !== undefined) {
+    raw = written;
+    unsaved.length = 0;
+    memoryOnly = false;
+  }
+  if (!persisted) {
+    memoryOnly = true;
+    if (!action.durableOnly && after !== before) unsaved.push(action.change);
+  }
+  state = persisted || !action.durableOnly ? after : before;
+  notify(previousStatus !== memoryOnly);
+  return { before, after: state, persisted };
+}
+
+function writeToBrowser(action: Action) {
+  return withWriteLock((persistent) => {
     pending.delete(action);
     const stored = persistent ? readRaw() : undefined;
     const before = reconcile(stored);
-    const after = change(before);
-    const previousStatus = memoryOnly;
-    let persisted = stored !== undefined;
-    if (persisted && (after !== before || unsaved.length || (durableOnly && memoryOnly))) {
-      try {
-        const text = JSON.stringify(toStored(after));
-        window.localStorage.setItem(STORAGE_KEY, text);
-        raw = text;
-        unsaved.length = 0;
-        memoryOnly = false;
-      } catch {
-        persisted = false;
-      }
+    const after = action.change(before);
+    if (stored === undefined) return settle(action, before, after, false);
+    if (!needsWrite(action, before, after)) return settle(action, before, after, true);
+    let text: string;
+    try {
+      text = JSON.stringify(toStored(after));
+      window.localStorage.setItem(STORAGE_KEY, text);
+    } catch {
+      return settle(action, before, after, false);
     }
-    if (!persisted) {
-      memoryOnly = true;
-      if (!durableOnly && after !== before) unsaved.push(change);
-    }
-    state = persisted || !durableOnly ? after : before;
-    notify(previousStatus !== memoryOnly);
-    return { before, after: state, persisted };
+    return settle(action, before, after, true, text);
   });
+}
+
+const fileUpdates = __PROGRESS_URL__ && typeof BroadcastChannel !== "undefined" ? new BroadcastChannel(__PROGRESS_URL__) : undefined;
+let fileQueue = Promise.resolve();
+function queueFile<T>(operation: () => Promise<T>) {
+  const result = fileQueue.then(operation);
+  fileQueue = result.then(() => undefined, () => undefined);
+  return result;
+}
+
+function writeToFile(action: Action) {
+  return queueFile(async () => {
+    let before = state;
+    let after: Saved | undefined;
+    for (let attempt = 0; attempt < 4; attempt++) {
+      const file = await readProgressFile().catch(() => undefined);
+      if (!file) break;
+      before = reconcile(file.text, () => file.saved);
+      after = action.change(before);
+      if (!needsWrite(action, before, after) && !memoryOnly) return settle(action, before, after, true);
+      const text = await writeProgressFile(after, file.revision).catch(() => undefined);
+      if (text === undefined) break;
+      if (text === null) continue;
+      fileUpdates?.postMessage(null);
+      return settle(action, before, after, true, text);
+    }
+    return settle(action, before, after ?? action.change(before), false);
+  });
+}
+
+export function loadProgressFile() {
+  return queueFile(async () => {
+    const file = await readProgressFile().catch(() => undefined);
+    const previousStatus = memoryOnly;
+    if (file) reconcile(file.text, () => file.saved);
+    memoryOnly = !file || unsaved.length > 0;
+    notify(previousStatus !== memoryOnly);
+  });
+}
+
+function commit(change: Change, { immediate = false, durableOnly = false } = {}) {
+  const action = { change, immediate, durableOnly };
+  pending.add(action);
+  const write = __PROGRESS_URL__ ? writeToFile(action) : writeToBrowser(action);
   if (immediate) notify();
   return write;
 }
 
 // Another tab of the site changed the saved state.
-window.addEventListener("storage", (event) => {
-  if (event.key !== null && event.key !== STORAGE_KEY) return;
-  const stored = readRaw();
-  if (stored === undefined || stored === raw) return;
-  state = reconcile(stored);
-  notify();
-});
+if (__PROGRESS_URL__) {
+  fileUpdates?.addEventListener("message", () => void loadProgressFile());
+} else {
+  window.addEventListener("storage", (event) => {
+    if (event.key !== null && event.key !== STORAGE_KEY) return;
+    reconcile(readRaw());
+    notify();
+  });
+}
 
 function subscribe(listener: () => void) {
   listeners.add(listener);

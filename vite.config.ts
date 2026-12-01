@@ -103,7 +103,7 @@ const withAnalytics = process.env.ANALYTICS === "1";
 export default defineConfig({
   base,
   // The footer names the analytics services only in a build that loads them.
-  define: { __ANALYTICS__: JSON.stringify(withAnalytics) },
+  define: { __ANALYTICS__: JSON.stringify(withAnalytics), __PROGRESS_URL__: JSON.stringify("") },
   plugins: [react(), tailwindcss(), routePages(), thirdPartyNotices(), homesteadBudget(), ...(withAnalytics ? [analytics()] : [])],
   resolve: { alias: { "@": path.resolve(import.meta.dirname, "src") } },
   build: { outDir: "dist", emptyOutDir: true },

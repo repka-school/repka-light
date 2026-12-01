@@ -4,9 +4,8 @@ A static practice site: an index page that says what the site is, a list of
 courses, a course page with its lessons, lessons worked through one task
 at a time, a list of programs with the topics of a school year, and a
 homestead where the experience earned grows turnips. It runs
-entirely in the browser. There is no server and no sign-in; a learner's
-profile, task results, experience, level and homestead are kept in that
-browser's `localStorage` and nowhere else.
+without sign-in. On the published site, the learner's profile, task results,
+experience, level and homestead are kept in the browser's `localStorage`.
 
 ## Run it
 
@@ -20,6 +19,26 @@ make test-e2e      # local browser tests (see below)
 npm run build      # content, typecheck and the production build in dist/
 npm run preview    # serves dist/
 ```
+
+### Local launcher
+
+Give `make local` a course path and a progress file path.
+
+```sh
+make local COURSE=courses/packs/graph-theory/courses/graph-theory.yaml PROGRESS="$HOME/repka/graphs-progress.json"
+```
+
+Use a course YAML inside a pack's `courses/` directory, a pack directory
+containing `pack.yaml`, or a bundle directory containing `bundle.yaml`.
+The manifest files themselves also work. Quote paths that contain spaces.
+Local previews accept tasks with editorial notes and omit the notes from lessons.
+
+The launcher opens the selected content at `http://127.0.0.1:4174` and prints
+the address in the terminal. It loads an existing Repka JSON backup at the
+progress path, or creates one on the first save. Lesson progress, profile, XP
+and the homestead save automatically to that file. Stop the launcher with
+Ctrl+C and use the same path next time to resume. Changes to course sources
+are picked up when the launcher restarts.
 
 ### Browser tests
 
@@ -251,7 +270,7 @@ is published.
 
 ## Saved data
 
-The browser stores progress under the `localStorage` key `repka-light.v1`.
+The published site stores progress under the `localStorage` key `repka-light.v1`.
 Within that record, each course has its own task results, lesson runs, drill
 records and XP. The storage format is defined in [storage.ts](src/store/storage.ts).
 Tabs serialize writes with Web Locks or an IndexedDB transaction. Checking an

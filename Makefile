@@ -1,4 +1,4 @@
-.PHONY: start test test-e2e figures
+.PHONY: start local test test-e2e figures
 
 node_modules: package.json package-lock.json
 	npm install
@@ -7,6 +7,11 @@ node_modules: package.json package-lock.json
 # Run the site locally (dev server). Analytics is never added here.
 start: node_modules
 	env -u ANALYTICS npm run dev
+
+local: export REPKA_LOCAL_COURSE := $(value COURSE)
+local: export REPKA_LOCAL_PROGRESS := $(value PROGRESS)
+local: node_modules
+	npm run local -- "$$REPKA_LOCAL_COURSE" "$$REPKA_LOCAL_PROGRESS"
 
 test: node_modules
 	npm test
