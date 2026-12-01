@@ -3,6 +3,10 @@ difficulty: easy
 question:
   text: |
     Ключ шифра: 1 — К, 2 — О, 3 — Т, 4 — Д, 5 — М. Какое слово зашифровано числами 4, 2, 5?
+  images:
+    - file: images/coordinates-and-codes-decode.png
+      alt: >-
+        Таблица ключа. В верхней строке числа 1, 2, 3, 4, 5. Под ними буквы К, О, Т, Д, М.
 answer:
   kind: single
   hide: false

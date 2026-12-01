@@ -35,3 +35,7 @@ learning:
 explanation:
   text: |
     Из города 3 можно сразу попасть в города 1, 2, 4 и 5. Значит, из него выходят 4 дороги.
+  images:
+    - file: images/graphs-neighbors-solution.png
+      alt: >-
+        Та же схема. Выделены четыре дороги из города 3: в города 2, 1, 4 и 5.

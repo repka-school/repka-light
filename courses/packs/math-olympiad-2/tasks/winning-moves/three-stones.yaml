@@ -3,6 +3,10 @@ difficulty: medium
 question:
   text: |
     На столе 3 камня. За ход можно взять 1 или 2, последний камень приносит победу. Кто может обеспечить себе победу?
+  images:
+    - file: images/winning-moves-three-stones.png
+      alt: >-
+        На столе в ряд лежат 3 камня.
 answer:
   kind: single
   hide: false

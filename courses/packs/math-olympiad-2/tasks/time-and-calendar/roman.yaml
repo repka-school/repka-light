@@ -29,3 +29,7 @@ learning:
 explanation:
   text: |
     После V стоят три знака I. Сложи: 5 + 1 + 1 + 1 = 8.
+  images:
+    - file: images/time-and-calendar-roman-solution.png
+      alt: >-
+        Число VIII разложено на знаки V, I, I, I. Под ними числа 5, 1, 1, 1 со знаками плюс, а в конце «= 8».

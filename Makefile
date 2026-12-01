@@ -1,4 +1,4 @@
-.PHONY: start test test-e2e
+.PHONY: start test test-e2e figures
 
 node_modules: package.json package-lock.json
 	npm install
@@ -15,3 +15,9 @@ test: node_modules
 # npx playwright install chromium webkit
 test-e2e: node_modules
 	npm run test:e2e
+
+# Draw a pack's figures from courses/packs/<pack>/figures/ into its images/.
+# CHECK=1 writes nothing and fails when a picture differs from its drawing.
+PACK ?= math-olympiad-2
+figures: node_modules
+	node scripts/figures/render.mjs $(PACK) $(if $(CHECK),--check)

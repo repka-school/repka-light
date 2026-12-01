@@ -3,6 +3,11 @@ difficulty: easy
 question:
   text: |
     Фишка стоит в столбце В, во втором ряду снизу. Как записать адрес её клетки?
+  images:
+    - file: images/coordinates-and-codes-address.png
+      alt: >-
+        Доска 4 на 4 клетки. Под столбцами слева направо буквы А, Б, В, Г. Слева от рядов снизу вверх числа
+        1, 2, 3, 4. Фишка стоит в столбце В, во втором ряду снизу.
 answer:
   kind: single
   hide: false

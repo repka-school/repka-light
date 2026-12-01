@@ -3,6 +3,10 @@ difficulty: easy
 question:
   text: |
     Весы в равновесии: на одной чаше 2 одинаковых яблока, на другой 6 одинаковых слив. Сколько слив весят столько же, сколько одно яблоко?
+  images:
+    - file: images/balance-scales-fruit-weight.png
+      alt: >-
+        Весы в равновесии. На левой чаше 2 яблока с буквой Я, на правой чаше 6 слив — маленькие овалы.
 answer:
   kind: single
   hide: false

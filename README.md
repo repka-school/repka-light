@@ -166,6 +166,47 @@ keeps the HTML tags a task may use, including `div`, `span`, `u`, `s`, `hr` and
 Course pictures may be PNG, JPEG or WebP. The build decodes each file and
 checks its format against its extension before publishing it.
 
+### Figures
+
+A pack can keep the drawings of its pictures beside them, in
+`courses/packs/<pack>/figures/`. Each module there exports `figures`, a map
+from a picture's name to its size and a `draw` function, and `make figures`
+(`PACK=<pack>`, by default `math-olympiad-2`) writes every one to
+`images/<name>.png`. `make figures CHECK=1` writes nothing and fails when a
+picture differs from its drawing.
+
+```js
+import { TINT } from "../../../../scripts/figures/figure.mjs";
+
+export const figures = {
+  "grid-3-by-2": {
+    size: [380, 250],          // in pixels of the lesson page; the PNG is larger
+    draw(f) {
+      f.rect(40, 25, 300, 200, { fill: TINT, outline: false });
+      f.grid(40, 25, 100, 3, 2);
+    },
+  },
+};
+```
+
+`scripts/figures/figure.mjs` has the shapes, the type and the colours: dark
+green lines on white, soft fills, one orange accent (`focus: true`) for the
+thing the task talks about. A figure is at most 640 wide and 320 high, since
+a lesson shows it no taller. A lesson shows a picture as wide as its column,
+about 330px on a phone, and the type shrinks with it: labels are 22px or
+larger, and a figure with words or numbers to read is at most about 480 wide,
+or set in two rows. The PNG is at least twice the figure's size and at least
+1000 pixels wide. Things keep their distance: nothing crosses the border of
+the row, cell or token it belongs to, neighbouring objects are at least 6
+apart, a label keeps 5 from any line that is not its own, an arrow stops short
+of the shapes it joins, and everything stays 12 from the edge with even
+margins. Look at every PNG at full size before it goes into a card. What
+matters is never told by colour alone: it also has a
+number, a letter, a shape or a pattern. A picture in a question shows what is
+given and never the answer. A picture in a solution keeps the question's
+layout and adds the step. The type is DejaVu Sans from the machine that draws,
+so the PNGs are committed and the site's build does not draw them.
+
 An inline `<img>` can reference a pack file or the `original_url` of a
 listed image. The build keeps it in place, appends any other listed images
 and serves them from the local pack. Each question image needs an explicit

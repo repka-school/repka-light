@@ -29,3 +29,7 @@ learning:
 explanation:
   text: |
     От 10:45 до 11:00 прошло 15 минут. Потом ещё 10 минут. Всего 15 + 10 = 25.
+  images:
+    - file: images/time-and-calendar-duration-solution.png
+      alt: >-
+        Линия времени. От 10:45 до 11:00 дуга «15 минут», от 11:00 до 11:10 дуга «10 минут».

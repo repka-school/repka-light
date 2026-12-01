@@ -31,3 +31,7 @@ learning:
 explanation:
   text: |
     Чётное число должно заканчиваться на 2 или 4. На 2 заканчиваются 12, 32, 42. На 4 — 14, 24, 34. Всего 3 + 3 = 6 чисел.
+  images:
+    - file: images/systematic-search-even-ending-solution.png
+      alt: >-
+        Две группы чисел. На конце 2: 12, 32, 42. На конце 4: 14, 24, 34.
