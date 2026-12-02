@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег обводит на бумаге босую ступню, чтобы получился след. Как она назовёт ступню?
+  html: <p>Мег обводит на бумаге босую ступню, чтобы получился след. <strong>Как она назовёт ступню?</strong></p>
+  images:
+  - file: images/body-standing.png
+    alt: Ребёнок стоит босиком, немного разведя руки. Видны голова, руки и ноги.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: leg
+  - id: 2
+    text: foot
+    correct: true
+  - id: 3
+    text: arm
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Речь только о той части ноги, которая оставляет след.
+explanation:
+  text: Ступня — foot. Слово leg обозначает ногу.

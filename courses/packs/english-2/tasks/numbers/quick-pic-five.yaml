@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Сколько фишек?
+  html: <p><strong>Сколько фишек?</strong></p>
+  images:
+  - file: images/quick-five-counters.png
+    alt: Три фишки в верхнем ряду, ещё две в нижнем.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: five
+    correct: true
+  - id: 2
+    text: two
+  - id: 3
+    text: four
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Посчитай верхний ряд, а затем нижний.
+explanation:
+  text: Five — пять. Три фишки вверху и две внизу — всего пять.

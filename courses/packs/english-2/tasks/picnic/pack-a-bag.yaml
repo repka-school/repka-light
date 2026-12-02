@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: 'Прочитай разговор перед пикником.
+
+    Мия: «I have a ball».
+
+    Бен: «I have a bag».
+
+    Что есть у Бена?'
+  html: '<p>Прочитай разговор перед пикником.<br>Мия: «I have a ball».<br>Бен: «I have a bag».<br><strong>Что есть у Бена?</strong></p>'
+  images:
+  - file: images/three-picnic-things.png
+    alt: Три вещи рядом. Слева книга, посередине сумка, справа мяч.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: Мяч
+    - id: 2
+      text: Сумка
+      correct: true
+    - id: 3
+      text: Книга
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:picnic:intro
+  hint:
+    text: Найди строчку Бена. Какую вещь он в ней назвал?
+explanation:
+  text: Бен сказал a bag — «сумка». Фраза I have a bag означает «У меня есть сумка». Про мяч сказала Мия.

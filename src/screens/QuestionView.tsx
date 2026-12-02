@@ -1,4 +1,9 @@
+import { LessonText } from "@/ui/components/LessonText";
+import { PracticeAudio } from "@/components/PracticeAudio";
 import { Link } from "react-router";
+import { useRef, type RefObject } from "react";
+import { AnswerAudio } from "@/components/AnswerAudio";
+import { WordBank } from "@/components/WordBank";
 import { ChoiceGroup } from "@/ui/components/ChoiceGroup";
 import { OptionText } from "@/ui/components/OptionText";
 import { PageHeading } from "@/ui/components/PageHeading";
@@ -28,7 +33,7 @@ type Props = {
   onGoTo: (index: number) => void;
   onSelect: (id: number) => void;
   onOpenOptions: () => void;
-  onCheck: () => void;
+  onCheck: (onCorrect: () => void) => void;
   onNext: () => void;
 };
 
@@ -36,6 +41,7 @@ const SAME_SET_ID = "same-set";
 
 /** One card of a running lesson, with the lesson's progress, its numbers and the one primary action. */
 export function QuestionView({ lesson, state, coursePath, courseTitle, gained, onGoTo, onSelect, onOpenOptions, onCheck, onNext }: Props) {
+  const playWord = useRef<(() => void) | null>(null);
   const card = lesson.cards[state.index];
   const entry = state.entries[state.index];
   const layout = useLessonLayout(state.index, `${state.index}:${cardState(entry)}`);
@@ -80,11 +86,12 @@ export function QuestionView({ lesson, state, coursePath, courseTitle, gained, o
                   </span>
                 </div>
                 <RichBody html={card.body} className="question-body" {...bodyLabels} />
-                <Answer card={card} entry={entry} state={state} gained={gained} onSelect={onSelect} onOpenOptions={onOpenOptions} />
+                {card.listening && !entry.final && <PracticeAudio key={card.id} cue={card.listening} />}
+                <Answer key={card.id} audio={lesson.audio} playWord={playWord} card={card} entry={entry} state={state} gained={gained} onSelect={onSelect} onOpenOptions={onOpenOptions} />
               </article>
             )}
             <div ref={layout.action} className="solving-action" data-stuck={layout.stuck || undefined}>
-              <Button type="button" className="primary" id="primary-action" disabled={checks && !checkable(card, state)} onClick={checks ? onCheck : onNext}>
+              <Button type="button" className="primary" id="primary-action" disabled={checks && !checkable(card, state)} onClick={checks ? () => onCheck(() => playWord.current?.()) : onNext}>
                 {actionWords(action)}
                 <span aria-hidden="true">→</span>
               </Button>
@@ -100,7 +107,7 @@ export function QuestionView({ lesson, state, coursePath, courseTitle, gained, o
 }
 
 /** A question's options and, once checked, its verdict, hint and worked solution. */
-function Answer({ card, entry, state, gained, onSelect, onOpenOptions }: { card: QuestionCard; entry: Entry; state: State; gained: number; onSelect: (id: number) => void; onOpenOptions: () => void }) {
+function Answer({ card, entry, state, gained, onSelect, onOpenOptions, audio, playWord }: { audio: Lesson["audio"]; playWord: RefObject<(() => void) | null>; card: QuestionCard; entry: Entry; state: State; gained: number; onSelect: (id: number) => void; onOpenOptions: () => void }) {
   const multi = card.answerKind === "multi";
   const cs = cardState(entry);
   const judged = cs !== "unanswered";
@@ -114,7 +121,9 @@ function Answer({ card, entry, state, gained, onSelect, onOpenOptions }: { card:
   const optionsShown = !card.hideOptions || entry.opened || judged;
   return (
     <>
-      {!optionsShown ? (
+      {card.answerKind === "order" ? (
+        <WordBank choices={card.choices} selected={entry.final?.choices ?? picked(card, entry)} settled={!!entry.final} onSelect={onSelect} />
+      ) : !optionsShown ? (
         <Button type="button" variant="outline" className="secondary reveal-options" onClick={onOpenOptions}>
           {t.revealOptions}
         </Button>
@@ -150,8 +159,8 @@ function Answer({ card, entry, state, gained, onSelect, onOpenOptions }: { card:
             <span aria-hidden="true">{right ? "✓" : "✗"}</span> {verdictWords(entry)}
           </h2>
           <p>
-            {answersPhrase(card, entry)}
-            {entry.final && ` · ${correctPhrase(card)}`}
+            <LessonText>{answersPhrase(card, entry)}</LessonText>
+            {entry.final && <> · <LessonText>{correctPhrase(card)}</LessonText></>}
           </p>
           {cs === "waiting" && <p>{t.tryAgain}</p>}
           {gained > 0 && <p className="xp-gain">{t.xpGain(gained)}</p>}
@@ -163,7 +172,9 @@ function Answer({ card, entry, state, gained, onSelect, onOpenOptions }: { card:
           <RichBody html={card.hint} {...bodyLabels} />
         </div>
       )}
-      {entry.final && (
+      {audio && (card.answerAudio || card.focusWord) ? (
+        <AnswerAudio card={card} recordings={audio} playWord={playWord} settled={!!entry.final} correct={right} />
+      ) : entry.final && (
         <div className="explanation">
           <h3>{t.solution}</h3>
           {card.explanation ? <RichBody html={card.explanation} {...bodyLabels} /> : <p className="muted">{t.noExplanation}</p>}

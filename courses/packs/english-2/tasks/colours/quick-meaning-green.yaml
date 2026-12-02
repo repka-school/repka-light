@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: green Что это значит?
+  html: <p>green</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: красный
+  - id: 2
+    text: жёлтый
+  - id: 3
+    text: зелёный
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Такого цвета обычно листья летом.
+explanation:
+  text: Green — зелёный. Летом на деревьях зелёные листья.

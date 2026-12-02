@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/clothes-one-sock.png
+    alt: Один зелёный полосатый носок лежит на ковре.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: hat
+  - id: 2
+    text: shirt
+  - id: 3
+    text: sock
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Это надевают перед обувью.
+explanation:
+  text: Sock — носок. На рисунке один носок.

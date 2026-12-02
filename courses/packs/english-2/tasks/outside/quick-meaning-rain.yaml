@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: rain Что это значит?
+  html: <p>rain</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: солнце
+  - id: 2
+    text: дождь
+    correct: true
+  - id: 3
+    text: дерево
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Так называют капли воды, падающие с неба.
+explanation:
+  text: Rain — «дождь».

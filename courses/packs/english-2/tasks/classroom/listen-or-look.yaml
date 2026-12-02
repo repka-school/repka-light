@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Учительница хочет, чтобы дети услышали тихую песню. Какими словами она попросит детей слушать?
+  html: <p>Учительница хочет, чтобы дети услышали тихую песню. <strong>Какими словами она попросит детей слушать?</strong></p>
+  images:
+  - file: images/school-listen-song.png
+    alt: Учительница играет на гитаре. Двое детей сидят перед ней и слушают.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Listen, please.
+    correct: true
+  - id: 2
+    text: Look at the board.
+  - id: 3
+    text: Open the window.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Подумай, что ты делаешь ушами, когда звучит песня.
+explanation:
+  text: Listen, please. — «Послушай, пожалуйста». Здесь важно услышать песню.

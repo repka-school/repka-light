@@ -1,0 +1,24 @@
+kind: theory
+status: active
+learning:
+  title: Какая погода в парке?
+  subject: english
+blocks:
+- kind: image
+  file: images/outside-park.png
+  alt: Двое детей на прогулке в зелёном парке.
+- kind: says
+  text: 'Мия пришла в park — парк. Покажи на дерево и скажи tree. Посмотри вверх: sun — солнце. Мия говорит «I see the sun» — «Я вижу солнце».'
+- kind: image
+  file: images/weather-window.png
+  alt: На трёх карточках нарисованы солнце, дождевая туча с каплями и дерево.
+- kind: says
+  text: Если падают капли, это rain — дождь. Закрой картинку и вспомни, как сказать «солнце», а затем «дождь».
+- kind: image
+  file: images/thermometers.png
+  alt: Слева солнце и термометр с высоким столбиком, справа снежинка и термометр с низким столбиком.
+- kind: says
+  text: Слева жарко — hot. Справа холодно — cold. Today значит «сегодня». «It is hot today» — «Сегодня жарко».
+- kind: try
+  text: Сегодня холодно. Как поменять прогноз Мии?
+  answer: It is cold today. Замени только hot на cold.

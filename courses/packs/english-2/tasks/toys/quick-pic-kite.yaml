@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови игрушку.
+  html: <p><strong>Назови игрушку.</strong></p>
+  images:
+  - file: images/red-kite.png
+    alt: У ромбовидной игрушки длинная нитка и хвост с бантиками.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: doll
+  - id: 2
+    text: kite
+    correct: true
+  - id: 3
+    text: robot
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: За нитку держат игрушку, которую поднимает ветер.
+explanation:
+  text: Воздушный змей с хвостом и ниткой — kite.

@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Let's play! Что это значит?
+  html: <p>Let's play!</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Давай поиграем!
+    correct: true
+  - id: 2
+    text: Давай почитаем!
+  - id: 3
+    text: Давай поплаваем!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Вспомни, что можно предложить другу рядом с игрушками.
+explanation:
+  text: Play значит «играть». Let’s play! — «Давай поиграем!»

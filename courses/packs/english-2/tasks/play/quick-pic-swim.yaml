@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери действие.
+  html: <p><strong>Выбери действие.</strong></p>
+  images:
+  - file: images/pool-friend.png
+    alt: Девочка в воде. Она гребёт рукой вдоль дорожки бассейна.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: jump
+  - id: 2
+    text: swim
+    correct: true
+  - id: 3
+    text: run
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Это движение помогает продвигаться в воде.
+explanation:
+  text: Swim — плавать. Девочка плывёт по дорожке.

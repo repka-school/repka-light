@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты получил угощение и хочешь поблагодарить друга по-английски. Собери слова благодарности.
+  html: <p>Ты получил угощение и хочешь поблагодарить друга по-английски. <strong>Собери слова благодарности.</strong></p>
+  images:
+  - file: images/picnic-share.png
+    alt: Мия и Бен сидят на клетчатом пледе. Мия протягивает Бену банан.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: you!
+  - id: 2
+    text: Thank
+  order:
+  - 2
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: Начни со слова благодарности, а затем назови того, к кому обращаешься.
+explanation:
+  text: Thank you! значит «Спасибо тебе!». Так ты поблагодаришь того, кто поделился угощением.

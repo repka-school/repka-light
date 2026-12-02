@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: В игре значок показывает возраст твоего героя. Отвечай от его имени. Как скажешь, сколько тебе лет?
+  html: <p>В игре значок показывает возраст твоего героя. Отвечай от его имени. <strong>Как скажешь, сколько тебе лет?</strong></p>
+  images:
+  - file: images/age-eight.png
+    alt: Праздничный значок с числом 8 и двумя красными лентами.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I am six.
+  - id: 2
+    text: I am eight.
+    correct: true
+  - id: 3
+    text: I am ten.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Посмотри на число на значке и назови его по-английски.
+explanation:
+  text: На значке число 8. Eight означает «восемь». В игре ты ответишь I am eight.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия рисует бегуна и подписывает части тела. Возле ступни уже написано foot. Теперь Мия подписывает всю ногу. Какую часть тела она назовёт?
+  html: <p>Мия рисует бегуна и подписывает части тела. Возле ступни уже написано foot. Теперь Мия подписывает всю ногу. <strong>Какую часть тела она назовёт?</strong></p>
+  images:
+  - file: images/park-run.png
+    alt: Ребёнок бежит по дорожке в парке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: foot
+  - id: 2
+    text: leg
+    correct: true
+  - id: 3
+    text: nose
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Нужное слово называет ногу, а не только ступню.
+explanation:
+  text: Нога — leg. Ступню назвали бы foot.

@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Touch your head. Что это значит?
+  html: <p>Touch your head.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Дотронься до ноги.
+  - id: 2
+    text: Дотронься до носа.
+  - id: 3
+    text: Дотронься до головы.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Найди слово, которое называет часть тела.
+explanation:
+  text: Head — «голова». Touch your head. — «Дотронься до головы».

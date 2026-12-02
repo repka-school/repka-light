@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: How old are you? Что это значит?
+  html: <p>How old are you?</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Как тебя зовут?
+  - id: 2
+    text: Как ты себя чувствуешь?
+  - id: 3
+    text: Сколько тебе лет?
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: В ответ можно назвать свой возраст.
+explanation:
+  text: How old are you? — «Сколько тебе лет?» В ответ назови свой возраст.

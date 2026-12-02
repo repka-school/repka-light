@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: five Что это значит?
+  html: <p>five</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: пять
+    correct: true
+  - id: 2
+    text: два
+  - id: 3
+    text: три
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Это число пальцев на одной руке.
+explanation:
+  text: Five — пять. На руке пять пальцев.

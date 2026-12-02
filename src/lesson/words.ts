@@ -21,14 +21,19 @@ export const stateMark = (state: CardState): string => ({ unanswered: "", waitin
 /** A set of option ids by its letters, in option order: «А, В и Г». */
 export const setPhrase = (choices: Choice[], ids: number[]): string => t.labelSet(...choices.filter((c) => ids.includes(c.id)).map((c) => c.label));
 
-/** «Твой ответ: В», or «Твои ответы: А, затем В» after two tries. */
-export function answersPhrase(card: QuestionCard, entry: Entry): string {
-  const sets = setsOf(entry);
-  if (sets.length === 2) return t.yourAnswers(setPhrase(card.choices, sets[0]), setPhrase(card.choices, sets[1]));
-  return sets.length ? t.yourAnswer(setPhrase(card.choices, sets[0])) : "";
+function answerText(card: QuestionCard, ids: number[]): string {
+  if (card.answerKind === "order") return ids.map((id) => card.choices.find((c) => c.id === id)?.text).join(" ");
+  return setPhrase(card.choices, ids);
 }
 
-export const correctPhrase = (card: QuestionCard): string => t.correctAnswer(setPhrase(card.choices, card.correct));
+/** «Твой ответ: В», or «Твои ответы: А, затем В» after two tries. */
+export function answersPhrase(card: QuestionCard, entry: Entry): string {
+  const sets = setsOf(entry, card.answerKind);
+  if (sets.length === 2) return t.yourAnswers(answerText(card, sets[0]), answerText(card, sets[1]));
+  return sets.length ? t.yourAnswer(answerText(card, sets[0])) : "";
+}
+
+export const correctPhrase = (card: QuestionCard): string => t.correctAnswer(answerText(card, card.correct));
 
 /** What the live region says once an answer is checked. */
 export function spokenVerdict(card: QuestionCard, entry: Entry): string {

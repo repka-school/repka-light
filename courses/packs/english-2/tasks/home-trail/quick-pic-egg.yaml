@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Что на тарелке?
+  html: <p><strong>Что на тарелке?</strong></p>
+  images:
+  - file: images/quick-review-egg.png
+    alt: На тарелке одно жареное яйцо с круглым жёлтым желтком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: egg
+    correct: true
+  - id: 2
+    text: bread
+  - id: 3
+    text: rice
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Посмотри на желток в середине.
+explanation:
+  text: По белку и круглому желтку можно узнать яйцо. Яйцо по-английски egg.

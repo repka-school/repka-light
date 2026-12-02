@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким рассказала тебе, что любит. Какое угощение предложишь Ким?
+  html: <p>Ким рассказала тебе, что любит. <strong>Какое угощение предложишь Ким?</strong></p>
+  images:
+  - file: images/three-snacks.png
+    alt: В ряд лежат банан, бутылка молока и яблоко.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Яблоко.
+  - id: 2
+    text: Молоко.
+  - id: 3
+    text: Банан.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Вслушайся в название угощения после слов «мне нравится».
+explanation:
+  text: Ким говорит I like bananas — «Мне нравятся бананы». Ей подойдёт банан.

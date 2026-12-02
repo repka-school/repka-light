@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Ты читаешь записку: «five balls». В какой коробке лежит то, что нужно?'
+  html: '<p>Ты читаешь записку: «five balls». <strong>В какой коробке лежит то, что нужно?</strong></p>'
+  images:
+  - file: images/three-counting-boxes.png
+    alt: В левой коробке пять книг, в средней пять мячей, в правой четыре мяча.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Пять книг
+  - id: 2
+    text: Пять мячей
+    correct: true
+  - id: 3
+    text: Четыре мяча
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Найди сначала нужное число, а потом проверь, что именно лежит в коробке.
+explanation:
+  text: Five — пять, balls — мячи. Нужна коробка с пятью мячами.

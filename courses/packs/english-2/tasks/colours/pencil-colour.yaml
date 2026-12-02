@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Какое английское слово называет цвет карандаша?
+  images:
+  - file: images/pencil.png
+    alt: Жёлтый карандаш с розовым ластиком.
+  html: <p><strong>Какое английское слово называет цвет карандаша?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: green
+  - id: 2
+    text: yellow
+    correct: true
+  - id: 3
+    text: blue
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Сравни цвет карандаша с цветом солнца на твоих рисунках.
+explanation:
+  text: Карандаш жёлтый. Этот цвет по-английски называется yellow.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия уже улеглась под одеяло и закрывает глаза. Что ты ей пожелаешь перед сном?
+  html: <p>Мия уже улеглась под одеяло и закрывает глаза. <strong>Что ты ей пожелаешь перед сном?</strong></p>
+  images:
+  - file: images/day-times.png
+    alt: Слева из-за холма встаёт солнце. Справа над холмами видны луна и звёзды.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Good night!
+    correct: true
+  - id: 2
+    text: Good morning!
+  - id: 3
+    text: Here you are!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Вспомни пожелание тому, кто ложится спать.
+explanation:
+  text: Перед сном говорят Good night! Это значит «Спокойной ночи!»

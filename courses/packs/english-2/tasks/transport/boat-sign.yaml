@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Над кассой у причала висит картинка. Какое английское слово под ней написать?
+  html: <p>Над кассой у причала висит картинка. <strong>Какое английское слово под ней написать?</strong></p>
+  images:
+  - file: images/river-boat.png
+    alt: Небольшая лодка с двумя парусами плывёт по воде.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bus
+  - id: 2
+    text: boat
+    correct: true
+  - id: 3
+    text: bike
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: На этом транспорте плывут по воде.
+explanation:
+  text: На воде плывёт лодка. Её английское название — boat.

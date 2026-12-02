@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Бен показывает свой рюкзак: «This is ___ bag». Ты хочешь помочь ему закончить фразу. Как Бен скажет «мой»?'
+  html: '<p>Бен показывает свой рюкзак: «This is ___ bag». Ты хочешь помочь ему закончить фразу. <strong>Как Бен скажет «мой»?</strong></p>'
+  images:
+  - file: images/bag.png
+    alt: Синий школьный рюкзак с передним карманом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: this
+  - id: 2
+    text: my
+    correct: true
+  - id: 3
+    text: your
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Рюкзак принадлежит тому, кто говорит.
+explanation:
+  text: Бен говорит о своей вещи, поэтому выбирает my. My bag — «мой рюкзак».

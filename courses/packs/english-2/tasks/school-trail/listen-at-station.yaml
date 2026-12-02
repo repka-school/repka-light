@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ведущая просит сделать следующий ход. Послушай. Что ты сделаешь?
+  html: <p>Ведущая просит сделать следующий ход. Послушай. <strong>Что ты сделаешь?</strong></p>
+  images:
+  - file: images/classroom-room.png
+    alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Открою окно.
+  - id: 2
+    text: Посмотрю на доску.
+    correct: true
+  - id: 3
+    text: Закрою дверь.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Слушай и действие, и то, куда оно направлено.
+explanation:
+  text: Ты слышишь Look at the board. Слово board означает «доска».

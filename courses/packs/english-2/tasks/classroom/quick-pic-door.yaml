@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-room-door.png
+    alt: Дверь с круглой ручкой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: board
+  - id: 2
+    text: window
+  - id: 3
+    text: door
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Через неё заходят в класс.
+explanation:
+  text: Door — дверь. У двери есть ручка.

@@ -1,0 +1,39 @@
+status: active
+difficulty: easy
+question:
+  text: У Ким синяя рубашка для выступления. Она хочет показать её другу. Собери фразу «Это моя синяя рубашка».
+  html: <p>У Ким синяя рубашка для выступления. Она хочет показать её другу. <strong>Собери фразу «Это моя синяя рубашка».</strong></p>
+  images:
+  - file: images/clothes-rail.png
+    alt: Разложены шляпа, рубашка, пальто, носки и ботинки.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: is
+  - id: 2
+    text: my
+  - id: 3
+    text: blue
+  - id: 4
+    text: shirt.
+  - id: 5
+    text: This
+  order:
+  - 5
+  - 1
+  - 2
+  - 3
+  - 4
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Вспомни фразу о своём рюкзаке. Замени вещь и добавь её цвет.
+explanation:
+  text: This is my blue shirt. Слово blue обозначает цвет и стоит перед shirt.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Том сказал «I can jump». Ким сказала «I can swim». Кто из них рассказал, что умеет прыгать?
+  html: <p>Том сказал «I can jump». Ким сказала «I can swim». <strong>Кто из них рассказал, что умеет прыгать?</strong></p>
+  images:
+  - file: images/park-talk.png
+    alt: Двое ребят сидят на пледе в парке и разговаривают.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: Ким
+    - id: 2
+      text: Том
+      correct: true
+    - id: 3
+      text: Оба
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:play:intro
+  hint:
+    text: У каждого ребёнка после can своё слово. Сравни эти слова.
+explanation:
+  text: Том сказал jump — «прыгать». Ким говорила о плавании. О прыжках рассказал Том.

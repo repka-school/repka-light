@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови игрушку.
+  html: <p><strong>Назови игрушку.</strong></p>
+  images:
+  - file: images/quick-item-doll.png
+    alt: Кукла с косичками, в красном платье и туфельках.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: robot
+  - id: 2
+    text: train
+  - id: 3
+    text: doll
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Игрушку в платье можно наряжать.
+explanation:
+  text: Игрушка в платье — кукла. По-английски doll.

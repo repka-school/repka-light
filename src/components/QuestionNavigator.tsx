@@ -1,4 +1,4 @@
-import { BookOpen } from "lucide-react";
+import { BookOpen, Mic } from "lucide-react";
 import { DialogContent, DialogHeader, DialogTitle } from "@/ui/components/ui/dialog";
 import { useRovingFocus } from "@/ui/hooks/useRovingFocus";
 import { isQuestion, type Lesson } from "@/content/types";
@@ -18,6 +18,9 @@ export function QuestionNavigator({ lesson, state, wide, onGoTo }: { lesson: Les
     <div className="question-numbers" ref={numbers.ref} onKeyDown={numbers.onKeyDown}>
       {lesson.cards.map((card, i) => {
         const theory = !isQuestion(card);
+        const speaking = card.kind === "theory" && !!card.speakingModel;
+        const activityName = speaking ? card.title : t.theory;
+        const ActivityIcon = speaking ? Mic : BookOpen;
         const cs = cardState(state.entries[i]);
         const mark = stateMark(cs);
         const number = questionNumber(lesson, i);
@@ -29,13 +32,13 @@ export function QuestionNavigator({ lesson, state, wide, onGoTo }: { lesson: Les
             {...numbers.item(i)}
             className={`question-number ${theory ? "theory" : numberClass[cs]}`}
             data-state={theory ? "theory" : cs}
-            title={theory ? t.theory : undefined}
-            aria-label={theory ? t.theory : `${t.question(number)}: ${stateLabel(cs)}`}
+            title={theory ? activityName : undefined}
+            aria-label={theory ? activityName : `${t.question(number)}: ${stateLabel(cs)}`}
             aria-current={i === state.index ? "step" : undefined}
             onClick={() => onGoTo(i)}
           >
             {theory ? (
-              <BookOpen className="theory-icon" aria-hidden="true" />
+              <ActivityIcon className="theory-icon" aria-hidden="true" />
             ) : (
               <span>{number}</span>
             )}

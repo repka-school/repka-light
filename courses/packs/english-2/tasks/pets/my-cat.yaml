@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Расскажи о своём воображаемом коте. Собери фразу «У меня есть кот».
+  html: <p>Расскажи о своём воображаемом коте. <strong>Собери фразу «У меня есть кот».</strong></p>
+  images:
+  - file: images/cat.png
+    alt: Рыжий кот с полосками на лбу.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: cat.
+  - id: 2
+    text: a
+  - id: 3
+    text: I
+  - id: 4
+    text: have
+  order:
+  - 3
+  - 4
+  - 2
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Вспомни начало рассказа Мег. Короткое слово перед названием питомца тоже понадобится.
+explanation:
+  text: 'I have a cat. Сначала скажи «I have» — «у меня есть», затем назови питомца: «a cat».'

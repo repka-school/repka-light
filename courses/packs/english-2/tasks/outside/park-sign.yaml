@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким ищет парк для прогулки и смотрит на три английские вывески. Какую вывеску ей искать?
+  html: <p>Ким ищет парк для прогулки и смотрит на три английские вывески. <strong>Какую вывеску ей искать?</strong></p>
+  images:
+  - file: images/outside-park.png
+    alt: Двое детей на прогулке в зелёном парке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: school
+  - id: 2
+    text: home
+  - id: 3
+    text: park
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Ким идёт гулять среди деревьев. Вспомни название всего места.
+explanation:
+  text: Park — парк. На здании школы ты можешь увидеть слово school.

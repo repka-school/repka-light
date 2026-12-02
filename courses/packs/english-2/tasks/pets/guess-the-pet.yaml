@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Питомец выглянул из-за двери. Выбери его английское название.
+  images:
+  - file: images/cat.png
+    alt: Рыжая кошка с усами и длинным хвостом.
+  html: <p>Питомец выглянул из-за двери. <strong>Выбери его английское название.</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: fish
+  - id: 2
+    text: cat
+    correct: true
+  - id: 3
+    text: dog
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Рассмотри мордочку и уши. Как такой питомец обычно подаёт голос?
+explanation:
+  text: На рисунке кошка. По-английски кошка или кот — cat.

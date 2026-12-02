@@ -1,0 +1,23 @@
+kind: theory
+status: active
+learning:
+  title: В семейном альбоме
+  subject: english
+blocks:
+- kind: try
+  title: Вспомни
+  text: Покажи свою книгу и скажи «Это моя книга». Какие слова пригодятся и для знакомства с семьёй?
+  answer: This is my book. Начало This is my можно оставить, а последнее слово поменять.
+- kind: image
+  file: images/family-album.png
+  alt: В альбоме два портрета. Слева папа в круглых очках, справа сестра с косичками.
+- kind: says
+  text: Мия показывает фото брата. «This is my brother» — «Это мой брат». Подставь другое слово после This is my, и ты сможешь
+    представить кого-то ещё.
+- kind: says
+  text: Mum — мама, dad — папа, sister — сестра, brother — брат.
+- kind: says
+  text: Бен показывает на папу. «He is my dad» — «Он мой папа». А про маму Бен скажет «She is my mum» — «Она моя мама».
+- kind: try
+  text: Как представить свою сестру?
+  answer: This is my sister. Теперь ты можешь показать, кто есть кто на фото.

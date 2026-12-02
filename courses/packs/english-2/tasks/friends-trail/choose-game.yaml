@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Тебя просят принести game. На столе лежат подарок, угощение и игра. Что ты возьмёшь?
+  html: <p>Тебя просят принести game. На столе лежат подарок, угощение и игра. <strong>Что ты возьмёшь?</strong></p>
+  images:
+  - file: images/gift-table.png
+    alt: На трёх карточках нарисованы подарок с лентой, торт со свечкой и настольная игра с кубиком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Настольную игру.
+    correct: true
+  - id: 2
+    text: Коробку с бантом.
+  - id: 3
+    text: Торт.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Слово на карточке называет то, во что можно поиграть.
+explanation:
+  text: Game — игра. Коробка с бантом здесь present — подарок, а cake — торт.

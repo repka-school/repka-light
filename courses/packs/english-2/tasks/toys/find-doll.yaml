@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким подскажет, какая у неё игрушка. Послушай её. Что ты ей принесёшь?
+  html: <p>Ким подскажет, какая у неё игрушка. Послушай её. <strong>Что ты ей принесёшь?</strong></p>
+  images:
+  - file: images/toy-shelf.png
+    alt: На полке слева направо стоят воздушный змей, робот и кукла.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Робота.
+  - id: 2
+    text: Куклу.
+    correct: true
+  - id: 3
+    text: Воздушного змея.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Послушай последнее слово ещё раз. Все три игрушки есть на полке.
+explanation:
+  text: Ким сказала «I have a doll». Словом doll она назвала куклу.

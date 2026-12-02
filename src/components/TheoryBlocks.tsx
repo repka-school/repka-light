@@ -1,4 +1,5 @@
-import { useId, useState } from "react";
+import { LessonText } from "@/ui/components/LessonText";
+import { Fragment, useId, useState, type ReactNode } from "react";
 import { RichBody } from "@/ui/components/RichBody";
 import { Button } from "@/ui/components/ui/button";
 import { Picture } from "@/ui/pictures/Picture";
@@ -13,12 +14,14 @@ type ListBlock = Extract<TheoryBlock, { kind: "steps" | "facts" | "tiles" }>;
 type TryBlock = Extract<TheoryBlock, { kind: "try" }>;
 
 /** A theory card's blocks, one after another. */
-export function TheoryBlocks({ blocks }: { blocks: TheoryBlock[] }) {
+export function TheoryBlocks({ blocks, models }: { blocks: TheoryBlock[]; models?: ReactNode }) {
+  const lastTry = blocks.map((block) => block.kind).lastIndexOf("try");
   return (
     <div className="theory-blocks">
       {blocks.map((block, i) => (
-        <Block key={i} block={block} />
+        <Fragment key={i}>{i === lastTry && models}<Block block={block} /></Fragment>
       ))}
+      {lastTry < 0 && models}
     </div>
   );
 }
@@ -29,7 +32,7 @@ function Block({ block }: { block: TheoryBlock }) {
       return (
         <div className="theory-says">
           <Picture of={GUIDE} size={64} className="theory-guide" />
-          <p className="theory-bubble">{block.text}</p>
+          <p className="theory-bubble"><LessonText>{block.text}</LessonText></p>
         </div>
       );
     case "steps":
@@ -44,7 +47,7 @@ function Block({ block }: { block: TheoryBlock }) {
       return (
         <div className="theory-tip">
           <TheoryPicture name={block.picture} size={48} />
-          <p>{block.text}</p>
+          <p><LessonText>{block.text}</LessonText></p>
         </div>
       );
   }
@@ -74,7 +77,7 @@ function List({ block }: { block: ListBlock }) {
   if (!block.title) return list;
   return (
     <section className="theory-section">
-      <h2>{block.title}</h2>
+      <h2><LessonText>{block.title}</LessonText></h2>
       {list}
     </section>
   );
@@ -83,8 +86,8 @@ function List({ block }: { block: ListBlock }) {
 function ItemWords({ item }: { item: TheoryItem }) {
   return (
     <span className="theory-item-words">
-      <strong>{item.title}</strong>
-      {item.text && <span>{item.text}</span>}
+      <strong><LessonText>{item.title}</LessonText></strong>
+      {item.text && <span><LessonText>{item.text}</LessonText></span>}
     </span>
   );
 }
@@ -95,8 +98,8 @@ function Try({ block }: { block: TryBlock }) {
   const answerId = useId();
   return (
     <section className="theory-try">
-      <h2>{block.title || t.theoryTry}</h2>
-      <p className="theory-try-text">{block.text}</p>
+      <h2><LessonText>{block.title || t.theoryTry}</LessonText></h2>
+      <p className="theory-try-text"><LessonText>{block.text}</LessonText></p>
       <Button type="button" variant="outline" className="secondary theory-reveal" aria-expanded={shown} aria-controls={answerId} onClick={() => setShown(!shown)}>
         {shown ? t.theoryHideAnswer : t.theoryShowAnswer}
       </Button>
@@ -105,7 +108,7 @@ function Try({ block }: { block: TryBlock }) {
         {shown && (
           <>
             {block.picture && <TheoryPicture name={block.picture} size={72} />}
-            <p>{block.answer}</p>
+            <p><LessonText>{block.answer}</LessonText></p>
           </>
         )}
       </div>

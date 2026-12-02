@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты надеваешь бумажную корону. На какую часть тела ты её наденешь? Выбери английское слово.
+  html: <p>Ты надеваешь бумажную корону. <strong>На какую часть тела ты её наденешь? Выбери английское слово.</strong></p>
+  images:
+  - file: images/body-standing.png
+    alt: Ребёнок стоит босиком, немного разведя руки. Видны голова, руки и ноги.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: hand
+  - id: 2
+    text: head
+    correct: true
+  - id: 3
+    text: foot
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Вспомни, где у тебя волосы и уши.
+explanation:
+  text: Корону надевают на голову. Голова — head.

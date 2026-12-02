@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен хлопает в ладоши. Как назвать по-английски кисть руки?
+  html: <p>Бен хлопает в ладоши. <strong>Как назвать по-английски кисть руки?</strong></p>
+  images:
+  - file: images/clapping.png
+    alt: Мальчик хлопает в ладоши.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: arm
+  - id: 2
+    text: leg
+  - id: 3
+    text: hand
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Кисть начинается у запястья.
+explanation:
+  text: Hand обозначает кисть, включая пальцы. Когда Бен хлопает, его ладони встречаются.

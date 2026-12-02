@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/banana.png
+    alt: Изогнутый жёлтый банан.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: banana
+    correct: true
+  - id: 2
+    text: apple
+  - id: 3
+    text: milk
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Посмотри на форму и жёлтую кожуру.
+explanation:
+  text: Banana — банан. У него жёлтая кожура.

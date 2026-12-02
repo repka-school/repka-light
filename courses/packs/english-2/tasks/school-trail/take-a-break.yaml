@@ -1,0 +1,31 @@
+status: active
+difficulty: easy
+question:
+  text: Том говорит «I am thirsty», а Мия говорит «I am tired». Кому из них подойдёт стакан воды именно по его словам?
+  html: <p>Том говорит «I am thirsty», а Мия говорит «I am tired». <strong>Кому из них подойдёт стакан воды именно по его
+    словам?</strong></p>
+  images:
+  - file: images/feelings-break.png
+    alt: На столе стакан воды, яблоко и закрытая книга.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Мии.
+  - id: 2
+    text: Тому.
+    correct: true
+  - id: 3
+    text: Оба попросили воды.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Один друг хочет пить, другой устал.
+explanation:
+  text: Том сказал I am thirsty — «Я хочу пить». Мия сказала I am tired — «Я устала».

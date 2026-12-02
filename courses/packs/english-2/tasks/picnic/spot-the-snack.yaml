@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Друзья разложили угощение. Попроси по-английски то, что на рисунке.
+  images:
+  - file: images/milk.png
+    alt: Бутылка молока с рисунком коровы.
+  html: <p>Друзья разложили угощение. <strong>Попроси по-английски то, что на рисунке.</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: A banana, please!
+    - id: 2
+      text: An apple, please!
+    - id: 3
+      text: Milk, please!
+      correct: true
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:picnic:intro
+  hint:
+    text: Сначала узнай угощение. Во всех трёх просьбах уже есть вежливое слово.
+explanation:
+  text: На рисунке молоко. Milk значит «молоко», а please — «пожалуйста». Подойдёт Milk, please!

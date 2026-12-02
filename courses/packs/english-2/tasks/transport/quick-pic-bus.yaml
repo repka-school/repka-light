@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови транспорт.
+  html: <p><strong>Назови транспорт.</strong></p>
+  images:
+  - file: images/quick-item-bus.png
+    alt: Длинная красная машина с несколькими окнами и дверью для пассажиров.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: boat
+  - id: 2
+    text: bus
+    correct: true
+  - id: 3
+    text: car
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Посмотри на ряд окон и пассажирскую дверь.
+explanation:
+  text: Много пассажиров помещается в автобусе. Автобус — bus.

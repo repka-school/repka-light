@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Том показывает на папу. Какое слово подпишешь под фото?
+  html: <p>Том показывает на папу. <strong>Какое слово подпишешь под фото?</strong></p>
+  images:
+  - file: images/tom-and-dad.png
+    alt: Том обнимает папу за плечи и показывает на него пальцем.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: mum
+    - id: 2
+      text: dad
+      correct: true
+    - id: 3
+      text: brother
+points: 1
+classification:
+  - subject: english
+    concept: everyday-words
+learning:
+  theory:
+    - english-2:family:intro
+  hint:
+    text: Вспомни английские названия родителей.
+explanation:
+  text: Под фото папы подпиши dad. Mum значит «мама», а brother — «брат».

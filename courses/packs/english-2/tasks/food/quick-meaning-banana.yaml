@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: banana Что это значит?
+  html: <p>banana</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: банан
+    correct: true
+  - id: 2
+    text: молоко
+  - id: 3
+    text: яблоко
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Этот фрукт длинный и изогнутый.
+explanation:
+  text: Banana — банан. С него снимают кожуру.

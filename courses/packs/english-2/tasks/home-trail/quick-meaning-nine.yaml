@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I am nine. Что это значит?
+  html: <p>I am nine.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Мне восемь лет.
+  - id: 2
+    text: Мне десять лет.
+  - id: 3
+    text: Мне девять лет.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: В этой фразе число называет возраст.
+explanation:
+  text: Nine — «девять». I am nine. — «Мне девять лет».

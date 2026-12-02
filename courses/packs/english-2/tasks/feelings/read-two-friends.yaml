@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: После игры Ким говорит «I am tired», а Бен — «I am hungry». У тебя есть яблоко. Кто из ребят сказал, что хочет перекусить?
+  html: <p>После игры Ким говорит «I am tired», а Бен — «I am hungry». У тебя есть яблоко. <strong>Кто из ребят сказал, что хочет перекусить?</strong></p>
+  images:
+  - file: images/feelings-children.png
+    alt: Двое друзей сидят рядом и разговаривают.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Ким.
+  - id: 2
+    text: Бен.
+    correct: true
+  - id: 3
+    text: Оба.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Найди реплику о голоде, а не об усталости.
+explanation:
+  text: Бен сказал I am hungry. Ким устала и хочет отдохнуть.

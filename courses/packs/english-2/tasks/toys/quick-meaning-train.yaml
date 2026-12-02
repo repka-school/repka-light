@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: train Что это значит?
+  html: <p>train</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: велосипед
+  - id: 2
+    text: автобус
+  - id: 3
+    text: поезд
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: У него есть вагоны, и он едет по рельсам.
+explanation:
+  text: Train — «поезд».

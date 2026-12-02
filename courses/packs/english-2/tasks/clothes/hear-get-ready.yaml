@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Перед выходом мама просит Мию одеться. Послушай. Что Мия наденет по её просьбе?
+  html: <p>Перед выходом мама просит Мию одеться. Послушай. <strong>Что Мия наденет по её просьбе?</strong></p>
+  images:
+  - file: images/clothes-rail.png
+    alt: Разложены шляпа, рубашка, пальто, носки и ботинки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Пальто.
+    correct: true
+  - id: 2
+    text: Ботинки.
+  - id: 3
+    text: Шляпу.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: В конце просьбы прозвучит название вещи.
+explanation:
+  text: Put on your coat. Слова put on просят надеть вещь, а coat называет пальто.

@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Скажи другу, сколько мячей ты видишь. Назови и число, и предмет.
+  html: <p><strong>Скажи другу, сколько мячей ты видишь. Назови и число, и предмет.</strong></p>
+  images:
+  - file: images/two-red-balls.png
+    alt: Рядом лежат два красных мяча.

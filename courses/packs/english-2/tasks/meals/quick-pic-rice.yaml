@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/meals-rice.png
+    alt: В миске с горкой лежат белые рисовые зёрна.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: rice
+    correct: true
+  - id: 2
+    text: egg
+  - id: 3
+    text: bread
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Посмотри на отдельные зёрнышки в миске.
+explanation:
+  text: Рис состоит из маленьких зёрен. По-английски это rice.

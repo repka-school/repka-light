@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: listen Что это значит?
+  html: <p>listen</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: смотреть
+  - id: 2
+    text: закрыть
+  - id: 3
+    text: слушать
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: При этом тебе помогают уши.
+explanation:
+  text: Listen — слушать. Listen, please. — Послушай, пожалуйста.

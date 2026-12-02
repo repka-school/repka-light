@@ -5,6 +5,8 @@ theory and illustrations, is licensed under the
 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International**
 licence (CC BY-NC-SA 4.0).
 
+The Grade 2 English recordings are included under the course content licence. All use the British English synthetic voice Emma from Kokoro-82M. Its credit appears on the course page and in `packs/english-2/audio/words.json`. The model weights are licensed under Apache 2.0. [Kokoro model card](https://huggingface.co/hexgrad/Kokoro-82M)
+
 - Summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
 - Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 - На русском: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru

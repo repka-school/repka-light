@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Из-за двери раздалось «мяу». Твой друг ещё не видел питомца. Как сказать по-английски «Я вижу кошку»?
+  html: <p>Из-за двери раздалось «мяу». Твой друг ещё не видел питомца. <strong>Как сказать по-английски «Я вижу кошку»?</strong></p>
+  images:
+  - file: images/cat.png
+    alt: Рыжая кошка с усами и длинным хвостом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I see a dog.
+  - id: 2
+    text: I see a fish.
+  - id: 3
+    text: I see a cat.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Во всех трёх фразах начало одинаковое. Кого ты узнаёшь по голосу?
+explanation:
+  text: I see a cat значит «Я вижу кошку». Последнее слово cat называет того, кто мяукает.

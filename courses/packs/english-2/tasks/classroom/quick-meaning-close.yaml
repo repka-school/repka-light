@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: close Что это значит?
+  html: <p>close</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: закрыть
+    correct: true
+  - id: 2
+    text: открыть
+  - id: 3
+    text: смотреть
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: После этого дверь перестанет быть открытой.
+explanation:
+  text: Close — закрыть. Close the window. — Закрой окно.

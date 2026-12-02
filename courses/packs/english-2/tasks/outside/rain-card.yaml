@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег описывает прогулку словами «I see the rain». Какой значок ты отметишь в её дневнике?
+  html: <p>Мег описывает прогулку словами «I see the rain». <strong>Какой значок ты отметишь в её дневнике?</strong></p>
+  images:
+  - file: images/weather-window.png
+    alt: На трёх карточках нарисованы солнце, дождевая туча с каплями и дерево.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Солнце.
+  - id: 2
+    text: Тучу с каплями.
+    correct: true
+  - id: 3
+    text: Дерево.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Обрати внимание на последнее слово в реплике.
+explanation:
+  text: Rain — дождь. Мег видит дождь, поэтому нужен значок с каплями.

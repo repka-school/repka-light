@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На пикнике Бен попросил угощение. Что ты ему передашь?
+  html: <p>На пикнике Бен попросил угощение. <strong>Что ты ему передашь?</strong></p>
+  images:
+  - file: images/three-snacks.png
+    alt: В ряд лежат банан, бутылка молока и яблоко.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Яблоко.
+    correct: true
+  - id: 2
+    text: Банан.
+  - id: 3
+    text: Молоко.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: Вежливое слово в конце подходит для разных просьб. Послушай, что стоит перед ним.
+explanation:
+  text: Бен попросил An apple, please! — «Яблоко, пожалуйста!»

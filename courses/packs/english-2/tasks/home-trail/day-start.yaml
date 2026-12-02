@@ -1,0 +1,43 @@
+status: active
+difficulty: easy
+question:
+  text: Ты рассказываешь гостю, с чего начинается твой день. Собери фразу «Я встаю утром».
+  html: <p>Ты рассказываешь гостю, с чего начинается твой день. <strong>Собери фразу «Я встаю утром».</strong></p>
+  images:
+  - file: images/day-routine.png
+    alt: Три картинки слева направо. Солнце восходит над кроватью, затем у школьной двери стоит рюкзак, а ночью над кроватью
+      видна луна.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: up
+  - id: 2
+    text: in
+  - id: 3
+    text: the
+  - id: 4
+    text: morning.
+  - id: 5
+    text: I
+  - id: 6
+    text: get
+  order:
+  - 5
+  - 6
+  - 1
+  - 2
+  - 3
+  - 4
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Возьми get и up рядом. Затем назови время.
+explanation:
+  text: I get up in the morning. Два слова get up вместе означают «вставать».

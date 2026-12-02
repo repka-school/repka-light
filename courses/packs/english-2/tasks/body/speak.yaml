@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Ты ведёшь игру. Дай другу команду повторить движение девочки.
+  html: <p><strong>Ты ведёшь игру. Дай другу команду повторить движение девочки.</strong></p>
+  images:
+  - file: images/body-touch-nose.png
+    alt: Девочка касается пальцем носа.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Сначала Бен сказал «Touch your nose». Потом Мия сказала «Touch your foot». Чего ты коснёшься во второй раз?
+  html: <p>Сначала Бен сказал «Touch your nose». Потом Мия сказала «Touch your foot». <strong>Чего ты коснёшься во второй раз?</strong></p>
+  images:
+  - file: images/body-standing.png
+    alt: Ребёнок стоит босиком, немного разведя руки. Видны голова, руки и ноги.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Ступни.
+    correct: true
+  - id: 2
+    text: Носа.
+  - id: 3
+    text: Руки от плеча до кисти.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Важна команда Мии. Вспомни, чем ты наступаешь на землю.
+explanation:
+  text: Последняя команда — Touch your foot. Поэтому после носа ты коснёшься ступни.

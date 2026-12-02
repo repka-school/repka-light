@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Какое это время суток?
+  html: <p><strong>Какое это время суток?</strong></p>
+  images:
+  - file: images/quick-day-night.png
+    alt: В тёмном небе над холмами светят звёзды и месяц.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: night
+    correct: true
+  - id: 2
+    text: morning
+  - id: 3
+    text: day
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Посмотри на небо и звёзды.
+explanation:
+  text: На тёмном небе видны звёзды. Ночь — night.

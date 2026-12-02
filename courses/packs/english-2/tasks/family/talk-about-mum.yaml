@@ -1,0 +1,32 @@
+status: active
+difficulty: easy
+question:
+  text: 'Том показывает на маму. В его подписи одно слово закрыла наклейка.
+
+    «___ is my mum». Какое слово спряталось?'
+  html: <p>Том показывает на маму. В его подписи одно слово закрыла наклейка.<br>«___ is my mum». <strong>Какое слово спряталось?</strong></p>
+  images:
+  - file: images/tom-and-mum.png
+    alt: На снимке Том показывает на маму. Внизу наклейка в виде клубники.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: She
+      correct: true
+    - id: 2
+      text: He
+    - id: 3
+      text: I
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:family:intro
+  hint:
+    text: Том говорит о другом человеке. Как начинается эта фраза по-русски?
+explanation:
+  text: Том говорит «Она моя мама». Слово «она» по-английски — she. Получится She is my mum.

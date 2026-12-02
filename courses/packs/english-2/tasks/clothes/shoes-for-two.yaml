@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Находка в раздевалке! У тебя в руках сразу два ботинка. Как ты назовёшь пару одним английским словом?
+  html: <p>Находка в раздевалке! У тебя в руках сразу два ботинка. <strong>Как ты назовёшь пару одним английским словом?</strong></p>
+  images:
+  - file: images/clothes-rail.png
+    alt: Разложены шляпа, рубашка, пальто, носки и ботинки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: shoe
+  - id: 2
+    text: shoes
+    correct: true
+  - id: 3
+    text: socks
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Для двух ботинок к названию одного добавляется буква s.
+explanation:
+  text: Один ботинок — shoe, ботинки — shoes. Носки называются socks.

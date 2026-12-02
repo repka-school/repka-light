@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Послушай, как Бен рассказывает про своё утро. Что он делает по утрам?
+  html: <p>Послушай, как Бен рассказывает про своё утро. <strong>Что он делает по утрам?</strong></p>
+  images:
+  - file: images/day-routine.png
+    alt: Три картинки слева направо. Солнце восходит над кроватью, затем у школьной двери стоит рюкзак, а ночью над кроватью видна луна.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Ложится спать.
+  - id: 2
+    text: Ходит в школу.
+    correct: true
+  - id: 3
+    text: Завтракает.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Прислушайся к последнему слову. Оно подскажет, куда направляется Бен.
+explanation:
+  text: I go to school — «Я иду в школу». School означает «школа».

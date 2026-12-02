@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У тебя две страницы для альбома. На первой ты идёшь в школу. На последней ложишься спать. Какие подписи подойдут в этом порядке?
+  html: <p>У тебя две страницы для альбома. На первой ты идёшь в школу. На последней ложишься спать. <strong>Какие подписи подойдут в этом порядке?</strong></p>
+  images:
+  - file: images/day-routine.png
+    alt: Три картинки слева направо. Солнце восходит над кроватью, затем у школьной двери стоит рюкзак, а ночью над кроватью видна луна.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I go to bed. I go to school.
+  - id: 2
+    text: I go to school. I go to bed.
+    correct: true
+  - id: 3
+    text: I get up. I go to school.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Сначала подбери подпись к рюкзаку у школы. Затем проверь вторую.
+explanation:
+  text: I go to school. I go to bed. В первой фразе путь ведёт в школу, во второй — к кровати.

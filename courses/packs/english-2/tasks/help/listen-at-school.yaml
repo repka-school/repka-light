@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты объясняешь Бену, как играть. Послушай его ответ. Чего Бен просит?
+  html: <p>Ты объясняешь Бену, как играть. Послушай его ответ. <strong>Чего Бен просит?</strong></p>
+  images:
+  - file: images/secret-card.png
+    alt: Мальчик держит карточку. Остальные дети ждут его хода.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Назвать игрушку.
+  - id: 2
+    text: Сказать те же слова ещё раз.
+    correct: true
+  - id: 3
+    text: Дать ему карточку.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Обрати внимание на слово перед вежливым окончанием.
+explanation:
+  text: Бен сказал «Say that again, please». Услышав again, повтори свою фразу.

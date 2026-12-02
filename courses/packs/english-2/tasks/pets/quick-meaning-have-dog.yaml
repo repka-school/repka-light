@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I have a dog. Что это значит?
+  html: <p>I have a dog.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: У меня есть рыба.
+  - id: 2
+    text: У меня есть собака.
+    correct: true
+  - id: 3
+    text: У меня есть кошка.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Посмотри на слово после a.
+explanation:
+  text: I have a dog. — У меня есть собака. Dog значит «собака».

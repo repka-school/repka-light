@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: У тебя есть велосипед. Ты рассказываешь об этом другу. Собери его английское название с фразой «У меня есть».
+  html: <p>У тебя есть велосипед. Ты рассказываешь об этом другу. <strong>Собери его английское название с фразой «У меня есть».</strong></p>
+  images:
+  - file: images/toy-wheels.png
+    alt: На одной карточке нарисован паровоз, на другой — велосипед.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: have
+  - id: 2
+    text: a
+  - id: 3
+    text: bike.
+  - id: 4
+    text: I
+  order:
+  - 4
+  - 1
+  - 2
+  - 3
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Сначала скажи, у кого есть вещь. После have назови одну вещь.
+explanation:
+  text: I have означает «у меня есть». Один велосипед — a bike. Вместе получится I have a bike.

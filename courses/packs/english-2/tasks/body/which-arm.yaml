@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен показывает, где у него рукав рубашки — от плеча до запястья. Как Бен назовёт эту часть тела, говоря о себе?
+  html: <p>Бен показывает, где у него рукав рубашки — от плеча до запястья. <strong>Как Бен назовёт эту часть тела, говоря о себе?</strong></p>
+  images:
+  - file: images/body-standing.png
+    alt: Ребёнок стоит босиком, немного разведя руки. Видны голова, руки и ноги.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: my arm
+    correct: true
+  - id: 2
+    text: my hand
+  - id: 3
+    text: my foot
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Кисть с пальцами начинается там, где кончается длинный рукав.
+explanation:
+  text: My arm — «моя рука». Слова my hand подошли бы к кисти с пальцами.

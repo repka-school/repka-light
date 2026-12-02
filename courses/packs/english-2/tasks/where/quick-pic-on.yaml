@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Где мяч? Выбери предлог.
+  html: <p><strong>Где мяч? Выбери предлог.</strong></p>
+  images:
+  - file: images/quick-on-box.png
+    alt: Красный мяч лежит сверху на закрытой коробке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: under
+  - id: 2
+    text: in
+  - id: 3
+    text: 'on'
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: Мяч касается крышки коробки.
+explanation:
+  text: On — на. Мяч лежит на коробке.

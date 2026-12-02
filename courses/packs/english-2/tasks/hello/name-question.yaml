@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты хочешь познакомиться с ребёнком в школьном дворе. Собери вопрос «Как тебя зовут?»
+  html: <p>Ты хочешь познакомиться с ребёнком в школьном дворе. <strong>Собери вопрос «Как тебя зовут?»</strong></p>
+  images:
+  - file: images/new-friends.png
+    alt: Двое детей разговаривают во дворе школы.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: is
+  - id: 2
+    text: your
+  - id: 3
+    text: What
+  - id: 4
+    text: name?
+  order:
+  - 3
+  - 1
+  - 2
+  - 4
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Начни со слова «что». Перед словом «имя» поставь слово «твоё».
+explanation:
+  text: What is your name? Слова your name означают «твоё имя». Вместе получается вопрос «Как тебя зовут?».

@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты показываешь гостю свою спальню. Собери фразу «Это моя спальня».
+  html: <p>Ты показываешь гостю свою спальню. <strong>Собери фразу «Это моя спальня».</strong></p>
+  images:
+  - file: images/home-rooms.png
+    alt: Две комнаты. Слева на кухне видны плита и чайник, справа в спальне стоит кровать.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: my
+  - id: 2
+    text: bedroom.
+  - id: 3
+    text: This
+  - id: 4
+    text: is
+  order:
+  - 3
+  - 4
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Начни так же, как при знакомстве со своей семьёй.
+explanation:
+  text: This is my bedroom. После This is my назови комнату — bedroom.

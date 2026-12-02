@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Учитель объясняет задание. Послушай, что отвечает Мия. Что случилось у Мии?
+  html: <p>Учитель объясняет задание. Послушай, что отвечает Мия. <strong>Что случилось у Мии?</strong></p>
+  images:
+  - file: images/classroom-room.png
+    alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Она не понимает задание.
+    correct: true
+  - id: 2
+    text: Она благодарит за помощь.
+  - id: 3
+    text: Она готова показать свой ответ.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Прислушайся к самому длинному слову в ответе Мии.
+explanation:
+  text: I don't understand значит «Я не понимаю». Можно показать Мии первый шаг.

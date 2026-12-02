@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Послушай, как Мия едет в школу. Какую картинку ты отметишь на её карте?
+  html: <p>Послушай, как Мия едет в школу. <strong>Какую картинку ты отметишь на её карте?</strong></p>
+  images:
+  - file: images/ride-choices.png
+    alt: 'Три картинки слева направо: красный автобус, зелёная машина, парусная лодка.'
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Машину.
+    correct: true
+  - id: 2
+    text: Автобус.
+  - id: 3
+    text: Лодку.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Название транспорта ты услышишь в конце сообщения.
+explanation:
+  text: Мия говорит I go to school by car — «Я еду в школу на машине».

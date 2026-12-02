@@ -1,0 +1,37 @@
+status: active
+difficulty: easy
+question:
+  text: Ким говорит «This is my present». Потом показывает Бену, что подарок предназначен ему. Собери фразу «Это для тебя».
+  html: <p>Ким говорит «This is my present». Потом показывает Бену, что подарок предназначен ему. <strong>Собери фразу «Это
+    для тебя».</strong></p>
+  images:
+  - file: images/gift-table.png
+    alt: На трёх карточках нарисованы подарок с лентой, торт со свечкой и настольная игра с кубиком.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: for
+  - id: 2
+    text: you.
+  - id: 3
+    text: This
+  - id: 4
+    text: is
+  order:
+  - 3
+  - 4
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: После This is добавь два слова со значением «для тебя».
+explanation:
+  text: This is for you. Скажи это, когда вручишь другу подарок.

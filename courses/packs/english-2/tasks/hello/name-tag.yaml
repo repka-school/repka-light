@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Прочитай, что говорит девочка: «Hello! My name is Meg». Какое имя ты напишешь на её значке?'
+  html: '<p>Прочитай, что говорит девочка: «Hello! My name is Meg». <strong>Какое имя ты напишешь на её значке?</strong></p>'
+  images:
+  - file: images/name-badge.png
+    alt: Улыбающаяся девочка держит пустой значок для имени.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Ben
+  - id: 2
+    text: Nick
+  - id: 3
+    text: Meg
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Отыщи в приветствии место, где девочка представляет себя.
+explanation:
+  text: После слов «My name is» девочка называет себя. На значке будет Meg. Имя Nick пишется на значке Ника.

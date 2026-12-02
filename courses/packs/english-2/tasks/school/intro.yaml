@@ -1,0 +1,21 @@
+kind: theory
+status: active
+learning:
+  title: Собери рюкзак
+  subject: english
+blocks:
+- kind: try
+  title: Вспомни
+  text: Как по-английски поприветствовать одноклассника? Потом покажи ему свою книгу.
+  answer: Hello! Теперь вы готовы посмотреть, что лежит в рюкзаке.
+- kind: image
+  file: images/school-things.png
+  alt: На рисунке рядом лежат книга, рюкзак и карандаш.
+- kind: says
+  text: Положи книгу в рюкзак. Книга по-английски — book, а сумка или рюкзак — bag. Захвати и карандаш — pencil.
+- kind: says
+  text: 'Покажи книгу и скажи: «This is my book». Получится «Это моя книга». Чтобы показать другую свою вещь, замени последнее
+    слово.'
+- kind: try
+  text: Ты показываешь свой рюкзак. Что получится вместо «This is my book»?
+  answer: This is my bag. — Это мой рюкзак.

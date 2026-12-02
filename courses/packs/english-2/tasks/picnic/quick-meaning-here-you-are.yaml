@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Here you are! Что это значит?
+  html: <p>Here you are!</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Спасибо!
+  - id: 2
+    text: Вот, держи!
+    correct: true
+  - id: 3
+    text: Привет!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: Друг протягивает тебе то, что ты попросил.
+explanation:
+  text: Here you are! — Вот, держи! Так говорят, когда передают вещь.

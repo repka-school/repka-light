@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-hat.png
+    alt: Шляпа с широкими полями и лентой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: shoe
+  - id: 2
+    text: hat
+    correct: true
+  - id: 3
+    text: coat
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Это надевают на голову.
+explanation:
+  text: Hat — шляпа. На рисунке шляпа с полями.

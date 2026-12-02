@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия играла с мячом и дважды давала подсказку. Сначала «under the box», потом «in the box». Как Мия передвинула мяч?
+  html: <p>Мия играла с мячом и дважды давала подсказку. Сначала «under the box», потом «in the box». <strong>Как Мия передвинула мяч?</strong></p>
+  images:
+  - file: images/three-hiding-places.png
+    alt: Три возможных места. На первом рисунке мяч в коробке, на втором под коробкой, на третьем на коробке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Из-под коробки внутрь.
+    correct: true
+  - id: 2
+    text: С крышки под коробку.
+  - id: 3
+    text: Из коробки на крышку.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: Первое короткое слово в каждой подсказке указывает на место.
+explanation:
+  text: Under значит «под», а in — «внутри». Сначала мяч был под коробкой, затем оказался внутри неё.

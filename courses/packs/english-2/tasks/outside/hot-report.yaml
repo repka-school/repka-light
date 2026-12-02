@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты рисуешь сегодняшний прогноз для жаркого дня. Собери подпись «Сегодня жарко».
+  html: <p>Ты рисуешь сегодняшний прогноз для жаркого дня. <strong>Собери подпись «Сегодня жарко».</strong></p>
+  images:
+  - file: images/thermometers.png
+    alt: Слева солнце и термометр с высоким столбиком, справа снежинка и термометр с низким столбиком.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: is
+  - id: 2
+    text: hot
+  - id: 3
+    text: today.
+  - id: 4
+    text: It
+  order:
+  - 4
+  - 1
+  - 2
+  - 3
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Начни прогноз со слов It is. Слово «сегодня» оставь напоследок.
+explanation:
+  text: В прогнозе It is hot today слово hot означает «жарко», а today — «сегодня».

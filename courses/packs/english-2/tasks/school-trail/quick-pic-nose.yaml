@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Чего касается девочка?
+  html: <p><strong>Чего касается девочка?</strong></p>
+  images:
+  - file: images/body-touch-nose.png
+    alt: Девочка пальцем касается кончика носа.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: foot
+  - id: 2
+    text: nose
+    correct: true
+  - id: 3
+    text: leg
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Куда показывает палец девочки?
+explanation:
+  text: Палец касается носа. Нос по-английски nose.

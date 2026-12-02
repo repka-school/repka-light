@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты несёшь книги обеими руками. У закрытой двери стоит друг. Как попросить его помочь тебе?
+  html: <p>Ты несёшь книги обеими руками. У закрытой двери стоит друг. <strong>Как попросить его помочь тебе?</strong></p>
+  images:
+  - file: images/school-books-at-door.png
+    alt: Мальчик держит стопку книг перед закрытой дверью. Рядом девочка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Thank you!
+  - id: 2
+    text: Can you help me, please?
+    correct: true
+  - id: 3
+    text: This is my book.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Руки заняты. Выбери вопрос со словом «помочь».
+explanation:
+  text: Can you help me, please? — вежливая просьба о помощи. Твой друг может придержать дверь.

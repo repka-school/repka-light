@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На школьном дворе Ким сказала «This is my brother». Дома Бен сказал «This is my dad». Кто представил своего брата?
+  html: <p>На школьном дворе Ким сказала «This is my brother». Дома Бен сказал «This is my dad». <strong>Кто представил своего брата?</strong></p>
+  images:
+  - file: images/family-friends.png
+    alt: На школьном дворе девочка знакомит двоих ребят. Они протягивают друг другу руки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: оба
+  - id: 2
+    text: Бен
+  - id: 3
+    text: Ким
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Прочитай последние слова фраз. Какое означает «брат»?
+explanation:
+  text: Brother — брат. Ким представила своего брата. Бен сказал dad, то есть «папа».

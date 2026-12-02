@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови угощение.
+  html: <p><strong>Назови угощение.</strong></p>
+  images:
+  - file: images/quick-review-cake.png
+    alt: На тарелке розовый торт с клубникой. В центре горит одна свечка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bread
+  - id: 2
+    text: cake
+    correct: true
+  - id: 3
+    text: rice
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Посмотри, куда поставили свечку.
+explanation:
+  text: Праздничное угощение со свечкой — торт. Торт — cake.

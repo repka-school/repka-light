@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Что взяли на пикник?
+  html: <p><strong>Что взяли на пикник?</strong></p>
+  images:
+  - file: images/quick-picnic-apple.png
+    alt: На клетчатой салфетке лежит красное яблоко.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: apple
+    correct: true
+  - id: 2
+    text: banana
+  - id: 3
+    text: milk
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: У этого фрукта тонкая веточка с листиком.
+explanation:
+  text: Apple — яблоко. Оно лежит на салфетке.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Ким ищет свою книгу. В её записке написано: «my green book». Какую книгу ты ей принесёшь?'
+  html: '<p>Ким ищет свою книгу. В её записке написано: «my green book». <strong>Какую книгу ты ей принесёшь?</strong></p>'
+  images:
+  - file: images/three-coloured-books.png
+    alt: На полке три книги. Слева синяя, в середине зелёная, справа жёлтая.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: синюю
+  - id: 2
+    text: жёлтую
+  - id: 3
+    text: зелёную
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Книга — это book. Найди перед этим словом цвет и вспомни, что он означает.
+explanation:
+  text: Green — зелёный, а book — книга. Ким ищет зелёную книгу.

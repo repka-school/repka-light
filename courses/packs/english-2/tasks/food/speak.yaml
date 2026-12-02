@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: В кафе тебя спрашивают, какие фрукты ты любишь. Скажи, что любишь бананы.
+  html: <p><strong>В кафе тебя спрашивают, какие фрукты ты любишь. Скажи, что любишь бананы.</strong></p>
+  images:
+  - file: images/banana.png
+    alt: Спелый жёлтый банан.

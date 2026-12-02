@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Ты смотришь в небо. Расскажи другу, что ты видишь.
+  html: <p><strong>Ты смотришь в небо. Расскажи другу, что ты видишь.</strong></p>
+  images:
+  - file: images/quick-item-sun.png
+    alt: Солнце с лучами.

@@ -74,7 +74,7 @@ export function useLessonLayout(index: number, verdictKey: string) {
     if (top < visible.top || top >= visibleBottom(visible, action.current?.getBoundingClientRect())) box.scrollTop += top - visible.top;
     const focused = document.activeElement;
     if (!focused || focused === document.body || (focused instanceof HTMLButtonElement && focused.disabled)) {
-      box.querySelector<HTMLInputElement>(".answer-fieldset input:not(:disabled)")?.focus({ preventScroll: true });
+      box.querySelector<HTMLElement>(".answer-fieldset input:not(:disabled), .word-bank button")?.focus({ preventScroll: true });
     }
   }, [index, verdictKey]);
 

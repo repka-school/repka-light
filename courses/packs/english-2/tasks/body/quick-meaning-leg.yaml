@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: leg Что это значит?
+  html: <p>leg</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: голова
+  - id: 2
+    text: нос
+  - id: 3
+    text: нога
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Этой частью тела ты делаешь шаг.
+explanation:
+  text: Leg — нога. На ногах ты стоишь и ходишь.

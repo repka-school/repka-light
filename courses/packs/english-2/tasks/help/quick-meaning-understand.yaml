@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I don't understand. Что это значит?
+  html: <p>I don't understand.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Я не понимаю.
+    correct: true
+  - id: 2
+    text: Я не умею плавать.
+  - id: 3
+    text: Я не хочу пить.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Так можно сказать, если смысл чужих слов пока не ясен.
+explanation:
+  text: Understand — «понимать». I don’t understand. — «Я не понимаю».

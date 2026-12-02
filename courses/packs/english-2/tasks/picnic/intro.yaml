@@ -1,0 +1,20 @@
+kind: theory
+status: active
+learning:
+  title: Вежливая просьба
+  subject: english
+blocks:
+- kind: try
+  title: Вспомни
+  text: Помнишь фразу «У меня есть кот»? Замени кота на мяч.
+  answer: I have a ball. Можно взять мяч с собой на пикник.
+- kind: image
+  file: images/picnic-share.png
+  alt: Мия и Бен сидят на клетчатом пледе. Мия протягивает Бену банан.
+- kind: says
+  text: Мия хочет молока. «Milk, please!» — «Молока, пожалуйста!» Назови, что просишь, и добавь please — «пожалуйста».
+- kind: says
+  text: Бен протягивает стакан. «Here you are!» — «Вот, держи!» Мия отвечает «Thank you!» — «Спасибо!»
+- kind: try
+  text: Ты просишь один банан. Как добавить «пожалуйста»?
+  answer: A banana, please! А когда получишь банан, скажи Thank you!

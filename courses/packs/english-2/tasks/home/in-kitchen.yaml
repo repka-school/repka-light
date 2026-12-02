@@ -1,0 +1,39 @@
+status: active
+difficulty: easy
+question:
+  text: Книга осталась на кухне. Друг спрашивает, где она. Собери ответ «Она на кухне».
+  html: <p>Книга осталась на кухне. Друг спрашивает, где она. <strong>Собери ответ «Она на кухне».</strong></p>
+  images:
+  - file: images/home-rooms.png
+    alt: Две комнаты. Слева на кухне видны плита и чайник, справа в спальне стоит кровать.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: the
+  - id: 2
+    text: is
+  - id: 3
+    text: kitchen.
+  - id: 4
+    text: It
+  - id: 5
+    text: in
+  order:
+  - 4
+  - 2
+  - 5
+  - 1
+  - 3
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Начни со слов It is и добавь место.
+explanation:
+  text: It is in the kitchen. Чтобы назвать комнату, в которой лежит вещь, используй in.

@@ -1,0 +1,18 @@
+kind: theory
+status: active
+learning:
+  title: Первая встреча
+  subject: english
+blocks:
+- kind: image
+  file: images/classroom-greeting.png
+  alt: Аня с рюкзаком входит в класс. Друг поворачивается к ней и машет рукой.
+- kind: says
+  text: 'Бен машет рукой. «Hello!» — «Привет!» Подруга отвечает ему: «Hi!» Это тоже «Привет!»'
+- kind: says
+  text: '«What is your name?» — «Как тебя зовут?» Бен отвечает: «My name is Ben». Так и ты можешь назвать своё имя.'
+- kind: says
+  text: Когда пора уходить, скажи «Goodbye!» или «Bye!». Оба слова годятся для прощания.
+- kind: try
+  text: Представь, что тебя зовут Ник. Как ты представишься?
+  answer: My name is Nick.

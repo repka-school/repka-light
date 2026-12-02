@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: В записке Ким «my green book». Ты уже понял, что вещь зелёная. Что это за вещь?
+  html: <p>В записке Ким «my green book». Ты уже понял, что вещь зелёная. <strong>Что это за вещь?</strong></p>
+  images:
+  - file: images/school-things.png
+    alt: На рисунке рядом лежат книга, рюкзак и карандаш.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: книга
+    correct: true
+  - id: 2
+    text: рюкзак
+  - id: 3
+    text: карандаш
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Здесь цвет назван посередине, а предмет — в конце.
+explanation:
+  text: Последнее слово book означает «книга». Вся запись значит «моя зелёная книга».

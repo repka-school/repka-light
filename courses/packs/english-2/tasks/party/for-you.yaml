@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты передаёшь свой подарок имениннице. Собери слова «Это тебе».
+  html: <p>Ты передаёшь свой подарок имениннице. <strong>Собери слова «Это тебе».</strong></p>
+  images:
+  - file: images/wrapped-present.png
+    alt: Жёлтая коробка с красной лентой и бантом.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: is
+  - id: 2
+    text: for
+  - id: 3
+    text: you.
+  - id: 4
+    text: This
+  order:
+  - 4
+  - 1
+  - 2
+  - 3
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Начни как во фразе «Это моя игрушка». В конце скажи, кому предназначен подарок.
+explanation:
+  text: This is for you. Слова for you означают «тебе», «для тебя».

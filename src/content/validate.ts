@@ -1,4 +1,4 @@
-import type { Card, Choice, Course, CourseIndex, CourseSource, CourseSummary, DrillFact, Lesson, LessonSummary, Module, Program, ProgramSection, ProgramSummary, ProgramTopic, TheoryBlock, TheoryItem } from "./types";
+import type { Card, Choice, Course, CourseIndex, CourseSource, CourseSummary, DrillFact, Lesson, LessonSummary, Module, Program, ProgramSection, ProgramSummary, ProgramTopic, Pronunciation, TheoryBlock, TheoryItem } from "./types";
 
 // Validate static JSON before caching it. A stale or incomplete deployment can return
 // a different resource at a valid URL. The build sanitizes rich bodies before publication.
@@ -17,14 +17,18 @@ function fields<T extends object>(checks: Record<keyof T, Check>) {
 const stringList = list(string);
 const link = fields({ title: string, url: string });
 const scored = fields({ id: string, points: nullable(number) });
-const lessonSummary = fields<LessonSummary>({ slug: string, title: string, questions: list(scored), theoryCount: number, drill: optional(string) });
+const lessonSummary = fields<LessonSummary>({ slug: string, title: string, questions: list(scored), theoryCount: number, speakingCount: optional(number), drill: optional(string) });
 const module = fields<Module>({ slug: string, title: string, lessons: list(lessonSummary) });
 const courseFields = { slug: string, title: string, description: string, grades: stringList, cover: nullable(string), coverPicture: optional(string) };
 const source = fields<CourseSource>({
   book: fields({ title: string, url: string, author: string, edition: number, year: number, copyright: string, language: string, license: link }),
   sections: list(link),
 });
-export const isCourse = fields<Course>({ ...courseFields, modules: list(module), source: optional(source) });
+const recording = fields<Pronunciation>({
+  word: string, src: string, speaker: string, attribution: string, source: string,
+  license: string, licenseUrl: string, changes: optional(string),
+});
+export const isCourse = fields<Course>({ ...courseFields, modules: list(module), source: optional(source), audioCredits: optional(list(recording)), audioVoice: optional(fields({ attribution: string, source: string, license: string, licenseUrl: string })) });
 const courseSummary = fields<CourseSummary>({ ...courseFields, lessons: number, questions: stringList, drills: optional(stringList) });
 
 const programFields = { slug: string, title: string, description: string, grades: stringList };
@@ -46,16 +50,17 @@ function block(value: unknown): value is TheoryBlock {
     default: return false;
   }
 }
+const audioClip = fields({ text: string, src: string });
 const fact = fields<DrillFact>({ prompt: string, promptHtml: optional(string), answer: number });
 const choice = fields<Choice>({ id: number, label: string, text: string, html: string });
 function card(value: unknown): value is Card {
   if (!record(value) || !string(value.id)) return false;
   switch (value.kind) {
     case "theory":
-      return string(value.title) && string(value.body) && list(block)(value.blocks);
+      return string(value.title) && string(value.body) && list(block)(value.blocks) && optional(list(audioClip))(value.audioModels) && optional(audioClip)(value.speakingModel);
     case "question":
-      return string(value.body) && (value.answerKind === "single" || value.answerKind === "multi") && nullable(number)(value.points)
-        && boolean(value.hideOptions) && list(choice)(value.choices) && list(number)(value.correct)
+      return string(value.body) && (value.answerKind === "single" || value.answerKind === "multi" || value.answerKind === "order") && nullable(number)(value.points)
+        && optional(string)(value.focusWord) && optional(audioClip)(value.answerAudio) && optional(audioClip)(value.listening) && boolean(value.hideOptions) && list(choice)(value.choices) && list(number)(value.correct)
         && nullable(string)(value.hint) && nullable(string)(value.explanation);
     case "drill":
       return list(fact)(value.facts) && optional(list(fact))(value.alternateFacts) && optional(boolean)(value.equation)
@@ -64,7 +69,7 @@ function card(value: unknown): value is Card {
       return false;
   }
 }
-const lesson = fields<Lesson>({ slug: string, title: string, cards: list(card) });
+const lesson = fields<Lesson>({ slug: string, title: string, cards: list(card), audio: optional(list(fields({ word: string, src: string }))) });
 export function isLesson(value: unknown): value is Lesson {
   if (!lesson(value)) return false;
   const drill = value.cards.some((c) => c.kind === "drill");

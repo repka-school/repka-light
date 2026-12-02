@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: В игре Бен ищет такой предмет. Какое английское слово ему пригодится?
+  images:
+  - file: images/box.png
+    alt: Закрытая картонная коробка.
+  html: <p>В игре Бен ищет такой предмет. <strong>Какое английское слово ему пригодится?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: bag
+    - id: 2
+      text: ball
+    - id: 3
+      text: box
+      correct: true
+points: 1
+classification:
+  - subject: english
+    concept: everyday-words
+learning:
+  theory:
+    - english-2:where:intro
+  hint:
+    text: Сначала назови предмет по-русски. В него можно положить игрушку.
+explanation:
+  text: На рисунке коробка. Коробка — box, а ball — мяч.

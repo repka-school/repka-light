@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: swim Что это значит?
+  html: <p>swim</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: бегать
+  - id: 2
+    text: плавать
+    correct: true
+  - id: 3
+    text: читать
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Так можно передвигаться в бассейне.
+explanation:
+  text: Swim — плавать. Ты двигаешься в воде.

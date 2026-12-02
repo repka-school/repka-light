@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Найди коробку с пятью мячами. Представь, что ты достал из неё один мяч для игры. Как теперь назвать мячи, которые остались?
+  html: <p>Найди коробку с пятью мячами. Представь, что ты достал из неё один мяч для игры. <strong>Как теперь назвать мячи, которые остались?</strong></p>
+  images:
+  - file: images/three-counting-boxes.png
+    alt: В левой коробке пять книг, в средней пять мячей, в правой четыре мяча.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: four balls
+    correct: true
+  - id: 2
+    text: five balls
+  - id: 3
+    text: three balls
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Мысленно убери один мяч и пересчитай остальные.
+explanation:
+  text: Из пяти мячей достали один, осталось четыре. Four balls значит «четыре мяча».

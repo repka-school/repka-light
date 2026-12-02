@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Друг уже достал игрушки, но ждёт твоего приглашения. Как позвать его поиграть?
+  html: <p>Друг уже достал игрушки, но ждёт твоего приглашения. <strong>Как позвать его поиграть?</strong></p>
+  images:
+  - file: images/toys-friends.png
+    alt: Двое детей играют рядом с коробкой игрушек.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Thank you!
+  - id: 2
+    text: Goodbye!
+  - id: 3
+    text: Let's play!
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Ты хочешь начать игру вместе с другом.
+explanation:
+  text: Let’s play! — «Давай поиграем!» Так ты предлагаешь другу общее занятие.

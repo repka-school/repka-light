@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким сказала «I see six apples». Бен сказал «I am six years old». Кто рассказал, сколько ему лет?
+  html: <p>Ким сказала «I see six apples». Бен сказал «I am six years old». <strong>Кто рассказал, сколько ему лет?</strong></p>
+  images:
+  - file: images/age-six.png
+    alt: На столе шесть яблок, по три в каждом из двух рядов.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Ким.
+  - id: 2
+    text: Бен.
+    correct: true
+  - id: 3
+    text: Оба.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Посмотри, с каких слов начинается каждая фраза.
+explanation:
+  text: Бен сказал I am six years old — «Мне шесть лет». Ким посчитала яблоки со словами I see.

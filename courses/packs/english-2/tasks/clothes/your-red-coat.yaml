@@ -1,0 +1,39 @@
+status: active
+difficulty: easy
+question:
+  text: Представь, что ты носишь красное пальто. Ты хочешь назвать и вещь, и её цвет. Собери фразу «Я ношу красное пальто».
+  html: <p>Представь, что ты носишь красное пальто. Ты хочешь назвать и вещь, и её цвет. <strong>Собери фразу «Я ношу красное пальто».</strong></p>
+  images:
+  - file: images/clothes-outdoors.png
+    alt: У двери ребёнок с пальто. За дверью идёт дождь. Рядом шляпа и обувь.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: red
+  - id: 2
+    text: I
+  - id: 3
+    text: a
+  - id: 4
+    text: coat.
+  - id: 5
+    text: wear
+  order:
+  - 2
+  - 5
+  - 3
+  - 1
+  - 4
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: После «я ношу» скажи, какого цвета пальто, затем назови саму вещь.
+explanation:
+  text: I wear a red coat. Слово red ставится перед coat, как в знакомом red ball.

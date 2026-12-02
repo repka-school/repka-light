@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег пишет «I see the sun». Бен пишет «I see the rain». Ты рисуешь значок дождя в дневнике. Чьё имя поставишь рядом?
+  html: <p>Мег пишет «I see the sun». Бен пишет «I see the rain». Ты рисуешь значок дождя в дневнике. <strong>Чьё имя поставишь рядом?</strong></p>
+  images:
+  - file: images/weather-window.png
+    alt: На трёх карточках нарисованы солнце, дождевая туча с каплями и дерево.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Бена.
+    correct: true
+  - id: 2
+    text: Мег.
+  - id: 3
+    text: Оба имени.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Сравни, что именно видит каждый ребёнок.
+explanation:
+  text: Бен написал rain — «дождь». Мег видит sun — «солнце». Значок с каплями относится к Бену.

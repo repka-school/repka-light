@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен и Аня собирают рюкзак. Каждый записал, что положил. У Бена в записке «book», у Ани — «pencil». Что положила Аня?
+  html: <p>Бен и Аня собирают рюкзак. Каждый записал, что положил. У Бена в записке «book», у Ани — «pencil». <strong>Что положила Аня?</strong></p>
+  images:
+  - file: images/school-things.png
+    alt: На рисунке рядом лежат книга, рюкзак и карандаш.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: книгу
+  - id: 2
+    text: карандаш
+    correct: true
+  - id: 3
+    text: рюкзак
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Найди имя Ани. Прочитай английское слово рядом с ним.
+explanation:
+  text: Аня добавила pencil — карандаш. Книгу, book, положил Бен.

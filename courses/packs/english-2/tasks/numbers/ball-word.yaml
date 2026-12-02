@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Мег назвала число мячей и остановилась: «two ___». Как назвать сами мячи?'
+  html: '<p>Мег назвала число мячей и остановилась: «two ___». <strong>Как назвать сами мячи?</strong></p>'
+  images:
+  - file: images/two-red-balls.png
+    alt: Два красных мяча рядом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: ball
+  - id: 2
+    text: books
+  - id: 3
+    text: balls
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Мячей несколько. Вспомни, что появляется в конце английского слова.
+explanation:
+  text: Для нескольких мячей к ball добавь s. Получится two balls — «два мяча».

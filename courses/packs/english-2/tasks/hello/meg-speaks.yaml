@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Мег хочет представиться классу: «___ name is Meg». Какое слово ей нужно в начале фразы?'
+  html: '<p>Мег хочет представиться классу: «___ name is Meg». <strong>Какое слово ей нужно в начале фразы?</strong></p>'
+  images:
+  - file: images/name-badge.png
+    alt: Улыбающаяся девочка держит пустой значок для имени.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Your
+  - id: 2
+    text: Hi
+  - id: 3
+    text: My
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Она говорит о собственном имени.
+explanation:
+  text: My означает «моё». Девочка говорит «My name is Meg» — «Меня зовут Мег».

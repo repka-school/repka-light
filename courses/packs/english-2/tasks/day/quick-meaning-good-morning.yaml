@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Good morning! Что это значит?
+  html: <p>Good morning!</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Спокойной ночи!
+  - id: 2
+    text: Доброе утро!
+    correct: true
+  - id: 3
+    text: До свидания!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Это приветствие после пробуждения.
+explanation:
+  text: Morning — «утро». Good morning! — «Доброе утро!»

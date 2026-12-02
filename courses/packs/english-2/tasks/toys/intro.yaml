@@ -1,0 +1,21 @@
+kind: theory
+status: active
+learning:
+  title: Поиграем вместе?
+  subject: english
+blocks:
+- kind: says
+  text: 'Ким зовёт тебя играть: «Let’s play!» Ты можешь позвать её так же. Играть — play, а игрушка — toy.'
+- kind: image
+  file: images/toy-shelf.png
+  alt: На полке слева направо стоят воздушный змей, робот и кукла.
+- kind: says
+  text: Слева — kite, воздушный змей. В середине — robot, робот. Справа — doll, кукла. Укажи на куклу и скажи doll.
+- kind: image
+  file: images/toy-wheels.png
+  alt: На одной карточке нарисован паровоз, на другой — велосипед.
+- kind: says
+  text: 'На первой карточке train — поезд. На второй bike — велосипед. Покажи свой велосипед: «This is my bike». Так можно показать и игрушечный, и настоящий велосипед.'
+- kind: try
+  text: У тебя игрушечный робот. Как сказать «У меня есть робот»?
+  answer: I have a robot.

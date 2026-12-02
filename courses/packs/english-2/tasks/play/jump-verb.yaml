@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ник взял карточку для игры. Сейчас он подпрыгнет на месте. Ты хочешь назвать его действие одним английским словом. Какое слово выберешь?
+  html: <p>Ник взял карточку для игры. Сейчас он подпрыгнет на месте. Ты хочешь назвать его действие одним английским словом. <strong>Какое слово выберешь?</strong></p>
+  images:
+  - file: images/secret-card.png
+    alt: Мальчик держит карточку так, что друзьям видна только её обратная сторона. Они ждут его хода.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: swim
+  - id: 2
+    text: read
+  - id: 3
+    text: jump
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Представь, как обе ноги на миг отрываются от земли.
+explanation:
+  text: Jump значит «прыгать». Так можно назвать движение Ника.

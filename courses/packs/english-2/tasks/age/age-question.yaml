@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты знакомишься с новым другом и хочешь узнать его возраст. Собери вопрос «Сколько тебе лет?»
+  html: <p>Ты знакомишься с новым другом и хочешь узнать его возраст. <strong>Собери вопрос «Сколько тебе лет?»</strong></p>
+  images:
+  - file: images/age-party.png
+    alt: Двое детей в праздничных колпачках разговаривают за столом. Рядом лежат подарки.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: are
+  - id: 2
+    text: How
+  - id: 3
+    text: you?
+  - id: 4
+    text: old
+  order:
+  - 2
+  - 4
+  - 1
+  - 3
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Первые два слова вопроса о возрасте — How old.
+explanation:
+  text: How old are you? Слова How old показывают, что ты спрашиваешь о возрасте.

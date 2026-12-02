@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: nine Что это значит?
+  html: <p>nine</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: десять
+  - id: 2
+    text: девять
+    correct: true
+  - id: 3
+    text: семь
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Это число идёт перед десятью.
+explanation:
+  text: Nine — «девять».

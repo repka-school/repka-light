@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/home-bed.png
+    alt: Подушка и одеяло лежат на кровати.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: table
+  - id: 2
+    text: chair
+  - id: 3
+    text: bed
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: На этом предмете спят.
+explanation:
+  text: Кровать, на которой спят, по-английски bed.

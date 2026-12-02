@@ -1,3 +1,4 @@
+import { EnglishLesson } from "@/ui/components/LessonText";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router";
 import { Announcer, announce } from "@/ui/components/Announcer";
@@ -25,7 +26,7 @@ export default function LessonScreen() {
     const drill = drillOf(lesson);
     const theory = lesson.cards.find((card) => card.kind === "theory");
     if (drill && theory) return <DrillLesson key={key} course={course} lesson={lesson} theory={theory} drill={drill} />;
-    return <LessonRun key={key} course={course} lesson={lesson} />;
+    return <EnglishLesson.Provider value={!!lesson.audio?.length}><LessonRun key={key} course={course} lesson={lesson} /></EnglishLesson.Provider>;
   }
   return (
     <Page focusKey={`lesson:${key}:${resource.loading ? "loading" : "shown"}`} busy={resource.loading}>
@@ -56,7 +57,7 @@ function LessonRun({ course, lesson }: { course: Course; lesson: Lesson }) {
   const pending = useRef<Promise<void> | null>(null);
   const mounted = useRef(true);
   const [saving, setSaving] = useState(false);
-  const apply = (action: Action) => {
+  const apply = (action: Action, onCorrect?: () => void) => {
     const perform = async () => {
       const before = current.current;
       // A second click on an old card must not advance or answer the following one.
@@ -71,6 +72,7 @@ function LessonRun({ course, lesson }: { course: Course; lesson: Lesson }) {
         : lessonStep(lesson, runKey, before, next, restart);
       const question = action.type === "check" && isQuestion(card) ? card : null;
       const outcome = question && outcomeOf(entry);
+      if (question && entry.final?.correct) onCorrect?.();
       const award = question && outcome && entry.final
         ? await saveResult(question, outcome, entry.final.choices, change)
         : await saveRun(change);
@@ -169,7 +171,7 @@ function LessonRun({ course, lesson }: { course: Course; lesson: Lesson }) {
           onGoTo={(index) => apply({ type: "goTo", index })}
           onSelect={(id) => apply({ type: "select", id })}
           onOpenOptions={() => apply({ type: "openOptions" })}
-          onCheck={() => apply({ type: "check" })}
+          onCheck={(onCorrect) => apply({ type: "check" }, onCorrect)}
           onNext={() => apply({ type: "next" })}
         />
       </main>

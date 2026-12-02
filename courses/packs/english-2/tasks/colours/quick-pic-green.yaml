@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери цвет мяча.
+  html: <p><strong>Выбери цвет мяча.</strong></p>
+  images:
+  - file: images/quick-green-ball.png
+    alt: Зелёный мяч.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: yellow
+  - id: 2
+    text: blue
+  - id: 3
+    text: green
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Вспомни цвет свежей травы.
+explanation:
+  text: Green — зелёный. Мяч такого же цвета, как трава.

@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Скажи от лица девочки, что ты умеешь делать.
+  html: <p><strong>Скажи от лица девочки, что ты умеешь делать.</strong></p>
+  images:
+  - file: images/pool-friend.png
+    alt: Девочка в красной шапочке плывёт по дорожке бассейна.

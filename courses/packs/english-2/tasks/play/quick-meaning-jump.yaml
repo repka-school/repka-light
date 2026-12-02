@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: jump Что это значит?
+  html: <p>jump</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: прыгать
+    correct: true
+  - id: 2
+    text: читать
+  - id: 3
+    text: бегать
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Представь, как обе ноги на миг отрываются от земли.
+explanation:
+  text: Jump — прыгать. Ты отталкиваешься ногами от земли.

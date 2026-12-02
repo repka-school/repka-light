@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Аня встретила друга в классе. Она сказала «Hello!». Как ответить другим словом со значением «Привет»?
+  html: <p>Аня встретила друга в классе. Она сказала «Hello!». <strong>Как ответить другим словом со значением «Привет»?</strong></p>
+  images:
+  - file: images/classroom-greeting.png
+    alt: Аня с рюкзаком входит в класс. Друг поворачивается к ней и машет рукой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Bye!
+  - id: 2
+    text: Hi!
+    correct: true
+  - id: 3
+    text: Goodbye!
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Представь, что встреча только началась.
+explanation:
+  text: Hi! и Hello! означают «Привет!». Друг может ответить Ане любым из этих приветствий.

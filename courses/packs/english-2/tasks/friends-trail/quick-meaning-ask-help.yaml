@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Can you help me, please? Что это значит?
+  html: <p>Can you help me, please?</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Поможешь мне, пожалуйста?
+    correct: true
+  - id: 2
+    text: Повторишь, пожалуйста?
+  - id: 3
+    text: Послушаешь, пожалуйста?
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Слово help называет то, что можно попросить у друга.
+explanation:
+  text: Can you help me, please? — «Поможешь мне, пожалуйста?»

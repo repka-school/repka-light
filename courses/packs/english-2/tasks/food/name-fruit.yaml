@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Посмотри, что принёс Бен. Как это назвать по-английски?
+  images:
+  - file: images/banana.png
+    alt: Жёлтый банан.
+  html: <p>Посмотри, что принёс Бен. <strong>Как это назвать по-английски?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: an apple
+    - id: 2
+      text: a banana
+      correct: true
+    - id: 3
+      text: milk
+points: 1
+classification:
+  - subject: english
+    concept: everyday-words
+learning:
+  theory:
+    - english-2:food:intro
+  hint:
+    text: Назови угощение по-русски, затем вспомни английское слово.
+explanation:
+  text: На рисунке банан. Один банан по-английски — a banana.

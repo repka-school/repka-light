@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: by car Что это значит?
+  html: <p>by car</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: на машине
+    correct: true
+  - id: 2
+    text: на лодке
+  - id: 3
+    text: на автобусе
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Вспомни, какое транспортное средство называют car.
+explanation:
+  text: By car значит «на машине».

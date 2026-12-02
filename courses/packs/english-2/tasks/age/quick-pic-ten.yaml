@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови число.
+  html: <p><strong>Назови число.</strong></p>
+  images:
+  - file: images/quick-age-ten.png
+    alt: На круглом значке число 10.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: ten
+    correct: true
+  - id: 2
+    text: eight
+  - id: 3
+    text: nine
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Вспомни число после девяти.
+explanation:
+  text: На значке десять. Десять по-английски ten.

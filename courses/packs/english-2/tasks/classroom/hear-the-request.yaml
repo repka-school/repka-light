@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Послушай просьбу учителя. Что тебе нужно сделать?
+  html: <p>Послушай просьбу учителя. <strong>Что тебе нужно сделать?</strong></p>
+  images:
+  - file: images/classroom-room.png
+    alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Открыть окно.
+  - id: 2
+    text: Закрыть дверь.
+  - id: 3
+    text: Закрыть окно.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Вслушайся в первое и последнее слова. Первое называет действие, последнее — предмет.
+explanation:
+  text: Учитель сказал Close the window. Слово close значит «закрой», а window — «окно».

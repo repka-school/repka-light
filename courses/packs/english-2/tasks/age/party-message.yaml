@@ -1,0 +1,31 @@
+status: active
+difficulty: easy
+question:
+  text: Ты раздаёшь детям значки с их возрастом. Мия сказала «I am nine». Ким сказала «I am ten». Кому из них подойдёт значок с числом 9?
+  html: <p>Ты раздаёшь детям значки с их возрастом. Мия сказала «I am nine». Ким сказала «I am ten». <strong>Кому из них подойдёт значок с числом
+    9?</strong></p>
+  images:
+  - file: images/age-nine-ten.png
+    alt: Два праздничных значка. Слева число 9, справа число 10.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Ким.
+  - id: 2
+    text: Мии.
+    correct: true
+  - id: 3
+    text: Обеим.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Прочитай обе реплики и найди в них числа.
+explanation:
+  text: Nine — девять. I am nine сказала Мия. Ten в ответе Ким означает «десять».

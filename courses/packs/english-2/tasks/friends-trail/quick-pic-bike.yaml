@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови транспорт.
+  html: <p><strong>Назови транспорт.</strong></p>
+  images:
+  - file: images/quick-item-bike.png
+    alt: У велосипеда видны два колеса, руль, седло и педали.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bus
+  - id: 2
+    text: bike
+    correct: true
+  - id: 3
+    text: train
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Посмотри, у какого транспорта есть педали.
+explanation:
+  text: На рисунке транспорт с педалями. Велосипед — bike.

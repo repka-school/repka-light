@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: brother Что это значит?
+  html: <p>brother</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: брат
+    correct: true
+  - id: 2
+    text: сестра
+  - id: 3
+    text: папа
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Сестра так называет брата.
+explanation:
+  text: Brother — брат. Так девочка может представить своего брата.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Том сказал «I can jump», а Ким — «I can swim». Ты ищешь напарника для заплыва. Кого пригласишь по этим словам?
+  html: <p>Том сказал «I can jump», а Ким — «I can swim». Ты ищешь напарника для заплыва. <strong>Кого пригласишь по этим словам?</strong></p>
+  images:
+  - file: images/park-talk.png
+    alt: Двое ребят сидят на пледе в парке и разговаривают.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: обоих
+  - id: 2
+    text: Тома
+  - id: 3
+    text: Ким
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Какое из двух названных действий пригодится в воде?
+explanation:
+  text: 'Ким говорит, что умеет плавать: swim — «плавать». Том рассказал об умении прыгать.'

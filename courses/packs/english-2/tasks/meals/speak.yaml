@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: На завтрак ты хочешь то, что на рисунке. Скажи об этом за столом.
+  html: <p><strong>На завтрак ты хочешь то, что на рисунке. Скажи об этом за столом.</strong></p>
+  images:
+  - file: images/meals-egg.png
+    alt: В подставке лежит яйцо.

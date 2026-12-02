@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-room-window.png
+    alt: В раме со стёклами видны небо и дерево.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: window
+    correct: true
+  - id: 2
+    text: board
+  - id: 3
+    text: door
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Сквозь стекло виден двор.
+explanation:
+  text: Window — окно. Из окна видно дерево.

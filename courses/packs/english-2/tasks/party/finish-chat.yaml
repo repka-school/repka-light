@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты поздравил Бена. Бен подаёт тебе кусочек торта и говорит «Here you are!» Что ответишь, когда возьмёшь угощение?
+  html: <p>Ты поздравил Бена. Бен подаёт тебе кусочек торта и говорит «Here you are!» <strong>Что ответишь, когда возьмёшь угощение?</strong></p>
+  images:
+  - file: images/birthday-cake.png
+    alt: Круглый торт с кремом и зажжённой свечкой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Happy birthday!
+  - id: 2
+    text: Cake, please!
+  - id: 3
+    text: Thank you!
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Ты уже получил угощение. Как поблагодарить того, кто поделился?
+explanation:
+  text: Here you are! значит «Вот, держи!» Когда получаешь угощение, ответь Thank you! — «Спасибо!»

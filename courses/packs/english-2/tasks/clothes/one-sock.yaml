@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На одной ступне у Бена уже есть носок. Второй он пока ищет. Как сказать «один носок»?
+  html: <p>На одной ступне у Бена уже есть носок. Второй он пока ищет. <strong>Как сказать «один носок»?</strong></p>
+  images:
+  - file: images/clothes-one-sock.png
+    alt: Один зелёный носок лежит на коврике возле кровати.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: a shoe
+  - id: 2
+    text: a hat
+  - id: 3
+    text: a sock
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Ботинки пока стоят у двери. Бен ищет вещь, которую надевают до них.
+explanation:
+  text: A sock — один носок. Два носка по-английски socks.

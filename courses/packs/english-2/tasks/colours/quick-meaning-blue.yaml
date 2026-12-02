@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: blue Что это значит?
+  html: <p>blue</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: зелёный
+  - id: 2
+    text: синий
+    correct: true
+  - id: 3
+    text: красный
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Подумай о цвете ясного неба.
+explanation:
+  text: Blue — синий. Таким бывает небо.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Что попросит девочка?
+  html: <p><strong>Что попросит девочка?</strong></p>
+  images:
+  - file: images/quick-help-repeat.png
+    alt: Девочка наклоняется к собеседнику, поднеся ладонь к уху. Мальчик произносит свои слова ещё раз.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Say that again, please.
+    correct: true
+  - id: 2
+    text: Open the door.
+  - id: 3
+    text: Touch your head.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Что попросит девочка, если она не расслышала слова?
+explanation:
+  text: 'Чтобы услышать слова ещё раз, девочка может попросить: Say that again, please. — «Повтори, пожалуйста».'

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'У пристани Мег подписывает открытку: «I go ___ boat». Она хочет сказать, что плывёт на лодке. Какое слово поставить перед boat?'
+  html: '<p>У пристани Мег подписывает открытку: «I go ___ boat». Она хочет сказать, что плывёт на лодке. <strong>Какое слово поставить перед boat?</strong></p>'
+  images:
+  - file: images/river-boat.png
+    alt: Небольшая лодка с двумя парусами плывёт по воде.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: under
+  - id: 2
+    text: by
+    correct: true
+  - id: 3
+    text: my
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Вспомни, какое короткое слово стоит перед названием транспорта, когда говорят о поездке.
+explanation:
+  text: By boat — «на лодке». Получилось I go by boat.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия спрятала мяч и оставила голосовую подсказку. Где ты поищешь мяч?
+  html: <p>Мия спрятала мяч и оставила голосовую подсказку. <strong>Где ты поищешь мяч?</strong></p>
+  images:
+  - file: images/three-hiding-places.png
+    alt: Три возможных места. На первом рисунке мяч в коробке, на втором под коробкой, на третьем на коробке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: На коробке.
+  - id: 2
+    text: Под коробкой.
+    correct: true
+  - id: 3
+    text: В коробке.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: В короткой подсказке слово перед названием коробки задаёт место.
+explanation:
+  text: It is under the box значит «Он под коробкой».

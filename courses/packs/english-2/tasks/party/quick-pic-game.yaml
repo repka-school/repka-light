@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-item-game.png
+    alt: На игровом поле стоят две фишки и лежит кубик.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: game
+    correct: true
+  - id: 2
+    text: present
+  - id: 3
+    text: cake
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Фишки двигают после броска кубика.
+explanation:
+  text: Поле, фишки и кубик нужны для настольной игры. Игра — game.

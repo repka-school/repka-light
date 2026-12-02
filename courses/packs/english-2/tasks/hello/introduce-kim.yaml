@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Представь, что тебя зовут Ким. Собери фразу «Меня зовут Ким».
+  html: <p>Представь, что тебя зовут Ким. <strong>Собери фразу «Меня зовут Ким».</strong></p>
+  images:
+  - file: images/new-friends.png
+    alt: Девочка с косичками показывает на себя и что-то говорит новому знакомому.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: is
+  - id: 2
+    text: Kim.
+  - id: 3
+    text: My
+  - id: 4
+    text: name
+  order:
+  - 3
+  - 4
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Вспомни, как представился Бен. Где в его фразе стояло имя?
+explanation:
+  text: My name is Kim. Слова «My name is» подводят к имени. После них поставь Kim.

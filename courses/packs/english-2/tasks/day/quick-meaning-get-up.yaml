@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I get up. Что это значит?
+  html: <p>I get up.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Я встаю.
+    correct: true
+  - id: 2
+    text: Я ложусь спать.
+  - id: 3
+    text: Я иду в школу.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Так начинается день, когда ты покидаешь кровать.
+explanation:
+  text: I get up. — «Я встаю».

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/home-table.png
+    alt: На четырёх ножках держится прямоугольная столешница.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: chair
+  - id: 2
+    text: bed
+  - id: 3
+    text: table
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: За такой мебелью можно завтракать.
+explanation:
+  text: Стол, за которым едят, по-английски table.

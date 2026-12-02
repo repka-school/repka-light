@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Друг спрашивает «Where is my bag?» Посмотри на рисунок. Как ты ответишь?
+  html: <p>Друг спрашивает «Where is my bag?» Посмотри на рисунок. <strong>Как ты ответишь?</strong></p>
+  images:
+  - file: images/home-bag-under.png
+    alt: Синий рюкзак стоит на полу под деревянным столом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: It is on the bed.
+  - id: 2
+    text: It is on the table.
+  - id: 3
+    text: It is under the table.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Сравни, где рюкзак и где столешница.
+explanation:
+  text: Рюкзак под столом. Under означает «под», the table — «стол». Вместе It is under the table.

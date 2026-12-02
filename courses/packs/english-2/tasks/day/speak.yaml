@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Представь, что на рисунке ты. Расскажи, в какое время суток ты спишь.
+  html: <p><strong>Представь, что на рисунке ты. Расскажи, в какое время суток ты спишь.</strong></p>
+  images:
+  - file: images/quick-day-sleep.png
+    alt: За окном темно, видны месяц и звёзды. Ребёнок спит в кровати.

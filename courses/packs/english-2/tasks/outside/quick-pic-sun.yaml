@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-item-sun.png
+    alt: Жёлтый круг с лучами вокруг.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: rain
+  - id: 2
+    text: tree
+  - id: 3
+    text: sun
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Посмотри на лучи вокруг жёлтого круга.
+explanation:
+  text: Круг с лучами изображает солнце. Солнце — sun.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Подруга прислала тебе голосовое сообщение о питомце. Кто живёт у подруги?
+  html: <p>Подруга прислала тебе голосовое сообщение о питомце. <strong>Кто живёт у подруги?</strong></p>
+  images:
+  - file: images/dog-and-fish.png
+    alt: Слева собака, справа в аквариуме плавает рыбка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Рыбка.
+  - id: 2
+    text: Собака.
+    correct: true
+  - id: 3
+    text: Кошка.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Название питомца прозвучит после слов о том, что он у неё есть.
+explanation:
+  text: В сообщении I have a dog последнее слово dog означает «собака».

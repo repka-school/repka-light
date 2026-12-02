@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен говорит «I can read». В игре ты хочешь показать его умение без слов. Что ты сделаешь?
+  html: <p>Бен говорит «I can read». В игре ты хочешь показать его умение без слов. <strong>Что ты сделаешь?</strong></p>
+  images:
+  - file: images/secret-card.png
+    alt: Мальчик держит карточку так, что друзьям видна только её обратная сторона. Они ждут его хода.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Открою книгу и прочту строчку.
+    correct: true
+  - id: 2
+    text: Побегу к двери.
+  - id: 3
+    text: Подпрыгну на месте.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Представь, для какого действия нужны буквы на странице.
+explanation:
+  text: Read означает «читать». Строчка, которую ты прочтёшь, покажет именно это умение.

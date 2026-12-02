@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Перед игрой класс закрыл книги по просьбе учителя. Собери команду для класса.
+  html: <p>Перед игрой класс закрыл книги по просьбе учителя. <strong>Собери команду для класса.</strong></p>
+  images:
+  - file: images/book.png
+    alt: Закрытая книга в зелёной обложке.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: the
+  - id: 2
+    text: book.
+  - id: 3
+    text: Close
+  order:
+  - 3
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Вспомни слово для движения, которым ты захлопываешь обложку.
+explanation:
+  text: Close the book. Действие close подходит и к двери, и к книге.

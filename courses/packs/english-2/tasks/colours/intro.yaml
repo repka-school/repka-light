@@ -1,0 +1,20 @@
+kind: theory
+status: active
+learning:
+  title: Цвет рядом с вещью
+  subject: english
+blocks:
+- kind: try
+  title: Вспомни
+  text: Сначала вспомни, как сказать «мой рюкзак». Дальше добавим его цвет.
+  answer: My bag. В конце урока ты сможешь сказать, какого он цвета.
+- kind: says
+  text: Посмотри на мяч. Мяч — ball, а красный — red. «A red ball» значит «красный мяч». Сначала назови цвет, затем саму вещь.
+- kind: image
+  file: images/ball.png
+  alt: Красный мяч.
+- kind: says
+  text: Синий — blue, зелёный — green, жёлтый — yellow. «My green book» — «моя зелёная книга».
+- kind: try
+  text: Как ты скажешь «мой синий рюкзак»?
+  answer: My blue bag. Между my и bag стоит цвет.

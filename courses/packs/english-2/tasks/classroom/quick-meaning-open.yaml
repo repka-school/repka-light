@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: open Что это значит?
+  html: <p>open</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: закрыть
+  - id: 2
+    text: открыть
+    correct: true
+  - id: 3
+    text: послушать
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Так можно сделать, чтобы войти в класс.
+explanation:
+  text: Open — открыть. Open the door значит «открой дверь».

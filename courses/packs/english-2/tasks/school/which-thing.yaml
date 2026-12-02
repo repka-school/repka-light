@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Рассмотри вещь на рисунке. Как ты назовёшь её по-английски?
+  images:
+  - file: images/book.png
+    alt: Закрытая книга в зелёной обложке.
+  html: <p>Рассмотри вещь на рисунке. <strong>Как ты назовёшь её по-английски?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bag
+  - id: 2
+    text: pencil
+  - id: 3
+    text: book
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: 'Подумай, что с этой вещью делают: её читают, ею рисуют или в ней носят вещи?'
+explanation:
+  text: На рисунке книга. Книга по-английски — book.

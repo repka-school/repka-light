@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови транспорт.
+  html: <p><strong>Назови транспорт.</strong></p>
+  images:
+  - file: images/quick-item-car.png
+    alt: Зелёный легковой автомобиль с двумя видимыми колёсами.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bus
+  - id: 2
+    text: car
+    correct: true
+  - id: 3
+    text: boat
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Эта машина меньше автобуса.
+explanation:
+  text: Легковую машину называют car.

@@ -1,0 +1,21 @@
+kind: theory
+status: active
+learning:
+  title: Прятки с мячом
+  subject: english
+blocks:
+- kind: try
+  title: Вспомни
+  text: Как ты назовёшь «красный мяч»? Теперь попробуем его найти.
+  answer: A red ball. Чтобы найти знакомый мяч, спроси, где он.
+- kind: says
+  text: Мяч пропал! «Where is the ball?» — «Где мяч?» Скажи the ball, когда вы оба знаете, какой мяч ищете. Box — коробка.
+- kind: image
+  file: images/ball-in-box.png
+  alt: Красный мяч внутри коробки.
+- kind: says
+  text: «It is in the box» — «Он в коробке». Если мяч положили на коробку, скажи on the box. А если спрятали под ней — under
+    the box.
+- kind: try
+  text: Мяч лежит сверху на коробке. Как ответить на вопрос «Where is the ball?»
+  answer: It is on the box. Слово on значит «на».

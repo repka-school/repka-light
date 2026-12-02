@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты показываешь другу свою кисть. Собери фразу «Это моя кисть».
+  html: <p>Ты показываешь другу свою кисть. <strong>Собери фразу «Это моя кисть».</strong></p>
+  images:
+  - file: images/clapping.png
+    alt: Мальчик хлопает в ладоши.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: hand.
+  - id: 2
+    text: This
+  - id: 3
+    text: my
+  - id: 4
+    text: is
+  order:
+  - 2
+  - 4
+  - 3
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Вспомни начало фразы про свой рюкзак и замени последнее слово.
+explanation:
+  text: This is my hand. Как и в This is my bag, слово my означает «мой» или «моя».

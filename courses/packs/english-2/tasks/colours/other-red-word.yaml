@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У Ника красный мяч. В подписи «a red ___» он уже написал цвет. Чем закончить подпись?
+  html: <p>У Ника красный мяч. В подписи «a red ___» он уже написал цвет. <strong>Чем закончить подпись?</strong></p>
+  images:
+  - file: images/ball.png
+    alt: Красный мяч.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: book
+  - id: 2
+    text: ball
+    correct: true
+  - id: 3
+    text: bag
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Последнее слово должно назвать то, чем играют.
+explanation:
+  text: Мяч — ball. Вместе получается a red ball, «красный мяч».

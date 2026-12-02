@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови одежду.
+  html: <p><strong>Назови одежду.</strong></p>
+  images:
+  - file: images/quick-item-coat.png
+    alt: Красное длинное пальто с капюшоном, рукавами и карманами.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: coat
+    correct: true
+  - id: 2
+    text: shirt
+  - id: 3
+    text: sock
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Посмотри на капюшон и длинные полы одежды.
+explanation:
+  text: Красное пальто с капюшоном по-английски coat.

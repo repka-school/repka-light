@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I am fine. Что это значит?
+  html: <p>I am fine.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: У меня всё хорошо.
+    correct: true
+  - id: 2
+    text: Я хочу пить.
+  - id: 3
+    text: Я устал.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Вспомни спокойный ответ на вопрос о самочувствии.
+explanation:
+  text: I am fine. — «У меня всё хорошо».

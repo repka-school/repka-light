@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Что лежит под партой?
+  html: <p><strong>Что лежит под партой?</strong></p>
+  images:
+  - file: images/looking-under-desk.png
+    alt: Девочка заглядывает под парту. На полу между ножками лежит бирюзовый карандаш.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: book
+  - id: 2
+    text: pencil
+    correct: true
+  - id: 3
+    text: bag
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Посмотри на заточенный кончик предмета под партой.
+explanation:
+  text: Карандаш под партой по-английски pencil.

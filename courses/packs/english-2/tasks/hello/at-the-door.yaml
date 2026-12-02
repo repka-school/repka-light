@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Аня только пришла в класс. Друг машет ей рукой. Как Ане поздороваться?
+  html: <p>Аня только пришла в класс. Друг машет ей рукой. <strong>Как Ане поздороваться?</strong></p>
+  images:
+  - file: images/classroom-greeting.png
+    alt: Аня с рюкзаком входит в класс. Друг поворачивается к ней и машет рукой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Bye!
+  - id: 2
+    text: Hello!
+    correct: true
+  - id: 3
+    text: Goodbye!
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Представь начало встречи. Какие слова ты слышишь, когда друзья расстаются?
+explanation:
+  text: В начале встречи Аня может сказать «Hello!» — «Привет!». Слова «Bye!» и «Goodbye!» пригодятся в конце.

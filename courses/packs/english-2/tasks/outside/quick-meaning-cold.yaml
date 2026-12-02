@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: cold Что это значит?
+  html: <p>cold</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: холодно
+    correct: true
+  - id: 2
+    text: жарко
+  - id: 3
+    text: дождливо
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Представь, что хочется надеть тёплое пальто.
+explanation:
+  text: Cold подходит, когда холодно.

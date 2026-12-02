@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У Ани и Бена по записке. Аня написала «my pencil», а Бен — «my book». Кто взял свою книгу?
+  html: <p>У Ани и Бена по записке. Аня написала «my pencil», а Бен — «my book». <strong>Кто взял свою книгу?</strong></p>
+  images:
+  - file: images/school-things.png
+    alt: На рисунке рядом лежат книга, рюкзак и карандаш.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Бен
+    correct: true
+  - id: 2
+    text: Аня
+  - id: 3
+    text: оба
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Прочитай последнее слово каждой записки.
+explanation:
+  text: У Бена написано my book — «моя книга». В записке Ани pencil означает «карандаш».

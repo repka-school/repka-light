@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен проснулся и сел за стол утром. Как называется этот приём пищи?
+  html: <p>Бен проснулся и сел за стол утром. <strong>Как называется этот приём пищи?</strong></p>
+  images:
+  - file: images/meals-breakfast.png
+    alt: За завтраком ребёнок наливает воду в стакан. Рядом на тарелке лежат хлеб и яйца.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: kitchen
+  - id: 2
+    text: breakfast
+    correct: true
+  - id: 3
+    text: bedroom
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Ты ищешь название еды по времени дня.
+explanation:
+  text: Утренняя еда — breakfast, завтрак. Kitchen называет место, кухню.

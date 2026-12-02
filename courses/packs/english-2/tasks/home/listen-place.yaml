@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия ищет книгу. Послушай, куда её положил Бен. Где лежит книга?
+  html: <p>Мия ищет книгу. Послушай, куда её положил Бен. <strong>Где лежит книга?</strong></p>
+  images:
+  - file: images/home-furniture.png
+    alt: Три предмета рядом. Слева кровать, в середине стул, справа стол.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: На столе.
+  - id: 2
+    text: На кровати.
+  - id: 3
+    text: На стуле.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Прислушайся к названию мебели в конце фразы.
+explanation:
+  text: It is on the chair означает «Она на стуле». Chair — стул.

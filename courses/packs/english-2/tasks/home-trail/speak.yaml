@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Ты входишь в класс ранним утром. Пожелай однокласснику доброго утра.
+  html: <p><strong>Ты входишь в класс ранним утром. Пожелай однокласснику доброго утра.</strong></p>
+  images:
+  - file: images/classroom-greeting.png
+    alt: Девочка входит в класс. Мальчик за партой машет ей рукой.

@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: kitchen Что это значит?
+  html: <p>kitchen</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: спальня
+  - id: 2
+    text: кухня
+    correct: true
+  - id: 3
+    text: дом
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: В этой комнате готовят еду.
+explanation:
+  text: Kitchen — «кухня». Здесь готовят еду.

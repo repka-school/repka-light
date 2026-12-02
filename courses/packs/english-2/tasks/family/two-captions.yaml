@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У Мии две фотографии. На первой — папа, на второй — сестра. Как по порядку начать подписи «___ is my dad» и «___ is my sister»?
+  html: <p>У Мии две фотографии. На первой — папа, на второй — сестра. <strong>Как по порядку начать подписи «___ is my dad» и «___ is my sister»?</strong></p>
+  images:
+  - file: images/family-album.png
+    alt: В альбоме два портрета. Слева папа в круглых очках, справа сестра с косичками.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: She, потом he
+    - id: 2
+      text: He, потом she
+      correct: true
+    - id: 3
+      text: She, потом she
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:family:intro
+  hint:
+    text: Сначала скажи обе подписи по-русски. Кто на первом фото? А на втором?
+explanation:
+  text: Про папу Мия говорит he — «он». Про сестру она говорит she — «она». Подписи начинаются со слов He и She.

@@ -1,0 +1,18 @@
+kind: theory
+status: active
+learning:
+  title: Разговор после игры
+  subject: english
+blocks:
+- kind: image
+  file: images/feelings-faces.png
+  alt: Слева ребёнок улыбается с целым воздушным змеем, справа другой ребёнок грустит рядом с порванным змеем.
+- kind: says
+  text: «How are you?» — «Как ты?» Можно ответить «I am fine» — «У меня всё хорошо». Хочешь рассказать точнее? Happy — радостный, sad — грустный. «I am happy» значит «Я радуюсь».
+- kind: says
+  text: После долгой игры можно сказать «I am tired» — «Я устал» или «Я устала». Когда хочется поесть, скажи «I am hungry». Когда хочется пить — «I am thirsty».
+- kind: says
+  text: Потренируйся менять только конец ответа. Скажи сначала «I am hungry», потом «I am thirsty». В обоих ответах I am говорит о тебе.
+- kind: try
+  text: Друг спрашивает «How are you?». Представь, что ты рад встрече. Что ты ответишь?
+  answer: I am happy. Для другого настроения можно выбрать другое слово после I am.

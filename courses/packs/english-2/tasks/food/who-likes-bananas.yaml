@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен говорит «I like apples». Мия отвечает «I like bananas». Что выберешь для Мии по её словам?
+  html: <p>Бен говорит «I like apples». Мия отвечает «I like bananas». <strong>Что выберешь для Мии по её словам?</strong></p>
+  images:
+  - file: images/three-snacks.png
+    alt: В ряд лежат банан, бутылка молока и яблоко.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: Яблоко
+    - id: 2
+      text: Молоко
+    - id: 3
+      text: Банан
+      correct: true
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:food:intro
+  hint:
+    text: Найди реплику Мии. Какой фрукт она назвала?
+explanation:
+  text: Мия сказала bananas — «бананы». Дай ей банан. Слово apples было в реплике Бена.

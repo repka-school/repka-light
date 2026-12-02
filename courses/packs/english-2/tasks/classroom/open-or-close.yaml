@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким хочет впустить свежий воздух через закрытое окно. Какую фразу ты выберешь?
+  html: <p>Ким хочет впустить свежий воздух через закрытое окно. <strong>Какую фразу ты выберешь?</strong></p>
+  images:
+  - file: images/classroom-room.png
+    alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Close the window.
+  - id: 2
+    text: Open the window.
+    correct: true
+  - id: 3
+    text: Open the door.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Нужно изменить именно положение окна.
+explanation:
+  text: Open the window. Слово window называет окно, а open просит его открыть.

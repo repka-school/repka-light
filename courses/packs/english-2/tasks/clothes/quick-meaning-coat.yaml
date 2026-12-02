@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: coat Что это значит?
+  html: <p>coat</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: рубашка
+  - id: 2
+    text: пальто
+    correct: true
+  - id: 3
+    text: шляпа
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Эту одежду можно надеть поверх рубашки на улицу.
+explanation:
+  text: Coat — пальто. Оно согревает на улице.

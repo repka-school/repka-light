@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: sock Что это значит?
+  html: <p>sock</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: ботинок
+  - id: 2
+    text: рубашка
+  - id: 3
+    text: носок
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Его надевают на стопу перед ботинком.
+explanation:
+  text: Sock — носок. На одну ногу надевают один носок.

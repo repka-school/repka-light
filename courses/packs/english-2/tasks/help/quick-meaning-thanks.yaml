@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Thank you! Что это значит?
+  html: <p>Thank you!</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: До свидания!
+  - id: 2
+    text: Спасибо!
+    correct: true
+  - id: 3
+    text: Доброе утро!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Вспомни, что ты говоришь в ответ на помощь.
+explanation:
+  text: Thank you! говорят в знак благодарности. По-русски это «Спасибо!»

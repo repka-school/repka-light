@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты подписываешь миску на фотографии завтрака. Как подписать то, что в ней?
+  html: <p>Ты подписываешь миску на фотографии завтрака. <strong>Как подписать то, что в ней?</strong></p>
+  images:
+  - file: images/meals-rice.png
+    alt: Миска с белыми зёрнами варёного риса.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bread
+  - id: 2
+    text: water
+  - id: 3
+    text: rice
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Посмотри на отдельные белые зёрнышки.
+explanation:
+  text: Белые зёрна в миске — рис, rice. Bread означает «хлеб».

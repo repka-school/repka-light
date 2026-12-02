@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким говорит «I have a train». Бен отвечает «I have a bike». Кто может принести поезд?
+  html: <p>Ким говорит «I have a train». Бен отвечает «I have a bike». <strong>Кто может принести поезд?</strong></p>
+  images:
+  - file: images/toy-wheels.png
+    alt: На одной карточке нарисован паровоз, на другой — велосипед.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Ким.
+    correct: true
+  - id: 2
+    text: Бен.
+  - id: 3
+    text: Оба.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Сравни последние слова в двух репликах.
+explanation:
+  text: Ким назвала train — поезд. Бен сказал bike — велосипед. Поезд принесёт Ким.

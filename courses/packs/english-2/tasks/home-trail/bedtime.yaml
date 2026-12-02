@@ -1,0 +1,37 @@
+status: active
+difficulty: easy
+question:
+  text: На улице ночь. Ты складываешь книгу и идёшь спать. Собери фразу «Я ложусь спать». Потом пожелай другу спокойной ночи.
+  html: <p>На улице ночь. Ты складываешь книгу и идёшь спать. <strong>Собери фразу «Я ложусь спать». Потом пожелай другу спокойной
+    ночи.</strong></p>
+  images:
+  - file: images/day-times.png
+    alt: Слева из-за холма встаёт солнце. Справа над холмами видны луна и звёзды.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: to
+  - id: 2
+    text: bed.
+  - id: 3
+    text: I
+  - id: 4
+    text: go
+  order:
+  - 3
+  - 4
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Начни с I go. После to назови место.
+explanation:
+  text: I go to bed. А пожелание на ночь звучит Good night!

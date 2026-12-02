@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: three Что это значит?
+  html: <p>three</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: один
+  - id: 2
+    text: три
+    correct: true
+  - id: 3
+    text: пять
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: При счёте это слово идёт после two.
+explanation:
+  text: 'Three — три. Считаем: one, two, three.'

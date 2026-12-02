@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Мия описывает снимки справа налево: сначала сестра, потом папа. Какая пара слов подойдёт в этом порядке?'
+  html: '<p>Мия описывает снимки справа налево: сначала сестра, потом папа. <strong>Какая пара слов подойдёт в этом порядке?</strong></p>'
+  images:
+  - file: images/family-album.png
+    alt: В альбоме два портрета. Слева папа в круглых очках, справа сестра с косичками.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: sister, dad
+    correct: true
+  - id: 2
+    text: dad, sister
+  - id: 3
+    text: sister, mum
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Начни с названия сестры, затем найди слово для папы.
+explanation:
+  text: Sister — сестра, dad — папа. Поэтому в списке Мии будет sister, dad.

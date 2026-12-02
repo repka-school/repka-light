@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Ты рассказываешь об умении бегать. Собери фразу «Я умею бегать».
+  html: <p>Ты рассказываешь об умении бегать. <strong>Собери фразу «Я умею бегать».</strong></p>
+  images:
+  - file: images/park-run.png
+    alt: Мальчик в красных кроссовках бежит по тропинке.
+answer:
+  kind: order
+  hide: false
+  options:
+    - id: 1
+      text: can
+    - id: 2
+      text: run.
+    - id: 3
+      text: I
+  order:
+    - 3
+    - 1
+    - 2
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:play:intro
+  hint:
+    text: Вспомни, какое слово стоит между «я» и действием.
+explanation:
+  text: I can — «я умею». Добавь действие run. Получится I can run.

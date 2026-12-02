@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Для своей десятилетней подруги Бен выбрал один из двух значков. Как по-английски назвать число на её значке?
+  html: <p>Для своей десятилетней подруги Бен выбрал один из двух значков. <strong>Как по-английски назвать число на её значке?</strong></p>
+  images:
+  - file: images/age-nine-ten.png
+    alt: Два праздничных значка. Слева число 9, справа число 10.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: ten
+    correct: true
+  - id: 2
+    text: nine
+  - id: 3
+    text: seven
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Сначала найди на рисунке значок подруги.
+explanation:
+  text: Подруге десять лет, поэтому Бен берёт значок 10. Число десять по-английски — ten.

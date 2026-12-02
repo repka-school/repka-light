@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Это твоя остановка. Расскажи другу, на чём ты ездишь в школу.
+  html: <p><strong>Это твоя остановка. Расскажи другу, на чём ты ездишь в школу.</strong></p>
+  images:
+  - file: images/transport-stop.png
+    alt: У остановки ждут дети с рюкзаками. К ним подъезжает автобус.

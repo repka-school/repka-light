@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: За столом Мия протягивает тебе корзинку с хлебом. Как ты попросишь немного хлеба?
+  html: <p>За столом Мия протягивает тебе корзинку с хлебом. <strong>Как ты попросишь немного хлеба?</strong></p>
+  images:
+  - file: images/meals-flavours.png
+    alt: На отдельных подносах лежат кусок хлеба, варёное яйцо и миска риса.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Some juice, please.
+  - id: 2
+    text: An egg, please.
+  - id: 3
+    text: Some bread, please.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Найди слово для хлеба. За ним уже стоит вежливое please.
+explanation:
+  text: Some bread, please — «Хлеба, пожалуйста». Bread — хлеб.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен и Мия выбирают игру, и Бен рассказывает, что умеет. Что ему предложить?
+  html: <p>Бен и Мия выбирают игру, и Бен рассказывает, что умеет. <strong>Что ему предложить?</strong></p>
+  images:
+  - file: images/park-talk.png
+    alt: Двое ребят сидят на пледе в парке и разговаривают.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Прочитать записку.
+    correct: true
+  - id: 2
+    text: Перепрыгнуть линию.
+  - id: 3
+    text: Проплыть до бортика.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Прислушайся к действию в конце реплики.
+explanation:
+  text: Фраза I can read значит «Я умею читать». Записка подходит для чтения.

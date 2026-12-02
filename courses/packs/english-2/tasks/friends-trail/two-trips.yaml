@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Том говорит «I go to school by bus». Мия говорит «I walk to school». Кто до школы идёт пешком?
+  html: <p>Том говорит «I go to school by bus». Мия говорит «I walk to school». <strong>Кто до школы идёт пешком?</strong></p>
+  images:
+  - file: images/ride-choices.png
+    alt: 'Три картинки слева направо: красный автобус, зелёная машина, парусная лодка.'
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Том.
+  - id: 2
+    text: Оба едут на автобусе.
+  - id: 3
+    text: Мия.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Один друг называет транспорт, а другой — как он сам передвигается.
+explanation:
+  text: Мия говорит I walk to school — «Я хожу в школу пешком». У Тома by bus — на автобусе.

@@ -1,3 +1,5 @@
+import { LessonText } from "@/ui/components/LessonText";
+import { PracticeAudio } from "@/components/PracticeAudio";
 import { BookOpen } from "lucide-react";
 import { PageHeading } from "@/ui/components/PageHeading";
 import { RichBody } from "@/ui/components/RichBody";
@@ -9,16 +11,17 @@ export function TheoryCardView({ card }: { card: TheoryCard }) {
   return (
     <article className="question-card theory-card">
       <div className="theory-heading">
-        {card.title && (
+        {card.title && !card.speakingModel && (
           <p className="theory-label">
             <BookOpen aria-hidden="true" />
             {t.theory}
           </p>
         )}
-        <PageHeading>{card.title || t.theory}</PageHeading>
+        <PageHeading><LessonText>{card.title || t.theory}</LessonText></PageHeading>
       </div>
       {card.body && <RichBody html={card.body} className="question-body" {...bodyLabels} />}
-      {card.blocks.length > 0 && <TheoryBlocks key={card.id} blocks={card.blocks} />}
+      {card.blocks.length > 0 && <TheoryBlocks key={card.id} blocks={card.blocks} models={card.audioModels && <PracticeAudio models={card.audioModels} />} />}
+      {card.speakingModel && <PracticeAudio key={card.id} cue={card.speakingModel} speaking />}
     </article>
   );
 }

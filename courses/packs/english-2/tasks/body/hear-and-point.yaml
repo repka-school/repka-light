@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты играешь с Миий. Послушай её команду. Чего ты коснёшься?
+  html: <p>Ты играешь с Миий. Послушай её команду. <strong>Чего ты коснёшься?</strong></p>
+  images:
+  - file: images/body-standing.png
+    alt: Ребёнок стоит босиком, немного разведя руки. Видны голова, руки и ноги.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Кисти.
+    correct: true
+  - id: 2
+    text: Головы.
+  - id: 3
+    text: Ступни.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Дослушай команду до конца. Последнее слово подскажет место.
+explanation:
+  text: Мия сказала Touch your hand. Нужно дотронуться до кисти.

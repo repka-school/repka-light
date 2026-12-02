@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен говорит «I walk to school». У остановки его ждут друзья. Что Бен сообщил о дороге?
+  html: <p>Бен говорит «I walk to school». У остановки его ждут друзья. <strong>Что Бен сообщил о дороге?</strong></p>
+  images:
+  - file: images/outside-park.png
+    alt: Двое детей на прогулке в зелёном парке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Он едет в школу на автобусе.
+  - id: 2
+    text: Он плывёт на лодке.
+  - id: 3
+    text: Он идёт в школу пешком.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Слово сразу после I рассказывает, как Бен передвигается.
+explanation:
+  text: Walk значит «идти пешком». Бен дойдёт до школы сам.

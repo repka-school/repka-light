@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: В записке от Тома написано «I like milk». Что Том любит пить?
+  html: <p>В записке от Тома написано «I like milk». <strong>Что Том любит пить?</strong></p>
+  images:
+  - file: images/snack-note.png
+    alt: Том пишет записку карандашом. Рядом на столе стаканчик с карандашами.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: Воду
+    - id: 2
+      text: Сок
+    - id: 3
+      text: Молоко
+      correct: true
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:food:intro
+  hint:
+    text: Прочитай последнее слово в записке.
+explanation:
+  text: После I like Том назвал milk — молоко. Он написал, что любит молоко.

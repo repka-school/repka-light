@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Какая игрушка у девочки?
+  html: <p><strong>Какая игрушка у девочки?</strong></p>
+  images:
+  - file: images/quick-feel-happy.png
+    alt: Девочка держит яркого воздушного змея с длинным хвостом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: robot
+  - id: 2
+    text: doll
+  - id: 3
+    text: kite
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Посмотри, что девочка может запустить в небо.
+explanation:
+  text: Девочка держит воздушного змея. Название игрушки — kite.

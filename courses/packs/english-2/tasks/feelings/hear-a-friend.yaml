@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен рассказывает, как себя чувствует. Послушай его. Что ты ему предложишь?
+  html: <p>Бен рассказывает, как себя чувствует. Послушай его. <strong>Что ты ему предложишь?</strong></p>
+  images:
+  - file: images/feelings-break.png
+    alt: На столе стакан воды, яблоко и закрытая книга.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Яблоко.
+  - id: 2
+    text: Стакан воды.
+    correct: true
+  - id: 3
+    text: Книгу.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Нужно понять, чего сейчас хочется Бену.
+explanation:
+  text: Бен сказал I am thirsty. Ему хочется пить, поэтому подойдёт вода.

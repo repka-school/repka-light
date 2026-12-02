@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким хочет нарисовать звезду. На столе лежат три её вещи. Какую вещь ты ей подашь?
+  html: <p>Ким хочет нарисовать звезду. На столе лежат три её вещи. <strong>Какую вещь ты ей подашь?</strong></p>
+  images:
+  - file: images/school-things.png
+    alt: На рисунке рядом лежат книга, рюкзак и карандаш.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bag
+  - id: 2
+    text: book
+  - id: 3
+    text: pencil
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Подумай, чем можно провести линию на бумаге.
+explanation:
+  text: Ким понадобится карандаш — pencil. Им можно нарисовать звезду.

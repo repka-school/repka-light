@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I like apples. Что это значит?
+  html: <p>I like apples.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Я люблю бананы.
+  - id: 2
+    text: Я люблю молоко.
+  - id: 3
+    text: Я люблю яблоки.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Слово после like называет любимую еду.
+explanation:
+  text: I like apples. — Я люблю яблоки. Apples — яблоки.

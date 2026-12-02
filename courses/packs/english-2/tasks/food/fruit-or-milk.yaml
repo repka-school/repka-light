@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ира сказала «I like apples», а Ник сказал «I like milk». Кто рассказал о напитке?
+  html: <p>Ира сказала «I like apples», а Ник сказал «I like milk». <strong>Кто рассказал о напитке?</strong></p>
+  images:
+  - file: images/milk.png
+    alt: Бутылка молока с рисунком коровы.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: оба
+  - id: 2
+    text: Ник
+    correct: true
+  - id: 3
+    text: Ира
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Прочитай, что стоит после I like. Что из этого можно налить в стакан?
+explanation:
+  text: Milk — молоко. Поэтому о напитке рассказал Ник. Ира сказала, что ей нравятся яблоки.

@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Бен несёт книги обеими руками и стоит перед закрытой дверью. Собери его просьбу «Открой дверь».
+  html: <p>Бен несёт книги обеими руками и стоит перед закрытой дверью. <strong>Собери его просьбу «Открой дверь».</strong></p>
+  images:
+  - file: images/school-books-at-door.png
+    alt: Мальчик держит стопку книг двумя руками перед закрытой дверью. Рядом девочка.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: the
+  - id: 2
+    text: door.
+  - id: 3
+    text: Open
+  order:
+  - 3
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Начни с действия. Затем скажи, что открыть.
+explanation:
+  text: Open the door. Слово open зовёт к действию, door называет дверь.

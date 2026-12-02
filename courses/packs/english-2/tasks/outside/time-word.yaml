@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким записала «It is cold ___». Она хочет добавить, что холодно именно сегодня. Какое слово допишешь?
+  html: <p>Ким записала «It is cold ___». Она хочет добавить, что холодно именно сегодня. <strong>Какое слово допишешь?</strong></p>
+  images:
+  - file: images/thermometers.png
+    alt: Слева солнце и термометр с высоким столбиком, справа снежинка и термометр с низким столбиком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: tree
+  - id: 2
+    text: today
+    correct: true
+  - id: 3
+    text: park
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Здесь нужно ответить на вопрос «когда?».
+explanation:
+  text: Today значит «сегодня». Получилось It is cold today.

@@ -109,11 +109,11 @@ describe("the bundled courses", () => {
       expect(isCourse(course), summary.slug).toBe(true);
       const outlines = course.modules.flatMap((module) => module.lessons);
       const lessons = readLessons(out, summary.slug);
-      expect(JSON.stringify(course)).not.toMatch(/"cards"|"body"|"facts"/);
+      expect(JSON.stringify(course)).not.toMatch(/"(?:cards|body|facts)":/);
       for (const [index, lesson] of lessons.entries()) {
         expect(isLesson(lesson), lesson.slug).toBe(true);
         const questions = lesson.cards.filter((c) => c.kind === "question").map(({ id, points }) => ({ id, points }));
-        expect(outlines[index]).toMatchObject({ slug: lesson.slug, title: lesson.title, questions, theoryCount: lesson.cards.filter((c) => c.kind === "theory").length });
+        expect(outlines[index]).toMatchObject({ slug: lesson.slug, title: lesson.title, questions, theoryCount: lesson.cards.filter((c) => c.kind === "theory" && !c.speakingModel).length });
         expect(outlines[index].drill).toBe(lesson.cards.find((c) => c.kind === "drill")?.id);
       }
       const text = JSON.stringify([course, ...lessons]);
@@ -736,5 +736,32 @@ describe("the base path", () => {
       const text = JSON.stringify(readLessons(out, slug));
       for (const [, src] of text.matchAll(/src=\\"([^"\\]+)/g)) expect(src.startsWith("/site/content/media/")).toBe(true);
     }
+  });
+});
+
+describe("an ordered sentence", () => {
+  const task = question([[3, "am"], [8, "I"], [1, "Ben."]], { kind: "order" });
+  it("keeps the word bank scrambled and the ordered key separate", () => {
+    const card = builtCard({ task: task + "  order: [8, 3, 1]\n" });
+    expect(card.choices.map((word) => word.text)).toEqual(["am", "I", "Ben."]);
+    expect(card.correct).toEqual([8, 3, 1]);
+  });
+  it.each(["[3, 3, 1]", "[8, 3]", "[8, 3, 9]"])("rejects an incomplete permutation %s", (key) => {
+    expect(() => builtCard({ task: task + `  order: ${key}\n` })).toThrow("every option id exactly once");
+  });
+});
+
+describe("recorded vocabulary", () => {
+  it("reports missing words from a hint or explanation before publishing", () => {
+    const task = question([[1, "a", true], [2, "a"]], { more: "explanation:\n  text: Read.\n" }).replace("text: Q", "text: Кто?");
+    const root = fixture({ task });
+    const audio = path.join(root, "packs/demo/audio");
+    fs.mkdirSync(audio);
+    const example = path.join(courses, "packs/english-2/audio");
+    const { voice, words } = readJson(example, "words.json");
+    const a = { ...voice, file: words.a };
+    fs.copyFileSync(path.join(example, a.file), path.join(audio, a.file));
+    fs.writeFileSync(path.join(audio, "words.json"), JSON.stringify({ a }));
+    expect(() => buildContent({ root, out: temp() })).toThrow("demo/a/one: missing pronunciation for Read");
   });
 });

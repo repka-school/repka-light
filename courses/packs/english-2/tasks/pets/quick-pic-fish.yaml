@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-fish.png
+    alt: Оранжевая рыбка плывёт в аквариуме.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: dog
+  - id: 2
+    text: cat
+  - id: 3
+    text: fish
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Посмотри на плавники.
+explanation:
+  text: Fish — рыба. Она плывёт в воде.

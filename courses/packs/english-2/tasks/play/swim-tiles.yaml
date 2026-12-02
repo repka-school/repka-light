@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Представь, что ты научился плавать. Расскажи об этом у бассейна. Собери фразу «Я умею плавать».
+  html: <p>Представь, что ты научился плавать. Расскажи об этом у бассейна. <strong>Собери фразу «Я умею плавать».</strong></p>
+  images:
+  - file: images/pool-friend.png
+    alt: Мия в красной шапочке плывёт по дорожке бассейна.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: swim.
+  - id: 2
+    text: I
+  - id: 3
+    text: can
+  order:
+  - 2
+  - 3
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Поставь can после слова «я», затем добавь название действия.
+explanation:
+  text: I can swim. Слово can помогает рассказать об умении, swim называет плавание.

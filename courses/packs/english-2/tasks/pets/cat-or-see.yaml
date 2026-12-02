@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Ты рассказываешь про собственного кота: «I ___ a cat». Хочешь сказать, что он у тебя живёт. Какое слово значит «имею»?'
+  html: '<p>Ты рассказываешь про собственного кота: «I ___ a cat». Хочешь сказать, что он у тебя живёт. <strong>Какое слово значит «имею»?</strong></p>'
+  images:
+  - file: images/cat.png
+    alt: Рыжий кот с полосками на лбу.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: like
+  - id: 2
+    text: have
+    correct: true
+  - id: 3
+    text: see
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Можно увидеть кота в гостях. А ты рассказываешь, что кот твой.
+explanation:
+  text: В словах I have a cat именно have показывает, что у тебя есть кот. С I see получилось бы «я вижу».

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты играешь в крокодила. На твоей карточке слово jump. Что покажешь?
+  html: <p>Ты играешь в крокодила. На твоей карточке слово jump. <strong>Что покажешь?</strong></p>
+  images:
+  - file: images/secret-card.png
+    alt: Мальчик держит карточку так, что друзьям видна только её обратная сторона. Они ждут его хода.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: Прыжок
+      correct: true
+    - id: 2
+      text: Бег
+    - id: 3
+      text: Плавание
+points: 1
+classification:
+  - subject: english
+    concept: everyday-words
+learning:
+  theory:
+    - english-2:play:intro
+  hint:
+    text: Вспомни, какое движение Бен показал со словами «I can jump!» в начале урока.
+explanation:
+  text: Jump значит «прыгать». Для этой карточки покажи прыжок.

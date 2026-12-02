@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У Мии две наклейки для кукольного дома. Одну она клеит на кровать, другую — на дверь спальни. Какие слова нужны в этом порядке?
+  html: <p>У Мии две наклейки для кукольного дома. Одну она клеит на кровать, другую — на дверь спальни. <strong>Какие слова нужны в этом порядке?</strong></p>
+  images:
+  - file: images/home-rooms.png
+    alt: Две комнаты. Слева на кухне видны плита и чайник, справа в спальне стоит кровать.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bedroom, bed
+  - id: 2
+    text: bed, bedroom
+    correct: true
+  - id: 3
+    text: chair, kitchen
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Первым назови предмет мебели, вторым — комнату.
+explanation:
+  text: На самой кровати будет bed. На двери комнаты — bedroom, спальня.

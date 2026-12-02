@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Покажи свой рюкзак. Собери фразу «Это мой рюкзак».
+  html: <p>Покажи свой рюкзак. <strong>Собери фразу «Это мой рюкзак».</strong></p>
+  images:
+  - file: images/bag.png
+    alt: Синий школьный рюкзак с передним карманом.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: my
+  - id: 2
+    text: bag.
+  - id: 3
+    text: This
+  - id: 4
+    text: is
+  order:
+  - 3
+  - 4
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Вспомни, с чего ты начинаешь, когда показываешь вещь. Её название прозвучит в конце.
+explanation:
+  text: This is my bag. Слова «This is» помогают показать вещь, а «my bag» значит «мой рюкзак».

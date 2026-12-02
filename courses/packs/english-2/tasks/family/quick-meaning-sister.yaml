@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: sister Что это значит?
+  html: <p>sister</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: мама
+  - id: 2
+    text: брат
+  - id: 3
+    text: сестра
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Брат так называет сестру.
+explanation:
+  text: Sister — сестра. Брат может так представить свою сестру.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Посмотри, куда спрятали мяч. Как ответить на вопрос «Where is the ball?»
+  images:
+  - file: images/ball-under-box.png
+    alt: Красный мяч под коробкой.
+  html: <p>Посмотри, куда спрятали мяч. <strong>Как ответить на вопрос «Where is the ball?»</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: It is on the box.
+    - id: 2
+      text: It is under the box.
+      correct: true
+    - id: 3
+      text: It is in the box.
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:where:intro
+  hint:
+    text: Сначала найди коробку. Посмотри, с какой стороны от неё виден мяч.
+explanation:
+  text: Мяч под коробкой. Under значит «под», поэтому ответ — It is under the box.

@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: An apple, please! Что это значит?
+  html: <p>An apple, please!</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Банан, пожалуйста!
+  - id: 2
+    text: Молоко, пожалуйста!
+  - id: 3
+    text: Яблоко, пожалуйста!
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: Предмет просьбы назван перед please.
+explanation:
+  text: An apple, please! — Яблоко, пожалуйста! Просят одно яблоко.

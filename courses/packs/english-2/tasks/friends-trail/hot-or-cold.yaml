@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким видит высокий столбик термометра рядом с солнцем. Она звонит другу. Как Ким скажет, что сегодня жарко?
+  html: <p>Ким видит высокий столбик термометра рядом с солнцем. Она звонит другу. <strong>Как Ким скажет, что сегодня жарко?</strong></p>
+  images:
+  - file: images/thermometers.png
+    alt: Слева солнце и термометр с высоким столбиком, справа снежинка и термометр с низким столбиком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: It is cold today.
+  - id: 2
+    text: I see the rain.
+  - id: 3
+    text: It is hot today.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Найди фразу о температуре и проверь слово о жаре.
+explanation:
+  text: 'It is hot today — «Сегодня жарко». На второй картинке похолодало: cold означает «холодно».'

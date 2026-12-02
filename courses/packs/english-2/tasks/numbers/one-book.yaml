@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты видишь на рисунке одну книгу. Как ты назовёшь и число, и вещь?
+  images:
+  - file: images/book.png
+    alt: Одна закрытая книга.
+  html: <p>Ты видишь на рисунке одну книгу. <strong>Как ты назовёшь и число, и вещь?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: one book
+    correct: true
+  - id: 2
+    text: two books
+  - id: 3
+    text: one pencil
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: 'Проверь две вещи: сколько предметов ты видишь и как называется каждый.'
+explanation:
+  text: На рисунке одна книга. Возьми one для числа и book для вещи. Получится «one book».

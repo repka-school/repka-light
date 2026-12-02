@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Бен говорит: «I have a dog». Ким говорит: «I have a fish». Какой питомец живёт у Ким?'
+  html: '<p>Бен говорит: «I have a dog». Ким говорит: «I have a fish». <strong>Какой питомец живёт у Ким?</strong></p>'
+  images:
+  - file: images/dog-and-fish.png
+    alt: Слева собака, справа в аквариуме плавает рыбка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: рыбка
+    correct: true
+  - id: 2
+    text: собака
+  - id: 3
+    text: кошка
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Найди реплику Ким и прочитай последнее слово. Так она называет своего питомца.
+explanation:
+  text: Ким назвала fish — рыбку. Собака живёт у Бена.

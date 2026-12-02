@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На что показывает стрелка?
+  html: <p><strong>На что показывает стрелка?</strong></p>
+  images:
+  - file: images/quick-arrow-foot.png
+    alt: Стрелка показывает на стопу у пальцев ноги.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: hand
+  - id: 2
+    text: head
+  - id: 3
+    text: foot
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: На эту часть ноги надевают носок.
+explanation:
+  text: Foot — стопа. На стопу надевают носок.

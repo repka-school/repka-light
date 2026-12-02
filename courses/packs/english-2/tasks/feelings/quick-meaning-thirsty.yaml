@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: thirsty Что это значит?
+  html: <p>thirsty</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: хочется есть
+  - id: 2
+    text: хочется спать
+  - id: 3
+    text: хочется пить
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Подумай, что можно сказать перед глотком воды.
+explanation:
+  text: Когда хочется пить, скажи I am thirsty.

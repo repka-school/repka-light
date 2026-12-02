@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: boat Что это значит?
+  html: <p>boat</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: лодка
+    correct: true
+  - id: 2
+    text: машина
+  - id: 3
+    text: автобус
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Этот вид транспорта плывёт по воде.
+explanation:
+  text: Boat — «лодка».

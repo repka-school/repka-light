@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На скамейке Мег замечает свою вещь. Ты видишь её на рисунке. Что Мег скажет?
+  images:
+  - file: images/bag.png
+    alt: Синий школьный рюкзак с передним карманом.
+  html: <p>На скамейке Мег замечает свою вещь. Ты видишь её на рисунке. <strong>Что Мег скажет?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: This is my book.
+  - id: 2
+    text: This is my pencil.
+  - id: 3
+    text: This is my bag.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Прочитай последние слова трёх фраз. Проверь, какое слово подходит к рисунку.
+explanation:
+  text: Мег берёт рюкзак. «Мой рюкзак» — «my bag», а вся фраза — «This is my bag».

@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: shirt Что это значит?
+  html: <p>shirt</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: рубашка
+    correct: true
+  - id: 2
+    text: пальто
+  - id: 3
+    text: носок
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: У неё могут быть воротник и ряд пуговиц.
+explanation:
+  text: Shirt — рубашка. Её можно застегнуть на пуговицы.

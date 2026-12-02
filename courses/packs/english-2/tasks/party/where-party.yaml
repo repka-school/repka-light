@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У Мег две записки. В первой написано «a party in the park», во второй — «my game». Какая записка приглашает на праздник в парк?
+  html: <p>У Мег две записки. В первой написано «a party in the park», во второй — «my game». <strong>Какая записка приглашает на праздник в парк?</strong></p>
+  images:
+  - file: images/outside-park.png
+    alt: Двое детей на прогулке в зелёном парке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Вторая.
+  - id: 2
+    text: Обе.
+  - id: 3
+    text: Первая.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Найди слова про событие и про место в одной записке.
+explanation:
+  text: В первой записке есть и party — «праздник», и in the park — «в парке». Во второй написано my game — «моя игра».

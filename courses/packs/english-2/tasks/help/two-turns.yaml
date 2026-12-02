@@ -1,0 +1,32 @@
+status: active
+difficulty: easy
+question:
+  text: На празднике ты не расслышал имя нового друга. Он готов назвать его ещё раз. Произнеси обе свои реплики вслух. Какой разговор у тебя
+    получился?
+  html: <p>На празднике ты не расслышал имя нового друга. Он готов назвать его ещё раз. <strong>Произнеси обе свои реплики вслух. Какой разговор
+    у тебя получился?</strong></p>
+  images:
+  - file: images/party-friends.png
+    alt: Двое детей на празднике рядом со столом с угощением.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Say that again, please. — Thank you!
+    correct: true
+  - id: 2
+    text: Thank you! — Say that again, please.
+  - id: 3
+    text: Can you help me, please? — I don't understand.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Сначала попроси повторить. После того как друг повторит имя, поблагодари его.
+explanation:
+  text: 'Сначала ты просишь повторить имя: «Say that again, please». Когда друг повторит, скажи «Thank you!»'

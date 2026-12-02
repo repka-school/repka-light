@@ -1,0 +1,28 @@
+status: active
+difficulty: easy
+question:
+  text: Что скажет мальчик у ворот?
+  html: <p><strong>Что скажет мальчик у ворот?</strong></p>
+  images:
+  - file: images/school-goodbye.png
+    alt: Друзья расходятся у школьных ворот и машут друг другу на прощание.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Goodbye!
+    correct: true
+  - id: 2
+    text: Hello!
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Друзья расходятся после уроков.
+explanation:
+  text: Goodbye! — До свидания! Так завершают встречу.

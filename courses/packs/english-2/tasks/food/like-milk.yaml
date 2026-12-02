@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Ты любишь молоко. Собери фразу для своего меню.
+  html: <p>Ты любишь молоко. <strong>Собери фразу для своего меню.</strong></p>
+  images:
+  - file: images/milk.png
+    alt: Бутылка молока с рисунком коровы.
+answer:
+  kind: order
+  hide: false
+  options:
+    - id: 1
+      text: like
+    - id: 2
+      text: milk.
+    - id: 3
+      text: I
+  order:
+    - 3
+    - 1
+    - 2
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:food:intro
+  hint:
+    text: Сначала скажи, о ком говоришь, потом — что любишь.
+explanation:
+  text: Начни с I — «я». Добавь like и название напитка. I like milk означает «Я люблю молоко».

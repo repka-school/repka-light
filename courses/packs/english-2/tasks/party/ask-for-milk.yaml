@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Тебе предлагают банан, яблоко и молоко. Ты хочешь пить. Собери вежливую просьбу о молоке.
+  html: <p>Тебе предлагают банан, яблоко и молоко. Ты хочешь пить. <strong>Собери вежливую просьбу о молоке.</strong></p>
+  images:
+  - file: images/three-snacks.png
+    alt: В ряд лежат банан, бутылка молока и яблоко.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: please!
+  - id: 2
+    text: Milk,
+  order:
+  - 2
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Сначала назови напиток. Заверши просьбу вежливым словом.
+explanation:
+  text: Milk называет напиток, please означает «пожалуйста». Вместе получится Milk, please!

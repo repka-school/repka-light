@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты заметил два мяча. Собери фразу «Я вижу два мяча».
+  html: <p>Ты заметил два мяча. <strong>Собери фразу «Я вижу два мяча».</strong></p>
+  images:
+  - file: images/two-red-balls.png
+    alt: Два красных мяча рядом.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: two
+  - id: 2
+    text: see
+  - id: 3
+    text: balls.
+  - id: 4
+    text: I
+  order:
+  - 4
+  - 2
+  - 1
+  - 3
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Начни с того, кто смотрит. Название вещей поставь после их числа.
+explanation:
+  text: I see two balls. Слова «I see» означают «я вижу». Мяча два, поэтому у balls есть буква s.

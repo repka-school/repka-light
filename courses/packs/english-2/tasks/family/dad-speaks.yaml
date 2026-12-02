@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Ты пишешь про папу: «___ is my dad». С какого слова начнёшь?'
+  html: '<p>Ты пишешь про папу: «___ is my dad». <strong>С какого слова начнёшь?</strong></p>'
+  images:
+  - file: images/tom-and-dad.png
+    alt: Том обнимает папу за плечи и показывает на него пальцем.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: He
+    correct: true
+  - id: 2
+    text: She
+  - id: 3
+    text: I
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Вспомни, как начинается фраза «Он мой папа».
+explanation:
+  text: He означает «он». Подпись He is my dad значит «Он мой папа».

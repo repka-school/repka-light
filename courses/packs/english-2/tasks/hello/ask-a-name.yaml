@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты хочешь узнать имя нового друга. Что ты спросишь?
+  html: <p>Ты хочешь узнать имя нового друга. <strong>Что ты спросишь?</strong></p>
+  images:
+  - file: images/new-friends.png
+    alt: Двое детей разговаривают во дворе школы.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: What is your name?
+    correct: true
+  - id: 2
+    text: My name is Ben.
+  - id: 3
+    text: Hi!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Тебе нужно, чтобы друг сам представился. Представь, какой ответ ты ждёшь.
+explanation:
+  text: «What is your name?» значит «Как тебя зовут?». Теперь друг может назвать своё имя.

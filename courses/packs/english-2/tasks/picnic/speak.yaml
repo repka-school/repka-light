@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Представь, что девочка угощает тебя бананом. Поблагодари её.
+  html: <p><strong>Представь, что девочка угощает тебя бананом. Поблагодари её.</strong></p>
+  images:
+  - file: images/picnic-share.png
+    alt: На пикнике девочка протягивает банан мальчику.

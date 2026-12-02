@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Что спросит мальчик?
+  html: <p><strong>Что спросит мальчик?</strong></p>
+  images:
+  - file: images/quick-help-box.png
+    alt: Мальчик держит тяжёлую коробку с книгами и тянет руку к учительнице. Она берётся за другой край.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Where is the ball?
+  - id: 2
+    text: How old are you?
+  - id: 3
+    text: Can you help me, please?
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Подумай, что может попросить мальчик с тяжёлой коробкой.
+explanation:
+  text: Мальчику нужна помощь. Ему подходит вопрос Can you help me, please? — «Поможешь мне, пожалуйста?»

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери цвет мяча.
+  html: <p><strong>Выбери цвет мяча.</strong></p>
+  images:
+  - file: images/quick-yellow-ball.png
+    alt: Жёлтый мяч.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: yellow
+    correct: true
+  - id: 2
+    text: green
+  - id: 3
+    text: red
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Вспомни цвет спелого лимона.
+explanation:
+  text: Yellow — жёлтый. Мяч такого же цвета, как лимон.

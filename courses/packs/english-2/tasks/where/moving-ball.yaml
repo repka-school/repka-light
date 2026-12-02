@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Сначала мяч лежал под коробкой. Потом Мия положила его внутрь. Как Мия теперь ответит на вопрос «Where is the ball?»
+  html: <p>Сначала мяч лежал под коробкой. Потом Мия положила его внутрь. <strong>Как Мия теперь ответит на вопрос «Where is the ball?»</strong></p>
+  images:
+  - file: images/ball-in-box.png
+    alt: Красный мяч лежит внутри открытой коробки.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: It is under the box.
+    - id: 2
+      text: It is on the box.
+    - id: 3
+      text: It is in the box.
+      correct: true
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:where:intro
+  hint:
+    text: Подумай, где мяч оказался после хода Мии.
+explanation:
+  text: Теперь мяч внутри. Выбирай in — «в». Мия ответит It is in the box.

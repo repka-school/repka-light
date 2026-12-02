@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Ты замечаешь, что друг притих после игры. Собери вопрос «Как ты?»
+  html: <p>Ты замечаешь, что друг притих после игры. <strong>Собери вопрос «Как ты?»</strong></p>
+  images:
+  - file: images/feelings-children.png
+    alt: Двое друзей сидят рядом и разговаривают.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: are
+  - id: 2
+    text: you?
+  - id: 3
+    text: How
+  order:
+  - 3
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Начни с «как», а закончи словом, которым обращаешься к другу.
+explanation:
+  text: How are you? Так ты приглашаешь друга рассказать, как у него дела.

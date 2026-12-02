@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты оформляешь страницу, где нарисован весь твой день, с утра до ночи. Как озаглавить её словами «Мой день»?
+  html: <p>Ты оформляешь страницу, где нарисован весь твой день, с утра до ночи. <strong>Как озаглавить её словами «Мой день»?</strong></p>
+  images:
+  - file: images/day-routine.png
+    alt: Три картинки слева направо. Солнце восходит над кроватью, затем у школьной двери стоит рюкзак, а ночью над кроватью видна луна.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: My night
+  - id: 2
+    text: My breakfast
+  - id: 3
+    text: My day
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Нужно название для всего дня целиком.
+explanation:
+  text: My day означает «Мой день». Morning — только утро, одна часть дня.

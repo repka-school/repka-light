@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ким рассказывает, что делает после завтрака по будням. Собери фразу «Я иду в школу».
+  html: <p>Ким рассказывает, что делает после завтрака по будням. <strong>Собери фразу «Я иду в школу».</strong></p>
+  images:
+  - file: images/day-leaving.png
+    alt: Утром ребёнок с рюкзаком выходит из дома. Взрослый машет ему на прощание.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: to
+  - id: 2
+    text: school.
+  - id: 3
+    text: I
+  - id: 4
+    text: go
+  order:
+  - 3
+  - 4
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Поставь после I слово, которое означает «иду».
+explanation:
+  text: I go to school. Связка go to school означает «идти в школу».

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия дотронулась до части лица на рисунке. Как назвать её по-английски?
+  html: <p>Мия дотронулась до части лица на рисунке. <strong>Как назвать её по-английски?</strong></p>
+  images:
+  - file: images/body-touch-nose.png
+    alt: Девочка касается пальцем кончика своего носа.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: nose
+    correct: true
+  - id: 2
+    text: head
+  - id: 3
+    text: hand
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Она касается кончика посередине лица.
+explanation:
+  text: Нос — nose. Мия может сказать This is my nose.

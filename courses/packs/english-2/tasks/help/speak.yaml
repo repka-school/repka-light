@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Ты не расслышал слова одноклассника. Вежливо попроси его повторить.
+  html: <p><strong>Ты не расслышал слова одноклассника. Вежливо попроси его повторить.</strong></p>
+  images:
+  - file: images/quick-help-repeat.png
+    alt: Девочка подносит ладонь к уху и наклоняется к однокласснику.

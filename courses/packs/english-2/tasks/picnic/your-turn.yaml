@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На пикнике Ким просит у тебя яблоко. Ты протягиваешь ей фрукт. Что скажешь, когда передаёшь яблоко?
+  html: <p>На пикнике Ким просит у тебя яблоко. Ты протягиваешь ей фрукт. <strong>Что скажешь, когда передаёшь яблоко?</strong></p>
+  images:
+  - file: images/apple.png
+    alt: Одно красное яблоко.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Thank you!
+  - id: 2
+    text: Here you are!
+    correct: true
+  - id: 3
+    text: An apple, please!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: В этот раз ты даёшь угощение, а Ким получает.
+explanation:
+  text: Here you are! здесь означает «Вот, держи!». Так можно ответить на просьбу, когда передаёшь яблоко.

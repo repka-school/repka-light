@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег потеряла рюкзак, а из бюро находок ей прислали список по-английски. Какое слово ей искать в списке?
+  html: <p>Мег потеряла рюкзак, а из бюро находок ей прислали список по-английски. <strong>Какое слово ей искать в списке?</strong></p>
+  images:
+  - file: images/bag.png
+    alt: Синий школьный рюкзак с передним карманом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bag
+    correct: true
+  - id: 2
+    text: pencil
+  - id: 3
+    text: book
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: В эту вещь кладут книги и карандаши.
+explanation:
+  text: Рюкзак по-английски — bag. Book — это книга, которая может лежать внутри.

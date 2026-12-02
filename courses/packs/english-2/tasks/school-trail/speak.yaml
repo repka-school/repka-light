@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Ты у доски. Попроси ребят посмотреть на неё.
+  html: <p><strong>Ты у доски. Попроси ребят посмотреть на неё.</strong></p>
+  images:
+  - file: images/quick-room-board.png
+    alt: На стене висит зелёная школьная доска.

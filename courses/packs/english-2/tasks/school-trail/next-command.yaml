@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Ты ведёшь разминку. Пусть друг коснётся головы. Собери команду и произнеси её.
+  html: <p>Ты ведёшь разминку. Пусть друг коснётся головы. <strong>Собери команду и произнеси её.</strong></p>
+  images:
+  - file: images/body-standing.png
+    alt: Ребёнок стоит босиком, немного разведя руки. Видны голова, руки и ноги.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: your
+  - id: 2
+    text: head.
+  - id: 3
+    text: Touch
+  order:
+  - 3
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Сначала назови действие, а потом часть тела.
+explanation:
+  text: Touch your head значит «Коснись своей головы». Друг может выполнить команду, услышав head.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким говорит «I go by bus». Бен говорит «I walk to school». Ты хочешь пойти пешком вместе с кем-то из них. Кого ты позовёшь?
+  html: <p>Ким говорит «I go by bus». Бен говорит «I walk to school». Ты хочешь пойти пешком вместе с кем-то из них. <strong>Кого ты позовёшь?</strong></p>
+  images:
+  - file: images/new-friends.png
+    alt: Дети знакомятся на школьном дворе.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Бена.
+    correct: true
+  - id: 2
+    text: Ким.
+  - id: 3
+    text: Обоих.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Сравни действие Бена и транспорт Ким.
+explanation:
+  text: Бен использовал walk — «идти пешком». Ким назвала by bus — «на автобусе».

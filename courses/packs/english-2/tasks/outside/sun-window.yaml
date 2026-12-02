@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: В окошке Мия заметила солнце. Как она скажет «Я вижу солнце»?
+  html: <p>В окошке Мия заметила солнце. <strong>Как она скажет «Я вижу солнце»?</strong></p>
+  images:
+  - file: images/weather-window.png
+    alt: На трёх карточках нарисованы солнце, дождевая туча с каплями и дерево.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I see the rain.
+  - id: 2
+    text: I see the sun.
+    correct: true
+  - id: 3
+    text: I see the tree.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: В начале все фразы одинаковые. Найди название того, что заметила Мия.
+explanation:
+  text: The sun — солнце. Поэтому Мия скажет I see the sun.

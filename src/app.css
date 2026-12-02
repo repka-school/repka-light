@@ -2892,3 +2892,76 @@ div.topic {
     padding: 12px 14px 14px;
   }
 }
+
+.word-bank-sentence {
+  min-height: 3rem;
+  padding: .65rem 1rem;
+  border: 2px dashed currentColor;
+  border-radius: .75rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.word-bank-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-block: .5rem 1rem;
+}
+.word-bank-tiles button { min-height: 44px; font-size: 1.1rem; }
+.word-bank-tiles button[aria-pressed="true"] { border: 2px solid currentColor; background: var(--muted); }
+
+.answer-replay { margin-bottom: .6rem; }
+.spoken-word { font: inherit; color: inherit; text-decoration: underline dotted; text-underline-offset: .2em; cursor: pointer; }
+.recording-credits summary { cursor: pointer; font-weight: 600; }
+.recording-credits p { margin-block: .6rem; }
+
+.practice-audio { margin-block: 1rem; }
+.practice-audio h2 { font-weight: 650; margin-bottom: .5rem; }
+.practice-audio > div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.practice-audio details { margin-top: .5rem; }
+.practice-audio summary { cursor: pointer; }
+
+/* English reading models in Russian lesson copy. Weight also distinguishes
+   the languages in grayscale. Only playable words get the dotted underline. */
+.lesson-english,
+.spoken-word[lang="en"],
+.practice-audio [lang="en"],
+.answer-replay [lang="en"] {
+  color: #70415f;
+  font-weight: 700;
+}
+.question-card .question-body > p.english-example-line:first-child {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.3;
+}
+/* Let the control choose the foreground for its current background. */
+:is(.choice, .option-item, button) [lang="en"] {
+  color: inherit;
+}
+.theory-bubble:has(.lesson-english) {
+  max-inline-size: 60ch;
+  line-height: 1.65;
+}
+
+@media (max-width: 480px) {
+  .theory-says:has(.lesson-english) {
+    display: flow-root;
+  }
+  .theory-says:has(.lesson-english) .theory-guide {
+    position: relative;
+    z-index: 1;
+    float: inline-start;
+    width: 2rem;
+    height: 2rem;
+    margin: .65rem .6rem 0 .7rem;
+  }
+  .theory-bubble:has(.lesson-english)::before {
+    display: none;
+  }
+}
+
+.speaking-example {
+  margin-bottom: .65rem;
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  line-height: 1.35;
+}

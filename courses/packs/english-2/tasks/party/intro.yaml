@@ -1,0 +1,21 @@
+kind: theory
+status: active
+learning:
+  title: У друга день рождения!
+  subject: english
+blocks:
+- kind: image
+  file: images/party-friends.png
+  alt: Двое детей на празднике рядом со столом с угощением.
+- kind: says
+  text: Ты пришёл на party — праздник. У твоего друга, friend, сегодня birthday — день рождения. Скажи ему «Happy birthday!» — «С днём рождения!»
+- kind: image
+  file: images/gift-table.png
+  alt: На трёх карточках нарисованы подарок с лентой, торт со свечкой и настольная игра с кубиком.
+- kind: says
+  text: Слева лежит present — подарок, в середине cake — торт, справа game — игра. Передай подарок со словами «This is for you» — «Это тебе». Друг может ответить «Thank you!»
+- kind: says
+  text: Вспомни приглашение Let’s play! Добавь a game, и получится «Let’s play a game!» — «Давай сыграем!» А за столом можно попросить «Cake, please!» — «Торт, пожалуйста!»
+- kind: try
+  text: Ты держишь подарок для именинника. Как дать понять, кому он предназначен?
+  answer: 'This is for you. А поздравление с днём рождения звучит так: Happy birthday!'

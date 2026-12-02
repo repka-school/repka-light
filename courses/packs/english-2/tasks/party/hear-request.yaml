@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия просит кое-что за праздничным столом. Послушай её. Что ты ей передашь?
+  html: <p>Мия просит кое-что за праздничным столом. Послушай её. <strong>Что ты ей передашь?</strong></p>
+  images:
+  - file: images/gift-table.png
+    alt: На трёх карточках нарисованы подарок с лентой, торт со свечкой и настольная игра с кубиком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Подарок в коробке.
+  - id: 2
+    text: Кусочек торта.
+    correct: true
+  - id: 3
+    text: Настольную игру.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Первое слово подскажет, что именно нужно Мии.
+explanation:
+  text: Мия попросила «Cake, please!» Cake — торт, а please делает просьбу вежливой.

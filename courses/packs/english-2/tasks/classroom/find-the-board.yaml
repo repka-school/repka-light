@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Учитель пишет мелом у стены класса. Как называется по-английски то, на чём он пишет?
+  html: <p>Учитель пишет мелом у стены класса. <strong>Как называется по-английски то, на чём он пишет?</strong></p>
+  images:
+  - file: images/classroom-room.png
+    alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: board
+    correct: true
+  - id: 2
+    text: door
+  - id: 3
+    text: window
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Найди в классе широкую поверхность для рисунков мелом.
+explanation:
+  text: Классная доска — board. На ней можно написать слово или нарисовать дом.

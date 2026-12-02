@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: head Что это значит?
+  html: <p>head</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: голова
+    correct: true
+  - id: 2
+    text: стопа
+  - id: 3
+    text: нога
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: На ней находятся глаза и нос.
+explanation:
+  text: Head — голова. На голове можно носить шапку.

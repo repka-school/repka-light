@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким выбирает напиток. Послушай её просьбу. Что ты ей нальёшь?
+  html: <p>Ким выбирает напиток. Послушай её просьбу. <strong>Что ты ей нальёшь?</strong></p>
+  images:
+  - file: images/meals-drinks.png
+    alt: Рядом стоят прозрачный стакан воды, стакан апельсинового сока с долькой апельсина и бутылка молока.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Воду.
+  - id: 2
+    text: Молоко.
+  - id: 3
+    text: Сок.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Названия напитков звучат по-разному. Дослушай фразу до конца.
+explanation:
+  text: I want some juice означает «Я хочу сока». Значит, Ким выбрала сок.

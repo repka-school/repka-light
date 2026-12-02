@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Ты пишешь подсказку для друга. Мяч под коробкой, а в записке не хватает первого слова: «___ the box». Какое слово вставишь?'
+  html: '<p>Ты пишешь подсказку для друга. Мяч под коробкой, а в записке не хватает первого слова: «___ the box». <strong>Какое слово вставишь?</strong></p>'
+  images:
+  - file: images/ball-under-box.png
+    alt: Красный мяч под коробкой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: 'on'
+  - id: 2
+    text: in
+  - id: 3
+    text: under
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: Тебе нужно слово о месте ниже коробки.
+explanation:
+  text: Under означает «под». По-английски «под коробкой» будет under the box.

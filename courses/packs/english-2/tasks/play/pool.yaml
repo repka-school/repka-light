@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия уже умеет плавать и хочет рассказать об этом у бассейна. Какие слова ей подойдут?
+  html: <p>Мия уже умеет плавать и хочет рассказать об этом у бассейна. <strong>Какие слова ей подойдут?</strong></p>
+  images:
+  - file: images/pool-friend.png
+    alt: Мия в красной шапочке плывёт по дорожке бассейна.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: I can read.
+    - id: 2
+      text: I can swim.
+      correct: true
+    - id: 3
+      text: I can run.
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:play:intro
+  hint:
+    text: У всех трёх фраз одинаковое начало. Ищи нужное действие в конце.
+explanation:
+  text: Мия хочет сказать «Я умею плавать». Swim — «плавать», поэтому она скажет I can swim.

@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: help Что это значит?
+  html: <p>help</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: сказать
+  - id: 2
+    text: понять
+  - id: 3
+    text: помочь
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Вспомни, что делает друг, когда поднимает тяжёлую вещь вместе с тобой.
+explanation:
+  text: Help — «помочь». С этим словом можно попросить о помощи.

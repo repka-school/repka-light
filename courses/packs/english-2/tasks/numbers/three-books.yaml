@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На полке три книги. Мег хочет сказать об этом по-английски. Какую фразу ты ей подскажешь?
+  html: <p>На полке три книги. Мег хочет сказать об этом по-английски. <strong>Какую фразу ты ей подскажешь?</strong></p>
+  images:
+  - file: images/three-coloured-books.png
+    alt: На полке три книги в разноцветных обложках.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I see three balls.
+  - id: 2
+    text: I see two books.
+  - id: 3
+    text: I see three books.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: У фраз одинаковое начало. В конце проверь и число, и название вещи.
+explanation:
+  text: Три — three. Книг несколько, поэтому book превращается в books. Вся фраза — «I see three books».

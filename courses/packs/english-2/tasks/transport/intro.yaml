@@ -1,0 +1,21 @@
+kind: theory
+status: active
+learning:
+  title: Как добраться до школы?
+  subject: english
+blocks:
+- kind: image
+  file: images/ride-choices.png
+  alt: 'Три картинки слева направо: красный автобус, зелёная машина, парусная лодка.'
+- kind: says
+  text: 'Наш транспорт слева направо: bus — автобус, car — машина, boat — лодка. Сначала покажи лодку, потом машину.'
+- kind: image
+  file: images/transport-stop.png
+  alt: Ребёнок с рюкзаком ждёт на автобусной остановке.
+- kind: says
+  text: 'Бен едет на автобусе в школу: «I go to school by bus». Go to school значит «идти или ехать в школу». Слова by bus объясняют, на чём едет Бен. Скажи by car, если едешь на машине.'
+- kind: says
+  text: 'А Мия идёт пешком: «I walk to school». Слово walk уже сообщает, что Мия идёт пешком. До парка она идёт так же: «I walk to the park».'
+- kind: try
+  text: Как сказать «Я еду на велосипеде»? Вспомни слово из урока об игрушках.
+  answer: I go by bike. В сочетании by bike слово bike означает обычный велосипед.

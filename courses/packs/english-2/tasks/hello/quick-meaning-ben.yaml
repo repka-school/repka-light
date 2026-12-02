@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: My name is Ben. Что это значит?
+  html: <p>My name is Ben.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Меня зовут Бен.
+    correct: true
+  - id: 2
+    text: Меня зовут Ким.
+  - id: 3
+    text: Как тебя зовут?
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Посмотри, какое имя стоит в конце.
+explanation:
+  text: My name is Ben. — Меня зовут Бен. Бен представляется.

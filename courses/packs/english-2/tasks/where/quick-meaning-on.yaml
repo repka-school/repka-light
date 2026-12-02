@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: on Что это значит?
+  html: <p>on</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: под
+  - id: 2
+    text: в
+  - id: 3
+    text: на
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: Вспомни, как сказать «на столе».
+explanation:
+  text: On — на. On the box значит «на коробке».

@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: pencil Что это значит?
+  html: <p>pencil</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: карандаш
+    correct: true
+  - id: 2
+    text: рюкзак
+  - id: 3
+    text: книга
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Эту вещь иногда нужно точить.
+explanation:
+  text: Pencil — карандаш. Им можно рисовать.

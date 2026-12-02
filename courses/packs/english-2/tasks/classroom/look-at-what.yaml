@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Учитель показывает рисунок на доске. Бен слышит «Look at the board». Куда посмотрит Бен?
+  html: <p>Учитель показывает рисунок на доске. Бен слышит «Look at the board». <strong>Куда посмотрит Бен?</strong></p>
+  images:
+  - file: images/classroom-room.png
+    alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: На книгу.
+  - id: 2
+    text: В окно.
+  - id: 3
+    text: На доску.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: В конце просьбы названо то, на что надо посмотреть.
+explanation:
+  text: Look at the board. Доска — board, значит, Бен посмотрит на доску.

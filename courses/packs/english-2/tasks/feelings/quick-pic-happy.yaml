@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Как она себя чувствует?
+  html: <p><strong>Как она себя чувствует?</strong></p>
+  images:
+  - file: images/quick-feel-happy.png
+    alt: Девочка улыбается, держа яркого воздушного змея.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: sad
+  - id: 2
+    text: happy
+    correct: true
+  - id: 3
+    text: tired
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Посмотри на её улыбку.
+explanation:
+  text: Слово happy подходит девочке, которая радуется своему змею.

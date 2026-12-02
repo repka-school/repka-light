@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У ворот ты услышал «Bye!». Утром ты слышал другое слово — «Hi!». Какое слово подходит к той же ситуации, что и «Bye!»?
+  html: <p>У ворот ты услышал «Bye!». Утром ты слышал другое слово — «Hi!». <strong>Какое слово подходит к той же ситуации, что и «Bye!»?</strong></p>
+  images:
+  - file: images/school-goodbye.png
+    alt: Мальчик с рюкзаком вышел за школьные ворота и машет девочке, которая осталась во дворе.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Hi!
+  - id: 2
+    text: Goodbye!
+    correct: true
+  - id: 3
+    text: Hello!
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Вспомни, что говорят друзьям, когда расходятся по домам.
+explanation:
+  text: Bye! и Goodbye! говорят при расставании. Hi! и Hello! пригодятся, когда вы встретитесь снова.

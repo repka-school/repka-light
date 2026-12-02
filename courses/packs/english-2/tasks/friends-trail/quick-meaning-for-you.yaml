@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: This is for you. Что это значит?
+  html: <p>This is for you.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Это моё.
+  - id: 2
+    text: Это для меня.
+  - id: 3
+    text: Это тебе.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: 'Кому предназначен подарок: тебе или тому, кто его вручает?'
+explanation:
+  text: В словах for you слышно «для тебя». This is for you. — «Это тебе».

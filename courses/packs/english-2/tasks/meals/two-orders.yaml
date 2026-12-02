@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия говорит «I want some bread». Бен отвечает «I want an egg». Что ты положишь на тарелку Бена?
+  html: <p>Мия говорит «I want some bread». Бен отвечает «I want an egg». <strong>Что ты положишь на тарелку Бена?</strong></p>
+  images:
+  - file: images/meals-flavours.png
+    alt: На отдельных подносах лежат кусок хлеба, варёное яйцо и миска риса.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Хлеб.
+  - id: 2
+    text: Рис.
+  - id: 3
+    text: Яйцо.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Сначала найди реплику Бена, затем название еды.
+explanation:
+  text: Бен сказал I want an egg — «Я хочу яйцо». Про хлеб говорила Мия.

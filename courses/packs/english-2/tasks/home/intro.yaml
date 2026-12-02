@@ -1,0 +1,24 @@
+kind: theory
+status: active
+learning:
+  title: Куда ведёт дверь?
+  subject: english
+blocks:
+- kind: image
+  file: images/home-visit.png
+  alt: Двое детей стоят возле открытой двери дома. Один приглашает другого войти.
+- kind: says
+  text: Мия встречает друга у двери. «I am at home» — «Я дома». Скажи at home, когда рассказываешь, где ты.
+- kind: image
+  file: images/home-rooms.png
+  alt: Две комнаты. Слева на кухне видны плита и чайник, справа в спальне стоит кровать.
+- kind: says
+  text: Слева kitchen — кухня, справа bedroom — спальня. Bed — кровать. Назови свою спальню гостю словами «This is my bedroom».
+- kind: image
+  file: images/home-furniture.png
+  alt: Три предмета рядом. Слева кровать, в середине стул, справа стол.
+- kind: says
+  text: Кровать — bed, стул — chair, стол — table. Представь, что кладёшь книгу на стул. На вопрос «Where is the book?» ответь «It is on the chair».
+- kind: try
+  text: Рюкзак на кухне. Как ответить на вопрос «Where is the bag?»
+  answer: It is in the kitchen. Слово in помогает назвать комнату.

@@ -1,0 +1,20 @@
+kind: theory
+status: active
+learning:
+  title: Покажи движение
+  subject: english
+blocks:
+- kind: try
+  title: Вспомни
+  text: Скажи по-английски, что тебе нравится молоко. Как начнёшь рассказ о себе?
+  answer: I like milk. В этом уроке ты тоже начнёшь с I и расскажешь, что умеешь.
+- kind: image
+  file: images/park-talk.png
+  alt: Двое ребят сидят на пледе в парке и разговаривают.
+- kind: says
+  text: «I can jump!» — говорит Бен и прыгает. I can означает «я умею». Поставь после can слово-действие.
+- kind: says
+  text: Run — бегать, jump — прыгать, swim — плавать, read — читать. «I can read» — «Я умею читать».
+- kind: try
+  text: Как сказать, что ты умеешь плавать?
+  answer: I can swim. Слово swim называет действие.

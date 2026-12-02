@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег держит закрытую книгу. Ты хочешь посмотреть первую страницу. О чём её попросишь?
+  html: <p>Мег держит закрытую книгу. Ты хочешь посмотреть первую страницу. <strong>О чём её попросишь?</strong></p>
+  images:
+  - file: images/book.png
+    alt: Закрытая книга в зелёной обложке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Close the book.
+  - id: 2
+    text: Open the book.
+    correct: true
+  - id: 3
+    text: Look at the door.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Чтобы увидеть страницу, нужно раздвинуть обложки.
+explanation:
+  text: Open значит «открой». Скажи Open the book.

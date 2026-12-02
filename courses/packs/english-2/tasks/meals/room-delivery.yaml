@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Папа сказал «My breakfast is in the kitchen». Куда ты пойдёшь за завтраком?
+  html: <p>Папа сказал «My breakfast is in the kitchen». <strong>Куда ты пойдёшь за завтраком?</strong></p>
+  images:
+  - file: images/home-rooms.png
+    alt: Две комнаты. Слева на кухне видны плита и чайник, справа в спальне стоит кровать.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: В спальню.
+  - id: 2
+    text: На кухню.
+    correct: true
+  - id: 3
+    text: В класс.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Прочитай, какая комната названа после in the.
+explanation:
+  text: My breakfast is in the kitchen означает «Мой завтрак на кухне». Слова in the kitchen называют место.

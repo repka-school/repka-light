@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Hi! Что это значит?
+  html: <p>Hi!</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Пока!
+  - id: 2
+    text: Привет!
+    correct: true
+  - id: 3
+    text: Как тебя зовут?
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Так друг может начать встречу.
+explanation:
+  text: Hi! — Привет! Это короткое приветствие.

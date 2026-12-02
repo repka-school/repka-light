@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Ты гуляешь с папой. Друг спрашивает, кто рядом с тобой. Ответь ему.
+  html: <p><strong>Ты гуляешь с папой. Друг спрашивает, кто рядом с тобой. Ответь ему.</strong></p>
+  images:
+  - file: images/tom-and-dad.png
+    alt: Мальчик показывает рукой на папу, который присел рядом с ним.

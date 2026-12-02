@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови мебель.
+  html: <p><strong>Назови мебель.</strong></p>
+  images:
+  - file: images/quick-review-bed.png
+    alt: Кровать с подушкой на фоне восходящего солнца.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: chair
+  - id: 2
+    text: bed
+    correct: true
+  - id: 3
+    text: table
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Посмотри, на какой мебели лежит подушка.
+explanation:
+  text: Подушка лежит на кровати. Название этой мебели — bed.

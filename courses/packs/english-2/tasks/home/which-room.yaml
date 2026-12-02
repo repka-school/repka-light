@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким хочет найти плиту, чтобы поставить на неё чайник. Как называется нужная ей комната?
+  html: <p>Ким хочет найти плиту, чтобы поставить на неё чайник. <strong>Как называется нужная ей комната?</strong></p>
+  images:
+  - file: images/home-rooms.png
+    alt: Две комнаты. Слева на кухне видны плита и чайник, справа в спальне стоит кровать.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bed
+  - id: 2
+    text: kitchen
+    correct: true
+  - id: 3
+    text: bedroom
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Подумай, в какой комнате готовят еду.
+explanation:
+  text: Плита стоит на кухне. Кухня по-английски — kitchen.

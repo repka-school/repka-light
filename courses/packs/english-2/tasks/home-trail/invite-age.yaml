@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким исполнилось девять лет. Её гость Бен говорит «I am seven». Какой значок дашь Бену?
+  html: <p>Ким исполнилось девять лет. Её гость Бен говорит «I am seven». <strong>Какой значок дашь Бену?</strong></p>
+  images:
+  - file: images/age-numbers.png
+    alt: Пять праздничных значков с числами 6, 7, 8, 9 и 10.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: '9.'
+  - id: 2
+    text: '10.'
+  - id: 3
+    text: '7.'
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Нужен возраст гостя. Найди число в его словах.
+explanation:
+  text: I am seven — «Мне семь». Девять лет Ким, а у Бена значок с числом 7.

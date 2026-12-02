@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/apple.png
+    alt: Красное яблоко с листиком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: milk
+  - id: 2
+    text: banana
+  - id: 3
+    text: apple
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Посмотри на круглый плод и листик.
+explanation:
+  text: Apple — яблоко. На рисунке одно яблоко.

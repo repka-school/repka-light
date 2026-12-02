@@ -1,0 +1,23 @@
+kind: theory
+status: active
+learning:
+  title: Встреча на дне рождения
+  subject: english
+blocks:
+- kind: image
+  file: images/age-party.png
+  alt: Двое детей в праздничных колпачках разговаривают за столом. Рядом лежат подарки.
+- kind: says
+  text: На празднике дети спрашивают друг друга о возрасте. «How old are you?» — «Сколько тебе лет?» В ответ можно просто назвать число.
+- kind: image
+  file: images/age-numbers.png
+  alt: Пять праздничных значков с числами 6, 7, 8, 9 и 10.
+- kind: says
+  text: Проведи пальцем по значкам слева направо. После five идут six — шесть, seven — семь, eight — восемь. Ещё два шага — nine, девять, и ten,
+    десять.
+- kind: says
+  text: Представь, что тебе восемь. «I am eight» — «Мне восемь». Можно добавить years old, «лет». Например, «I am nine years old» значит «Мне
+    девять лет».
+- kind: try
+  text: На твоей игровой карточке число 7. Как ответишь на вопрос «How old are you?»
+  answer: I am seven. Даже без слов years old понятно, что речь идёт о возрасте.

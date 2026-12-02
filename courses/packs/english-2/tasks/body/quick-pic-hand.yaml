@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На что показывает стрелка?
+  html: <p><strong>На что показывает стрелка?</strong></p>
+  images:
+  - file: images/quick-arrow-hand.png
+    alt: Стрелка показывает на ладонь рядом с пальцами руки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: head
+  - id: 2
+    text: hand
+    correct: true
+  - id: 3
+    text: nose
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Этой частью руки ты берёшь карандаш.
+explanation:
+  text: Hand — кисть руки. Сюда входят ладонь и пальцы.

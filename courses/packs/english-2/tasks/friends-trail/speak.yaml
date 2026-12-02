@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Друзья собрались за столом. Предложи им вместе сыграть в игру.
+  html: <p><strong>Друзья собрались за столом. Предложи им вместе сыграть в игру.</strong></p>
+  images:
+  - file: images/quick-item-game.png
+    alt: На игровом поле лежат фишка и кубик.

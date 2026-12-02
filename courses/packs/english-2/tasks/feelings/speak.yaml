@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Ты на месте мальчика. Друг спрашивает, как ты себя чувствуешь. Скажи ему, что ты устал.
+  html: <p><strong>Ты на месте мальчика. Друг спрашивает, как ты себя чувствуешь. Скажи ему, что ты устал.</strong></p>
+  images:
+  - file: images/quick-feel-yawn.png
+    alt: Мальчик зевает и прикрывает рот рукой.

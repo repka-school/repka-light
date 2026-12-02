@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Друг говорит «I get up». Как он покажет это действие в игре?
+  html: <p>Друг говорит «I get up». <strong>Как он покажет это действие в игре?</strong></p>
+  images:
+  - file: images/day-routine.png
+    alt: Три картинки слева направо. Солнце восходит над кроватью, затем у школьной двери стоит рюкзак, а ночью над кроватью видна луна.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Встанет с кровати.
+    correct: true
+  - id: 2
+    text: Положит книгу на стол.
+  - id: 3
+    text: Нальёт воды.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Вспомни первый шаг Ким утром.
+explanation:
+  text: Get up значит «вставать». I get up — «Я встаю».

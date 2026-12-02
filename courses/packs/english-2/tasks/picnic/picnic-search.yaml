@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На пикнике Бен спрашивает «Where is the ball?» Мия отвечает «It is in the bag». Где Бен найдёт мяч?
+  html: <p>На пикнике Бен спрашивает «Where is the ball?» Мия отвечает «It is in the bag». <strong>Где Бен найдёт мяч?</strong></p>
+  images:
+  - file: images/park-talk.png
+    alt: Двое ребят разговаривают на пикнике.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: В сумке
+      correct: true
+    - id: 2
+      text: На сумке
+    - id: 3
+      text: Под сумкой
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:picnic:intro
+  hint:
+    text: В ответе Мии найди короткое слово перед the bag.
+explanation:
+  text: The bag — сумка. Слово in значит «в». Мия сказала, что мяч в сумке.

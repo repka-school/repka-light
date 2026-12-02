@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты не расслышал, куда друг положил мяч. Собери просьбу «Скажи это ещё раз, пожалуйста».
+  html: <p>Ты не расслышал, куда друг положил мяч. <strong>Собери просьбу «Скажи это ещё раз, пожалуйста».</strong></p>
+  images:
+  - file: images/new-friends.png
+    alt: Двое детей разговаривают во дворе школы.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: again,
+  - id: 2
+    text: please.
+  - id: 3
+    text: Say
+  - id: 4
+    text: that
+  order:
+  - 3
+  - 4
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Начни со слова «скажи», затем добавь «это».
+explanation:
+  text: Say that again, please. Сначала попроси сказать это, затем уточни «ещё раз» и добавь вежливое слово.

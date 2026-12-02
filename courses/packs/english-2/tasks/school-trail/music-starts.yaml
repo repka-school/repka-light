@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Сначала класс рисовал, а теперь учительница начнёт играть музыку. Как она попросит слушать?
+  html: <p>Сначала класс рисовал, а теперь учительница начнёт играть музыку. <strong>Как она попросит слушать?</strong></p>
+  images:
+  - file: images/school-listen-song.png
+    alt: Учительница играет на гитаре. Двое детей сидят перед ней и слушают.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Listen, please.
+    correct: true
+  - id: 2
+    text: Look at the board.
+  - id: 3
+    text: Close the door.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Нужное действие ты выполняешь ушами.
+explanation:
+  text: Listen, please означает «Послушай, пожалуйста».

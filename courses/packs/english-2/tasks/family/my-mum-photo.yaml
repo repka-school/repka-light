@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты кладёшь в семейный альбом фотографию мамы. Собери подпись «Она моя мама».
+  html: <p>Ты кладёшь в семейный альбом фотографию мамы. <strong>Собери подпись «Она моя мама».</strong></p>
+  images:
+  - file: images/tom-and-mum.png
+    alt: На снимке Том показывает на маму. Внизу наклейка в виде клубники.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: mum.
+  - id: 2
+    text: She
+  - id: 3
+    text: my
+  - id: 4
+    text: is
+  order:
+  - 2
+  - 4
+  - 3
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Начни с «она». Слово «моя» поставь перед словом «мама».
+explanation:
+  text: She is my mum. She означает «она», а my mum — «моя мама».

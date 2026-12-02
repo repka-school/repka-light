@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: She is my mum. Что это значит?
+  html: <p>She is my mum.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Она моя сестра.
+  - id: 2
+    text: Она моя мама.
+    correct: true
+  - id: 3
+    text: Он мой папа.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Вспомни, кого называют mum.
+explanation:
+  text: She is my mum. — Она моя мама. Слово mum называет маму.

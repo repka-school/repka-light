@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: В записке Бена сказано «by car». Какой транспорт его ждёт?
+  html: <p>В записке Бена сказано «by car». <strong>Какой транспорт его ждёт?</strong></p>
+  images:
+  - file: images/ride-choices.png
+    alt: 'Три картинки слева направо: красный автобус, зелёная машина, парусная лодка.'
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Автобус.
+  - id: 2
+    text: Лодка.
+  - id: 3
+    text: Машина.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Слово после by называет транспорт. Найди его на картинке.
+explanation:
+  text: Car — машина. By car значит «на машине».

@@ -389,3 +389,33 @@ that line true when a service is added or removed.
   their full texts, to `third-party-licenses.txt` next to the page.
 
 The site's footer links both licences.
+
+### Word order and pronunciation
+
+An `answer.kind: order` question lists its words or chunks in display order
+under `options` and gives the intended sequence of their IDs in `order`.
+The learner taps every word to build a phrase and can tap again to remove it.
+
+An English vocabulary pack can include `audio/words.json`, keyed by each
+lowercase English word visible in its cards. Each entry names a local recording
+(`file`), its speaker, attribution, source URL, licence name and licence URL
+(`speaker`, `attribution`, `source`, `license`, `licenseUrl`). Record edits in
+`changes`. The builder checks coverage and bundles the recordings. The course page groups the credits by speaker and licence.
+For answer playback, include `audio/targets.json` mapping each question key to
+a lowercase word from that card. A correct answer plays that word. The
+learner can replay it or tap English words in the worked answer.
+
+For a single voice, `words.json` can hold shared `voice` attribution fields
+and a `words` mapping from each word to its local filename. Its credit appears
+once on the course page. An optional `audio/phrases.json` maps complete
+English answers to files in `clips`. For reading and gap-fill questions,
+`contexts` maps a task key to the completed phrase. The correct-answer
+player prefers the phrase clip. Word-order answers use the graded tile sequence.
+Use `models` to map a theory card to its ordered list of playable examples, and
+`listening` to map a question to a spoken prompt with a learner-controlled transcript.
+
+For an ungraded oral recall card, use a theory card with a picture and a
+prompt. A `speaking` entry in `audio/phrases.json` maps its key to a single
+existing phrase in `clips`. The learner can say an answer, request the
+recorded example, and hide it to try again. A closing speaking card comes
+before the lesson results.

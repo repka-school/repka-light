@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен собирается гулять и выбирает одежду. Ким пишет ему «It is cold today». Что Бену взять, чтобы согреться?
+  html: <p>Бен собирается гулять и выбирает одежду. Ким пишет ему «It is cold today». <strong>Что Бену взять, чтобы согреться?</strong></p>
+  images:
+  - file: images/thermometers.png
+    alt: Слева солнце и термометр с высоким столбиком, справа снежинка и термометр с низким столбиком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Лёгкую футболку без пальто.
+  - id: 2
+    text: Купальник.
+  - id: 3
+    text: Тёплое пальто.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Сначала прочитай прогноз. Какая из вещей согреет Бена?
+explanation:
+  text: Cold значит «холодно». В такой день для прогулки пригодится тёплое пальто.

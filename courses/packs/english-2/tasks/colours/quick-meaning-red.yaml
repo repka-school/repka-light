@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: red Что это значит?
+  html: <p>red</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: красный
+    correct: true
+  - id: 2
+    text: синий
+  - id: 3
+    text: жёлтый
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Вспомни цвет спелой клубники.
+explanation:
+  text: Red — красный. Такого цвета бывает спелая клубника.

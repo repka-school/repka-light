@@ -1,0 +1,31 @@
+status: active
+difficulty: easy
+question:
+  text: На празднике шумно. Друг уже объяснил игру, но ты не расслышал последние слова. Как попросишь произнести их ещё раз?
+  html: <p>На празднике шумно. Друг уже объяснил игру, но ты не расслышал последние слова. <strong>Как попросишь произнести
+    их ещё раз?</strong></p>
+  images:
+  - file: images/party-friends.png
+    alt: Двое детей на празднике рядом со столом с угощением.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Here you are!
+  - id: 2
+    text: Say that again, please.
+    correct: true
+  - id: 3
+    text: Happy birthday!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Нужна просьба повторить только что сказанное.
+explanation:
+  text: Say that again, please значит «Скажи это ещё раз, пожалуйста».

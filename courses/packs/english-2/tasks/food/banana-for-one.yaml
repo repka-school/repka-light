@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Бен учится подписывать угощение: «an apple» — одно яблоко, «___ banana» — один банан. Какое короткое слово поставить перед banana?'
+  html: '<p>Бен учится подписывать угощение: «an apple» — одно яблоко, «___ banana» — один банан. <strong>Какое короткое слово поставить перед banana?</strong></p>'
+  images:
+  - file: images/banana.png
+    alt: Жёлтый банан.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: two
+  - id: 2
+    text: a
+    correct: true
+  - id: 3
+    text: an
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Сравни, как начинается слово banana и как начинается apple.
+explanation:
+  text: Перед banana в подписи об одном фрукте ставят a. A banana означает «банан».

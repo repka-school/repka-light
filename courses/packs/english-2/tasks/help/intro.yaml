@@ -1,0 +1,19 @@
+kind: theory
+status: active
+learning:
+  title: Когда нужна помощь
+  subject: english
+blocks:
+- kind: image
+  file: images/school-books-at-door.png
+  alt: Мальчик держит стопку книг перед закрытой дверью. Рядом девочка.
+- kind: says
+  text: Руки заняты книгами. Чтобы попросить друга помочь, скажи «Can you help me, please?» — «Поможешь мне, пожалуйста?» Help значит «помочь»,
+    а me здесь — «мне». Когда друг поможет, поблагодари его.
+- kind: says
+  text: 'Звонок заглушил слова учителя. Попроси повторить: «Say that again, please». Say — «скажи», that — «это», again — «ещё раз».'
+- kind: says
+  text: А бывает, что ты всё слышишь, но смысл пока непонятен. Скажи «I don't understand» — «Я не понимаю». Слово understand значит «понимать».
+- kind: try
+  text: Друг сказал своё имя очень тихо. Сначала попроси его повторить вслух. После ответа поблагодари.
+  answer: Say that again, please. А когда расслышишь имя — Thank you!

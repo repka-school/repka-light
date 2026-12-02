@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови число.
+  html: <p><strong>Назови число.</strong></p>
+  images:
+  - file: images/age-eight.png
+    alt: На круглом значке цифра 8.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: six
+  - id: 2
+    text: eight
+    correct: true
+  - id: 3
+    text: ten
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Вспомни число после семи.
+explanation:
+  text: На значке восемь. Восемь по-английски eight.

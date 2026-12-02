@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У одного ребёнка воздушный змей цел. Ребёнок улыбается. Какое английское слово подойдёт к этому настроению?
+  html: <p>У одного ребёнка воздушный змей цел. Ребёнок улыбается. <strong>Какое английское слово подойдёт к этому настроению?</strong></p>
+  images:
+  - file: images/feelings-faces.png
+    alt: Слева ребёнок улыбается с целым воздушным змеем, справа другой ребёнок грустит рядом с порванным змеем.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: sad
+  - id: 2
+    text: happy
+    correct: true
+  - id: 3
+    text: tired
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Посмотри на улыбку ребёнка с целым змеем.
+explanation:
+  text: Ребёнок радуется. Радостный — happy.

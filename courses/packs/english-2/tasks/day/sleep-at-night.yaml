@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У Ким закрыли последнее слово в дневнике. Как закончить фразу «I sleep at ___», чтобы получилось «Я сплю ночью»?
+  html: <p>У Ким закрыли последнее слово в дневнике. <strong>Как закончить фразу «I sleep at ___», чтобы получилось «Я сплю ночью»?</strong></p>
+  images:
+  - file: images/day-times.png
+    alt: Слева из-за холма встаёт солнце. Справа над холмами видны луна и звёзды.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: school
+  - id: 2
+    text: home
+  - id: 3
+    text: night
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Выбери слово, которое называет время.
+explanation:
+  text: I sleep at night — «Я сплю ночью». Sleep означает «спать», at night — «ночью».

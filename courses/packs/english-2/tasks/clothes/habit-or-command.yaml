@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На летние прогулки Бен всегда берёт шляпу. Он рассказывает о себе. Что он скажет?
+  html: <p>На летние прогулки Бен всегда берёт шляпу. Он рассказывает о себе. <strong>Что он скажет?</strong></p>
+  images:
+  - file: images/clothes-sun-hat.png
+    alt: Мальчик на солнечной дорожке придерживает поля жёлтой шляпы.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I wear a hat.
+    correct: true
+  - id: 2
+    text: Put on your hat.
+  - id: 3
+    text: I wear a coat.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Нужна фраза о том, что Бен обычно носит на голове.
+explanation:
+  text: I wear a hat. Так Бен говорит о своей привычке носить шляпу.

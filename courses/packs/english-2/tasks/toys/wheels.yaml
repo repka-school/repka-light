@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен написал «my train» под одной из этих картинок. Какой рисунок выбрал Бен?
+  html: <p>Бен написал «my train» под одной из этих картинок. <strong>Какой рисунок выбрал Бен?</strong></p>
+  images:
+  - file: images/toy-wheels.png
+    alt: На одной карточке нарисован паровоз, на другой — велосипед.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Поезд.
+    correct: true
+  - id: 2
+    text: Велосипед.
+  - id: 3
+    text: Обе картинки.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Слово my говорит, что игрушка его. Посмотри на слово после my.
+explanation:
+  text: Train — поезд, bike — велосипед. Подпись my train относится к рисунку с поездом.

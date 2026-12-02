@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Мег просит помочь именно ей: «Can you help ___, please?» Какое слово значит «мне» в этой просьбе?'
+  html: '<p>Мег просит помочь именно ей: «Can you help ___, please?» <strong>Какое слово значит «мне» в этой просьбе?</strong></p>'
+  images:
+  - file: images/looking-under-desk.png
+    alt: Девочка заглядывает под парту. Между ножками парты на полу лежит бирюзовый карандаш.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: my
+  - id: 2
+    text: you
+  - id: 3
+    text: me
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: В словах my pencil Мег говорит о своей вещи. Здесь нужно назвать того, кому нужна помощь.
+explanation:
+  text: Can you help me, please? — «Поможешь мне, пожалуйста?» Слово me указывает на Мег.

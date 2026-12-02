@@ -1,0 +1,18 @@
+kind: theory
+status: active
+learning:
+  title: Где рука, а где ладошка?
+  subject: english
+blocks:
+- kind: image
+  file: images/body-standing.png
+  alt: Ребёнок стоит босиком, немного разведя руки. Видны голова, руки и ноги.
+- kind: says
+  text: Найди у себя голову — head. На лице есть нос — nose. Ведущий говорит «Touch your nose», и ты касаешься своего носа. Touch значит «дотронься».
+- kind: says
+  text: Проведи пальцами от плеча до запястья — это arm. За запястьем начинается hand — кисть с пальцами. Так же различай leg — ногу и foot — ступню. Покажи каждую часть на себе.
+- kind: says
+  text: «This is my hand» — «Это моя кисть». Когда показываешь на себя, говори my. Когда даёшь команду другу, говори your.
+- kind: try
+  text: Прикоснись к своей голове. Какую команду ты сейчас выполнил?
+  answer: Touch your head. Здесь head — голова.

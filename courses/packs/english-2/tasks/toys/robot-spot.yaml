@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Мег прячет на полке записку: «my robot». Куда заглянешь за запиской?'
+  html: '<p>Мег прячет на полке записку: «my robot». <strong>Куда заглянешь за запиской?</strong></p>'
+  images:
+  - file: images/toy-shelf.png
+    alt: На полке слева направо стоят воздушный змей, робот и кукла.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: За игрушку слева.
+  - id: 2
+    text: За игрушку в середине.
+    correct: true
+  - id: 3
+    text: За игрушку справа.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Прочитай, какую игрушку назвала Мег, и найди её на полке.
+explanation:
+  text: Мег назвала robot — робота. Он стоит в середине, между змеем и куклой.

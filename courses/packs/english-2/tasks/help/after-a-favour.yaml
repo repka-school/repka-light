@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На пикнике ты не мог дотянуться до банана. Мия уже протянула его тебе. Что ты скажешь в благодарность?
+  html: <p>На пикнике ты не мог дотянуться до банана. Мия уже протянула его тебе. <strong>Что ты скажешь в благодарность?</strong></p>
+  images:
+  - file: images/picnic-share.png
+    alt: Мия протягивает Бену банан. Они сидят на клетчатом пледе.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Can you help me, please?
+  - id: 2
+    text: Say that again, please.
+  - id: 3
+    text: Thank you!
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Представь момент, когда банан уже у тебя в руках.
+explanation:
+  text: Скажи Thank you! Помощь уже оказана, и ты благодаришь Мию.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-shoe.png
+    alt: Один синий ботинок со шнурками и подошвой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: shoe
+    correct: true
+  - id: 2
+    text: hat
+  - id: 3
+    text: sock
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Посмотри на шнурки и подошву.
+explanation:
+  text: Shoe — ботинок. Он надевается поверх носка.

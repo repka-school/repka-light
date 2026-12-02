@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Say that again, please. Что это значит?
+  html: <p>Say that again, please.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Помоги мне, пожалуйста.
+  - id: 2
+    text: Повтори, пожалуйста.
+    correct: true
+  - id: 3
+    text: Послушай, пожалуйста.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Слово again показывает, что действие нужно сделать ещё раз.
+explanation:
+  text: Say that again, please. — «Повтори, пожалуйста». Собеседник снова произнесёт свои слова.

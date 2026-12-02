@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Представь, что этот питомец живёт у тебя. Расскажи об этом другу.
+  html: <p><strong>Представь, что этот питомец живёт у тебя. Расскажи об этом другу.</strong></p>
+  images:
+  - file: images/cat.png
+    alt: Рыжий кот с полосками на лбу.

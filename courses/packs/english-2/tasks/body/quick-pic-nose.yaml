@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На что показывает стрелка?
+  html: <p><strong>На что показывает стрелка?</strong></p>
+  images:
+  - file: images/quick-arrow-nose.png
+    alt: Стрелка показывает на нос ребёнка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: nose
+    correct: true
+  - id: 2
+    text: hand
+  - id: 3
+    text: foot
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Эта часть лица помогает чувствовать запахи.
+explanation:
+  text: Nose — нос. Стрелка показывает на нос.

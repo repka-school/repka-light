@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/dog.png
+    alt: Щенок с висячими ушами сидит, подняв хвост.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: cat
+  - id: 2
+    text: dog
+    correct: true
+  - id: 3
+    text: fish
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Это животное умеет лаять.
+explanation:
+  text: Dog — собака. На рисунке щенок.

@@ -1,0 +1,16 @@
+kind: theory
+status: active
+learning:
+  title: Утро перед прогулкой
+  subject: english
+blocks:
+- kind: image
+  file: images/day-routine.png
+  alt: Три картинки слева направо. Солнце восходит над кроватью, затем у школьной двери стоит рюкзак, а ночью над кроватью
+    видна луна.
+- kind: says
+  text: Друг зовёт тебя на прогулку. Тебе понадобятся знакомые слова из разных уроков. В сообщении I am nine число подсказывает
+    возраст, а в I get up in the morning слово morning подсказывает время.
+- kind: try
+  text: Скажи по-английски, что ты встаёшь утром. А какое приветствие подойдёт другу в это время?
+  answer: I get up in the morning. Поздоровайся словами Good morning!

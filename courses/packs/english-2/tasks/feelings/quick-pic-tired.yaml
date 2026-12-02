@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Как он себя чувствует?
+  html: <p><strong>Как он себя чувствует?</strong></p>
+  images:
+  - file: images/quick-feel-yawn.png
+    alt: Мальчик зевает, прикрыв рот ладонью.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: happy
+  - id: 2
+    text: tired
+    correct: true
+  - id: 3
+    text: sad
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Посмотри, как мальчик зевает.
+explanation:
+  text: Тому, кто устал, подходит слово tired. Мальчик устало зевает.

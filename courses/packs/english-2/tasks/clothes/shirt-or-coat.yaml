@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег выбрала лёгкую рубашку с воротником, чтобы носить её под пальто. Какое слово нужно Мег?
+  html: <p>Мег выбрала лёгкую рубашку с воротником, чтобы носить её под пальто. <strong>Какое слово нужно Мег?</strong></p>
+  images:
+  - file: images/clothes-rail.png
+    alt: Разложены шляпа, рубашка, пальто, носки и ботинки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: coat
+  - id: 2
+    text: shirt
+    correct: true
+  - id: 3
+    text: shoe
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Ищи название вещи с воротником, которую можно надеть под верхнюю одежду.
+explanation:
+  text: Рубашка — shirt. Сверху Мег может надеть coat — пальто.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты выглядываешь в окно и видишь двух собак. Друг спрашивает, что ты видишь. Как сказать «Я вижу двух собак»?
+  html: <p>Ты выглядываешь в окно и видишь двух собак. Друг спрашивает, что ты видишь. <strong>Как сказать «Я вижу двух собак»?</strong></p>
+  images:
+  - file: images/pets-at-window.png
+    alt: За окном две собаки. В комнате сидит кошка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I see a cat.
+  - id: 2
+    text: I have a dog.
+  - id: 3
+    text: I see two dogs.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Найди фразу, в которой есть и «вижу», и число «два».
+explanation:
+  text: I see two dogs — «Я вижу двух собак». Слово dogs называет сразу нескольких собак.

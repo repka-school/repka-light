@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия показывает мебель и просит назвать её одним словом. Как ты назовёшь предмет на рисунке?
+  html: <p>Мия показывает мебель и просит назвать её одним словом. <strong>Как ты назовёшь предмет на рисунке?</strong></p>
+  images:
+  - file: images/home-table.png
+    alt: Деревянный стол с четырьмя ножками.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: chair
+  - id: 2
+    text: table
+    correct: true
+  - id: 3
+    text: bedroom
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Посмотри, на какой предмет можно поставить сразу несколько тарелок.
+explanation:
+  text: На рисунке стол — table. Стул называется chair.

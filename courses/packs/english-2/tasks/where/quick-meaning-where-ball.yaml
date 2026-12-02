@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Where is the ball? Что это значит?
+  html: <p>Where is the ball?</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Где мяч?
+    correct: true
+  - id: 2
+    text: Где коробка?
+  - id: 3
+    text: Это мой мяч.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: Where начинает вопрос о месте. Что ищут?
+explanation:
+  text: Where is the ball? — Где мяч? Слово ball называет мяч.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен прикрепил к подарку записку «I am ten». Какой значок ты отдашь Бену?
+  html: <p>Бен прикрепил к подарку записку «I am ten». <strong>Какой значок ты отдашь Бену?</strong></p>
+  images:
+  - file: images/age-nine-ten.png
+    alt: Два праздничных значка. Слева число 9, справа число 10.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Тот, на котором 9.
+  - id: 2
+    text: Тот, на котором 10.
+    correct: true
+  - id: 3
+    text: Подойдёт любой.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Сосчитай от eight ещё два шага.
+explanation:
+  text: Ten — десять. Бен сказал I am ten, значит, ему нужен значок с числом 10.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен уже нашёл рюкзак. Теперь он читает записку Ким «My book is on the bed». Куда Бен пойдёт за книгой?
+  html: <p>Бен уже нашёл рюкзак. Теперь он читает записку Ким «My book is on the bed». <strong>Куда Бен пойдёт за книгой?</strong></p>
+  images:
+  - file: images/home-furniture.png
+    alt: Три предмета рядом. Слева кровать, в середине стул, справа стол.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: К столу.
+  - id: 2
+    text: К стулу.
+  - id: 3
+    text: К кровати.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Прочитай, что стоит после on the.
+explanation:
+  text: On the bed — «на кровати». В записке My book is on the bed Ким оставила подсказку именно про книгу.

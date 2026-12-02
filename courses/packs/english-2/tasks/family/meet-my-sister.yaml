@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: «This is my sister», — говорит Мия новому другу. С кем Мия знакомит друга?
+  html: <p>«This is my sister», — говорит Мия новому другу. <strong>С кем Мия знакомит друга?</strong></p>
+  images:
+  - file: images/meet-family.png
+    alt: Мия показывает другу фотографию. К нам снимок повёрнут обратной стороной.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: С мамой
+    - id: 2
+      text: С братом
+    - id: 3
+      text: С сестрой
+      correct: true
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:family:intro
+  hint:
+    text: Первые слова означают «это мой» или «это моя». Найди в конце слово о семье.
+explanation:
+  text: Слово sister означает «сестра». Мия говорит другу «Это моя сестра».

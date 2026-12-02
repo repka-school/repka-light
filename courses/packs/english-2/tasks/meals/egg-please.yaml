@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Ты показываешь на яйцо. Собери вежливую просьбу «Яйцо, пожалуйста».
+  html: <p>Ты показываешь на яйцо. <strong>Собери вежливую просьбу «Яйцо, пожалуйста».</strong></p>
+  images:
+  - file: images/meals-egg.png
+    alt: В подставке лежит одно яйцо в скорлупе.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: please.
+  - id: 2
+    text: An
+  - id: 3
+    text: egg,
+  order:
+  - 2
+  - 3
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: В начале назови одно яйцо, а в конце добавь вежливое слово.
+explanation:
+  text: An egg — одно яйцо. Просьба целиком звучит как An egg, please.

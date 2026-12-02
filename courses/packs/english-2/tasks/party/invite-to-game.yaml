@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На празднике ты раскладываешь настольную игру и зовёшь друзей. Как пригласить их сыграть?
+  html: <p>На празднике ты раскладываешь настольную игру и зовёшь друзей. <strong>Как пригласить их сыграть?</strong></p>
+  images:
+  - file: images/gift-table.png
+    alt: На трёх карточках нарисованы подарок с лентой, торт со свечкой и настольная игра с кубиком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Let's play a game!
+    correct: true
+  - id: 2
+    text: This is for you.
+  - id: 3
+    text: I go by bus.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Вспомни, как ты приглашал друга поиграть с игрушками.
+explanation:
+  text: Let’s play a game! значит «Давайте сыграем!» Слово game называет игру.

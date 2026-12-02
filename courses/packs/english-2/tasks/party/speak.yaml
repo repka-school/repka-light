@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Друг задувает свечку на торте. Поздравь его с днём рождения.
+  html: <p><strong>Друг задувает свечку на торте. Поздравь его с днём рождения.</strong></p>
+  images:
+  - file: images/birthday-cake.png
+    alt: Торт с зажжённой свечкой.

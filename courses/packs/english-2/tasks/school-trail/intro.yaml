@@ -1,0 +1,15 @@
+kind: theory
+status: active
+learning:
+  title: Классная игра по станциям
+  subject: english
+blocks:
+- kind: image
+  file: images/classroom-room.png
+  alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+- kind: says
+  text: 'Сегодня ты помогаешь вести игру. Слушай всю команду: Open the door — открой дверь, а Close the door — закрой её.
+    Одно слово меняет твой ход.'
+- kind: try
+  text: Друг устал. Как спросить его по-английски, как он себя чувствует? Скажи вопрос вслух.
+  answer: How are you? Друг может ответить I am tired.

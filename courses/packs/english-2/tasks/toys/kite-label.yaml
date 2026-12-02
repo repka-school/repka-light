@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты подписываешь карточку с игрушкой. Какое английское слово подойдёт?
+  html: <p>Ты подписываешь карточку с игрушкой. <strong>Какое английское слово подойдёт?</strong></p>
+  images:
+  - file: images/red-kite.png
+    alt: Красно-жёлтый воздушный змей с хвостом и бантом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: doll
+  - id: 2
+    text: train
+  - id: 3
+    text: kite
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: У игрушки на картинке длинная нитка.
+explanation:
+  text: У воздушного змея есть нитка, за которую его держат. По-английски воздушный змей — kite.

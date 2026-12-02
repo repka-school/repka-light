@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: hungry Что это значит?
+  html: <p>hungry</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: голодный
+    correct: true
+  - id: 2
+    text: грустный
+  - id: 3
+    text: усталый
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Вспомни, как ты себя чувствуешь перед обедом.
+explanation:
+  text: Hungry значит «голодный». Так можно сказать, когда хочется есть.

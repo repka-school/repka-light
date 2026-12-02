@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Какое время суток наступает на второй картинке?
+  html: <p><strong>Какое время суток наступает на второй картинке?</strong></p>
+  images:
+  - file: images/quick-day-sunrise.png
+    alt: Слева тёмное небо с луной. Стрелка ведёт к светлому небу, где поднимается солнце.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: night
+  - id: 2
+    text: breakfast
+  - id: 3
+    text: morning
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Посмотри, как небо меняется после ночи.
+explanation:
+  text: После ночи восходит солнце — наступает утро. Утро — morning.

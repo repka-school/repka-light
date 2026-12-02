@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Команды получили два списка. У Ким в списке socks, у Бена — shoes. Кому ты отдашь пару носков?
+  html: <p>Команды получили два списка. У Ким в списке socks, у Бена — shoes. <strong>Кому ты отдашь пару носков?</strong></p>
+  images:
+  - file: images/clothes-rail.png
+    alt: Разложены шляпа, рубашка, пальто, носки и ботинки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Бену.
+  - id: 2
+    text: Обоим нужны носки.
+  - id: 3
+    text: Ким.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Сравни названия того, что надевают на ноги.
+explanation:
+  text: Socks — носки. Ким записала socks, а Бен записал shoes — ботинки.

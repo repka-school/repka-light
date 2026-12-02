@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: What is your name? Что это значит?
+  html: <p>What is your name?</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Как тебя зовут?
+    correct: true
+  - id: 2
+    text: Меня зовут Бен.
+  - id: 3
+    text: До свидания!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: В конце звучит name — «имя».
+explanation:
+  text: What is your name? — Как тебя зовут? Так ты спрашиваешь имя собеседника.

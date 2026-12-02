@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/park-tree.png
+    alt: У растения высокий ствол, ветки и густая зелёная крона.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: park
+  - id: 2
+    text: sun
+  - id: 3
+    text: tree
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Посмотри на ствол и ветки.
+explanation:
+  text: Ствол и крона есть у дерева. Дерево — tree.

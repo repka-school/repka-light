@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия долго бегала. Теперь она хочет присесть и отдохнуть. Как Мия опишет своё состояние?
+  html: <p>Мия долго бегала. Теперь она хочет присесть и отдохнуть. <strong>Как Мия опишет своё состояние?</strong></p>
+  images:
+  - file: images/park-run.png
+    alt: Ребёнок бежит по дорожке в парке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I am thirsty.
+  - id: 2
+    text: I am sad.
+  - id: 3
+    text: I am tired.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Мия хочет восстановить силы после бега.
+explanation:
+  text: I am tired. Мия говорит, что устала.

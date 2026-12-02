@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия знакомит тебя с человеком на фотографии. Кого она представляет?
+  html: <p>Мия знакомит тебя с человеком на фотографии. <strong>Кого она представляет?</strong></p>
+  images:
+  - file: images/meet-family.png
+    alt: Мия показывает другу фотографию. К нам снимок повёрнут обратной стороной.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Брата.
+    correct: true
+  - id: 2
+    text: Сестру.
+  - id: 3
+    text: Папу.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Прислушайся к слову в конце знакомства.
+explanation:
+  text: Мия говорит This is my brother, то есть «Это мой брат».

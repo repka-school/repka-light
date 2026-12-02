@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Мия хочет рассказать про бананы, которые любит, а не про один фрукт на тарелке. Собери фразу «Я люблю бананы».
+  html: <p>Мия хочет рассказать про бананы, которые любит, а не про один фрукт на тарелке. <strong>Собери фразу «Я люблю бананы».</strong></p>
+  images:
+  - file: images/three-snacks.png
+    alt: В ряд лежат банан, бутылка молока и яблоко.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: like
+  - id: 2
+    text: bananas.
+  - id: 3
+    text: I
+  order:
+  - 3
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Сначала скажи, что тебе нравится угощение. Название фруктов поставь в конце.
+explanation:
+  text: I like bananas. Для рассказа о любимых бананах подойдёт bananas — форма для нескольких фруктов.

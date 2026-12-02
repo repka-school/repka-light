@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия ответила только «Eight». Какой вопрос ей задали, если ответ был про возраст?
+  html: <p>Мия ответила только «Eight». <strong>Какой вопрос ей задали, если ответ был про возраст?</strong></p>
+  images:
+  - file: images/age-party.png
+    alt: Двое детей в праздничных колпачках разговаривают за столом. Рядом лежат подарки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: What is your name?
+  - id: 2
+    text: Where is the ball?
+  - id: 3
+    text: How old are you?
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: В этом разговоре спрашивают, сколько Мии лет. Для имени нужен другой вопрос.
+explanation:
+  text: Eight — «восемь». Таким коротким ответом Мия назвала возраст на вопрос How old are you?

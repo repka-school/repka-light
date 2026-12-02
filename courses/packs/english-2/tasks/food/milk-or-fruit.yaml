@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег написала «I have milk», а Том написал «I like milk». Кто написал, что ему нравится молоко?
+  html: <p>Мег написала «I have milk», а Том написал «I like milk». <strong>Кто написал, что ему нравится молоко?</strong></p>
+  images:
+  - file: images/snack-note.png
+    alt: Том пишет записку карандашом. Рядом на столе стаканчик с карандашами.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: оба
+  - id: 2
+    text: Мег
+  - id: 3
+    text: Том
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Сравни слова после I. Какое из них рассказывает о вкусе?
+explanation:
+  text: I like milk означает «Мне нравится молоко». Так написал Том. Мег написала I have milk — «У меня есть молоко».

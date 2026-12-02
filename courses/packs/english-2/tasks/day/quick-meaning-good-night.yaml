@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Good night! Что это значит?
+  html: <p>Good night!</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Доброе утро!
+  - id: 2
+    text: Спокойной ночи!
+    correct: true
+  - id: 3
+    text: Спасибо!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Когда прозвучат такие слова — утром или перед сном?
+explanation:
+  text: Good night! говорят перед сном. По-русски — «Спокойной ночи!»

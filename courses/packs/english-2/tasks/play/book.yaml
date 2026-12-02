@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким открыла то, что на рисунке, и разбирает слова на странице. Как она закончит фразу «I can ___»?
+  images:
+  - file: images/book.png
+    alt: Книга в зелёной обложке.
+  html: <p>Ким открыла то, что на рисунке, и разбирает слова на странице. <strong>Как она закончит фразу «I can ___»?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: jump
+    - id: 2
+      text: swim
+    - id: 3
+      text: read
+      correct: true
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:play:intro
+  hint:
+    text: Подумай, что ты делаешь со словами на странице.
+explanation:
+  text: На рисунке книга. Читать по-английски — read. Ты можешь сказать I can read.

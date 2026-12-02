@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: birthday Что это значит?
+  html: <p>birthday</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: завтрак
+  - id: 2
+    text: игра
+  - id: 3
+    text: день рождения
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: В этот день тебе исполняется ещё один год.
+explanation:
+  text: Birthday — «день рождения».

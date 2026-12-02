@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Друг спрашивает, какая у тебя есть игрушка. Скажи целой фразой, что у тебя есть робот.
+  html: <p><strong>Друг спрашивает, какая у тебя есть игрушка. Скажи целой фразой, что у тебя есть робот.</strong></p>
+  images:
+  - file: images/quick-item-robot.png
+    alt: Игрушечный робот с антенной и квадратной головой.

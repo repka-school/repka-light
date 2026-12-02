@@ -1,3 +1,4 @@
+import { RecordingCredits } from "@/components/RecordingCredits";
 import { useEffect } from "react";
 import { Link, useParams } from "react-router";
 import { BookOpen, FileText, GraduationCap } from "lucide-react";
@@ -120,6 +121,12 @@ function CourseOutline({ course }: { course: Course }) {
           </ol>
         </section>
       ))}
+      {course.audioVoice && <details id="audio-credits" className="course-source recording-credits">
+        <summary>{t.audioCredits}</summary>
+        <p><a href={course.audioVoice.source}>{course.audioVoice.attribution}</a></p>
+        <p><a href={course.audioVoice.licenseUrl}>{course.audioVoice.license}</a></p>
+      </details>}
+      {course.audioCredits && <RecordingCredits recordings={course.audioCredits} />}
       {course.source && <SourceCitation source={course.source} />}
     </section>
   );
@@ -185,7 +192,7 @@ function LessonRow({ number, course, lesson, saved, primary }: { number: number;
             {lesson.title}
             {state === "finished" && <span className="sr-only"> · {t.lessonFinished}</span>}
           </span>
-          <span className="lesson-meta">{drill ? t.drill.lessonMeta : t.lessonCounts(lesson.theoryCount, questions.length)}</span>
+          <span className="lesson-meta">{drill ? t.drill.lessonMeta : t.lessonCounts(lesson.theoryCount, questions.length, lesson.speakingCount)}</span>
           {drill ? best !== undefined && <Progress className="lesson-progress" value={best} max={DRILL_ROUNDS} label={lesson.title} text={t.drill.best(best, DRILL_ROUNDS, bestTime)} /> : (
             <Progress className="lesson-progress" value={answered} strong={done} max={questions.length} label={lesson.title} text={t.lessonProgress(answered, questions.length)} />
           )}

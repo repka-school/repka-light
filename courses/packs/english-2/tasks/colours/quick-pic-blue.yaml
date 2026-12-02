@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери цвет мяча.
+  html: <p><strong>Выбери цвет мяча.</strong></p>
+  images:
+  - file: images/quick-blue-ball.png
+    alt: Синий мяч.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: red
+  - id: 2
+    text: blue
+    correct: true
+  - id: 3
+    text: green
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Какого цвета ясное небо?
+explanation:
+  text: Blue — синий. Мяч такого же цвета, как ясное небо.

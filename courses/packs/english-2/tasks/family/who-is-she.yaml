@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Мия знакомит друга с сестрой: «She is my ___». На последнем слове прозвенел звонок. Какое слово он заглушил?'
+  html: '<p>Мия знакомит друга с сестрой: «She is my ___». На последнем слове прозвенел звонок. <strong>Какое слово он заглушил?</strong></p>'
+  images:
+  - file: images/meet-family.png
+    alt: Мия показывает другу фотографию. К нам снимок повёрнут обратной стороной.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: mum
+  - id: 2
+    text: brother
+  - id: 3
+    text: sister
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Мия представляет девочку, с которой у неё общие родители.
+explanation:
+  text: She is my sister — «Она моя сестра». Словом sister Мия называет сестру.

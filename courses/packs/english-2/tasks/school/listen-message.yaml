@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен собирает рюкзак и называет свою вещь. Какую вещь он назвал?
+  html: <p>Бен собирает рюкзак и называет свою вещь. <strong>Какую вещь он назвал?</strong></p>
+  images:
+  - file: images/school-things.png
+    alt: На рисунке рядом лежат книга, рюкзак и карандаш.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Рюкзак.
+  - id: 2
+    text: Карандаш.
+  - id: 3
+    text: Книгу.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Прислушайся к последнему слову.
+explanation:
+  text: Бен говорит This is my book — «Это моя книга».

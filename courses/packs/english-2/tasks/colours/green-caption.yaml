@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Ты хочешь подписать свою зелёную книгу тремя словами. Собери подпись «моя зелёная книга».
+  html: <p>Ты хочешь подписать свою зелёную книгу тремя словами. <strong>Собери подпись «моя зелёная книга».</strong></p>
+  images:
+  - file: images/book.png
+    alt: Закрытая книга в зелёной обложке.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: my
+  - id: 2
+    text: book
+  - id: 3
+    text: green
+  order:
+  - 1
+  - 3
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Начни со слова «моя». Цвет поставь рядом с названием вещи, перед ним.
+explanation:
+  text: My green book — «моя зелёная книга». Между my и book поставь green.

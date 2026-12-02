@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег пропустила завтрак. Теперь ей хочется поесть. Что она скажет?
+  html: <p>Мег пропустила завтрак. Теперь ей хочется поесть. <strong>Что она скажет?</strong></p>
+  images:
+  - file: images/feelings-break.png
+    alt: На столе стакан воды, яблоко и закрытая книга.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I am hungry.
+    correct: true
+  - id: 2
+    text: I am thirsty.
+  - id: 3
+    text: I am tired.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Подумай, какого ощущения не станет после еды.
+explanation:
+  text: I am hungry. Так говорят, когда хочется есть.

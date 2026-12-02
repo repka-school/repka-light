@@ -1,0 +1,23 @@
+kind: theory
+status: active
+learning:
+  title: Угощение для друзей
+  subject: english
+blocks:
+- kind: try
+  title: Вспомни
+  text: Покажи один палец. Как ты скажешь «один» по-английски?
+  answer: One. Теперь сравни одно яблоко и целую тарелку яблок.
+- kind: image
+  file: images/three-snacks.png
+  alt: В ряд лежат банан, бутылка молока и яблоко.
+- kind: says
+  text: Мия тянется за яблоком. «I like apples» — «Мне нравятся яблоки». Слова I like помогут тебе рассказать, что ты любишь.
+- kind: says
+  text: Одно яблоко — an apple, а яблоки — apples. Один банан — a banana, а бананы — bananas. Когда говоришь, что любишь эти
+    фрукты, скажи apples или bananas.
+- kind: says
+  text: Milk — молоко. «I like milk» — «Я люблю молоко». Слово milk здесь остаётся как есть.
+- kind: try
+  text: Как сказать, что ты любишь бананы?
+  answer: I like bananas. После I like назови угощение.

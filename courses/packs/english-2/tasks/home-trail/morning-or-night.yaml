@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Солнце только встаёт. Ким пишет другу первую записку за день. Какое начало подойдёт?
+  html: <p>Солнце только встаёт. Ким пишет другу первую записку за день. <strong>Какое начало подойдёт?</strong></p>
+  images:
+  - file: images/day-times.png
+    alt: Слева из-за холма встаёт солнце. Справа над холмами видны луна и звёзды.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Good night!
+  - id: 2
+    text: Goodbye!
+  - id: 3
+    text: Good morning!
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Подумай, с чего начинают разговор утром.
+explanation:
+  text: Good morning! значит «Доброе утро!». Слова Good night! желают на ночь.

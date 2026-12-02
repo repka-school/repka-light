@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: bike Что это значит?
+  html: <p>bike</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: велосипед
+    correct: true
+  - id: 2
+    text: поезд
+  - id: 3
+    text: воздушный змей
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Вспомни, на чём едут, нажимая на педали.
+explanation:
+  text: Bike — «велосипед». У него есть педали.

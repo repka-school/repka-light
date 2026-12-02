@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Кто в рамке у Мии?
+  html: <p><strong>Кто в рамке у Мии?</strong></p>
+  images:
+  - file: images/quick-family-dad.png
+    alt: На схеме семьи Мии рамкой выделен мужчина в верхнем ряду родителей.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: dad
+    correct: true
+  - id: 2
+    text: brother
+  - id: 3
+    text: sister
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Верхний ряд соединён линией с двумя детьми.
+explanation:
+  text: Dad — папа. В рамке папа Мии.

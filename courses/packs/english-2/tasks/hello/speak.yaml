@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Ты впервые видишь мальчика во дворе. Спроси, как его зовут.
+  html: <p><strong>Ты впервые видишь мальчика во дворе. Спроси, как его зовут.</strong></p>
+  images:
+  - file: images/new-friends.png
+    alt: Мальчик и девочка встретились во дворе.

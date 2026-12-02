@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: game Что это значит?
+  html: <p>game</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: подарок
+  - id: 2
+    text: игра
+    correct: true
+  - id: 3
+    text: праздник
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Вспомни занятие, у которого есть правила и ходы.
+explanation:
+  text: Game — «игра». Например, можно сделать ход фишкой.

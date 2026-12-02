@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен сказал «I like milk». Потом добавил «I want some water». Что он хочет выпить сейчас?
+  html: <p>Бен сказал «I like milk». Потом добавил «I want some water». <strong>Что он хочет выпить сейчас?</strong></p>
+  images:
+  - file: images/meals-drinks.png
+    alt: Рядом стоят прозрачный стакан воды, стакан апельсинового сока с долькой апельсина и бутылка молока.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Молоко.
+  - id: 2
+    text: Воду.
+    correct: true
+  - id: 3
+    text: Сок.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Вспомни, какое слово говорит о желании прямо сейчас.
+explanation:
+  text: Первая фраза — о том, что Бен любит. Во второй он назвал свой выбор сейчас — I want some water.

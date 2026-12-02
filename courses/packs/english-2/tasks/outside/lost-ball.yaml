@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: В парке мяч закатился под дерево. Ты отправляешь Бену короткую подсказку. Собери слова «под деревом».
+  html: <p>В парке мяч закатился под дерево. Ты отправляешь Бену короткую подсказку. <strong>Собери слова «под деревом».</strong></p>
+  images:
+  - file: images/park-tree.png
+    alt: Зелёное дерево с широкими ветками.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: the
+  - id: 2
+    text: tree
+  - id: 3
+    text: under
+  order:
+  - 3
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Начни с места, а затем назови само дерево.
+explanation:
+  text: Under the tree — «под деревом». Сначала under, как в подсказке про мяч под коробкой.

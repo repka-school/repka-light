@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I want some bread. Что это значит?
+  html: <p>I want some bread.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Я люблю хлеб.
+  - id: 2
+    text: У меня есть хлеб.
+  - id: 3
+    text: Я хочу хлеба.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: 'Обрати внимание на want: это слово выражает желание.'
+explanation:
+  text: I want some bread. — «Я хочу хлеба». Здесь ты говоришь, чего тебе хочется сейчас.

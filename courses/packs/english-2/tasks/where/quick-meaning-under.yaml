@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: under Что это значит?
+  html: <p>under</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: в
+  - id: 2
+    text: под
+    correct: true
+  - id: 3
+    text: на
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: Это слово подходит, когда мяч ниже стола.
+explanation:
+  text: Under — под. Under the box значит «под коробкой».

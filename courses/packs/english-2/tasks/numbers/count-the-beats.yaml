@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Бен отбивает ритм: хлоп, хлоп, хлоп, хлоп! Какое английское число ты скажешь на последнем хлопке?'
+  html: '<p>Бен отбивает ритм: хлоп, хлоп, хлоп, хлоп! <strong>Какое английское число ты скажешь на последнем хлопке?</strong></p>'
+  images:
+  - file: images/clapping.png
+    alt: Мальчик хлопает в ладоши на уроке музыки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: three
+  - id: 2
+    text: five
+  - id: 3
+    text: four
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Загибай по пальцу на каждый хлопок. Потом посчитай загнутые пальцы по-английски.
+explanation:
+  text: Хлопков четыре. По порядку ты скажешь one, two, three, four.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/cat.png
+    alt: Рыжая кошка с усами и длинным хвостом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: cat
+    correct: true
+  - id: 2
+    text: fish
+  - id: 3
+    text: dog
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Посмотри на усы и острые ушки.
+explanation:
+  text: Cat — кошка. У неё усы и длинный хвост.

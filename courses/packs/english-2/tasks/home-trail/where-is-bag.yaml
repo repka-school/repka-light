@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия оставила записку «It is on the chair». Ты ищешь её рюкзак. Где ты проверишь сначала?
+  html: <p>Мия оставила записку «It is on the chair». Ты ищешь её рюкзак. <strong>Где ты проверишь сначала?</strong></p>
+  images:
+  - file: images/home-furniture.png
+    alt: Три предмета рядом. Слева кровать, в середине стул, справа стол.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: На столе.
+  - id: 2
+    text: На стуле.
+    correct: true
+  - id: 3
+    text: Под кроватью.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: В записке важны и маленькое слово о месте, и последнее слово.
+explanation:
+  text: On the chair — на стуле. На столе было бы on the table.

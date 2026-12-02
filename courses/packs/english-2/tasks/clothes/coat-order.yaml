@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: На улице дождь. Мия у двери с пальто в руках. Собери просьбу «Надень своё пальто».
+  html: <p>На улице дождь. Мия у двери с пальто в руках. <strong>Собери просьбу «Надень своё пальто».</strong></p>
+  images:
+  - file: images/clothes-outdoors.png
+    alt: У двери ребёнок с пальто. За дверью идёт дождь. Рядом шляпа и обувь.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: coat.
+  - id: 2
+    text: 'on'
+  - id: 3
+    text: your
+  - id: 4
+    text: Put
+  order:
+  - 4
+  - 2
+  - 3
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Начни с двух слов, которые вместе означают «надень».
+explanation:
+  text: Put on your coat. После put on назови вещь, которую советуешь надеть.

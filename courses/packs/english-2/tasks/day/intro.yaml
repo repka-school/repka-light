@@ -1,0 +1,26 @@
+kind: theory
+status: active
+learning:
+  title: Один день с Ким
+  subject: english
+blocks:
+- kind: image
+  file: images/day-times.png
+  alt: Слева из-за холма встаёт солнце. Справа над холмами видны луна и звёзды.
+- kind: says
+  text: Day — день, morning — утро, night — ночь. На рассвете скажи «Good morning!» — «Доброе утро!» Когда друг ложится спать, пожелай ему «Good
+    night!» — «Спокойной ночи!»
+- kind: image
+  file: images/day-routine.png
+  alt: Три картинки слева направо. Солнце восходит над кроватью, затем у школьной двери стоит рюкзак, а ночью над кроватью видна луна.
+- kind: says
+  text: Ким встаёт с кровати. «I get up in the morning» — «Я встаю утром». Два слова get up вместе значат «вставать».
+- kind: image
+  file: images/day-leaving.png
+  alt: Утром ребёнок с рюкзаком выходит из дома. Взрослый машет ему на прощание.
+- kind: says
+  text: «I go to school» — «Я иду в школу». Вечером измени конец фразы. «I go to bed» значит «Я ложусь спать», а «I sleep at night» — «Я сплю
+    ночью».
+- kind: try
+  text: Солнце взошло, ты входишь в класс. Какими двумя словами поздороваешься?
+  answer: Good morning! Днём также можно сказать Hello!

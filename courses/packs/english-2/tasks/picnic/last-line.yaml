@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: 'Прочитай разговор.
+
+    Бен: «A banana, please!»
+
+    Мия протягивает ему банан: «Here you are!»
+
+    Что скажет Бен, чтобы поблагодарить Мию?'
+  html: '<p>Прочитай разговор.<br>Бен: «A banana, please!»<br>Мия протягивает ему банан: «Here you are!»<br><strong>Что скажет Бен, чтобы поблагодарить Мию?</strong></p>'
+  images:
+  - file: images/picnic-share.png
+    alt: Мия и Бен сидят на клетчатом пледе. Мия протягивает Бену банан.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: Here you are!
+    - id: 2
+      text: Thank you!
+      correct: true
+    - id: 3
+      text: A banana, please!
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:picnic:intro
+  hint:
+    text: Бен уже получил угощение. Подумай, что ты говоришь, когда тебе что-то дают.
+explanation:
+  text: Бен уже попросил банан. Когда Мия протянула угощение, Бен скажет Thank you! — «Спасибо!».

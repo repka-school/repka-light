@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты просишь друга передать рис. Как закончить просьбу «Some ___, please»?
+  html: <p>Ты просишь друга передать рис. <strong>Как закончить просьбу «Some ___, please»?</strong></p>
+  images:
+  - file: images/meals-flavours.png
+    alt: На отдельных подносах лежат кусок хлеба, варёное яйцо и миска риса.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: egg
+  - id: 2
+    text: rice
+    correct: true
+  - id: 3
+    text: milk
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Вставь название белых зёрен, из которых варят кашу.
+explanation:
+  text: Some rice, please — «Риса, пожалуйста». Рис называют rice.

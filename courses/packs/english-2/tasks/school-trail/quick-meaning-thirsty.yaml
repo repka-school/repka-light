@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I am thirsty. Что это значит?
+  html: <p>I am thirsty.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Я хочу пить.
+    correct: true
+  - id: 2
+    text: Я хочу есть.
+  - id: 3
+    text: Я устал.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Представь, что сейчас тебе пригодится стакан воды.
+explanation:
+  text: I am thirsty. — «Я хочу пить».

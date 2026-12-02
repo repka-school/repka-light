@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен уже знает имя Мии. При встрече он хочет узнать, как у неё дела. Что спросит Бен?
+  html: <p>Бен уже знает имя Мии. При встрече он хочет узнать, как у неё дела. <strong>Что спросит Бен?</strong></p>
+  images:
+  - file: images/classroom-greeting.png
+    alt: При встрече в классе один из детей машет рукой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: How are you?
+    correct: true
+  - id: 2
+    text: What is your name?
+  - id: 3
+    text: Where is the ball?
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Бен спрашивает о самочувствии подруги.
+explanation:
+  text: How are you? — вопрос о самочувствии. What is your name? пригодится при знакомстве.

@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты знакомишь друга со своим братом. Собери фразу «Это мой брат».
+  html: <p>Ты знакомишь друга со своим братом. <strong>Собери фразу «Это мой брат».</strong></p>
+  images:
+  - file: images/family-friends.png
+    alt: На школьном дворе девочка знакомит двоих ребят. Они протягивают друг другу руки.
+answer:
+  kind: order
+  hide: false
+  options:
+    - id: 1
+      text: brother.
+    - id: 2
+      text: my
+    - id: 3
+      text: This
+    - id: 4
+      text: is
+  order:
+    - 3
+    - 4
+    - 2
+    - 1
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:family:intro
+  hint:
+    text: Начни со слов, которыми показываешь на человека. Затем скажи, кто он тебе.
+explanation:
+  text: This is означает «это», а my brother — «мой брат». Вместе получится This is my brother.

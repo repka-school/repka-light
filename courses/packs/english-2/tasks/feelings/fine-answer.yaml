@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Друг спрашивает «How are you?». Ты хочешь сказать, что у тебя всё хорошо. Как ты ответишь?
+  html: <p>Друг спрашивает «How are you?». Ты хочешь сказать, что у тебя всё хорошо. <strong>Как ты ответишь?</strong></p>
+  images:
+  - file: images/feelings-children.png
+    alt: Двое друзей сидят рядом и разговаривают.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: How are you?
+  - id: 2
+    text: I am fine.
+    correct: true
+  - id: 3
+    text: I am tired.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Выбери ответ о себе со словом «хорошо».
+explanation:
+  text: I am fine. Этими словами можно ответить, когда всё в порядке.

@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Друг ищет мяч. Подскажи, где он лежит.
+  html: <p><strong>Друг ищет мяч. Подскажи, где он лежит.</strong></p>
+  images:
+  - file: images/ball-in-box.png
+    alt: В открытой картонной коробке лежит красный мяч.

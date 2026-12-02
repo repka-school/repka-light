@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: На полке три книги. Мег хочет рассказать другу, что она видит. Собери фразу «Я вижу три книги».
+  html: <p>На полке три книги. Мег хочет рассказать другу, что она видит. <strong>Собери фразу «Я вижу три книги».</strong></p>
+  images:
+  - file: images/three-coloured-books.png
+    alt: На полке три книги в разноцветных обложках.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: I
+  - id: 2
+    text: three
+  - id: 3
+    text: see
+  - id: 4
+    text: books.
+  order:
+  - 1
+  - 3
+  - 2
+  - 4
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Скажи «я вижу», затем поставь число перед названием того, что видишь.
+explanation:
+  text: I see three books. Слова I see означают «я вижу», а three books — «три книги».

@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: book Что это значит?
+  html: <p>book</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: карандаш
+  - id: 2
+    text: книга
+    correct: true
+  - id: 3
+    text: рюкзак
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: У этой вещи есть обложка и страницы.
+explanation:
+  text: Book — книга. Её читают.

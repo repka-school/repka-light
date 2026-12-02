@@ -1,0 +1,28 @@
+status: active
+difficulty: easy
+question:
+  text: Что скажет девочка у двери?
+  html: <p><strong>Что скажет девочка у двери?</strong></p>
+  images:
+  - file: images/classroom-greeting.png
+    alt: Девочка входит в класс. Друг, сидящий за партой, машет ей рукой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Hello!
+    correct: true
+  - id: 2
+    text: Goodbye!
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Друзья только встретились.
+explanation:
+  text: Hello! — Привет! Так можно начать встречу.

@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Ты показываешь свою игрушку гостю. Собери фразу «Это моя игрушка».
+  html: <p>Ты показываешь свою игрушку гостю. <strong>Собери фразу «Это моя игрушка».</strong></p>
+  images:
+  - file: images/toys-friends.png
+    alt: Двое детей играют рядом с коробкой игрушек.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: my
+  - id: 2
+    text: toy.
+  - id: 3
+    text: This
+  - id: 4
+    text: is
+  order:
+  - 3
+  - 4
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Начни так же, как при знакомстве со своей семьёй. Перед названием вещи поставь «мой» или «моя».
+explanation:
+  text: This is означает «это», my toy — «моя игрушка». Получается This is my toy.

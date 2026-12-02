@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Аня подписывает рисунок: «This is my ___ book». Она пропустила цвет. Какое слово ты вставишь?'
+  images:
+  - file: images/book.png
+    alt: Закрытая книга в зелёной обложке.
+  html: '<p>Аня подписывает рисунок: «This is my ___ book». Она пропустила цвет. <strong>Какое слово ты вставишь?</strong></p>'
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: red
+  - id: 2
+    text: green
+    correct: true
+  - id: 3
+    text: blue
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Прочитай подпись без пропуска, затем взгляни на обложку.
+explanation:
+  text: Обложка зелёная. Получится «This is my green book» — «Это моя зелёная книга».

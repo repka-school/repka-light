@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен подписал синий рюкзак «my red bag». Посмотри, какое слово про цвет он перепутал. Чем заменить red?
+  html: <p>Бен подписал синий рюкзак «my red bag». Посмотри, какое слово про цвет он перепутал. <strong>Чем заменить red?</strong></p>
+  images:
+  - file: images/bag.png
+    alt: Синий школьный рюкзак с передним карманом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: blue
+    correct: true
+  - id: 2
+    text: green
+  - id: 3
+    text: yellow
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Оставь слово bag на месте, поменяй только цвет.
+explanation:
+  text: Синий по-английски — blue. Исправленная подпись my blue bag означает «мой синий рюкзак».

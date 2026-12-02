@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Где мяч? Выбери предлог.
+  html: <p><strong>Где мяч? Выбери предлог.</strong></p>
+  images:
+  - file: images/ball-in-box.png
+    alt: Из открытой коробки видна верхняя часть красного мяча.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: in
+    correct: true
+  - id: 2
+    text: 'on'
+  - id: 3
+    text: under
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: Коробка закрывает нижнюю часть мяча.
+explanation:
+  text: In — в. Мяч лежит в коробке.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: В школе прозвенел звонок как раз в тот момент, когда Бен назвал своё имя. Как попросить Бена сказать это ещё раз?
+  html: <p>В школе прозвенел звонок как раз в тот момент, когда Бен назвал своё имя. <strong>Как попросить Бена сказать это ещё раз?</strong></p>
+  images:
+  - file: images/new-friends.png
+    alt: Двое детей разговаривают во дворе школы.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Say that again, please.
+    correct: true
+  - id: 2
+    text: Thank you!
+  - id: 3
+    text: My name is Kim.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Найди слово со значением «ещё раз».
+explanation:
+  text: Say that again, please. Слово again показывает, что ты хочешь услышать те же слова ещё раз.

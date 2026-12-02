@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Бен тренируется и хочет сказать, что умеет бегать: «I ___ run». Какое слово вставишь?'
+  html: '<p>Бен тренируется и хочет сказать, что умеет бегать: «I ___ run». <strong>Какое слово вставишь?</strong></p>'
+  images:
+  - file: images/park-run.png
+    alt: Мальчик в красных кроссовках бежит по тропинке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: can
+    correct: true
+  - id: 2
+    text: is
+  - id: 3
+    text: my
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Подумай, что в этом уроке значит «умею».
+explanation:
+  text: I can run означает «я умею бегать». Слово can сообщает об умении.

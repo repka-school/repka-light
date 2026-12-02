@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Представь, что собака на снимке твоя, и расскажи о ней. Собери фразу «У меня есть собака».
+  html: <p>Представь, что собака на снимке твоя, и расскажи о ней. <strong>Собери фразу «У меня есть собака».</strong></p>
+  images:
+  - file: images/dog.png
+    alt: Собака с висячими ушами в бирюзовом ошейнике.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: have
+  - id: 2
+    text: a
+  - id: 3
+    text: dog.
+  - id: 4
+    text: I
+  order:
+  - 4
+  - 1
+  - 2
+  - 3
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Сначала скажи «у меня есть», затем назови одного питомца.
+explanation:
+  text: I have a dog. Часть I have означает «у меня есть», а a dog — «собака».

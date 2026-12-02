@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Перед выходом гость говорит «I see the rain». Какую карточку он описал?
+  html: <p>Перед выходом гость говорит «I see the rain». <strong>Какую карточку он описал?</strong></p>
+  images:
+  - file: images/weather-window.png
+    alt: На трёх карточках нарисованы солнце, дождевая туча с каплями и дерево.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Солнце.
+  - id: 2
+    text: Тучу с каплями.
+    correct: true
+  - id: 3
+    text: Дерево.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Слово после the называет то, что увидел гость.
+explanation:
+  text: Rain — дождь. Для фразы I see the rain подходит туча с каплями.

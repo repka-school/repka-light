@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На празднике Ким отвечает на вопрос о возрасте. Послушай её. Сколько лет Ким?
+  html: <p>На празднике Ким отвечает на вопрос о возрасте. Послушай её. <strong>Сколько лет Ким?</strong></p>
+  images:
+  - file: images/age-party.png
+    alt: Двое детей в праздничных колпачках разговаривают за столом. Рядом лежат подарки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Восемь.
+  - id: 2
+    text: Девять.
+    correct: true
+  - id: 3
+    text: Десять.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Прислушайся к числу между началом ответа и словами о возрасте.
+explanation:
+  text: I am nine years old значит «Мне девять лет». Возраст называет число nine.

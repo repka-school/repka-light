@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег сказала «I go to school by train». Друг понял, что она едет на поезде. Куда она направляется?
+  html: <p>Мег сказала «I go to school by train». Друг понял, что она едет на поезде. <strong>Куда она направляется?</strong></p>
+  images:
+  - file: images/school-ride.png
+    alt: 'Три картинки слева направо: велосипед, автобус и поезд.'
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: В парк.
+  - id: 2
+    text: Домой.
+  - id: 3
+    text: В школу.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Найди в реплике слово после to.
+explanation:
+  text: To school значит «в школу». Слова by train рассказывают только про поезд.

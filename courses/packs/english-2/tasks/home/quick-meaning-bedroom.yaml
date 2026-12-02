@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: bedroom Что это значит?
+  html: <p>bedroom</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: спальня
+    correct: true
+  - id: 2
+    text: кухня
+  - id: 3
+    text: кровать
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Это название комнаты с кроватью.
+explanation:
+  text: Bedroom — «спальня», а bed — «кровать».

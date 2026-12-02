@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I can run. Что это значит?
+  html: <p>I can run.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Я умею плавать.
+  - id: 2
+    text: Я умею прыгать.
+  - id: 3
+    text: Я умею бегать.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Слово после can подсказывает действие.
+explanation:
+  text: I can run. — Я умею бегать. Действие названо словом run.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/wrapped-present.png
+    alt: Закрытая коробка перевязана красной лентой с бантом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: cake
+  - id: 2
+    text: present
+    correct: true
+  - id: 3
+    text: game
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Подумай, что вручают имениннику в нарядной упаковке.
+explanation:
+  text: Коробку с бантом приготовили в подарок. Подарок — present.

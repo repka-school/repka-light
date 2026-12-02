@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Мяч пропал. Собери вопрос «Где мяч?»
+  html: <p>Мяч пропал. <strong>Собери вопрос «Где мяч?»</strong></p>
+  images:
+  - file: images/ball.png
+    alt: Красный мяч, который нужно найти.
+answer:
+  kind: order
+  hide: false
+  options:
+    - id: 1
+      text: the
+    - id: 2
+      text: ball?
+    - id: 3
+      text: Where
+    - id: 4
+      text: is
+  order:
+    - 3
+    - 4
+    - 1
+    - 2
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:where:intro
+  hint:
+    text: Начни со слова, которое превращает фразу в вопрос о месте.
+explanation:
+  text: Where is означает «где». Добавь the ball — «мяч». Получится Where is the ball?

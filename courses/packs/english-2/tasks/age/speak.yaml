@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: На значке твой возраст для игры. Ответь другу, сколько тебе лет.
+  html: <p><strong>На значке твой возраст для игры. Ответь другу, сколько тебе лет.</strong></p>
+  images:
+  - file: images/age-eight.png
+    alt: На круглом значке цифра восемь.

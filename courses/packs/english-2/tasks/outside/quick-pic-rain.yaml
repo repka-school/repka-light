@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-item-rain.png
+    alt: Из серой тучи падают синие капли.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: rain
+    correct: true
+  - id: 2
+    text: sun
+  - id: 3
+    text: tree
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Посмотри, что падает из тучи.
+explanation:
+  text: Капли из тучи — это дождь. Дождь — rain.

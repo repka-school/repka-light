@@ -1,0 +1,584 @@
+title: Английский язык, 2 класс
+description: Научись знакомиться, понимать короткие просьбы, рассказывать о себе и договариваться с друзьями. Послушай образец,
+  попробуй сказать сам и примени знакомые слова в новой ситуации — от школьного класса до дня рождения.
+cover:
+  file: images/cover.png
+  origin: Сгенерировано OpenAI ImageGen для Repka
+tags:
+  topic:
+  - english
+  grade:
+  - 2
+modules:
+- slug: first-words
+  title: Привет! Давай знакомиться
+  lessons:
+  - slug: hello
+    title: Привет! Как тебя зовут?
+    tasks:
+    - hello/intro
+    - hello/quick-pic-arrive
+    - hello/quick-meaning-bye
+    - hello/at-the-door
+    - hello/quick-meaning-ask-name
+    - hello/name-tag
+    - hello/quick-pic-leave
+    - hello/ask-a-name
+    - hello/introduce-kim
+    - hello/quick-meaning-hi
+    - hello/at-the-gate
+    - hello/answer-ben
+    - hello/quick-meaning-ben
+    - hello/morning-hi
+    - hello/name-question
+    - hello/meg-speaks
+    - hello/see-you
+    - hello/listen-message
+    - hello/speak
+  - slug: school
+    title: Что в рюкзаке?
+    tasks:
+    - school/intro
+    - school/quick-pic-pencil
+    - school/quick-meaning-bag
+    - school/which-thing
+    - school/quick-pic-book
+    - school/give-it-back
+    - school/quick-meaning-pencil
+    - school/pack-the-bag
+    - school/show-your-bag
+    - school/quick-pic-bag
+    - school/lost-property
+    - school/draw-a-star
+    - school/quick-meaning-book
+    - school/claim-a-book
+    - school/who-packed-book
+    - school/whose-bag
+    - school/bag-or-book
+    - school/listen-message
+    - school/speak
+  - slug: colours
+    title: Какого цвета мяч?
+    tasks:
+    - colours/intro
+    - colours/quick-pic-blue
+    - colours/quick-meaning-red
+    - colours/pencil-colour
+    - colours/quick-pic-green
+    - colours/find-the-ball
+    - colours/quick-meaning-blue
+    - colours/borrow-a-book
+    - colours/blue-bag
+    - colours/quick-pic-yellow
+    - colours/forgotten-word
+    - colours/two-yellow-words
+    - colours/quick-meaning-green
+    - colours/other-red-word
+    - colours/two-green-books
+    - colours/bag-colour-swap
+    - colours/green-caption
+    - colours/listen-message
+    - colours/speak
+  - slug: numbers
+    title: Раз, два, три, четыре, пять!
+    tasks:
+    - numbers/intro
+    - numbers/quick-pic-two
+    - numbers/quick-meaning-three
+    - numbers/count-the-beats
+    - numbers/quick-pic-five
+    - numbers/one-book
+    - numbers/quick-meaning-one
+    - numbers/pick-the-pencil-box
+    - numbers/two-balls
+    - numbers/quick-pic-four
+    - numbers/three-books
+    - numbers/one-more-clap
+    - numbers/quick-meaning-five
+    - numbers/one-book-ending
+    - numbers/count-back
+    - numbers/ball-word
+    - numbers/three-on-shelf
+    - numbers/listen-message
+    - numbers/speak
+  - slug: pets
+    title: Кто у тебя дома?
+    tasks:
+    - pets/intro
+    - pets/quick-pic-cat
+    - pets/quick-meaning-fish
+    - pets/guess-the-pet
+    - pets/quick-pic-dog
+    - pets/who-has-fish
+    - pets/quick-meaning-cat
+    - pets/photo-caption
+    - pets/my-cat
+    - pets/quick-pic-fish
+    - pets/shelter-window
+    - pets/choose-meow
+    - pets/quick-meaning-have-dog
+    - pets/fish-owner
+    - pets/introduce-my-dog
+    - pets/cat-or-see
+    - pets/dogs-outside
+    - pets/listen-message
+    - pets/speak
+- slug: together
+  title: В гостях и на пикнике
+  lessons:
+  - slug: family
+    title: Знакомься, это моя семья
+    tasks:
+    - family/intro
+    - family/quick-pic-mum
+    - family/quick-meaning-brother
+    - family/dad
+    - family/quick-pic-sister
+    - family/meet-my-sister
+    - family/quick-meaning-she-mum
+    - family/talk-about-mum
+    - family/introduce-brother
+    - family/quick-pic-dad
+    - family/two-captions
+    - family/dad-speaks
+    - family/quick-meaning-sister
+    - family/who-is-she
+    - family/my-mum-photo
+    - family/brother-name
+    - family/family-pair
+    - family/listen-message
+    - family/speak
+  - slug: food
+    title: Что тебе нравится?
+    tasks:
+    - food/intro
+    - food/quick-pic-apple
+    - food/quick-meaning-milk
+    - food/name-fruit
+    - food/quick-pic-banana
+    - food/read-order
+    - food/quick-meaning-like-apples
+    - food/apples
+    - food/like-milk
+    - food/quick-pic-milk
+    - food/who-likes-bananas
+    - food/banana-for-one
+    - food/quick-meaning-banana
+    - food/milk-or-fruit
+    - food/apple-for-one
+    - food/fruit-or-milk
+    - food/banana-taste
+    - food/listen-message
+    - food/speak
+  - slug: play
+    title: Что ты умеешь?
+    tasks:
+    - play/intro
+    - play/quick-pic-swim
+    - play/quick-meaning-jump
+    - play/charades
+    - play/quick-pic-run
+    - play/pool
+    - play/quick-meaning-swim
+    - play/book
+    - play/run
+    - play/quick-pic-read
+    - play/choose-action
+    - play/jump-verb
+    - play/quick-meaning-can-run
+    - play/swim-tiles
+    - play/book-to-action
+    - play/can-or-like
+    - play/read-the-two
+    - play/listen-message
+    - play/speak
+  - slug: where
+    title: Куда закатился мяч?
+    tasks:
+    - where/intro
+    - where/quick-pic-in
+    - where/quick-meaning-on
+    - where/find-box
+    - where/quick-pic-under
+    - where/in-or-under
+    - where/quick-meaning-where-ball
+    - where/follow-clue
+    - where/ask-about-ball
+    - where/quick-pic-on
+    - where/moving-ball
+    - where/missing-box
+    - where/quick-meaning-under
+    - where/find-under
+    - where/on-box-tiles
+    - where/answer-or-ask
+    - where/moving-clue
+    - where/listen-message
+    - where/speak
+  - slug: picnic
+    title: Встречаемся на пикнике
+    tasks:
+    - picnic/intro
+    - picnic/quick-pic-banana
+    - picnic/quick-meaning-thank-you
+    - picnic/pack-a-bag
+    - picnic/quick-pic-milk
+    - picnic/spot-the-snack
+    - picnic/quick-meaning-here-you-are
+    - picnic/picnic-search
+    - picnic/ask-for-apple
+    - picnic/quick-pic-apple
+    - picnic/last-line
+    - picnic/my-ball
+    - picnic/quick-meaning-apple-please
+    - picnic/polite-middle
+    - picnic/bag-or-box
+    - picnic/your-turn
+    - picnic/thank-tiles
+    - picnic/listen-message
+    - picnic/speak
+- slug: at-school
+  title: В классе и на перемене
+  lessons:
+  - slug: classroom
+    title: Что говорит учитель?
+    tasks:
+    - classroom/intro
+    - classroom/quick-pic-door
+    - classroom/quick-meaning-open
+    - classroom/find-the-door
+    - classroom/quick-pic-window
+    - classroom/find-the-board
+    - classroom/quick-meaning-listen
+    - classroom/open-a-book
+    - classroom/hear-the-request
+    - classroom/quick-pic-board
+    - classroom/listen-or-look
+    - classroom/build-open
+    - classroom/quick-meaning-close
+    - classroom/look-at-what
+    - classroom/build-close
+    - classroom/open-or-close
+    - classroom/give-new-direction
+    - classroom/speak
+  - slug: body
+    title: Игра «Дотронься!»
+    tasks:
+    - body/intro
+    - body/quick-pic-nose
+    - body/quick-meaning-leg
+    - body/face-word
+    - body/quick-pic-hand
+    - body/head-or-hand
+    - body/quick-meaning-head
+    - body/hand-or-arm
+    - body/hear-and-point
+    - body/quick-pic-foot
+    - body/foot-or-leg
+    - body/touch-order
+    - body/quick-meaning-hand
+    - body/which-arm
+    - body/leg-label
+    - body/show-my-hand
+    - body/two-leaders
+    - body/speak
+  - slug: clothes
+    title: Что надеть на прогулку?
+    tasks:
+    - clothes/intro
+    - clothes/quick-pic-hat
+    - clothes/quick-meaning-shirt
+    - clothes/find-the-hat
+    - clothes/quick-pic-sock
+    - clothes/shirt-or-coat
+    - clothes/quick-meaning-coat
+    - clothes/one-sock
+    - clothes/hear-get-ready
+    - clothes/quick-pic-shoe
+    - clothes/shoes-for-two
+    - clothes/coat-order
+    - clothes/quick-meaning-sock
+    - clothes/habit-or-command
+    - clothes/own-shirt
+    - clothes/socks-before-shoes
+    - clothes/your-red-coat
+    - clothes/speak
+  - slug: feelings
+    title: Как ты сегодня?
+    tasks:
+    - feelings/intro
+    - feelings/quick-pic-happy
+    - feelings/quick-meaning-hungry
+    - feelings/kite-smiles
+    - feelings/quick-pic-sad
+    - feelings/torn-kite
+    - feelings/quick-meaning-thirsty
+    - feelings/pick-a-snack
+    - feelings/hear-a-friend
+    - feelings/quick-pic-tired
+    - feelings/rest-after-run
+    - feelings/ask-a-friend
+    - feelings/quick-meaning-fine
+    - feelings/fine-answer
+    - feelings/water-not-food
+    - feelings/ask-or-tell
+    - feelings/read-two-friends
+    - feelings/speak
+- slug: my-day
+  title: Мой дом и мой день
+  lessons:
+  - slug: home
+    title: В гостях у Мии
+    tasks:
+    - home/intro
+    - home/quick-pic-bed
+    - home/quick-meaning-kitchen
+    - home/bed
+    - home/quick-pic-chair
+    - home/which-room
+    - home/quick-meaning-bedroom
+    - home/listen-place
+    - home/table
+    - home/quick-pic-table
+    - home/my-bedroom
+    - home/home-message
+    - home/quick-meaning-chair
+    - home/under-table
+    - home/in-kitchen
+    - home/bed-or-bedroom
+    - home/find-book
+    - home/speak
+  - slug: meals
+    title: Что ты хочешь на завтрак?
+    tasks:
+    - meals/intro
+    - meals/quick-pic-egg
+    - meals/quick-meaning-juice
+    - meals/name-breakfast
+    - meals/quick-pic-bread
+    - meals/egg-please
+    - meals/quick-meaning-water
+    - meals/listen-drink
+    - meals/rice-bowl
+    - meals/quick-pic-rice
+    - meals/water-tiles
+    - meals/wanted-now
+    - meals/quick-meaning-want-bread
+    - meals/bread-piece
+    - meals/room-delivery
+    - meals/rice-request
+    - meals/two-orders
+    - meals/speak
+  - slug: school-trail
+    title: Классная игра по станциям
+    tasks:
+    - school-trail/intro
+    - school-trail/quick-pic-pencil
+    - school-trail/quick-meaning-open-door
+    - school-trail/air-the-room
+    - school-trail/quick-pic-hat
+    - school-trail/listen-at-station
+    - school-trail/quick-meaning-touch-head
+    - school-trail/which-limb
+    - school-trail/blue-shirt
+    - school-trail/quick-pic-nose
+    - school-trail/take-a-break
+    - school-trail/music-starts
+    - school-trail/quick-meaning-thirsty
+    - school-trail/sock-or-shoe
+    - school-trail/next-command
+    - school-trail/broken-kite
+    - school-trail/end-of-game
+    - school-trail/speak
+  - slug: day
+    title: От подъёма до сна
+    tasks:
+    - day/intro
+    - day/quick-pic-morning
+    - day/quick-meaning-good-morning
+    - day/morning-hello
+    - day/quick-pic-night
+    - day/get-up
+    - day/quick-meaning-get-up
+    - day/listen-where
+    - day/day-caption
+    - day/quick-pic-sleep
+    - day/school-tiles
+    - day/breakfast-time
+    - day/quick-meaning-good-night
+    - day/night-wish
+    - day/bed-tiles
+    - day/sleep-at-night
+    - day/day-end
+    - day/speak
+  - slug: age
+    title: Сколько тебе лет?
+    tasks:
+    - age/intro
+    - age/quick-pic-six
+    - age/quick-meaning-seven
+    - age/six-apples
+    - age/quick-pic-eight
+    - age/seven-candles
+    - age/quick-meaning-nine
+    - age/listen-age
+    - age/age-question
+    - age/quick-pic-ten
+    - age/eight-card
+    - age/choose-ten
+    - age/quick-meaning-how-old
+    - age/seven-tiles
+    - age/ask-name-or-age
+    - age/old-or-count
+    - age/party-message
+    - age/speak
+- slug: out-together
+  title: Игры, прогулки и праздник
+  lessons:
+  - slug: toys
+    title: Поиграем вместе?
+    tasks:
+    - toys/intro
+    - toys/quick-pic-kite
+    - toys/quick-meaning-bike
+    - toys/kite-label
+    - toys/quick-pic-doll
+    - toys/wheels
+    - toys/quick-meaning-train
+    - toys/find-doll
+    - toys/invite
+    - toys/quick-pic-robot
+    - toys/my-toy
+    - toys/robot-spot
+    - toys/quick-meaning-lets-play
+    - toys/build-bike
+    - toys/whose-train
+    - toys/under-box
+    - toys/pass-kite
+    - toys/speak
+  - slug: outside
+    title: Какая погода в парке?
+    tasks:
+    - outside/intro
+    - outside/quick-pic-tree
+    - outside/quick-meaning-hot
+    - outside/name-tree
+    - outside/quick-pic-rain
+    - outside/sun-window
+    - outside/quick-meaning-cold
+    - outside/hear-forecast
+    - outside/hot-report
+    - outside/quick-pic-sun
+    - outside/rain-card
+    - outside/park-sign
+    - outside/quick-meaning-rain
+    - outside/lost-ball
+    - outside/time-word
+    - outside/choose-clothes
+    - outside/read-two-notes
+    - outside/speak
+  - slug: home-trail
+    title: Утро перед прогулкой
+    tasks:
+    - home-trail/intro
+    - home-trail/quick-pic-coat
+    - home-trail/quick-meaning-nine
+    - home-trail/morning-or-night
+    - home-trail/quick-pic-bed
+    - home-trail/where-is-bag
+    - home-trail/quick-meaning-morning
+    - home-trail/morning-tray
+    - home-trail/invite-age
+    - home-trail/quick-pic-egg
+    - home-trail/two-drinks
+    - home-trail/day-start
+    - home-trail/quick-meaning-some-bread
+    - home-trail/where-to-rest
+    - home-trail/rice-or-egg
+    - home-trail/last-badge
+    - home-trail/bedtime
+    - home-trail/speak
+  - slug: transport
+    title: Как добраться до школы?
+    tasks:
+    - transport/intro
+    - transport/quick-pic-bus
+    - transport/quick-meaning-by-car
+    - transport/boat-sign
+    - transport/quick-pic-boat
+    - transport/choose-car
+    - transport/quick-meaning-walk-school
+    - transport/hear-ride
+    - transport/ride-phrase
+    - transport/quick-pic-car
+    - transport/walk-message
+    - transport/school-trip
+    - transport/quick-meaning-boat
+    - transport/missing-link
+    - transport/where-to
+    - transport/who-walks
+    - transport/park-transfer
+    - transport/speak
+  - slug: help
+    title: Как переспросить и попросить помощи
+    tasks:
+    - help/intro
+    - help/quick-pic-help
+    - help/quick-meaning-thanks
+    - help/hands-full
+    - help/quick-meaning-understand
+    - help/say-it-once-more
+    - help/quick-pic-again
+    - help/sense-of-rule
+    - help/listen-at-school
+    - help/quick-meaning-help
+    - help/help-whom
+    - help/order-repeat
+    - help/quick-meaning-say-again
+    - help/hear-the-problem
+    - help/order-help
+    - help/after-a-favour
+    - help/two-turns
+    - help/speak
+  - slug: party
+    title: У друга день рождения!
+    tasks:
+    - party/intro
+    - party/quick-pic-cake
+    - party/quick-meaning-birthday
+    - party/hello-birthday
+    - party/quick-pic-present
+    - party/gift-label
+    - party/quick-meaning-game
+    - party/hear-request
+    - party/for-you
+    - party/quick-pic-game
+    - party/invite-to-game
+    - party/who-is-guest
+    - party/quick-meaning-for-you
+    - party/where-party
+    - party/age-on-crown
+    - party/ask-for-milk
+    - party/finish-chat
+    - party/speak
+  - slug: friends-trail
+    title: Большая игра для друзей
+    tasks:
+    - friends-trail/intro
+    - friends-trail/quick-pic-bike
+    - friends-trail/quick-meaning-lets-play
+    - friends-trail/whose-gift
+    - friends-trail/quick-pic-kite
+    - friends-trail/weather-bag
+    - friends-trail/quick-meaning-for-you
+    - friends-trail/get-there
+    - friends-trail/what-to-pass
+    - friends-trail/quick-pic-cake
+    - friends-trail/need-to-repeat
+    - friends-trail/choose-game
+    - friends-trail/quick-meaning-ask-help
+    - friends-trail/two-trips
+    - friends-trail/kite-outside
+    - friends-trail/boat-card
+    - friends-trail/hot-or-cold
+    - friends-trail/bday-words
+    - friends-trail/speak

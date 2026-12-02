@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: seven Что это значит?
+  html: <p>seven</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: шесть
+  - id: 2
+    text: девять
+  - id: 3
+    text: семь
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Это число между шестью и восемью.
+explanation:
+  text: Seven — «семь».

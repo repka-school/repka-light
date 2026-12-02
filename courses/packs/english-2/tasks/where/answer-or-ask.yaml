@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен услышал «Where is the ball?» и взялся за поиски. Что именно его спросили?
+  html: <p>Бен услышал «Where is the ball?» и взялся за поиски. <strong>Что именно его спросили?</strong></p>
+  images:
+  - file: images/ball.png
+    alt: Красный мяч, который нужно найти.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Какого цвета мяч?
+  - id: 2
+    text: Где мяч?
+    correct: true
+  - id: 3
+    text: Сколько мячей?
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: Посмотри на первое слово вопроса.
+explanation:
+  text: Where — «где». Вопрос Where is the ball? просит назвать место, где находится мяч.

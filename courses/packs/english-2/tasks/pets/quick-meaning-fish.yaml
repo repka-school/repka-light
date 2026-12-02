@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: fish Что это значит?
+  html: <p>fish</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: собака
+  - id: 2
+    text: кошка
+  - id: 3
+    text: рыба
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Это животное живёт в воде.
+explanation:
+  text: Fish — рыба. У неё есть плавники.

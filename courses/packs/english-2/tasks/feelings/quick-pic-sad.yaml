@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Как он себя чувствует?
+  html: <p><strong>Как он себя чувствует?</strong></p>
+  images:
+  - file: images/quick-feel-sad.png
+    alt: Мальчик опустил голову рядом с порванным воздушным змеем.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: happy
+  - id: 2
+    text: tired
+  - id: 3
+    text: sad
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Посмотри на лицо мальчика и на его змея.
+explanation:
+  text: Мальчик расстроен из-за порванного змея. Ему подходит слово sad — «грустный».

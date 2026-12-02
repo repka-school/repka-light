@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: hand Что это значит?
+  html: <p>hand</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: стопа
+  - id: 2
+    text: кисть руки
+    correct: true
+  - id: 3
+    text: голова
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Этой частью руки ты держишь книгу.
+explanation:
+  text: Hand — кисть руки. Ладонь и пальцы помогают держать вещи.

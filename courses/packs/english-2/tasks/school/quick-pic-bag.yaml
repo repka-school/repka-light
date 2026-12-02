@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/bag.png
+    alt: Синий рюкзак с карманом и лямками.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: book
+  - id: 2
+    text: pencil
+  - id: 3
+    text: bag
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Посмотри на лямки и карман.
+explanation:
+  text: Bag — сумка. На рисунке школьный рюкзак.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия попросила принести одну книгу с полки. Книгу какого цвета ты возьмёшь?
+  html: <p>Мия попросила принести одну книгу с полки. <strong>Книгу какого цвета ты возьмёшь?</strong></p>
+  images:
+  - file: images/three-coloured-books.png
+    alt: На полке три книги. Слева синяя, в середине зелёная, справа жёлтая.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Зелёного.
+    correct: true
+  - id: 2
+    text: Синего.
+  - id: 3
+    text: Жёлтого.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Цвет прозвучит перед названием вещи.
+explanation:
+  text: В просьбе my green book слово green указывает на зелёную книгу.

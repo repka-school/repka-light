@@ -1,0 +1,32 @@
+status: active
+difficulty: easy
+question:
+  text: На полке стоят игрушки гостей. Ким оставила записку «my doll», а Том написал «my robot». Какую игрушку с полки ты
+    вернёшь Тому?
+  html: <p>На полке стоят игрушки гостей. Ким оставила записку «my doll», а Том написал «my robot». <strong>Какую игрушку
+    с полки ты вернёшь Тому?</strong></p>
+  images:
+  - file: images/toy-shelf.png
+    alt: На полке слева направо стоят воздушный змей, робот и кукла.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Куклу.
+  - id: 2
+    text: Воздушного змея.
+  - id: 3
+    text: Робота.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: Каждый гость подписал свою игрушку словами «моя» или «мой».
+explanation:
+  text: Том написал my robot — «мой робот». Ким написала my doll — «моя кукла».

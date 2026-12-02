@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Друг прислал голосовой прогноз. Послушай его. Какую погоду он обещает на сегодня?
+  html: <p>Друг прислал голосовой прогноз. Послушай его. <strong>Какую погоду он обещает на сегодня?</strong></p>
+  images:
+  - file: images/thermometers.png
+    alt: Слева солнце и термометр с высоким столбиком, справа снежинка и термометр с низким столбиком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Жаркую.
+  - id: 2
+    text: Дождливую.
+  - id: 3
+    text: Холодную.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Определи слово о погоде. Картинки помогут вспомнить два прогноза о температуре.
+explanation:
+  text: Друг сказал «It is cold today». Слово cold значит «холодно».

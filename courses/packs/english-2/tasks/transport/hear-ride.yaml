@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким рассказывает о дороге в школу. Послушай её. На чём Ким добирается до школы?
+  html: <p>Ким рассказывает о дороге в школу. Послушай её. <strong>На чём Ким добирается до школы?</strong></p>
+  images:
+  - file: images/school-ride.png
+    alt: 'Три картинки слева направо: велосипед, автобус и поезд.'
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: На автобусе.
+    correct: true
+  - id: 2
+    text: На велосипеде.
+  - id: 3
+    text: На поезде.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: В конце фразы назван транспорт. На рисунке показаны все три варианта.
+explanation:
+  text: Ким сказала «I go to school by bus». После by прозвучало bus — автобус.

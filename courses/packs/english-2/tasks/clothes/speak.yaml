@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Девочка хочет выбежать под дождь. Посоветуй ей надеть пальто.
+  html: <p><strong>Девочка хочет выбежать под дождь. Посоветуй ей надеть пальто.</strong></p>
+  images:
+  - file: images/clothes-outdoors.png
+    alt: Девочка стоит у открытой двери и держит красное пальто. На улице идёт дождь.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/book.png
+    alt: Зелёная книга с закладкой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: pencil
+  - id: 2
+    text: book
+    correct: true
+  - id: 3
+    text: bag
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: У этого предмета есть страницы.
+explanation:
+  text: Book — книга. Ты можешь открыть её и читать.

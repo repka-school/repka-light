@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'После уроков Бен уходит домой. Он говорит тебе: «Goodbye!» Что ты ответишь на прощание?'
+  html: '<p>После уроков Бен уходит домой. Он говорит тебе: «Goodbye!» <strong>Что ты ответишь на прощание?</strong></p>'
+  images:
+  - file: images/school-goodbye.png
+    alt: Мальчик с рюкзаком вышел за школьные ворота и машет девочке, которая осталась во дворе.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Hello!
+  - id: 2
+    text: Bye!
+    correct: true
+  - id: 3
+    text: Hi!
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Представь, как Бен машет рукой и уходит за ворота.
+explanation:
+  text: Бен прощается. Ответь ему «Bye!» — «Пока!». Так вы оба попрощались.

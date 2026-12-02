@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты выбираешь подпись для рисунка. Как называется эта мебель?
+  html: <p>Ты выбираешь подпись для рисунка. <strong>Как называется эта мебель?</strong></p>
+  images:
+  - file: images/home-bed.png
+    alt: Кровать с подушкой и красным покрывалом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: bed
+    correct: true
+  - id: 2
+    text: table
+  - id: 3
+    text: chair
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: На этом предмете спят.
+explanation:
+  text: Кровать — bed. Слово bedroom называет комнату, в которой обычно стоит кровать.

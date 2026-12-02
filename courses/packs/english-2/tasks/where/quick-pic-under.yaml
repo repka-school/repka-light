@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Где мяч? Выбери предлог.
+  html: <p><strong>Где мяч? Выбери предлог.</strong></p>
+  images:
+  - file: images/ball-under-box.png
+    alt: Коробка находится над красным мячом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: in
+  - id: 2
+    text: under
+    correct: true
+  - id: 3
+    text: 'on'
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: 'Посмотри, что находится выше: мяч или коробка.'
+explanation:
+  text: Under — под. Мяч под коробкой.

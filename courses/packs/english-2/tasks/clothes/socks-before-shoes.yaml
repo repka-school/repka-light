@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен уже надел носки. На выходе друг говорит «Put on your shoes». Что ещё осталось сделать?
+  html: <p>Бен уже надел носки. На выходе друг говорит «Put on your shoes». <strong>Что ещё осталось сделать?</strong></p>
+  images:
+  - file: images/clothes-rail.png
+    alt: Разложены шляпа, рубашка, пальто, носки и ботинки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Надеть носки.
+  - id: 2
+    text: Надеть пальто.
+  - id: 3
+    text: Надеть ботинки.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Носки уже надеты. Прислушайся к названию того, что надевают поверх них.
+explanation:
+  text: Put on your shoes. Ботинки — shoes. Их надевают поверх носков.

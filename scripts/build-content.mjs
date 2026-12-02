@@ -11,6 +11,7 @@ import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
 import { Transformer } from "@napi-rs/image";
 import { escapeHtml, parseMarkup, renderMarkup } from "./content-markup.mjs";
+import { readPronunciations } from "./pronunciation.mjs";
 import { presentOptions } from "./content-options.mjs";
 import { drillCards } from "./drill-content.mjs";
 
@@ -206,9 +207,9 @@ function readPack(packDir, packId, base, allowEditorialNotes) {
     }
 
     const answer = task.answer;
-    if (!answer || !["single", "multi"].includes(answer.kind)) throw new Error(`${where}: unknown answer kind ${answer?.kind}`);
+    if (!answer || !["single", "multi", "order"].includes(answer.kind)) throw new Error(`${where}: unknown answer kind ${answer?.kind}`);
     const options = answer.options ?? [];
-    if (options.length < 2 || options.length > LETTERS.length) throw new Error(`${where}: ${options.length} options`);
+    if (options.length < 2 || (answer.kind !== "order" && options.length > LETTERS.length)) throw new Error(`${where}: ${options.length} options`);
     // Saved answers are kept as whole numbers; any other id would not come back after a reload.
     if (options.some((o) => !Number.isInteger(o.id))) throw new Error(`${where}: an option id that is not a whole number`);
     if (options.some((o) => o.id < 1 || !Number.isSafeInteger(o.id))) throw new Error(`${where}: an option id outside the supported range`);
@@ -223,10 +224,23 @@ function readPack(packDir, packId, base, allowEditorialNotes) {
     } else if (options.some((o) => !String(o.text ?? "").trim())) {
       throw new Error(`${where}: an option without text`);
     }
-    const correct = options.filter((o) => o.correct).map((o) => o.id);
+    const ordered = answer.kind === "order";
+    if (ordered) {
+      const ids = new Set(options.map((option) => option.id));
+      if (!Array.isArray(answer.order) || answer.order.length !== ids.size ||
+          new Set(answer.order).size !== ids.size || answer.order.some((id) => !ids.has(id))) {
+        throw new Error(`${where}: order must use every option id exactly once`);
+      }
+      if (answerPicture || answer.hide || options.some((option) => option.correct !== undefined || typeof option.text !== "string")) {
+        throw new Error(`${where}: order needs visible text tiles and one ordered key`);
+      }
+    } else if (answer.order !== undefined) {
+      throw new Error(`${where}: only an order answer has an ordered key`);
+    }
+    const correct = ordered ? answer.order : options.filter((o) => o.correct).map((o) => o.id);
     if (correct.length === 0 || (answer.kind === "single" && correct.length !== 1)) throw new Error(`${where}: ${correct.length} right options for a ${answer.kind} answer`);
     const nodes = readMarkup(task.question, where);
-    const choices = presentOptions(nodes, options.map((o, i) => ({ id: o.id, label: labels[i] || LETTERS[i], text: String(o.text ?? "") })), { where, picture: answerPicture });
+    const choices = presentOptions(ordered ? null : nodes, options.map((o, i) => ({ id: o.id, label: ordered ? String(o.id) : labels[i] || LETTERS[i], text: String(o.text ?? "") })), { where, picture: answerPicture });
     const hideOptions = answer.hide === true;
     if (hideOptions && choices.some(({ html }) => !html)) throw new Error(`${where}: options cannot be hidden when shown in the question`);
     const hint = task.learning?.hint;
@@ -247,10 +261,10 @@ function readPack(packDir, packId, base, allowEditorialNotes) {
   const writeMedia = (put) => {
     for (const [file, bytes] of media) put(path.join("media", packId, file), bytes);
   };
-  return { packDir, card, image, body, writeMedia };
+  return { packDir, card, image, body, writeMedia, pronunciations: readPronunciations(packDir, packId, base, media) };
 }
 
-function coursesOf(packId, { packDir, image, body }, cardFor, courseFile) {
+function coursesOf(packId, { packDir, image, body, pronunciations }, cardFor, courseFile) {
   const coursesDir = path.join(packDir, "courses");
   const courseFiles = courseFile ? [courseFile] : fs.existsSync(coursesDir) ? fs.readdirSync(coursesDir) : [];
   return courseFiles.filter((f) => f.endsWith(".yaml")).sort().map((name) => {
@@ -281,7 +295,7 @@ function coursesOf(packId, { packDir, image, body }, cardFor, courseFile) {
         }
         const cards = (lesson.tasks ?? []).map((taskId) => cardFor(packId, taskId)).filter(Boolean);
         if (!cards.some((c) => c.kind === "question")) throw new Error(`${slug}/${lesson.slug}: a lesson without questions`);
-        return { slug: lesson.slug, title: lesson.title, cards };
+        return { slug: lesson.slug, title: lesson.title, cards, ...(pronunciations && { audio: pronunciations.lessonAudio(cards) }) };
       }),
     }));
     if (lessonSlugs.size === 0) throw new Error(`${slug}: a course without lessons`);
@@ -291,6 +305,7 @@ function coursesOf(packId, { packDir, image, body }, cardFor, courseFile) {
       description: source.description ?? "",
       cover: source.cover?.file ? image(source.cover.file, slug) : null,
       ...(coverPicture ? { coverPicture } : {}),
+      ...(pronunciations?.voice && { audioVoice: pronunciations.voice }),
       grades: (source.tags?.grade ?? []).map(String),
       modules,
     };
@@ -420,17 +435,23 @@ export function buildContent({ root, out, base = "/", selection, allowEditorialN
   }
   for (const course of courses) {
     const source = sources.get(course.slug);
+    const credits = new Map();
     const modules = course.modules.map((module) => ({
       ...module,
       lessons: module.lessons.map((lesson) => {
-        put(path.join("lessons", course.slug, `${lesson.slug}.json`), JSON.stringify(lesson));
+        if (!course.audioVoice) {
+          for (const recording of lesson.audio ?? []) credits.set(recording.src, recording);
+        }
+        const audio = lesson.audio?.map(({ word, src }) => ({ word, src }));
+        put(path.join("lessons", course.slug, `${lesson.slug}.json`), JSON.stringify({ ...lesson, audio }));
         const questions = lesson.cards.filter((card) => card.kind === "question").map(({ id, points }) => ({ id, points }));
         const drill = lesson.cards.find((card) => card.kind === "drill");
-        const theoryCount = lesson.cards.filter((card) => card.kind === "theory").length;
-        return { slug: lesson.slug, title: lesson.title, questions, theoryCount, ...(drill ? { drill: drill.id } : {}) };
+        const theoryCount = lesson.cards.filter((card) => card.kind === "theory" && !card.speakingModel).length;
+        const speakingCount = lesson.cards.filter((card) => card.speakingModel).length;
+        return { slug: lesson.slug, title: lesson.title, questions, theoryCount, ...(speakingCount && { speakingCount }), ...(drill ? { drill: drill.id } : {}) };
       }),
     }));
-    put(path.join("courses", `${course.slug}.json`), JSON.stringify({ ...course, modules, ...(source ? { source } : {}) }));
+    put(path.join("courses", `${course.slug}.json`), JSON.stringify({ ...course, modules, ...(source ? { source } : {}), ...(credits.size && { audioCredits: [...credits.values()].sort((a, b) => a.word.localeCompare(b.word, "en")) }) }));
   }
   // In a folder of their own, so a program and a course may share a slug.
   for (const program of programs) put(path.join("programs", `${program.slug}.json`), JSON.stringify(program));

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери подпись, которая подходит к картинке.
+  images:
+  - file: images/ball.png
+    alt: Красный мяч.
+  html: <p><strong>Выбери подпись, которая подходит к картинке.</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: a red ball
+    correct: true
+  - id: 2
+    text: a blue ball
+  - id: 3
+    text: a red bag
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Проверь обе части подписи. Совпадает ли цвет? А сама вещь?
+explanation:
+  text: На рисунке красный мяч. Red передаёт цвет, ball называет вещь. Вместе — «a red ball».

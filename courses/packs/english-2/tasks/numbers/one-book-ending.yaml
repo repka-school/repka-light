@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'На полке одна книга. Ник сосчитал её: «I see one ___». Каким словом закончить фразу?'
+  html: '<p>На полке одна книга. Ник сосчитал её: «I see one ___». <strong>Каким словом закончить фразу?</strong></p>'
+  images:
+  - file: images/book.png
+    alt: Одна закрытая книга.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: book
+    correct: true
+  - id: 2
+    text: balls
+  - id: 3
+    text: books
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: После «одна» нужно название одного предмета.
+explanation:
+  text: I see one book — «Я вижу одну книгу». Для одной книги подойдёт book.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери действие.
+  html: <p><strong>Выбери действие.</strong></p>
+  images:
+  - file: images/quick-day-sleep.png
+    alt: Ребёнок лежит под одеялом с закрытыми глазами, голова на подушке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: run
+  - id: 2
+    text: jump
+  - id: 3
+    text: sleep
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Глаза закрыты, голова на подушке.
+explanation:
+  text: Ребёнок спит. Спать по-английски sleep.

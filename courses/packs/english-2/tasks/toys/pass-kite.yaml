@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На площадке друг попросил воздушного змея. Ты передаёшь ему игрушку. Что ты скажешь, протягивая её?
+  html: <p>На площадке друг попросил воздушного змея. Ты передаёшь ему игрушку. <strong>Что ты скажешь, протягивая её?</strong></p>
+  images:
+  - file: images/toy-shelf.png
+    alt: На полке слева направо стоят воздушный змей, робот и кукла.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: What is your name?
+  - id: 2
+    text: Let's play!
+  - id: 3
+    text: Here you are!
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Ты уже понял просьбу и отдаёшь вещь. Вспомни, что говорят, передавая угощение.
+explanation:
+  text: Here you are! означает «Вот, держи!» Так можно передать и угощение, и игрушку.

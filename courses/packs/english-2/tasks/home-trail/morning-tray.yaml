@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Перед тобой три подноса. Послушай, что попросил Бен на завтрак. Какой поднос выберешь?
+  html: <p>Перед тобой три подноса. Послушай, что попросил Бен на завтрак. <strong>Какой поднос выберешь?</strong></p>
+  images:
+  - file: images/meals-flavours.png
+    alt: На отдельных подносах лежат кусок хлеба, варёное яйцо и миска риса.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: С хлебом.
+    correct: true
+  - id: 2
+    text: С яйцом.
+  - id: 3
+    text: С рисом.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Прослушай просьбу до конца. Все три блюда есть на рисунке.
+explanation:
+  text: Бен говорит I want some bread — «Я хочу хлеба».

@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Теперь ты ведущий в игре. Собери команду «Дотронься до своего носа».
+  html: <p>Теперь ты ведущий в игре. <strong>Собери команду «Дотронься до своего носа».</strong></p>
+  images:
+  - file: images/body-touch-nose.png
+    alt: Девочка касается пальцем кончика своего носа.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: nose.
+  - id: 2
+    text: Touch
+  - id: 3
+    text: your
+  order:
+  - 2
+  - 3
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:body:intro
+  hint:
+    text: Сначала скажи, что сделать. Затем уточни, до чего дотронуться.
+explanation:
+  text: Touch your nose. В команде другу нужно your — «своего».

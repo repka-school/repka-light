@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/pencil.png
+    alt: Острый жёлтый карандаш с розовым ластиком.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: pencil
+    correct: true
+  - id: 2
+    text: bag
+  - id: 3
+    text: book
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: Этим предметом можно рисовать.
+explanation:
+  text: Pencil — карандаш. У него заточенный кончик.

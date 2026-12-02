@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Кто в рамке у Мии?
+  html: <p><strong>Кто в рамке у Мии?</strong></p>
+  images:
+  - file: images/quick-family-sister.png
+    alt: Мия отмечена подписью. Рядом с ней в ряду детей рамкой выделена другая девочка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: mum
+  - id: 2
+    text: dad
+  - id: 3
+    text: sister
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: Две девочки в нижнем ряду — дети одних родителей.
+explanation:
+  text: Sister — сестра. В рамке другая дочка тех же родителей.

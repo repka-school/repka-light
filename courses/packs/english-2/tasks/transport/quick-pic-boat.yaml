@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови транспорт.
+  html: <p><strong>Назови транспорт.</strong></p>
+  images:
+  - file: images/river-boat.png
+    alt: Небольшое судно с мачтой и парусами плывёт по воде.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: car
+  - id: 2
+    text: bus
+  - id: 3
+    text: boat
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Посмотри, есть ли у транспорта колёса или парус.
+explanation:
+  text: Лодка на воде — boat.

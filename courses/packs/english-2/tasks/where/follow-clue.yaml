@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: В записке подсказка «It is on the box». Где будешь искать мяч?
+  html: <p>В записке подсказка «It is on the box». <strong>Где будешь искать мяч?</strong></p>
+  images:
+  - file: images/three-hiding-places.png
+    alt: Три возможных места. На первом рисунке мяч в коробке, на втором под коробкой, на третьем на коробке.
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: На коробке
+      correct: true
+    - id: 2
+      text: Внутри коробки
+    - id: 3
+      text: Под коробкой
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:where:intro
+  hint:
+    text: Слово о месте стоит сразу после It is.
+explanation:
+  text: On значит «на». По этой подсказке мяч ищи на коробке.

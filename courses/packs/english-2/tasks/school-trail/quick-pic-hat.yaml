@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Что на голове?
+  html: <p><strong>Что на голове?</strong></p>
+  images:
+  - file: images/clothes-sun-hat.png
+    alt: На голове у ребёнка жёлтая шляпа с широкими полями.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: coat
+  - id: 2
+    text: sock
+  - id: 3
+    text: hat
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Посмотри, что надето на голову.
+explanation:
+  text: Шляпу на голове ребёнка можно назвать словом hat.

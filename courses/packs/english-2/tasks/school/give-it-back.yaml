@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'Ким заглядывает под парту и говорит: «This is my pencil». О чём говорит Ким?'
+  html: '<p>Ким заглядывает под парту и говорит: «This is my pencil». <strong>О чём говорит Ким?</strong></p>'
+  images:
+  - file: images/looking-under-desk.png
+    alt: Девочка заглядывает под парту. Между ножками парты на полу лежит бирюзовый карандаш.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: о своём карандаше
+    correct: true
+  - id: 2
+    text: о своём рюкзаке
+  - id: 3
+    text: о своей книге
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: В конце английской фразы стоит название вещи. Представь, для чего она нужна.
+explanation:
+  text: «My pencil» значит «мой карандаш». Ким узнала свой карандаш.

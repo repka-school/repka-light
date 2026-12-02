@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Перед пикником Мия говорит «I have a ball», а Бен — «I have a bag». Ты хочешь поиграть в мяч. У кого попросишь мяч?
+  html: <p>Перед пикником Мия говорит «I have a ball», а Бен — «I have a bag». Ты хочешь поиграть в мяч. <strong>У кого попросишь мяч?</strong></p>
+  images:
+  - file: images/three-picnic-things.png
+    alt: Три вещи рядом. Слева книга, посередине сумка, справа мяч.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: у Бена
+  - id: 2
+    text: у Мии
+    correct: true
+  - id: 3
+    text: у обоих
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: Найди реплику со словом, которым называют мяч.
+explanation:
+  text: Мия говорит I have a ball — «У меня есть мяч». Бен упомянул bag, рюкзак.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Кто в рамке у Мии?
+  html: <p><strong>Кто в рамке у Мии?</strong></p>
+  images:
+  - file: images/quick-family-mum.png
+    alt: На схеме семьи Мии рамкой выделена женщина в верхнем ряду родителей.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: dad
+  - id: 2
+    text: mum
+    correct: true
+  - id: 3
+    text: sister
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:family:intro
+  hint:
+    text: В верхнем ряду родители Мии. Кого выделили рамкой?
+explanation:
+  text: Mum — мама. В верхнем ряду выделена мама Мии.

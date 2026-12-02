@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: bag Что это значит?
+  html: <p>bag</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: книга
+  - id: 2
+    text: карандаш
+  - id: 3
+    text: рюкзак
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: В эту вещь кладут школьные принадлежности.
+explanation:
+  text: Bag — сумка. В школе так можно назвать рюкзак.

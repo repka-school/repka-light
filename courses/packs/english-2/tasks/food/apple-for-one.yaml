@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Для одного яблока нужна подпись из двух слов. Собери подпись «одно яблоко», начав с короткого слова перед apple.
+  html: <p>Для одного яблока нужна подпись из двух слов. <strong>Собери подпись «одно яблоко», начав с короткого слова перед apple.</strong></p>
+  images:
+  - file: images/apple.png
+    alt: Красное яблоко.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: apple
+  - id: 2
+    text: an
+  order:
+  - 2
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Слово apple начинается с гласного звука. Вспомни, что стоит перед ним в образце урока.
+explanation:
+  text: An apple — одно яблоко. Перед начальным гласным звуком в слове apple говорят an.

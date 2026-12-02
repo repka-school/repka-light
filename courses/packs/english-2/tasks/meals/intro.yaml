@@ -1,0 +1,25 @@
+kind: theory
+status: active
+learning:
+  title: У стола за завтраком
+  subject: english
+blocks:
+- kind: image
+  file: images/meals-breakfast.png
+  alt: За завтраком ребёнок наливает воду в стакан. Рядом на тарелке лежат хлеб и яйца.
+- kind: says
+  text: Утреннюю еду называют breakfast — завтрак. За столом можно сказать, чего ты хочешь сейчас. I want означает «я хочу», а знакомое I like
+    — «мне нравится».
+- kind: image
+  file: images/meals-flavours.png
+  alt: На отдельных подносах лежат кусок хлеба, варёное яйцо и миска риса.
+- kind: says
+  text: Слева кусок хлеба — bread. В середине яйцо — egg. Справа миска риса — rice. Одно яйцо — an egg. Чтобы попросить его, скажи «An egg, please».
+- kind: image
+  file: images/meals-drinks.png
+  alt: Рядом стоят прозрачный стакан воды, стакан апельсинового сока с долькой апельсина и бутылка молока.
+- kind: says
+  text: Water — вода, juice — сок, milk — молоко. Скажи «I want some water» — «Я хочу воды». Вместо water подставь juice, bread или rice.
+- kind: try
+  text: Ты хочешь хлеба. Как закончить «I want some…»?
+  answer: I want some bread. Чтобы попросить хлеб за столом, также можно сказать «Some bread, please».

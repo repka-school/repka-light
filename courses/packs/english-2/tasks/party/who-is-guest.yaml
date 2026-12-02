@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия представляет гостя словами «This is my friend». Кого Мия представила?
+  html: <p>Мия представляет гостя словами «This is my friend». <strong>Кого Мия представила?</strong></p>
+  images:
+  - file: images/party-friends.png
+    alt: Двое детей на празднике рядом со столом с угощением.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Своего брата.
+  - id: 2
+    text: Своего друга.
+    correct: true
+  - id: 3
+    text: Своего папу.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Реши по последнему слову Мии. Родственники и друзья названы разными словами.
+explanation:
+  text: Friend — друг или подруга. Здесь Мия знакомит нас с другом. Для брата она сказала бы brother.

@@ -1,4 +1,5 @@
-import { useEffect, useRef, type ComponentProps } from "react";
+import { EnglishLesson, markEnglishHtml } from "./LessonText";
+import { useContext, useEffect, useMemo, useRef, type ComponentProps } from "react";
 import { t } from "@/strings";
 import { remeasure } from "../hooks/remeasure";
 import { drawnIn } from "../lib/illustrationScale";
@@ -71,6 +72,8 @@ function markCallouts(root: HTMLElement) {
 export function RichBody({ html, zoomLabel, brokenLabel, formulaLabel, tableLabel, className, as: Tag = "div", ...props }: RichBodyProps) {
   const ref = useRef<HTMLDivElement>(null);
   const dialog = useIllustrationDialog();
+  const bilingual = useContext(EnglishLesson);
+  const markup = useMemo(() => bilingual ? markEnglishHtml(html) : html, [html, bilingual]);
   useEffect(() => {
     const root = ref.current;
     if (!root) return;
@@ -97,7 +100,7 @@ export function RichBody({ html, zoomLabel, brokenLabel, formulaLabel, tableLabe
         button.replaceWith(note);
       };
     });
-  }, [html, zoomLabel, brokenLabel, dialog]);
+  }, [markup, zoomLabel, brokenLabel, dialog]);
   useEffect(() => {
     const root = ref.current;
     if (!root) return;
@@ -111,6 +114,6 @@ export function RichBody({ html, zoomLabel, brokenLabel, formulaLabel, tableLabe
 
     const targets = boxes.flatMap(({ box }) => (box.firstElementChild ? [box, box.firstElementChild] : [box]));
     return remeasure(() => boxes.forEach(({ box, role, label }) => markBox(box, role, label)), targets);
-  }, [html, formulaLabel, tableLabel]);
-  return <Tag ref={ref} className={cn("rich-body", className)} dangerouslySetInnerHTML={{ __html: html }} {...props} />;
+  }, [markup, formulaLabel, tableLabel]);
+  return <Tag ref={ref} className={cn("rich-body", className)} dangerouslySetInnerHTML={{ __html: markup }} {...props} />;
 }

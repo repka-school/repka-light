@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Мия убрала пустой стакан в сторону. Сейчас ей хочется яблоко, потому что она проголодалась. Собери слова Мии.
+  html: <p>Мия убрала пустой стакан в сторону. Сейчас ей хочется яблоко, потому что она проголодалась. <strong>Собери слова Мии.</strong></p>
+  images:
+  - file: images/feelings-break.png
+    alt: На столе стакан воды, яблоко и закрытая книга.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: I
+  - id: 2
+    text: hungry.
+  - id: 3
+    text: am
+  order:
+  - 1
+  - 3
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Начни с двух слов для рассказа о себе и добавь слово про голод.
+explanation:
+  text: I am hungry. Мия голодна. Если бы ей хотелось пить, она сказала бы I am thirsty.

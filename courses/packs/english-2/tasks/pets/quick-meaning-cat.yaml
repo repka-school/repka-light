@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: cat Что это значит?
+  html: <p>cat</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: кошка
+    correct: true
+  - id: 2
+    text: рыба
+  - id: 3
+    text: собака
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Это животное умеет мяукать.
+explanation:
+  text: Cat — кошка. Она мяукает.

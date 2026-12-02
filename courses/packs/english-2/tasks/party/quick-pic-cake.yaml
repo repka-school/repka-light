@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/birthday-cake.png
+    alt: Круглый торт покрыт кремом. Сверху горит свечка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: cake
+    correct: true
+  - id: 2
+    text: present
+  - id: 3
+    text: game
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Посмотри на крем и свечку сверху.
+explanation:
+  text: На день рождения свечку ставят на торт. Торт — cake.

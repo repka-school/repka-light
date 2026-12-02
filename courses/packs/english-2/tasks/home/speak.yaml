@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Покажи гостю комнату, где ты спишь. Скажи, что это твоя спальня.
+  html: <p><strong>Покажи гостю комнату, где ты спишь. Скажи, что это твоя спальня.</strong></p>
+  images:
+  - file: images/quick-review-bed.png
+    alt: В комнате у окна стоит кровать.

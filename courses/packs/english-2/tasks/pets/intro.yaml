@@ -1,0 +1,20 @@
+kind: theory
+status: active
+learning:
+  title: Знакомься с питомцами
+  subject: english
+blocks:
+- kind: try
+  title: Вспомни
+  text: Представь двух кошек. Каким английским числом начнёшь?
+  answer: Two. Теперь узнаем, как рассказать и про одного питомца.
+- kind: image
+  file: images/dog-and-fish.png
+  alt: Слева собака, справа в аквариуме плавает рыбка.
+- kind: says
+  text: «I have a cat», — говорит Мег. У неё есть кошка! Кошка или кот — cat, собака — dog, а рыбка — fish.
+- kind: says
+  text: Теперь твоя очередь. После «I have a» поставь название одного питомца. «I have a dog» значит «У меня есть собака».
+- kind: try
+  text: Представь, что у тебя в аквариуме рыбка. Что ты скажешь?
+  answer: I have a fish. — У меня есть рыбка.

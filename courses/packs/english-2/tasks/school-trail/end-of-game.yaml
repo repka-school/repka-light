@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты заканчиваешь игру у окна. Сначала скажи другу вслух «Закрой окно». С какой командой совпали твои слова?
+  html: <p>Ты заканчиваешь игру у окна. Сначала скажи другу вслух «Закрой окно». <strong>С какой командой совпали твои слова?</strong></p>
+  images:
+  - file: images/classroom-room.png
+    alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Close the door.
+  - id: 2
+    text: Open the window.
+  - id: 3
+    text: Close the window.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Выбери именно просьбу закрыть окно.
+explanation:
+  text: Close the window. В этой команде нужны сразу close — «закрой» и window — «окно».

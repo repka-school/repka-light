@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Thank you! Что это значит?
+  html: <p>Thank you!</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Спасибо!
+    correct: true
+  - id: 2
+    text: Вот, держи!
+  - id: 3
+    text: Пока!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: Эти слова говорят в благодарность за угощение.
+explanation:
+  text: Thank you! — Спасибо! Так благодарят друга.

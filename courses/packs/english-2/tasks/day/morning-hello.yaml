@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен пришёл на первый урок утром. Он хочет пожелать учителю доброго утра. Что он скажет?
+  html: <p>Бен пришёл на первый урок утром. Он хочет пожелать учителю доброго утра. <strong>Что он скажет?</strong></p>
+  images:
+  - file: images/day-leaving.png
+    alt: Утром ребёнок с рюкзаком выходит из дома. Взрослый машет ему на прощание.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Good night!
+  - id: 2
+    text: Good morning!
+    correct: true
+  - id: 3
+    text: Thank you!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Найди пожелание, в котором названо утро.
+explanation:
+  text: Good morning! — «Доброе утро!» Morning означает «утро».

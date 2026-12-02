@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Друг написал «I am at home». Что ты теперь знаешь о друге?
+  html: <p>Друг написал «I am at home». <strong>Что ты теперь знаешь о друге?</strong></p>
+  images:
+  - file: images/home-visit.png
+    alt: Двое детей стоят возле открытой двери дома. Один приглашает другого войти.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Он дома.
+    correct: true
+  - id: 2
+    text: Он идёт в школу.
+  - id: 3
+    text: Он ищет книгу.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Найди в сообщении слова о месте.
+explanation:
+  text: At home означает «дома». I am at home — «Я дома».

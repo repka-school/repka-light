@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты положил змея под коробку. Друг ищет его и спрашивает, где он. Как ты ответишь?
+  html: <p>Ты положил змея под коробку. Друг ищет его и спрашивает, где он. <strong>Как ты ответишь?</strong></p>
+  images:
+  - file: images/red-kite.png
+    alt: Красно-жёлтый воздушный змей с хвостом и бантом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: It is in the box.
+  - id: 2
+    text: It is under the box.
+    correct: true
+  - id: 3
+    text: It is on the box.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Представь, с какой стороны коробки лежит игрушка.
+explanation:
+  text: Under значит «под». Другу поможет подсказка It is under the box.

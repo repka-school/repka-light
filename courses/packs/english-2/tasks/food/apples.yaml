@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Нина хочет сказать, что любит такие фрукты. Как закончить «I like ___»?
+  images:
+  - file: images/apple.png
+    alt: Красное яблоко.
+  html: <p>Нина хочет сказать, что любит такие фрукты. <strong>Как закончить «I like ___»?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: apples
+      correct: true
+    - id: 2
+      text: bananas
+    - id: 3
+      text: milk
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:food:intro
+  hint:
+    text: Сначала посмотри, какой это фрукт. Нина говорит обо всех таких фруктах.
+explanation:
+  text: На рисунке яблоко. Когда говоришь, что любишь яблоки, скажи apples. Вся фраза — I like apples.

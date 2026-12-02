@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: После урока у вешалки осталась твоя рубашка. Собери фразу «Это моя рубашка».
+  html: <p>После урока у вешалки осталась твоя рубашка. <strong>Собери фразу «Это моя рубашка».</strong></p>
+  images:
+  - file: images/clothes-rail.png
+    alt: Разложены шляпа, рубашка, пальто, носки и ботинки.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: is
+  - id: 2
+    text: shirt.
+  - id: 3
+    text: my
+  - id: 4
+    text: This
+  order:
+  - 4
+  - 1
+  - 3
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Вспомни фразу про свою школьную вещь и замени её название.
+explanation:
+  text: This is my shirt. Показывая свою вещь, скажи my.

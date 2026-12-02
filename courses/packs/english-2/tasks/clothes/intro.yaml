@@ -1,0 +1,18 @@
+kind: theory
+status: active
+learning:
+  title: Собираемся на прогулку
+  subject: english
+blocks:
+- kind: image
+  file: images/clothes-rail.png
+  alt: Разложены шляпа, рубашка, пальто, носки и ботинки.
+- kind: says
+  text: Вот одежда для прогулки. На голову надевают шляпу — a hat. Рубашка — a shirt, а пальто — a coat. Найди все три вещи на картинке.
+- kind: says
+  text: На ступню сначала надевают носок — a sock, сверху — ботинок, a shoe. Когда говоришь про оба носка или ботинка, получатся socks и shoes.
+- kind: says
+  text: «Put on your coat» — «Надень пальто». Слова put on работают вместе. А о том, что обычно носишь, можно сказать «I wear a hat» — «Я ношу шляпу».
+- kind: try
+  text: Ты обуваешься перед выходом. Друг подсказывает «Put on your shoes». Что нужно надеть?
+  answer: Ботинки. Shoes — это обувь, которую надевают поверх носков.

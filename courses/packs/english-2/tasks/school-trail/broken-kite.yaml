@@ -1,0 +1,32 @@
+status: active
+difficulty: easy
+question:
+  text: У одного ребёнка порвался змей. Второй показывает своего целого змея и улыбается. Какими словами ребёнок с порванным
+    змеем может сказать, что ему грустно?
+  html: <p>У одного ребёнка порвался змей. Второй показывает своего целого змея и улыбается. <strong>Какими словами ребёнок
+    с порванным змеем может сказать, что ему грустно?</strong></p>
+  images:
+  - file: images/feelings-faces.png
+    alt: Слева ребёнок улыбается с целым воздушным змеем, справа другой ребёнок грустит рядом с порванным змеем.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I am sad.
+    correct: true
+  - id: 2
+    text: I am happy.
+  - id: 3
+    text: I am thirsty.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Выбери фразу о грусти.
+explanation:
+  text: Sad значит «грустный». Ребёнок может сказать I am sad.

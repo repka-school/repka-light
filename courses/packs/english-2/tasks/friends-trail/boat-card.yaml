@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Для другой игры Бен написал by boat, а Ким написала by car. Что нарисуешь на карточке Бена?
+  html: <p>Для другой игры Бен написал by boat, а Ким написала by car. <strong>Что нарисуешь на карточке Бена?</strong></p>
+  images:
+  - file: images/ride-choices.png
+    alt: 'Три картинки слева направо: красный автобус, зелёная машина, парусная лодка.'
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Лодку.
+    correct: true
+  - id: 2
+    text: Машину.
+  - id: 3
+    text: Автобус.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: На карточках одинаковое первое слово. Сравни вторые.
+explanation:
+  text: У Бена написано by boat — «на лодке». Car — машина, её выбрала Ким.

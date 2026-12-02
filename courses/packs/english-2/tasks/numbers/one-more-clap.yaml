@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен хлопнул четыре раза. Ты добавляешь ещё один хлопок и считаешь дальше. Какое число ты скажешь?
+  html: <p>Бен хлопнул четыре раза. Ты добавляешь ещё один хлопок и считаешь дальше. <strong>Какое число ты скажешь?</strong></p>
+  images:
+  - file: images/clapping.png
+    alt: Мальчик хлопает в ладоши на уроке музыки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: four
+  - id: 2
+    text: five
+    correct: true
+  - id: 3
+    text: three
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: После четвёртого хлопка подними ещё один палец.
+explanation:
+  text: Четыре и ещё один — пять. Пятый хлопок ты назовёшь словом five.

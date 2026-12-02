@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: В дневнике ты рассказываешь, что делаешь каждый вечер. Собери фразу «Я ложусь спать».
+  html: <p>В дневнике ты рассказываешь, что делаешь каждый вечер. <strong>Собери фразу «Я ложусь спать».</strong></p>
+  images:
+  - file: images/home-bed.png
+    alt: Кровать с подушкой и красным покрывалом.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: bed.
+  - id: 2
+    text: I
+  - id: 3
+    text: to
+  - id: 4
+    text: go
+  order:
+  - 2
+  - 4
+  - 3
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Скажи I go и добавь, куда идёшь.
+explanation:
+  text: I go to bed. У знакомой фразы I go to school мы заменили school на bed.

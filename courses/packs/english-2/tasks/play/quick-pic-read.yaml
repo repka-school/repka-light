@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери действие.
+  html: <p><strong>Выбери действие.</strong></p>
+  images:
+  - file: images/quick-reading.png
+    alt: Мальчик смотрит на открытую страницу и ведёт пальцем по строчке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: read
+    correct: true
+  - id: 2
+    text: jump
+  - id: 3
+    text: swim
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Посмотри, что мальчик делает с книгой.
+explanation:
+  text: Read — читать. Мальчик читает книгу.

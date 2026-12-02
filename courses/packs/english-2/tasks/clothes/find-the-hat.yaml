@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты ищешь вещь с полями, которая закрывает голову от солнца. Как она называется?
+  html: <p>Ты ищешь вещь с полями, которая закрывает голову от солнца. <strong>Как она называется?</strong></p>
+  images:
+  - file: images/clothes-sun-hat.png
+    alt: Мальчик на солнечной дорожке придерживает поля жёлтой шляпы.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: hat
+    correct: true
+  - id: 2
+    text: shirt
+  - id: 3
+    text: sock
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:clothes:intro
+  hint:
+    text: Посмотри, какая из вещей подойдёт для головы.
+explanation:
+  text: Шляпа — hat. Слово head из игры с командами означает «голова».

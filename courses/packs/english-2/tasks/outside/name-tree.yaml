@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен хочет подписать рисунок в дневнике прогулок. Как назвать то, что он нарисовал?
+  html: <p>Бен хочет подписать рисунок в дневнике прогулок. <strong>Как назвать то, что он нарисовал?</strong></p>
+  images:
+  - file: images/park-tree.png
+    alt: Зелёное дерево с широкими ветками.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: tree
+    correct: true
+  - id: 2
+    text: park
+  - id: 3
+    text: sun
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Посмотри на ствол и ветки. Назови один предмет на рисунке.
+explanation:
+  text: На рисунке одно дерево — tree. В парке, park, может расти много деревьев.

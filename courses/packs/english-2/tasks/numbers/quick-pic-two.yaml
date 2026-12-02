@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Сколько фишек?
+  html: <p><strong>Сколько фишек?</strong></p>
+  images:
+  - file: images/quick-two-counters.png
+    alt: Две круглые фишки лежат рядом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: three
+  - id: 2
+    text: four
+  - id: 3
+    text: two
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Коснись пальцем каждой фишки один раз.
+explanation:
+  text: Two — два. На рисунке две фишки.

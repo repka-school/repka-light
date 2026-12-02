@@ -42,6 +42,14 @@ const blank = (): Entry => ({ first: null, final: null, seen: false, opened: fal
 
 export const sameSet = (a: number[], b: number[]) => a.length === b.length && a.every((id) => b.includes(id));
 
+function sameAnswer(card: QuestionCard, a: number[], b: number[]): boolean {
+  if (card.answerKind === "order") {
+    const words = new Map(card.choices.map(({ id, text }) => [id, text]));
+    return a.length === b.length && a.every((id, i) => words.get(id) === words.get(b[i]));
+  }
+  return sameSet(a, b);
+}
+
 export function cardState(entry: Entry): CardState {
   if (!entry.final) return entry.first ? "waiting" : "unanswered";
   if (!entry.final.correct) return "wrong";
@@ -53,11 +61,25 @@ export const outcomeOf = (entry: Entry): Outcome | null => {
   return state === "first" || state === "second" || state === "wrong" ? state : null;
 };
 
+const isSpeaking = (card: Card) => card.kind === "theory" && !!card.speakingModel;
+
 const done = (card: Card, entry: Entry) => (isQuestion(card) ? !!entry.final : entry.seen);
 
 export const doneCount = (lesson: Lesson, state: State) => lesson.cards.filter((card, i) => done(card, state.entries[i])).length;
 export const allAnswered = (lesson: Lesson, state: State) => lesson.cards.every((card, i) => !isQuestion(card) || !!state.entries[i].final);
 export const countOf = (lesson: Lesson, state: State, wanted: CardState) => lesson.cards.filter((card, i) => isQuestion(card) && cardState(state.entries[i]) === wanted).length;
+
+/** Graded answers and the child's speaking turn must be finished before the summary. */
+function firstUnfinishedActivity(lesson: Lesson, entries: Entry[], except = -1): number {
+  return lesson.cards.findIndex((card, i) => (isQuestion(card) || (i !== except && isSpeaking(card))) && !done(card, entries[i]));
+}
+
+/** Follow the lesson in order while questions remain, wrapping to skipped work at the end. */
+function nextIndex(lesson: Lesson, state: State): number {
+  const following = state.index + 1;
+  if (following < lesson.cards.length && !isSpeaking(lesson.cards[following]) && !allAnswered(lesson, state)) return following;
+  return firstUnfinishedActivity(lesson, state.entries, state.index);
+}
 
 /** A question's number among the lesson's questions, from 1; theory cards are not numbered. */
 export const questionNumber = (lesson: Lesson, index: number) => lesson.cards.slice(0, index + 1).filter(isQuestion).length;
@@ -83,7 +105,7 @@ export function start(lesson: Lesson, results: Saved["results"], intent: Intent)
     return entry;
   });
   const started = entries.some((e) => e.final);
-  if (started) lesson.cards.forEach((card, i) => (entries[i].seen = !isQuestion(card)));
+  if (started) lesson.cards.forEach((card, i) => (entries[i].seen = !isQuestion(card) && !isSpeaking(card)));
   const open = lesson.cards.findIndex((card, i) => !done(card, entries[i]));
   return { index: Math.max(open, 0), entries, phase: "solving" };
 }
@@ -101,31 +123,52 @@ export function snapshot(lesson: Lesson, state: State): SavedRun {
  * first try has since become the right answer is asked again.
  */
 export function restore(lesson: Lesson, run: SavedRun): State | null {
-  if (run.cards !== cardsKey(lesson.cards.map((c) => c.id)) || run.entries.length !== lesson.cards.length) return null;
+  const previousCount = run.entries.length;
+  if (!previousCount || previousCount > lesson.cards.length || run.index < 0 || run.index >= previousCount) return null;
+  const cardIds = lesson.cards.map((card) => card.id);
+  let savedIds = cardIds.slice(0, previousCount);
+  if (cardsKey(savedIds) !== run.cards) {
+    // Older English runs store only a fingerprint. Reconstruct the sequence
+    // before vocabulary checks were interleaved, and verify it before mapping.
+    savedIds = cardIds.filter((id) => !/^english-2\/[^/]+\/quick-(?:pic|meaning)-/.test(id)).slice(0, previousCount);
+    if (savedIds.length !== previousCount || cardsKey(savedIds) !== run.cards) return null;
+  }
+  const savedById = new Map(savedIds.map((id, i) => [id, run.entries[i]]));
   const entries: Entry[] = [];
-  for (const [i, card] of lesson.cards.entries()) {
-    const saved = run.entries[i];
+  for (const card of lesson.cards) {
+    const saved = savedById.get(card.id);
+    if (!saved) {
+      entries.push(blank());
+      continue;
+    }
     if (!isQuestion(card)) {
       entries.push({ ...blank(), seen: saved.seen });
       continue;
     }
     const known = (ids: number[]) => ids.every((id) => card.choices.some((c) => c.id === id));
-    if ([saved.first, saved.final].some((ids) => ids && (!ids.length || !known(ids)))) return null;
+    for (const ids of [saved.first, saved.final]) {
+      if (!ids) continue;
+      if (!ids.length || !known(ids)) return null;
+      if (card.answerKind === "order" && (ids.length !== card.choices.length || !isDraft(ids))) return null;
+    }
     // A first try the lesson now counts as right was never a wrong one: the question is asked again, with nothing locked.
-    if (saved.first && sameSet(card.correct, saved.first)) {
+    if (saved.first && sameAnswer(card, card.correct, saved.first)) {
       entries.push({ ...blank(), opened: saved.opened });
       continue;
     }
-    const entry: Entry = { first: saved.first, final: saved.final ? { choices: saved.final, correct: sameSet(card.correct, saved.final) } : null, seen: false, opened: saved.opened };
+    const entry: Entry = { first: saved.first, final: saved.final ? { choices: saved.final, correct: sameAnswer(card, card.correct, saved.final) } : null, seen: false, opened: saved.opened };
     const draft = saved.draft;
     if (!entry.final && isDraft(draft) && known(draft)) {
       const selectableRadio = draft.length === 1 && !saved.first?.includes(draft[0]);
-      if (card.answerKind === "multi" || selectableRadio) entry.draft = draft;
+      if (card.answerKind !== "single" || selectableRadio) entry.draft = draft;
     }
     entries.push(entry);
   }
-  const state: State = { index: run.index, entries, phase: "solving" };
-  if (run.phase === "summary" && allAnswered(lesson, state)) return { ...state, phase: "summary" };
+  const state: State = { index: cardIds.indexOf(savedIds[run.index]), entries, phase: "solving" };
+  if (run.phase === "summary") {
+    const next = firstUnfinishedActivity(lesson, entries);
+    return next < 0 ? { ...state, phase: "summary" } : { ...state, index: next };
+  }
   return state;
 }
 
@@ -134,12 +177,14 @@ export function restore(lesson: Lesson, run: SavedRun): State | null {
  * finished one as its summary, so the learner sees their mistakes and picks
  * what to do next. With no pass saved, the lesson starts from the saved
  * results: over from the beginning once every question is solved on the
- * first try, otherwise keeping those that are and asking the rest.
+ * first try and there is no speaking turn, otherwise keeping those that
+ * are and asking the rest.
  */
 export function open(lesson: Lesson, saved: Pick<Saved, "results">, run: SavedRun | undefined): State {
   const kept = run ? restore(lesson, run) : null;
   if (kept) return kept;
-  return start(lesson, saved.results, lessonState(lesson.cards.filter(isQuestion), saved.results) === "finished" ? "fresh" : "continue");
+  const restart = !lesson.cards.some(isSpeaking) && lessonState(lesson.cards.filter(isQuestion), saved.results) === "finished";
+  return start(lesson, saved.results, restart ? "fresh" : "continue");
 }
 
 /** Reopen the latest valid pass under the store lock, including changes from other tabs. */
@@ -163,7 +208,7 @@ export const hasMistakes = (lesson: Lesson, state: State): boolean => lesson.car
  */
 export function retryMistakes(lesson: Lesson, state: State): State {
   const entries = lesson.cards.map((card, i): Entry => {
-    if (!isQuestion(card)) return { ...blank(), seen: true };
+    if (!isQuestion(card)) return { ...blank(), seen: !isSpeaking(card) || state.entries[i].seen };
     const entry = state.entries[i];
     return cardState(entry) === "first" ? { ...blank(), final: entry.final, opened: entry.opened } : blank();
   });
@@ -196,7 +241,9 @@ export function picked(card: Card, entry: Entry): number[] {
 export function checkable(card: Card, state: State): boolean {
   const entry = state.entries[state.index];
   const selected = picked(card, entry);
-  return selected.length > 0 && !(entry.first && sameSet(entry.first, selected));
+  if (!isQuestion(card) || !selected.length) return false;
+  if (card.answerKind === "order" && selected.length !== card.choices.length) return false;
+  return !(entry.first && sameAnswer(card, entry.first, selected));
 }
 
 /** A `multi` card's second set equals its first: «Такой ответ уже был». */
@@ -221,7 +268,7 @@ export function reduce(lesson: Lesson, state: State, action: Action): State {
       if (!isQuestion(card) || entry.final || !card.choices.some((c) => c.id === action.id)) return state;
       const selected = picked(card, entry);
       let draft = [action.id];
-      if (card.answerKind === "multi") {
+      if (card.answerKind !== "single") {
         draft = selected.includes(action.id) ? selected.filter((id) => id !== action.id) : [...selected, action.id];
       } else if (entry.first?.includes(action.id) || selected.includes(action.id)) return state;
       return { ...state, entries: at(state, { draft }) };
@@ -231,17 +278,15 @@ export function reduce(lesson: Lesson, state: State, action: Action): State {
     case "check": {
       if (!isQuestion(card) || !checkable(card, state)) return state;
       const choices = picked(card, entry);
-      const correct = sameSet(card.correct, choices);
+      const correct = sameAnswer(card, card.correct, choices);
       if (correct || entry.first) return { ...state, entries: at(state, { final: { choices, correct }, draft: undefined }) };
       return { ...state, entries: at(state, { first: choices, draft: undefined }) };
     }
     case "next": {
       const entries = isQuestion(card) ? state.entries : at(state, { seen: true });
       const moved = { ...state, entries };
-      if (allAnswered(lesson, moved)) return { ...moved, phase: "summary" };
-      // The next card in order, else the first question still unanswered.
-      const following = state.index + 1 < lesson.cards.length ? state.index + 1 : lesson.cards.findIndex((c, i) => isQuestion(c) && !entries[i].final);
-      return reduce(lesson, moved, { type: "goTo", index: following });
+      const following = nextIndex(lesson, moved);
+      return following < 0 ? { ...moved, phase: "summary" } : { ...moved, index: following };
     }
     case "restart":
       return start(lesson, {}, "fresh");
@@ -256,15 +301,15 @@ export type PrimaryAction = "check" | "checkAgain" | "next" | "theoryNext" | "re
 export function primaryAction(lesson: Lesson, state: State): PrimaryAction {
   const card = lesson.cards[state.index];
   const entry = state.entries[state.index];
-  if (!isQuestion(card)) return allAnswered(lesson, state) ? "results" : "theoryNext";
-  if (entry.final) return allAnswered(lesson, state) ? "results" : "next";
-  return entry.first ? "checkAgain" : "check";
+  if (isQuestion(card) && !entry.final) return entry.first ? "checkAgain" : "check";
+  if (nextIndex(lesson, state) < 0) return "results";
+  return isQuestion(card) ? "next" : "theoryNext";
 }
 
 /** The sets the learner checked on a card, in order: one, or the first and the second. */
-export function setsOf(entry: Entry): number[][] {
+export function setsOf(entry: Entry, kind: QuestionCard["answerKind"] = "single"): number[][] {
   const last = entry.final?.choices ?? entry.first ?? [];
-  if (entry.final && entry.first && !sameSet(entry.first, entry.final.choices)) return [entry.first, entry.final.choices];
+  if (entry.final && entry.first && (kind === "order" || !sameSet(entry.first, entry.final.choices))) return [entry.first, entry.final.choices];
   return last.length ? [last] : [];
 }
 

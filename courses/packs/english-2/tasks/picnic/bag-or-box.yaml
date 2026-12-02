@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: 'За мячом Бен отправился к коробке. Мия поправляет его: «It is in the bag». Где теперь ему искать?'
+  html: '<p>За мячом Бен отправился к коробке. Мия поправляет его: «It is in the bag». <strong>Где теперь ему искать?</strong></p>'
+  images:
+  - file: images/park-talk.png
+    alt: Двое ребят разговаривают на пикнике.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: в коробке
+  - id: 2
+    text: под коробкой
+  - id: 3
+    text: в рюкзаке
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: Прочитай последнее слово Мии.
+explanation:
+  text: Bag означает «рюкзак». Мия сказала in the bag, значит, искать надо внутри рюкзака.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Посчитай яблоки, которые принесли на праздник. Какое английское число ты скажешь последним?
+  html: <p>Посчитай яблоки, которые принесли на праздник. <strong>Какое английское число ты скажешь последним?</strong></p>
+  images:
+  - file: images/age-six.png
+    alt: На столе шесть яблок, по три в каждом из двух рядов.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: six
+    correct: true
+  - id: 2
+    text: eight
+  - id: 3
+    text: five
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: В каждом из двух рядов по три яблока.
+explanation:
+  text: Три и ещё три — шесть. Скажи six.

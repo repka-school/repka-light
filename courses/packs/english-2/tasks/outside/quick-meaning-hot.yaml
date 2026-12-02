@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: hot Что это значит?
+  html: <p>hot</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: холодно
+  - id: 2
+    text: жарко
+    correct: true
+  - id: 3
+    text: дождливо
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:outside:intro
+  hint:
+    text: Вспомни ощущение в знойный летний день.
+explanation:
+  text: Когда на улице жарко, подходит слово hot.

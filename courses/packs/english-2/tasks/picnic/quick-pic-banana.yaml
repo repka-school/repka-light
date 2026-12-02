@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Что взяли на пикник?
+  html: <p><strong>Что взяли на пикник?</strong></p>
+  images:
+  - file: images/quick-picnic-banana.png
+    alt: На клетчатой салфетке лежит жёлтый банан.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: milk
+  - id: 2
+    text: banana
+    correct: true
+  - id: 3
+    text: apple
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:picnic:intro
+  hint:
+    text: Посмотри на жёлтую кожуру.
+explanation:
+  text: Banana — банан. Его взяли на пикник.

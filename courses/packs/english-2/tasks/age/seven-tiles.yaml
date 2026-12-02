@@ -1,0 +1,39 @@
+status: active
+difficulty: easy
+question:
+  text: Семилетний Бен выступает от своего имени. Собери полный ответ «Мне семь лет».
+  html: <p>Семилетний Бен выступает от своего имени. <strong>Собери полный ответ «Мне семь лет».</strong></p>
+  images:
+  - file: images/age-party.png
+    alt: Двое детей в праздничных колпачках разговаривают за столом. Рядом лежат подарки.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: years
+  - id: 2
+    text: seven
+  - id: 3
+    text: old.
+  - id: 4
+    text: I
+  - id: 5
+    text: am
+  order:
+  - 4
+  - 5
+  - 2
+  - 1
+  - 3
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: После I am поставь число, затем добавь два слова о возрасте.
+explanation:
+  text: I am seven years old. Возраст стоит перед years old, «лет».

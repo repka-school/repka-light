@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: juice Что это значит?
+  html: <p>juice</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: вода
+  - id: 2
+    text: молоко
+  - id: 3
+    text: сок
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Так называют напиток из фруктов.
+explanation:
+  text: Juice — «сок», например яблочный.

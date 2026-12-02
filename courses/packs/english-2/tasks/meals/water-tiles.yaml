@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: После игры ты хочешь воды. Собери фразу «Я хочу воды».
+  html: <p>После игры ты хочешь воды. <strong>Собери фразу «Я хочу воды».</strong></p>
+  images:
+  - file: images/meals-drinks.png
+    alt: Рядом стоят прозрачный стакан воды, стакан апельсинового сока с долькой апельсина и бутылка молока.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: water.
+  - id: 2
+    text: some
+  - id: 3
+    text: I
+  - id: 4
+    text: want
+  order:
+  - 3
+  - 4
+  - 2
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Сначала скажи, чего ты хочешь. Название напитка поставь в конец.
+explanation:
+  text: I want some water. После I want здесь стоят some и название напитка.

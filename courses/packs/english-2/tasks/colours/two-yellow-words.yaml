@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мег пишет короткую подпись «жёлтый карандаш». Собери подпись из двух слов.
+  html: <p>Мег пишет короткую подпись «жёлтый карандаш». <strong>Собери подпись из двух слов.</strong></p>
+  images:
+  - file: images/pencil.png
+    alt: Жёлтый карандаш с розовым ластиком.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: pencil
+  - id: 2
+    text: yellow
+  order:
+  - 2
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: В английской подписи слово цвета стоит первым.
+explanation:
+  text: Yellow pencil — «жёлтый карандаш». Сначала скажи yellow, а затем назови вещь.

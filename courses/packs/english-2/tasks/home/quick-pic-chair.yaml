@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-home-chair.png
+    alt: У стула есть сиденье, ножки и высокая спинка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: chair
+    correct: true
+  - id: 2
+    text: bed
+  - id: 3
+    text: table
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Посмотри, есть ли у мебели спинка.
+explanation:
+  text: На стуле можно сидеть, опираясь на спинку. Стул — chair.

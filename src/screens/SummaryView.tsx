@@ -1,3 +1,6 @@
+import { LessonText } from "@/ui/components/LessonText";
+import { PracticeAudio } from "@/components/PracticeAudio";
+import { AnswerAudio } from "@/components/AnswerAudio";
 import type { ReactNode } from "react";
 import { OptionList } from "@/ui/components/OptionList";
 import { PageHeading } from "@/ui/components/PageHeading";
@@ -112,13 +115,14 @@ export function SummaryView({ lesson, state, xp, newLevel, actions }: { lesson: 
                 </span>
                 <span className="review-text">
                   <span className="review-number">{t.question(number)}</span>
-                  <span className="review-snippet">{snippet(card.body)}</span>
+                  <span className="review-snippet"><LessonText>{snippet(card.body)}</LessonText></span>
                 </span>
                 <span className={`result-tag is-${kind}`}>{tags[kind]}</span>
               </summary>
               <div className="review-content">
                 <RichBody html={card.body} {...bodyLabels} />
-                <OptionList
+                {card.listening && <PracticeAudio cue={card.listening} />}
+                {card.answerKind !== "order" && <OptionList
                   choices={card.choices.map((c) => ({ value: String(c.id), label: c.label, html: c.html }))}
                   label={t.optionsLabel}
                   {...bodyLabels}
@@ -126,15 +130,15 @@ export function SummaryView({ lesson, state, xp, newLevel, actions }: { lesson: 
                   mine={ids(marked.mine)}
                   describe={(s) => [s.mine && t.choiceMine, s.correct && t.choiceRight, s.wrong && t.choiceWrong].filter(Boolean).join(", ")}
                   className="review-options"
-                />
+                />}
                 <div className="answer-comparison">
-                  <p>{answersPhrase(card, entry)}</p>
-                  <p>{correctPhrase(card)}</p>
+                  <p><LessonText>{answersPhrase(card, entry)}</LessonText></p>
+                  <p><LessonText>{correctPhrase(card)}</LessonText></p>
                 </div>
-                <div className="explanation">
+                {lesson.audio && (card.answerAudio || card.focusWord) ? <AnswerAudio card={card} recordings={lesson.audio} settled correct={!!entry.final?.correct} /> : <div className="explanation">
                   <h3>{t.solution}</h3>
                   {card.explanation ? <RichBody html={card.explanation} {...bodyLabels} /> : <p className="muted">{t.noExplanation}</p>}
-                </div>
+                </div>}
               </div>
             </details>
           );

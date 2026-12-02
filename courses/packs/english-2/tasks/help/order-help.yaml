@@ -1,0 +1,39 @@
+status: active
+difficulty: easy
+question:
+  text: Тебе трудно одному достать карандаш из-под парты. Собери вежливый вопрос к другу.
+  html: <p>Тебе трудно одному достать карандаш из-под парты. <strong>Собери вежливый вопрос к другу.</strong></p>
+  images:
+  - file: images/looking-under-desk.png
+    alt: Девочка заглядывает под парту. Между ножками парты на полу лежит бирюзовый карандаш.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: help
+  - id: 2
+    text: please?
+  - id: 3
+    text: you
+  - id: 4
+    text: me,
+  - id: 5
+    text: Can
+  order:
+  - 5
+  - 3
+  - 1
+  - 4
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Сначала спроси «можешь ли ты», затем добавь «помочь мне».
+explanation:
+  text: Can you help me, please? В начале вопроса стоят Can you, а help me передаёт просьбу помочь тебе.

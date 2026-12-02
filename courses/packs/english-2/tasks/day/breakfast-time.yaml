@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен рассказывает «I have breakfast in the morning». Когда он завтракает?
+  html: <p>Бен рассказывает «I have breakfast in the morning». <strong>Когда он завтракает?</strong></p>
+  images:
+  - file: images/day-times.png
+    alt: Слева из-за холма встаёт солнце. Справа над холмами видны луна и звёзды.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Утром.
+    correct: true
+  - id: 2
+    text: Ночью.
+  - id: 3
+    text: Он назвал только место.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:day:intro
+  hint:
+    text: Подсказка о времени стоит после слова breakfast.
+explanation:
+  text: In the morning — «утром». I have breakfast in the morning значит «Я завтракаю утром».

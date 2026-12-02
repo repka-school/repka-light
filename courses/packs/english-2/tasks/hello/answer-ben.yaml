@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты играешь Бена. Новый друг спрашивает тебя «What is your name?» Как ты представишься?
+  html: <p>Ты играешь Бена. Новый друг спрашивает тебя «What is your name?» <strong>Как ты представишься?</strong></p>
+  images:
+  - file: images/new-friends.png
+    alt: Двое детей разговаривают во дворе школы.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: My name is Ben.
+    correct: true
+  - id: 2
+    text: What is your name?
+  - id: 3
+    text: Bye!
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Друг ждёт в ответ твоё имя.
+explanation:
+  text: My name is Ben означает «Меня зовут Бен». Так Бен отвечает на вопрос об имени.

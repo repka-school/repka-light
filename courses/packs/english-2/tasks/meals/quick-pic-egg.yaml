@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/meals-egg.png
+    alt: Овальное яйцо стоит в маленькой подставке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: egg
+    correct: true
+  - id: 2
+    text: bread
+  - id: 3
+    text: rice
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: У этого продукта есть скорлупа.
+explanation:
+  text: Продукт в скорлупе — яйцо. Яйцо по-английски egg.

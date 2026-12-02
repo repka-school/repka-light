@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия ставит на торт по свечке на каждый год. Посчитай их. Какое число подходит к этому торту?
+  html: <p>Мия ставит на торт по свечке на каждый год. Посчитай их. <strong>Какое число подходит к этому торту?</strong></p>
+  images:
+  - file: images/age-seven.png
+    alt: На торте семь свечей.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: eight
+  - id: 2
+    text: six
+  - id: 3
+    text: seven
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Начни слева и коснись пальцем каждой свечки один раз.
+explanation:
+  text: На торте семь свечей. После six идёт seven — семь.

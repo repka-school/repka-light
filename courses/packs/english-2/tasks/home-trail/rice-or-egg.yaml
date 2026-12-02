@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким говорит «I want some rice», а Мия отвечает «An egg, please». Кому нужно яйцо?
+  html: <p>Ким говорит «I want some rice», а Мия отвечает «An egg, please». <strong>Кому нужно яйцо?</strong></p>
+  images:
+  - file: images/meals-flavours.png
+    alt: На отдельных подносах лежат кусок хлеба, варёное яйцо и миска риса.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Ким.
+  - id: 2
+    text: Мии.
+    correct: true
+  - id: 3
+    text: Обеим.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Слово после an называет одну вещь.
+explanation:
+  text: Мия просит An egg, please — «Яйцо, пожалуйста». Ким назвала rice — рис.

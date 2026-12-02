@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На прогулке ты видишь двух собак. Дома у тебя одна кошка. Как ты расскажешь другу именно о своём питомце?
+  html: <p>На прогулке ты видишь двух собак. Дома у тебя одна кошка. <strong>Как ты расскажешь другу именно о своём питомце?</strong></p>
+  images:
+  - file: images/pets-at-window.png
+    alt: За окном две собаки. В комнате сидит кошка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I see two dogs.
+  - id: 2
+    text: I have a cat.
+    correct: true
+  - id: 3
+    text: I have a dog.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: 'Подумай, о ком тебя просят рассказать: о животных на прогулке или о ком-то дома?'
+explanation:
+  text: Дома у тебя кошка. О ней скажи «I have a cat». Слова «I see» подошли бы для рассказа о прогулке.

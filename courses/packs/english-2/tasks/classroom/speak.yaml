@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Ты играешь в учителя. Попроси одноклассника открыть дверь.
+  html: <p><strong>Ты играешь в учителя. Попроси одноклассника открыть дверь.</strong></p>
+  images:
+  - file: images/quick-room-door.png
+    alt: Закрытая красная дверь.

@@ -1,0 +1,39 @@
+status: active
+difficulty: easy
+question:
+  text: Собери фразу «Это мой синий рюкзак».
+  html: <p><strong>Собери фразу «Это мой синий рюкзак».</strong></p>
+  images:
+  - file: images/bag.png
+    alt: Синий школьный рюкзак с передним карманом.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: blue
+  - id: 2
+    text: This
+  - id: 3
+    text: bag.
+  - id: 4
+    text: is
+  - id: 5
+    text: my
+  order:
+  - 2
+  - 4
+  - 5
+  - 1
+  - 3
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:colours:intro
+  hint:
+    text: Сначала покажи вещь словами. Слово для цвета поставь прямо перед названием вещи.
+explanation:
+  text: This is my blue bag. «My» значит «мой», а «blue bag» — «синий рюкзак».

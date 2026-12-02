@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: water Что это значит?
+  html: <p>water</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: молоко
+  - id: 2
+    text: вода
+    correct: true
+  - id: 3
+    text: сок
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Этим напитком можно наполнить стакан из питьевого фонтанчика.
+explanation:
+  text: Water — «вода».

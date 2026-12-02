@@ -1,0 +1,11 @@
+kind: theory
+status: active
+learning:
+  title: Скажи сам
+  subject: english
+question:
+  text: Учитель нашёл книгу. Скажи, что это твоя книга.
+  html: <p><strong>Учитель нашёл книгу. Скажи, что это твоя книга.</strong></p>
+  images:
+  - file: images/book.png
+    alt: Книга в зелёной обложке.

@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ник показывает фото своего питомца. Как ты подпишешь фото от имени Ника?
+  images:
+  - file: images/dog.png
+    alt: Собака с висячими ушами в бирюзовом ошейнике.
+  html: <p>Ник показывает фото своего питомца. <strong>Как ты подпишешь фото от имени Ника?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I have a cat.
+  - id: 2
+    text: I have a fish.
+  - id: 3
+    text: I have a dog.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Сначала назови животное по-русски. Теперь найди его английское название в одной из фраз.
+explanation:
+  text: На фото собака, dog. От имени Ника получится «I have a dog» — «У меня есть собака».

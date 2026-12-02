@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Open the door. Что это значит?
+  html: <p>Open the door.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Открой дверь.
+    correct: true
+  - id: 2
+    text: Закрой дверь.
+  - id: 3
+    text: Открой окно.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school-trail:intro
+  hint:
+    text: Сначала найди действие, потом предмет.
+explanation:
+  text: Open — «открой», door — «дверь». Вся команда — «Открой дверь».

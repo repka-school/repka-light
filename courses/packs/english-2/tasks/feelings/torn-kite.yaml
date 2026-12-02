@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У другого ребёнка порвался воздушный змей. Ребёнок грустит. Как он скажет другу о себе?
+  html: <p>У другого ребёнка порвался воздушный змей. Ребёнок грустит. <strong>Как он скажет другу о себе?</strong></p>
+  images:
+  - file: images/feelings-faces.png
+    alt: Слева ребёнок улыбается с целым воздушным змеем, справа другой ребёнок грустит рядом с порванным змеем.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I am fine.
+  - id: 2
+    text: I am happy.
+  - id: 3
+    text: I am sad.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:feelings:intro
+  hint:
+    text: Выбери слово для грустного настроения.
+explanation:
+  text: I am sad. Слово sad означает «грустный» или «грустная».

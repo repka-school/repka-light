@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: На столе лежит коробка с бантом для именинницы. Как назвать такой подарок?
+  html: <p>На столе лежит коробка с бантом для именинницы. <strong>Как назвать такой подарок?</strong></p>
+  images:
+  - file: images/wrapped-present.png
+    alt: Жёлтая коробка с красной лентой и бантом.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: present
+    correct: true
+  - id: 2
+    text: cake
+  - id: 3
+    text: game
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:party:intro
+  hint:
+    text: Ким завернула эту вещь, чтобы подарить её подруге.
+explanation:
+  text: Present значит «подарок». Торт по-английски — cake, а игра — game.

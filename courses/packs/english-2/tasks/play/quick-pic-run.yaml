@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери действие.
+  html: <p><strong>Выбери действие.</strong></p>
+  images:
+  - file: images/park-run.png
+    alt: Мальчик быстро бежит по дорожке в парке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: swim
+  - id: 2
+    text: read
+  - id: 3
+    text: run
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:play:intro
+  hint:
+    text: Посмотри, как движутся ноги мальчика.
+explanation:
+  text: Run — бегать. Мальчик бежит по дорожке.

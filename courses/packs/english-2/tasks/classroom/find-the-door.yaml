@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: У класса закрыта дверь. Ты хочешь назвать её по-английски. Какое слово выберешь?
+  html: <p>У класса закрыта дверь. Ты хочешь назвать её по-английски. <strong>Какое слово выберешь?</strong></p>
+  images:
+  - file: images/classroom-room.png
+    alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: window
+  - id: 2
+    text: board
+  - id: 3
+    text: door
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Подумай, что нужно открыть, чтобы войти в класс.
+explanation:
+  text: В класс входят через дверь. Английское слово door называет дверь.

@@ -1,0 +1,42 @@
+status: active
+difficulty: easy
+question:
+  text: Мия едет в школу на велосипеде. Ей нужна подпись к маршруту. Собери фразу «Я езжу в школу на велосипеде».
+  html: <p>Мия едет в школу на велосипеде. Ей нужна подпись к маршруту. <strong>Собери фразу «Я езжу в школу на велосипеде».</strong></p>
+  images:
+  - file: images/school-ride.png
+    alt: 'Три картинки слева направо: велосипед, автобус и поезд.'
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: go
+  - id: 2
+    text: to
+  - id: 3
+    text: school
+  - id: 4
+    text: by
+  - id: 5
+    text: bike.
+  - id: 6
+    text: I
+  order:
+  - 6
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Сначала скажи, куда направляется Мия. В конце укажи транспорт.
+explanation:
+  text: 'Место назначения — to school. Способ добраться — by bike. Вся подпись: I go to school by bike.'

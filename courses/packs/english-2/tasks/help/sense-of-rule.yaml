@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Мия дважды услышала новое правило игры. Каждое слово слышно, а смысл всё ещё непонятен. Как Мия скажет именно «Я не понимаю»?
+  html: <p>Мия дважды услышала новое правило игры. Каждое слово слышно, а смысл всё ещё непонятен. <strong>Как Мия скажет именно «Я не понимаю»?</strong></p>
+  images:
+  - file: images/secret-card.png
+    alt: Мальчик держит карточку. Остальные дети ждут его хода.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Say that again, please.
+  - id: 2
+    text: I can play.
+  - id: 3
+    text: I don't understand.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:help:intro
+  hint:
+    text: Мия хочет рассказать, что с ней происходит. Начни с «я».
+explanation:
+  text: I don't understand означает «Я не понимаю». Теперь друг может показать ход на примере.

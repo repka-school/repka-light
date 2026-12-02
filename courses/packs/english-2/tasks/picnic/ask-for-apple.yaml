@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Ты хочешь одно яблоко. Собери просьбу «Яблоко, пожалуйста!»
+  html: <p>Ты хочешь одно яблоко. <strong>Собери просьбу «Яблоко, пожалуйста!»</strong></p>
+  images:
+  - file: images/apple.png
+    alt: Одно красное яблоко.
+answer:
+  kind: order
+  hide: false
+  options:
+    - id: 1
+      text: please!
+    - id: 2
+      text: An
+    - id: 3
+      text: apple,
+  order:
+    - 2
+    - 3
+    - 1
+points: 1
+classification:
+  - subject: english
+    concept: simple-sentences
+learning:
+  theory:
+    - english-2:picnic:intro
+  hint:
+    text: Сперва назови угощение. Вежливое слово в этой просьбе оставь напоследок.
+explanation:
+  text: Одно яблоко — an apple. В конце поставь please. Получится An apple, please!

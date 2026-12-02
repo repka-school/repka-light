@@ -1,0 +1,18 @@
+kind: theory
+status: active
+learning:
+  title: Открой, закрой, посмотри
+  subject: english
+blocks:
+- kind: image
+  file: images/classroom-room.png
+  alt: Слева дверь, в центре классная доска, справа окно. На парте лежат школьные вещи.
+- kind: says
+  text: Загляни в класс. Door — дверь, window — окно, board — доска. Покажи их на рисунке по очереди.
+- kind: says
+  text: Возьми книгу. Открой её со словом open и закрой со словом close. Можно так же попросить друга открыть дверь — «Open the door». «Close the window» — «Закрой окно».
+- kind: says
+  text: «Look at the board» — «Посмотри на доску». Слова look at подсказывают, куда смотреть. А услышав «Listen, please», приготовься слушать.
+- kind: try
+  text: Теперь дверь открыта, и учитель просит её закрыть. Как он скажет это по-английски?
+  answer: Close the door. Сначала скажи, что сделать, потом назови предмет.

@@ -1,0 +1,23 @@
+kind: theory
+status: active
+learning:
+  title: Посчитай свои находки
+  subject: english
+blocks:
+- kind: try
+  title: Вспомни
+  text: Назови по-английски цвет красного мяча. Теперь будем считать мячи.
+  answer: Red. А сам мяч — ball.
+- kind: image
+  file: images/two-red-balls.png
+  alt: Два красных мяча рядом.
+- kind: says
+  text: 'Поднимай по пальцу и считай вслух: one — один, two — два, three — три, four — четыре, five — пять.'
+- kind: says
+  text: Одна книга — one book. Две книги — two books. Когда книг несколько, добавь к book букву s. Из ball так же получится
+    balls — мячи.
+- kind: says
+  text: 'Хочешь рассказать, что видишь? Скажи: «I see two books» — «Я вижу две книги».'
+- kind: try
+  text: В корзине три мяча. Как ты назовёшь их по-английски?
+  answer: Three balls. Сначала идёт число, потом то, что ты посчитал.

@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Гости идут запускать воздушного змея. У тебя он есть. Собери фразу «У меня есть воздушный змей».
+  html: <p>Гости идут запускать воздушного змея. У тебя он есть. <strong>Собери фразу «У меня есть воздушный змей».</strong></p>
+  images:
+  - file: images/toys-friends.png
+    alt: Двое детей играют рядом с коробкой игрушек.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: kite.
+  - id: 2
+    text: I
+  - id: 3
+    text: have
+  - id: 4
+    text: a
+  order:
+  - 2
+  - 3
+  - 4
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:friends-trail:intro
+  hint:
+    text: После I have назови одну игрушку.
+explanation:
+  text: I have a kite. По этой фразе друзья узнают, какую игрушку ты принесёшь.

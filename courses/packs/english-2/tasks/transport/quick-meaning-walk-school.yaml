@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: I walk to school. Что это значит?
+  html: <p>I walk to school.</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Я езжу в школу на автобусе.
+  - id: 2
+    text: Я езжу в школу на велосипеде.
+  - id: 3
+    text: Я хожу в школу пешком.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Вспомни, как передвигается человек, когда делает шаги.
+explanation:
+  text: Walk — «идти пешком». I walk to school. — «Я хожу в школу пешком».

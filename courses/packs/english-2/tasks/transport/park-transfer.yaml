@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Настал выходной. Ты идёшь в парк пешком. Как изменить фразу «I walk to school», чтобы рассказать о прогулке?
+  html: <p>Настал выходной. Ты идёшь в парк пешком. <strong>Как изменить фразу «I walk to school», чтобы рассказать о прогулке?</strong></p>
+  images:
+  - file: images/outside-park.png
+    alt: Двое детей на прогулке в зелёном парке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: I go to the park by bus.
+  - id: 2
+    text: I walk to the park.
+    correct: true
+  - id: 3
+    text: I go to school by car.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:transport:intro
+  hint:
+    text: Сохрани действие «иду пешком» и поменяй место назначения.
+explanation:
+  text: 'I walk сообщает, что ты идёшь пешком. To the park называет новое место: I walk to the park.'

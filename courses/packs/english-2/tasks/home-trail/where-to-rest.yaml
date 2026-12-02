@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: После прогулки Ник пишет «I am tired. I am in the bedroom». В какой комнате его найти?
+  html: <p>После прогулки Ник пишет «I am tired. I am in the bedroom». <strong>В какой комнате его найти?</strong></p>
+  images:
+  - file: images/home-rooms.png
+    alt: Две комнаты. Слева на кухне видны плита и чайник, справа в спальне стоит кровать.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: На кухне.
+  - id: 2
+    text: В классе.
+  - id: 3
+    text: В спальне.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:home-trail:intro
+  hint:
+    text: Первая фраза о том, как Ник себя чувствует. Во второй он называет комнату.
+explanation:
+  text: Bedroom — спальня. Ник написал I am in the bedroom.

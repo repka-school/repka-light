@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: Учитель хочет показать ребятам обложку книги. Собери просьбу «Посмотри на книгу».
+  html: <p>Учитель хочет показать ребятам обложку книги. <strong>Собери просьбу «Посмотри на книгу».</strong></p>
+  images:
+  - file: images/three-coloured-books.png
+    alt: Три книги в разноцветных обложках.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: book.
+  - id: 2
+    text: Look
+  - id: 3
+    text: at
+  - id: 4
+    text: the
+  order:
+  - 2
+  - 3
+  - 4
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: Чтобы направить чей-то взгляд, начни с пары слов «посмотри на».
+explanation:
+  text: Look at the book. После look at можно назвать разные предметы, например книгу.

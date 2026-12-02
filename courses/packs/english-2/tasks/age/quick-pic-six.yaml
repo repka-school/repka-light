@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови число.
+  html: <p><strong>Назови число.</strong></p>
+  images:
+  - file: images/quick-age-six.png
+    alt: На круглом значке цифра 6.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: six
+    correct: true
+  - id: 2
+    text: seven
+  - id: 3
+    text: eight
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:age:intro
+  hint:
+    text: Вспомни число сразу после пяти.
+explanation:
+  text: На значке шесть. Шесть по-английски six.

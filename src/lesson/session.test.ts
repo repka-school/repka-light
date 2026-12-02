@@ -28,6 +28,39 @@ const fresh = () => start(lesson, {}, "fresh");
 const saved = (outcome: "first" | "second" | "wrong") => ({ outcome, choices: [2] });
 
 describe("saving an open lesson", () => {
+  it("keeps checked answers and pending retries when questions are appended", () => {
+    const more = { ...lesson, cards: [...lesson.cards, question("q3", [1])] };
+    const trying = run(fresh(), { type: "next" }, { type: "select", id: 1 }, { type: "check" });
+    const pass = snapshot(lesson, trying);
+    expect(restore(more, pass)?.entries.slice(0, 3)).toEqual(trying.entries);
+    const finished = run(trying, { type: "select", id: 2 }, { type: "check" }, { type: "next" }, { type: "select", id: 1 }, { type: "select", id: 3 }, { type: "check" }, { type: "next" });
+    expect(finished.phase).toBe("summary");
+    const extended = restore(more, snapshot(lesson, finished));
+    expect(extended?.entries.slice(0, 3)).toEqual(finished.entries);
+    expect(extended).toMatchObject({ phase: "solving", index: 3 });
+  });
+
+  it("restores older passes by card ID around interleaved English vocabulary checks", () => {
+    const earlier = { ...lesson, cards: lesson.cards.map((card) => ({ ...card, id: "english-2/play/" + card.id })) };
+    const [intro, first, second] = earlier.cards;
+    const expanded = { ...lesson, cards: [intro, question("english-2/play/quick-pic-swim", [1]), first,
+      question("english-2/play/quick-meaning-run", [2]), second] };
+    const retry = run(fresh(), { type: "next" }, { type: "select", id: 1 }, { type: "check" }, { type: "select", id: 3 });
+    const resume = restore(expanded, snapshot(earlier, retry))!;
+    expect(resume.index).toBe(2);
+    expect(resume.entries[2]).toEqual(retry.entries[1]);
+    expect(resume.entries[1]).toEqual(fresh().entries[1]);
+    expect(restore(expanded, snapshot(expanded, resume))).toEqual(resume);
+    const finished = run(retry, { type: "select", id: 2 }, { type: "check" }, { type: "next" },
+      { type: "select", id: 1 }, { type: "select", id: 3 }, { type: "check" }, { type: "next" });
+    expect(finished.phase).toBe("summary");
+    const reopened = restore(expanded, snapshot(earlier, finished))!;
+    expect(reopened).toMatchObject({ phase: "solving", index: 1 });
+    expect(reopened.entries[2]).toEqual(finished.entries[1]);
+    expect(reopened.entries[4]).toEqual(finished.entries[2]);
+    expect(restore({ ...expanded, cards: [intro, second, first, expanded.cards[1], expanded.cards[3]] }, snapshot(earlier, retry))).toBeNull();
+  });
+
   it("moving on after another tab resets progress keeps the cleared entries", () => {
     const answered = run(fresh(), { type: "next" }, { type: "select", id: 2 }, { type: "check" });
     const move = lessonStep(lesson, "c/l", answered, run(answered, { type: "next" }), false);
@@ -395,5 +428,82 @@ describe("retryMistakes", () => {
 
   it("does nothing on a pass without mistakes", () => {
     expect(run(perfect, { type: "retryMistakes" })).toBe(perfect);
+  });
+});
+
+describe("an ordered sentence", () => {
+  const card = question("q", [3, 1, 2, 4], "order");
+  const sentence: Lesson = { slug: "words", title: "", cards: [card] };
+  const pick = (state: State, ...ids: number[]) =>
+    ids.reduce((s, id) => reduce(sentence, s, { type: "select", id }), state);
+  const check = (state: State) => reduce(sentence, state, { type: "check" });
+  const reload = (state: State) => restore(sentence, snapshot(sentence, state))!;
+
+  it("keeps the order of a partial phrase, supports undo, and grades both tries in sequence", () => {
+    const partial = reload(pick(start(sentence, {}, "fresh"), 1, 2));
+    expect(picked(card, partial.entries[0])).toEqual([1, 2]);
+    expect(checkable(card, partial)).toBe(false);
+    const wrong = check(pick(partial, 3, 4));
+    expect(cardState(reload(wrong).entries[0])).toBe("waiting");
+    expect(checkable(card, pick(wrong, 1, 2, 3, 4))).toBe(false);
+    const final = reload(check(pick(wrong, 3, 2, 2, 1, 2, 4)));
+    expect(cardState(final.entries[0])).toBe("second");
+    expect(setsOf(final.entries[0], "order")).toEqual([[1, 2, 3, 4], [3, 1, 2, 4]]);
+  });
+});
+
+describe("a lesson with a final speaking turn", () => {
+  const spoken: Lesson = { ...lesson, cards: [...lesson.cards, {
+    id: "speak", kind: "theory", title: "Скажи сам", body: "", blocks: [], speakingModel: { text: "I can swim.", src: "/swim.mp3" },
+  }] };
+  const practice = (state: State, ...actions: Action[]) => actions.reduce((s, action) => reduce(spoken, s, action), state);
+  const pick = (...ids: number[]): Action[] => [...ids.map((id): Action => ({ type: "select", id })), { type: "check" }];
+  const next: Action = { type: "next" };
+  const go = (index: number): Action => ({ type: "goTo", index });
+  const reload = (state: State) => open(spoken, { results: {} }, snapshot(spoken, state));
+
+  it("offers speaking after the last answer and remembers both sides of the summary button", () => {
+    const answered = practice(start(spoken, {}, "fresh"), next, ...pick(2), next, ...pick(1, 3));
+    expect(primaryAction(spoken, answered)).toBe("next");
+    const speaking = practice(reload(answered), next);
+    expect(reload(speaking)).toMatchObject({ index: 3, phase: "solving" });
+    expect(primaryAction(spoken, speaking)).toBe("results");
+    const summary = practice(speaking, next);
+    expect(reload(summary)).toEqual(summary);
+    expect(summary.phase).toBe("summary");
+    expect(summary.entries[3].seen).toBe(true);
+    expect(countOf(spoken, summary, "first")).toBe(2);
+  });
+
+  it("wraps to skipped questions before speaking, even when the introduction was skipped", () => {
+    const first = practice(start(spoken, {}, "fresh"), go(2), ...pick(1, 3), next);
+    expect(first.index).toBe(1);
+    const speaking = practice(first, ...pick(2), next);
+    expect(speaking.index).toBe(3);
+    const summary = practice(speaking, next);
+    expect(summary.entries[0].seen).toBe(false);
+    expect(reload(summary).phase).toBe("summary");
+  });
+
+  it("reopens a formerly completed lesson at its new speaking turn", () => {
+    const old = run(fresh(), go(1), ...pick(2), next, ...pick(1, 3), next);
+    const results = { q1: saved("first"), q2: { outcome: "first" as const, choices: [1, 3] } };
+    for (const pass of [snapshot(lesson, old), undefined]) {
+      const current = open(spoken, { results }, pass);
+      expect(current).toMatchObject({ index: 3, phase: "solving" });
+      expect(countOf(spoken, current, "first")).toBe(2);
+    }
+  });
+
+  it("keeps a completed speaking turn on a mistakes-only retry and resets it on restart", () => {
+    const earlier = practice(start(spoken, {}, "fresh"), go(3), next);
+    expect(earlier.index).toBe(1);
+    const answered = practice(earlier, ...pick(1), ...pick(2), next, ...pick(1, 3));
+    expect(primaryAction(spoken, answered)).toBe("results");
+    const retry = practice(answered, next, { type: "retryMistakes" });
+    expect(retry.index).toBe(1);
+    const summary = practice(retry, ...pick(2), next);
+    expect(summary.phase).toBe("summary");
+    expect(practice(summary, { type: "restart" })).toEqual(start(spoken, {}, "fresh"));
   });
 });

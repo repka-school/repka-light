@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: chair Что это значит?
+  html: <p>chair</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: стол
+  - id: 2
+    text: стул
+    correct: true
+  - id: 3
+    text: кровать
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:home:intro
+  hint:
+    text: Вспомни предмет мебели со спинкой.
+explanation:
+  text: Chair значит «стул». На нём сидят.

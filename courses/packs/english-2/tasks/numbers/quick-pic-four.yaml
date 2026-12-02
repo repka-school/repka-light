@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Сколько фишек?
+  html: <p><strong>Сколько фишек?</strong></p>
+  images:
+  - file: images/quick-four-counters.png
+    alt: В каждом из двух рядов лежит по две фишки.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: three
+  - id: 2
+    text: four
+    correct: true
+  - id: 3
+    text: five
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Посчитай фишки в обоих рядах.
+explanation:
+  text: Four — четыре. Две фишки и ещё две — всего четыре.

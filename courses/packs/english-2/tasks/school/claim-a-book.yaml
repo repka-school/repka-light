@@ -1,0 +1,36 @@
+status: active
+difficulty: easy
+question:
+  text: В класс принесли твою книгу. Ты хочешь сказать, что она твоя. Собери фразу «Это моя книга».
+  html: <p>В класс принесли твою книгу. Ты хочешь сказать, что она твоя. <strong>Собери фразу «Это моя книга».</strong></p>
+  images:
+  - file: images/book.png
+    alt: Закрытая книга в зелёной обложке.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: book.
+  - id: 2
+    text: my
+  - id: 3
+    text: This
+  - id: 4
+    text: is
+  order:
+  - 3
+  - 4
+  - 2
+  - 1
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:school:intro
+  hint:
+    text: В начале назови то, на что показываешь. Слово «моя» поставь перед названием вещи.
+explanation:
+  text: This is my book. Слова This is указывают на вещь, а my book значит «моя книга».

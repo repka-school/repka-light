@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Бен описывает площадку за окном. Что он увидел?
+  html: <p>Бен описывает площадку за окном. <strong>Что он увидел?</strong></p>
+  images:
+  - file: images/park-talk.png
+    alt: Двое ребят сидят на пледе в парке и разговаривают.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Две книги.
+  - id: 2
+    text: Три мяча.
+  - id: 3
+    text: Два мяча.
+    correct: true
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:numbers:intro
+  hint:
+    text: Поймай сначала число, а затем название предмета.
+explanation:
+  text: I see two balls значит «Я вижу два мяча».

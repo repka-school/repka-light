@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: Bye! Что это значит?
+  html: <p>Bye!</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Привет!
+  - id: 2
+    text: Пока!
+    correct: true
+  - id: 3
+    text: Как тебя зовут?
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: Так говорят, когда встреча закончилась.
+explanation:
+  text: Bye! — Пока! Это короткое прощание.

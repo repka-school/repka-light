@@ -1,0 +1,33 @@
+status: active
+difficulty: easy
+question:
+  text: Дай другу подсказку из трёх английских слов. Собери «на коробке».
+  html: <p>Дай другу подсказку из трёх английских слов. <strong>Собери «на коробке».</strong></p>
+  images:
+  - file: images/three-hiding-places.png
+    alt: Три возможных места. На первом рисунке мяч в коробке, на втором под коробкой, на третьем на коробке.
+answer:
+  kind: order
+  hide: false
+  options:
+  - id: 1
+    text: the
+  - id: 2
+    text: box
+  - id: 3
+    text: 'on'
+  order:
+  - 3
+  - 1
+  - 2
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:where:intro
+  hint:
+    text: Сначала скажи, где искать. Затем назови коробку, про которую вы оба знаете.
+explanation:
+  text: On the box значит «на коробке». Если бы мяч спрятали внутрь, подсказка началась бы с in.

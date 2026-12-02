@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-room-board.png
+    alt: Зелёная школьная доска с мелом на полочке.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: door
+  - id: 2
+    text: board
+    correct: true
+  - id: 3
+    text: window
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:classroom:intro
+  hint:
+    text: На ней можно писать мелом.
+explanation:
+  text: Board — доска. У доски лежит мел.

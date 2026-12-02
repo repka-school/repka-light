@@ -1,0 +1,27 @@
+status: active
+difficulty: easy
+question:
+  text: milk Что это значит?
+  html: <p>milk</p><p><strong>Что это значит?</strong></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: банан
+  - id: 2
+    text: молоко
+    correct: true
+  - id: 3
+    text: яблоко
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: Это можно налить в стакан.
+explanation:
+  text: Milk — молоко. Это напиток.

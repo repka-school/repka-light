@@ -14,13 +14,17 @@ export type TheoryBlock =
   | { kind: "tip"; picture: string; text: string };
 
 /** A theory card: a body, blocks, or both; `body` is empty when the card is blocks alone. */
-export type TheoryCard = { id: string; kind: "theory"; title: string; body: string; blocks: TheoryBlock[] };
+export type AudioClip = { text: string; src: string };
+export type TheoryCard = { speakingModel?: AudioClip; audioModels?: AudioClip[]; id: string; kind: "theory"; title: string; body: string; blocks: TheoryBlock[] };
 
 export type QuestionCard = {
   id: string;
   kind: "question";
-  answerKind: "single" | "multi";
+  answerKind: "single" | "multi" | "order";
   body: string;
+  focusWord?: string;
+  answerAudio?: AudioClip;
+  listening?: AudioClip;
   /** The options stay hidden until the learner asks for them. */
   hideOptions: boolean;
   points: number | null;
@@ -42,13 +46,18 @@ export type DrillCard = {
 };
 
 export type Card = TheoryCard | QuestionCard | DrillCard;
-export type Lesson = { slug: string; title: string; cards: Card[] };
+export type Pronunciation = {
+  word: string; src: string; speaker: string; attribution: string; source: string;
+  license: string; licenseUrl: string; changes?: string;
+};
+export type Lesson = { slug: string; title: string; cards: Card[]; audio?: Pick<Pronunciation, "word" | "src">[] };
 /** Course outlines carry only the fields needed for navigation, progress and legacy XP. */
 export type LessonSummary = {
   slug: string;
   title: string;
   questions: Pick<QuestionCard, "id" | "points">[];
   theoryCount: number;
+  speakingCount?: number;
   drill?: string;
 };
 export type Module = { slug: string; title: string; lessons: LessonSummary[] };
@@ -76,6 +85,8 @@ export type Course = {
   grades: string[];
   modules: Module[];
   source?: CourseSource;
+  audioCredits?: Pronunciation[];
+  audioVoice?: Pick<Pronunciation, "attribution" | "source" | "license" | "licenseUrl">;
 };
 
 export type CourseSummary = {

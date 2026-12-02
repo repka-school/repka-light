@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ким сказала «I have a fish», а Бен сказал «I have a dog». Ты собираешься принести корм для рыбки. Кому ты его отдашь?
+  html: <p>Ким сказала «I have a fish», а Бен сказал «I have a dog». Ты собираешься принести корм для рыбки. <strong>Кому ты его отдашь?</strong></p>
+  images:
+  - file: images/dog-and-fish.png
+    alt: Слева собака, справа в аквариуме плавает рыбка.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Бену
+  - id: 2
+    text: Ким
+    correct: true
+  - id: 3
+    text: обоим
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:pets:intro
+  hint:
+    text: Найди в репликах название питомца, который живёт в воде.
+explanation:
+  text: Fish — рыбка. Это слово есть в реплике Ким, значит, корм ты отдашь ей.

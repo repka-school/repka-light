@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Назови игрушку.
+  html: <p><strong>Назови игрушку.</strong></p>
+  images:
+  - file: images/quick-item-robot.png
+    alt: Игрушка с антенной на прямоугольной голове и кнопками на корпусе.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: kite
+  - id: 2
+    text: robot
+    correct: true
+  - id: 3
+    text: doll
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:toys:intro
+  hint:
+    text: Присмотрись к антенне и кнопкам на игрушке.
+explanation:
+  text: Игрушечный робот с антенной — robot.

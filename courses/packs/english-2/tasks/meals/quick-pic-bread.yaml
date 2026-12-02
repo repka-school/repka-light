@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/quick-meal-bread.png
+    alt: Отрезанный ломтик с золотистой хлебной корочкой.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: rice
+  - id: 2
+    text: bread
+    correct: true
+  - id: 3
+    text: egg
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:meals:intro
+  hint:
+    text: Посмотри на корочку по краю ломтика.
+explanation:
+  text: Ломтик хлеба узнаётся по корочке. Хлеб — bread.

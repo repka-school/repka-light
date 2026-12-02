@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Ты услышишь первую реплику при знакомстве. Что ты узнал?
+  html: <p>Ты услышишь первую реплику при знакомстве. <strong>Что ты узнал?</strong></p>
+  images:
+  - file: images/new-friends.png
+    alt: Двое детей разговаривают во дворе школы.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Ты услышал имя Бен.
+  - id: 2
+    text: Ты услышал имя Ким.
+    correct: true
+  - id: 3
+    text: С тобой попрощались.
+points: 1
+classification:
+- subject: english
+  concept: simple-sentences
+learning:
+  theory:
+  - english-2:hello:intro
+  hint:
+    text: После слов об имени прозвучит само имя.
+explanation:
+  text: В словах My name is Kim прозвучало имя Ким.

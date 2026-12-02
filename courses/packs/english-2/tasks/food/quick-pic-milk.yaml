@@ -1,0 +1,30 @@
+status: active
+difficulty: easy
+question:
+  text: Выбери слово.
+  html: <p><strong>Выбери слово.</strong></p>
+  images:
+  - file: images/milk.png
+    alt: Бутылка с белым молоком и рисунком коровы.
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: banana
+  - id: 2
+    text: milk
+    correct: true
+  - id: 3
+    text: apple
+points: 1
+classification:
+- subject: english
+  concept: everyday-words
+learning:
+  theory:
+  - english-2:food:intro
+  hint:
+    text: В бутылке напиток.
+explanation:
+  text: Milk — молоко. Оно налито в бутылку.
