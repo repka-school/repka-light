@@ -81,8 +81,8 @@ export function Eyebrow({ children, className }: { children: string; className?:
 }
 
 /** The chrome of every screen but a running lesson; focus moves to the heading when `focusKey` changes. */
-export function Page({ children, busy = false, focusKey, className }: { children: ReactNode; busy?: boolean; focusKey: string; className?: string }) {
-  useFocusHeading(focusKey);
+export function Page({ children, busy = false, focusKey, focusSelector, className }: { children: ReactNode; busy?: boolean; focusKey: string; focusSelector?: string; className?: string }) {
+  useFocusHeading(focusKey, { selector: focusSelector });
   return (
     <>
       <SiteHeader />

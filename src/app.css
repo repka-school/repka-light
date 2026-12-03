@@ -2965,3 +2965,14 @@ div.topic {
   font-size: clamp(1.35rem, 3vw, 1.75rem);
   line-height: 1.35;
 }
+
+.birdhouse-notice {
+  display: flex; align-items: center; gap: .65rem; width: fit-content; max-width: 100%;
+  margin-block: .65rem; padding: .35rem .7rem .35rem .5rem;
+  border: 1px solid #c9d5bd; border-radius: var(--radius);
+  background: #f0f4e8; color: var(--foreground); font-size: var(--type-sm); text-decoration: none;
+}
+.birdhouse-notice:hover strong, .birdhouse-notice:focus-visible strong { text-decoration: underline; }
+.birdhouse-notice svg { width: 2.2rem; height: 2.8rem; flex-shrink: 0; }
+.birdhouse-notice > span:first-of-type { display: grid; }
+.birdhouse-notice > span:last-of-type { color: var(--primary); }

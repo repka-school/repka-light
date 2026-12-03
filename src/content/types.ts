@@ -28,6 +28,7 @@ export type QuestionCard = {
   /** The options stay hidden until the learner asks for them. */
   hideOptions: boolean;
   points: number | null;
+  practice?: "recognition" | "applied" | "reasoning";
   choices: Choice[];
   /** Ids of the right options. */
   correct: number[];
@@ -55,7 +56,7 @@ export type Lesson = { slug: string; title: string; cards: Card[]; audio?: Pick<
 export type LessonSummary = {
   slug: string;
   title: string;
-  questions: Pick<QuestionCard, "id" | "points">[];
+  questions: Pick<QuestionCard, "id" | "points" | "practice">[];
   theoryCount: number;
   speakingCount?: number;
   drill?: string;

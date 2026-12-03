@@ -9,7 +9,7 @@ export const QUALITIES = ["common", "rare", "epic", "legendary"] as const;
 export type Quality = (typeof QUALITIES)[number];
 
 /** Every kind of thing, in the order the tray lists them. */
-export const KINDS = ["bed", "fence", "bush", "tree", "barn", "house", "cat", "dog", "chicken", "cow", "pond"] as const;
+export const KINDS = ["bed", "fence", "bush", "tree", "barn", "house", "cat", "dog", "chicken", "cow", "pond", "birdhouse"] as const;
 export type Kind = (typeof KINDS)[number];
 
 /** What a seed costs and what its turnip takes to ripen, in experience. */
@@ -25,7 +25,7 @@ export const GROUND = 12;
 /** Growth stages: 1 with nothing given, STAGES when ripe. */
 export const STAGES = 10;
 /** How many things of each kind there are, on the ground and in stock together. */
-export const OWNED: Record<Kind, number> = { bed: 4, fence: 10, bush: 6, tree: 2, barn: 1, house: 1, cat: 1, dog: 1, chicken: 3, cow: 1, pond: 1 };
+export const OWNED: Record<Kind, number> = { bed: 4, fence: 10, bush: 6, tree: 2, barn: 1, house: 1, cat: 1, dog: 1, chicken: 3, cow: 1, pond: 1, birdhouse: 1 };
 /** The experience one press gives a turnip: a small step and a big one. */
 export const GROW_STEPS = [10, 50] as const;
 

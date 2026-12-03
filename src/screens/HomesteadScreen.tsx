@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { Link, useLocation } from "react-router";
 import { announce } from "@/ui/components/Announcer";
 import { PageHeading } from "@/ui/components/PageHeading";
 import { Button } from "@/ui/components/ui/button";
@@ -9,15 +9,17 @@ import { CHOOSER_CHIP_ID, HarvestShelf, Tray } from "@/homestead/Panels";
 import { apply, dayOf, harvestTotal, heldSeeds, seedTotal, targetOf, thingAt, type Action, type Homestead, type Quality, type Thing, type Tile } from "@/homestead/rules";
 import type { Burst } from "@/homestead/IsoScene";
 import { Scene, SCENE_ID } from "@/homestead/Scene";
-import { afterOutcome, firstTile, fitsHere, intentAt, marksOf, modeLasts, startTile, type Mode } from "@/homestead/screen";
-import { CHOOSER_TITLE_ID, SeedChooser } from "@/homestead/SeedChooser";
-import { Paints } from "@/homestead/shapes";
 import { BIG_GROW_ID, CARD_SEEDS_ID, GROW_ID, PLANT_ID, ThingCard } from "@/homestead/ThingCard";
+import { afterOutcome, firstTile, fitsHere, intentAt, marksOf, modeLasts, startTile, type Mode } from "@/homestead/screen";
+import { Paints } from "@/homestead/shapes";
 import { modeLine, saidWords } from "@/homestead/words";
 import { freeXpOf, getSaved, homesteadOf, saveHomestead, useSaved } from "@/store/store";
 import { totalXp } from "@/store/xp";
 import { w } from "@/homestead/strings";
 import "@/homestead/homestead.css";
+
+const BirdhousePanel = lazy(() => import("@/homestead/BirdhousePanel"));
+const SeedChooser = lazy(() => import("@/homestead/SeedChooser"));
 
 /** «Выбрать семечко» on the line shown while there is nothing to plant; focus returns to it when the chooser closes, if it is still there. */
 const PICK_ID = "homestead-pick";
@@ -30,8 +32,9 @@ const PICK_ID = "homestead-pick";
  */
 export default function HomesteadScreen() {
   const saved = useSaved();
+  const { hash } = useLocation();
   return (
-    <Page focusKey="homestead" className="homestead-page">
+    <Page focusKey="homestead" focusSelector={hash === "#birdhouse" ? "#birdhouse-heading" : undefined} className="homestead-page">
       <section className="homestead-shell">
         <PageHeading>{w.title}</PageHeading>
         <Loaded home={homesteadOf(saved)} free={freeXpOf(saved)} />
@@ -94,6 +97,22 @@ type Opener = "chip" | "pick" | "card";
 const BACK_TO: Record<Opener, string[]> = { chip: [CHOOSER_CHIP_ID], pick: [PICK_ID, CHOOSER_CHIP_ID], card: [PLANT_ID, CARD_SEEDS_ID, CHOOSER_CHIP_ID] };
 
 function Loaded({ home, free }: { home: Homestead; free: number }) {
+  // The field notes sit below the scene. Fetch their artwork as the reader reaches them.
+  const journal = useRef<HTMLDivElement>(null);
+  const { hash } = useLocation();
+  const [journalVisible, setJournalVisible] = useState(false);
+  useEffect(() => {
+    if (journalVisible || hash === "#birdhouse") return;
+    if (!window.IntersectionObserver) {
+      setJournalVisible(true);
+      return;
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) setJournalVisible(true);
+    }, { rootMargin: "0px 0px 128px" });
+    if (journal.current) observer.observe(journal.current);
+    return () => observer.disconnect();
+  }, [journalVisible, hash]);
   const [cursor, setCursor] = useState<Tile>(() => firstTile(home));
   const [selected, setSelected] = useState<Tile | null>(null);
   const [mode, setMode] = useState<Mode | null>(null);
@@ -145,7 +164,6 @@ function Loaded({ home, free }: { home: Homestead; free: number }) {
     // A bed that asked for a seed stays selected: its card comes back when the chooser closes.
     if (from !== "card") setSelected(null);
     setMode(null);
-    focusAfter(CHOOSER_TITLE_ID);
   };
   const closeChooser = () => {
     setChooser(false);
@@ -223,11 +241,22 @@ function Loaded({ home, free }: { home: Homestead; free: number }) {
         tray={<Tray home={home} free={free} mode={mode} onMode={startMode} chooser={chooser} onChooser={toggleChooser} />}
       >
         {mode && <ModeLine mode={mode} fits={fits} onRotate={rotate} onCancel={() => startMode(null)} />}
-        {chooser && <SeedChooser home={home} free={free} onBuy={buy} onClose={closeChooser} />}
+        {chooser && <Suspense fallback={null}><SeedChooser home={home} free={free} onBuy={buy} onClose={closeChooser} /></Suspense>}
         {thing && !mode && !chooser && (
           <ThingCard thing={thing} free={free} seeds={heldSeeds(home)} feedback={feedback && sameTile(feedback.at, [thing.x, thing.y]) ? feedback : null} onAct={run} onMove={move} onSeeds={() => openChooser("card")} onClose={close} />
         )}
       </Scene>
+      <div id="birdhouse" ref={journal} className="homestead-journal-slot">
+        {(journalVisible || hash === "#birdhouse") ? (
+          <Suspense fallback={null}>
+            <BirdhousePanel
+              placed={home.things.some((item) => item.kind === "birdhouse")}
+              choosing={placing?.kind === "birdhouse"}
+              onPlace={() => startMode(placing?.kind === "birdhouse" ? null : { mode: "place", kind: "birdhouse", rot: 0 })}
+            />
+          </Suspense>
+        ) : <Link to="#birdhouse" className="homestead-back">{w.kinds.birdhouse}</Link>}
+      </div>
       <HarvestShelf home={home} />
     </>
   );

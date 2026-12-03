@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from "react";
 import { dayOf, freeXp, starter, type Homestead } from "@/homestead/rules";
-import { drillPaidOn, parse, STORAGE_KEY, toStored, withoutResults, withDrillResult, withPractice, withProfile, withResult, withXp, type Outcome, type Profile, type Saved, type Scored } from "./storage";
+import { drillPaidOn, parse, STORAGE_KEY, toStored, withoutResults, withDailyXp, withDrillResult, withPractice, withProfile, withResult, withXp, type Outcome, type Profile, type Saved, type Scored } from "./storage";
 import { standingOf, totalXp } from "./xp";
 import { withWriteLock } from "./writeLock";
 import { readProgressFile, writeProgressFile } from "./progressFile";
@@ -157,11 +157,14 @@ export const useMemoryOnly = () => useSyncExternalStore(subscribe, isMemoryOnly)
 
 /** Settle the answer, update the pass, and award its XP in the same write. */
 export async function saveResult(task: Scored, outcome: Outcome, choices: number[], step?: Change) {
-  const at = new Date().toISOString();
+  const now = new Date();
+  const at = now.toISOString();
+  const day = dayOf(now);
   const { before, after } = await commit((saved) => {
     const pass = step ? step(saved) : saved;
     const result = withResult(pass, task.id, { outcome, choices });
-    return withXp(withPractice(result, task.id, at), [task]);
+    const awarded = withXp(withPractice(result, task.id, at), [task]);
+    return withDailyXp(awarded, day, (awarded.xp[task.id] ?? 0) - (saved.xp[task.id] ?? 0));
   });
   const gained = (after.xp[task.id] ?? 0) - (before.xp[task.id] ?? 0);
   const total = totalXp(after.xp);

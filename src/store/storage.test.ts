@@ -260,6 +260,13 @@ describe("experience", () => {
     expect(withXp(saved, [{ id: "b", points: 1 }])).toBe(saved);
   });
 
+  it("preserves historical English XP and tops up an improved result only to its new price", () => {
+    const old = withXp(solve(solve(empty(), "a", "first"), "b", "second"), [easy, { id: "b", points: 1 }]);
+    const tasks = [{ ...easy, practice: "recognition" as const }, { id: "b", points: 1, practice: "applied" as const }];
+    expect(withXp(old, tasks)).toBe(old);
+    expect(withXp(solve(old, "b", "first"), tasks).xp).toEqual({ a: 10, b: 8 });
+  });
+
   it("stays after a reset and is not given again", () => {
     const reset = withoutResults(withXp(solve(empty(), "a", "first"), [easy]));
     expect(reset.xp).toEqual({ a: 10 });

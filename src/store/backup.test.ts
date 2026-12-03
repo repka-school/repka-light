@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { BACKUP_FORMAT, BACKUP_VERSION, backupFileName, fromBackup, readBackup, toBackup } from "./backup";
 import { apply, starter } from "@/homestead/rules";
 import { pack } from "@/homestead/saved";
-import { cardsKey, empty, withDrillResult, withoutResults, withPractice, withProfile, withResult, withRun, withXp, type Saved } from "./storage";
+import { cardsKey, empty, parse, withDrillResult, withoutResults, withPractice, withProfile, withResult, withRun, withXp, type Saved } from "./storage";
 
 const now = new Date("2026-03-04T05:06:07.000Z");
 const filled = () =>
@@ -76,6 +76,24 @@ describe("fromBackup", () => {
       expect(read(9, entry)).toEqual({ ok: false, error: "notBackup" });
     }
     expect(read(8, [2, [1]])).toMatchObject({ ok: true });
+  });
+
+  it("preserves completed and partial birdhouse days from earlier browser saves and backups", () => {
+    const old = { ...toBackup(empty(), now), version: 10, practiceDays: { "2026-03-01": true, "2026-03-02": ["a"], "2026-03-03": ["b", "c"] } };
+    const expected = { "2026-03-01": true, "2026-03-02": 16, "2026-03-03": 33 };
+    expect(parse(JSON.stringify({ ...old, version: 2 })).practiceDays).toEqual(expected);
+    const read = fromBackup(JSON.stringify(old));
+    expect(read).toMatchObject({ ok: true, saved: { practiceDays: expected, xp: {} } });
+    if (read.ok) expect(fromBackup(JSON.stringify(toBackup(read.saved, now)))).toEqual(read);
+  });
+
+  it("validates partial days against the backup's goal format", () => {
+    const backup = toBackup(empty(), now);
+    for (const [version, entries] of [[10, [2, [], ["same", "same"]]], [11, [0, -1, 1.5, 50, ["old"]]]] as const) {
+      for (const entry of entries) {
+        expect(fromBackup(JSON.stringify({ ...backup, version, practiceDays: { "2026-03-01": entry } }))).toEqual({ ok: false, error: "notBackup" });
+      }
+    }
   });
 
   it("reports a file that the browser cannot read", async () => {

@@ -1,0 +1,116 @@
+# Project reference
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `make start` | Dev server. |
+| `make local COURSE=<path> PROGRESS=<file>` | Opens one course, pack or bundle at `http://127.0.0.1:4174` and saves progress to a JSON backup file. Restart it to pick up content changes. Editorial notes are allowed here. |
+| `make sync` | Replaces `courses/` with a fresh export of the authoring bundle (see [Content](#content)). |
+| `make figures PACK=<pack>` | Draws `figures/` into `images/`. `CHECK=1` only checks. |
+| `npm test` | Unit tests. |
+| `make test-e2e` | Playwright on desktop, phone and phone WebKit, against a build served like GitHub Pages under `/repka-light/`. Output is in `.e2e/`, and the report opens with `npx playwright show-report .e2e/report`. The first run needs `npx playwright install chromium webkit`. Run it by hand, not in CI. |
+| `npm run build` / `npm run preview` | Production site in `dist/`. Use `BASE_PATH=/repka-light` to build for a sub-path. |
+
+## Layout
+
+| Path | What it holds |
+|---|---|
+| `courses/` | Packs and programs: an export, not edited by hand. |
+| `scripts/build-content.mjs` | Builds `courses/` into `public/content/` (not committed). |
+| `scripts/export-content.mjs` | Exports `courses/` from the authoring bundle. |
+| `scripts/route-pages.mjs` | Writes a page copy for every address, plus `404.html`. |
+| `src/screens/` | Screens: index, courses, course, lesson, programs, program, profile, homestead. |
+| `src/lesson/` | Lesson rules (two tries, progress, summary). No DOM. |
+| `src/store/` | `localStorage` record, backups, XP and levels, practice days. |
+| `src/homestead/` | The homestead game and the birdhouse. |
+| `src/content/` | Types and loader for the built content. |
+| `src/ui/` | Shared components and design tokens. |
+| `src/strings.ts` | User-facing strings (Russian). Homestead strings are in `src/homestead/`. |
+| `e2e/` | Browser tests. |
+| `docs/style-guide.md` | Type, colours, components, copy. |
+
+Routes: `/`, `/courses`, `/course/<course>`, `/course/<course>/lesson/<lesson>`,
+`/programs`, `/program/<program>`, `/profile`, `/homestead`. Each one is
+written as a `.html` copy so it opens with status 200 on a static host. To add
+a fixed route, add it to `scripts/route-pages.mjs`.
+
+## Content
+
+`courses/` is exported from a separate authoring bundle that lists the site's
+packs, programs and sources under `light:`. Set `CONTENT=<bundle>` in the
+gitignored `local.mk` and run `make sync`. The sync:
+
+- leaves out each pack's `quality.yaml` and the tasks' editorial `note` fields;
+- mirrors the result into `courses/`, deleting files that are gone;
+- stops if `courses/` has uncommitted edits that aren't in the export.
+
+```
+courses/bundle.yaml          # packs, programs, sources (textbook citations)
+courses/packs/<pack>/
+  pack.yaml                  # id, title
+  practice.yaml              # optional: question kinds for XP
+  courses/<course>.yaml      # title, description, cover; modules → lessons → task ids, or tasks, or drill
+  tasks/<group>/<task>.yaml  # one theory card or question
+  images/  figures/  audio/
+courses/programs/<program>.yaml
+```
+
+The build fails on:
+
+- a missing task or picture;
+- a question without a right answer;
+- an unknown theory block or drawing;
+- MathML outside the supported subset;
+- a remaining `note` field.
+
+Answers are checked in the browser, so the published files contain them.
+
+- **Questions:** `single`/`multi` options marked `correct`, an optional hint and solution. Formatted answer lines go in `question.html` with bold labels; `answer.picture` is one image showing all the options. Every question image needs `alt` text that a learner could solve from.
+- **Course members:** `other-pack:group:task` uses a question from another listed pack. Draft, voided and retired tasks are skipped.
+- **Drills:** a lesson with `drill` instead of `tasks`. The settings are in `scripts/drill-content.mjs`. A game has ten questions; 10/10 finishes the lesson.
+- **Theory cards:** `kind: theory`, with `question` markup and/or `blocks` (`says`, `steps`, `facts`, `tiles`, `image`, `try`, `tip`). A new drawing has to be added both to `src/ui/pictures/TheoryPicture.tsx` and to `THEORY_PICTURES`. A test checks the two lists match.
+- **Word order:** `answer.kind: order`, with the right sequence of option ids in `order`.
+- **Audio:** `audio/words.json` holds recordings and their credits; `targets.json` and `phrases.json` set the playback after an answer, the example phrases and the speaking cards.
+- **Programs:** ordered topics for a school year, with optional sections and covered points. A program doesn't link to lessons.
+- **Figures:** each module in `figures/` exports `figures`, mapping a name to `{ size, draw(f) }`, drawn with `scripts/figures/figure.mjs`. A figure is at most 640×320. One with text to read is about 480 wide at most. Labels are at least 22px. The PNG is at least 2× the figure size and 1000px wide. Keep objects at least 6 apart and 12 from the edges. Colour is never the only cue. A question's picture never shows the answer. The PNGs are committed, because the type depends on the fonts of the machine that draws them.
+
+Built output is `content/index.json`, `content/courses/<course>.json` (outline)
+and `content/lessons/<course>/<lesson>.json` (cards), plus the programs.
+
+## Saved data
+
+Progress is stored in the `localStorage` key `repka-light.v1`, with the format
+in `src/store/storage.ts`. Per course it holds `results` (the best outcome:
+`first`, `second` or `wrong`), `runs` (the latest pass through each lesson,
+restored on reload), `drills` and `drillDays`, and `xp`. Outside the courses it
+holds the profile, `homestead` and `practiceDays`.
+
+- «Сбросить прогресс» clears results, runs and drills, and keeps XP, homestead and practice days.
+- The backup file (`src/store/backup.ts`) has its own `version`. To change its shape, bump `BACKUP_VERSION` and add a step to `upgrades` so every older file still loads.
+
+## Experience and levels
+
+| Source | XP |
+|---|---|
+| Reasoning question, first try | 10 × points (1–5) |
+| Applied question | 8 |
+| Recognition question | 2 |
+| Second try | half |
+| Timed game | 1 per correct answer, at most 10 per game per day |
+
+A pack's `practice.yaml` sets the question kind: a `default` plus a `tasks`
+map by task key. Without one, every question is `reasoning`. Each task gives
+its full amount at most once, and XP never goes down. The level thresholds are
+in `src/store/xp.ts`.
+
+The birdhouse moves forward one step on each local day with 50 XP. A new bird
+visits every five steps.
+
+## Deploy
+
+`.github/workflows/pages.yml` runs the unit tests and builds and publishes
+`dist/` on every push to `main`. The build checks a 38 KiB gzip budget for
+the homestead. Analytics (ids in `vite.config.ts`) are added only when
+`ANALYTICS=1` is set, which the workflow does. Keep `footerAnalytics` in
+`src/strings.ts` true to the services in use.

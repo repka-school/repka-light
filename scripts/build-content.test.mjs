@@ -8,6 +8,7 @@ import { basePath, buildContent, buildLocalContent, textToHtml, THEORY_PICTURES 
 import { parseMarkup, renderMarkup } from "./content-markup.mjs";
 import { theoryPictureIds } from "../src/ui/pictures/TheoryPicture.tsx";
 import { isCourse, isIndex, isLesson, isProgram } from "../src/content/validate";
+import { taskXp } from "../src/store/xp";
 import { DRILL_ROUNDS, drillQuestions } from "../src/lesson/drill";
 
 const readJson = (out, ...parts) => JSON.parse(fs.readFileSync(path.join(out, ...parts), "utf8"));
@@ -112,7 +113,7 @@ describe("the bundled courses", () => {
       expect(JSON.stringify(course)).not.toMatch(/"(?:cards|body|facts)":/);
       for (const [index, lesson] of lessons.entries()) {
         expect(isLesson(lesson), lesson.slug).toBe(true);
-        const questions = lesson.cards.filter((c) => c.kind === "question").map(({ id, points }) => ({ id, points }));
+        const questions = lesson.cards.filter((c) => c.kind === "question").map(({ id, points, practice }) => ({ id, points, ...(practice && { practice }) }));
         expect(outlines[index]).toMatchObject({ slug: lesson.slug, title: lesson.title, questions, theoryCount: lesson.cards.filter((c) => c.kind === "theory" && !c.speakingModel).length });
         expect(outlines[index].drill).toBe(lesson.cards.find((c) => c.kind === "drill")?.id);
       }
@@ -122,6 +123,19 @@ describe("the bundled courses", () => {
       expect(text).not.toMatch(/"note"|"classification"|"origin"/);
       for (const src of text.matchAll(/src=\\"([^"\\]+)\\"/g)) expect(fs.existsSync(path.join(out, src[1].replace(/^\/content\//, "")))).toBe(true);
       if (course.cover) expect(fs.existsSync(path.join(out, course.cover.replace(/^\/content\//, "")))).toBe(true);
+    }
+  });
+
+  it("keeps all English lessons within their practice budget", () => {
+    const out = temp();
+    buildLocalContent(path.join(courses, "packs", "english-2"), out);
+    for (const { lessons } of readOutline(out, "english-2").modules) {
+      for (const { questions } of lessons) {
+        expect(questions.filter((q) => q.practice === "recognition")).toHaveLength(6);
+        expect(questions.every((q) => ["recognition", "applied"].includes(q.practice))).toBe(true);
+        const firstTry = questions.reduce((sum, q) => sum + taskXp(q.points, "first", q.practice), 0);
+        expect([92, 100]).toContain(firstTry);
+      }
     }
   });
 

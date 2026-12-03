@@ -46,7 +46,7 @@ export function findCard(site: Site, fits: (card: Card) => boolean): { lesson: L
 export const rightLetters = (card: QuestionCard) => card.choices.filter((c) => card.correct.includes(c.id)).map((c) => c.label);
 export const wrongLetters = (card: QuestionCard) => card.choices.filter((c) => !card.correct.includes(c.id)).map((c) => c.label);
 /** What a question gives for the way it was solved. */
-export const xpOf = (card: QuestionCard, outcome: "first" | "second") => taskXp(card.points, outcome);
+export const xpOf = (card: QuestionCard, outcome: "first" | "second") => taskXp(card.points, outcome, card.practice);
 /** An amount of experience as the page writes it. */
 export const amount = (n: number) => n.toLocaleString("ru-RU");
 

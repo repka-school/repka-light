@@ -99,6 +99,7 @@ test("correct answers cap the wait at two seconds and a repeat game on the same 
   }
   expect(seen.size).toBe(10);
   await expect(page.getByText("Верных ответов — 7 из 10")).toBeVisible();
+  await expect(page.locator(".birdhouse-notice")).toContainText("7 из 50 XP");
   await expect(page.getByText("+7 XP", { exact: true })).toBeVisible();
   await expect(page.getByText("Время на ответы — 44,2 с.")).toBeVisible();
   await expect(page.getByText("Первый рекорд!")).toBeVisible();
@@ -114,6 +115,7 @@ test("correct answers cap the wait at two seconds and a repeat game on the same 
     await page.clock.runFor(2000);
   }
   await expect(page.getByText("Верных ответов — 10 из 10")).toBeVisible();
+  await expect(page.locator(".birdhouse-notice")).toContainText("10 из 50 XP");
   await expect(page.getByText("+3 XP. Сегодня эта игра уже дала 7 XP.", { exact: true })).toBeVisible();
   await expect(page.getByText("Время на ответы — 1,4 с.")).toBeVisible();
   await expect(page.getByText("Новый рекорд! Раньше было 7 из 10.")).toBeVisible();

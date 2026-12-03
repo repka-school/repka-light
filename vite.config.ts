@@ -4,7 +4,7 @@ import { defineConfig } from "vitest/config";
 import type { Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
-import { homesteadBudget } from "./scripts/homestead-budget";
+import { homesteadBudget } from "./scripts/homestead-budget.ts";
 import { writeRoutePages } from "./scripts/route-pages.mjs";
 
 const GTM_URL = "https://www.googletagmanager.com/gtm.js?id=GTM-PGV3K8LL";

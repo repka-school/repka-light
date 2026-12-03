@@ -6,6 +6,8 @@
 // is gathered, planted and grown from its own card. Any thing can be moved, a
 // fence turned, and every item put back in stock. The close button or Escape
 // returns to the scene.
+import { useSaved } from "@/store/store";
+import { completedDays } from "@/store/practiceDays";
 import type { KeyboardEvent } from "react";
 import { Link } from "react-router";
 import { Button } from "@/ui/components/ui/button";
@@ -50,6 +52,11 @@ function Strip({ value, max, label }: { value: number; max: number; label: strin
       </span>
     </div>
   );
+}
+
+function BirdhouseFacts() {
+  const { practiceDays } = useSaved();
+  return <p>{w.card.birdhouseProgress(completedDays(practiceDays))}</p>;
 }
 
 function TurnipFacts({ turnip }: { turnip: Turnip }) {
@@ -146,6 +153,7 @@ export function ThingCard({ thing, free, seeds, feedback, onAct, onMove, onSeeds
           ×
         </Button>
       </div>
+      {thing.kind === "birdhouse" && <BirdhouseFacts />}
       {turnip && <TurnipFacts turnip={turnip} />}
       {thing.kind === "bed" && !turnip && <p>{seeds.length ? w.card.emptyBed : w.card.emptyBedNoSeed}</p>}
       {growth && !growth.ripe && free <= 0 && (

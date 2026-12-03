@@ -43,6 +43,7 @@ export function tileCentre(x: number, y: number) {
 type Box = { minX: number; minY: number; width: number; height: number };
 /** Each drawing's box around its footprint's top corner. */
 const spriteBounds: Record<Kind, Box> = {
+  birdhouse: { minX: -36, minY: -99, width: 72, height: 134 },
   cat: { minX: -50, minY: -24, width: 100, height: 68 },
   dog: { minX: -52, minY: -28, width: 104, height: 74 },
   cow: { minX: -42, minY: -24, width: 84, height: 70 },

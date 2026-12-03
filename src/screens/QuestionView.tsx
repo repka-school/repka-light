@@ -13,6 +13,7 @@ import { Dialog, DialogTrigger } from "@/ui/components/ui/dialog";
 import { Progress } from "@/ui/components/ui/progress";
 import { SiteFooter } from "@/components/Chrome";
 import { QuestionNavigator } from "@/components/QuestionNavigator";
+import { BirdhouseNotice } from "@/components/BirdhouseNotice";
 import { XpTag } from "@/components/XpTag";
 import { TheoryCardView } from "@/components/TheoryCardView";
 import type { Lesson, QuestionCard } from "@/content/types";
@@ -82,12 +83,13 @@ export function QuestionView({ lesson, state, coursePath, courseTitle, gained, o
                 <div className="question-heading">
                   <PageHeading>{t.question(questionNumber(lesson, state.index))}</PageHeading>
                   <span className="card-tags">
-                    <XpTag points={card.points} />
+                    <XpTag points={card.points} practice={card.practice} />
                   </span>
                 </div>
                 <RichBody html={card.body} className="question-body" {...bodyLabels} />
                 {card.listening && !entry.final && <PracticeAudio key={card.id} cue={card.listening} />}
                 <Answer key={card.id} audio={lesson.audio} playWord={playWord} card={card} entry={entry} state={state} gained={gained} onSelect={onSelect} onOpenOptions={onOpenOptions} />
+                {entry.final && <BirdhouseNotice />}
               </article>
             )}
             <div ref={layout.action} className="solving-action" data-stuck={layout.stuck || undefined}>

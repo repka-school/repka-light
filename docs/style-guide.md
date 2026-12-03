@@ -154,8 +154,8 @@ change what stands for progress.
 
 ## Theory cards
 
-A theory card is the first thing a lesson shows, often to a seven-year-old. It
-is built from blocks (see the README), not from a page of text.
+A theory card is the first thing a lesson shows, often to a seven-year-old.
+Build it from the blocks listed in the [project reference](project-reference.md#content).
 
 - **Title**: the card's own, as the `h1`, under a small «ТЕОРИЯ» label. Make it
   a hook («Читай как сыщик»), not the lesson's title again: that one is already

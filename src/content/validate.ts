@@ -16,7 +16,8 @@ function fields<T extends object>(checks: Record<keyof T, Check>) {
 }
 const stringList = list(string);
 const link = fields({ title: string, url: string });
-const scored = fields({ id: string, points: nullable(number) });
+const practice = optional((value) => value === "recognition" || value === "applied" || value === "reasoning");
+const scored = fields({ id: string, points: nullable(number), practice });
 const lessonSummary = fields<LessonSummary>({ slug: string, title: string, questions: list(scored), theoryCount: number, speakingCount: optional(number), drill: optional(string) });
 const module = fields<Module>({ slug: string, title: string, lessons: list(lessonSummary) });
 const courseFields = { slug: string, title: string, description: string, grades: stringList, cover: nullable(string), coverPicture: optional(string) };
@@ -59,7 +60,7 @@ function card(value: unknown): value is Card {
     case "theory":
       return string(value.title) && string(value.body) && list(block)(value.blocks) && optional(list(audioClip))(value.audioModels) && optional(audioClip)(value.speakingModel);
     case "question":
-      return string(value.body) && (value.answerKind === "single" || value.answerKind === "multi" || value.answerKind === "order") && nullable(number)(value.points)
+      return string(value.body) && (value.answerKind === "single" || value.answerKind === "multi" || value.answerKind === "order") && nullable(number)(value.points) && practice(value.practice)
         && optional(string)(value.focusWord) && optional(audioClip)(value.answerAudio) && optional(audioClip)(value.listening) && boolean(value.hideOptions) && list(choice)(value.choices) && list(number)(value.correct)
         && nullable(string)(value.hint) && nullable(string)(value.explanation);
     case "drill":

@@ -34,7 +34,9 @@ export function homesteadBudget(): Plugin {
     writeBundle(_options, bundle) {
       const chunks = Object.values(bundle).filter((file) => file.type === "chunk");
       const entry = chunks.find((chunk) => chunk.isEntry && chunk.facadeModuleId?.endsWith("/index.html"));
-      const garden = chunks.find((chunk) => chunk.isDynamicEntry && chunk.facadeModuleId?.endsWith("/src/screens/HomesteadScreen.tsx"));
+      // A route that also supplies imports to its lazy panels can share their chunk facade.
+      const garden = chunks.find((chunk) => entry?.dynamicImports.includes(chunk.fileName)
+        && chunk.moduleIds.some((id) => id.endsWith("/src/screens/HomesteadScreen.tsx")));
       if (!entry || !garden) this.error("Expected an app entry and a lazy Homestead screen to measure.");
 
       // The shared JS and CSS are already loaded. Images and fonts referenced by

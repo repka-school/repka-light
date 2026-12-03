@@ -1,0 +1,35 @@
+/* A field notebook beside the garden, with the current construction on its own patch of meadow. */
+.birdhouse-panel {
+  display: grid;
+  grid-template-columns: minmax(9rem, 26%) minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(.8rem, 3vw, 2rem);
+  row-gap: .9rem;
+  padding: clamp(.8rem, 2vw, 1.4rem);
+  background: linear-gradient(110deg, #f8efda, #fffaf0 40%, var(--card) 74%);
+  border: 1px solid #d6ccb4;
+  border-radius: var(--radius);
+  scroll-margin-block: 1rem;
+}
+.bird-meadow { display: block; width: 100%; max-height: 11rem; }
+.birdhouse-journal { display: grid; justify-items: start; gap: .3rem; }
+.birdhouse-journal p, .birdhouse-visitors { font-size: var(--type-sm); }
+.birdhouse-days { display: flex; gap: .3rem; margin-block: .2rem; }
+.birdhouse-days > span {
+  display: grid; place-items: center; width: 1.9rem; height: 1.6rem;
+  border-radius: .35rem; border: 1px dashed #9a9581; color: #625e51;
+  font-size: .82rem; font-weight: 650; font-variant-numeric: tabular-nums;
+}
+.birdhouse-days > [data-earned] { background: #386958; color: white; border: 1px solid #315d50; }
+.birdhouse-today { color: var(--primary); font-weight: 650; }
+.birdhouse-xp { width: min(100%, 20rem); margin-bottom: .45rem; color: var(--primary); }
+.birdhouse-journal button { margin-top: .25rem; }
+.birdhouse-visitors { grid-column: 1 / -1; border-top: 1px solid #d9d4bf; padding-top: .65rem; }
+.birdhouse-visitors h3 { margin: 0 0 .45rem; font-size: inherit; }
+.birdhouse-visitors ul { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: 0; padding: 0; list-style: none; }
+.birdhouse-visitors li { display: flex; gap: .3rem; align-items: center; }
+.birdhouse-visitors svg { width: 2rem; height: 1.6rem; }
+@container homestead (max-width: 30rem) {
+  .birdhouse-panel { grid-template-columns: minmax(0, 1fr); row-gap: .25rem; }
+  .bird-meadow { height: 6rem; }
+}

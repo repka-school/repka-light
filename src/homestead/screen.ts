@@ -86,6 +86,12 @@ export function firstTile(home: Homestead): Tile {
 
 /** Where the cursor goes when a tool is picked up: the first bed it can be used on, else where it was. */
 export function startTile(home: Homestead, mode: Mode, cursor: Tile): Tile {
+  if (mode.mode === "place" && mode.kind === "birdhouse" && placeRefusal(home.things, mode.kind, ...cursor)) {
+    for (const [dx, dy] of [[0, 1], [1, 0], [0, -1], [-1, 0]]) {
+      const tile: Tile = [cursor[0] + dx, cursor[1] + dy];
+      if (!placeRefusal(home.things, mode.kind, ...tile)) return tile;
+    }
+  }
   const bed = home.things.find((thing) => (mode.mode === "grow" ? growing(thing) : mode.mode === "seed" && emptyBed(thing)));
   return bed ? [bed.x, bed.y] : cursor;
 }

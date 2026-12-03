@@ -7,6 +7,7 @@
 // courses of that size, some 185 lessons: a lesson every school day for a
 // year. There is no top level.
 import type { Outcome } from "./storage";
+import type { QuestionCard } from "@/content/types";
 
 /** Experience for each point of a task solved on the first try. */
 export const XP_PER_POINT = 10;
@@ -26,9 +27,9 @@ export const difficultyOf = (points: number | null): number => Math.min(Math.max
  * What a task is worth for the way it ended: all of it on the first try, half
  * on the second, nothing when missed.
  */
-export function taskXp(points: number | null, outcome: Outcome): number {
+export function taskXp(points: number | null, outcome: Outcome, practice?: QuestionCard["practice"]): number {
   if (outcome === "wrong") return 0;
-  const full = difficultyOf(points) * XP_PER_POINT;
+  const full = practice === "recognition" ? 2 : practice === "applied" ? 8 : difficultyOf(points) * XP_PER_POINT;
   return outcome === "first" ? full : full / 2;
 }
 

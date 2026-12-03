@@ -79,7 +79,7 @@ test("the tray holds only what is in stock and stays in its place when a tool is
   await expect(page.getByRole("gridcell")).toHaveCount(144);
   const tray = page.getByRole("group", { name: "Опыт, семечки и склад" });
   const tools = () => tray.getByRole("button").evaluateAll((buttons) => buttons.map((button) => button.id.replace("homestead-tray-", "")));
-  expect(await tools()).toEqual(["grow", "seed-common", "chooser", "bed", "bush", "chicken"]);
+  expect(await tools()).toEqual(["grow", "seed-common", "chooser", "bed", "bush", "chicken", "birdhouse"]);
   const before = await tray.evaluate(topOf);
   await page.locator("#homestead-tray-bed").click();
   await expect(page.locator(".homestead-mode")).toContainText("Ставим грядку.");
@@ -88,7 +88,7 @@ test("the tray holds only what is in stock and stays in its place when a tool is
   const grid = page.getByRole("grid");
   await grid.press("ArrowDown");
   await grid.press("Enter");
-  expect(await tools()).toEqual(["grow", "seed-common", "chooser", "bush", "chicken"]);
+  expect(await tools()).toEqual(["grow", "seed-common", "chooser", "bush", "chicken", "birdhouse"]);
 });
 
 test("a card never lies over the button the keyboard is on", async ({ page }) => {
@@ -106,13 +106,13 @@ test("a card never lies over the button the keyboard is on", async ({ page }) =>
     });
   // From the scene by its buttons and the card to the tray's last tool.
   const seen: string[] = [];
-  for (let presses = 0; presses < 30 && seen.at(-1) !== "homestead-tray-chicken"; presses++) {
+  for (let presses = 0; presses < 30 && seen.at(-1) !== "homestead-tray-birdhouse"; presses++) {
     await page.keyboard.press("Tab");
     seen.push(await page.evaluate(() => document.activeElement!.id));
     expect(await inSight(), `${seen.at(-1)} is in sight`).toBe(true);
   }
   expect(seen).toContain("homestead-plant");
-  expect(seen.at(-1)).toBe("homestead-tray-chicken");
+  expect(seen.at(-1)).toBe("homestead-tray-birdhouse");
 });
 
 test("a wide page shows the whole tray without scrolling it sideways @desktop", async ({ page }) => {
@@ -125,7 +125,7 @@ test("a wide page shows the whole tray without scrolling it sideways @desktop", 
     await page.getByRole("button", { name: "Убрать на склад" }).click();
     await expect(page.locator("[data-thing]")).toHaveCount(left - 1);
   }
-  await expect(tray.getByRole("button")).toHaveCount(14);
+  await expect(tray.getByRole("button")).toHaveCount(15);
   expect(await tray.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true);
 });
 
@@ -327,16 +327,28 @@ test("the illustrated duck family swims and pauses for reduced motion", async ({
   const positions = () => pond.locator(".pond-bird, .pond-wake").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("transform")),
   );
+  // WebKit can deliver the preference change after emulateMedia resolves.
+  // Wait for that event before advancing the animation's clock.
+  async function changeMotion(reducedMotion: "reduce" | "no-preference") {
+    await Promise.all([
+      page.evaluate((value) => {
+        const media = matchMedia(`(prefers-reduced-motion: ${value})`);
+        if (media.matches) return;
+        return new Promise<void>((resolve) => media.addEventListener("change", () => resolve(), { once: true }));
+      }, reducedMotion),
+      page.emulateMedia({ reducedMotion }),
+    ]);
+  }
   await page.clock.pauseAt(new Date(+morning + 1000));
   const still = await positions();
   await page.clock.runFor(600);
   expect(await positions()).toEqual(still);
 
-  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await changeMotion("no-preference");
   await page.clock.runFor(600);
   expect((await positions()).every((position, index) => position !== still[index])).toBe(true);
 
-  await page.emulateMedia({ reducedMotion: "reduce" });
+  await changeMotion("reduce");
   await page.clock.runFor(100);
   const paused = await positions();
   await page.clock.runFor(600);

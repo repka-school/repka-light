@@ -7,6 +7,8 @@
 // seed that costs too much keeps its button in the Tab order: it is described
 // by what is missing and says so when tapped.
 import { useRef, useState, type KeyboardEvent } from "react";
+import { useFocusHeading } from "@/ui/hooks/useFocusHeading";
+import "./seedChooser.css";
 import { flushSync } from "react-dom";
 import { announce } from "@/ui/components/Announcer";
 import { Button } from "@/ui/components/ui/button";
@@ -91,7 +93,8 @@ function Row({ type, free, shownAt, onShow, onBuy }: RowProps) {
 
 type Props = { home: Homestead; free: number; onBuy: (type: Quality) => void; onClose: () => void };
 
-export function SeedChooser({ home, free, onBuy, onClose }: Props) {
+export default function SeedChooser({ home, free, onBuy, onClose }: Props) {
+  useFocusHeading(CHOOSER_TITLE_ID, { selector: "#" + CHOOSER_TITLE_ID, preventScroll: false });
   const [open, setOpen] = useState<{ type: Quality; at: number } | null>(null);
   const show = (type: Quality | null) => setOpen(type ? { type, at: performance.now() } : null);
   const escape = (event: KeyboardEvent) => {

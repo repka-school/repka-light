@@ -8,10 +8,12 @@
 // written in a short form (`Stored`): grouped by course, so the course slug
 // is not repeated on every id, with results and passes as short lists.
 import { avatarIds, frameIds } from "@/ui/pictures/set";
+import type { QuestionCard } from "@/content/types";
 import type { Homestead } from "@/homestead/rules";
 import { pack, unpack, type PackedHomestead } from "@/homestead/saved";
 import { DRILL_ROUNDS } from "@/lesson/drill";
 import { taskXp } from "./xp";
+import { DAILY_XP_GOAL, readPracticeDays, type PracticeDays } from "./practiceDays";
 
 /** The key stays as it is; the shape of what is under it is `Stored["version"]`. */
 export const STORAGE_KEY = "repka-light.v1";
@@ -52,6 +54,7 @@ export type SavedEntry = {
 export type SavedRun = { cards: string; index: number; phase: "solving" | "summary"; entries: SavedEntry[] };
 
 export type Saved = {
+  practiceDays?: PracticeDays;
   profile: Profile;
   /** The best outcome of each finished task, by task id: what progress counts. */
   results: Record<string, TaskResult>;
@@ -75,7 +78,7 @@ export type Saved = {
 export type DrillDay = { day: string; score: number };
 
 /** A question as experience counts it. */
-export type Scored = { id: string; points: number | null };
+export type Scored = Pick<QuestionCard, "id" | "points" | "practice">;
 
 export const emptyProfile: Profile = { name: "", avatar: null, frame: "none" };
 export const empty = (): Saved => ({ profile: { ...emptyProfile }, results: {}, last: {}, runs: {}, xp: {} });
@@ -157,7 +160,7 @@ export const isDrillTime = (value: unknown): value is number => typeof value ===
 export const isDay = (value: unknown): value is string => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value);
 
 /** The saved state as it is written. */
-export type Stored = { version: typeof STORED_VERSION; profile: Profile; courses: Record<string, StoredCourse>; homestead?: PackedHomestead };
+export type Stored = { version: typeof STORED_VERSION; profile: Profile; courses: Record<string, StoredCourse>; homestead?: PackedHomestead; practiceDays?: PracticeDays };
 
 function packEntry({ first, final, seen, opened, draft }: SavedEntry): PackedEntry {
   const flags = (seen ? 1 : 0) | (opened ? 2 : 0);
@@ -196,6 +199,7 @@ export function toStored(saved: Saved): Stored {
   }
   const stored: Stored = { version: STORED_VERSION, profile: saved.profile, courses };
   if (saved.homestead) stored.homestead = pack(saved.homestead);
+  if (saved.practiceDays) stored.practiceDays = saved.practiceDays;
   return stored;
 }
 
@@ -258,6 +262,8 @@ export function fromStored(raw: unknown): Saved {
   }
   const home = unpack(raw.homestead);
   if (home) saved.homestead = home;
+  const practiceDays = readPracticeDays(raw.practiceDays);
+  if (practiceDays) saved.practiceDays = practiceDays;
   return saved;
 }
 
@@ -355,12 +361,20 @@ export function withXp(saved: Saved, tasks: Scored[]): Saved {
   let xp = saved.xp;
   for (const task of tasks) {
     const result = saved.results[task.id];
-    const earned = result ? taskXp(task.points, result.outcome) : 0;
+    const earned = result ? taskXp(task.points, result.outcome, task.practice) : 0;
     if (earned <= (xp[task.id] ?? 0)) continue;
     if (xp === saved.xp) xp = { ...xp };
     xp[task.id] = earned;
   }
   return xp === saved.xp ? saved : { ...saved, xp };
+}
+
+/** Only XP newly awarded during practice advances today's birdhouse goal. */
+export function withDailyXp(saved: Saved, day: string, gained: number): Saved {
+  const previous = saved.practiceDays?.[day];
+  if (gained <= 0 || previous === true) return saved;
+  const xp = (previous ?? 0) + gained;
+  return { ...saved, practiceDays: { ...saved.practiceDays, [day]: xp >= DAILY_XP_GOAL ? true : xp } };
 }
 
 /** What a timed game has already given on the given day: the best score of that day. */
@@ -385,7 +399,7 @@ export function withDrillResult(saved: Saved, id: string, score: number, tenths:
   else if (score === best) time = Math.min(bestTime ?? tenths, tenths);
   const gained = Math.max(0, score - drillPaidOn(saved, id, day));
   return withPractice({
-    ...saved,
+    ...withDailyXp(saved, day, gained),
     drills: { ...saved.drills, [id]: Math.max(best ?? 0, score) },
     ...(time !== undefined && { bestAnswerTimeTenths: { ...saved.bestAnswerTimeTenths, [id]: time } }),
     ...(gained > 0 && { drillDays: { ...saved.drillDays, [id]: { day, score } }, xp: { ...saved.xp, [id]: (saved.xp[id] ?? 0) + gained } }),

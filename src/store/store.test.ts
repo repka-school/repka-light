@@ -269,6 +269,47 @@ describe("experience for results saved earlier", () => {
     expect(store.getSaved().xp).toEqual({ "c/l/t": 30 });
     await store.grantXp([task, { id: "c/l/u", points: 1 }]);
     expect(store.getSaved().xp).toEqual({ "c/l/t": 30, "c/l/u": 5 });
+    expect(store.getSaved().practiceDays).toBeUndefined();
+  });
+});
+
+describe("birdhouse practice days", () => {
+  it("combines newly earned XP across courses, games and reloads, up to one reward per local day", async () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    const setDay = (day: number) => vi.setSystemTime(new Date(2026, 2, day, 0, 5));
+    setDay(1);
+    const { store, held } = await load();
+    const short = { id: "c/l/a", points: 1, practice: "recognition" } as const;
+    await store.saveResult(short, "second", [1]);
+    expect(store.getSaved().practiceDays).toEqual({ "2026-03-01": 1 });
+    await store.saveResult(short, "first", [1]);
+    await store.saveResult(short, "first", [1]);
+    expect(store.getSaved().practiceDays).toEqual({ "2026-03-01": 2 });
+    const next = (await load({}, { held })).store;
+    await next.saveResult({ ...short, id: "d/l/b", practice: "applied" }, "second", [2]);
+    await next.saveResult({ ...short, id: "c/l/c" }, "wrong", [3]);
+    await next.saveDrillResult("c/game", 0, 180);
+    expect(next.getSaved().practiceDays).toEqual({ "2026-03-01": 6 });
+    await next.saveDrillResult("c/game", 3, 180);
+    await next.saveDrillResult("c/game", 3, 175);
+    expect(next.getSaved().practiceDays).toEqual({ "2026-03-01": 9 });
+    await next.saveDrillResult("c/game", 4, 185);
+    expect(next.getSaved().practiceDays).toEqual({ "2026-03-01": 10 });
+    await next.saveResult(task, "first", [1]);
+    await next.saveDrillResult("d/game", 9, 190);
+    expect(next.getSaved().practiceDays).toEqual({ "2026-03-01": 49 });
+    await next.saveDrillResult("d/game", 10, 170);
+    expect(next.getSaved().practiceDays).toEqual({ "2026-03-01": true });
+    await next.saveResult({ ...short, id: "c/l/extra" }, "first", [1]);
+    setDay(4);
+    await next.saveResult(short, "first", [1]);
+    await next.saveDrillResult("c/game", 0, 200);
+    expect(next.getSaved().practiceDays).toEqual({ "2026-03-01": true });
+    await next.saveDrillResult("c/game", 4, 180);
+    expect(next.getSaved().practiceDays).toEqual({ "2026-03-01": true, "2026-03-04": 4 });
+    setDay(7);
+    await next.saveResult({ id: "c/l/hard", points: 5 }, "first", [1]);
+    expect(next.getSaved().practiceDays).toEqual({ "2026-03-01": true, "2026-03-04": 4, "2026-03-07": true });
   });
 });
 
@@ -282,8 +323,9 @@ describe("the reset", () => {
     if (!planted.ok) throw new Error(planted.reason);
     await store.saveHomestead(planted.home);
 
+    const practiceDays = store.getSaved().practiceDays;
     await store.resetProgress();
-    expect(store.getSaved()).toEqual({ profile: { name: "Петя", avatar: null, frame: "none" }, results: {}, last: {}, runs: {}, xp: { "c/l/t": 30 }, homestead: planted.home });
+    expect(store.getSaved()).toEqual({ practiceDays, profile: { name: "Петя", avatar: null, frame: "none" }, results: {}, last: {}, runs: {}, xp: { "c/l/t": 30 }, homestead: planted.home });
     expect(written().courses).toEqual({ c: { xp: { "l/t": 30 } } });
   });
 });

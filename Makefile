@@ -1,4 +1,8 @@
-.PHONY: start local test test-e2e figures
+.PHONY: start local test test-e2e figures sync
+
+# CONTENT is the authoring bundle courses/ is exported from. Set it in
+# local.mk (gitignored) or on the command line.
+-include local.mk
 
 node_modules: package.json package-lock.json
 	npm install
@@ -26,3 +30,21 @@ test-e2e: node_modules
 PACK ?= math-olympiad-2
 figures: node_modules
 	node scripts/figures/render.mjs $(PACK) $(if $(CHECK),--check)
+
+# Replace courses/ with a fresh export of CONTENT (scripts/export-content.mjs).
+# Stops when courses/ has uncommitted edits that the export would overwrite:
+# make those edits in CONTENT instead. Review and commit the result as usual.
+sync: node_modules
+	@test -n "$(CONTENT)" || { echo "sync: set CONTENT=<bundle> or put it in local.mk" >&2; exit 2; }
+	@set -e; rm -rf .content-export; trap 'rm -rf .content-export' EXIT; \
+	node scripts/export-content.mjs "$(CONTENT)" .content-export; \
+	if diff -r -q .content-export courses >/dev/null; then echo "courses/ is up to date"; exit 0; fi; \
+	lost=$$(git status --porcelain --untracked-files=all -- courses | cut -c4- | while read -r f; do \
+	  e=".content-export/$${f#courses/}"; \
+	  if [ -e "$$f" ] || [ -e "$$e" ]; then cmp -s "$$f" "$$e" || echo "  $$f"; fi; \
+	done); \
+	if [ -n "$$lost" ]; then \
+	  printf 'sync: these uncommitted edits in courses/ are not in the export:\n%s\n' "$$lost" >&2; exit 1; \
+	fi; \
+	rsync -a --delete .content-export/ courses/; \
+	git status --short -- courses

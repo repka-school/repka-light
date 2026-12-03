@@ -132,11 +132,29 @@ function readPicture(local, where) {
   return bytes;
 }
 
+/** Light practice weights are separate from the source question's contest points. */
+function readPractice(packDir) {
+  const file = path.join(packDir, "practice.yaml");
+  if (!fs.existsSync(file)) return;
+  const plan = readYaml(file);
+  const kinds = ["reasoning", "applied", "recognition"];
+  if (!kinds.includes(plan?.default) || Object.keys(plan).some((key) => key !== "default" && key !== "tasks") || !plan.tasks || typeof plan.tasks !== "object" || Array.isArray(plan.tasks)) {
+    throw new Error(`${file}: expected a default practice kind and a tasks map`);
+  }
+  for (const [key, kind] of Object.entries(plan.tasks)) {
+    if (!key.split("/").every((part) => PLAIN_SLUG.test(part)) || !kinds.includes(kind) || !fs.existsSync(path.join(packDir, "tasks", key + ".yaml"))) {
+      throw new Error(`${file}: unknown task or practice kind for ${key}`);
+    }
+  }
+  return plan;
+}
+
 function readPack(packDir, packId, base, allowEditorialNotes) {
   if (typeof packId !== "string" || !PLAIN_SLUG.test(packId)) throw new Error(`invalid pack name ${packId}`);
   const pack = readYaml(path.join(packDir, "pack.yaml"));
   if (pack.id !== packId) throw new Error(`${packId}: pack.yaml names the pack ${pack.id}`);
   const imported = pack.origin === "scraped";
+  const practice = readPractice(packDir);
   const media = new Map();
 
   const image = (file, where) => {
@@ -251,6 +269,7 @@ function readPack(packDir, packId, base, allowEditorialNotes) {
       body: body(task.question, where, { nodes, sourceURL, answerPicture, requireAlt: true }),
       hideOptions,
       points: task.points ?? null,
+      ...(practice && { practice: Object.hasOwn(practice.tasks, taskId) ? practice.tasks[taskId] : practice.default }),
       choices,
       correct,
       hint: hasBody(hint) ? body(hint, `${where} hint`, { sourceURL, role: "Иллюстрация к подсказке" }) : null,
@@ -444,7 +463,7 @@ export function buildContent({ root, out, base = "/", selection, allowEditorialN
         }
         const audio = lesson.audio?.map(({ word, src }) => ({ word, src }));
         put(path.join("lessons", course.slug, `${lesson.slug}.json`), JSON.stringify({ ...lesson, audio }));
-        const questions = lesson.cards.filter((card) => card.kind === "question").map(({ id, points }) => ({ id, points }));
+        const questions = lesson.cards.filter((card) => card.kind === "question").map(({ id, points, practice }) => ({ id, points, ...(practice && { practice }) }));
         const drill = lesson.cards.find((card) => card.kind === "drill");
         const theoryCount = lesson.cards.filter((card) => card.kind === "theory" && !card.speakingModel).length;
         const speakingCount = lesson.cards.filter((card) => card.speakingModel).length;

@@ -10,6 +10,7 @@ import { saveDrillResult, type DrillSaved } from "@/store/store";
 import { bodyLabels, t } from "@/strings";
 import { PageHeading } from "@/ui/components/PageHeading";
 import { RichBody } from "@/ui/components/RichBody";
+import { BirdhouseNotice } from "@/components/BirdhouseNotice";
 import { Button } from "@/ui/components/ui/button";
 
 type Run = {
@@ -190,6 +191,7 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
               <>
                 <p className="drill-score">{t.drill.score(run.score, run.questions.length)}</p>
                 {outcome && <p>{t.drill.totalTime(outcome.tenths)}<br />{t.drill.record(run.score, run.questions.length, outcome.tenths, outcome.previous)}</p>}
+                {outcome && <BirdhouseNotice />}
                 {outcome && <p className="xp-gain">{t.drill.xp(outcome.gained, outcome.paidToday, run.questions.length)}</p>}
                 <div className="drill-actions">
                   <Button type="button" className="primary" onClick={start}>{t.drill.replay}</Button>

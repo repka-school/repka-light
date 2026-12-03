@@ -27,7 +27,8 @@ describe("the starter homestead", () => {
     for (const kind of ["house", "barn", "fence", "tree", "cat", "dog", "cow", "pond"] as const) expect(stockOf(home, kind)).toBe(0);
     expect(stockOf(home, "chicken")).toBe(1);
     expect(stockOf(home, "bush")).toBe(2);
-    expect(home.things).toHaveLength(Object.values(OWNED).reduce((sum, n) => sum + n, 0) - 4);
+    expect(stockOf(home, "birdhouse")).toBe(1);
+    expect(home.things).toHaveLength(Object.values(OWNED).reduce((sum, n) => sum + n, 0) - 5);
   });
 
   it("has no two things on one tile", () => {

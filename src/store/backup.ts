@@ -3,9 +3,10 @@
 // key's: a file written by an older site is upgraded step by step on import,
 // and one written by a newer site is refused rather than half-read.
 import { fromStored, isDay, isDraft, isDrillScore, isDrillTime, isRecord, toStored, upgradeV1, type Saved, type Stored } from "./storage";
+import { readPracticeDays } from "./practiceDays";
 
 export const BACKUP_FORMAT = "repka-light-backup";
-export const BACKUP_VERSION = 9;
+export const BACKUP_VERSION = 11;
 /** A real backup is a few hundred kilobytes at most; anything far larger is not one. */
 export const BACKUP_MAX_BYTES = 5 * 1024 * 1024;
 
@@ -39,6 +40,10 @@ const upgrades: Record<number, (old: Record<string, unknown>) => Record<string, 
   7: (old) => old,
   // Version 8 kept checked answers only. A draft is an optional fourth entry field.
   8: (old) => old,
+  // Practice days start with the first lesson or game played after upgrading.
+  9: (old) => old,
+  // The shared storage reader converts partial three-question days to daily XP progress.
+  10: (old) => old,
 };
 
 export type ImportError = "unreadable" | "notJson" | "notBackup" | "tooNew" | "tooLarge";
@@ -98,6 +103,7 @@ function validPayload(file: Record<string, unknown>, version: number) {
       (p.avatar !== undefined && p.avatar !== null && typeof p.avatar !== "string") ||
       (p.frame !== undefined && typeof p.frame !== "string")) return false;
   if (version >= 3 && file.homestead !== undefined && !isRecord(file.homestead)) return false;
+  if (version >= 10 && file.practiceDays !== undefined && !readPracticeDays(file.practiceDays, version === 10 ? "questions" : "xp")) return false;
   if (version < 4) {
     return mapOf(file.results, (r) => isRecord(r) && choices(r.choices) &&
       (r.outcome === "first" || r.outcome === "second" || r.outcome === "wrong") && typeof r.at === "string")
