@@ -329,6 +329,16 @@ describe("timed games", () => {
     expect(saved.xp).toEqual({ [id]: 10, "c/m/game": 5 });
   });
 
+  it("keep no time for a game without a countdown", () => {
+    const untimed = (saved: Saved, score: number) => withDrillResult(saved, id, score, undefined, at, "2026-03-01");
+    const first = untimed(empty(), 7);
+    expect(first.drills).toEqual({ [id]: 7 });
+    expect(first.bestAnswerTimeTenths).toBeUndefined();
+    expect(first.xp).toEqual({ [id]: 7 });
+    const better = untimed(first, 9);
+    expect([better.drills?.[id], better.bestAnswerTimeTenths, better.xp[id]]).toEqual([9, undefined, 9]);
+  });
+
   it("give nothing for a game without a right answer, and still mark the course as practised", () => {
     const saved = play(empty(), 0, 600);
     expect(saved.xp).toEqual({});

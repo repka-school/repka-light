@@ -18,7 +18,7 @@ const stringList = list(string);
 const link = fields({ title: string, url: string });
 const practice = optional((value) => value === "recognition" || value === "applied" || value === "reasoning");
 const scored = fields({ id: string, points: nullable(number), practice });
-const lessonSummary = fields<LessonSummary>({ slug: string, title: string, questions: list(scored), theoryCount: number, speakingCount: optional(number), drill: optional(string) });
+const lessonSummary = fields<LessonSummary>({ slug: string, title: string, questions: list(scored), theoryCount: number, speakingCount: optional(number), drill: optional(string), untimed: optional(boolean) });
 const module = fields<Module>({ slug: string, title: string, lessons: list(lessonSummary) });
 const courseFields = { slug: string, title: string, description: string, grades: stringList, cover: nullable(string), coverPicture: optional(string) };
 const source = fields<CourseSource>({
@@ -52,7 +52,10 @@ function block(value: unknown): value is TheoryBlock {
   }
 }
 const audioClip = fields({ text: string, src: string });
-const fact = fields<DrillFact>({ prompt: string, promptHtml: optional(string), answer: number, near: optional(list(number)), trap: optional(number) });
+const fact = fields<DrillFact>({
+  prompt: string, promptHtml: optional(string), answer: number, near: optional(list(number)), trap: optional(number),
+  terms: optional(list(nullable(number))), hops: optional(stringList), rows: optional((value) => value === 2), marks: optional(list(number)), rule: optional(string),
+});
 const choice = fields<Choice>({ id: number, label: string, text: string, html: string });
 function card(value: unknown): value is Card {
   if (!record(value) || !string(value.id)) return false;
@@ -64,7 +67,7 @@ function card(value: unknown): value is Card {
         && optional(string)(value.focusWord) && optional(audioClip)(value.answerAudio) && optional(audioClip)(value.listening) && boolean(value.hideOptions) && list(choice)(value.choices) && list(number)(value.correct)
         && nullable(string)(value.hint) && nullable(string)(value.explanation);
     case "drill":
-      return list(fact)(value.facts) && optional(list(fact))(value.alternateFacts) && optional(boolean)(value.equation) && optional(number)(value.seconds)
+      return list(fact)(value.facts) && optional(list(fact))(value.alternateFacts) && optional(boolean)(value.equation) && optional(number)(value.seconds) && optional(boolean)(value.untimed) && optional(list(fact))(value.examples)
         && (value.answerLabels === undefined || (record(value.answerLabels) && Object.values(value.answerLabels).every(string)));
     default:
       return false;

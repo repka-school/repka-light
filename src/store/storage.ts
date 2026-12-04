@@ -388,14 +388,16 @@ export const drillPaidOn = (saved: Saved, id: string, day: string): number => {
  * takes its place with its own answer time, an equal score keeps the lower
  * time, a lower score changes nothing. Each correct answer gives one XP, up
  * to the best score of the day: a replay on the same day gives only what it
- * scores above that. `day` is the learner's calendar day, YYYY-MM-DD.
+ * scores above that. `day` is the learner's calendar day, YYYY-MM-DD. A game
+ * without a countdown has no `tenths` and keeps no time.
  */
-export function withDrillResult(saved: Saved, id: string, score: number, tenths: number, at: string, day: string): Saved {
-  if (!isDrillScore(score) || !isDrillTime(tenths)) return saved;
+export function withDrillResult(saved: Saved, id: string, score: number, tenths: number | undefined, at: string, day: string): Saved {
+  if (!isDrillScore(score) || (tenths !== undefined && !isDrillTime(tenths))) return saved;
   const best = saved.drills?.[id];
   const bestTime = saved.bestAnswerTimeTenths?.[id];
   let time = bestTime;
-  if (best === undefined || score > best) time = tenths;
+  if (tenths === undefined) time = undefined;
+  else if (best === undefined || score > best) time = tenths;
   else if (score === best) time = Math.min(bestTime ?? tenths, tenths);
   const gained = Math.max(0, score - drillPaidOn(saved, id, day));
   return withPractice({

@@ -95,6 +95,13 @@ and reveals the solution in the prompt. The card outline turns green for a
 correct choice or red for a wrong one. The buttons highlight the correct answer
 and any wrong choice, and the written verdict also flags late answers.
 
+A row of numbers in a drill is tiles of one width, the one asked for dashed
+in `--accent-warm`. Once it is answered, arcs in `--primary` carry the step
+from tile to tile, and the verdict names the rule. Two steps in turn take
+`--primary` and `--note-text`. Two rows in turn put the second row's arcs
+under the tiles in `--sequence-second` and tint its tiles
+`--sequence-second-soft`, so position tells the rows apart as well as colour.
+
 ### Difficulty
 
 A task's difficulty, 1 to 5, colours its experience tag: `--difficulty-N` is

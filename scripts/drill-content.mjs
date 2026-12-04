@@ -1,37 +1,13 @@
 import { algebraContent } from "./algebra-drills.mjs";
 
-/** The most facts a lesson publishes; a game draws ten of them at random. */
-const POOL = 120;
+import { POOL, range, sample, spread } from "./drill-pool.mjs";
+import { sequenceContent } from "./sequence-drills.mjs";
+
 /** Seconds per question when a kind of drill does not need more. */
 const QUICK = 5;
 
-const range = (first, last) => last < first ? [] : Array.from({ length: last - first + 1 }, (_, index) => first + index);
 const tableNumber = (value) => Number.isInteger(value) && value >= 2 && value <= 10;
 const BOX = "□";
-
-/** Pick examples across the range of the lesson for its table. */
-function spread(facts, count) {
-  if (facts.length <= count) return facts;
-  return Array.from({ length: count }, (_, index) => facts[Math.round(index * (facts.length - 1) / (count - 1))]);
-}
-
-/** A reproducible sample in the pool's own order: every build of a lesson publishes the same facts. */
-function sample(items, count, seedText) {
-  if (items.length <= count) return items;
-  let seed = [...seedText].reduce((hash, char) => Math.imul(hash ^ char.charCodeAt(0), 16777619) >>> 0, 2166136261);
-  const random = () => {
-    seed = (seed + 0x6d2b79f5) >>> 0;
-    let t = Math.imul(seed ^ (seed >>> 15), seed | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-  const indexes = items.map((_, index) => index);
-  for (let i = indexes.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [indexes[i], indexes[j]] = [indexes[j], indexes[i]];
-  }
-  return indexes.slice(0, count).sort((a, b) => a - b).map((index) => items[index]);
-}
 
 function mixedExamples(facts, alternateFacts, perPool) {
   const alternates = spread(alternateFacts, perPool);
@@ -248,11 +224,13 @@ const only = (drill, allowed) => Object.keys(drill).every((key) => allowed.inclu
  *   `form: missing`, and up to 100 `operand: tens` or `ones`;
  * - `operation` multiply or divide with `limit: 100`: beyond the table;
  * - `operation: order` with `limit` 20 or 100: the order of operations;
- * - `algebra`: a skill from algebra-drills.mjs.
+ * - `algebra`: a skill from algebra-drills.mjs;
+ * - `sequence`: a row of numbers to continue, with the settings in sequence-drills.mjs.
  */
-function drillContent(id, drill) {
+function drillContent(id, drill, lessonDrill) {
   const { factor, divisor, factors, divisors, squares, operation, limit, regroup, operand, form, remainder } = drill;
   const keys = Object.keys(drill);
+  if (drill.sequence !== undefined) return sequenceContent(id, drill, lessonDrill);
   if (keys.length === 1) {
     if (drill.algebra !== undefined) {
       const content = algebraContent(id, drill.algebra);
@@ -279,8 +257,18 @@ function drillContent(id, drill) {
   throw new Error(`${id}: unsupported drill ${JSON.stringify(drill)}; the settings are listed in scripts/drill-content.mjs`);
 }
 
-export function drillCards(id, title, drill, introHtml = "") {
-  const { column, facts, alternateFacts, examples = facts, answerLabel, equation, seconds } = drillContent(id, drill);
+/**
+ * The two cards of a drill lesson. A timed drill opens with its table; a sequence drill has no timer and
+ * hands the game its solved rows to draw. `lessonDrill` gives the drill of another lesson of the course.
+ */
+export function drillCards(id, title, drill, introHtml = "", lessonDrill) {
+  const { column, facts, alternateFacts, examples = facts, answerLabel, equation, seconds, untimed } = drillContent(id, drill, lessonDrill);
+  if (untimed) {
+    return [
+      { kind: "theory", id: `${id}/table`, title, body: introHtml, blocks: [] },
+      { kind: "drill", id: `${id}/game`, facts, examples, untimed },
+    ];
+  }
   const all = [...facts, ...(alternateFacts ?? [])];
   const values = new Set(all.flatMap(({ answer, near = [], trap }) => [answer, ...near, ...(trap === undefined ? [] : [trap])]));
   const answerLabels = answerLabel && Object.fromEntries([...values].map((value) => [value, answerLabel(value)]));

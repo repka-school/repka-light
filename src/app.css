@@ -619,6 +619,134 @@ select,
   margin-top: 8px;
   text-align: center;
 }
+/* A row of numbers in a drill: tiles of one width, and over them, once the row is solved, the arcs of its rule. */
+.drill-sequence {
+  margin: 16px 0;
+}
+.sequence {
+  --sequence-gap: 6px;
+  display: grid;
+  grid-template-columns: repeat(var(--terms), minmax(0, 1fr));
+  gap: var(--sequence-gap);
+  max-width: calc(var(--terms) * 64px);
+  margin-inline: auto;
+  padding-top: 30px;
+  font-size: var(--type-xl);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.sequence[data-room="close"] {
+  font-size: var(--type-lg);
+}
+.sequence[data-room="tight"] {
+  font-size: var(--type-base);
+}
+/* Two rows in turn: the arcs of the second run under the tiles. */
+.sequence[data-rows="2"] {
+  padding-bottom: 30px;
+}
+.sequence-tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 48px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: var(--muted);
+}
+.sequence-tile[data-gap] {
+  border: 2px dashed var(--accent-warm);
+  background: none;
+  color: var(--note-text);
+}
+.sequence[data-solved] .sequence-tile[data-gap] {
+  border: 2px solid var(--success);
+  background: var(--success-soft);
+  color: var(--success-text);
+}
+.sequence[data-solved] .sequence-tile[data-second] {
+  border-color: var(--sequence-second);
+  background: var(--sequence-second-soft);
+}
+.sequence-tile[data-mark] {
+  border: 2px solid var(--primary);
+}
+/* The arc ends over the middle of its tile and starts over the middle of the tile it comes from. */
+.sequence-hop {
+  position: absolute;
+  right: 50%;
+  bottom: calc(100% + 3px);
+  width: calc(100% + var(--sequence-gap));
+  height: 24px;
+  color: var(--primary);
+  font-size: var(--type-xs);
+  line-height: 1;
+  pointer-events: none;
+}
+.sequence-hop[data-span="2"] {
+  width: calc(200% + 2 * var(--sequence-gap));
+}
+.sequence-hop::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 8px;
+  border: 1.5px solid currentColor;
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+.sequence-hop > span {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.sequence-hop[data-second] {
+  color: var(--note-text);
+}
+.sequence-hop[data-under] {
+  top: calc(100% + 3px);
+  bottom: auto;
+  color: var(--sequence-second);
+}
+.sequence-hop[data-under]::before {
+  inset: 0 0 auto;
+  border: 1.5px solid currentColor;
+  border-top: 0;
+  border-radius: 0 0 50% 50% / 0 0 100% 100%;
+}
+.sequence-hop[data-under] > span {
+  top: 10px;
+  bottom: auto;
+}
+.sequence-rule {
+  display: block;
+}
+.sequence-examples {
+  display: grid;
+  gap: 16px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.sequence-examples .sequence-rule {
+  margin-top: 6px;
+  text-align: center;
+  color: var(--muted-foreground);
+  font-size: var(--type-sm);
+}
+/* Room for the verdict and two lines of the rule, so the answers do not move when they appear. */
+.drill-card[data-untimed] .drill-verdict {
+  min-height: 4.95em;
+}
+.drill-onward {
+  justify-content: center;
+  margin-top: 8px;
+}
+.drill-onward:not([data-waiting]) {
+  visibility: hidden;
+}
 .drill-score {
   font-size: var(--type-stat);
   font-weight: 600;

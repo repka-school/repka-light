@@ -141,11 +141,17 @@ export const t = {
 
   drill: {
     title: "Игра на время",
+    untimedTitle: "Игра",
     next: "К игре",
     start: "Начать игру",
     replay: "Играть ещё",
     instructions: (rounds: number, seconds: number) => `${count(rounds, taskForms)} за игру. Ответь верно за ${seconds} секунд, чтобы получить 1 XP. За день одна игра даёт не больше ${rounds} XP. Когда время выйдет, можно ответить для тренировки.`,
+    untimedInstructions: (rounds: number) => `${count(rounds, taskForms)} за игру, время не ограничено. Каждый верный ответ даёт 1 XP. За день одна игра даёт не больше ${rounds} XP.`,
     controls: "Выбери один из трёх ответов или нажми 1, 2 или 3.",
+    /** After a wrong answer in a game without a countdown, the rule stays in view until this is pressed. */
+    onward: "Дальше",
+    /** A row of numbers read aloud: the place of the number asked for. */
+    gap: "пропуск",
     time: (seconds: number) => `${seconds} с`,
     remaining: "Время на ответ",
     timeUp: "Время вышло. Выбери ответ, чтобы продолжить.",
@@ -155,12 +161,12 @@ export const t = {
     result: "Результат игры",
     totalTime: (tenths: number) => `Время на ответы — ${drillDuration(tenths)}.`,
     /** How a finished game stands against the best one before it: a higher score is the record, and among equal scores the faster game. */
-    record: (score: number, rounds: number, tenths: number, previous?: { score: number; tenths?: number }) => {
+    record: (score: number, rounds: number, tenths: number | undefined, previous?: { score: number; tenths?: number }) => {
       if (!previous) return "Первый рекорд!";
       if (score > previous.score) return `Новый рекорд! Раньше было ${previous.score} из ${rounds}.`;
       const best = previous.tenths;
       if (score < previous.score) return `Рекорд — ${previous.score} из ${rounds}${best === undefined ? "" : ` (${drillDuration(best)})`}.`;
-      if (best === undefined || tenths === best) return "Личный рекорд повторён!";
+      if (best === undefined || tenths === undefined || tenths === best) return "Личный рекорд повторён!";
       const difference = drillDuration(Math.abs(tenths - best));
       return tenths < best
         ? `Новый рекорд! На ${difference} быстрее прежнего (${drillDuration(best)}).`
@@ -176,6 +182,7 @@ export const t = {
         : `Сегодня эта игра уже дала ${paidToday} XP. Больше будет за результат выше.`;
     },
     lessonMeta: "Таблица и игра на время",
+    untimedLessonMeta: "Примеры и игра",
     best: (score: number, rounds: number, bestTime?: number) => {
       const result = `Лучший результат — ${score} из ${rounds}`;
       return bestTime === undefined ? result : `${result} (${drillDuration(bestTime)})`;

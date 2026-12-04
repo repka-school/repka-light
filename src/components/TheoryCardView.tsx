@@ -7,7 +7,10 @@ import { TheoryBlocks } from "@/components/TheoryBlocks";
 import type { TheoryCard } from "@/content/types";
 import { bodyLabels, t } from "@/strings";
 
-export function TheoryCardView({ card }: { card: TheoryCard }) {
+import type { ReactNode } from "react";
+
+/** `children` follow the card's text inside the card: the solved rows of a drill lesson. */
+export function TheoryCardView({ card, children }: { card: TheoryCard; children?: ReactNode }) {
   return (
     <article className="question-card theory-card">
       <div className="theory-heading">
@@ -22,6 +25,7 @@ export function TheoryCardView({ card }: { card: TheoryCard }) {
       {card.body && <RichBody html={card.body} className="question-body" {...bodyLabels} />}
       {card.blocks.length > 0 && <TheoryBlocks key={card.id} blocks={card.blocks} models={card.audioModels && <PracticeAudio models={card.audioModels} />} />}
       {card.speakingModel && <PracticeAudio key={card.id} cue={card.speakingModel} speaking />}
+      {children}
     </article>
   );
 }

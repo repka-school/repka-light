@@ -295,6 +295,8 @@ function coursesOf(packId, { packDir, image, body, pronunciations }, cardFor, co
       throw new Error(`${slug}: invalid course cover picture ${coverPicture}`);
     }
     const lessonSlugs = new Set();
+    // What a drill that mixes other lessons of the course reads their settings with.
+    const lessonDrill = (lessonSlug) => (source.modules ?? [source]).flatMap((part) => part.lessons ?? []).find((lesson) => lesson.slug === lessonSlug)?.drill;
     const lessons = source.lessons ?? (source.tasks ? [{ slug, title: source.title, tasks: source.tasks }] : []);
     const modules = (source.modules ?? [{ slug, title: "", lessons }]).map((module) => ({
       slug: module.slug,
@@ -310,7 +312,7 @@ function coursesOf(packId, { packDir, image, body, pronunciations }, cardFor, co
           }
           const introPart = typeof lesson.intro === "string" ? { text: lesson.intro } : lesson.intro;
           const intro = introPart ? body(introPart, `${id} intro`) : "";
-          return { slug: lesson.slug, title: lesson.title, cards: drillCards(id, lesson.title, lesson.drill, intro) };
+          return { slug: lesson.slug, title: lesson.title, cards: drillCards(id, lesson.title, lesson.drill, intro, lessonDrill) };
         }
         const cards = (lesson.tasks ?? []).map((taskId) => cardFor(packId, taskId)).filter(Boolean);
         if (!cards.some((c) => c.kind === "question")) throw new Error(`${slug}/${lesson.slug}: a lesson without questions`);
@@ -467,7 +469,7 @@ export function buildContent({ root, out, base = "/", selection, allowEditorialN
         const drill = lesson.cards.find((card) => card.kind === "drill");
         const theoryCount = lesson.cards.filter((card) => card.kind === "theory" && !card.speakingModel).length;
         const speakingCount = lesson.cards.filter((card) => card.speakingModel).length;
-        return { slug: lesson.slug, title: lesson.title, questions, theoryCount, ...(speakingCount && { speakingCount }), ...(drill ? { drill: drill.id } : {}) };
+        return { slug: lesson.slug, title: lesson.title, questions, theoryCount, ...(speakingCount && { speakingCount }), ...(drill ? { drill: drill.id } : {}), ...(drill?.untimed && { untimed: true }) };
       }),
     }));
     put(path.join("courses", `${course.slug}.json`), JSON.stringify({ ...course, modules, ...(source ? { source } : {}), ...(credits.size && { audioCredits: [...credits.values()].sort((a, b) => a.word.localeCompare(b.word, "en")) }) }));

@@ -192,7 +192,7 @@ function LessonRow({ number, course, lesson, saved, primary }: { number: number;
             {lesson.title}
             {state === "finished" && <span className="sr-only"> · {t.lessonFinished}</span>}
           </span>
-          <span className="lesson-meta">{drill ? t.drill.lessonMeta : t.lessonCounts(lesson.theoryCount, questions.length, lesson.speakingCount)}</span>
+          <span className="lesson-meta">{drill ? (lesson.untimed ? t.drill.untimedLessonMeta : t.drill.lessonMeta) : t.lessonCounts(lesson.theoryCount, questions.length, lesson.speakingCount)}</span>
           {drill ? best !== undefined && <Progress className="lesson-progress" value={best} max={DRILL_ROUNDS} label={lesson.title} text={t.drill.best(best, DRILL_ROUNDS, bestTime)} /> : (
             <Progress className="lesson-progress" value={answered} strong={done} max={questions.length} label={lesson.title} text={t.lessonProgress(answered, questions.length)} />
           )}

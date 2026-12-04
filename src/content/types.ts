@@ -36,8 +36,16 @@ export type QuestionCard = {
   explanation: string | null;
 };
 
-/** `near` holds likely wrong answers for the game to pick from; `trap`, when present, is always offered. */
-export type DrillFact = { prompt: string; promptHtml?: string; answer: number; near?: number[]; trap?: number };
+/**
+ * `near` holds likely wrong answers for the game to pick from; `trap`, when present, is always offered.
+ * A row of numbers has `terms`, with `null` where the answer goes. Once it is answered the game draws
+ * `hops`, the step from each term to the next (with `rows: 2`, to the next but one: two rows in turn),
+ * outlines the terms at `marks` and tells the `rule`.
+ */
+export type DrillFact = {
+  prompt: string; promptHtml?: string; answer: number; near?: number[]; trap?: number;
+  terms?: (number | null)[]; hops?: string[]; rows?: 2; marks?: number[]; rule?: string;
+};
 export type DrillCard = {
   id: string;
   kind: "drill";
@@ -47,6 +55,10 @@ export type DrillCard = {
   equation?: boolean;
   /** Seconds per question; the default is DRILL_SECONDS. */
   seconds?: number;
+  /** A game without a countdown: a wrong answer stays in view until the learner goes on. */
+  untimed?: boolean;
+  /** Solved rows for the lesson's first card, where a timed drill has its table. */
+  examples?: DrillFact[];
 };
 
 export type Card = TheoryCard | QuestionCard | DrillCard;
@@ -63,6 +75,8 @@ export type LessonSummary = {
   theoryCount: number;
   speakingCount?: number;
   drill?: string;
+  /** The lesson's game has no countdown. */
+  untimed?: boolean;
 };
 export type Module = { slug: string; title: string; lessons: LessonSummary[] };
 

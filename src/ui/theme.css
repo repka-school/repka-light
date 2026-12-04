@@ -68,6 +68,9 @@
   --second-foreground: #ffffff;
   --second-soft: #f4f0cc;
   --second-text: #544d00;
+  /* The second of two rows of numbers that take turns in a drill: its tiles and the arcs under them. */
+  --sequence-second: #235a91;
+  --sequence-second-soft: #e2ecf6;
   /* The second-try colour where it marks a share: a ring arc, a dot, a card edge. */
   --second-mark: #a39017;
   /* A task's difficulty, 1 to 5, on its experience tag: cool to warm, then filled. */

@@ -178,7 +178,7 @@ export async function grantXp(tasks: Scored[]) {
 /** What saving a timed game changed: the best result before it, what the game had already given today, and the experience this game added. */
 export type DrillSaved = { previous?: { score: number; tenths?: number }; paidToday: number; gained: number };
 
-export async function saveDrillResult(id: string, score: number, tenths: number): Promise<DrillSaved> {
+export async function saveDrillResult(id: string, score: number, tenths?: number): Promise<DrillSaved> {
   const now = new Date();
   const day = dayOf(now);
   const { before, after } = await commit((saved) => withDrillResult(saved, id, score, tenths, now.toISOString(), day));
