@@ -82,6 +82,7 @@ export const w = {
     stocked: (kind: Kind) => `${kindNames[kind]} на складе`,
     placed: { house: "Дом поставлен", barn: "Сарай поставлен", fence: "Забор поставлен", tree: "Дерево поставлено", bush: "Куст поставлен", bed: "Грядка поставлена", cat: "Кот в огороде", dog: "Пёс в огороде", chicken: "Курица в огороде", cow: "Корова в огороде", birdhouse: "Место для скворечника выбрано", pond: "Пруд с утками на месте" } satisfies Record<Kind, string>,
     rotated: "Забор повёрнут",
+    expanded: (size: number) => `Огород вырос: теперь он ${size} на ${size} клеток`,
   },
   /** Why a change was refused. */
   reasons: {
@@ -97,6 +98,8 @@ export const w = {
     not_ripe: "Репка ещё не созрела.",
     not_rotatable: "Поворачивать можно только забор.",
     unknown_thing: "Такой вещи в огороде нет.",
+    level_low: "Этот участок пока не продаётся: нужен уровень выше.",
+    no_more_land: "Огород уже самый большой.",
   } satisfies Record<Reason, string>,
   harvest: {
     title: "Урожай",
@@ -126,6 +129,13 @@ export const w = {
     cancel: "Отмена",
     bedsFull: "Свободных грядок нет — семечко подождёт.",
     bought: (type: Quality, left: number) => `Куплено ${seedQualities[type]} семечко, осталось ${amount(left)} опыта`,
+  },
+  /** The plot the ground can grow to: the tray's button, the signpost and the card. */
+  land: {
+    title: "Новая земля",
+    price: (n: number) => `${amount(n)} опыта`,
+    fromLevel: (level: number) => `с ${level} уровня`,
+    signLevel: (level: number) => `ур. ${level}`,
   },
   weather: { sunny: "Солнечно", rain: "Дождь" },
   zoom: {

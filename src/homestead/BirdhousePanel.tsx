@@ -33,7 +33,8 @@ function Meadow({ days }: { days: number }) {
   );
 }
 
-export default function BirdhousePanel({ placed, choosing, onPlace }: { placed: boolean; choosing: boolean; onPlace: () => void }) {
+/** `toPlace`: the birdhouse is in stock, so the panel offers to choose its place. */
+export default function BirdhousePanel({ toPlace, choosing, onPlace }: { toPlace: boolean; choosing: boolean; onPlace: () => void }) {
   const { today, days } = usePracticeDay();
   const heading = useRef<HTMLHeadingElement>(null);
   const { hash } = useLocation();
@@ -60,7 +61,7 @@ export default function BirdhousePanel({ placed, choosing, onPlace }: { placed: 
           {Array.from({ length: VISIT_INTERVAL }, (_, index) => <span key={index} data-earned={index < steps || undefined}>{index < steps ? "✓" : index + 1}</span>)}
         </div>
         {visits > 0 && <p>{birdWords.next(visitorAt(visits).name, VISIT_INTERVAL - part)} {birdWords.total(days)}.</p>}
-        {!placed && <Button type="button" variant="outline" aria-pressed={choosing} onClick={onPlace}>{birdWords.choose}</Button>}
+        {toPlace && <Button type="button" variant="outline" aria-pressed={choosing} onClick={onPlace}>{birdWords.choose}</Button>}
       </div>
       {visits > 0 && <div className="birdhouse-visitors">
         <h3>{birdWords.visitors}</h3>

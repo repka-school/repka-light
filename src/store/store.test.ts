@@ -1,7 +1,9 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { apply, starter } from "@/homestead/rules";
+import { apply, GIVEN_AT, starter } from "@/homestead/rules";
+import { settled } from "@/homestead/settled";
+import { levelStart } from "./xp";
 import { BACKUP_FORMAT, toBackup } from "./backup";
-import { empty, mergeRun, withProfile, withRun, type Saved, type SavedRun } from "./storage";
+import { birdhouseOpen, empty, mergeRun, withProfile, withRun, type Saved, type SavedRun } from "./storage";
 
 const KEY = "repka-light.v1";
 const task = { id: "c/l/t", points: 3 };
@@ -274,11 +276,43 @@ describe("experience for results saved earlier", () => {
 });
 
 describe("birdhouse practice days", () => {
+  /** A saved state that has reached the level that gives the birdhouse, less `short` experience. */
+  const nearBirdhouse = (short = 0) => ({ [KEY]: JSON.stringify({ version: 2, courses: { earlier: { xp: { t: levelStart(GIVEN_AT.birdhouse[0]) - short } } } }) });
+
+  it("start to count at the level that gives the birdhouse", async () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 2, 1, 0, 5));
+    const { store } = await load(nearBirdhouse(40));
+    await store.saveResult(task, "first", [1]);
+    await store.saveDrillResult("c/game", 5, 180);
+    expect(store.getSaved().practiceDays).toBeUndefined();
+    // The answer that brings the level counts toward that day's goal.
+    await store.saveResult({ id: "c/l/u", points: 1 }, "first", [1]);
+    expect(store.getSaved().practiceDays).toEqual({ "2026-03-01": 10 });
+    await store.saveDrillResult("c/game", 7, 180);
+    expect(store.getSaved().practiceDays).toEqual({ "2026-03-01": 12 });
+  });
+
+  it("wait below that level, even with days counted earlier, unless the homestead was saved before the levels", async () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 2, 2, 0, 5));
+    const early = { version: 2, courses: { earlier: { xp: { t: 250 } } }, practiceDays: { "2026-03-01": true } };
+    const { store } = await load({ [KEY]: JSON.stringify(early) });
+    expect(birdhouseOpen(store.getSaved())).toBe(false);
+    await store.saveResult(task, "first", [1]);
+    expect(store.getSaved().practiceDays).toEqual({ "2026-03-01": true });
+
+    const old = (await load({ [KEY]: JSON.stringify({ ...early, homestead: { spent: 0, seeds: {}, things: [], harvest: {} } }) })).store;
+    expect(birdhouseOpen(old.getSaved())).toBe(true);
+    await old.saveResult(task, "first", [1]);
+    expect(old.getSaved().practiceDays).toEqual({ "2026-03-01": true, "2026-03-02": 30 });
+  });
+
   it("combines newly earned XP across courses, games and reloads, up to one reward per local day", async () => {
     vi.useFakeTimers({ toFake: ["Date"] });
     const setDay = (day: number) => vi.setSystemTime(new Date(2026, 2, day, 0, 5));
     setDay(1);
-    const { store, held } = await load();
+    const { store, held } = await load(nearBirdhouse());
     const short = { id: "c/l/a", points: 1, practice: "recognition" } as const;
     await store.saveResult(short, "second", [1]);
     expect(store.getSaved().practiceDays).toEqual({ "2026-03-01": 1 });
@@ -319,7 +353,7 @@ describe("the reset", () => {
     await store.saveProfile({ name: "Петя" });
     await store.saveResult(task, "first", [1]);
     await store.saveRun((saved) => withRun(saved, "c/l", { cards: "k", index: 0, phase: "solving", entries: [{ first: null, final: [1], seen: false, opened: false }] }));
-    const planted = apply(starter(), { action: "plant", at: [2, 5], seed: "common" }, 30, "2026-03-04");
+    const planted = apply(settled(), { action: "plant", at: [2, 5], seed: "common" }, 30, "2026-03-04");
     if (!planted.ok) throw new Error(planted.reason);
     await store.saveHomestead(planted.home);
 
@@ -327,6 +361,26 @@ describe("the reset", () => {
     await store.resetProgress();
     expect(store.getSaved()).toEqual({ practiceDays, profile: { name: "Петя", avatar: null, frame: "none" }, results: {}, last: {}, runs: {}, xp: { "c/l/t": 30 }, homestead: planted.home });
     expect(written().courses).toEqual({ c: { xp: { "l/t": 30 } } });
+  });
+});
+
+describe("the homestead started over", () => {
+  it("is the starter one again, with what was spent free, and nothing else is touched", async () => {
+    const { store, written } = await load();
+    await store.saveProfile({ name: "Петя" });
+    await store.saveResult(task, "first", [1]);
+    const bought = apply(settled(), { action: "buy", seed: "common" }, 30, "2026-03-04");
+    if (!bought.ok) throw new Error(bought.reason);
+    await store.saveHomestead(bought.home);
+    expect(store.freeXpOf(store.getSaved())).toBe(5);
+    const before = store.getSaved();
+
+    expect(await store.resetHomestead()).toBe(true);
+    const { homestead: _gone, ...rest } = before;
+    expect(store.getSaved()).toEqual(rest);
+    expect(store.homesteadOf(store.getSaved())).toEqual(starter());
+    expect(store.freeXpOf(store.getSaved())).toBe(30);
+    expect("homestead" in written()).toBe(false);
   });
 });
 

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { apply, starter } from "@/homestead/rules";
+import { apply } from "@/homestead/rules";
+import { settled } from "@/homestead/settled";
 import { cardsKey, cleanName, drillPaidOn, empty, parse, sanitize, solvedCount, toStored, withDrillResult, withoutResults, withPractice, withProfile, withResult, withRun, withXp, type Saved, type SavedRun, type TaskResult } from "./storage";
 
 const result = (outcome: TaskResult["outcome"], choices = [1]): TaskResult => ({ outcome, choices });
@@ -98,8 +99,11 @@ describe("what browsers already hold", () => {
           ],
         },
       },
+      // Written before the ground grew plot by plot: it reads as the whole ground with every thing open.
       homestead: {
         spent: 75,
+        land: 3,
+        legacy: true,
         seeds: { epic: 1 },
         things: [
           { kind: "house", x: 1, y: 1, rot: 0 },
@@ -415,7 +419,7 @@ describe("lesson passes", () => {
 describe("the homestead", () => {
   /** A saved state whose homestead has a seed bought and planted. */
   function planted(): Saved {
-    const bought = apply(starter(), { action: "buy", seed: "rare" }, 100, "2026-03-04");
+    const bought = apply(settled(), { action: "buy", seed: "rare" }, 100, "2026-03-04");
     const home = bought.ok ? apply(bought.home, { action: "plant", at: [2, 5], seed: "rare" }, 100, "2026-03-04") : bought;
     if (!home.ok) throw new Error(home.reason);
     return { ...withXp(withResult(empty(), "c/t", result("first")), [{ id: "c/t", points: 5 }]), homestead: home.home };

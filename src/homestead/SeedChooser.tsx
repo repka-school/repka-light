@@ -91,9 +91,9 @@ function Row({ type, free, shownAt, onShow, onBuy }: RowProps) {
   );
 }
 
-type Props = { home: Homestead; free: number; onBuy: (type: Quality) => void; onClose: () => void };
+type Props = { home: Homestead; level: number; free: number; onBuy: (type: Quality) => void; onClose: () => void };
 
-export default function SeedChooser({ home, free, onBuy, onClose }: Props) {
+export default function SeedChooser({ home, level, free, onBuy, onClose }: Props) {
   useFocusHeading(CHOOSER_TITLE_ID, { selector: "#" + CHOOSER_TITLE_ID, preventScroll: false });
   const [open, setOpen] = useState<{ type: Quality; at: number } | null>(null);
   const show = (type: Quality | null) => setOpen(type ? { type, at: performance.now() } : null);
@@ -113,7 +113,7 @@ export default function SeedChooser({ home, free, onBuy, onClose }: Props) {
         </Button>
       </div>
       <p className="homestead-chooser-balance">{w.chooser.balance(free)}</p>
-      {bedsFull(home) && <p className="homestead-note">{w.chooser.bedsFull}</p>}
+      {bedsFull(home, level) && <p className="homestead-note">{w.chooser.bedsFull}</p>}
       <ul className="homestead-chooser-rows">
         {QUALITIES.map((type) => (
           <Row key={type} type={type} free={free} shownAt={open?.type === type ? open.at : null} onShow={show} onBuy={onBuy} />

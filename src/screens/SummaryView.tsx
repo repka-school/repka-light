@@ -6,6 +6,7 @@ import { OptionList } from "@/ui/components/OptionList";
 import { PageHeading } from "@/ui/components/PageHeading";
 import { RichBody } from "@/ui/components/RichBody";
 import { Eyebrow } from "@/components/Chrome";
+import { HomesteadNews } from "@/components/HomesteadNews";
 import { isQuestion, type Lesson } from "@/content/types";
 import { cardState, countOf, marksOf, questionNumber, type State } from "@/lesson/session";
 import { answersPhrase, correctPhrase, stateMark } from "@/lesson/words";
@@ -52,7 +53,8 @@ const tags: Record<"first" | "second" | "wrong", string> = { first: t.right, sec
 /**
  * A finished lesson: how many questions were right on the first try, how
  * many more on the second, the experience this pass added (`xp`, with
- * `newLevel` when it reached one), and every question to open and read again.
+ * `newLevel` when it reached one, and what that level gave the homestead),
+ * and every question to open and read again.
  */
 export function SummaryView({ lesson, state, xp, newLevel, actions }: { lesson: Lesson; state: State; xp: number; newLevel: number | null; actions: ReactNode }) {
   const first = countOf(lesson, state, "first");
@@ -93,6 +95,7 @@ export function SummaryView({ lesson, state, xp, newLevel, actions }: { lesson: 
               {newLevel && <strong>{t.levelNew(newLevel)}</strong>}
             </p>
           )}
+          {newLevel && <HomesteadNews level={newLevel} gained={xp} />}
           <div className="summary-actions">{actions}</div>
         </div>
       </div>

@@ -1,12 +1,35 @@
-import { expect, STORAGE_KEY, test } from "./support";
+import type { Page } from "@playwright/test";
+import { expect, openLesson, passLesson, STORAGE_KEY, summary, test } from "./support";
+import { levelStart } from "../src/store/xp";
 import { weatherAt } from "../src/homestead/weather";
 
-/** A saved state with experience to spend and the starter homestead; the experience is under a course of no name, which the homestead counts all the same. */
-const earned = (xp: number) => JSON.stringify({ version: 2, profile: { name: "", avatar: null, frame: "none" }, courses: { earned: { xp: { task: xp } } } });
+/** A saved state with experience to spend; the experience is under a course of no name, which the homestead counts all the same. */
+const earned = (xp: number, homestead?: object) => JSON.stringify({ version: 2, profile: { name: "", avatar: null, frame: "none" }, courses: { earned: { xp: { task: xp } } }, homestead });
+/**
+ * A garden with everything in it, as one saved before the levels gave things
+ * one by one: the whole ground, every thing open, and a spare bed, two
+ * bushes, a hen and the birdhouse in stock.
+ */
+const settledGarden = {
+  spent: 0,
+  seeds: { common: 1 },
+  things: [
+    ["house", 1, 1], ["barn", 6, 1], ...Array.from({ length: 10 }, (_, x) => ["fence", x, 0]),
+    ["tree", 9, 3], ["tree", 1, 8], ["bush", 3, 3], ["bush", 4, 3], ["bush", 8, 8], ["bush", 6, 10],
+    ["cat", 4, 7], ["dog", 7, 5], ["cow", 10, 3], ["chicken", 6, 4], ["chicken", 8, 5], ["pond", 8, 9],
+    ["bed", 2, 5], ["bed", 3, 5], ["bed", 4, 5],
+  ],
+  harvest: {},
+};
+/** Starts the page with a saved state, unless one is already there: a reload keeps what the test did. */
+const startWith = (page: Page, state: string) => page.addInitScript(([key, value]) => localStorage.getItem(key) ?? localStorage.setItem(key, value), [STORAGE_KEY, state]);
+/** Starts the page with the settled garden and some experience. */
+const settle = (page: Page, xp = 0) => startWith(page, earned(xp, settledGarden));
 /** How far down the page an element starts, wherever the page is scrolled to. */
 const topOf = (el: Element) => el.getBoundingClientRect().top + window.scrollY;
 
 test("the free seed leads to planting, then to a lesson when growth needs experience", async ({ page }) => {
+  await settle(page);
   await page.goto("homestead");
   await page.getByRole("button", { name: "Посадить первое семечко" }).click();
   const grid = page.getByRole("grid");
@@ -20,7 +43,7 @@ test("the free seed leads to planting, then to a lesson when growth needs experi
 
 test("ripening the last crop with the tray leads straight to harvesting", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [STORAGE_KEY, earned(150)]);
+  await settle(page, 150);
   await page.goto("homestead");
   await page.getByRole("button", { name: "Посадить первое семечко" }).click();
   const grid = page.getByRole("grid");
@@ -37,7 +60,7 @@ test("ripening the last crop with the tray leads straight to harvesting", async 
 
 test("a bed is planted, grown, gathered and planted again from its own card, which stays on the screen", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.addInitScript(([key, value]) => localStorage.getItem(key) ?? localStorage.setItem(key, value), [STORAGE_KEY, earned(200)]);
+  await settle(page, 200);
   await page.goto("homestead");
   const title = page.locator("#homestead-card-title");
   const plant = page.getByRole("button", { name: "Посадить обычное семечко" });
@@ -75,6 +98,7 @@ test("a bed is planted, grown, gathered and planted again from its own card, whi
 
 test("the tray holds only what is in stock and stays in its place when a tool is picked up", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
+  await settle(page);
   await page.goto("homestead");
   await expect(page.getByRole("gridcell")).toHaveCount(144);
   const tray = page.getByRole("group", { name: "Опыт, семечки и склад" });
@@ -93,6 +117,7 @@ test("the tray holds only what is in stock and stays in its place when a tool is
 
 test("a card never lies over the button the keyboard is on", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
+  await settle(page);
   await page.goto("homestead");
   await page.getByRole("grid").press("Enter");
   await expect(page.locator("#homestead-card-title")).toHaveText("Грядка");
@@ -116,6 +141,7 @@ test("a card never lies over the button the keyboard is on", async ({ page }) =>
 });
 
 test("a wide page shows the whole tray without scrolling it sideways @desktop", async ({ page }) => {
+  await settle(page);
   await page.goto("homestead");
   await expect(page.getByRole("gridcell")).toHaveCount(144);
   const tray = page.getByRole("group", { name: "Опыт, семечки и склад" });
@@ -135,6 +161,7 @@ test("pollinators and livestock shelter during a passing shower with reduced mot
   await page.emulateMedia({ reducedMotion: "reduce" });
   const { start: shower, end } = weatherAt(+start);
   await page.clock.install({ time: start });
+  await settle(page);
   await page.goto("homestead");
   await expect(page.getByRole("gridcell")).toHaveCount(144);
   await expect(page.locator(".homestead-butterfly svg").first()).toBeVisible();
@@ -182,6 +209,7 @@ test("the cat and hens roam while the cow grazes, and the animals walk to shelte
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.clock.install({ time: new Date(morning) });
   await page.addInitScript(() => { Math.random = () => .35; });
+  await settle(page);
   await page.goto("homestead");
   const cat = page.locator('.roaming-pet[data-pet="cat"]');
   const cow = page.locator('.roaming-livestock[data-thing="cow"]');
@@ -217,6 +245,7 @@ test("moving an occupied barn in the rain keeps its animals inside until they le
   const { start, end } = weatherAt(+new Date("2026-11-20T10:00:00Z"));
   await page.clock.install({ time: new Date(start + 3000) });
   await page.emulateMedia({ reducedMotion: "no-preference" });
+  await settle(page);
   await page.goto("homestead");
   const grid = page.getByRole("grid");
   const inside = grid.locator(".roaming-livestock[data-sheltered]");
@@ -259,6 +288,7 @@ test("both illustrated pets swing diagonal leg pairs and sit for reduced motion"
   await page.clock.install({ time: morning });
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.addInitScript(() => { Math.random = () => .35; });
+  await settle(page);
   await page.goto("homestead");
   await expect(page.locator(".roaming-pet svg")).toHaveCount(2);
   await page.clock.pauseAt(new Date(+morning + 8000));
@@ -317,6 +347,7 @@ test("the illustrated duck family swims and pauses for reduced motion", async ({
   const morning = new Date("2026-11-20T10:00:00Z");
   await page.clock.install({ time: morning });
   await page.emulateMedia({ reducedMotion: "reduce" });
+  await settle(page);
   await page.goto("homestead");
   const pond = page.locator('[data-thing="pond"]');
   const ducks = pond.locator("svg .pond-bird");
@@ -358,6 +389,7 @@ test("the illustrated duck family swims and pauses for reduced motion", async ({
 test("stocked animals, bushes and the duck pond return to the garden", async ({ page }) => {
   await page.clock.setFixedTime(new Date("2026-11-20T10:00:00Z"));
   await page.emulateMedia({ reducedMotion: "reduce" });
+  await settle(page);
   await page.goto("homestead");
   const grid = page.getByRole("grid");
   for (const [kind, name, shape] of [["cat", "Кот", "circle.p-cat"], ["dog", "Пёс", ".p-dog"], ["bush", "Куст", ".g-berry"], ["cow", "Корова", ".cow-head ellipse"], ["chicken", "Курица", ".hen-body circle"], ["pond", "Пруд с утками", "path[fill^=url]"]]) {
@@ -385,4 +417,105 @@ test("stocked animals, bushes and the duck pond return to the garden", async ({ 
     await grid.press("Enter");
     await page.getByRole("button", { name: "Убрать на склад" }).click();
   }
+});
+
+test("the birdhouse stays out of sight below its level, even with practice days counted earlier", async ({ page }) => {
+  await startWith(page, JSON.stringify({ ...JSON.parse(earned(250)), practiceDays: { "2026-03-01": true, "2026-03-02": true } }));
+  await page.goto("homestead#birdhouse");
+  await expect(page.getByRole("gridcell")).toHaveCount(36);
+  await expect(page.locator(".homestead-growth li").first()).toContainText("Уровень 4");
+  await expect(page.locator("#birdhouse")).toHaveCount(0);
+  await expect(page.locator("#homestead-tray-birdhouse")).toHaveCount(0);
+  await expect(page.getByText("Скворечник")).toHaveCount(0);
+});
+
+test("a first garden is small, and the levels and the land open by degrees", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("homestead");
+  await expect(page.getByRole("gridcell")).toHaveCount(36);
+  await expect(page.locator("[data-thing]")).toHaveCount(3);
+  const tray = page.getByRole("group", { name: "Опыт, семечки и склад" });
+  const tools = () => tray.getByRole("button").evaluateAll((buttons) => buttons.map((button) => button.id.replace("homestead-tray-", "")));
+  expect(await tools()).toEqual(["grow", "seed-common", "chooser", "land"]);
+  const next = page.locator(".homestead-growth li");
+  await expect(next).toHaveCount(3);
+  await expect(next.first()).toHaveText("Уровень 2дерево");
+  // No birdhouse yet: neither its panel nor its tool.
+  await expect(page.locator("#birdhouse")).toHaveCount(0);
+  // The plot is not on sale at this level: its card says from which one, and leads to the tasks.
+  await page.locator("#homestead-tray-land").click();
+  await expect(page.locator("#homestead-land-title")).toBeFocused();
+  await expect(page.locator(".homestead-land-card")).toContainText("на 5 уровне");
+  await expect(page.locator("#homestead-expand")).toHaveCount(0);
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#homestead-tray-land")).toBeFocused();
+});
+
+test("a level gives its things to the tray, and the ground grows for experience", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  // Level 7 and 20 experience over it: enough for the first plot, not for a second.
+  await startWith(page, earned(levelStart(7) + 20));
+  await page.goto("homestead");
+  await expect(page.getByRole("gridcell")).toHaveCount(36);
+  const tray = page.getByRole("group", { name: "Опыт, семечки и склад" });
+  const tools = () => tray.getByRole("button").evaluateAll((buttons) => buttons.map((button) => button.id.replace("homestead-tray-", "")));
+  expect(await tools()).toEqual(["grow", "seed-common", "chooser", "land", "bed", "fence", "bush", "tree", "barn"]);
+  // The tree goes onto the ground from the tray; none is left there.
+  await page.locator("#homestead-tray-tree").click();
+  const grid = page.getByRole("grid");
+  await grid.press("ArrowDown");
+  await grid.press("Enter");
+  await expect(page.locator('[data-thing="tree"]')).toHaveCount(1);
+  expect(await tools()).not.toContain("tree");
+  // A tap on the signpost opens the plot's card, as the tray's button does.
+  await page.locator(".homestead-sign").click();
+  const expand = page.getByRole("button", { name: "Расширить за 400 опыта" });
+  await expect(page.locator(".homestead-land-card")).toContainText("Свободно: 650 опыта");
+  // «Расширить» ignores a double tap's second tap for half a second.
+  await page.waitForTimeout(600);
+  await expand.click();
+  await expect(page.getByRole("gridcell")).toHaveCount(64);
+  await expect(grid).toBeFocused();
+  await expect(page.locator(".homestead-land-card")).toHaveCount(0);
+  await expect(page.locator("#homestead-tray-grow")).toContainText("250 опыта");
+  await expect(page.locator("#homestead-tray-land")).toContainText("с 12 уровня");
+  // The larger ground takes a thing where there was none before, and all of it is kept.
+  await page.locator("#homestead-tray-barn").click();
+  for (let i = 0; i < 3; i++) await grid.press("ArrowRight");
+  await grid.press("Enter");
+  await expect(page.locator('[data-thing="barn"]')).toHaveCount(1);
+  await page.reload();
+  await expect(page.getByRole("gridcell")).toHaveCount(64);
+  await expect(page.locator('[data-thing="barn"]')).toHaveCount(1);
+  await expect(page.locator('[data-thing="tree"]')).toHaveCount(1);
+});
+
+test("a plot that costs more than there is says what is missing", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  // Level 5, with 100 experience already spent on the first garden: less is free than the plot costs.
+  await startWith(page, earned(levelStart(5), { spent: 100, land: 0, seeds: {}, things: [["house", 1, 1], ["bush", 4, 1], ["bed", 3, 4]], harvest: {} }));
+  await page.goto("homestead");
+  await page.locator("#homestead-tray-land").click();
+  await expect(page.locator(".homestead-land-card")).toContainText(`Не хватает ${400 - (levelStart(5) - 100)} опыта`);
+  await page.waitForTimeout(600);
+  // The button stays in the Tab order and says what is missing; a tap on it buys nothing.
+  await expect(page.locator("#homestead-expand")).toHaveAttribute("aria-disabled", "true");
+  await page.locator("#homestead-expand").dispatchEvent("click");
+  await expect(page.getByRole("gridcell")).toHaveCount(36);
+  await expect(page.getByRole("link", { name: "К заданиям" })).toBeVisible();
+});
+
+test("a lesson that brings a level says what the level gave the homestead, and leads there", async ({ page, site }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  const lesson = site.lessons[0];
+  await openLesson(page, site, lesson);
+  await passLesson(page, lesson);
+  // The first lesson brings level 2, which gives the tree.
+  await expect(page.locator("#lesson-xp")).toContainText("Новый уровень");
+  const news = summary(page).locator(".homestead-news");
+  await expect(news).toContainText("Новое в огороде");
+  await expect(news).toContainText("дерево");
+  await news.click();
+  await expect(page).toHaveURL(/\/homestead$/);
+  await expect(page.locator("#homestead-tray-tree")).toBeVisible();
 });

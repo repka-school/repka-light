@@ -4,6 +4,7 @@ import { defineConfig } from "vitest/config";
 import type { Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
+import { parse as parseYaml } from "yaml";
 import { homesteadBudget } from "./scripts/homestead-budget.ts";
 import { writeRoutePages } from "./scripts/route-pages.mjs";
 
@@ -77,6 +78,17 @@ function thirdPartyNotices(): Plugin {
   };
 }
 
+// A YAML file imported by the site is read as data: the homestead's design
+// (src/homestead/homestead.yaml) is one. The unit tests read it the same way.
+// The browser tests' own code is not built here, so it cannot import a module
+// that reads one.
+function yamlData(): Plugin {
+  return {
+    name: "yaml-data",
+    transform: (code, id) => (id.endsWith(".yaml") ? { code: `export default ${JSON.stringify(parseYaml(code))};`, map: null } : null),
+  };
+}
+
 // GitHub Pages has no rewrite rules: an address it has no file for gets
 // 404.html, with the status 404. Every address the site has gets a copy of
 // the page under its own name, so it opens with the status 200, and a copy
@@ -104,7 +116,7 @@ export default defineConfig({
   base,
   // The footer names the analytics services only in a build that loads them.
   define: { __ANALYTICS__: JSON.stringify(withAnalytics), __PROGRESS_URL__: JSON.stringify("") },
-  plugins: [react(), tailwindcss(), routePages(), thirdPartyNotices(), homesteadBudget(), ...(withAnalytics ? [analytics()] : [])],
+  plugins: [react(), tailwindcss(), yamlData(), routePages(), thirdPartyNotices(), homesteadBudget(), ...(withAnalytics ? [analytics()] : [])],
   resolve: { alias: { "@": path.resolve(import.meta.dirname, "src") } },
   build: { outDir: "dist", emptyOutDir: true },
   // The browser tests build a site and write their traces under .e2e/; a dev server running beside them does not reload for those.

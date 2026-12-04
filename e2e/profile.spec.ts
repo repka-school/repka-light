@@ -175,3 +175,39 @@ test("a loaded file can be declined", async ({ page, site }) => {
   await expect(dialog).toHaveCount(0);
   expect(await stored(page)).toEqual(before);
 });
+
+test("the homestead is started over from the profile, once it is confirmed", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  // A garden with everything in it, as one saved before the levels gave things one by one, and some experience spent.
+  const garden = { spent: 100, seeds: {}, things: [["house", 1, 1], ["pond", 8, 8], ["cat", 4, 7], ["bed", 2, 5, "common", 40]], harvest: { common: [2, "2026-03-04"] } };
+  await page.addInitScript(([key, value]) => localStorage.getItem(key) ?? localStorage.setItem(key, value), [STORAGE_KEY, JSON.stringify({ version: 2, profile: {}, courses: { earned: { xp: { task: 250 } } }, homestead: garden })]);
+  await page.goto("homestead");
+  await expect(page.getByRole("gridcell")).toHaveCount(144);
+  await expect(page.locator("#homestead-tray-grow")).toContainText("150 опыта");
+
+  await page.goto("profile");
+  // Cancelled, it changes nothing.
+  await page.locator("#reset-garden").click();
+  await expect(page.getByRole("dialog")).toContainText("Начать огород заново?");
+  await page.getByRole("dialog").getByRole("button", { name: "Отмена" }).click();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  expect((await stored(page)).homestead).toEqual(garden);
+
+  await page.locator("#reset-garden").click();
+  await page.locator("#reset-garden-confirm").click();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page.locator("#reset-garden")).toBeDisabled();
+  expect((await stored(page)).homestead).toBeUndefined();
+  // The level stays, and the experience spent in the garden is free again.
+  await expect(page.locator("#nav-level")).toHaveText("3");
+
+  await page.goto("homestead");
+  await expect(page.getByRole("gridcell")).toHaveCount(36);
+  await expect(page.locator("[data-thing]")).toHaveCount(3);
+  await expect(page.locator("#homestead-tray-grow")).toContainText("250 опыта");
+  // What level 3 has given waits in the tray; the cat and the pond come with their levels.
+  await expect(page.locator("#homestead-tray-tree")).toBeVisible();
+  await expect(page.locator("#homestead-tray-bed")).toBeVisible();
+  await expect(page.locator("#homestead-tray-cat")).toHaveCount(0);
+  await expect(page.locator(".homestead-harvest")).toContainText("Здесь будут собранные репки");
+});

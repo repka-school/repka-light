@@ -1,6 +1,9 @@
 // The isometric projection the scene and its drawings share: a tile is 96×48
-// on screen; +x runs down-right, +y down-left, z up. Pure numbers.
-import { footprint, GROUND, type Kind } from "./rules";
+// on screen; +x runs down-right, +y down-left, z up. The scene is laid out
+// for the largest ground; a smaller one lies at its far corner. Pure numbers.
+import { footprint, GROUND_MAX, type Kind } from "./rules";
+
+export { scatter } from "./scatter";
 
 export const TILE_W = 96;
 const TILE_H = 48;
@@ -17,7 +20,10 @@ const SIDE = 40;
 const BOTTOM = 96;
 
 /** The whole scene's size. */
-export const SCENE = { width: GROUND * TILE_W + 2 * SIDE, height: GROUND * TILE_H + TOP + BOTTOM };
+export const SCENE = { width: GROUND_MAX * TILE_W + 2 * SIDE, height: GROUND_MAX * TILE_H + TOP + BOTTOM };
+
+/** The part of the scene a square of land of the given side takes, with the room round it. */
+export const landBox = (side: number) => ({ left: ((GROUND_MAX - side) * TILE_W) / 2, top: 0, width: side * TILE_W + 2 * SIDE, height: side * TILE_H + TOP + BOTTOM });
 
 /** A ground point (x, y) at height z in the scene's own space. */
 export const scenePt = (x: number, y: number, z = 0): [number, number] => [SCENE.width / 2 + ((x - y) * TILE_W) / 2, TOP + ((x + y) * TILE_H) / 2 - z];
@@ -100,16 +106,20 @@ export function zoomedAt(view: View, z: number, px: number, py: number): View {
   return { z: next, x: px - (px - view.x) * k, y: py - (py - view.y) * k };
 }
 
-/** The view held over the ground: the viewport's centre never leaves the ground's box, so the ground cannot be lost. */
-export function held(view: View, w: number, h: number): View {
+/** The view held over a square of land of the given side: the viewport's centre never leaves the land's box, so the land cannot be lost. */
+export function held(view: View, w: number, h: number, side = GROUND_MAX): View {
   if (!w || !h) return view;
-  const x = Math.min(w / 2 - SIDE * view.z, Math.max(w / 2 - (SCENE.width - SIDE) * view.z, view.x));
-  const y = Math.min(h / 2 - TOP * view.z, Math.max(h / 2 - (TOP + GROUND * TILE_H) * view.z, view.y));
+  const box = landBox(side);
+  const x = Math.min(w / 2 - (box.left + SIDE) * view.z, Math.max(w / 2 - (box.left + box.width - SIDE) * view.z, view.x));
+  const y = Math.min(h / 2 - TOP * view.z, Math.max(h / 2 - (TOP + side * TILE_H) * view.z, view.y));
   return x === view.x && y === view.y ? view : { ...view, x, y };
 }
 
-/** Whether the whole scene is inside the viewport: then there is nowhere to pan to. */
-export const allInView = (view: View, w: number, h: number) => view.x >= 0 && view.y >= 0 && view.x + SCENE.width * view.z <= w && view.y + SCENE.height * view.z <= h;
+/** Whether the whole of a square of land is inside the viewport: then there is nowhere to pan to. */
+export function allInView(view: View, w: number, h: number, side = GROUND_MAX) {
+  const box = landBox(side);
+  return view.x + box.left * view.z >= 0 && view.y >= 0 && view.x + (box.left + box.width) * view.z <= w && view.y + box.height * view.z <= h;
+}
 
 /** How far a point's shadow falls along the ground for each unit of its height, in tiles: the light comes from the left. */
 const SUN: [number, number] = [0.0075, -0.003];
@@ -133,11 +143,3 @@ export function hull(points: [number, number][]): string {
 
 /** The shadow a solid casts on the ground, from its corners (x, y, z): the outline round where each of them falls. */
 export const shadowOf = (corners: [number, number, number][]) => hull(corners.map((c) => shadowPt(...c)));
-
-/** A fixed number from 0 up to 1 for a pair of whole numbers: the same tile always gets the same tuft. */
-export function scatter(a: number, b: number): number {
-  let h = Math.imul(a + 0x9e37, 0x85ebca6b) ^ Math.imul(b + 0x79b9, 0xc2b2ae35);
-  h = Math.imul(h ^ (h >>> 15), 0x2c1b3c6d);
-  h = Math.imul(h ^ (h >>> 12), 0x297a2d39);
-  return ((h ^ (h >>> 15)) >>> 0) / 4294967296;
-}

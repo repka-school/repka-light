@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { BACKUP_FORMAT, BACKUP_VERSION, backupFileName, fromBackup, readBackup, toBackup } from "./backup";
-import { apply, starter } from "@/homestead/rules";
+import { apply } from "@/homestead/rules";
+import { settled } from "@/homestead/settled";
 import { pack } from "@/homestead/saved";
 import { cardsKey, empty, parse, withDrillResult, withoutResults, withPractice, withProfile, withResult, withRun, withXp, type Saved } from "./storage";
 
@@ -169,7 +170,7 @@ describe("fromBackup", () => {
 
   /** The filled state with the free seed planted and grown a little. */
   function withHomestead(): Saved {
-    const planted = apply(starter(), { action: "plant", at: [2, 5], seed: "common" }, 20, "2026-03-02");
+    const planted = apply(settled(), { action: "plant", at: [2, 5], seed: "common" }, 20, "2026-03-02");
     const grown = planted.ok ? apply(planted.home, { action: "grow", at: [2, 5], amount: 10 }, 20, "2026-03-02") : planted;
     if (!grown.ok) throw new Error(grown.reason);
     return { ...filled(), homestead: grown.home };

@@ -1,0 +1,49 @@
+# The homestead's design in one place: what seeds cost, how the ground grows
+# and which level gives each thing. A level comes from the experience earned
+# (src/store/xp.ts): level 2 is about one lesson, level 30 a whole course.
+# src/homestead/design.test.ts checks this file whenever the tests run.
+
+# What a seed costs and what its turnip takes to ripen, in experience.
+seeds:
+  common: { price: 25, total: 100 }
+  rare: { price: 50, total: 200 }
+  epic: { price: 100, total: 300 }
+  legendary: { price: 200, total: 400 }
+
+# The experience one press gives a turnip: a small step and a big one.
+growSteps: [10, 50]
+
+# The ground is a square; `size` is its side in tiles. The first plot is
+# free. Each next one is bought with experience, from its level on.
+land:
+  - { size: 6 }
+  - { size: 8, level: 5, price: 400 }
+  - { size: 10, level: 12, price: 750 }
+  - { size: 12, level: 22, price: 1000 }
+
+# The things. Each number is the level that gives one more of the kind: there
+# are four beds, and the second comes at level 3. A new thing waits in the
+# tray until it is put on the ground.
+things:
+  house: [1]
+  bed: [1, 3, 11, 19]
+  bush: [1, 6, 13, 18, 23, 27]
+  tree: [2, 17]
+  fence: [4, 4, 9, 9, 16, 16, 21, 21, 26, 26]
+  barn: [7]
+  chicken: [8, 14, 24]
+  birdhouse: [10]
+  cow: [15]
+  cat: [20]
+  dog: [25]
+  pond: [30]
+
+# The first garden: the seeds held, and what stands where as [kind, x, y].
+# Tile 0, 0 is the far corner; x runs down to the right, y down to the left.
+# Everything here has to be given at level 1 and fit the first plot.
+starter:
+  seeds: { common: 1 }
+  things:
+    - [house, 1, 1]
+    - [bush, 4, 1]
+    - [bed, 3, 4]

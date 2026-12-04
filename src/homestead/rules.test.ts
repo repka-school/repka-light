@@ -1,5 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { apply, bedCount, bedsFull, dayOf, freeXp, GROUND, growthOf, harvestTotal, OWNED, placeRefusal, SEEDS, seedTotal, stageOf, starter, stockOf, thingAt, type Action, type Homestead, type Quality } from "./rules";
+import { apply, bedCount, bedsFull, dayOf, freeXp, GIVEN_AT, giftsAfter, GROUND_MAX, groundOf, growthOf, harvestTotal, KINDS, LAND, levelOf, nextPlot, ownedOf, placeRefusal, reachOf, SEEDS, seedTotal, stageOf, starter, stockOf, thingAt, type Action, type Homestead, type Quality } from "./rules";
+import { settled } from "./settled";
+import { levelStart } from "@/store/xp";
+
+const GROUND = GROUND_MAX;
 
 const TODAY = "2026-03-04";
 
@@ -16,24 +20,95 @@ const reasonOf = (home: Homestead, action: Action, earned = 0) => {
   return result.ok ? null : result.reason;
 };
 /** A homestead with a turnip of a quality growing in the first bed. */
-const planted = (seed: Quality, earned = 1000) => after(starter(), earned, { action: "buy", seed }, { action: "plant", at: [2, 5], seed });
+const planted = (seed: Quality, earned = 1000) => after(settled(), earned, { action: "buy", seed }, { action: "plant", at: [2, 5], seed });
 
 describe("the starter homestead", () => {
-  it("starts with a free seed and spare beds, bushes and poultry", () => {
+  it("starts on the first plot with a house, a bed, a bush and the free seed, and nothing in stock", () => {
     const home = starter();
     expect(home.seeds).toEqual({ common: 1 });
     expect(home.spent).toBe(0);
-    expect(stockOf(home, "bed")).toBe(1);
-    for (const kind of ["house", "barn", "fence", "tree", "cat", "dog", "cow", "pond"] as const) expect(stockOf(home, kind)).toBe(0);
-    expect(stockOf(home, "chicken")).toBe(1);
-    expect(stockOf(home, "bush")).toBe(2);
-    expect(stockOf(home, "birdhouse")).toBe(1);
-    expect(home.things).toHaveLength(Object.values(OWNED).reduce((sum, n) => sum + n, 0) - 5);
+    expect(groundOf(home)).toBe(LAND[0].size);
+    expect(home.things.map((thing) => thing.kind).sort()).toEqual(["bed", "bush", "house"]);
+    for (const kind of KINDS) expect(stockOf(home, 1, kind)).toBe(0);
   });
 
   it("has no two things on one tile", () => {
     const home = starter();
-    for (const thing of home.things) expect(placeRefusal(home.things, thing.kind, thing.x, thing.y, thing)).toBeNull();
+    for (const thing of home.things) expect(placeRefusal(home, thing.kind, thing.x, thing.y, thing)).toBeNull();
+  });
+});
+
+describe("the levels", () => {
+  it("give the things one by one", () => {
+    const home = starter();
+    expect(stockOf(home, 2, "tree")).toBe(1);
+    expect(stockOf(home, 3, "bed")).toBe(1);
+    expect(ownedOf(home, 9, "fence")).toBe(4);
+    expect(stockOf(home, 9, "birdhouse")).toBe(0);
+    expect(stockOf(home, 10, "birdhouse")).toBe(1);
+    expect([19, 20, 24, 25].map((level) => [ownedOf(home, level, "cat"), ownedOf(home, level, "dog")])).toEqual([[0, 0], [1, 0], [1, 0], [1, 1]]);
+    for (const kind of KINDS) expect(ownedOf(home, 30, kind)).toBe(GIVEN_AT[kind].length);
+  });
+
+  it("refuse a thing the level has not given yet", () => {
+    const place: Action = { action: "place", kind: "tree", x: 0, y: 5 };
+    expect(reasonOf(starter(), place, levelStart(2) - 1)).toBe("not_in_stock");
+    expect(after(starter(), levelStart(2), place).things).toHaveLength(4);
+  });
+
+  it("are read off the experience earned, whatever was spent", () => {
+    expect([0, 99, 100, levelStart(30)].map(levelOf)).toEqual([1, 1, 2, 30]);
+  });
+
+  it("say what each next level brings", () => {
+    expect(giftsAfter(starter(), 1, 5)).toEqual([
+      { level: 2, kinds: { tree: 1 } },
+      { level: 3, kinds: { bed: 1 } },
+      { level: 4, kinds: { fence: 2 } },
+      { level: 5, kinds: {}, land: 8 },
+    ]);
+    expect(giftsAfter(starter(), 30)).toEqual([]);
+    expect(giftsAfter({ legacy: true }, 1)).toEqual([]);
+  });
+
+  it("leave a homestead saved before them with every thing", () => {
+    for (const kind of KINDS) expect(ownedOf(settled(), 1, kind)).toBe(GIVEN_AT[kind].length);
+  });
+});
+
+describe("the land", () => {
+  const [, second] = LAND;
+  const enough = Math.max(levelStart(second.level), second.price);
+
+  it("grows to the next plot for its price, from its level on", () => {
+    const home = after(starter(), enough, { action: "expand" });
+    expect(groundOf(home)).toBe(second.size);
+    expect(home.spent).toBe(second.price);
+    expect(home.things).toEqual(starter().things);
+  });
+
+  it("is refused below the plot's level or without its price", () => {
+    expect(reasonOf(starter(), { action: "expand" }, levelStart(second.level) - 1)).toBe("level_low");
+    const spent = { ...starter(), spent: enough - second.price + 1 };
+    expect(reasonOf(spent, { action: "expand" }, enough)).toBe("not_enough_xp");
+  });
+
+  it("stops at the largest plot", () => {
+    let home = starter();
+    for (const _ of LAND.slice(1)) home = after(home, 100_000, { action: "expand" });
+    expect(groundOf(home)).toBe(GROUND_MAX);
+    expect(nextPlot(home)).toBeUndefined();
+    expect(reachOf(home)).toBe(GROUND_MAX);
+    expect(reasonOf(home, { action: "expand" }, 100_000)).toBe("no_more_land");
+  });
+
+  it("bounds where a thing may stand", () => {
+    const edge = LAND[0].size;
+    expect(reachOf(starter())).toBe(second.size);
+    expect(reasonOf(starter(), { action: "move", from: [3, 4], x: edge, y: 0 })).toBe("outside_ground");
+    expect(reasonOf(starter(), { action: "move", from: [1, 1], x: edge - 1, y: 0 })).toBe("outside_ground");
+    const grown = after(starter(), enough, { action: "expand" });
+    expect(thingAt(after(grown, enough, { action: "move", from: [3, 4], x: edge, y: 0 }), edge, 0)?.kind).toBe("bed");
   });
 });
 
@@ -51,22 +126,22 @@ describe("a turnip's stages", () => {
 
 describe("buying a seed", () => {
   it("spends its price and adds the seed", () => {
-    const home = after(starter(), 150, { action: "buy", seed: "epic" });
+    const home = after(settled(), 150, { action: "buy", seed: "epic" });
     expect(home.seeds).toEqual({ common: 1, epic: 1 });
     expect(home.spent).toBe(SEEDS.epic.price);
     expect(freeXp(home, 150)).toBe(50);
   });
 
   it("is refused when the free experience does not cover the price", () => {
-    expect(reasonOf(starter(), { action: "buy", seed: "epic" }, 70)).toBe("not_enough_xp");
-    const spent = after(starter(), 100, { action: "buy", seed: "epic" });
+    expect(reasonOf(settled(), { action: "buy", seed: "epic" }, 70)).toBe("not_enough_xp");
+    const spent = after(settled(), 100, { action: "buy", seed: "epic" });
     expect(reasonOf(spent, { action: "buy", seed: "common" }, 100)).toBe("not_enough_xp");
   });
 
   it("does not wait for a free bed", () => {
-    let home = after(starter(), 1000, { action: "place", kind: "bed", x: 5, y: 5 });
+    let home = after(settled(), 1000, { action: "place", kind: "bed", x: 5, y: 5 });
     for (const at of [[2, 5], [3, 5], [4, 5], [5, 5]] as const) home = after(home, 1000, { action: "buy", seed: "common" }, { action: "plant", at: [...at], seed: "common" });
-    expect(bedsFull(home)).toBe(true);
+    expect(bedsFull(home, 1)).toBe(true);
     expect(after(home, 1000, { action: "buy", seed: "rare" }).seeds.rare).toBe(1);
   });
 });
@@ -74,12 +149,12 @@ describe("buying a seed", () => {
 describe("the beds", () => {
   it("are full only when each one on the ground is planted and none waits in stock", () => {
     const plantAll = (home: Homestead, ...beds: [number, number][]) => beds.reduce((h, at) => after(h, 1000, { action: "buy", seed: "common" }, { action: "plant", at, seed: "common" }), home);
-    const three = plantAll(starter(), [2, 5], [3, 5], [4, 5]);
+    const three = plantAll(settled(), [2, 5], [3, 5], [4, 5]);
     // The fourth bed is still in stock.
-    expect(bedsFull(three)).toBe(false);
+    expect(bedsFull(three, 1)).toBe(false);
     const placed = after(three, 1000, { action: "place", kind: "bed", x: 5, y: 5 });
-    expect(bedsFull(placed)).toBe(false);
-    expect(bedsFull(plantAll(placed, [5, 5]))).toBe(true);
+    expect(bedsFull(placed, 1)).toBe(false);
+    expect(bedsFull(plantAll(placed, [5, 5]), 1)).toBe(true);
     expect(bedCount(placed)).toBe(4);
     expect(seedTotal(placed)).toBe(1);
   });
@@ -87,16 +162,16 @@ describe("the beds", () => {
 
 describe("planting", () => {
   it("takes the seed and starts a turnip with nothing given", () => {
-    const home = after(starter(), 0, { action: "plant", at: [2, 5], seed: "common" });
+    const home = after(settled(), 0, { action: "plant", at: [2, 5], seed: "common" });
     expect(home.seeds).toEqual({});
     expect(thingAt(home, 2, 5)?.turnip).toEqual({ type: "common", given: 0 });
   });
 
   it("is refused without a seed of that quality, in a planted bed, and anywhere but a bed", () => {
-    expect(reasonOf(starter(), { action: "plant", at: [2, 5], seed: "legendary" })).toBe("no_seed");
+    expect(reasonOf(settled(), { action: "plant", at: [2, 5], seed: "legendary" })).toBe("no_seed");
     expect(reasonOf(planted("rare"), { action: "plant", at: [2, 5], seed: "common" })).toBe("bed_planted");
-    expect(reasonOf(starter(), { action: "plant", at: [3, 3], seed: "common" })).toBe("unknown_thing");
-    expect(reasonOf(starter(), { action: "plant", at: [5, 8], seed: "common" })).toBe("unknown_thing");
+    expect(reasonOf(settled(), { action: "plant", at: [3, 3], seed: "common" })).toBe("unknown_thing");
+    expect(reasonOf(settled(), { action: "plant", at: [5, 8], seed: "common" })).toBe("unknown_thing");
   });
 });
 
@@ -126,7 +201,7 @@ describe("growing a turnip", () => {
   });
 
   it("is refused in an empty bed", () => {
-    expect(reasonOf(starter(), { action: "grow", at: [2, 5], amount: 10 }, 100)).toBe("bed_empty");
+    expect(reasonOf(settled(), { action: "grow", at: [2, 5], amount: 10 }, 100)).toBe("bed_empty");
   });
 
   it("gives whole experience only, and refuses an amount that gives none", () => {
@@ -167,19 +242,19 @@ describe("gathering", () => {
 
   it("is refused for a growing turnip and an empty bed", () => {
     expect(reasonOf(planted("common"), { action: "gather", at: [2, 5] })).toBe("not_ripe");
-    expect(reasonOf(starter(), { action: "gather", at: [2, 5] })).toBe("bed_empty");
+    expect(reasonOf(settled(), { action: "gather", at: [2, 5] })).toBe("bed_empty");
   });
 });
 
 describe("arranging the ground", () => {
   it("places the fourth bed from stock, and no fifth", () => {
-    const home = after(starter(), 0, { action: "place", kind: "bed", x: 5, y: 5 });
-    expect(stockOf(home, "bed")).toBe(0);
+    const home = after(settled(), 0, { action: "place", kind: "bed", x: 5, y: 5 });
+    expect(stockOf(home, 1, "bed")).toBe(0);
     expect(reasonOf(home, { action: "place", kind: "bed", x: 6, y: 6 })).toBe("not_in_stock");
   });
 
   it("refuses a place off the ground or on a taken tile", () => {
-    const home = after(starter(), 0, { action: "stock", at: [3, 3] });
+    const home = after(settled(), 0, { action: "stock", at: [3, 3] });
     expect(reasonOf(home, { action: "place", kind: "bush", x: GROUND, y: 0 })).toBe("outside_ground");
     expect(reasonOf(home, { action: "place", kind: "bush", x: 2, y: 2 })).toBe("tile_taken");
     expect(reasonOf(home, { action: "move", from: [1, 1], x: GROUND - 1, y: GROUND - 1 })).toBe("outside_ground");
@@ -187,7 +262,7 @@ describe("arranging the ground", () => {
   });
 
   it("moves a thing, named by any tile it covers, onto tiles it partly covers already", () => {
-    const home = after(starter(), 0, { action: "move", from: [7, 2], x: 7, y: 2 });
+    const home = after(settled(), 0, { action: "move", from: [7, 2], x: 7, y: 2 });
     expect(thingAt(home, 8, 3)?.kind).toBe("barn");
     expect(thingAt(home, 6, 1)).toBeUndefined();
   });
@@ -198,23 +273,23 @@ describe("arranging the ground", () => {
   });
 
   it("turns a fence and nothing else", () => {
-    const home = after(starter(), 0, { action: "rotate", at: [0, 0] });
+    const home = after(settled(), 0, { action: "rotate", at: [0, 0] });
     expect(thingAt(home, 0, 0)?.rot).toBe(1);
     expect(thingAt(after(home, 0, { action: "rotate", at: [0, 0] }), 0, 0)?.rot).toBe(0);
-    expect(reasonOf(starter(), { action: "rotate", at: [9, 3] })).toBe("not_rotatable");
-    const stocked = after(starter(), 0, { action: "stock", at: [9, 3] });
+    expect(reasonOf(settled(), { action: "rotate", at: [9, 3] })).toBe("not_rotatable");
+    const stocked = after(settled(), 0, { action: "stock", at: [9, 3] });
     expect(reasonOf(stocked, { action: "place", kind: "tree", x: 9, y: 3, rot: 1 })).toBe("not_rotatable");
   });
 
   it("puts a thing back in stock and frees its footprint", () => {
-    const home = after(starter(), 0, { action: "stock", at: [1, 1] });
-    expect(stockOf(home, "house")).toBe(1);
+    const home = after(settled(), 0, { action: "stock", at: [1, 1] });
+    expect(stockOf(home, 1, "house")).toBe(1);
     expect(thingAt(home, 2, 2)).toBeUndefined();
-    expect(reasonOf(starter(), { action: "stock", at: [5, 8] })).toBe("unknown_thing");
+    expect(reasonOf(settled(), { action: "stock", at: [5, 8] })).toBe("unknown_thing");
   });
 
   it("leaves the homestead it was given untouched", () => {
-    const home = starter();
+    const home = settled();
     const copy = structuredClone(home);
     after(home, 1000, { action: "buy", seed: "rare" }, { action: "plant", at: [2, 5], seed: "rare" }, { action: "grow", at: [2, 5], amount: 10 }, { action: "move", from: [0, 0], x: 5, y: 5 });
     expect(home).toEqual(copy);

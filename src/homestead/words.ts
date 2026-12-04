@@ -52,6 +52,8 @@ export function saidWords(said: Said) {
       return w.said.placed[said.kind];
     case "rotated":
       return w.said.rotated;
+    case "expanded":
+      return w.said.expanded(said.size);
     case "bought":
       return w.chooser.bought(said.seed, said.left);
     case "short":

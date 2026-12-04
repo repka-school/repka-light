@@ -15,15 +15,17 @@
 // card or the chooser over its bottom left on a wide page and, on a narrow
 // one, along the bottom of the screen, over the tray. The tray is laid out
 // with the scene, so nothing under the scene moves when one of them shows.
+// The camera frames the land in sight: the ground and, while it can still
+// grow, the wild plot round it; when the ground grows, the whole of it is shown.
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent, type ReactNode } from "react";
 import { flushSync } from "react-dom";
 import { CloudRain, Sun, ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Maximize, Minus, Plus, type LucideIcon } from "lucide-react";
 import { weatherAt } from "./weather";
 import { Shower } from "./Shower";
 import { w } from "./strings";
-import { allInView, clampZoom, groundAt, held, SCENE, showing, TILE_W, tileCentre, ZOOM, zoomedAt, type View } from "./iso";
+import { allInView, clampZoom, groundAt, held, landBox, showing, TILE_W, tileCentre, ZOOM, zoomedAt, type View } from "./iso";
 import { IsoScene, tileId, type Burst, type Ghost } from "./IsoScene";
-import { footprint, GROUND, occupancy, tileKey, type Homestead, type Thing, type Tile } from "./rules";
+import { footprint, groundOf, occupancy, reachOf, tileKey, type Homestead, type Thing, type Tile } from "./rules";
 import { moveCursor, type Mark } from "./screen";
 
 export const SCENE_ID = "homestead-scene";
@@ -34,11 +36,15 @@ const TAP = 44;
 
 /** A view the scene makes by itself: the first one, or the whole ground. It is made again when the viewport changes size. */
 type Framing = "entry" | "fit";
-/** The view as it was left, kept while the page is open: coming back from a lesson shows the same corner of the ground. */
-let kept: { view: View; framing: Framing | null } | null = null;
+/** The view as it was left, with the size of the land it was made for, kept while the page is open: coming back from a lesson shows the same corner of the ground. */
+let kept: { view: View; framing: Framing | null; reach: number } | null = null;
 
 type Props = {
   home: Homestead;
+  /** The learner's level, for the signpost on the wild plot. */
+  level: number;
+  /** The wild plot round the ground was tapped. */
+  onLand: () => void;
   cursor: Tile;
   marks: Map<string, Mark>;
   ghost: Ghost | null;
@@ -57,15 +63,16 @@ type Props = {
   children?: ReactNode;
 };
 
-/** The view that shows the whole ground. */
-function fitted(el: HTMLElement): View {
-  const z = clampZoom(Math.min((el.clientWidth - 16) / SCENE.width, (el.clientHeight - 16) / SCENE.height) || ZOOM.min);
-  return { z, x: (el.clientWidth - SCENE.width * z) / 2, y: Math.max(8, (el.clientHeight - SCENE.height * z) / 2) };
+/** The view that shows the whole of the land in sight, a square of side `reach`. */
+function fitted(el: HTMLElement, reach: number): View {
+  const box = landBox(reach);
+  const z = clampZoom(Math.min((el.clientWidth - 16) / box.width, (el.clientHeight - 16) / box.height) || ZOOM.min);
+  return { z, x: (el.clientWidth - box.width * z) / 2 - box.left * z, y: Math.max(8, (el.clientHeight - box.height * z) / 2) };
 }
 
-/** The first view: the whole ground when its tiles are wide enough to tap, otherwise zoomed until they are, centred on a tile. */
-function entry(el: HTMLElement, tile: Tile): View {
-  const whole = fitted(el);
+/** The first view: the whole land when its tiles are wide enough to tap, otherwise zoomed until they are, centred on a tile. */
+function entry(el: HTMLElement, tile: Tile, reach: number): View {
+  const whole = fitted(el, reach);
   if (whole.z * TILE_W >= TAP) return whole;
   const z = clampZoom((TAP + 1) / TILE_W);
   const c = tileCentre(tile[0], tile[1]);
@@ -93,8 +100,10 @@ function under(overlay: HTMLElement | null, viewport: HTMLElement, x: number, y:
 /** How a view is shown: remembered for the next visit, and gliding into place or set at once. */
 type Shown = { keep?: boolean; glide?: boolean };
 
-function useView(start: Tile) {
+function useView(start: Tile, reach: number) {
   const viewport = useRef<HTMLDivElement>(null);
+  // The land as last drawn: the views are made for it, whichever render made the callbacks below.
+  const land = useRef(reach);
   const overlay = useRef<HTMLDivElement>(null);
   const [view, setView] = useState<View>(kept?.view ?? { z: 1, x: 0, y: 0 });
   const [glide, setGlide] = useState(false);
@@ -106,12 +115,12 @@ function useView(start: Tile) {
   /** Shows a view, held over the ground; `keep` also remembers it, which a drag does once, when it ends. */
   const show = useCallback((next: View, { keep = true, glide: gliding = false }: Shown = {}) => {
     const el = viewport.current;
-    const view = el ? held(next, el.clientWidth, el.clientHeight) : next;
+    const view = el ? held(next, el.clientWidth, el.clientHeight, land.current) : next;
     current.current = view;
     framing.current = null;
     setView(view);
     setGlide(gliding);
-    if (keep) kept = { view, framing: null };
+    if (keep) kept = { view, framing: null, reach: land.current };
   }, []);
   const first = useRef(start);
   /** Shows one of the scene's own views. */
@@ -119,9 +128,9 @@ function useView(start: Tile) {
     (how: Framing, glide = false) => {
       const el = viewport.current;
       if (!el) return;
-      show(how === "fit" ? fitted(el) : entry(el, first.current), { glide });
+      show(how === "fit" ? fitted(el, land.current) : entry(el, first.current, land.current), { glide });
       framing.current = how;
-      kept = { view: current.current, framing: how };
+      kept = { view: current.current, framing: how, reach: land.current };
     },
     [show],
   );
@@ -130,7 +139,8 @@ function useView(start: Tile) {
     if (!el) return;
     let seen = { w: el.clientWidth, h: el.clientHeight };
     setSize(seen);
-    if (!kept) frame("entry");
+    // A view kept for land of another size, as before the homestead was started over, is not used.
+    if (kept?.reach !== land.current) frame("entry");
     if (typeof ResizeObserver === "undefined") return;
     // A viewport that changed size keeps the scene's own view fitted to it, and any other view over the ground.
     const observer = new ResizeObserver(() => {
@@ -143,6 +153,12 @@ function useView(start: Tile) {
     observer.observe(el);
     return () => observer.disconnect();
   }, [show, frame]);
+  // A ground that grew is shown whole, with its new plot.
+  useLayoutEffect(() => {
+    if (land.current === reach) return;
+    land.current = reach;
+    frame("fit", true);
+  }, [reach, frame]);
   const zoomAt = useCallback(
     (to: (z: number) => number, px?: number, py?: number, shown?: Shown) => {
       const el = viewport.current;
@@ -179,6 +195,8 @@ type Drag = { x: number; y: number; vx: number; vy: number; moved: boolean; carr
 
 /** What a drag that starts on the selected thing does with it. */
 type Carrying = {
+  /** The ground's side: a carried thing stays on it. */
+  ground: number;
   /** The thing that can be picked up now, if any. */
   thing: Thing | undefined;
   start: (thing: Thing) => void;
@@ -284,7 +302,7 @@ function useCamera({ viewport, current, show, zoomAt }: ReturnType<typeof useVie
     if (d.carried) {
       // The thing follows the pointer by the point it was taken hold of, and stays on the ground.
       const [gx, gy] = groundUnder(e);
-      const last = GROUND - footprint(d.carried.thing.kind);
+      const last = carrying.ground - footprint(d.carried.thing.kind);
       const onGround = (n: number) => Math.min(last, Math.max(0, Math.round(n)));
       const tile: Tile = [onGround(gx - d.carried.dx), onGround(gy - d.carried.dy)];
       if (tile[0] !== d.carried.tile[0] || tile[1] !== d.carried.tile[1]) carrying.over(tile);
@@ -329,7 +347,9 @@ function Round({ id, label, icon: Icon, onClick, spent = false }: { id: string; 
 
 const plain = (event: KeyboardEvent) => !event.ctrlKey && !event.metaKey && !event.altKey;
 
-export function Scene({ home, cursor, marks, ghost, fits, selected, burst, onCursor, onActivate, onCarry, onRotate, onEscape, tray, children }: Props) {
+export function Scene({ home, level, onLand, cursor, marks, ghost, fits, selected, burst, onCursor, onActivate, onCarry, onRotate, onEscape, tray, children }: Props) {
+  const ground = groundOf(home);
+  const reach = reachOf(home);
   const [weather, setWeather] = useState(() => weatherAt(Date.now()));
   useEffect(() => {
     const refresh = () => setWeather(weatherAt(Date.now()));
@@ -340,12 +360,13 @@ export function Scene({ home, cursor, marks, ghost, fits, selected, burst, onCur
       document.removeEventListener("visibilitychange", refresh);
     };
   }, [weather.next]);
-  const cam = useView(cursor);
+  const cam = useView(cursor, reach);
   const occupied = useMemo(() => occupancy(home.things), [home.things]);
   const { viewport, overlay, view, glide, size, frame, zoomAt, pan, reveal } = cam;
   // Whether the cursor was last moved by a pointer: then the view stays where it was put.
   const pointed = useRef(false);
   const pointer = useCamera(cam, {
+    ground,
     // Only the thing whose card is open can be picked up: with a tool in hand a drag pans.
     thing: selected && !ghost && marks.get(tileKey(...selected)) === "selected" ? occupied.get(tileKey(...selected)) : undefined,
     // At once, so the drag's next move already finds the thing in hand.
@@ -382,7 +403,7 @@ export function Scene({ home, cursor, marks, ghost, fits, selected, burst, onCur
   const closer = () => zoomAt((z) => z * ZOOM.step, undefined, undefined, { glide: true });
   const farther = () => zoomAt((z) => z / ZOOM.step, undefined, undefined, { glide: true });
   const keys = (event: KeyboardEvent<HTMLDivElement>) => {
-    const next = moveCursor(cursor, event.key);
+    const next = moveCursor(cursor, event.key, ground);
     if (next) {
       pointed.current = false;
       onCursor(next);
@@ -399,6 +420,10 @@ export function Scene({ home, cursor, marks, ghost, fits, selected, burst, onCur
     else return;
     event.preventDefault();
   };
+  // The same function for the scene's whole life: its drawing is made again only when the scene changes.
+  const toLand = useRef(onLand);
+  toLand.current = onLand;
+  const tapLand = useCallback(() => toLand.current(), []);
   const hover = useCallback((tile: Tile) => {
     pointed.current = true;
     if (tile[0] !== cursor[0] || tile[1] !== cursor[1]) onCursor(tile);
@@ -423,8 +448,8 @@ export function Scene({ home, cursor, marks, ghost, fits, selected, burst, onCur
             aria-label={w.scene.label}
             aria-describedby="homestead-scene-keys"
             aria-activedescendant={tileId(cursor)}
-            aria-rowcount={GROUND}
-            aria-colcount={GROUND}
+            aria-rowcount={ground}
+            aria-colcount={ground}
             onKeyDown={keys}
             onPointerDown={pointer.down}
             onPointerMove={pointer.move}
@@ -438,7 +463,7 @@ export function Scene({ home, cursor, marks, ghost, fits, selected, burst, onCur
               <span />
             </div>
             <div className={`homestead-world${glide ? " is-gliding" : ""}`} style={{ transform: `translate(${view.x}px, ${view.y}px) scale(${view.z})` }}>
-              <IsoScene rain={weather.rain} home={home} occupied={occupied} cursor={cursor} marks={marks} ghost={ghost} fits={fits} burst={burst} onTile={tap} onHover={hover} />
+              <IsoScene rain={weather.rain} home={home} level={level} onLand={tapLand} occupied={occupied} cursor={cursor} marks={marks} ghost={ghost} fits={fits} burst={burst} onTile={tap} onHover={hover} />
             </div>
             {weather.rain && <Shower start={weather.start} end={weather.end} />}
           </div>
@@ -452,7 +477,7 @@ export function Scene({ home, cursor, marks, ghost, fits, selected, burst, onCur
             <Round id="homestead-fit" label={w.zoom.all} icon={Maximize} onClick={() => frame("fit", true)} />
           </div>
           {/* With the whole scene in view there is nowhere to pan to: the arrows leave, unless one of them has focus. */}
-          <div className="homestead-pan" role="group" aria-label={w.zoom.pan} data-idle={allInView(view, size.w, size.h) || undefined}>
+          <div className="homestead-pan" role="group" aria-label={w.zoom.pan} data-idle={allInView(view, size.w, size.h, reach) || undefined}>
             <Round id="homestead-pan-up" label={w.zoom.up} icon={ChevronUp} onClick={() => pan(0, 1)} />
             <Round id="homestead-pan-left" label={w.zoom.left} icon={ChevronLeft} onClick={() => pan(1, 0)} />
             <Round id="homestead-pan-right" label={w.zoom.right} icon={ChevronRight} onClick={() => pan(-1, 0)} />

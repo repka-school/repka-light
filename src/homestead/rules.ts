@@ -1,8 +1,12 @@
-// The homestead's rules: a square ground with a fixed set of things to
-// arrange, seeds of four qualities bought with experience, turnips that grow
-// by the experience given to them, and the harvest. Experience spent here is
-// counted apart from the experience earned, so a level never goes down.
+// The homestead's rules: a square ground that grows plot by plot, things to
+// arrange on it that the levels give one by one, seeds of four qualities
+// bought with experience, turnips that grow by the experience given to them,
+// and the harvest. Experience spent here is counted apart from the experience
+// earned, so a level never goes down. The numbers (prices, plots, the level
+// that gives each thing, the first garden) are homestead.yaml's.
 // Pure: no storage, no DOM, no words.
+import { standingOf } from "@/store/xp";
+import data from "./homestead.yaml";
 
 export const QUALITIES = ["common", "rare", "epic", "legendary"] as const;
 /** A seed's quality, and the quality of the turnip it grows into. */
@@ -12,22 +16,34 @@ export type Quality = (typeof QUALITIES)[number];
 export const KINDS = ["bed", "fence", "bush", "tree", "barn", "house", "cat", "dog", "chicken", "cow", "pond", "birdhouse"] as const;
 export type Kind = (typeof KINDS)[number];
 
-/** What a seed costs and what its turnip takes to ripen, in experience. */
-export const SEEDS: Record<Quality, { price: number; total: number }> = {
-  common: { price: 25, total: 100 },
-  rare: { price: 50, total: 200 },
-  epic: { price: 100, total: 300 },
-  legendary: { price: 200, total: 400 },
-};
+/** A plot of land: the ground's side in tiles once it is bought, the level it is sold from and its price in experience. */
+export type Plot = { size: number; level: number; price: number };
 
-/** The ground's side, in tiles. */
-export const GROUND = 12;
+/** homestead.yaml as it is written. */
+type Design = {
+  seeds: Record<Quality, { price: number; total: number }>;
+  growSteps: [small: number, big: number];
+  land: (Pick<Plot, "size"> & Partial<Plot>)[];
+  things: Record<Kind, number[]>;
+  starter: { seeds: Partial<Record<Quality, number>>; things: [Kind, number, number][] };
+};
+const design = data as Design;
+
+/** What a seed costs and what its turnip takes to ripen, in experience. */
+export const SEEDS = design.seeds;
+/** The experience one press gives a turnip: a small step and a big one. */
+export const GROW_STEPS = design.growSteps;
+/** The plots the ground grows through, from the first, which is free. */
+export const LAND: Plot[] = design.land.map(({ size, level = 1, price = 0 }) => ({ size, level, price }));
+/** The side of the largest ground, in tiles: the scene is laid out for it. */
+export const GROUND_MAX = LAND[LAND.length - 1].size;
+/** For each kind, the level that gives each one of it, from the first. */
+export const GIVEN_AT = design.things;
 /** Growth stages: 1 with nothing given, STAGES when ripe. */
 export const STAGES = 10;
-/** How many things of each kind there are, on the ground and in stock together. */
-export const OWNED: Record<Kind, number> = { bed: 4, fence: 10, bush: 6, tree: 2, barn: 1, house: 1, cat: 1, dog: 1, chicken: 3, cow: 1, pond: 1, birdhouse: 1 };
-/** The experience one press gives a turnip: a small step and a big one. */
-export const GROW_STEPS = [10, 50] as const;
+
+/** The level a total of earned experience has reached. */
+export const levelOf = (earned: number) => standingOf(earned).level;
 
 export type Tile = [x: number, y: number];
 
@@ -41,8 +57,12 @@ export type Thing = { kind: Kind; x: number; y: number; rot: 0 | 1; turnip?: Tur
 export type Gathered = { count: number; latest: string };
 
 export type Homestead = {
-  /** Experience spent on seeds and on growing turnips. */
+  /** Experience spent on seeds, on growing turnips and on land. */
   spent: number;
+  /** Which plot of LAND the ground has grown to, from 0. */
+  land: number;
+  /** Saved before the levels gave things one by one: it keeps the whole ground and every thing. */
+  legacy?: true;
   /** Seeds held and not yet planted. */
   seeds: Partial<Record<Quality, number>>;
   /** The things on the ground. Whatever is owned and not here is in stock. */
@@ -54,30 +74,37 @@ export type Homestead = {
 
 const at = (kind: Kind, x: number, y: number): Thing => ({ kind, x, y, rot: 0 });
 
-/** The first garden, with a spare bed, bushes and a hen available in the tray. */
-const starterThings = (): Thing[] => [
-  at("house", 1, 1),
-  at("barn", 6, 1),
-  ...Array.from({ length: OWNED.fence }, (_, x) => at("fence", x, 0)),
-  at("tree", 9, 3),
-  at("tree", 1, 8),
-  at("bush", 3, 3),
-  at("bush", 4, 3),
-  at("bush", 8, 8),
-  at("bush", 6, 10),
-  at("cat", 4, 7),
-  at("dog", 7, 5),
-  at("cow", 10, 3),
-  at("chicken", 6, 4),
-  at("chicken", 8, 5),
-  at("pond", 8, 9),
-  at("bed", 2, 5),
-  at("bed", 3, 5),
-  at("bed", 4, 5),
-];
+/** The homestead everyone starts with: the first plot, the few things of level 1 and the seed that is free. */
+export const starter = (): Homestead => ({ spent: 0, land: 0, seeds: { ...design.starter.seeds }, things: design.starter.things.map(([kind, x, y]) => at(kind, x, y)), harvest: {} });
 
-/** The homestead everyone starts with: the starter layout and one common seed, the only seed that is free. */
-export const starter = (): Homestead => ({ spent: 0, seeds: { common: 1 }, things: starterThings(), harvest: {} });
+/** The ground's side, in tiles. */
+export const groundOf = (home: Pick<Homestead, "land">) => LAND[home.land].size;
+/** The plot the ground can grow to next, if it is not yet the largest. */
+export const nextPlot = (home: Pick<Homestead, "land">): Plot | undefined => LAND[home.land + 1];
+/** The side of the land in sight: the ground and, round it, the plot it can grow to. */
+export const reachOf = (home: Pick<Homestead, "land">) => (nextPlot(home) ?? LAND[home.land]).size;
+
+/**
+ * How many of a kind there are at a level, on the ground and in stock
+ * together. This and `giftsAfter` are the only readers of `legacy`: whatever
+ * opens with a thing asks here, so it opens with the thing for every
+ * homestead.
+ */
+export const ownedOf = (home: Pick<Homestead, "legacy">, level: number, kind: Kind) => (home.legacy ? GIVEN_AT[kind].length : GIVEN_AT[kind].filter((given) => given <= level).length);
+
+/** What a level gives: how many more of each kind, and the side of the plot it puts on sale. */
+export type Gift = { level: number; kinds: Partial<Record<Kind, number>>; land?: number };
+
+const GIFTS: Gift[] = (() => {
+  const gifts = new Map<number, Gift>();
+  const of = (level: number) => gifts.get(level) ?? gifts.set(level, { level, kinds: {} }).get(level)!;
+  for (const kind of KINDS) for (const level of GIVEN_AT[kind]) of(level).kinds[kind] = (of(level).kinds[kind] ?? 0) + 1;
+  for (const plot of LAND.slice(1)) of(plot.level).land = plot.size;
+  return [...gifts.values()].sort((a, b) => a.level - b.level);
+})();
+
+/** What the levels after `after` give a homestead, up to `upTo`, level by level: nothing to one that has everything already. */
+export const giftsAfter = (home: Pick<Homestead, "legacy">, after: number, upTo = Infinity) => (home.legacy ? [] : GIFTS.filter((gift) => gift.level > after && gift.level <= upTo));
 
 /** The experience free to spend: what was earned less what was spent here. */
 export const freeXp = (home: Homestead, earned: number) => Math.max(0, earned - home.spent);
@@ -118,12 +145,15 @@ export type Reason =
   | "turnip_ripe"
   | "not_ripe"
   | "not_rotatable"
-  | "unknown_thing";
+  | "unknown_thing"
+  | "level_low"
+  | "no_more_land";
 
-/** Why a thing of a kind cannot stand at (x, y), or null when it can. `ignore` is the thing being moved. */
-export function placeRefusal(things: Thing[], kind: Kind, x: number, y: number, ignore?: Thing): Extract<Reason, "outside_ground" | "tile_taken"> | null {
+/** Why a thing of a kind cannot stand at (x, y) of a homestead's ground, or null when it can. `ignore` is the thing being moved. */
+export function placeRefusal({ things, land }: Pick<Homestead, "things" | "land">, kind: Kind, x: number, y: number, ignore?: Thing): Extract<Reason, "outside_ground" | "tile_taken"> | null {
   const n = footprint(kind);
-  if (x < 0 || y < 0 || x + n > GROUND || y + n > GROUND) return "outside_ground";
+  const ground = groundOf({ land });
+  if (x < 0 || y < 0 || x + n > ground || y + n > ground) return "outside_ground";
   const taken = occupancy(things, ignore);
   return cells(kind, x, y).some(([cx, cy]) => taken.has(tileKey(cx, cy))) ? "tile_taken" : null;
 }
@@ -157,8 +187,8 @@ export function growthOf(turnip: Pick<Turnip, "type" | "given">): Growth {
 
 export const isRipe = (turnip: Pick<Turnip, "type" | "given">) => turnip.given >= SEEDS[turnip.type].total;
 
-/** How many of a kind are in stock: those owned and not on the ground. */
-export const stockOf = (home: Homestead, kind: Kind) => Math.max(0, OWNED[kind] - home.things.filter((thing) => thing.kind === kind).length);
+/** How many of a kind are in stock at a level: those owned and not on the ground. */
+export const stockOf = (home: Homestead, level: number, kind: Kind) => Math.max(0, ownedOf(home, level, kind) - home.things.filter((thing) => thing.kind === kind).length);
 
 export const bedCount = (home: Homestead) => home.things.filter((thing) => thing.kind === "bed").length;
 
@@ -171,9 +201,9 @@ export const seedTotal = (home: Homestead) => QUALITIES.reduce((sum, type) => su
 /** All the gathered turnips. */
 export const harvestTotal = (home: Homestead) => QUALITIES.reduce((sum, type) => sum + (home.harvest[type]?.count ?? 0), 0);
 
-/** Whether every owned bed already holds a crop, including the beds in stock. */
-export function bedsFull(home: Homestead) {
-  return home.things.filter((thing) => thing.turnip).length + (home.storedCrops?.length ?? 0) === OWNED.bed;
+/** Whether every bed owned at a level already holds a crop, including the beds in stock. */
+export function bedsFull(home: Homestead, level: number) {
+  return home.things.filter((thing) => thing.turnip).length + (home.storedCrops?.length ?? 0) >= ownedOf(home, level, "bed");
 }
 
 /** One change to the homestead. A thing is named by a tile it covers. */
@@ -185,7 +215,8 @@ export type Action =
   | { action: "place"; kind: Kind; x: number; y: number; rot?: 0 | 1 }
   | { action: "move"; from: Tile; x: number; y: number }
   | { action: "rotate"; at: Tile }
-  | { action: "stock"; at: Tile };
+  | { action: "stock"; at: Tile }
+  | { action: "expand" };
 
 /** A change's result: the homestead after it and the experience it gave a turnip, or why it was refused. */
 export type Applied = { ok: true; home: Homestead; given: number } | { ok: false; reason: Reason };
@@ -238,10 +269,10 @@ function gather(home: Homestead, bed: Thing, today: string): Applied {
   return done({ ...home, harvest: { ...home.harvest, [turnip.type]: gathered }, things: swap(home, bed, empty) });
 }
 
-function place(home: Homestead, kind: Kind, x: number, y: number, rot: 0 | 1): Applied {
+function place(home: Homestead, level: number, kind: Kind, x: number, y: number, rot: 0 | 1): Applied {
   if (rot && kind !== "fence") return refuse("not_rotatable");
-  if (stockOf(home, kind) <= 0) return refuse("not_in_stock");
-  const refusal = placeRefusal(home.things, kind, x, y);
+  if (stockOf(home, level, kind) <= 0) return refuse("not_in_stock");
+  const refusal = placeRefusal(home, kind, x, y);
   if (refusal) return refuse(refusal);
   const thing: Thing = { kind, x, y, rot };
   if (kind === "bed" && home.storedCrops?.length) {
@@ -252,17 +283,28 @@ function place(home: Homestead, kind: Kind, x: number, y: number, rot: 0 | 1): A
 }
 
 function move(home: Homestead, thing: Thing, x: number, y: number): Applied {
-  const refusal = placeRefusal(home.things, thing.kind, x, y, thing);
+  const refusal = placeRefusal(home, thing.kind, x, y, thing);
   return refusal ? refuse(refusal) : done({ ...home, things: swap(home, thing, { ...thing, x, y }) });
+}
+
+/** The ground grows to its next plot: from the plot's level on, for its price. Nothing on the ground moves. */
+function expand(home: Homestead, level: number, free: number): Applied {
+  const plot = nextPlot(home);
+  if (!plot) return refuse("no_more_land");
+  if (level < plot.level) return refuse("level_low");
+  if (free < plot.price) return refuse("not_enough_xp");
+  return done({ ...home, land: home.land + 1, spent: home.spent + plot.price });
 }
 
 /**
  * One change applied to a homestead, or the rule that refuses it. `earned` is
- * all the experience earned so far; `today` dates a turnip that ripens.
+ * all the experience earned so far, which also gives the level; `today` dates
+ * a turnip that ripens.
  */
 export function apply(home: Homestead, action: Action, earned: number, today: string): Applied {
   if (action.action === "buy") return buy(home, action.seed, freeXp(home, earned));
-  if (action.action === "place") return place(home, action.kind, action.x, action.y, action.rot ?? 0);
+  if (action.action === "expand") return expand(home, levelOf(earned), freeXp(home, earned));
+  if (action.action === "place") return place(home, levelOf(earned), action.kind, action.x, action.y, action.rot ?? 0);
   const tile = targetOf(action)!;
   const thing = thingAt(home, tile[0], tile[1]);
   if (!thing) return refuse("unknown_thing");

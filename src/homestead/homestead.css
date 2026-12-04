@@ -202,42 +202,42 @@ main.homestead-page {
   display: none;
 }
 /* What grows on a free tile; a tap on it is a tap on its tile. */
-.homestead-tile .homestead-decor * {
+:is(.homestead-tile, .homestead-wild) .homestead-decor * {
   pointer-events: none;
   stroke: none;
 }
-.homestead-tile .d-blade,
-.homestead-tile .d-blade-lit,
-.homestead-tile .d-stone-lit {
+:is(.homestead-tile, .homestead-wild) .d-blade,
+:is(.homestead-tile, .homestead-wild) .d-blade-lit,
+:is(.homestead-tile, .homestead-wild) .d-stone-lit {
   fill: none;
   stroke: var(--homestead-blade);
   stroke-width: 1.5;
   stroke-linecap: round;
 }
-.homestead-tile .d-blade-lit {
+:is(.homestead-tile, .homestead-wild) .d-blade-lit {
   stroke: var(--homestead-blade-lit);
   stroke-width: 1.2;
 }
-.homestead-tile .d-petal {
+:is(.homestead-tile, .homestead-wild) .d-petal {
   fill: var(--homestead-petal);
 }
-.homestead-tile .d-petal.is-yellow {
+:is(.homestead-tile, .homestead-wild) .d-petal.is-yellow {
   fill: var(--homestead-petal-yellow);
 }
-.homestead-tile .d-petal.is-pink {
+:is(.homestead-tile, .homestead-wild) .d-petal.is-pink {
   fill: var(--homestead-petal-pink);
 }
-.homestead-tile .d-eye {
+:is(.homestead-tile, .homestead-wild) .d-eye {
   fill: var(--homestead-petal-eye);
 }
-.homestead-tile .d-stone {
+:is(.homestead-tile, .homestead-wild) .d-stone {
   fill: var(--homestead-stone);
 }
-.homestead-tile .d-stone-lit {
+:is(.homestead-tile, .homestead-wild) .d-stone-lit {
   stroke: var(--homestead-stone-top);
   stroke-width: 1;
 }
-.homestead-tile .d-patch {
+:is(.homestead-tile, .homestead-wild) .d-patch {
   fill: var(--homestead-turf);
   opacity: 0.4;
 }
@@ -304,6 +304,42 @@ main.homestead-page {
   stroke: var(--homestead-grass-edge);
   stroke-width: 2;
   stroke-linejoin: round;
+}
+/* The plot the ground can grow to: darker and overgrown. A tap on it, or on its signpost, opens its card. */
+.homestead-wild {
+  pointer-events: visiblePainted;
+  cursor: pointer;
+}
+.l-wild {
+  fill: color-mix(in srgb, var(--homestead-turf-shade) 45%, var(--homestead-turf));
+  stroke: var(--homestead-grass-edge);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.homestead-sign {
+  position: absolute;
+  cursor: pointer;
+}
+.homestead-sign svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.homestead-sign-art text {
+  font-size: 14px;
+  font-weight: 700;
+  fill: #5f432c;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .homestead-sign.is-open svg {
+    transform-origin: 50% 100%;
+    animation: homestead-sign-nod 2.4s ease-in-out infinite;
+  }
+}
+@keyframes homestead-sign-nod {
+  50% {
+    transform: scale(1.08);
+  }
 }
 .homestead-bed-soil {
   fill: color-mix(in srgb, var(--homestead-bed-top) 76%, var(--homestead-grass));
@@ -1110,12 +1146,14 @@ main.homestead-page {
 }
 
 .homestead-journal-slot { min-height: 12rem; }
+/* The panel of the coming levels loads after the scene: its room is kept. */
+.homestead-growth-slot { min-height: 9.5rem; }
 @container homestead (max-width: 30rem) {
   .homestead-journal-slot { min-height: 21rem; }
 }
 
-/* The harvest. */
-.homestead-harvest {
+/* The harvest, and the panel of the coming levels, which looks the same. */
+:is(.homestead-harvest, .homestead-growth) {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -1125,7 +1163,7 @@ main.homestead-page {
   display: grid;
   gap: 0.35rem;
 }
-.homestead-harvest ul {
+:is(.homestead-harvest, .homestead-growth) ul {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -1133,13 +1171,13 @@ main.homestead-page {
   flex-wrap: wrap;
   gap: 0.4rem 1rem;
 }
-.homestead-harvest li {
+:is(.homestead-harvest, .homestead-growth) li {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.1rem 0.5rem;
 }
-.homestead-harvest small {
+:is(.homestead-harvest, .homestead-growth) small {
   color: var(--muted-foreground);
   font-size: var(--type-xs);
 }

@@ -1,7 +1,10 @@
 // The home tile belongs to the saved layout. A pet's footsteps only belong to
 // the current visit. Both outbound walks and returns use the same free paths.
 import { scenePt, tileCentre } from "./iso";
-import { cells, GROUND, tileKey, type Thing, type Tile } from "./rules";
+import { cells, GROUND_MAX, tileKey, type Thing, type Tile } from "./rules";
+
+/** The walks are bounded by the largest ground; on a smaller one the tiles beyond it are blocked. */
+const GROUND = GROUND_MAX;
 
 export type PetKind = "cat" | "dog";
 export type WalkerKind = PetKind | "chicken" | "cow";
@@ -37,10 +40,12 @@ export function startWalker(kind: WalkerKind, home: Tile, rain: boolean): Walker
     rain, wait: rain ? 0 : wait, left: false };
 }
 
-export function blockedTiles(things: Thing[]) {
+export function blockedTiles(things: Thing[], ground = GROUND) {
   // Livestock have no building on their saved tile. Their current positions
   // are reserved by the walkers as they move.
-  return new Set(things.flatMap((t) => t.kind === "chicken" || t.kind === "cow" ? [] : cells(t.kind, t.x, t.y).map(key)));
+  const blocked = new Set(things.flatMap((t) => t.kind === "chicken" || t.kind === "cow" ? [] : cells(t.kind, t.x, t.y).map(key)));
+  for (let y = 0; y < GROUND; y++) for (let x = y < ground ? ground : 0; x < GROUND; x++) blocked.add(tileKey(x, y));
+  return blocked;
 }
 
 /** Pick a reachable destination, then trace the shortest path back to the
@@ -89,10 +94,10 @@ export function planWalk(
 
 /** Match residents to their saved tiles and update their doorway after edits.
  * On a rainy first visit and in reduced motion, use a reachable shelter. */
-export function residents(things: Thing[], rain: boolean, previous: Walker[], reducedMotion = false): Walker[] {
+export function residents(things: Thing[], rain: boolean, previous: Walker[], reducedMotion = false, ground = GROUND): Walker[] {
   const building = things.find((thing) => thing.kind === "barn");
   const barn: Tile | null = building ? [building.x, building.y] : null;
-  const blocked = blockedTiles(things);
+  const blocked = blockedTiles(things, ground);
   return things.flatMap(({ kind, x, y }) => {
     if (kind !== "cat" && kind !== "dog" && kind !== "cow" && kind !== "chicken") return [];
     const home: Tile = [x, y];

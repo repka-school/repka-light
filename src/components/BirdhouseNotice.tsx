@@ -5,6 +5,7 @@ import { BirdhouseArt } from "@/homestead/BirdhouseArt";
 import { birdWords, dayReward } from "@/homestead/birdhouse";
 import { completedDays, DAILY_XP_GOAL, goalXp } from "@/store/practiceDays";
 import { useSaved } from "@/store/store";
+import { birdhouseOpen } from "@/store/storage";
 
 /** Keep an open lesson or garden on the learner's current local day. */
 export function usePracticeDay() {
@@ -27,8 +28,11 @@ export function usePracticeDay() {
   return { days: completedDays(practiceDays), today: goalXp(practiceDays?.[day]) };
 }
 
+/** The day's goal after a lesson or a game, once the birdhouse is open. */
 export function BirdhouseNotice() {
   const { today, days } = usePracticeDay();
+  const open = birdhouseOpen(useSaved());
+  if (!open) return null;
   return (
     <Link className="birdhouse-notice" to="/homestead#birdhouse">
       <svg viewBox="-35 -102 70 138" aria-hidden="true"><BirdhouseArt days={days} /></svg>

@@ -1,4 +1,4 @@
-import { scatter } from "./iso";
+import { scatter } from "./scatter";
 
 const PERIOD = 4 * 60_000;
 

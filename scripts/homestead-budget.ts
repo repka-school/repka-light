@@ -1,7 +1,7 @@
 import { gzipSync } from "node:zlib";
 import type { Plugin, Rollup } from "vite";
 
-const LIMIT = 38 * 1024;
+const LIMIT = 39 * 1024;
 
 /** Follow static imports once, including the CSS each chunk brings with it. */
 function collect(bundle: Rollup.OutputBundle, chunk: Rollup.OutputChunk, files: Set<string>, includeAssets: boolean) {

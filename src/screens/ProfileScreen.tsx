@@ -10,7 +10,7 @@ import { Picture } from "@/ui/pictures/Picture";
 import { Eyebrow, Page } from "@/components/Chrome";
 import { NAME_MAX } from "@/store/storage";
 import { readBackup, type ImportError } from "@/store/backup";
-import { replaceSaved, resetProgress, saveProfile, useSaved } from "@/store/store";
+import { replaceSaved, resetHomestead, resetProgress, saveProfile, useSaved } from "@/store/store";
 import type { Saved } from "@/store/storage";
 import { avatarNames, frameNames, silhouetteName, t } from "@/strings";
 
@@ -19,13 +19,14 @@ const dayOf = (iso: string) => {
   return Number.isNaN(date.getTime()) ? "" : date.toLocaleDateString("ru-RU");
 };
 
-/** The learner's profile: a nickname, a picture and its frame, saved as they change; the backup file; and the reset of saved results. */
+/** The learner's profile: a nickname, a picture and its frame, saved as they change; the backup file; the reset of saved results; and the homestead started over. */
 export default function ProfileScreen() {
   const all = useSaved();
   const { profile, results, drills } = all;
   // The field holds what is typed; the saved nickname is its trimmed form.
   const [name, setName] = useState(profile.name);
   const [confirming, setConfirming] = useState(false);
+  const [restarting, setRestarting] = useState(false);
   const saved = Object.keys(results).length;
   const played = Object.keys(drills ?? {}).length;
   const fileInput = useRef<HTMLInputElement>(null);
@@ -71,6 +72,18 @@ export default function ProfileScreen() {
     }
     setConfirming(false);
     announce(t.resetDone);
+  };
+  const restartGarden = async () => {
+    if (saving) return;
+    setSaving(true);
+    const persisted = await resetHomestead();
+    setSaving(false);
+    if (!persisted) {
+      setWriteError(t.gardenResetFailed);
+      return;
+    }
+    setRestarting(false);
+    announce(t.gardenResetDone);
   };
   return (
     <Page focusKey="profile">
@@ -131,6 +144,32 @@ export default function ProfileScreen() {
                   <DialogFooter closeLabel={saving ? undefined : t.resetCancel}>
                     <Button type="button" variant="destructive" id="reset-confirm" disabled={saving} onClick={reset}>
                       {t.resetConfirm}
+                    </Button>
+                  </DialogFooter>
+                </DialogContent>
+              </Dialog>
+            </div>
+            <div className="settings-row">
+              <span className="settings-row-text">{t.gardenText(!!all.homestead)}</span>
+              <Dialog open={restarting} onOpenChange={(open) => {
+                if (saving) return;
+                setWriteError("");
+                setRestarting(open);
+              }}>
+                <DialogTrigger asChild>
+                  <Button type="button" variant="outline" className="secondary" id="reset-garden" disabled={!all.homestead}>
+                    {t.gardenReset}
+                  </Button>
+                </DialogTrigger>
+                <DialogContent className="reset-dialog">
+                  <DialogHeader>
+                    <DialogTitle>{t.gardenResetTitle}</DialogTitle>
+                    <DialogDescription>{t.gardenResetText}</DialogDescription>
+                  </DialogHeader>
+                  {writeError && <p className="inline-error" role="alert">{writeError}</p>}
+                  <DialogFooter closeLabel={saving ? undefined : t.resetCancel}>
+                    <Button type="button" variant="destructive" id="reset-garden-confirm" disabled={saving} onClick={restartGarden}>
+                      {t.gardenResetConfirm}
                     </Button>
                   </DialogFooter>
                 </DialogContent>

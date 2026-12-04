@@ -1,6 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
-import { stored } from "./support";
+import { stored, STORAGE_KEY } from "./support";
 
 const timesTwo = "course/multiplication/lesson/times-2";
 const prompt = (page: Page) => page.locator(".drill-prompt");
@@ -43,6 +43,8 @@ test("the multiplication course opens with theory and ends with squares through 
 
 test("correct answers cap the wait at two seconds and a repeat game on the same day adds only what it scores above the first", async ({ page, hasTouch }) => {
   await page.clock.install({ time: new Date("2026-01-01T00:00:00Z") });
+  // The day's goal is counted from the level that gives the birdhouse: experience earned earlier brings it.
+  await page.addInitScript(([key, value]) => localStorage.getItem(key) ?? localStorage.setItem(key, value), [STORAGE_KEY, JSON.stringify({ version: 2, profile: {}, courses: { earlier: { xp: { task: 1000 } } } })]);
   await page.goto(timesTwo);
   await page.getByRole("button", { name: "К игре" }).click();
   await pauseGameClock(page);

@@ -1,6 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { apply, starter, thingAt, type Action, type Homestead, type Tile } from "./rules";
+import { apply, thingAt, type Action, type Homestead, type Tile } from "./rules";
+import { settled } from "./settled";
 import { cellName, modeLine, saidWords, turnipTitle } from "./words";
+import { growthWords } from "./growth";
+import { giftsAfter } from "./rules";
 
 function after(home: Homestead, ...actions: Action[]): Homestead {
   return actions.reduce((current, action) => {
@@ -11,7 +14,7 @@ function after(home: Homestead, ...actions: Action[]): Homestead {
 }
 
 describe("a tile's name", () => {
-  const home = after(starter(), { action: "plant", at: [2, 5], seed: "common" }, { action: "grow", at: [2, 5], amount: 50 });
+  const home = after(settled(), { action: "plant", at: [2, 5], seed: "common" }, { action: "grow", at: [2, 5], amount: 50 });
   const nameAt = (tile: Tile, fits: boolean | null = null) => cellName(tile, thingAt(home, ...tile), fits);
 
   it("says where the tile is, counting from one, and what stands on it", () => {
@@ -51,5 +54,13 @@ describe("what is said", () => {
     expect(saidWords({ key: "refused", reason: "tile_taken" })).toBe("Сюда нельзя: место занято.");
     expect(saidWords({ key: "placed", kind: "fence" })).toBe("Забор поставлен");
     expect(saidWords({ key: "stocked", kind: "tree" })).toBe("Дерево на складе");
+  });
+});
+
+describe("what a level brings", () => {
+  it("is named thing by thing, with how many and the land", () => {
+    expect(giftsAfter({}, 1, 5).map(growthWords.gift)).toEqual(["дерево", "грядка", "забор ×2", "новая земля 8×8"]);
+    expect(growthWords.gift({ level: 9, kinds: { pond: 1, bed: 1 }, land: 12 })).toBe("грядка, пруд с утками, новая земля 12×12");
+    expect(saidWords({ key: "expanded", size: 8 })).toBe("Огород вырос: теперь он 8 на 8 клеток");
   });
 });

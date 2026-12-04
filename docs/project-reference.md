@@ -88,6 +88,7 @@ restored on reload), `drills` and `drillDays`, and `xp`. Outside the courses it
 holds the profile, `homestead` and `practiceDays`.
 
 - «Сбросить прогресс» clears results, runs and drills, and keeps XP, homestead and practice days.
+- «Начать огород заново», also in the profile, drops the saved homestead: the starter garden again, what the levels have given in stock, the spent XP free. It also brings a homestead saved before the levels under them.
 - The backup file (`src/store/backup.ts`) has its own `version`. To change its shape, bump `BACKUP_VERSION` and add a step to `upgrades` so every older file still loads.
 
 ## Experience and levels
@@ -108,10 +109,42 @@ in `src/store/xp.ts`.
 The birdhouse moves forward one step on each local day with 50 XP. A new bird
 visits every five steps.
 
+## Homestead
+
+The homestead grows with the learner's level. Its design is one file,
+`src/homestead/homestead.yaml`: seed prices, the plots of land (side, the
+level each is sold from, its price in XP), the level that gives each thing,
+and the first garden. `src/homestead/design.test.ts` checks the file.
+
+- A first garden is the first plot with the starter things. A level adds its
+  things to the tray. «Что дальше» under the scene lists the next levels that
+  give something, and a finished lesson that brought a level says what it gave.
+- The next plot lies round the ground as wild land with a signpost. A tap on
+  it, or «Новая земля» in the tray, opens its card; from the plot's level on
+  it is bought with free XP, and nothing on the ground moves.
+- The birdhouse, its daily goal and its notice after a lesson open at the
+  level that gives the birdhouse. Practice days are counted from then on.
+- A homestead saved before this has no `land` in its saved form. It keeps the
+  whole ground and every thing (`legacy` in `src/homestead/rules.ts`), the
+  birdhouse among them. Without such a homestead the birdhouse is hidden
+  below its level; practice days counted earlier are kept for when it opens.
+- `src/homestead/invariants.test.ts` plays random gardens (fast-check) and
+  checks after every change what must always hold: every thing whole on the
+  ground and no two on one tile, nothing held before its level, no more spent
+  than earned, nothing paid for lost, the saved form and a backup reading back
+  the same, the screen offering exactly what the rules accept, and the animals
+  staying on the ground. The plays are the same on every run. For more of
+  them, different each time: `SOAK=20 npx vitest run src/homestead/invariants`.
+  A new rule or thing kind needs no new test there; a new kind of change needs
+  a line in its `actionOf`.
+- The browser tests' own code is not built by Vite, so it cannot import a
+  module that reads the YAML file (`src/homestead/rules.ts` and whatever
+  imports it).
+
 ## Deploy
 
 `.github/workflows/pages.yml` runs the unit tests and builds and publishes
-`dist/` on every push to `main`. The build checks a 38 KiB gzip budget for
+`dist/` on every push to `main`. The build checks a 39 KiB gzip budget for
 the homestead. Analytics (ids in `vite.config.ts`) are added only when
 `ANALYTICS=1` is set, which the workflow does. Keep `footerAnalytics` in
 `src/strings.ts` true to the services in use.

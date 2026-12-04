@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { allInView, clampZoom, groundAt, held, hull, scatter, SCENE, scenePt, shadowOf, showing, spriteBox, tileBox, tileCentre, ZOOM, zoomedAt } from "./iso";
-import { GROUND } from "./rules";
+import { allInView, clampZoom, groundAt, held, hull, landBox, scatter, SCENE, scenePt, shadowOf, showing, spriteBox, tileBox, tileCentre, ZOOM, zoomedAt } from "./iso";
+import { GROUND_MAX } from "./rules";
 
-const last = GROUND - 1;
+const last = GROUND_MAX - 1;
 
 describe("the projection", () => {
   it("puts the ground's top corner in the middle and leaves the same room beside both side corners", () => {
@@ -58,6 +58,17 @@ describe("the view", () => {
     expect(allInView({ z: 0.25, x: 10, y: 10 }, SCENE.width, SCENE.height)).toBe(true);
     expect(allInView({ z: 0.25, x: -1, y: 10 }, SCENE.width, SCENE.height)).toBe(false);
     expect(allInView({ z: 1, x: 0, y: 0 }, SCENE.width - 1, SCENE.height)).toBe(false);
+  });
+
+  it("frames a smaller square of land at the scene's far corner", () => {
+    const box = landBox(6);
+    expect(box.left + box.width / 2).toBe(SCENE.width / 2);
+    expect(landBox(last + 1)).toEqual({ left: 0, top: 0, ...SCENE });
+    // The small land fits a viewport the whole scene does not, and the view is held over it.
+    expect(allInView({ z: 1, x: -box.left, y: 0 }, box.width, box.height, 6)).toBe(true);
+    expect(allInView({ z: 1, x: -box.left, y: 0 }, box.width, box.height)).toBe(false);
+    expect(held({ z: 1, x: 5000, y: 0 }, 400, 300, 6).x).toBe(200 - tileBox(0, 5).left);
+    expect(held({ z: 1, x: -5000, y: 0 }, 400, 300, 6).x).toBe(200 - (tileBox(5, 0).left + tileBox(5, 0).width));
   });
 
   it("moves only as far as it takes to show a point, clear of what covers the bottom", () => {

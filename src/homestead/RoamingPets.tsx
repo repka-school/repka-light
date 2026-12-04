@@ -7,6 +7,8 @@ import { tileKey, type Thing, type Tile } from "./rules";
 
 type Props = {
   things: Thing[];
+  /** The ground's side: the animals stay on it. */
+  ground: number;
   rain: boolean;
   placing: boolean;
   onSelect: (tile: Tile) => void;
@@ -16,13 +18,13 @@ type Props = {
 const MovingLivestock = memo(Livestock);
 const MovingPet = memo(PetArt);
 
-export function RoamingPets({ things, rain, placing, onSelect, onHover, livestockClass }: Props) {
+export function RoamingPets({ things, ground, rain, placing, onSelect, onHover, livestockClass }: Props) {
   const doors = useId();
   const walkers = useRef<Walker[]>([]);
-  const [frame, setFrame] = useState(() => residents(things, rain, [], matchMedia("(prefers-reduced-motion: reduce)").matches).map(snapshot));
+  const [frame, setFrame] = useState(() => residents(things, rain, [], matchMedia("(prefers-reduced-motion: reduce)").matches, ground).map(snapshot));
   useEffect(() => {
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
-    const occupied = blockedTiles(things);
+    const occupied = blockedTiles(things, ground);
     let frameId = 0;
     let previous = 0;
     let restTimer = 0;
@@ -39,7 +41,7 @@ export function RoamingPets({ things, rain, placing, onSelect, onHover, livestoc
       cancelAnimationFrame(frameId);
       clearTimeout(restTimer);
       previous = 0;
-      walkers.current = residents(things, rain, walkers.current, motion.matches);
+      walkers.current = residents(things, rain, walkers.current, motion.matches, ground);
       setFrame(walkers.current.map(snapshot));
       if (!motion.matches && !document.hidden && walkers.current.length) frameId = requestAnimationFrame(tick);
     }
@@ -52,7 +54,7 @@ export function RoamingPets({ things, rain, placing, onSelect, onHover, livestoc
       document.removeEventListener("visibilitychange", resume);
       motion.removeEventListener("change", resume);
     };
-  }, [things, rain]);
+  }, [things, rain, ground]);
   return frame.map(({ kind, home, pose, inside, tile }, i) => {
     const livestock = kind === "cow" || kind === "chicken";
     const style = {

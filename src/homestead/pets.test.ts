@@ -1,12 +1,26 @@
 import { describe, expect, it } from "vitest";
 import { advance, advanceWalkers, blockedTiles, planWalk, poseOf, residents, startWalker, type Walker } from "./pets";
-import { starter, tileKey, type Kind, type Thing, type Tile } from "./rules";
+import { tileKey, type Kind, type Thing, type Tile } from "./rules";
+import { settled } from "./settled";
+
+describe("a small ground", () => {
+  it("keeps a walk on its own tiles", () => {
+    const blocked = blockedTiles([], 6);
+    expect(blocked.has(tileKey(5, 5))).toBe(false);
+    expect([tileKey(6, 0), tileKey(0, 6), tileKey(11, 11)].every((tile) => blocked.has(tile))).toBe(true);
+    for (let i = 0; i < 40; i++) {
+      const walk = planWalk([5, 5], [5, 5], blocked, false, () => i / 40, { radius: 6 });
+      expect(walk.every(([x, y]) => x < 6 && y < 6)).toBe(true);
+    }
+    expect(blockedTiles([]).size).toBe(0);
+  });
+});
 
 describe("pet walks", () => {
   it("takes a connected multi-tile outing, then returns to its own door during rain", () => {
-    const blocked = blockedTiles(starter().things);
+    const blocked = blockedTiles(settled().things);
     for (const kind of ["cat", "dog"] as const) {
-      const shelter = starter().things.find((t) => t.kind === kind)!;
+      const shelter = settled().things.find((t) => t.kind === kind)!;
       const home: Tile = [shelter.x, shelter.y];
       const pet = startWalker(kind, home, false);
       for (let i = 0; i < 2400; i++) {

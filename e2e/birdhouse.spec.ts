@@ -8,7 +8,8 @@ test("the fifth 50 XP goal brings the first bird and a fresh goal opens the next
   await page.clock.install({ time: new Date("2026-03-12T12:00:00Z") });
   await page.goto("courses");
   await page.evaluate(({ key, oldId }) => localStorage.setItem(key, JSON.stringify({
-    version: 2, profile: {}, courses: { "english-2": { xp: { [oldId]: 10 } }, math: { xp: { earlier: 40 } } },
+    version: 2, profile: {}, // Enough experience for the level that gives the birdhouse.
+    courses: { "english-2": { xp: { [oldId]: 10 } }, math: { xp: { earlier: 1000 } } },
     practiceDays: { "2026-03-01": true, "2026-03-05": true, "2026-03-07": true, "2026-03-08": true, "2026-03-12": 40 },
   })), { key: STORAGE_KEY, oldId });
   await page.goto("homestead#birdhouse");

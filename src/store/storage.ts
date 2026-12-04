@@ -9,10 +9,10 @@
 // is not repeated on every id, with results and passes as short lists.
 import { avatarIds, frameIds } from "@/ui/pictures/set";
 import type { QuestionCard } from "@/content/types";
-import type { Homestead } from "@/homestead/rules";
+import { levelOf, ownedOf, type Homestead } from "@/homestead/rules";
 import { pack, unpack, type PackedHomestead } from "@/homestead/saved";
 import { DRILL_ROUNDS } from "@/lesson/drill";
-import { taskXp } from "./xp";
+import { taskXp, totalXp } from "./xp";
 import { DAILY_XP_GOAL, readPracticeDays, type PracticeDays } from "./practiceDays";
 
 /** The key stays as it is; the shape of what is under it is `Stored["version"]`. */
@@ -369,10 +369,18 @@ export function withXp(saved: Saved, tasks: Scored[]): Saved {
   return xp === saved.xp ? saved : { ...saved, xp };
 }
 
-/** Only XP newly awarded during practice advances today's birdhouse goal. */
+/**
+ * Whether the birdhouse's daily goal, its panel and its notice are open: as
+ * soon as the homestead has a birdhouse, on the ground or in stock. Practice
+ * days counted earlier are kept while it is closed, and count again once it
+ * opens.
+ */
+export const birdhouseOpen = (saved: Saved): boolean => ownedOf(saved.homestead ?? {}, levelOf(totalXp(saved.xp)), "birdhouse") > 0;
+
+/** Only XP newly awarded during practice advances today's birdhouse goal, once the birdhouse is open. `saved` already holds that XP. */
 export function withDailyXp(saved: Saved, day: string, gained: number): Saved {
   const previous = saved.practiceDays?.[day];
-  if (gained <= 0 || previous === true) return saved;
+  if (gained <= 0 || previous === true || !birdhouseOpen(saved)) return saved;
   const xp = (previous ?? 0) + gained;
   return { ...saved, practiceDays: { ...saved.practiceDays, [day]: xp >= DAILY_XP_GOAL ? true : xp } };
 }
@@ -400,12 +408,12 @@ export function withDrillResult(saved: Saved, id: string, score: number, tenths:
   else if (best === undefined || score > best) time = tenths;
   else if (score === best) time = Math.min(bestTime ?? tenths, tenths);
   const gained = Math.max(0, score - drillPaidOn(saved, id, day));
-  return withPractice({
-    ...withDailyXp(saved, day, gained),
+  return withPractice(withDailyXp({
+    ...saved,
     drills: { ...saved.drills, [id]: Math.max(best ?? 0, score) },
     ...(time !== undefined && { bestAnswerTimeTenths: { ...saved.bestAnswerTimeTenths, [id]: time } }),
     ...(gained > 0 && { drillDays: { ...saved.drillDays, [id]: { day, score } }, xp: { ...saved.xp, [id]: (saved.xp[id] ?? 0) + gained } }),
-  }, id, at);
+  }, day, gained), id, at);
 }
 
 /** The reset: every task result, game record, practice time and lesson pass goes; the profile, the experience, what each game gave today and the homestead stay. */

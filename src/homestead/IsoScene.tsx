@@ -1,4 +1,5 @@
-// What the scene shows: a slab of earth with the ground on it; the ground's
+// What the scene shows: a slab of earth with the ground on it and, while the
+// ground can still grow, the wild plot round it with a signpost; the ground's
 // tiles as the cells of one grid, each named by its place and what stands on
 // it, tinted by its mark, with a tuft, a flower or a pebble on some free ones;
 // one sheet of light and of the things' shadows; the things' drawings, with a
@@ -13,7 +14,7 @@ import { memo, useMemo, type CSSProperties, type PointerEvent, type ReactNode } 
 import { scatter, SCENE, scenePt, spriteBox, tileBox } from "./iso";
 import { RoamingPets } from "./RoamingPets";
 import { Critters } from "./Critters";
-import { footprint, GROUND, growthOf, tileKey, type Homestead, type Kind, type Thing, type Turnip, type Tile } from "./rules";
+import { footprint, GROUND_MAX, groundOf, growthOf, nextPlot, tileKey, type Homestead, type Kind, type Plot, type Thing, type Turnip, type Tile } from "./rules";
 import type { Mark } from "./screen";
 import { Shadow, Sprite } from "./Sprites";
 import { Bed } from "./Turnip";
@@ -30,6 +31,10 @@ export type Burst = { at: Tile; n: number } & ({ kind: "grow"; amount: number } 
 
 type Props = {
   home: Homestead;
+  /** The learner's level: the signpost on the wild plot says whether the plot is on sale yet. */
+  level: number;
+  /** The wild plot or its signpost was tapped. */
+  onLand: () => void;
   occupied: ReadonlyMap<string, Thing>;
   rain: boolean;
   cursor: Tile;
@@ -57,30 +62,27 @@ export function Art({ thing, placed = false }: { thing: Pick<Thing, "kind" | "ro
   return <Bed turnip={thing.turnip && { type: thing.turnip.type, stage: growthOf(thing.turnip).stage }} />;
 }
 
-const G = GROUND;
 const join = (points: [number, number][]) => points.map(([x, y]) => `${+x.toFixed(1)} ${+y.toFixed(1)}`).join(" ");
 const sceneBox = `0 0 ${SCENE.width} ${SCENE.height}`;
-/** The ground's outline: its far, right, near and left corners. */
-const groundShape = join([scenePt(0, 0), scenePt(G, 0), scenePt(G, G), scenePt(0, G)]);
+/** The outline of a square of land of side G: its far, right, near and left corners. */
+const squareShape = (G: number) => join([scenePt(0, 0), scenePt(G, 0), scenePt(G, G), scenePt(0, G)]);
 
-/** A point on the slab's near rim, `depth` under the grass: k runs from the left corner (0) by the near corner (G) to the right corner (2G). */
-const rim = (k: number, depth = 0) => (k <= G ? scenePt(k, G, -depth) : scenePt(G, 2 * G - k, -depth));
-/** How deep the slab is under its rim: thin at the side corners, thick at the near one, and uneven. */
-const depthAt = (k: number) => 24 + 32 * Math.sin((Math.PI * k) / (2 * G)) ** 0.7 + 8 * scatter(Math.round(k * 4), 91);
-
-/** A strip of the slab's side between two depths, from rim point `from` to `to`. */
-function strip(from: number, to: number, step: number, top: (k: number) => number, bottom: (k: number) => number) {
-  const ks: number[] = [];
-  for (let k = from; k <= to + 1e-9; k += step) ks.push(k);
-  return join([...ks.map((k) => rim(k, top(k))), ...ks.reverse().map((k) => rim(k, bottom(k)))]);
-}
-
-/** One side of the slab: earth, a darker layer under the turf, the turf's ragged edge, a seam and a few stones. */
-function Side({ from, shade }: { from: number; shade: boolean }) {
+/** One side of a slab of side G: earth, a darker layer under the turf, the turf's ragged edge, a seam and a few stones. */
+function Side({ G, from, shade }: { G: number; from: number; shade: boolean }) {
+  /** A point on the slab's near rim, `depth` under the grass: k runs from the left corner (0) by the near corner (G) to the right corner (2G). */
+  const rim = (k: number, depth = 0) => (k <= G ? scenePt(k, G, -depth) : scenePt(G, 2 * G - k, -depth));
+  /** How deep the slab is under its rim: thin at the side corners, thick at the near one, and uneven. */
+  const depthAt = (k: number) => 24 + 32 * Math.sin((Math.PI * k) / (2 * G)) ** 0.7 + 8 * scatter(Math.round(k * 4), 91);
+  /** A strip of the slab's side between two depths, from rim point `from` to `to`. */
+  const strip = (from: number, to: number, step: number, top: (k: number) => number, bottom: (k: number) => number) => {
+    const ks: number[] = [];
+    for (let k = from; k <= to + 1e-9; k += step) ks.push(k);
+    return join([...ks.map((k) => rim(k, top(k))), ...ks.reverse().map((k) => rim(k, bottom(k)))]);
+  };
   const to = from + G;
   const tone = shade ? " is-shade" : "";
   const stones = Array.from({ length: 5 }, (_, i) => {
-    const k = from + 0.6 + i * 1.9 + 1.1 * scatter(i, from + 1);
+    const k = from + ((0.6 + i * 1.9 + 1.1 * scatter(i, from + 1)) * G) / GROUND_MAX;
     const room = depthAt(k) - 28;
     if (room <= 0) return null;
     const [cx, cy] = rim(k, 19 + room * scatter(i, from + 5));
@@ -105,16 +107,60 @@ function Side({ from, shade }: { from: number; shade: boolean }) {
   );
 }
 
-/** The slab of earth the ground lies on, with a soft shadow under it. */
-function Land() {
+/**
+ * The slab of earth the ground lies on, with a soft shadow under it. While
+ * the ground can still grow the slab is as wide as its next plot, and what is
+ * not yet the ground is wild: darker, overgrown, and a tap on it is `onLand`.
+ */
+function Land({ ground, reach, onLand }: { ground: number; reach: number; onLand: () => void }) {
+  const G = reach;
   const [cx, cy] = scenePt(G / 2, G / 2, -74);
+  const wild: ReactNode[] = [];
+  for (let y = 0; y < reach; y++) {
+    for (let x = y < ground ? ground : 0; x < reach; x++) {
+      const box = tileBox(x, y);
+      wild.push(
+        <g key={tileKey(x, y)} transform={`translate(${box.left} ${box.top})`}>
+          <Decor x={x} y={y} lush />
+        </g>,
+      );
+    }
+  }
   return (
     <svg className="homestead-land" viewBox={sceneBox} aria-hidden="true" focusable="false">
       <ellipse cx={cx} cy={cy} rx={G * 46} ry={G * 22} className="l-under" />
-      <Side from={0} shade={false} />
-      <Side from={G} shade />
-      <polygon points={groundShape} className="l-top" />
+      <Side G={G} from={0} shade={false} />
+      <Side G={G} from={G} shade />
+      {reach > ground && (
+        <g className="homestead-wild" onClick={onLand}>
+          <polygon points={squareShape(reach)} className="l-wild" />
+          {wild}
+        </g>
+      )}
+      <polygon points={squareShape(ground)} className="l-top" />
     </svg>
+  );
+}
+
+/** A plot's signpost: a plus once the plot is on sale, till then the level it is sold from. The tray's button and the plot's card show it too. */
+export function Sign({ plot, level }: { plot: Plot; level: number }) {
+  return (
+    <svg className="homestead-sign-art" viewBox="-30 -62 60 72" focusable="false">
+      <ellipse cx="0" cy="2" rx="15" ry="5" className="g-ground" />
+      <path d="M-3 3v-30h6v30Z" fill="#a87b50" stroke="#775638" strokeWidth="1.2" />
+      <rect x="-25" y="-56" width="50" height="30" rx="4" fill="#f3ce91" stroke="#78583e" strokeWidth="1.5" />
+      {level >= plot.level ? <path d="M0-51v20M-10-41h20" fill="none" stroke="#3f7d6f" strokeWidth="5" strokeLinecap="round" /> : <text x="0" y="-35" textAnchor="middle">{w.land.signLevel(plot.level)}</text>}
+    </svg>
+  );
+}
+
+/** The signpost on the wild plot, at the ground's near corner. */
+function Signpost({ plot, ground, level, onLand }: { plot: Plot; ground: number; level: number; onLand: () => void }) {
+  const [x, y] = scenePt(ground + 0.5, ground + 0.5);
+  return (
+    <span className={`homestead-sign${level >= plot.level ? " is-open" : ""}`} style={{ left: x - 30, top: y - 62, width: 60, height: 72, zIndex: (2 * ground + 2) * 10 }} onClick={onLand} aria-hidden="true">
+      <Sign plot={plot} level={level} />
+    </span>
   );
 }
 
@@ -179,7 +225,8 @@ function Decor({ x, y, lush }: { x: number; y: number; lush: boolean }) {
 }
 
 /** Light and shadows fall across the grass and the worn strip of soil around each bed. */
-function Sheet({ things }: { things: Thing[] }) {
+function Sheet({ things, ground }: { things: Thing[]; ground: number }) {
+  const groundShape = squareShape(ground);
   return (
     <svg className="homestead-sheet" viewBox={sceneBox} aria-hidden="true" focusable="false">
       <clipPath id="homestead-ground-clip">
@@ -291,12 +338,14 @@ function Float({ thing }: { thing: Thing }) {
 }
 
 /** The camera transforms this drawing as a unit. Its tiles only re-render when the scene changes. */
-export const IsoScene = memo(function IsoScene({ home, occupied, rain, cursor, marks, ghost, fits, burst, onTile, onHover }: Props) {
+export const IsoScene = memo(function IsoScene({ home, level, occupied, rain, cursor, marks, ghost, fits, burst, onTile, onHover, onLand }: Props) {
   const verge = useMemo(() => meadowEdges(home.things), [home.things]);
+  const ground = groundOf(home);
+  const plot = nextPlot(home);
   const rows: ReactNode[] = [];
-  for (let y = 0; y < GROUND; y++) {
+  for (let y = 0; y < ground; y++) {
     const tiles: ReactNode[] = [];
-    for (let x = 0; x < GROUND; x++) {
+    for (let x = 0; x < ground; x++) {
       const key = tileKey(x, y);
       const thing = occupied.get(key);
       const mark = marks.get(key);
@@ -337,9 +386,10 @@ export const IsoScene = memo(function IsoScene({ home, occupied, rain, cursor, m
   };
   return (
     <div className={`homestead-iso${ghost ? " is-placing" : ""}`} style={SCENE}>
-      <Land />
+      <Land ground={ground} reach={plot?.size ?? ground} onLand={onLand} />
       {rows}
-      <Sheet things={lifted ? home.things.filter((thing) => thing !== lifted) : home.things} />
+      <Sheet ground={ground} things={lifted ? home.things.filter((thing) => thing !== lifted) : home.things} />
+      {plot && <Signpost plot={plot} ground={ground} level={level} onLand={onLand} />}
       {home.things.map((thing, i) => thing.kind === "chicken" || thing.kind === "cow" ? null : (
         <span
           key={thingKey(thing)}
@@ -353,7 +403,7 @@ export const IsoScene = memo(function IsoScene({ home, occupied, rain, cursor, m
           <Art thing={thing} placed />
         </span>
       ))}
-      <RoamingPets things={home.things} rain={rain} placing={!!ghost} onSelect={onTile} onHover={onHover}
+      <RoamingPets things={home.things} ground={ground} rain={rain} placing={!!ghost} onSelect={onTile} onHover={onHover}
         livestockClass={(tile) => ringOf(occupied.get(tileKey(...tile)))} />
       <Critters home={home} />
       {home.things.map((thing) => (

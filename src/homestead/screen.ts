@@ -2,7 +2,7 @@
 // which change a tile asks for, which tiles are marked, and what is said and
 // where focus goes afterwards. Decided here as keys; words.ts turns them into
 // text. Pure: no DOM.
-import { cells, growthOf, GROUND, GROW_STEPS, placeRefusal, SEEDS, stockOf, thingAt, tileKey, type Action, type Homestead, type Kind, type Quality, type Reason, type Thing, type Tile } from "./rules";
+import { cells, groundOf, growthOf, GROW_STEPS, placeRefusal, SEEDS, stockOf, thingAt, tileKey, type Action, type Homestead, type Kind, type Quality, type Reason, type Thing, type Tile } from "./rules";
 
 /** The tool in hand: experience to grow turnips with, a seed to plant, a thing from stock to place, or a thing to move. */
 export type Mode = { mode: "grow" } | { mode: "seed"; type: Quality } | { mode: "place"; kind: Kind; rot: 0 | 1 } | { mode: "move"; from: Tile; kind: Kind };
@@ -20,11 +20,11 @@ export function intentAt(home: Homestead, mode: Mode | null, [x, y]: Tile): Inte
   if (mode?.mode === "grow" && growing(here)) return { kind: "act", action: { action: "grow", at: [here!.x, here!.y], amount: GROW_STEPS[0] } };
   if (mode?.mode === "seed" && emptyBed(here)) return { kind: "act", action: { action: "plant", at: [here!.x, here!.y], seed: mode.type } };
   if (mode?.mode === "place") {
-    const refusal = placeRefusal(home.things, mode.kind, x, y);
+    const refusal = placeRefusal(home, mode.kind, x, y);
     return refusal ? { kind: "refuse", reason: refusal } : { kind: "act", action: { action: "place", kind: mode.kind, x, y, rot: mode.rot } };
   }
   if (mode?.mode === "move") {
-    const refusal = placeRefusal(home.things, mode.kind, x, y, movedThing(home, mode));
+    const refusal = placeRefusal(home, mode.kind, x, y, movedThing(home, mode));
     return refusal ? { kind: "refuse", reason: refusal } : { kind: "act", action: { action: "move", from: mode.from, x, y } };
   }
   return here ? { kind: "select" } : { kind: "none" };
@@ -37,14 +37,14 @@ export function growAmounts(free: number, needed: number) {
 }
 
 /** A tool stays in hand while it has both a resource and somewhere to use it. */
-export function modeLasts(home: Homestead, mode: Mode, free: number): boolean {
+export function modeLasts(home: Homestead, mode: Mode, free: number, level: number): boolean {
   switch (mode.mode) {
     case "grow":
       return free > 0 && home.things.some(growing);
     case "seed":
       return (home.seeds[mode.type] ?? 0) > 0 && home.things.some(emptyBed);
     case "place":
-      return stockOf(home, mode.kind) > 0;
+      return stockOf(home, level, mode.kind) > 0;
     case "move":
       return !!movedThing(home, mode);
   }
@@ -63,7 +63,7 @@ export function marksOf(home: Homestead, mode: Mode | null, cursor: Tile, select
   if (mode?.mode === "grow" || mode?.mode === "seed") {
     for (const thing of home.things) if (mode.mode === "grow" ? growing(thing) : emptyBed(thing)) marks.set(tileKey(thing.x, thing.y), "target");
   } else if (mode) {
-    const ok = placeRefusal(home.things, mode.kind, cursor[0], cursor[1], movedThing(home, mode)) === null;
+    const ok = placeRefusal(home, mode.kind, cursor[0], cursor[1], movedThing(home, mode)) === null;
     for (const [x, y] of cells(mode.kind, cursor[0], cursor[1])) marks.set(tileKey(x, y), ok ? "fits" : "blocked");
   } else if (selected) {
     const thing = thingAt(home, selected[0], selected[1]);
@@ -75,7 +75,7 @@ export function marksOf(home: Homestead, mode: Mode | null, cursor: Tile, select
 /** Whether the thing being placed or moved fits at the cursor; null with any other tool. */
 export function fitsHere(home: Homestead, mode: Mode | null, cursor: Tile): boolean | null {
   if (mode?.mode !== "place" && mode?.mode !== "move") return null;
-  return placeRefusal(home.things, mode.kind, cursor[0], cursor[1], movedThing(home, mode)) === null;
+  return placeRefusal(home, mode.kind, cursor[0], cursor[1], movedThing(home, mode)) === null;
 }
 
 /** The tile the cursor starts on: the first bed, else the ground's corner. */
@@ -86,10 +86,10 @@ export function firstTile(home: Homestead): Tile {
 
 /** Where the cursor goes when a tool is picked up: the first bed it can be used on, else where it was. */
 export function startTile(home: Homestead, mode: Mode, cursor: Tile): Tile {
-  if (mode.mode === "place" && mode.kind === "birdhouse" && placeRefusal(home.things, mode.kind, ...cursor)) {
+  if (mode.mode === "place" && mode.kind === "birdhouse" && placeRefusal(home, mode.kind, ...cursor)) {
     for (const [dx, dy] of [[0, 1], [1, 0], [0, -1], [-1, 0]]) {
       const tile: Tile = [cursor[0] + dx, cursor[1] + dy];
-      if (!placeRefusal(home.things, mode.kind, ...tile)) return tile;
+      if (!placeRefusal(home, mode.kind, ...tile)) return tile;
     }
   }
   const bed = home.things.find((thing) => (mode.mode === "grow" ? growing(thing) : mode.mode === "seed" && emptyBed(thing)));
@@ -97,11 +97,11 @@ export function startTile(home: Homestead, mode: Mode, cursor: Tile): Tile {
 }
 
 const steps: Record<string, Tile> = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowDown: [0, 1], ArrowUp: [0, -1] };
-const onGround = (n: number) => Math.min(GROUND - 1, Math.max(0, n));
 
-/** The cursor after an arrow key, kept on the ground; null for any other key. */
-export function moveCursor([x, y]: Tile, key: string): Tile | null {
+/** The cursor after an arrow key, kept on a ground of the given side; null for any other key. */
+export function moveCursor([x, y]: Tile, key: string, ground: number): Tile | null {
   const step = steps[key];
+  const onGround = (n: number) => Math.min(ground - 1, Math.max(0, n));
   return step ? [onGround(x + step[0]), onGround(y + step[1])] : null;
 }
 
@@ -118,6 +118,7 @@ export type Said =
   | { key: "stocked"; kind: Kind }
   | { key: "placed"; kind: Kind }
   | { key: "rotated" }
+  | { key: "expanded"; size: number }
   | { key: "bought"; seed: Quality; left: number }
   | { key: "short"; lack: number }
   | { key: "refused"; reason: Reason };
@@ -155,6 +156,8 @@ function afterDone(outcome: Extract<Outcome, { ok: true }>): After {
       return { said: { key: "rotated" }, focus: { to: "stay" }, close: false };
     case "buy":
       return { said: { key: "bought", seed: action.seed, left: outcome.free }, focus: { to: "stay" }, close: false };
+    case "expand":
+      return { said: { key: "expanded", size: groundOf(home) }, focus: scene(), close: false };
   }
 }
 

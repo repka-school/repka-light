@@ -198,6 +198,14 @@ export async function saveRun(step: Change) {
 export async function resetProgress() {
   return (await commit(withoutResults, { durableOnly: true })).persisted;
 }
+/**
+ * The homestead started over: the first plot with the starter things, what
+ * the levels have given in stock, and all the experience free again. Its
+ * crops and its harvest go; the level and the practice days stay.
+ */
+export async function resetHomestead() {
+  return (await commit(({ homestead: _gone, ...saved }) => saved, { durableOnly: true })).persisted;
+}
 /** An imported backup: it takes the place of everything saved in this browser. */
 export async function replaceSaved(next: Saved) {
   return (await commit(() => next, { durableOnly: true })).persisted;
