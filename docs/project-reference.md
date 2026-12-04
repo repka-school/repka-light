@@ -68,7 +68,7 @@ Answers are checked in the browser, so the published files contain them.
 
 - **Questions:** `single`/`multi` options marked `correct`, an optional hint and solution. Formatted answer lines go in `question.html` with bold labels; `answer.picture` is one image showing all the options. Every question image needs `alt` text that a learner could solve from.
 - **Course members:** `other-pack:group:task` uses a question from another listed pack. Draft, voided and retired tasks are skipped.
-- **Drills:** a lesson with `drill` instead of `tasks`. The settings are in `scripts/drill-content.mjs`. A game has ten questions; 10/10 finishes the lesson.
+- **Drills:** a lesson with `drill` instead of `tasks`. The settings, each lesson's seconds per question and the pool are in `scripts/drill-content.mjs`. A pool has at most 120 facts, sampled the same way on every build. A fact may carry `near`, the likely wrong answers the game picks from, and `trap`, a mistake that is always offered. Otherwise the wrong answers are the answers of nearby facts. A game has ten questions; 10/10 finishes the lesson. A new setting also goes into Repka's Light course schema.
 - **Theory cards:** `kind: theory`, with `question` markup and/or `blocks` (`says`, `steps`, `facts`, `tiles`, `image`, `try`, `tip`). A new drawing has to be added both to `src/ui/pictures/TheoryPicture.tsx` and to `THEORY_PICTURES`. A test checks the two lists match.
 - **Word order:** `answer.kind: order`, with the right sequence of option ids in `order`.
 - **Audio:** `audio/words.json` holds recordings and their credits; `targets.json` and `phrases.json` set the playback after an answer, the example phrases and the speaking cards.

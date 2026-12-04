@@ -1,19 +1,49 @@
 title: Вычитание
-description: Тренируй вычитание в пределах 10, 20 и 100, с переходом через десяток и без него.
+description: Тренируй вычитание в пределах 10, 20 и 100, с переходом через десяток и без него, а потом круглые десятки и двузначные числа.
 cover:
   picture: minus
 tags:
   grade: [1, 2]
-lessons:
-  - slug: within-10
-    title: Вычитание в пределах 10
-    drill: { operation: subtract, limit: 10 }
+modules:
   - slug: within-20
-    title: Вычитание в пределах 20
-    drill: { operation: subtract, limit: 20 }
-  - slug: within-100-no-borrow
-    title: Вычитание в пределах 100 без перехода через десяток
-    drill: { operation: subtract, limit: 100, regroup: false }
-  - slug: within-100-borrow
-    title: Вычитание в пределах 100 с переходом через десяток
-    drill: { operation: subtract, limit: 100, regroup: true }
+    title: В пределах 20
+    lessons:
+      - slug: within-10
+        title: Вычитание в пределах 10
+        intro: "Вычитание обратно сложению. Если 3 + 4 = 7, то 7 − 4 = 3 и 7 − 3 = 4."
+        drill: { operation: subtract, limit: 10 }
+      - slug: within-20-no-borrow
+        title: Вычитание в пределах 20 без перехода через десяток
+        intro: "В примере 17 − 4 десяток остаётся. Вычти единицы: 7 − 4 = 3, получится 13."
+        drill: { operation: subtract, limit: 20, regroup: false }
+      - slug: within-20-borrow
+        title: Вычитание в пределах 20 с переходом через десяток
+        intro: "Вычитай по частям, сначала до 10. 13 − 5: 13 − 3 = 10, и ещё 2, получится 8."
+        drill: { operation: subtract, limit: 20, regroup: true }
+      - slug: within-20
+        title: Вычитание в пределах 20
+        intro: "Здесь все примеры до 20 вперемешку. Если единиц не хватает, как в 14 − 6, вычитай по частям через 10: 14 − 4 = 10, 10 − 2 = 8."
+        drill: { operation: subtract, limit: 20 }
+  - slug: within-100
+    title: В пределах 100
+    lessons:
+      - slug: tens
+        title: Вычитание круглых десятков
+        intro: "70 − 30 — это 7 десятков без 3 десятков. Остаётся 4 десятка, то есть 40."
+        drill: { operation: subtract, limit: 100, operand: tens }
+      - slug: ones-no-borrow
+        title: Двузначное минус однозначное без перехода через десяток
+        intro: "В примере 48 − 5 вычти единицы: 8 − 5 = 3. Десятки не меняются, получится 43."
+        drill: { operation: subtract, limit: 100, operand: ones, regroup: false }
+      - slug: ones-borrow
+        title: Двузначное минус однозначное с переходом через десяток
+        intro: "В примере 53 − 6 единиц не хватает. Вычти сначала 3, получится 50, потом ещё 3: ответ 47."
+        drill: { operation: subtract, limit: 100, operand: ones, regroup: true }
+      - slug: within-100-no-borrow
+        title: Вычитание в пределах 100 без перехода через десяток
+        intro: "Вычитай десятки из десятков, а единицы из единиц. 78 − 35: 70 − 30 = 40, 8 − 5 = 3, получится 43."
+        drill: { operation: subtract, limit: 100, regroup: false }
+      - slug: within-100-borrow
+        title: Вычитание в пределах 100 с переходом через десяток
+        intro: "Вычитай по частям. 62 − 27: сначала десятки, 62 − 20 = 42, потом единицы через круглое число, 42 − 2 = 40 и 40 − 5 = 35."
+        drill: { operation: subtract, limit: 100, regroup: true }

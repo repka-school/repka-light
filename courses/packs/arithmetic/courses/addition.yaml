@@ -1,19 +1,49 @@
 title: Сложение
-description: Тренируй сложение в пределах 10, 20 и 100, с переходом через десяток и без него.
+description: Тренируй сложение в пределах 10, 20 и 100, с переходом через десяток и без него, а потом круглые десятки и двузначные числа.
 cover:
   picture: plus
 tags:
   grade: [1, 2]
-lessons:
-  - slug: within-10
-    title: Сложение в пределах 10
-    drill: { operation: add, limit: 10 }
+modules:
   - slug: within-20
-    title: Сложение в пределах 20
-    drill: { operation: add, limit: 20 }
-  - slug: within-100-no-carry
-    title: Сложение в пределах 100 без перехода через десяток
-    drill: { operation: add, limit: 100, regroup: false }
-  - slug: within-100-carry
-    title: Сложение в пределах 100 с переходом через десяток
-    drill: { operation: add, limit: 100, regroup: true }
+    title: В пределах 20
+    lessons:
+      - slug: within-10
+        title: Сложение в пределах 10
+        intro: "Запомни, из каких чисел складывается 10: 1 и 9, 2 и 8, 3 и 7, 4 и 6, 5 и 5. Тогда 6 + 4 ты скажешь сразу."
+        drill: { operation: add, limit: 10 }
+      - slug: within-20-no-carry
+        title: Сложение в пределах 20 без перехода через десяток
+        intro: "В примере 13 + 4 десяток не меняется. Сложи единицы: 3 + 4 = 7, получится 17."
+        drill: { operation: add, limit: 20, regroup: false }
+      - slug: within-20-carry
+        title: Сложение в пределах 20 с переходом через десяток
+        intro: "Сначала дополни до 10, потом прибавь остаток. 8 + 5: 8 + 2 = 10, и ещё 3, получится 13."
+        drill: { operation: add, limit: 20, regroup: true }
+      - slug: within-20
+        title: Сложение в пределах 20
+        intro: "Здесь все примеры до 20 вперемешку. Сначала посмотри на единицы: в 7 + 6 они дают больше 10, значит, в ответе будет десяток и ещё 3."
+        drill: { operation: add, limit: 20 }
+  - slug: within-100
+    title: В пределах 100
+    lessons:
+      - slug: tens
+        title: Сложение круглых десятков
+        intro: "30 + 40 — это 3 десятка и 4 десятка. Вместе 7 десятков, то есть 70."
+        drill: { operation: add, limit: 100, operand: tens }
+      - slug: ones-no-carry
+        title: Двузначное и однозначное без перехода через десяток
+        intro: "В примере 43 + 5 сложи единицы: 3 + 5 = 8. Десятки не меняются, получится 48."
+        drill: { operation: add, limit: 100, operand: ones, regroup: false }
+      - slug: ones-carry
+        title: Двузначное и однозначное с переходом через десяток
+        intro: "В примере 47 + 8 единицы дают 7 + 8 = 15. Этот десяток прибавь к десяткам: 40 + 15 = 55."
+        drill: { operation: add, limit: 100, operand: ones, regroup: true }
+      - slug: within-100-no-carry
+        title: Сложение в пределах 100 без перехода через десяток
+        intro: "Складывай десятки с десятками, а единицы с единицами. 32 + 45: 30 + 40 = 70, 2 + 5 = 7, получится 77."
+        drill: { operation: add, limit: 100, regroup: false }
+      - slug: within-100-carry
+        title: Сложение в пределах 100 с переходом через десяток
+        intro: "Если единицы дают 10 или больше, в ответе прибавится ещё один десяток. 38 + 47: 30 + 40 = 70, 8 + 7 = 15, 70 + 15 = 85. Не забудь этот десяток."
+        drill: { operation: add, limit: 100, regroup: true }

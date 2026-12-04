@@ -1,19 +1,45 @@
 title: Сложение и вычитание
-description: В каждой игре есть примеры на сложение и вычитание. Смотри на знак и выбирай ответ.
+description: В каждой игре есть примеры на сложение и вычитание. Смотри на знак и выбирай ответ, а в конце найди пропущенное число.
 cover:
   picture: plusminus
 tags:
   grade: [1, 2]
-lessons:
-  - slug: within-10
-    title: Сложение и вычитание в пределах 10
-    drill: { operation: mixed, limit: 10 }
-  - slug: within-20
-    title: Сложение и вычитание в пределах 20
-    drill: { operation: mixed, limit: 20 }
-  - slug: within-100-no-regroup
-    title: Примеры в пределах 100 без перехода через десяток
-    drill: { operation: mixed, limit: 100, regroup: false }
-  - slug: within-100-regroup
-    title: Примеры в пределах 100 с переходом через десяток
-    drill: { operation: mixed, limit: 100, regroup: true }
+modules:
+  - slug: examples
+    title: Примеры вперемешку
+    lessons:
+      - slug: within-10
+        title: Сложение и вычитание в пределах 10
+        intro: "Смотри на знак, прежде чем считать: 6 + 3 = 9, а 6 − 3 = 3."
+        drill: { operation: mixed, limit: 10 }
+      - slug: within-20
+        title: Сложение и вычитание в пределах 20
+        intro: "При сложении ответ больше первого числа, при вычитании меньше. Так легко проверить себя: 15 − 7 не может быть 22."
+        drill: { operation: mixed, limit: 20 }
+      - slug: tens
+        title: Круглые десятки
+        intro: "Считай десятки как единицы: 6 + 3 = 9, значит 60 + 30 = 90, а 90 − 30 = 60."
+        drill: { operation: mixed, limit: 100, operand: tens }
+      - slug: ones
+        title: Двузначное и однозначное
+        intro: "Смотри на единицы. 46 + 7: 6 + 7 = 13, ответ 53. 46 − 7: 6 меньше 7, поэтому вычитай по частям: 46 − 6 = 40, 40 − 1 = 39."
+        drill: { operation: mixed, limit: 100, operand: ones }
+      - slug: within-100-no-regroup
+        title: Примеры в пределах 100 без перехода через десяток
+        intro: "Десятки складывай и вычитай с десятками, единицы с единицами: 54 + 23 = 77, 77 − 23 = 54."
+        drill: { operation: mixed, limit: 100, regroup: false }
+      - slug: within-100-regroup
+        title: Примеры в пределах 100 с переходом через десяток
+        intro: "В сложении лишний десяток прибавь: 38 + 47 = 85. В вычитании займи десяток: 85 − 47 = 38. Проверяй последнюю цифру и десятки."
+        drill: { operation: mixed, limit: 100, regroup: true }
+  - slug: missing
+    title: Найди число
+    lessons:
+      - slug: missing-20
+        title: Найди пропущенное число в пределах 20
+        intro: "В примере □ + 6 = 14 вычти: 14 − 6 = 8. В примере 15 − □ = 9 тоже вычти: 15 − 9 = 6. А в примере □ − 6 = 7 сложи: 7 + 6 = 13."
+        drill: { operation: mixed, limit: 20, form: missing }
+      - slug: missing-100
+        title: Найди пропущенное число в пределах 100
+        intro: "□ + 8 = 53: вычти, 53 − 8 = 45. □ − 7 = 36: сложи, 36 + 7 = 43. Подставь ответ в пример и проверь."
+        drill: { operation: mixed, limit: 100, operand: ones, form: missing }

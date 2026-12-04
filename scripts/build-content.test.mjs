@@ -206,56 +206,100 @@ describe("the bundled courses", () => {
     }
   });
 
-  it("builds arithmetic tables and games whose examples fit each lesson", () => {
+  it("builds arithmetic tables and games whose every example and wrong answer fits its lesson", () => {
     const out = temp();
     const index = buildContent({ root: courses, out });
-    for (const [slug, lessonCount] of [["addition", 4], ["subtraction", 4], ["division", 9], ["addition-subtraction", 4]]) {
+    const lessonCounts = { addition: 9, subtraction: 9, "addition-subtraction": 8, "order-of-operations": 2, multiplication: 16, division: 15 };
+    // The answer a prompt asks for: a value, the box in an equation, or quotient · 100 + remainder.
+    const js = (text) => text.replace(/×/g, "*").replace(/÷/g, "/").replace(/−/g, "-").replace(/(\d+)²/, "$1**2");
+    const solve = (prompt, remainder) => {
+      if (remainder) {
+        const [a, b] = prompt.split(" ÷ ").map(Number);
+        return Math.floor(a / b) * 100 + a % b;
+      }
+      if (!prompt.includes("□")) return Function(`return ${js(prompt)}`)();
+      const [left, right] = prompt.split(" = ");
+      return Array.from({ length: 1001 }, (_, n) => n).find((n) => Function(`return ${js(left.replace("□", String(n)))}`)() === Number(right));
+    };
+    for (const [slug, lessonCount] of Object.entries(lessonCounts)) {
       const lessons = readLessons(out, slug);
-      expect(lessons).toHaveLength(lessonCount);
+      expect(lessons, slug).toHaveLength(lessonCount);
       const gameIds = [];
-      for (const [lessonIndex, { cards }] of lessons.entries()) {
+      for (const { slug: lessonSlug, cards } of lessons) {
+        const where = `${slug}/${lessonSlug}`;
         expect(cards.map((card) => card.kind)).toEqual(["theory", "drill"]);
         const [theory, drill] = cards;
         gameIds.push(drill.id);
+        expect(theory.body, where).toMatch(/^<p>/);
+        expect(drill.seconds, where).toBeGreaterThanOrEqual(5);
+        const remainder = lessonSlug.startsWith("remainder");
         const facts = [...drill.facts, ...(drill.alternateFacts ?? [])];
-        const tableRows = [...theory.body.matchAll(/<th scope="row">([^<]+)<\/th><td>(\d+)<\/td>/g)];
-        expect(tableRows.length).toBeGreaterThan(0);
-        for (const [, prompt, answer] of tableRows) expect(facts).toContainEqual({ prompt, answer: Number(answer) });
-        for (const { prompt, answer } of facts) {
-          const [a, sign, b] = prompt.split(" ");
-          const left = Number(a);
-          const right = Number(b);
-          if (slug === "division") {
-            expect(sign).toBe("÷");
-            expect(right).toBe(lessonIndex + 2);
-            expect(answer).toBeGreaterThanOrEqual(1);
-            expect(answer).toBeLessThanOrEqual(10);
-            expect(left).toBe(right * answer);
-          } else {
-            expect(sign).toMatch(/^[+−]$/);
-            expect(answer).toBe(sign === "+" ? left + right : left - right);
-            expect(answer).toBeGreaterThanOrEqual(0);
-            const limit = [10, 20, 100, 100][lessonIndex];
-            expect(Math.max(left, right, answer)).toBeLessThanOrEqual(limit);
-            if (limit === 100) {
-              const crossing = sign === "+" ? left % 10 + right % 10 >= 10 : left % 10 < right % 10;
-              expect(crossing).toBe(lessonIndex === 3);
-            }
+        expect(new Set(facts.map(({ prompt }) => prompt)).size, where).toBe(facts.length);
+        for (const { prompt, answer, near = [], trap } of facts) {
+          expect(solve(prompt, remainder), `${where}: ${prompt}`).toBe(answer);
+          expect(near, `${where}: ${prompt}`).not.toContain(answer);
+          expect(trap, `${where}: ${prompt}`).not.toBe(answer);
+        }
+        const label = (value) => drill.answerLabels ? drill.answerLabels[value] : String(value);
+        const tableRows = [...theory.body.matchAll(/<th scope="row">([^<]+)<\/th><td>([^<]+)<\/td>/g)];
+        expect(tableRows.length, where).toBeGreaterThan(0);
+        for (const [, prompt, answer] of tableRows) expect(label(facts.find((fact) => fact.prompt === prompt)?.answer)).toBe(answer);
+        for (let round = 0; round < 20; round++) {
+          const game = drillQuestions(drill);
+          expect(game).toHaveLength(DRILL_ROUNDS);
+          expect(new Set(game.map((question) => question.prompt)).size).toBe(DRILL_ROUNDS);
+          for (const { answer, options, prompt } of game) {
+            expect(new Set(options).size).toBe(3);
+            expect(options).toContain(answer);
+            for (const option of options) expect(label(option), `${where}: ${prompt}`).toBeDefined();
+            const trap = facts.find((fact) => fact.prompt === prompt).trap;
+            if (trap !== undefined) expect(options).toContain(trap);
           }
-        }
-        const game = drillQuestions(drill);
-        expect(game).toHaveLength(DRILL_ROUNDS);
-        expect(new Set(game.map((question) => question.prompt)).size).toBe(DRILL_ROUNDS);
-        for (const { answer, options } of game) {
-          expect(new Set(options).size).toBe(3);
-          expect(options).toContain(answer);
-        }
-        if (slug === "addition-subtraction") {
-          expect(game.filter(({ prompt }) => prompt.includes(" + "))).toHaveLength(5);
-          expect(game.filter(({ prompt }) => prompt.includes(" − "))).toHaveLength(5);
+          if (drill.alternateFacts) {
+            const alternates = new Set(drill.alternateFacts.map(({ prompt }) => prompt));
+            expect(game.filter(({ prompt }) => alternates.has(prompt)), where).toHaveLength(DRILL_ROUNDS / 2);
+          }
         }
       }
       expect(index.courses.find((summary) => summary.slug === slug).drills).toEqual(gameIds);
+    }
+  });
+
+  it("fills the gaps between the arithmetic steps and asks for more than the units digit", () => {
+    const out = temp();
+    buildContent({ root: courses, out });
+    const pool = (course, lesson) => {
+      const drill = readLesson(out, course, lesson).cards[1];
+      return [...drill.facts, ...(drill.alternateFacts ?? [])];
+    };
+    const prompts = (course, lesson) => pool(course, lesson).map(({ prompt }) => prompt);
+    expect(prompts("addition", "within-20-no-carry")).toEqual(expect.arrayContaining(["12 + 5", "10 + 7"]));
+    expect(prompts("addition", "within-20-carry")).not.toContain("12 + 5");
+    for (const prompt of prompts("subtraction", "ones-borrow")) {
+      const [minuend, subtrahend] = prompt.split(" − ").map(Number);
+      expect(minuend).toBeGreaterThan(10);
+      expect(subtrahend).toBeLessThan(10);
+      expect(minuend % 10).toBeLessThan(subtrahend);
+    }
+    expect(prompts("addition", "tens").every((prompt) => /^\d0 \+ \d0$/.test(prompt))).toBe(true);
+    expect(prompts("multiplication", "times-7")).toEqual(expect.arrayContaining(["7 × 8", "8 × 7"]));
+    // Two of the likely wrong answers to a two-digit sum end in the same digit as the answer.
+    for (const { answer, near } of pool("addition", "within-100-carry")) {
+      expect(near.filter((value) => value % 10 === answer % 10).length).toBeGreaterThanOrEqual(1);
+    }
+    // Without brackets the trap works from left to right; with them it ignores the brackets.
+    for (const { prompt, trap } of pool("order-of-operations", "multiply-first")) {
+      const match = prompt.match(/^(\d+) \+ (\d+) × (\d+)$/);
+      if (match) expect(trap).toBe((Number(match[1]) + Number(match[2])) * Number(match[3]));
+    }
+    const brackets = pool("order-of-operations", "multiply-first").filter(({ prompt }) => prompt.startsWith("("));
+    expect(brackets.filter(({ trap }) => trap !== undefined).length).toBeGreaterThan(brackets.length / 2);
+    const remainders = readLesson(out, "division", "remainder-2-5").cards[1];
+    expect(remainders.answerLabels[302]).toBe("3 (ост. 2)");
+    for (const { prompt, answer, trap } of remainders.facts) {
+      const divisor = Number(prompt.split(" ÷ ")[1]);
+      expect(answer % 100).toBeLessThan(divisor);
+      if (trap !== undefined) expect(trap % 100).toBeGreaterThanOrEqual(divisor);
     }
   });
 });

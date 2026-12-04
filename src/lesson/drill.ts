@@ -27,14 +27,23 @@ function answerPositions(count: number): number[] {
   return balanced;
 }
 
-/** Each fact appears at most once. Wrong answers come from nearby facts in the same pool. */
+/**
+ * Each fact appears at most once. Wrong answers are the fact's trap, then its own likely mistakes,
+ * then answers of nearby facts in the same pool.
+ */
 function selectFacts(facts: DrillFact[], count: number) {
   const answers = [...new Set(facts.map((fact) => fact.answer))];
-  return shuffled(facts).slice(0, count).map((fact) => {
-    const near = answers.filter((n) => n !== fact.answer)
+  return shuffled(facts).slice(0, count).map(({ near = [], trap, ...fact }) => {
+    const distractors: number[] = [];
+    const take = (candidates: number[]) => {
+      for (const n of candidates) if (distractors.length < 2 && n !== fact.answer && !distractors.includes(n)) distractors.push(n);
+    };
+    if (trap !== undefined) take([trap]);
+    take(shuffled(near));
+    take(shuffled(answers.filter((n) => n !== fact.answer)
       .sort((a, b) => Math.abs(a - fact.answer) - Math.abs(b - fact.answer))
-      .slice(0, 4);
-    return { ...fact, distractors: shuffled(near).slice(0, 2) };
+      .slice(0, 4)));
+    return { ...fact, distractors };
   });
 }
 

@@ -29,10 +29,11 @@ async function options(page: Page) {
 test("the multiplication course opens with theory and ends with squares through 20", async ({ page }) => {
   await page.goto("courses");
   await page.getByRole("link", { name: "Таблица умножения", exact: true }).click();
-  await expect(page.locator(".lesson-item")).toHaveCount(10);
+  await expect(page.locator(".lesson-item")).toHaveCount(16);
   await expect(page.locator(".lesson-title").last()).toHaveText("Квадраты чисел до 20");
   await page.locator("#course-primary-start").click();
   await expect(page.getByText("Карточка 1 из 2")).toBeVisible();
+  await page.goto(timesTwo);
   await expect(page.getByRole("rowheader", { name: "2 × 10", exact: true })).toBeVisible();
   await page.goto("course/multiplication/lesson/squares-to-20");
   const table = page.getByRole("table");
@@ -147,7 +148,8 @@ test("correct answers cap the wait at two seconds and a repeat game on the same 
   await page.reload();
   await page.locator("#to-course").click();
   await expect(page.getByText("Лучший результат — 10 из 10 (1,4 с)", { exact: true })).toBeVisible();
-  await expect(page.locator("#course-primary-start")).toContainText("Умножение на 3");
+  // The first lesson not yet finished comes first: ×0 and ×1 open the course before ×2.
+  await expect(page.locator("#course-primary-start")).toContainText("Умножение на 0 и на 1");
 });
 
 test("a wrong answer just before the deadline still shows the right one for two seconds", async ({ page }) => {
@@ -185,7 +187,7 @@ test("the theory and the game pass axe", async ({ page }) => {
 
 test("the new arithmetic courses open from the catalog and the mixed game awards XP", async ({ page }) => {
   await page.clock.install({ time: new Date("2026-01-01T00:00:00Z") });
-  for (const [title, sample] of [["Сложение", "1 + 0"], ["Вычитание", "1 − 1"], ["Деление", "20 ÷ 2"], ["Сложение и вычитание", "1 + 0"]]) {
+  for (const [title, sample] of [["Сложение", "1 + 1"], ["Вычитание", "2 − 1"], ["Деление", "20 ÷ 2"], ["Сложение и вычитание", "1 + 1"]]) {
     await page.goto("courses");
     await page.getByRole("link", { name: title, exact: true }).click();
     await page.locator("#course-primary-start").click();

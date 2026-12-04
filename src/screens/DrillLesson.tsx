@@ -24,13 +24,14 @@ type Run = {
   score: number;
 };
 
-const turnTime = DRILL_SECONDS * 1000;
 const feedbackMs = 2000;
 
 export function DrillLesson({ course, lesson, theory, drill }: { course: Course; lesson: Lesson; theory: TheoryCard; drill: DrillCard }) {
+  const turnSeconds = drill.seconds ?? DRILL_SECONDS;
+  const turnTime = turnSeconds * 1000;
   const [showGame, setShowGame] = useState(false);
   const [run, setRun] = useState<Run | null>(null);
-  const [seconds, setSeconds] = useState(DRILL_SECONDS);
+  const [seconds, setSeconds] = useState(turnSeconds);
   const [outcome, setOutcome] = useState<({ tenths: number } & DrillSaved) | null>(null);
   const savedRun = useRef<Run | null>(null);
   const index = run?.index;
@@ -63,7 +64,7 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
         setRun((current) => current && current.index === index && current.deadline === deadline
           ? { ...current, index: current.index + 1, cardStartedAt, deadline: cardStartedAt + turnTime, selected: null }
           : current);
-        setSeconds(DRILL_SECONDS);
+        setSeconds(turnSeconds);
       }, deadline - performance.now());
       return () => window.clearTimeout(advance);
     }
@@ -80,7 +81,7 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
     };
     tick();
     return () => window.clearTimeout(timer);
-  }, [question, index, deadline, selected]);
+  }, [question, index, deadline, selected, turnSeconds, turnTime]);
 
   useEffect(() => {
     if (!finished || savedRun.current === run) return;
@@ -97,7 +98,7 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
     const cardStartedAt = performance.now();
     savedRun.current = null;
     setOutcome(null);
-    setSeconds(DRILL_SECONDS);
+    setSeconds(turnSeconds);
     setRun({ questions, cardStartedAt, totalAnswerMs: 0, index: 0, deadline: cardStartedAt + turnTime, selected: null, score: 0 });
   };
 
@@ -148,7 +149,7 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
             <PageHeading>{finished ? t.drill.result : t.drill.title}</PageHeading>
             {!run && (
               <>
-                <p>{t.drill.instructions(DRILL_ROUNDS, DRILL_SECONDS)}</p>
+                <p>{t.drill.instructions(DRILL_ROUNDS, turnSeconds)}</p>
                 <p className="muted">{t.drill.controls}</p>
                 <div className="drill-actions">
                   <Button type="button" className="primary" onClick={start}>{t.drill.start}</Button>
@@ -163,7 +164,7 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
                   <span role="timer" aria-label={t.drill.remaining}>{t.drill.time(displayedSeconds)}</span>
                 </div>
                 <div className="drill-clock" aria-hidden="true">
-                  <span style={{ width: `${displayedSeconds / DRILL_SECONDS * 100}%` }} />
+                  <span style={{ width: `${displayedSeconds / turnSeconds * 100}%` }} />
                 </div>
                 <p className="drill-prompt" aria-live="polite" aria-atomic="true">
                   {question.promptHtml ? <RichBody as="span" html={question.promptHtml} {...bodyLabels} /> : question.prompt}

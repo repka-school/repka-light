@@ -36,7 +36,8 @@ export type QuestionCard = {
   explanation: string | null;
 };
 
-export type DrillFact = { prompt: string; promptHtml?: string; answer: number };
+/** `near` holds likely wrong answers for the game to pick from; `trap`, when present, is always offered. */
+export type DrillFact = { prompt: string; promptHtml?: string; answer: number; near?: number[]; trap?: number };
 export type DrillCard = {
   id: string;
   kind: "drill";
@@ -44,6 +45,8 @@ export type DrillCard = {
   alternateFacts?: DrillFact[];
   answerLabels?: Record<number, string>;
   equation?: boolean;
+  /** Seconds per question; the default is DRILL_SECONDS. */
+  seconds?: number;
 };
 
 export type Card = TheoryCard | QuestionCard | DrillCard;

@@ -52,7 +52,7 @@ function block(value: unknown): value is TheoryBlock {
   }
 }
 const audioClip = fields({ text: string, src: string });
-const fact = fields<DrillFact>({ prompt: string, promptHtml: optional(string), answer: number });
+const fact = fields<DrillFact>({ prompt: string, promptHtml: optional(string), answer: number, near: optional(list(number)), trap: optional(number) });
 const choice = fields<Choice>({ id: number, label: string, text: string, html: string });
 function card(value: unknown): value is Card {
   if (!record(value) || !string(value.id)) return false;
@@ -64,7 +64,7 @@ function card(value: unknown): value is Card {
         && optional(string)(value.focusWord) && optional(audioClip)(value.answerAudio) && optional(audioClip)(value.listening) && boolean(value.hideOptions) && list(choice)(value.choices) && list(number)(value.correct)
         && nullable(string)(value.hint) && nullable(string)(value.explanation);
     case "drill":
-      return list(fact)(value.facts) && optional(list(fact))(value.alternateFacts) && optional(boolean)(value.equation)
+      return list(fact)(value.facts) && optional(list(fact))(value.alternateFacts) && optional(boolean)(value.equation) && optional(number)(value.seconds)
         && (value.answerLabels === undefined || (record(value.answerLabels) && Object.values(value.answerLabels).every(string)));
     default:
       return false;
