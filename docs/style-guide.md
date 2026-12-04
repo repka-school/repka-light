@@ -90,8 +90,10 @@ Progress bars and rings draw answered tasks in a light green and first-try
 solves over them in `--progress-fill`.
 
 Timed games use `--progress-fill` for the countdown. Each answer button
-shows its number key above the answer. After a choice, the same result
-colours mark the correct answer and any wrong choice, with a written verdict.
+shows its number key above the answer. Choosing an answer freezes the countdown
+and reveals the solution in the prompt. The card outline turns green for a
+correct choice or red for a wrong one. The buttons highlight the correct answer
+and any wrong choice, and the written verdict also flags late answers.
 
 ### Difficulty
 

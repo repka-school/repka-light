@@ -38,9 +38,11 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
   const selected = run?.selected;
   const question = run?.questions[run.index];
   const answerText = (value: number) => drill.answerLabels?.[value] ?? String(value);
+  const displayedSeconds = selected?.seconds ?? seconds;
+  const mark = question && selected ? (selected.value === question.answer ? "correct" : "wrong") : undefined;
   let feedback = seconds === 0 ? t.drill.timeUp : "";
   if (question && selected) {
-    feedback = selected.value === question.answer ? t.drill.correct : t.drill.wrong(answerText(question.answer));
+    feedback = mark === "correct" ? t.drill.correct : t.drill.wrong(answerText(question.answer));
     if (selected.late) feedback += ` ${t.drill.lateAnswer}`;
   }
   const finished = !!run && !question;
@@ -55,24 +57,25 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
 
   useEffect(() => {
     if (!question || deadline === undefined) return;
-    let timer: number;
-    const tick = () => {
-      const timeLeft = deadline - performance.now();
-      if (timeLeft <= 0) {
-        if (!selected) {
-          setSeconds(0);
-          return;
-        }
+    if (selected) {
+      const advance = window.setTimeout(() => {
         const cardStartedAt = performance.now();
         setRun((current) => current && current.index === index && current.deadline === deadline
           ? { ...current, index: current.index + 1, cardStartedAt, deadline: cardStartedAt + turnTime, selected: null }
           : current);
         setSeconds(DRILL_SECONDS);
+      }, deadline - performance.now());
+      return () => window.clearTimeout(advance);
+    }
+    let timer: number;
+    const tick = () => {
+      const timeLeft = deadline - performance.now();
+      if (timeLeft <= 0) {
+        setSeconds(0);
         return;
       }
       const remaining = Math.ceil(timeLeft / 1000);
-      // After an answer the timer only runs down: a wrong answer's feedback can outlast the time that was left.
-      setSeconds(selected ? (selected.late ? 0 : Math.min(remaining, selected.seconds)) : remaining);
+      setSeconds(remaining);
       timer = window.setTimeout(tick, timeLeft - (remaining - 1) * 1000);
     };
     tick();
@@ -141,7 +144,7 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
             </div>
           </>
         ) : (
-          <article className="question-card drill-card" onKeyDown={keyAnswer}>
+          <article className="question-card drill-card" data-mark={mark} onKeyDown={keyAnswer}>
             <PageHeading>{finished ? t.drill.result : t.drill.title}</PageHeading>
             {!run && (
               <>
@@ -157,14 +160,16 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
               <>
                 <div className="drill-round">
                   <span>{t.score(run.index + 1, run.questions.length)}</span>
-                  <span role="timer" aria-label={t.drill.remaining}>{t.drill.time(seconds)}</span>
+                  <span role="timer" aria-label={t.drill.remaining}>{t.drill.time(displayedSeconds)}</span>
                 </div>
                 <div className="drill-clock" aria-hidden="true">
-                  <span style={{ width: `${seconds / DRILL_SECONDS * 100}%` }} />
+                  <span style={{ width: `${displayedSeconds / DRILL_SECONDS * 100}%` }} />
                 </div>
                 <p className="drill-prompt" aria-live="polite" aria-atomic="true">
                   {question.promptHtml ? <RichBody as="span" html={question.promptHtml} {...bodyLabels} /> : question.prompt}
-                  {!drill.equation && " = ?"}
+                  {drill.equation
+                    ? selected && <span className="block">{answerText(question.answer)}</span>
+                    : ` = ${selected ? answerText(question.answer) : "?"}`}
                 </p>
                 <div className="drill-options" role="group" aria-label={t.optionsLabel}>
                   {question.options.map((value, i) => (

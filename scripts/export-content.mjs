@@ -112,7 +112,8 @@ if (process.argv[1] === new URL(import.meta.url).pathname) {
   const out = target ?? fs.mkdtempSync(path.join(os.tmpdir(), "light-export-"));
   try {
     const index = exportContent(path.resolve(source), path.resolve(out));
-    console.log(`${index.courses.length} courses, ${index.programs.length} programs${target ? ` exported to ${target}` : " checked"}`);
+    const n = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;
+    console.log(`${n(index.courses.length, "course")}, ${n(index.programs.length, "program")}${target ? ` exported to ${target}` : " checked"}`);
   } finally {
     if (!target) fs.rmSync(out, { recursive: true, force: true });
   }

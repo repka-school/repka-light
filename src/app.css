@@ -540,6 +540,13 @@ select,
   margin-bottom: 14px;
   font-size: var(--type-task-title);
 }
+.drill-card[data-mark] {
+  outline: 2px solid var(--success);
+  outline-offset: -2px;
+}
+.drill-card[data-mark="wrong"] {
+  outline-color: var(--danger);
+}
 .drill-round {
   display: flex;
   justify-content: space-between;

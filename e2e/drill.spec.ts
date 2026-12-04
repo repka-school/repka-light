@@ -23,7 +23,7 @@ async function options(page: Page) {
   const values = await choices.locator("span").allTextContents();
   expect(new Set(values).size).toBe(3);
   const wrong = values.find((value) => value !== String(right));
-  return { right: group.getByRole("button", { name: String(right), exact: true }), wrong: group.getByRole("button", { name: wrong, exact: true }) };
+  return { answer: right, right: group.getByRole("button", { name: String(right), exact: true }), wrong: group.getByRole("button", { name: wrong, exact: true }) };
 }
 
 test("the multiplication course opens with theory and ends with squares through 20", async ({ page }) => {
@@ -56,17 +56,21 @@ test("correct answers cap the wait at two seconds and a repeat game on the same 
     const before = await prompt(page).innerText();
     seen.add(before);
     const choice = await options(page);
+    const solved = before.replace("?", String(choice.answer));
+    await expect(page.locator(".drill-card")).not.toHaveAttribute("data-mark");
     if (i === 0) {
       const key = await choice.right.getAttribute("aria-keyshortcuts");
       await page.keyboard.press(key!);
       await page.keyboard.press(key!);
       await expect(page.getByRole("status").filter({ hasText: "Верно!" })).toBeVisible();
-      await expect(page.getByRole("timer")).toHaveText("2 с");
+      await expect(page.getByRole("timer")).toHaveText("5 с");
+      await expect(page.locator(".drill-clock span")).toHaveCSS("width", await page.locator(".drill-clock").evaluate(el => getComputedStyle(el).width));
       await page.clock.runFor(1999);
-      await expect(prompt(page)).toHaveText(before);
-      await expect(page.getByRole("timer")).toHaveText("1 с");
+      await expect(prompt(page)).toHaveText(solved);
+      await expect(page.getByRole("timer")).toHaveText("5 с");
+      await expect(page.locator(".drill-card")).toHaveAttribute("data-mark", "correct");
       await page.clock.runFor(1);
-      await expect(prompt(page)).not.toHaveText(before);
+      await expect(prompt(page)).toHaveText(/= \?$/);
       continue;
     }
     if (i === 1) {
@@ -94,7 +98,8 @@ test("correct answers cap the wait at two seconds and a repeat game on the same 
     }
     const remaining = i === 1 ? 5000 : i === 3 ? 800 : 2000;
     await page.clock.runFor(remaining - 1);
-    await expect(prompt(page)).toHaveText(before);
+    await expect(prompt(page)).toHaveText(solved);
+    await expect(page.locator(".drill-card")).toHaveAttribute("data-mark", i === 1 || i === 9 ? "wrong" : "correct");
     await page.clock.runFor(1);
   }
   expect(seen.size).toBe(10);
@@ -157,13 +162,14 @@ test("a wrong answer just before the deadline still shows the right one for two 
   await expect(page.getByRole("timer")).toHaveText("1 с");
   await choice.wrong.click();
   await expect(page.getByRole("status").filter({ hasText: /^Верный ответ — \d+\.$/ })).toBeVisible();
-  // The timer does not climb back while the answer stays on screen.
+  const solved = before.replace("?", String(choice.answer));
+  await expect(prompt(page)).toHaveText(solved);
   await expect(page.getByRole("timer")).toHaveText("1 с");
   await page.clock.runFor(1999);
-  await expect(prompt(page)).toHaveText(before);
+  await expect(prompt(page)).toHaveText(solved);
   await expect(page.getByRole("timer")).toHaveText("1 с");
   await page.clock.runFor(1);
-  await expect(prompt(page)).not.toHaveText(before);
+  await expect(prompt(page)).toHaveText(/= \?$/);
   await expect(page.getByRole("timer")).toHaveText("5 с");
 });
 
@@ -232,6 +238,7 @@ test("algebra drills show simplified expressions and solutions to equations", as
   const simplified = coefficient === 1 ? "x" : `${coefficient}x`;
   const choices = page.getByRole("group", { name: "Варианты ответа" });
   await choices.getByRole("button", { name: simplified, exact: true }).click();
+  await expect(prompt(page)).toContainText(` = ${simplified}`);
   await expect(page.getByRole("status").filter({ hasText: "Верно!" })).toBeVisible();
 
   await page.clock.resume();
@@ -257,5 +264,6 @@ test("algebra drills show simplified expressions and solutions to equations", as
   const label = `x = ${String(solution).replace("-", "−")}`;
   const wrong = choices.getByRole("button").filter({ hasNotText: new RegExp(`${label}$`) }).first();
   await wrong.click();
+  await expect(prompt(page)).toContainText(label);
   await expect(page.getByRole("status").filter({ hasText: `Верный ответ — ${label}.` })).toBeVisible();
 });
