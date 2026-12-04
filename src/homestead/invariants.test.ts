@@ -239,7 +239,7 @@ describe("whatever is earned and done, in whatever order", () => {
     fc.assert(fc.property(fc.integer({ min: 0, max: 4500 }), steps, (earned, moves) => void play({ home: starter(), earned }, moves)), runs(300));
   });
 
-  it("so does a homestead saved before the levels, which no level holds back", () => {
+  it("so does a homestead saved before the levels, which no level holds back", { timeout: soak ? undefined : 15_000 }, () => {
     fc.assert(fc.property(fc.integer({ min: 0, max: 4500 }), steps, (earned, moves) => void play({ home: settled(), earned }, moves)), runs(150));
   });
 

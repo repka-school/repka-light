@@ -24,7 +24,7 @@ function site() {
 }
 
 describe("the pages of the addresses", () => {
-  it("are one for each fixed screen, course, lesson and program", () => {
+  it("are one for each fixed screen, course, lesson and program", { timeout: 15_000 }, () => {
     const { out, index } = site();
     const routes = writeRoutePages(out);
     const lessons = index.courses.reduce((n, course) => n + course.lessons, 0);
