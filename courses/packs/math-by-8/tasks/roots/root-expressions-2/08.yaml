@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Найди значение выражения (√17 + √29)² + (√17 − √29)².
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>+</mo><msqrt><mn>29</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>−</mo><msqrt><mn>29</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(\sqrt{17}+\sqrt{29})^2+(\sqrt{17}-\sqrt{29})^2</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        92
+      correct: true
+    - id: 2
+      text: >-
+        46
+    - id: 3
+      text: >-
+        −24
+    - id: 4
+      text: >-
+        92 + 4√493
+    - id: 5
+      text: >-
+        34
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-2:theory-combined
+  hint:
+    text: >-
+      Сравни знаки удвоенных произведений в двух квадратах.
+explanation:
+  text: |
+    Раскроем каждый квадрат отдельно.
+
+    (√17 + √29)² =
+
+    = 17 + 2√(17 · 29) + 29 =
+
+    = 17 + 2√493 + 29 = 46 + 2√493
+
+    (√17 − √29)² =
+
+    = 17 − 2√493 + 29 = 46 − 2√493
+
+    При сложении удвоенные произведения уничтожаются.
+
+    46 + 2√493 + 46 − 2√493 =
+
+    = 46 + 46 = 92
+
+    Ответ: А. 92.
+  html: |
+    <p>Раскроем каждый квадрат отдельно.</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>+</mo><msqrt><mn>29</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{17}+\sqrt{29})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>17</mn><mo>+</mo><mn>2</mn><msqrt><mrow><mn>17</mn><mo>⋅</mo><mn>29</mn></mrow></msqrt><mo>+</mo><mn>29</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=17+2\sqrt{17\cdot29}+29=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>17</mn><mo>+</mo><mn>2</mn><msqrt><mn>493</mn></msqrt><mo>+</mo><mn>29</mn><mo>=</mo><mn>46</mn><mo>+</mo><mn>2</mn><msqrt><mn>493</mn></msqrt></mrow><annotation encoding="application/x-tex">=17+2\sqrt{493}+29=46+2\sqrt{493}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>−</mo><msqrt><mn>29</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{17}-\sqrt{29})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>17</mn><mo>−</mo><mn>2</mn><msqrt><mn>493</mn></msqrt><mo>+</mo><mn>29</mn><mo>=</mo><mn>46</mn><mo>−</mo><mn>2</mn><msqrt><mn>493</mn></msqrt></mrow><annotation encoding="application/x-tex">=17-2\sqrt{493}+29=46-2\sqrt{493}</annotation></semantics></math></p>
+    <p>При сложении удвоенные произведения уничтожаются.</p>
+    <p><math><semantics><mrow><mn>46</mn><mo>+</mo><mn>2</mn><msqrt><mn>493</mn></msqrt><mo>+</mo><mn>46</mn><mo>−</mo><mn>2</mn><msqrt><mn>493</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">46+2\sqrt{493}+46-2\sqrt{493}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>46</mn><mo>+</mo><mn>46</mn><mo>=</mo><mn>92</mn></mrow><annotation encoding="application/x-tex">=46+46=92</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mn>92</mn><annotation encoding="application/x-tex">92</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 177
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+    type: 'fsu-combined'

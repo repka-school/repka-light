@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(121 + 3600) − 6√(1 25/144).
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><mrow><mn>121</mn><mo>+</mo><mn>3600</mn></mrow></msqrt><mo>−</mo><mn>6</mn><msqrt><mrow><mn>1</mn><mfrac><mn>25</mn><mn>144</mn></mfrac></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{121+3600}-6\sqrt{1\frac{25}{144}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        64,5
+    - id: 2
+      text: >-
+        52,5
+    - id: 3
+      text: >-
+        62,5
+    - id: 4
+      text: >-
+        54,5
+      correct: true
+    - id: 5
+      text: >-
+        58,5
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+  - subject: math
+    concept: calculation-tricks
+learning:
+  hint:
+    text: >-
+      Сначала вычисли сумму под первым корнем, а смешанное число под вторым корнем переведи в неправильную дробь.
+explanation:
+  text: |
+    Подкоренное выражение считаем целиком: сначала сумму, потом корень.
+
+    121 + 3600 = 3721. Подберём число, квадрат которого равен 3721: 60² = 3600, а 61² = 3721.
+
+    √(121 + 3600) = √3721 = 61, так как 61 ≥ 0 и 61² = 3721.
+
+    Смешанное число переведём в неправильную дробь:
+
+    1 25/144 = (144 + 25)/144 = 169/144
+
+    √(1 25/144) = √(169/144) = 13/12, так как 13/12 ≥ 0 и (13/12)² = 169/144.
+
+    √(121 + 3600) − 6√(1 25/144) =
+
+    = 61 − 6 · (13/12) =
+
+    = 61 − 78/12 =
+
+    = 61 − 6,5 = 54,5
+
+    Ответ: Г. 54,5.
+  html: |
+    <p>Подкоренное выражение считаем целиком: сначала сумму, потом корень.</p>
+    <p><math><semantics><mrow><mn>121</mn><mo>+</mo><mn>3600</mn><mo>=</mo><mn>3721</mn></mrow><annotation encoding="application/x-tex">121+3600=3721</annotation></semantics></math>. Подберём число, квадрат которого равен 3721: <math><semantics><mrow><msup><mn>60</mn><mn>2</mn></msup><mo>=</mo><mn>3600</mn></mrow><annotation encoding="application/x-tex">60^2=3600</annotation></semantics></math>, а <math><semantics><mrow><msup><mn>61</mn><mn>2</mn></msup><mo>=</mo><mn>3721</mn></mrow><annotation encoding="application/x-tex">61^2=3721</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>121</mn><mo>+</mo><mn>3600</mn></mrow></msqrt><mo>=</mo><msqrt><mn>3721</mn></msqrt><mo>=</mo><mn>61</mn></mrow><annotation encoding="application/x-tex">\sqrt{121+3600}=\sqrt{3721}=61</annotation></semantics></math>, так как <math><semantics><mrow><mn>61</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">61\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>61</mn><mn>2</mn></msup><mo>=</mo><mn>3721</mn></mrow><annotation encoding="application/x-tex">61^2=3721</annotation></semantics></math>.</p>
+    <p>Смешанное число переведём в неправильную дробь:</p>
+    <p><math><semantics><mrow><mn>1</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>144</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>144</mn><mo>+</mo><mn>25</mn></mrow><mn>144</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>169</mn><mn>144</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">1\dfrac{25}{144}=\dfrac{144+25}{144}=\dfrac{169}{144}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>1</mn><mfrac><mn>25</mn><mn>144</mn></mfrac></mrow></msqrt><mo>=</mo><msqrt><mfrac><mn>169</mn><mn>144</mn></mfrac></msqrt><mo>=</mo><mfrac><mn>13</mn><mn>12</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{1\frac{25}{144}}=\sqrt{\frac{169}{144}}=\frac{13}{12}</annotation></semantics></math>, так как <math><semantics><mrow><mfrac><mn>13</mn><mn>12</mn></mfrac><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{13}{12}\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>13</mn><mn>12</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>169</mn><mn>144</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{13}{12}\right)^2=\frac{169}{144}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>121</mn><mo>+</mo><mn>3600</mn></mrow></msqrt><mo>−</mo><mn>6</mn><msqrt><mrow><mn>1</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>144</mn></mfrac></mstyle></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{121+3600}-6\sqrt{1\dfrac{25}{144}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>61</mn><mo>−</mo><mn>6</mn><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>12</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=61-6\cdot\dfrac{13}{12}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>61</mn><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>78</mn><mn>12</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=61-\dfrac{78}{12}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>61</mn><mo>−</mo><mn>6,5</mn><mo>=</mo><mn>54,5</mn></mrow><annotation encoding="application/x-tex">=61-6{,}5=54{,}5</annotation></semantics></math></p>
+    <p>Ответ: Г. 54,5.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 37
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-2'
+    type: 'root-expression'

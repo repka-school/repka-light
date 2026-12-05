@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    В какой формуле функция уже записана в вершинной форме?
+  html: |
+    <p>В какой формуле функция уже записана в вершинной форме?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: y = 7x² − 4x + 11
+  - id: 2
+    text: y = 7(x − 4)(x + 11)
+  - id: 3
+    text: y = 7(x − 4)² + 11x
+  - id: 4
+    text: y = 7x(x − 4) + 11
+  - id: 5
+    text: y = 7(x − 4)² + 11
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:forms:theory
+  hint:
+    text: Посмотри, что возводят в квадрат и что прибавляют после умножения этого квадрата на число.
+explanation:
+  text: |
+    В вершинной форме y = a(x − h)² + k к квадрату двучлена, умноженному на число, прибавляют постоянную.
+
+    В записи Д в квадрат возведена разность x − 4, множитель равен 7, а слагаемое вне скобок равно 11.
+
+    Ответ: Д. y = 7(x − 4)² + 11.
+
+    Ошибки в других вариантах.
+
+    А: трёхчлен записан в общей форме.
+
+    Б: множители x − 4 и x + 11 различны. В квадрате один и тот же множитель повторяется дважды.
+
+    В: вне квадрата стоит слагаемое 11x, которое зависит от аргумента.
+
+    Г: здесь x умножен на x − 4. Квадрата двучлена в записи нет.
+  html: |
+    <p>В вершинной форме <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>h</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">y=a(x-h)^2+k</annotation></semantics></math> к квадрату двучлена, умноженному на число, прибавляют постоянную.</p>
+    <p>В записи Д в квадрат возведена разность <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x-4</annotation></semantics></math>, множитель равен <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>, а слагаемое вне скобок равно <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>.</p>
+    <p><strong>Ответ:</strong> Д. <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>7</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">y=7(x-4)^2+11</annotation></semantics></math>.</p>
+    <p><strong>Ошибки в других вариантах.</strong></p>
+    <p>А: трёхчлен записан в общей форме.</p>
+    <p>Б: множители <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x-4</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x+11</annotation></semantics></math> различны. В квадрате один и тот же множитель повторяется дважды.</p>
+    <p>В: вне квадрата стоит слагаемое <math><semantics><mrow><mn>11</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">11x</annotation></semantics></math>, которое зависит от аргумента.</p>
+    <p>Г: здесь <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> умножен на <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x-4</annotation></semantics></math>. Квадрата двучлена в записи нет.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: forms
+    type: identify-form
+  number: 123

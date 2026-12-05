@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Цена деления — 0,1. У какой из отмеченных точек координата ближе всего к √7?
+
+    Шкала от 2 до 3 с шагом 0,1. Отмечены K на 2,2, L на 2,4, N на 2,6, M на 2,8 и P на 3.
+  html: '<p>Цена деления — <math><semantics><mn>0,1</mn><annotation encoding="application/x-tex">0{,}1</annotation></semantics></math>. У какой из отмеченных точек координата ближе всего к <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7}</annotation></semantics></math>?</p>
+
+    <p><img src="images/real-numbers-08-question.png" alt="Шкала от 2 до 3 с шагом 0,1. Отмечены K на 2,2, L на 2,4, N на 2,6, M на 2,8 и P на 3."></p>
+
+    '
+  images:
+  - file: images/real-numbers-08-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: K
+  - id: 2
+    text: L
+  - id: 3
+    text: M
+  - id: 4
+    text: N
+    correct: true
+  - id: 5
+    text: P
+explanation:
+  text: |
+    Сравним 7 с квадратами соседних десятых.
+
+    2,6² = 6,76
+
+    2,7² = 7,29
+
+    2,6 < √7 < 2,7
+
+    Корень лежит между точками N и M, слева от их середины 2,7. Значит, точка N ближе. Все остальные отмеченные точки ещё дальше от корня.
+
+    Ответ: Г. N.
+  html: '<p>Сравним <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> с квадратами соседних десятых.</p>
+
+    <p><math><semantics><mrow><msup><mn>2,6</mn><mn>2</mn></msup><mo>=</mo><mn>6,76</mn></mrow><annotation encoding="application/x-tex">2{,}6^2=6{,}76</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mn>2,7</mn><mn>2</mn></msup><mo>=</mo><mn>7,29</mn></mrow><annotation encoding="application/x-tex">2{,}7^2=7{,}29</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>2,6</mn><mo>&lt;</mo><msqrt><mn>7</mn></msqrt><mo>&lt;</mo><mn>2,7</mn></mrow><annotation encoding="application/x-tex">2{,}6&lt;\sqrt{7}&lt;2{,}7</annotation></semantics></math></p>
+
+    <p>Корень лежит между точками <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> и <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>, слева от их середины <math><semantics><mn>2,7</mn><annotation encoding="application/x-tex">2{,}7</annotation></semantics></math>. Значит, точка <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> ближе. Все остальные отмеченные точки ещё дальше от корня.</p>
+
+    <p>Ответ: Г. <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>.</p>
+
+    '
+difficulty: easy
+points: 1
+classification:
+- subject: math
+  concept: real-numbers
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:roots:real-numbers:theory-line
+  hint:
+    text: Найди две соседние десятые, между которыми лежит корень, и посмотри, какие точки отмечены рядом.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: real-numbers
+    type: plot-root-approx
+  number: 221

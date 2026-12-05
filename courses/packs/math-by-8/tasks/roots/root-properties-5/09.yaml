@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Упрости выражение √(1 9/16 · x¹⁴y⁴), если x < 0.
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><mrow><mn>1</mn><mfrac><mn>9</mn><mn>16</mn></mfrac><mo>⋅</mo><msup><mi>x</mi><mn>14</mn></msup><msup><mi>y</mi><mn>4</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{1\frac{9}{16}\cdot x^{14}y^4}</annotation></semantics></math>, если <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        1 1/4 · x⁷y²
+    - id: 2
+      text: >-
+        −1 1/4 · x⁷y²
+      correct: true
+    - id: 3
+      text: >-
+        −1 3/4 · x⁷y²
+    - id: 4
+      text: >-
+        −5/16 · x⁷y²
+    - id: 5
+      text: >-
+        −1 9/16 · x⁷y²
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Запиши смешанное число неправильной дробью. Какие выражения нужно возвести в квадрат, чтобы получить степени под корнем?
+explanation:
+  text: |
+    Запишем смешанное число неправильной дробью:
+
+    1 9/16 = (16 + 9)/16 = 25/16
+
+    Каждый множитель под корнем — квадрат: 25/16 = (5/4)², x¹⁴ = (x⁷)², y⁴ = (y²)².
+
+    √((25/16)x¹⁴y⁴) = √(((5/4)x⁷y²)²) =
+
+    = |(5/4)x⁷y²| = (5/4) · |x⁷| · |y²|
+
+    Показатель 2 чётный, поэтому y² ≥ 0 и |y²| = y² при любом y.
+
+    Показатель 7 нечётный, поэтому при x < 0 степень x⁷ < 0 и |x⁷| = −x⁷.
+
+    (5/4) · |x⁷| · |y²| =
+
+    = (5/4) · (−x⁷) · y² =
+
+    = −(5/4)x⁷y² = −1 1/4 · x⁷y²
+
+    Ответ: Б. −1 1/4 · x⁷y².
+
+    Проверка: при x = −1 и y = 2 данное выражение равно √((25/16) · 1 · 16) = √25 = 5, а ответ равен −(5/4) · (−1)⁷ · 2² = −(5/4) · (−1) · 4 = (5/4) · 4 = 5.
+  html: |
+    <p>Запишем смешанное число неправильной дробью:</p>
+    <p><math><semantics><mrow><mn>1</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>16</mn><mo>+</mo><mn>9</mn></mrow><mn>16</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>16</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">1\dfrac{9}{16}=\dfrac{16+9}{16}=\dfrac{25}{16}</annotation></semantics></math></p>
+    <p>Каждый множитель под корнем — квадрат: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>16</mn></mfrac></mstyle><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\dfrac{25}{16}=\left(\dfrac{5}{4}\right)^2</annotation></semantics></math>, <math><semantics><mrow><msup><mi>x</mi><mn>14</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>7</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^{14}=(x^7)^2</annotation></semantics></math>, <math><semantics><mrow><msup><mi>y</mi><mn>4</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>y</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y^4=(y^2)^2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>16</mn></mfrac></mstyle><msup><mi>x</mi><mn>14</mn></msup><msup><mi>y</mi><mn>4</mn></msup></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><msup><mi>x</mi><mn>7</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{25}{16}x^{14}y^4}=\sqrt{\left(\dfrac{5}{4}x^7y^2\right)^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="true">|</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><msup><mi>x</mi><mn>7</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><mi>|</mi><msup><mi>x</mi><mn>7</mn></msup><mi>|</mi><mo>⋅</mo><mi>|</mi><msup><mi>y</mi><mn>2</mn></msup><mi>|</mi></mrow><annotation encoding="application/x-tex">=\left|\dfrac{5}{4}x^7y^2\right|=\dfrac{5}{4}\cdot|x^7|\cdot|y^2|</annotation></semantics></math></p>
+    <p>Показатель 2 чётный, поэтому <math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y^2\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>|</mi><msup><mi>y</mi><mn>2</mn></msup><mi>|</mi><mo>=</mo><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">|y^2|=y^2</annotation></semantics></math> при любом <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>.</p>
+    <p>Показатель 7 нечётный, поэтому при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> степень <math><semantics><mrow><msup><mi>x</mi><mn>7</mn></msup><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^7&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>|</mi><msup><mi>x</mi><mn>7</mn></msup><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">|x^7|=-x^7</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><mi>|</mi><msup><mi>x</mi><mn>7</mn></msup><mi>|</mi><mo>⋅</mo><mi>|</mi><msup><mi>y</mi><mn>2</mn></msup><mi>|</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{5}{4}\cdot|x^7|\cdot|y^2|=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>7</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{5}{4}\cdot(-x^7)\cdot y^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><msup><mi>x</mi><mn>7</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><msup><mi>x</mi><mn>7</mn></msup><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=-\dfrac{5}{4}x^7y^2=-1\dfrac{1}{4}\cdot x^7y^2</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>⋅</mo><msup><mi>x</mi><mn>7</mn></msup><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-1\frac{1}{4}\cdot x^7y^2</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=2</annotation></semantics></math> данное выражение равно <math><semantics><mrow><msqrt><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>16</mn></mfrac></mstyle><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>16</mn></mrow></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{25}{16}\cdot1\cdot16}=\sqrt{25}=5</annotation></semantics></math>, а ответ равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>7</mn></msup><mo>⋅</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>4</mn><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-\dfrac{5}{4}\cdot(-1)^7\cdot2^2=-\dfrac{5}{4}\cdot(-1)\cdot4=\dfrac{5}{4}\cdot4=5</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 118
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-monomial-even'

@@ -1,0 +1,47 @@
+status: active
+question:
+  text: Какой из промежутков содержит все неположительные числа и ни одного положительного?
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: (−∞; 0)
+  - id: 2
+    text: '[0; +∞)'
+  - id: 3
+    text: '[−1; 0]'
+  - id: 4
+    text: (−∞; 0]
+    correct: true
+  - id: 5
+    text: (−∞; 1)
+explanation:
+  text: |
+    Нам нужны все точки левее 0: каждая из них изображает отрицательное число. Если остановиться у какого-нибудь левого конца, то отрицательные числа левее него останутся за пределами промежутка.
+
+    Продолжим луч влево до бесконечности. Ноль включим, а положительные числа справа от него оставим за пределами луча: (−∞; 0].
+
+    Ответ: Г. (−∞; 0].
+  html: |
+    <p>Нам нужны все точки левее <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>: каждая из них изображает отрицательное число. Если остановиться у какого-нибудь левого конца, то отрицательные числа левее него останутся за пределами промежутка.</p>
+    <p>Продолжим луч влево до бесконечности. Ноль включим, а положительные числа справа от него оставим за пределами луча: <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>0</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;0]</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>0</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;0]</annotation></semantics></math>.</p>
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Проверь отдельно, входит ли ноль и в какую сторону от него должны лежать все остальные числа.
+  theory:
+  - math-by-8:roots:intervals:theory-numbers
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 252
+  extra:
+    topic: roots
+    lesson: intervals
+    type: interval-by-property

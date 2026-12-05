@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    Какими словами закончить определение: «Арифметический квадратный корень из числа a — это …»?
+  html: |
+    <p>Какими словами закончить определение: «Арифметический квадратный корень из числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> — это …»?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        число, квадрат которого равен a
+    - id: 2
+      text: >-
+        неотрицательное число, квадрат которого равен a
+      correct: true
+    - id: 3
+      text: >-
+        положительное число, квадрат которого равен a
+    - id: 4
+      text: >-
+        неотрицательное число, равное квадрату числа a
+    - id: 5
+      text: >-
+        неотрицательное число, которое вдвое меньше a
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      У положительного числа два квадратных корня. Вспомни, какой из них называют арифметическим и чему равен арифметический корень из нуля.
+explanation:
+  text: |
+    У положительного числа два квадратных корня, и они противоположны. Арифметическим называют тот из них, который не меньше нуля. У нуля квадратный корень один — само число 0, и он тоже арифметический.
+
+    Поэтому в определении нужны два условия: число неотрицательное, и его квадрат равен a.
+
+    Ответ: Б. Арифметический квадратный корень из a — это неотрицательное число, квадрат которого равен a.
+
+    Ошибки в других вариантах.
+
+    А: нет условия неотрицательности. Так определяют любой квадратный корень: под эти слова подходит и −7 для числа 49, так как (−7)² = 49.
+
+    В: «положительное» вместо «неотрицательное». Тогда у нуля не было бы арифметического корня, а √0 = 0.
+
+    Г: перепутаны число и его квадрат. Для числа 4 так получилось бы 16, но 16² = 256, а не 4.
+
+    Д: корень спутан с половиной числа. Для числа 16 так получилось бы 8, но 8² = 64, а не 16.
+  html: |
+    <p>У положительного числа два квадратных корня, и они противоположны. Арифметическим называют тот из них, который не меньше нуля. У нуля квадратный корень один — само число 0, и он тоже арифметический.</p>
+    <p>Поэтому в определении нужны два условия: число неотрицательное, и его квадрат равен <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p>Ответ: Б. Арифметический квадратный корень из <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> — это неотрицательное число, квадрат которого равен <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: нет условия неотрицательности. Так определяют любой квадратный корень: под эти слова подходит и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math> для числа 49, так как <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">(-7)^2=49</annotation></semantics></math>.</p>
+    <p>В: «положительное» вместо «неотрицательное». Тогда у нуля не было бы арифметического корня, а <math><semantics><mrow><msqrt><mn>0</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{0}=0</annotation></semantics></math>.</p>
+    <p>Г: перепутаны число и его квадрат. Для числа 4 так получилось бы 16, но <math><semantics><mrow><msup><mn>16</mn><mn>2</mn></msup><mo>=</mo><mn>256</mn></mrow><annotation encoding="application/x-tex">16^2=256</annotation></semantics></math>, а не 4.</p>
+    <p>Д: корень спутан с половиной числа. Для числа 16 так получилось бы 8, но <math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">8^2=64</annotation></semantics></math>, а не 16.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 16
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'definitions-match'

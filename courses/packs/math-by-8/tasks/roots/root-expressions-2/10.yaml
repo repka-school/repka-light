@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Найди значение выражения x² − 3x + 8 при x = √33 − 4.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x^2-3x+8</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><mn>33</mn></msqrt><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=\sqrt{33}-4</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        69 − 3√33
+    - id: 2
+      text: >-
+        69 − 11√33
+      correct: true
+    - id: 3
+      text: >-
+        45 − 11√33
+    - id: 4
+      text: >-
+        69 − 7√33
+    - id: 5
+      text: >-
+        69 + 5√33
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-2:theory-combined
+  hint:
+    text: >-
+      Подставь двучлен вместо переменной, заключая его в скобки.
+explanation:
+  text: |
+    Подставим значение переменной. Сначала найдём её квадрат.
+
+    x² = (√33 − 4)² =
+
+    = 33 − 2 · 4√33 + 16 = 49 − 8√33
+
+    −3x = −3(√33 − 4) = −3√33 + 12
+
+    x² − 3x + 8 =
+
+    = 49 − 8√33 − 3√33 + 12 + 8 =
+
+    = 69 − 11√33
+
+    Ответ: Б. 69 − 11√33.
+  html: |
+    <p>Подставим значение переменной. Сначала найдём её квадрат.</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>33</mn></msqrt><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2=(\sqrt{33}-4)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>33</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>4</mn><msqrt><mn>33</mn></msqrt><mo>+</mo><mn>16</mn><mo>=</mo><mn>49</mn><mo>−</mo><mn>8</mn><msqrt><mn>33</mn></msqrt></mrow><annotation encoding="application/x-tex">=33-2\cdot4\sqrt{33}+16=49-8\sqrt{33}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>33</mn></msqrt><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msqrt><mn>33</mn></msqrt><mo>+</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">-3x=-3(\sqrt{33}-4)=-3\sqrt{33}+12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2-3x+8=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>49</mn><mo>−</mo><mn>8</mn><msqrt><mn>33</mn></msqrt><mo>−</mo><mn>3</mn><msqrt><mn>33</mn></msqrt><mo>+</mo><mn>12</mn><mo>+</mo><mn>8</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=49-8\sqrt{33}-3\sqrt{33}+12+8=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>69</mn><mo>−</mo><mn>11</mn><msqrt><mn>33</mn></msqrt></mrow><annotation encoding="application/x-tex">=69-11\sqrt{33}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>69</mn><mo>−</mo><mn>11</mn><msqrt><mn>33</mn></msqrt></mrow><annotation encoding="application/x-tex">69-11\sqrt{33}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 179
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+    type: 'substitute-root-binomial'

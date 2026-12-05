@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    У параболы y = (t − 6)x² + (t − 4)(t − 8)x + 72 ось симметрии x = 1,5, а ветви направлены вниз. При каких значениях x функция положительна?
+  html: |
+    <p>У параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>72</mn></mrow><annotation encoding="application/x-tex">y=(t-6)x^2+(t-4)(t-8)x+72</annotation></semantics></math> ось симметрии <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">x=1{,}5</annotation></semantics></math>, а ветви направлены вниз. При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> функция положительна?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−3; 6)
+    correct: true
+  - id: 2
+    text: >-
+      [−3; 6]
+  - id: 3
+    text: >-
+      (−∞; −3) ∪ (6; +∞)
+  - id: 4
+    text: >-
+      (2; 7)
+  - id: 5
+    text: >-
+      (−∞; +∞)
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-properties
+learning:
+  theory:
+  - math-by-8:quadratic-function:general-form-2:theory
+  - math-by-8:quadratic-equations:vieta-converse:theory
+  - math-by-8:quadratic-function:monotonic-sign-2:theory-formula
+  hint:
+    text: |
+      Как выразить абсциссу вершины через коэффициенты этой функции?
+explanation:
+  text: |
+    Для ветвей вниз нужно t − 6 < 0, то есть t < 6. При t = 6 исчезает член с x².
+
+    Подставим абсциссу вершины:
+
+    −(t − 4)(t − 8)/(2(t − 6)) = 3/2
+
+    (t − 4)(t − 8) = −3(t − 6)
+
+    t² − 12t + 32 = −3t + 18
+
+    t² − 9t + 14 = 0
+
+    Корни 2 и 7 имеют сумму 9 и произведение 14. Меньше 6 только t = 2.
+
+    t − 6 = 2 − 6 = −4
+
+    (t − 4)(t − 8) = (−2) · (−6) = 12
+
+    Найдём нули полученной функции:
+
+    −4x² + 12x + 72 = 0
+
+    x² − 3x − 18 = 0
+
+    Корни −3 и 6 имеют сумму 3 и произведение −18. Ветви направлены вниз, поэтому функция положительна между нулями. Оба конца исключаем.
+
+    Ответ: А. (−3; 6).
+  html: |
+    <p>Для ветвей вниз нужно <math><semantics><mrow><mi>t</mi><mo>−</mo><mn>6</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t-6&lt;0</annotation></semantics></math>, то есть <math><semantics><mrow><mi>t</mi><mo>&lt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">t&lt;6</annotation></semantics></math>. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">t=6</annotation></semantics></math> исчезает член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>.</p>
+    <p>Подставим абсциссу вершины:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac{(t-4)(t-8)}{2(t-6)}=\dfrac{3}{2}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(t-4)(t-8)=-3(t-6)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>t</mi><mo>+</mo><mn>32</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>t</mi><mo>+</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">t^2-12t+32=-3t+18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi>t</mi><mo>+</mo><mn>14</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2-9t+14=0</annotation></semantics></math></p>
+    <p>Корни <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> и <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> имеют сумму <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> и произведение <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>. Меньше <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> только <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>t</mi><mo>−</mo><mn>6</mn><mo>=</mo><mn>2</mn><mo>−</mo><mn>6</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t-6=2-6=-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">(t-4)(t-8)=(-2)\cdot(-6)=12</annotation></semantics></math></p>
+    <p>Найдём нули полученной функции:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>72</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-4x^2+12x+72=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>18</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-3x-18=0</annotation></semantics></math></p>
+    <p>Корни <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> и <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> имеют сумму <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> и произведение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-18</annotation></semantics></math>. Ветви направлены вниз, поэтому функция положительна между нулями. Оба конца исключаем.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;6)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: parameter-axis-analysis
+  number: 122

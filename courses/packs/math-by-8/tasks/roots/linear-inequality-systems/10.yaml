@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств x ≥ 23 и x ≤ 23
+  html: |
+    <p>Реши систему неравенств <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≥</mo><mn>23</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><mn>23</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x\ge23\\x\le23\end{cases}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−∞; 23]
+  - id: 2
+    text: >-
+      ∅
+  - id: 3
+    text: >-
+      [23; +∞)
+  - id: 4
+    text: >-
+      {23}
+    correct: true
+  - id: 5
+    text: >-
+      (−∞; +∞)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Отдельно проверь сам конец обоих лучей и числа по сторонам от него.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory-system
+  - math-by-8:roots:linear-inequality-systems:theory-cases
+explanation:
+  text: |
+    Числа левее 23 нарушают первое неравенство, а числа правее 23 — второе.
+
+    Правый и левый лучи включают 23. На нижней прямой отмечена одна закрашенная точка 23.
+
+    Общей для лучей остаётся их граница: x = 23.
+
+    Ответ: Г. {23}.
+
+    Проверка: 23 ≥ 23 и 23 ≤ 23.
+  html: |
+    <p>Числа левее <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math> нарушают первое неравенство, а числа правее <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math> — второе.</p>
+    <p><img src="images/linear-inequality-systems-10-solution.png" alt="Правый и левый лучи включают 23. На нижней прямой отмечена одна закрашенная точка 23."></p>
+    <p>Общей для лучей остаётся их граница: <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">x=23</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{23\}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>23</mn><mo>≥</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">23\ge23</annotation></semantics></math> и <math><semantics><mrow><mn>23</mn><mo>≤</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">23\le23</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-10-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: simple-system
+  number: 275

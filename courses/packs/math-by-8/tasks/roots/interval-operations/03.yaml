@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Найди пересечение лучей (−∞; −8] и [−8; +∞).
+  html: '<p>Найди пересечение лучей <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>8</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,-8]</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-8;\,+\infty)</annotation></semantics></math>.</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: ∅
+  - id: 2
+    text: '{−8}'
+    correct: true
+  - id: 3
+    text: (−∞; −8]
+  - id: 4
+    text: (−∞; +∞)
+  - id: 5
+    text: '[−8; +∞)'
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Проверь отдельно точку, в которой встречаются лучи.
+  theory:
+  - math-by-8:roots:interval-operations:theory
+explanation:
+  text: |
+    Отметим оба луча. Левее −8 проходит только первый, правее — только второй.
+
+    Верхний луч идёт влево, нижний вправо. У обоих закрашен конец −8. На оси между ними выделена одна закрашенная точка.
+
+    У границы −8 обе скобки квадратные. Поэтому эта точка принадлежит обоим лучам и она единственная общая.
+
+    Ответ: Б. {−8}.
+  html: '<p>Отметим оба луча. Левее <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math> проходит только первый, правее — только второй.</p>
+
+    <p><img src="images/roots-interval-operations-03-solution.png" alt="Верхний луч идёт влево, нижний вправо. У обоих закрашен конец −8. На оси между ними выделена
+    одна закрашенная точка."></p>
+
+    <p>У границы <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math> обе скобки квадратные. Поэтому эта точка принадлежит обоим лучам и она единственная общая.</p>
+
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{-8\}</annotation></semantics></math>.</p>
+
+    '
+  images:
+  - file: images/roots-interval-operations-03-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: interval-intersection
+  number: 255

@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |-
+    В хоре записали по одному дуэту для каждой пары певцов. Каждый дуэт длился 8 с. Общая длительность всех дуэтов составила 528 с. Сколько певцов участвовало в записи?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      66
+  - id: 2
+    text: >-
+      33
+  - id: 3
+    text: >-
+      11
+  - id: 4
+    text: >-
+      24
+  - id: 5
+    text: >-
+      12
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: double-counting
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-3:theory
+  hint:
+    text: |-
+      Сначала определи, сколько отдельных дуэтов поместилось в общее время записи.
+explanation:
+  text: |
+    Разделим общую длительность на время одного дуэта: 528 : 8 = 66 дуэтов.
+
+    Пусть n — число певцов. Каждый спел дуэт с n − 1 партнёрами. Сумма дуэтов всех певцов равна n(n − 1), и каждый дуэт учтён в ней дважды, по разу у каждого партнёра. Дуэтов 66:
+
+    n(n − 1)/2 = 66
+
+    Умножим обе части на 2: n² − n = 132
+
+    n² − n − 132 = 0
+
+    D = (−1)² − 4 · 1 · (−132) =
+
+    = 1 + 528 = 529 = 23²
+
+    n₁ = (1 − 23)/2 = −11
+
+    n₂ = (1 + 23)/2 = 12
+
+    Число певцов натуральное, поэтому n₁ не подходит.
+
+    Ответ: Д. 12.
+
+    Проверка: 12 · 11 : 2 = 66 дуэтов по 8 с, всего 66 · 8 = 528 с.
+  html: |-
+    <p>Разделим общую длительность на время одного дуэта: <math><semantics><mrow><mn>528</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>8</mn><mo>=</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">528:8=66</annotation></semantics></math> дуэтов.</p>
+    <p>Пусть <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — число певцов. Каждый спел дуэт с <math><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math> партнёрами. Сумма дуэтов всех певцов равна <math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">n(n-1)</annotation></semantics></math>, и каждый дуэт учтён в ней дважды, по разу у каждого партнёра. Дуэтов 66:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">\dfrac{n(n-1)}{2}=66</annotation></semantics></math></p>
+    <p>Умножим обе части на 2: <math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mi>n</mi><mo>=</mo><mn>132</mn></mrow><annotation encoding="application/x-tex">n^2-n=132</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mi>n</mi><mo>−</mo><mn>132</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n^2-n-132=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>132</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-1)^2-4\cdot1\cdot(-132)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>528</mn><mo>=</mo><mn>529</mn><mo>=</mo><msup><mn>23</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=1+528=529=23^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>−</mo><mn>23</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">n_1=\dfrac{1-23}{2}=-11</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>+</mo><mn>23</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">n_2=\dfrac{1+23}{2}=12</annotation></semantics></math></p>
+    <p>Число певцов натуральное, поэтому <math><semantics><msub><mi>n</mi><mn>1</mn></msub><annotation encoding="application/x-tex">n_1</annotation></semantics></math> не подходит.</p>
+    <p>Ответ: Д. 12.</p>
+    <p>Проверка: <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>11</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">12\cdot11:2=66</annotation></semantics></math> дуэтов по 8 с, всего <math><semantics><mrow><mn>66</mn><mo>⋅</mo><mn>8</mn><mo>=</mo><mn>528</mn></mrow><annotation encoding="application/x-tex">66\cdot8=528</annotation></semantics></math> с.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 140
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-3
+    type: unordered-pairs

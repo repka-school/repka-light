@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Реши неравенство x² − 5x − 36 ≤ 0.
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>36</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-5x-36\le 0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x ∈ (−4; 9)
+  - id: 2
+    text: >-
+      x ∈ [−9; 4]
+  - id: 3
+    text: >-
+      x ∈ [−4; 9]
+    correct: true
+  - id: 4
+    text: >-
+      x ∈ (−∞; −4] ∪ [9; +∞)
+  - id: 5
+    text: >-
+      x ∈ [0; 9]
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta-converse:theory
+  - math-by-8:quadratic-function:quadratic-inequalities:theory
+  hint:
+    text: Приравняй левую часть к нулю. Корни уравнения покажут, где парабола пересекает горизонтальную ось.
+explanation:
+  text: |
+    По теореме, обратной теореме Виета, подберём числа с суммой 5 и произведением −36.
+
+    −4 + 9 = 5
+
+    (−4) · 9 = −36
+
+    Значит, нули равны −4 и 9.
+
+    Коэффициент при x² положителен, поэтому ветви направлены вверх. Между нулями парабола ниже оси Ox. Оба нуля подходят при нестрогом сравнении.
+
+    На числовой оси заштрихован отрезок от −4 до 9. Кружки на обоих концах закрашены.
+
+    Ответ: В. x ∈ [−4; 9].
+  html: |
+    <p>По теореме, обратной теореме Виета, подберём числа с суммой <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> и произведением <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">-36</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-4+9=5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>9</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">(-4)\cdot9=-36</annotation></semantics></math></p>
+    <p>Значит, нули равны <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math> и <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>.</p>
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> положителен, поэтому ветви направлены вверх. Между нулями парабола ниже оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>. Оба нуля подходят при нестрогом сравнении.</p>
+    <p><img src="images/quadratic-inequalities-06-solution.png" alt="На числовой оси заштрихован отрезок от −4 до 9. Кружки на обоих концах закрашены."></p>
+    <p><strong>Ответ:</strong> В. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in [-4;9]</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-inequalities-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь
+    29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: quadratic-inequalities
+    type: two-roots
+  number: 143

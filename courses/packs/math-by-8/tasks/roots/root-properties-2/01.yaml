@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √2 · √98.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><mn>2</mn></msqrt><mo>⋅</mo><msqrt><mn>98</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2}\cdot\sqrt{98}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        10
+    - id: 2
+      text: >-
+        196
+    - id: 3
+      text: >-
+        14
+      correct: true
+    - id: 4
+      text: >-
+        7
+    - id: 5
+      text: >-
+        13,86
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Запиши произведение двух корней под одним знаком корня. Какое число окажется под ним?
+explanation:
+  text: |
+    Оба подкоренных числа неотрицательны, поэтому произведение корней равно корню из произведения.
+
+    √2 · √98 = √(2 · 98) = √196
+
+    √196 = 14, так как 14 ≥ 0 и 14² = 196.
+
+    Ответ: В. 14.
+  html: |
+    <p>Оба подкоренных числа неотрицательны, поэтому произведение корней равно корню из произведения.</p>
+    <p><math><semantics><mrow><msqrt><mn>2</mn></msqrt><mo>⋅</mo><msqrt><mn>98</mn></msqrt><mo>=</mo><msqrt><mrow><mn>2</mn><mo>⋅</mo><mn>98</mn></mrow></msqrt><mo>=</mo><msqrt><mn>196</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2}\cdot\sqrt{98}=\sqrt{2\cdot98}=\sqrt{196}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>196</mn></msqrt><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">\sqrt{196}=14</annotation></semantics></math>, так как <math><semantics><mrow><mn>14</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">14\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>14</mn><mn>2</mn></msup><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">14^2=196</annotation></semantics></math>.</p>
+    <p>Ответ: В. 14.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 71
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'roots-product-merge'

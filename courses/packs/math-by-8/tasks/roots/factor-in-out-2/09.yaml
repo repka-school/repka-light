@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Внеси множитель под знак корня: (3 − b)√5, если b > 3.
+  html: |
+    <p>Внеси множитель под знак корня: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">(3-b)\sqrt{5}</annotation></semantics></math>, если <math><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">b&gt;3</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √(5(3 − b)²)
+    - id: 2
+      text: >-
+        −√(5(3 − b))
+    - id: 3
+      text: >-
+        −√(25(3 − b)²)
+    - id: 4
+      text: >-
+        −√(5(9 − b²))
+    - id: 5
+      text: >-
+        −√(5(3 − b)²)
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: linear-inequalities
+learning:
+  hint:
+    text: >-
+      Сначала узнай из условия знак двучлена перед корнем. От этого знака зависит, останется ли минус перед корнем.
+explanation:
+  text: |
+    Знак двучлена возьмём из условия. Из b > 3 следует 3 − b < 0.
+
+    Множитель отрицателен, поэтому минус остаётся перед корнем, а под корень идёт квадрат двучлена:
+
+    (3 − b)√5 = −√((3 − b)² · 5) =
+
+    = −√(5(3 − b)²)
+
+    Ответ: Д. −√(5(3 − b)²).
+
+    Проверка: квадрат выражения ((3 − b)√5)² = 5(3 − b)², а квадрат ответа (−√(5(3 − b)²))² = 5(3 − b)². При b > 3 выражение и ответ отрицательны, и квадраты у них равны, значит, они равны.
+  html: |
+    <p>Знак двучлена возьмём из условия. Из <math><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">b&gt;3</annotation></semantics></math> следует <math><semantics><mrow><mn>3</mn><mo>−</mo><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3-b&lt;0</annotation></semantics></math>.</p>
+    <p>Множитель отрицателен, поэтому минус остаётся перед корнем, а под корень идёт квадрат двучлена:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>5</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(3-b)\sqrt{5}=-\sqrt{(3-b)^2\cdot5}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{5(3-b)^2}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{5(3-b)^2}</annotation></semantics></math>.</p>
+    <p>Проверка: квадрат выражения <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">((3-b)\sqrt{5})^2=5(3-b)^2</annotation></semantics></math>, а квадрат ответа <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-\sqrt{5(3-b)^2})^2=5(3-b)^2</annotation></semantics></math>. При <math><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">b&gt;3</annotation></semantics></math> выражение и ответ отрицательны, и квадраты у них равны, значит, они равны.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 145
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'bring-in-sign'

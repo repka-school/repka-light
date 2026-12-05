@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Упрости выражение 91/√13 + 4√13.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>91</mn><msqrt><mn>13</mn></msqrt></mfrac></mstyle><mo>+</mo><mn>4</mn><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">\dfrac{91}{\sqrt{13}}+4\sqrt{13}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        11√13
+      correct: true
+    - id: 2
+      text: >-
+        95√13
+    - id: 3
+      text: >-
+        28√13
+    - id: 4
+      text: >-
+        11√26
+    - id: 5
+      text: >-
+        11
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Домножь числитель и знаменатель дроби на корень из знаменателя.
+  theory:
+    - math-by-8:roots:root-expressions-3:theory-fractions
+explanation:
+  text: |
+    Так как √13 > 0, домножим числитель и знаменатель на √13:
+
+    91/√13 = (91√13)/13 = 7√13
+
+    Сложим коэффициенты при одном и том же корне:
+
+    7√13 + 4√13 = (7 + 4)√13 = 11√13
+
+    Ответ: А. 11√13.
+  html: |
+    <p>Так как <math><semantics><mrow><msqrt><mn>13</mn></msqrt><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{13}&gt;0</annotation></semantics></math>, домножим числитель и знаменатель на <math><semantics><msqrt><mn>13</mn></msqrt><annotation encoding="application/x-tex">\sqrt{13}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>91</mn><msqrt><mn>13</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>91</mn><msqrt><mn>13</mn></msqrt></mrow><mn>13</mn></mfrac></mstyle><mo>=</mo><mn>7</mn><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">\dfrac{91}{\sqrt{13}}=\dfrac{91\sqrt{13}}{13}=7\sqrt{13}</annotation></semantics></math></p>
+    <p>Сложим коэффициенты при одном и том же корне:</p>
+    <p><math><semantics><mrow><mn>7</mn><msqrt><mn>13</mn></msqrt><mo>+</mo><mn>4</mn><msqrt><mn>13</mn></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>13</mn></msqrt><mo>=</mo><mn>11</mn><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">7\sqrt{13}+4\sqrt{13}=(7+4)\sqrt{13}=11\sqrt{13}</annotation></semantics></math></p>
+    <p></p>
+    <p>Ответ: А. <math><semantics><mrow><mn>11</mn><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">11\sqrt{13}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 188
+  extra:
+    topic: roots
+    lesson: root-expressions-3
+    type: rationalize-then-combine

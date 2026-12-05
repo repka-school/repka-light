@@ -1,0 +1,59 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √0,32 · √200.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><mn>0,32</mn></msqrt><mo>⋅</mo><msqrt><mn>200</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{0{,}32}\cdot\sqrt{200}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,8
+    - id: 2
+      text: >-
+        64
+    - id: 3
+      text: >-
+        25
+    - id: 4
+      text: >-
+        32
+    - id: 5
+      text: >-
+        8
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Запиши произведение корней одним корнем и перемножь числа под ним.
+explanation:
+  text: |
+    Оба подкоренных числа неотрицательны, поэтому произведение корней равно корню из произведения.
+
+    √0,32 · √200 = √(0,32 · 200) =
+
+    = √64 = 8
+
+    Ответ: Д. 8.
+  html: |
+    <p>Оба подкоренных числа неотрицательны, поэтому произведение корней равно корню из произведения.</p>
+    <p><math><semantics><mrow><msqrt><mn>0,32</mn></msqrt><mo>⋅</mo><msqrt><mn>200</mn></msqrt><mo>=</mo><msqrt><mrow><mn>0,32</mn><mo>⋅</mo><mn>200</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{0{,}32}\cdot\sqrt{200}=\sqrt{0{,}32\cdot200}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">=\sqrt{64}=8</annotation></semantics></math></p>
+    <p>Ответ: Д. 8.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 72
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'roots-product-merge'

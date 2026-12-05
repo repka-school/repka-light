@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    На единичной сетке ветви параболы направлены вверх. На оси ординат отмечена точка на уровне −4. Вершина расположена на две клетки правее оси ординат и на семь клеток ниже оси абсцисс.
+
+    Какая формула задаёт функцию, изображённую на рисунке?
+  html: |
+    <p><img src="images/graph-algorithm-09-question.png" alt="На единичной сетке ветви параболы направлены вверх. На оси ординат отмечена точка на уровне −4. Вершина расположена на две клетки правее оси ординат и на семь клеток ниже оси абсцисс."></p>
+    <p>Какая формула задаёт функцию, изображённую на рисунке?</p>
+  images:
+  - file: images/graph-algorithm-09-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      y = −0,75x² − 3x − 4
+  - id: 2
+    text: >-
+      y = 0,75x² − 3x + 4
+  - id: 3
+    text: >-
+      y = 0,75x² − 3x − 7
+  - id: 4
+    text: >-
+      y = −0,75x² + 3x + 4
+  - id: 5
+    text: >-
+      y = 0,75x² − 3x − 4
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory-read
+  hint:
+    text: |
+      Посмотри, куда направлены ветви параболы.
+    html: |
+      <p>Посмотри, куда направлены ветви параболы.</p>
+explanation:
+  text: |
+    Ветви направлены вверх, поэтому коэффициент при x² положителен.
+
+    При x = 0 на графике y = −4. В трёхчлене при подстановке нуля остаётся только свободный член. Значит, он равен −4.
+
+    Среди предложенных формул оба признака есть у y = 0,75x² − 3x − 4.
+
+    Ответ: Д. y = 0,75x² − 3x − 4.
+  html: |
+    <p>Ветви направлены вверх, поэтому коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> положителен.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> на графике <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=-4</annotation></semantics></math>. В трёхчлене при подстановке нуля остаётся только свободный член. Значит, он равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math>.</p>
+    <p>Среди предложенных формул оба признака есть у <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,75</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=0{,}75x^2-3x-4</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,75</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=0{,}75x^2-3x-4</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: graph-to-formula
+  number: 69

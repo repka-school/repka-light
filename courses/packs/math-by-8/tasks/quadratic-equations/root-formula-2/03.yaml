@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Реши уравнение √7 · x² + 4x − 3√7 = 0.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{7}\cdot x^2+4x-3\sqrt{7}=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −(3√7)/7; x = √7
+    - id: 2
+      text: >-
+        x = −2√7; x = (6√7)/7
+    - id: 3
+      text: >-
+        x = −7; x = 3
+    - id: 4
+      text: >-
+        x = −7√7; x = 3√7
+    - id: 5
+      text: >-
+        x = −√7; x = (3√7)/7
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:quadratic-equations:root-formula-2:theory-radicals
+  hint:
+    text: >-
+      Прежде чем вычислять дискриминант, упрости произведение первого коэффициента и свободного члена.
+explanation:
+  text: |
+    a = √7, b = 4, c = −3√7
+
+    D = b² − 4ac = 4² − 4 · √7 · (−3√7) =
+
+    = 16 + 12 · 7 = 16 + 84 = 100
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (−b − √D)/(2a) = (−4 − 10)/(2√7) =
+
+    = −14/(2√7) = −7/√7 = −√7
+
+    x₂ = (−b + √D)/(2a) = (−4 + 10)/(2√7) =
+
+    = 6/(2√7) = 3/√7
+
+    Избавимся от корня в знаменателе, умножив числитель и знаменатель на √7:
+
+    x₂ = (3 · √7)/(√7 · √7) = (3√7)/7
+
+    Ответ: Д. x = −√7; x = (3√7)/7.
+
+    Проверка: √7 · (−√7)² + 4 · (−√7) − 3√7 = 7√7 − 4√7 − 3√7 = 0.
+  html: |
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><msqrt><mn>7</mn></msqrt><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>4</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">a=\sqrt{7},\ b=4,\ c=-3\sqrt{7}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><msqrt><mn>7</mn></msqrt><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=4^2-4\cdot\sqrt{7}\cdot(-3\sqrt{7})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>16</mn><mo>+</mo><mn>12</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>16</mn><mo>+</mo><mn>84</mn><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">=16+12\cdot7=16+84=100</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn><mo>−</mo><mn>10</mn></mrow><mrow><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{-4-10}{2\sqrt{7}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>14</mn><mrow><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><msqrt><mn>7</mn></msqrt></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">=-\dfrac{14}{2\sqrt{7}}=-\dfrac{7}{\sqrt{7}}=-\sqrt{7}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn><mo>+</mo><mn>10</mn></mrow><mrow><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{-4+10}{2\sqrt{7}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mrow><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><msqrt><mn>7</mn></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{6}{2\sqrt{7}}=\dfrac{3}{\sqrt{7}}</annotation></semantics></math></p>
+    <p>Избавимся от корня в знаменателе, умножив числитель и знаменатель на <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>⋅</mo><msqrt><mn>7</mn></msqrt></mrow><mrow><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msqrt><mn>7</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><mn>7</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_2=\dfrac{3\cdot\sqrt{7}}{\sqrt{7}\cdot\sqrt{7}}=\dfrac{3\sqrt{7}}{7}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">x=-\sqrt{7}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><mn>7</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{3\sqrt{7}}{7}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>7</mn><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>4</mn><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{7}\cdot(-\sqrt{7})^2+4\cdot(-\sqrt{7})-3\sqrt{7}=7\sqrt{7}-4\sqrt{7}-3\sqrt{7}=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 52
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'root-formula-2'
+    type: 'radical-coefficients'

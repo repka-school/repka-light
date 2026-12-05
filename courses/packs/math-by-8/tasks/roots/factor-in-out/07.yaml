@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Вынеси множитель за знак корня: √(18x⁸y⁶).
+  html: |
+    <p>Вынеси множитель за знак корня: <math><semantics><msqrt><mrow><mn>18</mn><msup><mi>x</mi><mn>8</mn></msup><msup><mi>y</mi><mn>6</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{18x^8y^6}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3x⁴y³√2
+    - id: 2
+      text: >-
+        9x⁴|y³|√2
+    - id: 3
+      text: >-
+        2x⁴|y³|√3
+    - id: 4
+      text: >-
+        3x⁶y⁴√2
+    - id: 5
+      text: >-
+        3x⁴|y³|√2
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Запиши каждую чётную степень буквы квадратом степени с вдвое меньшим показателем и реши, где нужен модуль.
+explanation:
+  text: |
+    Выделим квадраты: 18 = 9 · 2, x⁸ = (x⁴)², y⁶ = (y³)².
+
+    √(18x⁸y⁶) = √(9x⁸y⁶ · 2) =
+
+    = √((3x⁴y³)²) · √2 =
+
+    = |3x⁴y³|√2
+
+    Множитель 3x⁴ неотрицателен, так как x⁴ ≥ 0 при любом x. Поэтому он выходит из-под модуля.
+
+    У y³ тот же знак, что у y, а знак y неизвестен. Поэтому модуль у y³ остаётся:
+
+    |3x⁴y³|√2 = 3x⁴|y³|√2
+
+    Ответ: Д. 3x⁴|y³|√2.
+
+    Проверка: при x = 1, y = −1 выражение √(18 · 1⁸ · (−1)⁶) = √18 = 3√2, а ответ 3 · 1⁴ · |(−1)³| · √2 = 3√2.
+  html: |
+    <p>Выделим квадраты: <math><semantics><mrow><mn>18</mn><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">18=9\cdot2</annotation></semantics></math>, <math><semantics><mrow><msup><mi>x</mi><mn>8</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>4</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^8=(x^4)^2</annotation></semantics></math>, <math><semantics><mrow><msup><mi>y</mi><mn>6</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>y</mi><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y^6=(y^3)^2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>18</mn><msup><mi>x</mi><mn>8</mn></msup><msup><mi>y</mi><mn>6</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><msup><mi>x</mi><mn>8</mn></msup><msup><mi>y</mi><mn>6</mn></msup><mo>⋅</mo><mn>2</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{18x^8y^6}=\sqrt{9x^8y^6\cdot2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msup><mi>x</mi><mn>4</mn></msup><msup><mi>y</mi><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mn>2</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{(3x^4y^3)^2}\cdot\sqrt{2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>|</mi><mn>3</mn><msup><mi>x</mi><mn>4</mn></msup><msup><mi>y</mi><mn>3</mn></msup><mi>|</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">=|3x^4y^3|\sqrt{2}</annotation></semantics></math></p>
+    <p>Множитель <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">3x^4</annotation></semantics></math> неотрицателен, так как <math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^4\ge0</annotation></semantics></math> при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Поэтому он выходит из-под модуля.</p>
+    <p>У <math><semantics><msup><mi>y</mi><mn>3</mn></msup><annotation encoding="application/x-tex">y^3</annotation></semantics></math> тот же знак, что у <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>, а знак <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> неизвестен. Поэтому модуль у <math><semantics><msup><mi>y</mi><mn>3</mn></msup><annotation encoding="application/x-tex">y^3</annotation></semantics></math> остаётся:</p>
+    <p><math><semantics><mrow><mi>|</mi><mn>3</mn><msup><mi>x</mi><mn>4</mn></msup><msup><mi>y</mi><mn>3</mn></msup><mi>|</mi><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>4</mn></msup><mi>|</mi><msup><mi>y</mi><mn>3</mn></msup><mi>|</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">|3x^4y^3|\sqrt{2}=3x^4|y^3|\sqrt{2}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>4</mn></msup><mi>|</mi><msup><mi>y</mi><mn>3</mn></msup><mi>|</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">3x^4|y^3|\sqrt{2}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>, <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=-1</annotation></semantics></math> выражение <math><semantics><mrow><msqrt><mrow><mn>18</mn><mo>⋅</mo><msup><mn>1</mn><mn>8</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>6</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>18</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{18\cdot1^8\cdot(-1)^6}=\sqrt{18}=3\sqrt{2}</annotation></semantics></math>, а ответ <math><semantics><mrow><mn>3</mn><mo>⋅</mo><msup><mn>1</mn><mn>4</mn></msup><mo>⋅</mo><mi>|</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mi>|</mi><mo>⋅</mo><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">3\cdot1^4\cdot|(-1)^3|\cdot\sqrt{2}=3\sqrt{2}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 130
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-letters'

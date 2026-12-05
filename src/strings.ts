@@ -72,6 +72,7 @@ export const t = {
   landingAll: "Все курсы",
   landingCurrent: (title: string) => `Начатый курс: «${title}»`,
   landingNote: "Начать можно сразу. Результаты сохраняются в этом браузере.",
+  landingSubjects: "Предметы",
   /** What there is to practise: «3 курса · 48 заданий · 6 уроков · 2–4 класс»; a single course is not counted. */
   landingReach: (courses: number, tasks: number, lessons: number, grades: string[]): string =>
     [courses > 1 ? count(courses, courseForms) : "", tasks ? count(tasks, taskForms) : "", count(lessons, lessonForms), gradesLine(grades)].filter(Boolean).join(" · "),
@@ -101,6 +102,18 @@ export const t = {
   continueCourse: "Продолжить",
   startedCourses: "Начатые курсы",
   otherCourses: "Другие курсы",
+  /** The subjects the course list files courses under, by their key in the course files. */
+  subject: (key: string) => (({ math: "Математика", english: "Английский язык" }) as Record<string, string>)[key] ?? (key ? key : "Другое"),
+  filterSubject: "Предмет",
+  filterGrade: "Классы",
+  minGrade: "Минимальный класс",
+  maxGrade: "Максимальный класс",
+  resetGrade: "Сбросить диапазон классов",
+  allSubjects: "Все предметы",
+  gradeName: (grade: string) => `${grade} класс`,
+  /** Under a pack's title in the course list: «5 курсов · 1–3 класс». */
+  groupMeta: (courses: number, grades: string[]) => [count(courses, courseForms), gradesLine(grades)].filter(Boolean).join(" · "),
+  catalogNothing: "Здесь все курсы уже начаты.",
   courseFinished: "Пройден",
   tasks: (n: number) => count(n, taskForms),
   lessonsCount: (n: number) => count(n, lessonForms),
@@ -120,6 +133,8 @@ export const t = {
   topicsCount: (n: number) => count(n, topicForms),
   /** Under the number of topics in a program's ring. */
   programPlanned: "в плане",
+  inProgram: "в программе",
+  openProgram: "Открыть программу",
   programNoLessons: "Уроков пока нет",
   programPlanText: "Это план программы. Открой тему и посмотри, что в неё входит.",
   programTopics: "Темы программы",

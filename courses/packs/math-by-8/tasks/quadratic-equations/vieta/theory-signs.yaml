@@ -1,0 +1,43 @@
+kind: theory
+status: active
+question:
+  text: |
+    Произведение двух корней положительно, а сумма отрицательна. Могут ли оба корня быть положительными? Знаки совпадают, иначе произведение было бы отрицательным. Два положительных числа при сложении дали бы положительное число. Значит, оба корня отрицательны.
+
+    Чтобы узнать знаки корней уравнения ax² + bx + c = 0, действуй так.
+
+    1) Проверь дискриминант. При D > 0 есть два различных корня.
+
+    2) Найди произведение x₁x₂ = c/a. Если оно положительно, знаки корней одинаковы. Если отрицательно, знаки разные. Если произведение равно нулю, один из корней равен нулю.
+
+    3) Найди сумму x₁ + x₂ = −b/a. У корней одного знака сумма имеет тот же знак. У корней разных знаков сумма принимает знак корня с большим модулем. Когда модули равны, сумма равна нулю.
+
+    Например, уравнение x² − 8x − 11 = 0 имеет два корня, поскольку D = (−8)² − 4 · 1 · (−11) = 108 > 0. Их произведение равно −11, значит, знаки разные. Сумма равна 8. Положительный корень дальше от нуля, иначе сумма не была бы положительной.
+
+    Почему формулы Виета работают? У корней x₁ = (−b − √D)/(2a) и x₂ = (−b + √D)/(2a) одинаковый знаменатель. При сложении числителей противоположные слагаемые −√D и +√D дают нуль. В числителе остаётся −b − b = −2b. Получается x₁ + x₂ = −2b/(2a) = −b/a.
+
+    При умножении числителей получается разность квадратов b² − D. Подставь D = b² − 4ac и получишь b² − (b² − 4ac) = 4ac. Знаменатель равен (2a)², поэтому x₁x₂ = 4ac/(4a²) = c/a.
+
+    Обрати внимание: положительная сумма возможна и у двух положительных корней, и у корней разных знаков.
+
+    Запомни: произведение двух ненулевых корней показывает, совпадают ли их знаки, а сумма определяет их общий знак или знак корня с большим модулем.
+  html: |
+    <p>Произведение двух корней положительно, а сумма отрицательна. Могут ли оба корня быть положительными? Знаки совпадают, иначе произведение было бы отрицательным. Два положительных числа при сложении дали бы положительное число. Значит, оба корня отрицательны.</p>
+    <p>Чтобы узнать знаки корней уравнения <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math>, действуй так.</p>
+    <p>1) Проверь дискриминант. При <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math> есть два различных корня.</p>
+    <p>2) Найди произведение <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mi>c</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">x_1x_2=\frac{c}{a}</annotation></semantics></math>. Если оно положительно, знаки корней одинаковы. Если отрицательно, знаки разные. Если произведение равно нулю, один из корней равен нулю.</p>
+    <p>3) Найди сумму <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mi>b</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">x_1+x_2=-\frac{b}{a}</annotation></semantics></math>. У корней одного знака сумма имеет тот же знак. У корней разных знаков сумма принимает знак корня с большим модулем. Когда модули равны, сумма равна нулю.</p>
+    <p>Например, уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>11</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-8x-11=0</annotation></semantics></math> имеет два корня, поскольку <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>108</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=(-8)^2-4\cdot1\cdot(-11)=108&gt;0</annotation></semantics></math>. Их произведение равно −11, значит, знаки разные. Сумма равна 8. Положительный корень дальше от нуля, иначе сумма не была бы положительной.</p>
+    <p>Почему формулы Виета работают? У корней <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">x_1=\frac{-b-\sqrt{D}}{2a}</annotation></semantics></math> и <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">x_2=\frac{-b+\sqrt{D}}{2a}</annotation></semantics></math> одинаковый знаменатель. При сложении числителей противоположные слагаемые <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mi>D</mi></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{D}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">+</mo><msqrt><mi>D</mi></msqrt></mrow><annotation encoding="application/x-tex">+\sqrt{D}</annotation></semantics></math> дают нуль. В числителе остаётся <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>b</mi><mo>−</mo><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>b</mi></mrow><annotation encoding="application/x-tex">-b-b=-2b</annotation></semantics></math>. Получается <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2</mn><mi>b</mi></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mi>b</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">x_1+x_2=\frac{-2b}{2a}=-\frac{b}{a}</annotation></semantics></math>.</p>
+    <p>При умножении числителей получается разность квадратов <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">b^2-D</annotation></semantics></math>. Подставь <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">D=b^2-4ac</annotation></semantics></math> и получишь <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">b^2-(b^2-4ac)=4ac</annotation></semantics></math>. Знаменатель равен <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(2a)^2</annotation></semantics></math>, поэтому <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>4</mn><mi>a</mi><mi>c</mi></mrow><mrow><mn>4</mn><msup><mi>a</mi><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mfrac><mi>c</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">x_1x_2=\frac{4ac}{4a^2}=\frac{c}{a}</annotation></semantics></math>.</p>
+    <p>Обрати внимание: положительная сумма возможна и у двух положительных корней, и у корней разных знаков.</p>
+    <p>Запомни: произведение двух ненулевых корней показывает, совпадают ли их знаки, а сумма определяет их общий знак или знак корня с большим модулем.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: vieta
+learning:
+  title: Как узнать знаки двух корней
+  subject: math

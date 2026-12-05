@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √((−2) · 49 · (−50)).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>49</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>50</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{(-2)\cdot49\cdot(-50)}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        70
+      correct: true
+    - id: 2
+      text: >-
+        −70
+    - id: 3
+      text: >-
+        490
+    - id: 4
+      text: >-
+        4900
+    - id: 5
+      text: >-
+        выражение не имеет смысла
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Сосчитай, сколько множителей под корнем отрицательны, и определи знак произведения. Потом найди два множителя, произведение которых — квадрат.
+explanation:
+  text: |
+    Отрицательных множителей два, поэтому произведение положительно и выражение имеет смысл. Произведение двух отрицательных чисел равно произведению противоположных им чисел:
+
+    (−2) · 49 · (−50) = 2 · 49 · 50
+
+    Ни 2, ни 50 не квадрат, а их произведение — квадрат. Переставим множители так, чтобы 2 и 50 стояли рядом:
+
+    √((−2) · 49 · (−50)) =
+
+    = √(2 · 50 · 49) =
+
+    = √(100 · 49) =
+
+    Множители положительны, поэтому корень из произведения равен произведению корней:
+
+    = √100 · √49 = 10 · 7 = 70
+
+    Ответ: А. 70.
+  html: |
+    <p>Отрицательных множителей два, поэтому произведение положительно и выражение имеет смысл. Произведение двух отрицательных чисел равно произведению противоположных им чисел:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>49</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>50</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>49</mn><mo>⋅</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">(-2)\cdot49\cdot(-50)=2\cdot49\cdot50</annotation></semantics></math></p>
+    <p>Ни 2, ни 50 не квадрат, а их произведение — квадрат. Переставим множители так, чтобы 2 и 50 стояли рядом:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>49</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>50</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(-2)\cdot49\cdot(-50)}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>2</mn><mo>⋅</mo><mn>50</mn><mo>⋅</mo><mn>49</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{2\cdot50\cdot49}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>100</mn><mo>⋅</mo><mn>49</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{100\cdot49}=</annotation></semantics></math></p>
+    <p>Множители положительны, поэтому корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>100</mn></msqrt><mo>⋅</mo><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>10</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>70</mn></mrow><annotation encoding="application/x-tex">=\sqrt{100}\cdot\sqrt{49}=10\cdot7=70</annotation></semantics></math></p>
+    <p>Ответ: А. 70.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 89
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'root-negative-factors'

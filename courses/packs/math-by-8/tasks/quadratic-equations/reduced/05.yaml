@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Реши уравнение x² − 4,6x + 5,29 = 0.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4,6</mn><mi>x</mi><mo>+</mo><mn>5,29</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-4{,}6x+5{,}29=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = 2,3
+      correct: true
+    - id: 2
+      text: >-
+        x = −2,3
+    - id: 3
+      text: >-
+        x = 4,6
+    - id: 4
+      text: >-
+        x = 5,29
+    - id: 5
+      text: >-
+        x = 0
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:reduced:theory-square
+  hint:
+    text: |
+      Сравни свободный член с квадратом половины коэффициента при x.
+    html: |
+      <p>Сравни свободный член с квадратом половины коэффициента при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Выделим квадрат двучлена: x² − 4,6x = −5,29
+
+    Половина коэффициента при x равна −2,3. Прибавим 2,3² к обеим частям:
+
+    x² − 4,6x + 2,3² = −5,29 + 2,3²
+
+    (x − 2,3)² = −5,29 + 5,29 = 0
+
+    Квадрат равен нулю, только когда равно нулю его основание, поэтому корень один:
+
+    x − 2,3 = 0
+
+    x = 2,3
+
+    Ответ: А. x = 2,3.
+
+    Проверка: 2,3² − 4,6 · 2,3 + 5,29 = 5,29 − 10,58 + 5,29 = 0.
+  html: |
+    <p>Выделим квадрат двучлена: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4,6</mn><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5,29</mn></mrow><annotation encoding="application/x-tex">x^2-4{,}6x=-5{,}29</annotation></semantics></math></p>
+    <p>Половина коэффициента при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равна −2,3. Прибавим <math><semantics><msup><mn>2,3</mn><mn>2</mn></msup><annotation encoding="application/x-tex">2{,}3^2</annotation></semantics></math> к обеим частям:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4,6</mn><mi>x</mi><mo>+</mo><msup><mn>2,3</mn><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5,29</mn><mo>+</mo><msup><mn>2,3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^2-4{,}6x+2{,}3^2=-5{,}29+2{,}3^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5,29</mn><mo>+</mo><mn>5,29</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-2{,}3)^2=-5{,}29+5{,}29=0</annotation></semantics></math></p>
+    <p>Квадрат равен нулю, только когда равно нулю его основание, поэтому корень один:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>−</mo><mn>2,3</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x-2{,}3=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2,3</mn></mrow><annotation encoding="application/x-tex">x=2{,}3</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2,3</mn></mrow><annotation encoding="application/x-tex">x=2{,}3</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mn>2,3</mn><mn>2</mn></msup><mo>−</mo><mn>4,6</mn><mo>⋅</mo><mn>2,3</mn><mo>+</mo><mn>5,29</mn><mo>=</mo><mn>5,29</mn><mo>−</mo><mn>10,58</mn><mo>+</mo><mn>5,29</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2{,}3^2-4{,}6\cdot2{,}3+5{,}29=5{,}29-10{,}58+5{,}29=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 61
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'reduced'
+    type: 'solve-monic-square'

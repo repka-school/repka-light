@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Найди объединение отрезка [41; 49] и интервала (62; 73).
+  html: |
+    <p>Найди объединение отрезка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>41</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>49</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[41;\,49]</annotation></semantics></math> и интервала <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>62</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>73</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(62;\,73)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[41; 73)'
+  - id: 2
+    text: '[41; 49) ∪ (62; 73)'
+  - id: 3
+    text: '[41; 49] ∪ [62; 73)'
+  - id: 4
+    text: '[41; 49] ∪ (62; 73)'
+    correct: true
+  - id: 5
+    text: (49; 62)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Отметь оба промежутка на прямой и проверь, есть ли между ними пропуск.
+  theory:
+  - math-by-8:roots:interval-operations:theory-union
+explanation:
+  text: |
+    Отрезок заканчивается у 49, а интервал начинается у 62. Между ними остаётся пропуск.
+
+    Над прямой отрезок от 41 до 49 с закрашенными концами, под ней интервал от 62 до 73 с пустыми кружками. На нижней прямой эти части разделены пропуском.
+
+    Запишем их через знак ∪, сохраняя квадратные скобки у отрезка и круглые у интервала.
+
+    Ответ: Г. [41; 49] ∪ (62; 73).
+  html: |
+    <p>Отрезок заканчивается у <math><semantics><mn>49</mn><annotation encoding="application/x-tex">49</annotation></semantics></math>, а интервал начинается у <math><semantics><mn>62</mn><annotation encoding="application/x-tex">62</annotation></semantics></math>. Между ними остаётся пропуск.</p>
+    <p><img src="images/interval-operations-11-solution.png" alt="Над прямой отрезок от 41 до 49 с закрашенными концами, под ней интервал от 62 до 73 с пустыми кружками. На нижней прямой эти части разделены пропуском."></p>
+    <p>Запишем их через знак <math><semantics><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">∪</mo><annotation encoding="application/x-tex">\cup</annotation></semantics></math>, сохраняя квадратные скобки у отрезка и круглые у интервала.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>41</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>49</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>62</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>73</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">[41;\,49] \cup (62;\,73)</annotation></semantics></math>.</p>
+  images:
+  - file: images/interval-operations-11-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: interval-union
+  number: 263

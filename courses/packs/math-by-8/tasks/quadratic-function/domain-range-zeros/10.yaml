@@ -1,0 +1,101 @@
+status: active
+question:
+  text: |
+    При каком значении t график функции y = (2t + 1)x² + 6x + 6 касается оси абсцисс?
+  html: |
+    <p>При каком значении <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>t</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=(2t+1)x^2+6x+6</annotation></semantics></math> касается оси абсцисс?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −0,5
+  - id: 2
+    text: >-
+      1,5
+  - id: 3
+    text: >-
+      −0,25
+  - id: 4
+    text: >-
+      0,75
+  - id: 5
+    text: >-
+      0,25
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory-zeros
+  - math-by-8:quadratic-equations:discriminant:theory-parameter
+  hint:
+    text: |
+      Как связан дискриминант квадратного уравнения с касанием оси абсцисс?
+explanation:
+  text: |
+    Квадратный член исчезает, когда его коэффициент равен нулю.
+
+    2t + 1 = 0
+
+    2t = −1
+
+    t = −0,5
+
+    При таком значении t прямая y = 6x + 6 пересекает ось абсцисс в точке (−1; 0). При остальных значениях t график — парабола. Касание означает, что дискриминант равен нулю.
+
+    6² − 4(2t + 1) · 6 = 0
+
+    36 − 24(2t + 1) = 0
+
+    12 − 48t = 0
+
+    t = 12/48 = 0,25
+
+    При t = 0,25 старший коэффициент равен 2 · 0,25 + 1 = 1,5. Выделим полный квадрат.
+
+    y = 1,5x² + 6x + 6
+
+    y = 1,5(x² + 4x + 4)
+
+    y = 1,5(x + 2)²
+
+    Вершина этой параболы лежит в точке (−2; 0) на оси абсцисс.
+
+    Парабола с ветвями вверх касается оси абсцисс в отмеченной точке (−2; 0).
+
+    Ответ: Д. 0,25.
+  html: |
+    <p>Квадратный член исчезает, когда его коэффициент равен нулю.</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>t</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2t+1=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2t=-1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">t=-0{,}5</annotation></semantics></math></p>
+    <p>При таком значении <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=6x+6</annotation></semantics></math> пересекает ось абсцисс в точке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-1;0)</annotation></semantics></math>. При остальных значениях <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> график — парабола. Касание означает, что дискриминант равен нулю.</p>
+    <p><math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>t</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">6^2-4(2t+1)\cdot6=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>36</mn><mo>−</mo><mn>24</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>t</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">36-24(2t+1)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>12</mn><mo>−</mo><mn>48</mn><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">12-48t=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>t</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12</mn><mn>48</mn></mfrac></mstyle><mo>=</mo><mn>0,25</mn></mrow><annotation encoding="application/x-tex">t=\dfrac{12}{48}=0{,}25</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0,25</mn></mrow><annotation encoding="application/x-tex">t=0{,}25</annotation></semantics></math> старший коэффициент равен <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>0,25</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">2\cdot0{,}25+1=1{,}5</annotation></semantics></math>. Выделим полный квадрат.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>1,5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=1{,}5x^2+6x+6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>1,5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=1{,}5(x^2+4x+4)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>1,5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=1{,}5(x+2)^2</annotation></semantics></math></p>
+    <p>Вершина этой параболы лежит в точке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;0)</annotation></semantics></math> на оси абсцисс.</p>
+    <p><img src="images/domain-range-zeros-10-solution.png" alt="Парабола с ветвями вверх касается оси абсцисс в отмеченной точке (−2; 0)."></p>
+    <p>Ответ: Д. <math><semantics><mn>0,25</mn><annotation encoding="application/x-tex">0{,}25</annotation></semantics></math>.</p>
+  images:
+  - file: images/domain-range-zeros-10-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования
+    Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: parameter-tangency
+  number: 94

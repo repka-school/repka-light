@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    У выпуклого многоугольника все стороны равны 7 см, а сумма углов равна 1620°. Найди периметр многоугольника.
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        49 см
+    - id: 2
+      text: >-
+        63 см
+    - id: 3
+      text: >-
+        70 см
+    - id: 4
+      text: >-
+        84 см
+    - id: 5
+      text: >-
+        77 см
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+  - subject: math
+    concept: area-perimeter
+learning:
+  hint:
+    text: >-
+      Сначала найди по сумме углов, сколько у многоугольника сторон.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory
+explanation:
+  text: |
+    Сначала найдём число сторон. Обозначим его буквой n. Сумма углов выпуклого n-угольника равна 180° · (n − 2), а по условию она равна 1620°:
+
+    180° · (n − 2) = 1620°
+
+    Разделим обе части на 180°:
+
+    n − 2 = 1620° : 180° = 162 : 18 = 9
+
+    n = 9 + 2 = 11
+
+    У многоугольника 11 сторон, и каждая равна 7 см. Периметр P — сумма длин всех сторон, в сантиметрах:
+
+    P = 7 · 11 = 77
+
+    Ответ: Д. 77 см.
+
+    Проверка: 180° · (11 − 2) = 180° · 9 = 1620°.
+  html: |
+    <p>Сначала найдём число сторон. Обозначим его буквой <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>. Сумма углов выпуклого <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольника равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)</annotation></semantics></math>, а по условию она равна 1620°:</p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>1620</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)=1620^\circ</annotation></semantics></math></p>
+    <p>Разделим обе части на 180°:</p>
+    <p><math><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn><mo>=</mo><msup><mn>1620</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>=</mo><mn>162</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>18</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">n-2=1620^\circ:180^\circ=162:18=9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><mn>9</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">n=9+2=11</annotation></semantics></math></p>
+    <p>У многоугольника 11 сторон, и каждая равна 7 см. Периметр <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> — сумма длин всех сторон, в сантиметрах:</p>
+    <p><math><semantics><mrow><mi>P</mi><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">P=7\cdot11=77</annotation></semantics></math></p>
+    <p>Ответ: Д. 77 см.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mn>9</mn><mo>=</mo><msup><mn>1620</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(11-2)=180^\circ\cdot9=1620^\circ</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 5
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'equal-sides-perimeter'

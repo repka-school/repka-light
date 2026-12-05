@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Сумма квадратов выражений x − 8 и x + 8 равна 578. При каких значениях x это возможно?
+  html: |
+    <p>Сумма квадратов выражений <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x-8</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x+8</annotation></semantics></math> равна 578. При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> это возможно?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −17; x = 17
+    - id: 2
+      text: >-
+        Таких значений нет
+    - id: 3
+      text: >-
+        x = −15; x = 15
+      correct: true
+    - id: 4
+      text: >-
+        x = −225; x = 225
+    - id: 5
+      text: >-
+        x = 15
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory-model
+  hint:
+    text: >-
+      Запиши квадрат каждого выражения со скобками.
+explanation:
+  text: |
+    По условию (x − 8)² + (x + 8)² = 578
+
+    x² − 16x + 64 + x² + 16x + 64 = 578
+
+    2x² + 128 = 578
+
+    2x² = 578 − 128
+
+    2x² = 450
+
+    x² = 225
+
+    Так как 225 > 0, уравнение имеет два корня:
+
+    x₁ = −√225 = −15
+
+    x₂ = √225 = 15
+
+    Ответ: В. x = −15; x = 15.
+
+    Проверка: при x = 15 сумма равна 7² + 23² = 49 + 529 = 578, при x = −15 она равна (−23)² + (−7)² = 529 + 49 = 578.
+  html: |
+    <p>По условию <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>578</mn></mrow><annotation encoding="application/x-tex">(x-8)^2+(x+8)^2=578</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>64</mn><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>64</mn><mo>=</mo><mn>578</mn></mrow><annotation encoding="application/x-tex">x^2-16x+64+x^2+16x+64=578</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>128</mn><mo>=</mo><mn>578</mn></mrow><annotation encoding="application/x-tex">2x^2+128=578</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>578</mn><mo>−</mo><mn>128</mn></mrow><annotation encoding="application/x-tex">2x^2=578-128</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>450</mn></mrow><annotation encoding="application/x-tex">2x^2=450</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">x^2=225</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>225</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">225&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>225</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{225}=-15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>225</mn></msqrt><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x_2=\sqrt{225}=15</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x=-15</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x=15</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x=15</annotation></semantics></math> сумма равна <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>+</mo><msup><mn>23</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mo>+</mo><mn>529</mn><mo>=</mo><mn>578</mn></mrow><annotation encoding="application/x-tex">7^2+23^2=49+529=578</annotation></semantics></math>, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x=-15</annotation></semantics></math> она равна <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>529</mn><mo>+</mo><mn>49</mn><mo>=</mo><mn>578</mn></mrow><annotation encoding="application/x-tex">(-23)^2+(-7)^2=529+49=578</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 24
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'equal-expression-values'

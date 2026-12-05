@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    (8√6 · √15)/(3√5 · √8)
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><mfrac><mrow><mn>8</mn><msqrt><mn>6</mn></msqrt><mo>⋅</mo><msqrt><mn>15</mn></msqrt></mrow><mrow><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>⋅</mo><msqrt><mn>8</mn></msqrt></mrow></mfrac><annotation encoding="application/x-tex">\frac{8\sqrt{6}\cdot\sqrt{15}}{3\sqrt{5}\cdot\sqrt{8}}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3/2
+    - id: 2
+      text: >-
+        6
+    - id: 3
+      text: >-
+        12
+    - id: 4
+      text: >-
+        4
+      correct: true
+    - id: 5
+      text: >-
+        9/16
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Запиши коэффициенты отдельной дробью, а все корни собери под один корень.
+explanation:
+  text: |
+    Запишем коэффициенты отдельной дробью, а корни соберём под один корень:
+
+    (8√6 · √15)/(3√5 · √8) =
+
+    = (8/3) · √((6 · 15)/(5 · 8)) =
+
+    Сократим 15 и 5 на 5:
+
+    = (8/3) · √((6 · 3)/8) =
+
+    = (8/3) · √(18/8) = (8/3) · √(9/4) =
+
+    = (8/3) · (3/2) = 24/6 = 4
+
+    Ответ: Г. 4.
+  html: |
+    <p>Запишем коэффициенты отдельной дробью, а корни соберём под один корень:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>8</mn><msqrt><mn>6</mn></msqrt><mo>⋅</mo><msqrt><mn>15</mn></msqrt></mrow><mrow><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>⋅</mo><msqrt><mn>8</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{8\sqrt{6}\cdot\sqrt{15}}{3\sqrt{5}\cdot\sqrt{8}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mo>⋅</mo><mn>15</mn></mrow><mrow><mn>5</mn><mo>⋅</mo><mn>8</mn></mrow></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{8}{3}\cdot\sqrt{\dfrac{6\cdot15}{5\cdot8}}=</annotation></semantics></math></p>
+    <p>Сократим 15 и 5 на 5:</p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mo>⋅</mo><mn>3</mn></mrow><mn>8</mn></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{8}{3}\cdot\sqrt{\dfrac{6\cdot3}{8}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>18</mn><mn>8</mn></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>4</mn></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{8}{3}\cdot\sqrt{\dfrac{18}{8}}=\dfrac{8}{3}\cdot\sqrt{\dfrac{9}{4}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>24</mn><mn>6</mn></mfrac></mstyle><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">=\dfrac{8}{3}\cdot\dfrac{3}{2}=\dfrac{24}{6}=4</annotation></semantics></math></p>
+    <p>Ответ: Г. 4.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 82
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'roots-fraction-simplify'

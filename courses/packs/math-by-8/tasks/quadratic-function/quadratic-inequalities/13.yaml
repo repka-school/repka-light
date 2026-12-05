@@ -1,0 +1,92 @@
+status: active
+question:
+  text: |
+    Найди все целые решения неравенства 3x² − 21 < 0.
+  html: |
+    <p>Найди все целые решения неравенства <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>21</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x^2-21&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −3; −2; −1; 0; 1; 2; 3
+  - id: 2
+    text: 0; 1; 2
+  - id: 3
+    text: −2; −1; 0; 1; 2
+    correct: true
+  - id: 4
+    text: −2; −1; 1; 2
+  - id: 5
+    text: −1; 0; 1
+explanation:
+  text: |
+    3x² < 21
+
+    x² < 21/3 = 7
+
+    Найдём границы из уравнения x² = 7:
+
+    x₁ = −√7
+
+    x₂ = √7
+
+    Квадрат меньше 7 между этими границами:
+
+    −√7 < x < √7
+
+    Сравним 7 с квадратами соседних целых чисел:
+
+    2² = 4 < 7 < 9 = 3²
+
+    2 < √7 < 3
+
+    −3 < −√7 < −2
+
+    Пустые точки −√7 и √7 лежат между делениями −3 и −2, 2 и 3 соответственно. Штриховка покрывает деления −2, −1, 0, 1 и 2.
+
+    Наименьшее целое внутри интервала равно −2, наибольшее равно 2. Подходят все целые от −2 до 2 включительно.
+
+    Ответ: В. −2; −1; 0; 1; 2.
+
+    Проверка: при x = −2 левая часть равна 3 · (−2)² − 21 = 12 − 21 = −9 < 0.
+  html: |
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">3x^2&lt;21</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>21</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x^2&lt;\dfrac{21}{3}=7</annotation></semantics></math></p>
+    <p>Найдём границы из уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x^2=7</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{7}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">x_2=\sqrt{7}</annotation></semantics></math></p>
+    <p>Квадрат меньше 7 между этими границами:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{7}&lt;x&lt;\sqrt{7}</annotation></semantics></math></p>
+    <p>Сравним 7 с квадратами соседних целых чисел:</p>
+    <p><math><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><mo>&lt;</mo><mn>7</mn><mo>&lt;</mo><mn>9</mn><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^2=4&lt;7&lt;9=3^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mo>&lt;</mo><msqrt><mn>7</mn></msqrt><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">2&lt;\sqrt{7}&lt;3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-3&lt;-\sqrt{7}&lt;-2</annotation></semantics></math></p>
+    <p><img src="images/quadratic-inequalities-13-solution.png" alt="Пустые точки −√7 и √7 лежат между делениями −3 и −2, 2 и 3 соответственно. Штриховка покрывает деления −2, −1, 0, 1 и 2."></p>
+    <p>Наименьшее целое внутри интервала равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>, наибольшее равно 2. Подходят все целые от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> до 2 включительно.</p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mn>0</mn><mo separator="true">;</mo><mn>1</mn><mo separator="true">;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2;-1;0;1;2</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math> левая часть равна <math><semantics><mrow><mn>3</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>21</mn><mo>=</mo><mn>12</mn><mo>−</mo><mn>21</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3\cdot(-2)^2-21=12-21=-9&lt;0</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-inequalities-13-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:quadratic-equations:incomplete:theory-roots
+  - math-by-8:quadratic-function:quadratic-inequalities:theory-roots
+  - math-by-8:roots:real-order:theory
+  hint:
+    text: Перенеси свободный член вправо, чтобы слева осталось слагаемое с квадратом.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: quadratic-inequalities
+    type: integer-list
+  number: 150

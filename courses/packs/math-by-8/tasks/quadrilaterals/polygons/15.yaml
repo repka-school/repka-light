@@ -1,0 +1,92 @@
+status: active
+question:
+  text: |
+    Четырёхугольник ABCD начертили на клетчатой бумаге, но вершина D оказалась за краем листа. Найди ∠D.
+
+    Клетчатый лист 6 на 6 клеток. Сторона AB идёт вверх вправо по диагоналям четырёх клеток, сторона BC — вниз по линии сетки на 4 клетки. От вершины A сторона идёт вниз вправо по диагонали клетки до нижнего края листа, от вершины C сторона идёт вниз влево по диагонали клетки до нижнего края листа.
+  html: |
+    <p>Четырёхугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> начертили на клетчатой бумаге, но вершина <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> оказалась за краем листа. Найди <math><semantics><mrow><mi>∠</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">\angle D</annotation></semantics></math>.</p>
+    <p><img src="images/polygons-15-question.png" alt="Клетчатый лист 6 на 6 клеток. Сторона AB идёт вверх вправо по диагоналям четырёх клеток, сторона BC — вниз по линии сетки на 4 клетки. От вершины A сторона идёт вниз вправо по диагонали клетки до нижнего края листа, от вершины C сторона идёт вниз влево по диагонали клетки до нижнего края листа."></p>
+  images:
+    - file: images/polygons-15-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        135°
+    - id: 2
+      text: >-
+        270°
+    - id: 3
+      text: >-
+        90°
+      correct: true
+    - id: 4
+      text: >-
+        180°
+    - id: 5
+      text: >-
+        225°
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+  - subject: math
+    concept: grid-geometry
+learning:
+  hint:
+    text: >-
+      Определи по клеткам углы при вершинах A, B и C: какие стороны идут по линиям сетки, а какие — по диагоналям клеток.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory-quadrilateral
+explanation:
+  text: |
+    Углы при вершинах A, B и C прочитаем по клеткам. Диагональ клетки делит прямой угол клетки пополам, поэтому она образует с линией сетки угол 45°.
+
+    У вершины A стороны AB и AD идут по диагоналям клеток вверх вправо и вниз вправо. Каждая образует с горизонтальной линией сетки угол 45°:
+
+    ∠A = 45° + 45° = 90°
+
+    У вершины B сторона BC идёт вниз по линии сетки, а BA — вниз влево по диагоналям клеток. Диагональ образует с линией сетки угол 45°, поэтому ∠B = 45°.
+
+    У вершины C луч CB идёт вверх по линии сетки. От него до горизонтальной линии сетки — прямой угол, а от горизонтальной линии до диагонали CD — ещё 45°:
+
+    ∠C = 90° + 45° = 135°
+
+    Тот же лист. У вершины A значок прямого угла, у вершины B дуга с числом 45°, у вершины C дуга с числом 135°. Стороны от A и от C продолжены пунктиром за нижний край листа до точки D, угол D отмечен цветной дугой.
+
+    Сумма углов четырёхугольника равна 360°:
+
+    ∠A + ∠B + ∠C = 90° + 45° + 135° =
+
+    = 135° + 135° = 270°
+
+    ∠D = 360° − 270° = 90°
+
+    Ответ: В. 90°.
+  html: |
+    <p>Углы при вершинах <math><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>, <math><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> и <math><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> прочитаем по клеткам. Диагональ клетки делит прямой угол клетки пополам, поэтому она образует с линией сетки угол <math><semantics><msup><mn>45</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">45^\circ</annotation></semantics></math>.</p>
+    <p>У вершины <math><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> стороны <math><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> и <math><semantics><mrow><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AD</annotation></semantics></math> идут по диагоналям клеток вверх вправо и вниз вправо. Каждая образует с горизонтальной линией сетки угол <math><semantics><msup><mn>45</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">45^\circ</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>A</mi><mo>=</mo><msup><mn>45</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>45</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle A=45^\circ+45^\circ=90^\circ</annotation></semantics></math></p>
+    <p>У вершины <math><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> сторона <math><semantics><mrow><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">BC</annotation></semantics></math> идёт вниз по линии сетки, а <math><semantics><mrow><mi>B</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">BA</annotation></semantics></math> — вниз влево по диагоналям клеток. Диагональ образует с линией сетки угол <math><semantics><msup><mn>45</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">45^\circ</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>∠</mi><mi>B</mi><mo>=</mo><msup><mn>45</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle B=45^\circ</annotation></semantics></math>.</p>
+    <p>У вершины <math><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> луч <math><semantics><mrow><mi>C</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">CB</annotation></semantics></math> идёт вверх по линии сетки. От него до горизонтальной линии сетки — прямой угол, а от горизонтальной линии до диагонали <math><semantics><mrow><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">CD</annotation></semantics></math> — ещё <math><semantics><msup><mn>45</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">45^\circ</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>C</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>45</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>135</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle C=90^\circ+45^\circ=135^\circ</annotation></semantics></math></p>
+    <p><img src="images/polygons-15-solution.png" alt="Тот же лист. У вершины A значок прямого угла, у вершины B дуга с числом 45°, у вершины C дуга с числом 135°. Стороны от A и от C продолжены пунктиром за нижний край листа до точки D, угол D отмечен цветной дугой."></p>
+    <p>Сумма углов четырёхугольника равна <math><semantics><msup><mn>360</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">360^\circ</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>A</mi><mo>+</mo><mi>∠</mi><mi>B</mi><mo>+</mo><mi>∠</mi><mi>C</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>45</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>135</mn><mo>∘</mo></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">\angle A+\angle B+\angle C=90^\circ+45^\circ+135^\circ=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>135</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>135</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>270</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">=135^\circ+135^\circ=270^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>D</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>270</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle D=360^\circ-270^\circ=90^\circ</annotation></semantics></math></p>
+    <p>Ответ: В. 90°.</p>
+  images:
+    - file: images/polygons-15-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 15
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'grid-angle'

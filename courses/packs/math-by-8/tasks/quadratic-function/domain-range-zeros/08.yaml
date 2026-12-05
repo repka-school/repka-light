@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Сколько нулей у функции, график которой изображён на рисунке?
+
+    Вершина параболы лежит на оси абсцисс у отметки 5. Обе ветви направлены вниз.
+  html: |
+    <p>Сколько нулей у функции, график которой изображён на рисунке?</p>
+    <p><img src="images/domain-range-zeros-08-question.png" alt="Вершина параболы лежит на оси абсцисс у отметки 5. Обе ветви направлены вниз."></p>
+  images:
+  - file: images/domain-range-zeros-08-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      2
+  - id: 2
+    text: >-
+      0
+  - id: 3
+    text: >-
+      5
+  - id: 4
+    text: >-
+      1
+    correct: true
+  - id: 5
+    text: >-
+      ∞
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory-zeros
+  hint:
+    text: |
+      Найди на графике все точки с нулевой ординатой.
+explanation:
+  text: |
+    Вершина параболы лежит на горизонтальной оси при x = 5. При любом другом значении аргумента точка графика находится ниже оси.
+
+    Только одно значение аргумента обращает функцию в нуль.
+
+    Ответ: Г. 1.
+  html: |
+    <p>Вершина параболы лежит на горизонтальной оси при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math>. При любом другом значении аргумента точка графика находится ниже оси.</p>
+    <p>Только одно значение аргумента обращает функцию в нуль.</p>
+    <p>Ответ: Г. <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования
+    Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: graph-zeros
+  number: 92

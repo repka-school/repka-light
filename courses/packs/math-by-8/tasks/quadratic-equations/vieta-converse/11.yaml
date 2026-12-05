@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Составь приведённое квадратное уравнение, корни которого равны квадратам корней уравнения x² + 5x − 17 = 0.
+  html: |
+    <p>Составь приведённое квадратное уравнение, корни которого равны квадратам корней уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>17</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+5x-17=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        y² − 25y + 289 = 0
+    - id: 2
+      text: >-
+        y² − 59y + 289 = 0
+      correct: true
+    - id: 3
+      text: >-
+        y² − 59y − 289 = 0
+    - id: 4
+      text: >-
+        y² − 59y − 17 = 0
+    - id: 5
+      text: >-
+        y² + 9y + 289 = 0
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: vieta-theorem
+learning:
+  theory:
+    - math-by-8:quadratic-equations:vieta-converse:theory-squares
+  hint:
+    text: >-
+      Вспомни, как из квадрата суммы двух корней выделить сумму их квадратов.
+explanation:
+  text: |
+    Обозначим корни исходного уравнения u и v. По теореме Виета:
+
+    u + v = −5, uv = −17
+
+    Сумму квадратов выразим через квадрат суммы:
+
+    u² + v² = (u + v)² − 2uv =
+
+    = (−5)² − 2 · (−17) = 25 + 34 = 59
+
+    u²v² = (uv)² = (−17)² = 289
+
+    Неизвестную нового уравнения обозначим y, сумму новых корней S = 59, произведение P = 289. По сумме и произведению запишем уравнение y² − Sy + P = 0:
+
+    y² − 59y + 289 = 0
+
+    Ответ: Б. y² − 59y + 289 = 0.
+  html: |
+    <p>Обозначим корни исходного уравнения <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>. По теореме Виета:</p>
+    <p><math><semantics><mrow><mi>u</mi><mo>+</mo><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo separator="true">,</mo><mtext> </mtext><mi>u</mi><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">u+v=-5,\ uv=-17</annotation></semantics></math></p>
+    <p>Сумму квадратов выразим через квадрат суммы:</p>
+    <p><math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>u</mi><mi>v</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">u^2+v^2=(u+v)^2-2uv=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>25</mn><mo>+</mo><mn>34</mn><mo>=</mo><mn>59</mn></mrow><annotation encoding="application/x-tex">=(-5)^2-2\cdot(-17)=25+34=59</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>289</mn></mrow><annotation encoding="application/x-tex">u^2v^2=(uv)^2=(-17)^2=289</annotation></semantics></math></p>
+    <p>Неизвестную нового уравнения обозначим <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>, сумму новых корней <math><semantics><mrow><mi>S</mi><mo>=</mo><mn>59</mn></mrow><annotation encoding="application/x-tex">S=59</annotation></semantics></math>, произведение <math><semantics><mrow><mi>P</mi><mo>=</mo><mn>289</mn></mrow><annotation encoding="application/x-tex">P=289</annotation></semantics></math>. По сумме и произведению запишем уравнение <math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mi>S</mi><mi>y</mi><mo>+</mo><mi>P</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y^2-Sy+P=0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>59</mn><mi>y</mi><mo>+</mo><mn>289</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y^2-59y+289=0</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>59</mn><mi>y</mi><mo>+</mo><mn>289</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y^2-59y+289=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 92
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'vieta-converse'
+    type: 'squared-roots'

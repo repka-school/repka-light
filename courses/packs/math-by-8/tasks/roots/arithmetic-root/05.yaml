@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √196.
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mn>196</mn></msqrt><annotation encoding="application/x-tex">\sqrt{196}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        98
+    - id: 2
+      text: >-
+        −14
+    - id: 3
+      text: >-
+        13
+    - id: 4
+      text: >-
+        1,4
+    - id: 5
+      text: >-
+        14
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Вспомни квадраты чисел от 11 до 15 и найди среди них 196.
+explanation:
+  text: |
+    Подберём неотрицательное число, квадрат которого равен 196. Квадрат числа 14:
+
+    14² = 14 · 14 =
+
+    = 14 · 10 + 14 · 4 =
+
+    = 140 + 56 = 196
+
+    Так как 14 ≥ 0 и 14² = 196, по определению √196 = 14.
+
+    Ответ: Д. 14.
+  html: |
+    <p>Подберём неотрицательное число, квадрат которого равен 196. Квадрат числа 14:</p>
+    <p><math><semantics><mrow><msup><mn>14</mn><mn>2</mn></msup><mo>=</mo><mn>14</mn><mo>⋅</mo><mn>14</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">14^2=14\cdot14=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>14</mn><mo>⋅</mo><mn>10</mn><mo>+</mo><mn>14</mn><mo>⋅</mo><mn>4</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=14\cdot10+14\cdot4=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>140</mn><mo>+</mo><mn>56</mn><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">=140+56=196</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>14</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">14\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>14</mn><mn>2</mn></msup><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">14^2=196</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mn>196</mn></msqrt><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">\sqrt{196}=14</annotation></semantics></math>.</p>
+    <p>Ответ: Д. 14.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 20
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'extract-root'

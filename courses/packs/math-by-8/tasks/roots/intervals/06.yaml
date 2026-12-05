@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    На каком графике заштрихован промежуток (−∞; √11)?
+
+    На всех графиках подписаны −√11 и √11. График 1: штриховка идёт влево от закрашенного кружка у √11. График 2: штриховка идёт вправо от пустого кружка у √11. График 3: штриховка идёт влево от пустого кружка у √11. График 4: штриховка идёт влево от пустого кружка у −√11. График 5: штриховка идёт между двумя пустыми кружками у −√11 и √11.
+  html: |
+    <p>На каком графике заштрихован промежуток <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,\sqrt{11})</annotation></semantics></math>?</p>
+    <p><img src="images/intervals-06-question.png" alt="На всех графиках подписаны −√11 и √11. График 1: штриховка идёт влево от закрашенного кружка у √11. График 2: штриховка идёт вправо от пустого кружка у √11. График 3: штриховка идёт влево от пустого кружка у √11. График 4: штриховка идёт влево от пустого кружка у −√11. График 5: штриховка идёт между двумя пустыми кружками у −√11 и √11."></p>
+  images:
+  - file: images/intervals-06-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: График 1
+  - id: 2
+    text: График 2
+  - id: 3
+    text: График 3
+    correct: true
+  - id: 4
+    text: График 4
+  - id: 5
+    text: График 5
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Определи, с какой стороны от конечной границы лежат числа луча.
+  theory:
+  - math-by-8:roots:intervals:theory
+explanation:
+  text: |
+    В записи слева стоит −∞. Поэтому штриховка идёт от √11 влево.
+
+    У √11 круглая скобка. На графике 3 у этого числа пустой кружок, а штриховка идёт в нужную сторону.
+
+    Ответ: В. График 3.
+  html: |
+    <p>В записи слева стоит <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">-\infty</annotation></semantics></math>. Поэтому штриховка идёт от <math><semantics><msqrt><mn>11</mn></msqrt><annotation encoding="application/x-tex">\sqrt{11}</annotation></semantics></math> влево.</p>
+    <p>У <math><semantics><msqrt><mn>11</mn></msqrt><annotation encoding="application/x-tex">\sqrt{11}</annotation></semantics></math> круглая скобка. На графике 3 у этого числа пустой кружок, а штриховка идёт в нужную сторону.</p>
+    <p>Ответ: В. График 3.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: intervals
+    type: interval-draw
+  number: 243

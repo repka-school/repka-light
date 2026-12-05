@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Точка с ординатой 7 лежит на графике y = √x. Найди её абсциссу.
+  html: |
+    <p>Точка с ординатой <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> лежит на графике <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math>. Найди её абсциссу.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7
+    - id: 2
+      text: >-
+        14
+    - id: 3
+      text: >-
+        √7
+    - id: 4
+      text: >-
+        49
+      correct: true
+    - id: 5
+      text: >-
+        −49
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory-read
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: >-
+      Как связаны квадрат ординаты и абсцисса точки на этом графике?
+explanation:
+  text: |
+    Горизонталь y = 7 пересекает кривую в точке, для которой √x = 7. Возведём обе части в квадрат.
+
+    x = 7² = 7 · 7 = 49
+
+    От отметки 7 на оси y пунктир идёт вправо до кривой, затем вниз до отметки 49 на оси x.
+
+    Ответ: Г. 49.
+
+    Проверка: √49 = 7.
+  html: |
+    <p>Горизонталь <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">y=7</annotation></semantics></math> пересекает кривую в точке, для которой <math><semantics><mrow><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{x}=7</annotation></semantics></math>. Возведём обе части в квадрат.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">x=7^2=7\cdot7=49</annotation></semantics></math></p>
+    <p><img src="images/square-root-function-08-solution.png" alt="От отметки 7 на оси y пунктир идёт вправо до кривой, затем вниз до отметки 49 на оси x."></p>
+    <p>Ответ: Г. <math><semantics><mn>49</mn><annotation encoding="application/x-tex">49</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{49}=7</annotation></semantics></math>.</p>
+  images:
+    - file: images/square-root-function-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 56
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-argument

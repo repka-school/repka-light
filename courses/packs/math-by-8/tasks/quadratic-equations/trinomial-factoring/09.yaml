@@ -1,0 +1,93 @@
+status: active
+question:
+  text: |
+    Разложи трёхчлен 2x² − 16x + 18 на линейные множители.
+  html: |
+    <p>Разложи трёхчлен <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">2x^2-16x+18</annotation></semantics></math> на линейные множители.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (x − 4 + √7)(x − 4 − √7)
+  - id: 2
+    text: >-
+      2(x − 4 + √7)(x − 4 − √7)
+    correct: true
+  - id: 3
+    text: >-
+      2(x + 4 − √7)(x + 4 + √7)
+  - id: 4
+    text: >-
+      2(x − 4 + √7)(x − 4 + √7)
+  - id: 5
+    text: >-
+      2(x − 4 + 7)(x − 4 − 7)
+explanation:
+  text: |
+    Вынесем общий множитель:
+
+    2x² − 16x + 18 = 2(x² − 8x + 9)
+
+    Найдём корни трёхчлена в скобках: x² − 8x + 9 = 0
+
+    D = (−8)² − 4 · 1 · 9 =
+
+    = 64 − 36 = 28
+
+    √28 = √(4 · 7) = 2√7
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (8 − 2√7)/2 = 4 − √7
+
+    x₂ = (8 + 2√7)/2 = 4 + √7
+
+    ax² + bx + c = a(x − x₁)(x − x₂)
+
+    2x² − 16x + 18 =
+
+    = 2(x − (4 − √7))(x − (4 + √7)) =
+
+    = 2(x − 4 + √7)(x − 4 − √7)
+
+    Ответ: Б. 2(x − 4 + √7)(x − 4 − √7).
+
+    Проверка: по формуле разности квадратов 2((x − 4) + √7)((x − 4) − √7) = 2((x − 4)² − 7) = 2(x² − 8x + 9) = 2x² − 16x + 18.
+  html: |
+    <p>Вынесем общий множитель:</p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">2x^2-16x+18=2(x^2-8x+9)</annotation></semantics></math></p>
+    <p>Найдём корни трёхчлена в скобках: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-8x+9=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>9</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-8)^2-4\cdot1\cdot9=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>64</mn><mo>−</mo><mn>36</mn><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">=64-36=28</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>28</mn></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>=</mo><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{28}=\sqrt{4\cdot7}=2\sqrt{7}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>8</mn><mo>−</mo><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>4</mn><mo>−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">x_1=\dfrac{8-2\sqrt{7}}{2}=4-\sqrt{7}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>8</mn><mo>+</mo><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>4</mn><mo>+</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">x_2=\dfrac{8+2\sqrt{7}}{2}=4+\sqrt{7}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mi>a</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>2</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">ax^2+bx+c=a(x-x_1)(x-x_2)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">2x^2-16x+18=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=2(x-(4-\sqrt{7}))(x-(4+\sqrt{7}))=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>+</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>−</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=2(x-4+\sqrt{7})(x-4-\sqrt{7})</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>+</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>−</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">2(x-4+\sqrt{7})(x-4-\sqrt{7})</annotation></semantics></math>.</p>
+    <p>Проверка: по формуле разности квадратов <math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">2((x-4)+\sqrt{7})((x-4)-\sqrt{7})=2((x-4)^2-7)=2(x^2-8x+9)=2x^2-16x+18</annotation></semantics></math>.</p>
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: factoring
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:trinomial-factoring:theory-factors
+  hint:
+    text: Вынеси общий числовой множитель и найди корни трёхчлена в скобках.
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 156
+  extra:
+    topic: quadratic-equations
+    lesson: trinomial-factoring
+    type: factor-by-roots

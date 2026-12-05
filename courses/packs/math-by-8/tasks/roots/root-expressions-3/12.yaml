@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    Упрости выражение 32/(√41 − 5) + 40/(√41 + 1) − √41.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>32</mn><mrow><msqrt><mn>41</mn></msqrt><mo>−</mo><mn>5</mn></mrow></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>40</mn><mrow><msqrt><mn>41</mn></msqrt><mo>+</mo><mn>1</mn></mrow></mfrac></mstyle><mo>−</mo><msqrt><mn>41</mn></msqrt></mrow><annotation encoding="application/x-tex">\dfrac{32}{\sqrt{41}-5}+\dfrac{40}{\sqrt{41}+1}-\sqrt{41}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        9 + 4√41
+    - id: 2
+      text: >-
+        11 + 2√41
+    - id: 3
+      text: >-
+        4 + 2√41
+    - id: 4
+      text: >-
+        9 + 2√41
+      correct: true
+    - id: 5
+      text: >-
+        9 + √41
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Подбери свой сопряжённый множитель для знаменателя каждой дроби.
+  theory:
+    - math-by-8:roots:root-expressions-3:theory-fractions
+explanation:
+  text: |
+    Для первой дроби возьмём сопряжённый множитель √41 + 5. Произведение знаменателя на него равно 41 − 25 = 16:
+
+    32/(√41 − 5) = (32(√41 + 5))/16 =
+
+    = 2(√41 + 5) = 2√41 + 10
+
+    Для второй дроби возьмём √41 − 1. Произведение равно 41 − 1 = 40:
+
+    40/(√41 + 1) = (40(√41 − 1))/40 =
+
+    = √41 − 1
+
+    Подставим оба выражения и приведём подобные:
+
+    2√41 + 10 + √41 − 1 − √41 =
+
+    = (10 − 1) + 2√41 = 9 + 2√41
+
+    Ответ: Г. 9 + 2√41.
+  html: |
+    <p>Для первой дроби возьмём сопряжённый множитель <math><semantics><mrow><msqrt><mn>41</mn></msqrt><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sqrt{41}+5</annotation></semantics></math>. Произведение знаменателя на него равно <math><semantics><mrow><mn>41</mn><mo>−</mo><mn>25</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">41-25=16</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>32</mn><mrow><msqrt><mn>41</mn></msqrt><mo>−</mo><mn>5</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>32</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>41</mn></msqrt><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>16</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{32}{\sqrt{41}-5}=\dfrac{32(\sqrt{41}+5)}{16}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>41</mn></msqrt><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><msqrt><mn>41</mn></msqrt><mo>+</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">=2(\sqrt{41}+5)=2\sqrt{41}+10</annotation></semantics></math></p>
+    <p>Для второй дроби возьмём <math><semantics><mrow><msqrt><mn>41</mn></msqrt><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{41}-1</annotation></semantics></math>. Произведение равно <math><semantics><mrow><mn>41</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">41-1=40</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>40</mn><mrow><msqrt><mn>41</mn></msqrt><mo>+</mo><mn>1</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>40</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>41</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>40</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{40}{\sqrt{41}+1}=\dfrac{40(\sqrt{41}-1)}{40}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>41</mn></msqrt><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">=\sqrt{41}-1</annotation></semantics></math></p>
+    <p>Подставим оба выражения и приведём подобные:</p>
+    <p><math><semantics><mrow><mn>2</mn><msqrt><mn>41</mn></msqrt><mo>+</mo><mn>10</mn><mo>+</mo><msqrt><mn>41</mn></msqrt><mo>−</mo><mn>1</mn><mo>−</mo><msqrt><mn>41</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">2\sqrt{41}+10+\sqrt{41}-1-\sqrt{41}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>2</mn><msqrt><mn>41</mn></msqrt><mo>=</mo><mn>9</mn><mo>+</mo><mn>2</mn><msqrt><mn>41</mn></msqrt></mrow><annotation encoding="application/x-tex">=(10-1)+2\sqrt{41}=9+2\sqrt{41}</annotation></semantics></math></p>
+    <p></p>
+    <p>Ответ: Г. <math><semantics><mrow><mn>9</mn><mo>+</mo><mn>2</mn><msqrt><mn>41</mn></msqrt></mrow><annotation encoding="application/x-tex">9+2\sqrt{41}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 192
+  extra:
+    topic: roots
+    lesson: root-expressions-3
+    type: conjugate-fractions-sum

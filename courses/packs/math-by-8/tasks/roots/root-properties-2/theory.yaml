@@ -1,0 +1,61 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Найдём значение произведения √11 · √44.
+
+    Ни 11, ни 44 не квадрат целого числа. Прочитаем равенство √(ab) = √a · √b справа налево и соберём оба множителя под один знак корня:
+
+    √11 · √44 = √(11 · 44) = √484
+
+    √484 = 22, так как 22 ≥ 0 и 22² = 484.
+
+    Под общим корнем получился квадрат целого числа: 484 = 22². Поэтому произведение двух корней равно 22.
+
+    Свойство 1 справа налево. Если a ≥ 0 и b ≥ 0, то
+
+    √a · √b = √(ab)
+
+    Так же под один корень собирают три корня и больше: √a · √b · √c = √(abc) при неотрицательных a, b, c.
+
+    Свойство 2 справа налево. Если a ≥ 0 и b > 0, то
+
+    (√a)/√b = √(a/b)
+
+    Частное корней записывают и знаком деления: √a : √b = √(a : b). Например:
+
+    (√250)/√10 = √(250/10) = √25 = 5
+
+    Чтобы узнать, во сколько раз одно число больше другого, делят большее число на меньшее. Поэтому «во сколько раз один корень больше другого» — это частное корней. Например, √2873 больше √17 в 13 раз:
+
+    (√2873)/√17 = √(2873/17) = √169 = 13
+
+    Обрати внимание: и на вопрос «во сколько раз меньше» отвечают числом больше 1. Число √17 меньше √2873 тоже в 13 раз, а не в 1/13 раза.
+
+    Запомни: произведение корней из неотрицательных чисел равно корню из произведения. Частное корней √a : √b равно √(a : b), если a ≥ 0 и b > 0.
+  html: |
+    <p>Задача. Найдём значение произведения <math><semantics><mrow><msqrt><mn>11</mn></msqrt><mo>⋅</mo><msqrt><mn>44</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{11}\cdot\sqrt{44}</annotation></semantics></math>.</p>
+    <p>Ни 11, ни 44 не квадрат целого числа. Прочитаем равенство <math><semantics><mrow><msqrt><mrow><mi>a</mi><mi>b</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{ab}=\sqrt{a}\cdot\sqrt{b}</annotation></semantics></math> справа налево и соберём оба множителя под один знак корня:</p>
+    <p><math><semantics><mrow><msqrt><mn>11</mn></msqrt><mo>⋅</mo><msqrt><mn>44</mn></msqrt><mo>=</mo><msqrt><mrow><mn>11</mn><mo>⋅</mo><mn>44</mn></mrow></msqrt><mo>=</mo><msqrt><mn>484</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{11}\cdot\sqrt{44}=\sqrt{11\cdot44}=\sqrt{484}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>484</mn></msqrt><mo>=</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">\sqrt{484}=22</annotation></semantics></math>, так как <math><semantics><mrow><mn>22</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">22\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>22</mn><mn>2</mn></msup><mo>=</mo><mn>484</mn></mrow><annotation encoding="application/x-tex">22^2=484</annotation></semantics></math>.</p>
+    <p>Под общим корнем получился квадрат целого числа: <math><semantics><mrow><mn>484</mn><mo>=</mo><msup><mn>22</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">484=22^2</annotation></semantics></math>. Поэтому произведение двух корней равно 22.</p>
+    <p>Свойство 1 справа налево. Если <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math>, то</p>
+    <p><math display="block"><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt><mo>=</mo><msqrt><mrow><mi>a</mi><mi>b</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a}\cdot\sqrt{b}=\sqrt{ab}</annotation></semantics></math></p>
+    <p>Так же под один корень собирают три корня и больше: <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt><mo>⋅</mo><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><msqrt><mrow><mi>a</mi><mi>b</mi><mi>c</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a}\cdot\sqrt{b}\cdot\sqrt{c}=\sqrt{abc}</annotation></semantics></math> при неотрицательных <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</p>
+    <p>Свойство 2 справа налево. Если <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&gt;0</annotation></semantics></math>, то</p>
+    <p><math display="block"><semantics><mrow><mfrac><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><msqrt><mi>b</mi></msqrt></mfrac><mo>=</mo><msqrt><mfrac><mi>a</mi><mi>b</mi></mfrac></msqrt></mrow><annotation encoding="application/x-tex">\frac{\sqrt{a}}{\sqrt{b}}=\sqrt{\frac{a}{b}}</annotation></semantics></math></p>
+    <p>Частное корней записывают и знаком деления: <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mi>b</mi></msqrt><mo>=</mo><msqrt><mrow><mi>a</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>b</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a}:\sqrt{b}=\sqrt{a:b}</annotation></semantics></math>. Например:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>250</mn></msqrt><msqrt><mn>10</mn></msqrt></mfrac></mstyle><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>250</mn><mn>10</mn></mfrac></mstyle></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{250}}{\sqrt{10}}=\sqrt{\dfrac{250}{10}}=\sqrt{25}=5</annotation></semantics></math></p>
+    <p>Чтобы узнать, во сколько раз одно число больше другого, делят большее число на меньшее. Поэтому «во сколько раз один корень больше другого» — это частное корней. Например, <math><semantics><msqrt><mn>2873</mn></msqrt><annotation encoding="application/x-tex">\sqrt{2873}</annotation></semantics></math> больше <math><semantics><msqrt><mn>17</mn></msqrt><annotation encoding="application/x-tex">\sqrt{17}</annotation></semantics></math> в 13 раз:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>2873</mn></msqrt><msqrt><mn>17</mn></msqrt></mfrac></mstyle><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2873</mn><mn>17</mn></mfrac></mstyle></msqrt><mo>=</mo><msqrt><mn>169</mn></msqrt><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{2873}}{\sqrt{17}}=\sqrt{\dfrac{2873}{17}}=\sqrt{169}=13</annotation></semantics></math></p>
+    <p>Обрати внимание: и на вопрос «во сколько раз меньше» отвечают числом больше 1. Число <math><semantics><msqrt><mn>17</mn></msqrt><annotation encoding="application/x-tex">\sqrt{17}</annotation></semantics></math> меньше <math><semantics><msqrt><mn>2873</mn></msqrt><annotation encoding="application/x-tex">\sqrt{2873}</annotation></semantics></math> тоже в 13 раз, а не в <math><semantics><mfrac><mn>1</mn><mn>13</mn></mfrac><annotation encoding="application/x-tex">\frac{1}{13}</annotation></semantics></math> раза.</p>
+    <p>Запомни: произведение корней из неотрицательных чисел равно корню из произведения. Частное корней <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a}:\sqrt{b}</annotation></semantics></math> равно <math><semantics><msqrt><mrow><mi>a</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>b</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{a:b}</annotation></semantics></math>, если <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&gt;0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+learning:
+  title: Произведение и частное корней
+  subject: math

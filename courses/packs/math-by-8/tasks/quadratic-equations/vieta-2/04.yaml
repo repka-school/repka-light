@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |-
+    Уравнение x² − 3x − 88 = 0 имеет корни u и v. Чему равно u²v + uv²?
+  html: |
+    <p>Уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>88</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-3x-88=0</annotation></semantics></math> имеет корни <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>. Чему равно <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mi>v</mi><mo>+</mo><mi>u</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">u^2v+uv^2</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −88
+  - id: 2
+    text: >-
+      264
+  - id: 3
+    text: >-
+      7744
+  - id: 4
+    text: >-
+      −264
+    correct: true
+  - id: 5
+    text: >-
+      −792
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: vieta-theorem
+- subject: math
+  concept: factoring
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta-2:theory
+  hint:
+    text: |-
+      Запиши квадраты как произведения и найди общий множитель двух слагаемых.
+explanation:
+  text: |
+    Вынесем общий множитель uv за скобки: u²v + uv² = uv(u + v)
+
+    a = 1, b = −3, c = −88
+
+    D = (−3)² − 4 · 1 · (−88) =
+
+    = 9 + 352 = 361
+
+    Так как D > 0, уравнение имеет два корня. По теореме Виета:
+
+    u + v = −b/a = −(−3) = 3
+
+    uv = c/a = −88
+
+    uv(u + v) = −88 · 3 = −264
+
+    Ответ: Г. −264.
+
+    Проверка: по формуле корней x₁ = (3 − 19)/2 = −8, x₂ = (3 + 19)/2 = 11; (−8)² · 11 + (−8) · 11² = 704 − 968 = −264.
+  html: |
+    <p>Вынесем общий множитель <math><semantics><mrow><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">uv</annotation></semantics></math> за скобки: <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mi>v</mi><mo>+</mo><mi>u</mi><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><mi>u</mi><mi>v</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">u^2v+uv^2=uv(u+v)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>88</mn></mrow><annotation encoding="application/x-tex">a=1,\ b=-3,\ c=-88</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>88</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-3)^2-4\cdot1\cdot(-88)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>+</mo><mn>352</mn><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">=9+352=361</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня. По теореме Виета:</p>
+    <p><math><semantics><mrow><mi>u</mi><mo>+</mo><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">u+v=-\dfrac{b}{a}=-(-3)=3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>u</mi><mi>v</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>c</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>88</mn></mrow><annotation encoding="application/x-tex">uv=\dfrac{c}{a}=-88</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>u</mi><mi>v</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>88</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>264</mn></mrow><annotation encoding="application/x-tex">uv(u+v)=-88\cdot3=-264</annotation></semantics></math></p>
+    <p>Ответ: Г. −264.</p>
+    <p>Проверка: по формуле корней <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>3</mn><mo>−</mo><mn>19</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x_1=\frac{3-19}{2}=-8</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>3</mn><mo>+</mo><mn>19</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x_2=\frac{3+19}{2}=11</annotation></semantics></math>; <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mn>11</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>704</mn><mo>−</mo><mn>968</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>264</mn></mrow><annotation encoding="application/x-tex">(-8)^2\cdot11+(-8)\cdot11^2=704-968=-264</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 75
+  extra:
+    topic: quadratic-equations
+    lesson: vieta-2
+    type: symmetric-identities

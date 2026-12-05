@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    С какой линейной функцией совпадает функция y = √((4 − x)²) при x ≥ 6?
+  html: |
+    <p>С какой линейной функцией совпадает функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{(4-x)^2}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x\ge6</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        y = 4 − x
+    - id: 2
+      text: >-
+        y = −x − 4
+    - id: 3
+      text: >-
+        y = x − 4
+      correct: true
+    - id: 4
+      text: >-
+        y = x + 4
+    - id: 5
+      text: >-
+        y = x − 6
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: linear-function
+learning:
+  hint:
+    text: >-
+      Запиши корень из квадрата модулем и узнай, какой знак у двучлена под модулем, когда x ≥ 6.
+explanation:
+  text: |
+    Корень из квадрата равен модулю:
+
+    y = √((4 − x)²) = |4 − x|
+
+    x ≥ 6, отсюда −x ≤ −6 и 4 − x ≤ −2, поэтому двучлен отрицателен:
+
+    |4 − x| = −(4 − x) = x − 4
+
+    Ответ: В. y = x − 4.
+
+    Проверка: при x = 6 данная функция равна √((4 − 6)²) = √4 = 2, и 6 − 4 = 2; при x = 10 она равна √((4 − 10)²) = √36 = 6, и 10 − 4 = 6.
+  html: |
+    <p>Корень из квадрата равен модулю:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>4</mn><mo>−</mo><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=\sqrt{(4-x)^2}=|4-x|</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x\ge6</annotation></semantics></math>, отсюда <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-x\le-6</annotation></semantics></math> и <math><semantics><mrow><mn>4</mn><mo>−</mo><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">4-x\le-2</annotation></semantics></math>, поэтому двучлен отрицателен:</p>
+    <p><math><semantics><mrow><mi>|</mi><mn>4</mn><mo>−</mo><mi>x</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">|4-x|=-(4-x)=x-4</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=x-4</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math> данная функция равна <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{(4-6)^2}=\sqrt{4}=2</annotation></semantics></math>, и <math><semantics><mrow><mn>6</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">6-4=2</annotation></semantics></math>; при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x=10</annotation></semantics></math> она равна <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\sqrt{(4-10)^2}=\sqrt{36}=6</annotation></semantics></math>, и <math><semantics><mrow><mn>10</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">10-4=6</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 122
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'graph-abs-root'

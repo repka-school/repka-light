@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Найди координаты вершины параболы y = 4(x − 6)² − 5.
+  html: |
+    <p>Найди координаты вершины параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>4</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=4(x-6)^2-5</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (−6; −5)
+    - id: 2
+      text: >-
+        (6; 5)
+    - id: 3
+      text: >-
+        (6; −5)
+      correct: true
+    - id: 4
+      text: >-
+        (−6; 5)
+    - id: 5
+      text: >-
+        (−5; 6)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Вершину читают прямо из формулы: абсциссу — из скобки, ординату — из числа после скобки. Обрати внимание на знак перед числом в скобке.
+explanation:
+  text: |
+    Вершина параболы y = a(x − m)² + n — точка (m; n). Запишем формулу в этом виде:
+
+    y = 4(x − 6)² + (−5)
+
+    m = 6, n = −5
+
+    Ответ: В. (6; −5).
+
+    Проверка: при x = 6 значение y = 4 · 0² − 5 = −5, а при других x слагаемое 4(x − 6)² > 0 и y > −5. Значит, (6; −5) — самая низкая точка параболы.
+  html: |
+    <p>Вершина параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math> — точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo separator="true">;</mo><mtext> </mtext><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(m;\ n)</annotation></semantics></math>. Запишем формулу в этом виде:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>4</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=4(x-6)^2+(-5)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>m</mi><mo>=</mo><mn>6</mn><mo separator="true">,</mo><mtext> </mtext><mi>n</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">m=6,\ n=-5</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(6;\ -5)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math> значение <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>4</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>−</mo><mn>5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=4\cdot0^2-5=-5</annotation></semantics></math>, а при других <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> слагаемое <math><semantics><mrow><mn>4</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4(x-6)^2&gt;0</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y&gt;-5</annotation></semantics></math>. Значит, <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(6;\ -5)</annotation></semantics></math> — самая низкая точка параболы.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 24
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'vertex-form-read'

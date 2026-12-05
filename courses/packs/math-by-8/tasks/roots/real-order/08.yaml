@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Сколько целых чисел лежит между √72 и √133?
+  html: |
+    <p>Сколько целых чисел лежит между <math><semantics><msqrt><mn>72</mn></msqrt><annotation encoding="application/x-tex">\sqrt{72}</annotation></semantics></math> и <math><semantics><msqrt><mn>133</mn></msqrt><annotation encoding="application/x-tex">\sqrt{133}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: '3'
+    correct: true
+  - id: 2
+    text: '4'
+  - id: 3
+    text: '2'
+  - id: 4
+    text: '5'
+  - id: 5
+    text: '1'
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Найди для каждого корня соседние целые числа.
+  theory:
+  - math-by-8:roots:real-order:theory
+explanation:
+  text: |
+    Определим, между какими целыми числами лежит каждый корень.
+
+    8² = 64 < 72 < 81 = 9²
+
+    8 < √72 < 9
+
+    11² = 121 < 133 < 144 = 12²
+
+    11 < √133 < 12
+
+    Первое целое число правее √72 — это 9. Последнее целое число левее √133 — это 11.
+
+    Между отметками √72 и √133 на прямой закрашены точки 9, 10 и 11. Точки 8 и 12 лежат снаружи.
+
+    Между корнями лежат 9, 10 и 11 — всего три числа.
+
+    Ответ: А. 3.
+  html: |
+    <p>Определим, между какими целыми числами лежит каждый корень.</p>
+    <p><math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn><mo>&lt;</mo><mn>72</mn><mo>&lt;</mo><mn>81</mn><mo>=</mo><msup><mn>9</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">8^2=64&lt;72&lt;81=9^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>8</mn><mo>&lt;</mo><msqrt><mn>72</mn></msqrt><mo>&lt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">8&lt;\sqrt{72}&lt;9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn><mo>&lt;</mo><mn>133</mn><mo>&lt;</mo><mn>144</mn><mo>=</mo><msup><mn>12</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">11^2=121&lt;133&lt;144=12^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>11</mn><mo>&lt;</mo><msqrt><mn>133</mn></msqrt><mo>&lt;</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">11&lt;\sqrt{133}&lt;12</annotation></semantics></math></p>
+    <p>Первое целое число правее <math><semantics><msqrt><mn>72</mn></msqrt><annotation encoding="application/x-tex">\sqrt{72}</annotation></semantics></math> — это <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>. Последнее целое число левее <math><semantics><msqrt><mn>133</mn></msqrt><annotation encoding="application/x-tex">\sqrt{133}</annotation></semantics></math> — это <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>.</p>
+    <p><img src="images/real-order-count-solution.png" alt="Между отметками √72 и √133 на прямой закрашены точки 9, 10 и 11. Точки 8 и 12 лежат снаружи."></p>
+    <p>Между корнями лежат <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>, <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> и <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> — всего три числа.</p>
+    <p>Ответ: А. <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+  images:
+  - file: images/real-order-count-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 230
+  extra:
+    topic: roots
+    lesson: real-order
+    type: integers-between-roots

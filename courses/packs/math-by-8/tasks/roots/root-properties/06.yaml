@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Найди значение выражения −(5/18)x² при x = −3√6.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>5</mn><mn>18</mn></mfrac><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-\frac{5}{18}x^2</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">x=-3\sqrt{6}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −15
+      correct: true
+    - id: 2
+      text: >-
+        15
+    - id: 3
+      text: >-
+        −5
+    - id: 4
+      text: >-
+        −90
+    - id: 5
+      text: >-
+        −10
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Сначала возведи в квадрат значение переменной: и число перед корнем, и сам корень. Потом умножь на −5/18 и не потеряй минус.
+explanation:
+  text: |
+    Сначала найдём x². Квадрат произведения равен произведению квадратов, поэтому в квадрат возводим и −3, и √6:
+
+    x² = (−3√6)² = (−3)² · (√6)² =
+
+    = 9 · 6 = 54
+
+    −(5/18)x² = −(5/18) · 54 =
+
+    = −5 · 3 = −15
+
+    Ответ: А. −15.
+  html: |
+    <p>Сначала найдём <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>. Квадрат произведения равен произведению квадратов, поэтому в квадрат возводим и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math>, и <math><semantics><msqrt><mn>6</mn></msqrt><annotation encoding="application/x-tex">\sqrt{6}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2=(-3\sqrt{6})^2=(-3)^2\cdot(\sqrt{6})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>54</mn></mrow><annotation encoding="application/x-tex">=9\cdot6=54</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>18</mn></mfrac></mstyle><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>18</mn></mfrac></mstyle><mo>⋅</mo><mn>54</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">-\dfrac{5}{18}x^2=-\dfrac{5}{18}\cdot54=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">=-5\cdot3=-15</annotation></semantics></math></p>
+    <p>Ответ: А. −15.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 62
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'substitute-root-square'

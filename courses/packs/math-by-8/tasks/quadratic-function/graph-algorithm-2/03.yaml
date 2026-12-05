@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    График f — сплошная парабола с ветвями вверх, график g — пунктирная с ветвями вниз. Шаг сетки равен 1. Левое пересечение на одну клетку левее оси y и на две ниже оси x. Правое пересечение на три клетки правее оси y и на две выше оси x.
+
+    На рисунке изображены графики функций f и g. Реши по графикам уравнение f(x) = g(x).
+  html: |
+    <p><img src="images/graph-algorithm-2-03-question.png" alt="График f — сплошная парабола с ветвями вверх, график g — пунктирная с ветвями вниз. Шаг сетки равен 1. Левое пересечение на одну клетку левее оси y и на две ниже оси x. Правое пересечение на три клетки правее оси y и на две выше оси x."></p>
+    <p>На рисунке изображены графики функций <math><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> и <math><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>. Реши по графикам уравнение <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x)=g(x)</annotation></semantics></math>.</p>
+  images:
+  - file: images/graph-algorithm-2-03-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −2; 2
+  - id: 2
+    text: >-
+      0; 2
+  - id: 3
+    text: >-
+      −3; 1
+  - id: 4
+    text: >-
+      1; 3
+  - id: 5
+    text: >-
+      −1; 3
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-function:graph-algorithm-2:theory
+  hint:
+    text: Найди обе точки, в которых встречаются сплошная и пунктирная линии.
+explanation:
+  text: |
+    Найдём точки, где сплошная и пунктирная линии встречаются. Левое пересечение находится на одну клетку левее оси ординат, правое — на три клетки правее.
+
+    Шаг сетки равен единице. Абсциссы этих точек и есть корни уравнения.
+
+    Ответ: Д. −1; 3.
+  html: |
+    <p>Найдём точки, где сплошная и пунктирная линии встречаются. Левое пересечение находится на одну клетку левее оси ординат, правое — на три клетки правее.</p>
+    <p>Шаг сетки равен единице. Абсциссы этих точек и есть корни уравнения.</p>
+    <p><strong>Ответ:</strong> Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>; <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 76
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+    type: graph-equation-read

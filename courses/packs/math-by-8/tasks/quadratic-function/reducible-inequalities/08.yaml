@@ -1,0 +1,89 @@
+status: active
+question:
+  text: |
+    Найди область определения функции y = √(−x² + 8x + 33).
+  html: <p>Найди область определения функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>33</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{-x^2+8x+33}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [−3; 11]
+    correct: true
+  - id: 2
+    text: x ∈ (−3; 11)
+  - id: 3
+    text: x ∈ (−∞; −3] ∪ [11; +∞)
+  - id: 4
+    text: x ∈ [0; +∞)
+  - id: 5
+    text: x ∈ [−11; 3]
+explanation:
+  text: |
+    Для существования корня нужно −x² + 8x + 33 ≥ 0. Найдём нули подкоренного выражения:
+
+    −x² + 8x + 33 = 0
+
+    x² − 8x − 33 = 0
+
+    D = (−8)² − 4 · 1 · (−33)
+
+    = 64 + 132 = 196 = 14²
+
+    x₁ = (8 − 14)/2 = −6/2 = −3
+
+    x₂ = (8 + 14)/2 = 22/2 = 11
+
+    В исходном выражении коэффициент при x² отрицателен. Ветви параболы направлены вниз, и между нулями подкоренное выражение положительно. На границах оно равно нулю.
+
+    На оси x выделен отрезок с закрашенными концами −3 и 11. Между ними стоит плюс, снаружи — минусы.
+
+    Ответ: А. x ∈ [−3; 11].
+
+    Проверка: при x = −3 под корнем −(−3)² + 8 · (−3) + 33 = −9 − 24 + 33 = 0. При x = 11 получаем −11² + 8 · 11 + 33 = −121 + 88 + 33 = 0.
+  html: '<p>Для существования корня нужно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>33</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-x^2+8x+33\ge0</annotation></semantics></math>. Найдём нули подкоренного выражения:</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>33</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-x^2+8x+33=0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>33</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-8x-33=0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>33</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">D=(-8)^2-4\cdot1\cdot(-33)</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mn>64</mn><mo>+</mo><mn>132</mn><mo>=</mo><mn>196</mn><mo>=</mo><msup><mn>14</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=64+132=196=14^2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>8</mn><mo>−</mo><mn>14</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{8-14}{2}=\dfrac{-6}{2}=-3</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>8</mn><mo>+</mo><mn>14</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>22</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{8+14}{2}=\dfrac{22}{2}=11</annotation></semantics></math></p>
+
+    <p>В исходном выражении коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> отрицателен. Ветви параболы направлены вниз, и между нулями подкоренное выражение положительно.
+    На границах оно равно нулю.</p>
+
+    <p><img src="images/reducible-inequalities-08-solution.png" alt="На оси x выделен отрезок с закрашенными концами −3 и 11. Между ними стоит
+    плюс, снаружи — минусы."></p>
+
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-3;11]</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> под корнем <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>8</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>33</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>−</mo><mn>24</mn><mo>+</mo><mn>33</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-(-3)^2+8\cdot(-3)+33=-9-24+33=0</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=11</annotation></semantics></math> получаем <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mn>11</mn><mn>2</mn></msup><mo>+</mo><mn>8</mn><mo>⋅</mo><mn>11</mn><mo>+</mo><mn>33</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>121</mn><mo>+</mo><mn>88</mn><mo>+</mo><mn>33</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-11^2+8\cdot11+33=-121+88+33=0</annotation></semantics></math>.</p>'
+  images:
+  - file: images/reducible-inequalities-08-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: square-roots
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities:theory-domain
+  hint:
+    text: Найди нули подкоренного трёхчлена.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities
+    type: radicand-domain
+  number: 168

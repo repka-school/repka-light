@@ -1,0 +1,50 @@
+status: active
+question:
+  text: |
+    Какое из предложенных целых чисел не принадлежит интервалу (31; 38)?
+  html: |
+    <p>Какое из предложенных целых чисел не принадлежит интервалу <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>31</mn><mo separator="true">;</mo><mn>38</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(31;38)</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: '32'
+  - id: 2
+    text: '36'
+  - id: 3
+    text: '31'
+    correct: true
+  - id: 4
+    text: '37'
+  - id: 5
+    text: '34'
+explanation:
+  text: |
+    Целые внутри интервала идут от 32 до 37 включительно. Все они строго больше 31 и строго меньше 38.
+
+    Из предложенных чисел за пределами этого ряда осталось 31. Оно совпадает с левым концом, а круглая скобка исключает конец.
+
+    Ответ: В. 31.
+  html: |
+    <p>Целые внутри интервала идут от <math><semantics><mn>32</mn><annotation encoding="application/x-tex">32</annotation></semantics></math> до <math><semantics><mn>37</mn><annotation encoding="application/x-tex">37</annotation></semantics></math> включительно. Все они строго больше <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math> и строго меньше <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>.</p>
+    <p>Из предложенных чисел за пределами этого ряда осталось <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>. Оно совпадает с левым концом, а круглая скобка исключает конец.</p>
+    <p>Ответ: В. <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>.</p>
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сравни каждое из предложенных чисел с обоими концами. Что означает круглая скобка, если число совпало с концом?
+  theory:
+  - math-by-8:roots:intervals:theory-numbers
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 249
+  extra:
+    topic: roots
+    lesson: intervals
+    type: outside-integers

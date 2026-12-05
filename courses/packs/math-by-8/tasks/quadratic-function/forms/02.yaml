@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Разложи на множители трёхчлен x² + 4x − 77.
+  html: |
+    <p>Разложи на множители трёхчлен <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">x^2+4x-77</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (x − 11)(x + 7)
+  - id: 2
+    text: (x + 11)(x − 7)
+    correct: true
+  - id: 3
+    text: (x + 11)(x + 7)
+  - id: 4
+    text: (x − 11)(x − 7)
+  - id: 5
+    text: (x + 7)(x − 3)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: factoring
+- subject: math
+  concept: polynomials
+learning:
+  theory:
+  - math-by-8:quadratic-function:forms:theory
+  hint:
+    text: Проверь и произведение, и сумму постоянных слагаемых в двух скобках.
+explanation:
+  text: |
+    В произведении (x + m)(x + n) свободный член равен mn, а коэффициент при x равен m + n. Подберём два числа с произведением −77 и суммой 4.
+
+    11 · (−7) = −77
+
+    11 + (−7) = 11 − 7 = 4
+
+    (x + 11)(x − 7) = x² − 7x + 11x − 77 =
+
+    = x² + 4x − 77.
+
+    Ответ: Б. (x + 11)(x − 7).
+  html: |
+    <p>В произведении <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x+m)(x+n)</annotation></semantics></math> свободный член равен <math><semantics><mrow><mi>m</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">mn</annotation></semantics></math>, а коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен <math><semantics><mrow><mi>m</mi><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">m+n</annotation></semantics></math>. Подберём два числа с произведением <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">-77</annotation></semantics></math> и суммой <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>11</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">11\cdot(-7)=-77</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>11</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>11</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">11+(-7)=11-7=4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>11</mn><mi>x</mi><mo>−</mo><mn>77</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">(x+11)(x-7)=x^2-7x+11x-77=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">=x^2+4x-77</annotation></semantics></math>.</p>
+    <p><strong>Ответ:</strong> Б. <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x+11)(x-7)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: forms
+    type: same-function-forms
+  number: 124

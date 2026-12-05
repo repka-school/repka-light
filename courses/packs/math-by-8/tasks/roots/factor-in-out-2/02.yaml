@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Внеси множитель под знак корня: −6√5.
+  html: |
+    <p>Внеси множитель под знак корня: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">-6\sqrt{5}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −√180
+      correct: true
+    - id: 2
+      text: >-
+        √180
+    - id: 3
+      text: >-
+        −√30
+    - id: 4
+      text: >-
+        √(−180)
+    - id: 5
+      text: >-
+        −√60
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Отрицательное число не записать корнем: оставь минус перед корнем и вноси противоположное число.
+explanation:
+  text: |
+    Множитель отрицателен, поэтому минус оставим перед корнем, а под корень внесём противоположное число 6:
+
+    −6√5 = −(6√5) =
+
+    = −(√36 · √5) =
+
+    = −√(36 · 5) = −√180
+
+    Ответ: А. −√180.
+  html: |
+    <p>Множитель отрицателен, поэтому минус оставим перед корнем, а под корень внесём противоположное число 6:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><msqrt><mn>5</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">-6\sqrt{5}=-(6\sqrt{5})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>36</mn></msqrt><mo>⋅</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(\sqrt{36}\cdot\sqrt{5})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>36</mn><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>180</mn></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{36\cdot5}=-\sqrt{180}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>180</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{180}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 138
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'bring-in-number'

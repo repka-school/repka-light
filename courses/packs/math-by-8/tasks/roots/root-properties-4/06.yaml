@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Имеет ли смысл выражение √(−11²)?
+  html: |
+    <p>Имеет ли смысл выражение <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><msup><mn>11</mn><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-11^2}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Да, оно равно 11
+    - id: 2
+      text: >-
+        Да, оно равно −11
+    - id: 3
+      text: >-
+        Нет, под корнем стоит −121
+      correct: true
+    - id: 4
+      text: >-
+        Нет, под корнем стоит −11
+    - id: 5
+      text: >-
+        Да, у него два значения: −11; 11
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Вспомни порядок действий: что возводится в квадрат в записи под корнем и откуда берётся минус?
+explanation:
+  text: |
+    В записи −11² в квадрат возводится 11, а минус стоит перед квадратом. Найдём подкоренное число:
+
+    −11² = −(11 · 11) = −121
+
+    Под корнем стоит отрицательное число, а корня из отрицательного числа нет. Поэтому выражение √(−11²) смысла не имеет.
+
+    Ответ: В. Нет, под корнем стоит −121.
+
+    Ошибки в других вариантах.
+
+    А: запись −11² прочитана как (−11)² = 121. Значение 11 у другого выражения: √((−11)²) = |−11| = 11.
+
+    Б: минус вынесен из-под знака корня, и получилось −√(11²) = −11. Но у √(−11²) значения нет: под корнем отрицательное число.
+
+    Г: под корнем не −11, а −11² = −121. Вывод «нет смысла» здесь держится на неверном числе.
+
+    Д: у знака корня одно значение, неотрицательное. Числа −11 и 11 — оба квадратных корня из 121, а под этим корнем вовсе не 121.
+  html: |
+    <p>В записи <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mn>11</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-11^2</annotation></semantics></math> в квадрат возводится <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>, а минус стоит перед квадратом. Найдём подкоренное число:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>⋅</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">-11^2=-(11\cdot11)=-121</annotation></semantics></math></p>
+    <p>Под корнем стоит отрицательное число, а корня из отрицательного числа нет. Поэтому выражение <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><msup><mn>11</mn><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-11^2}</annotation></semantics></math> смысла не имеет.</p>
+    <p>Ответ: В. Нет, под корнем стоит −121.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: запись <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mn>11</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-11^2</annotation></semantics></math> прочитана как <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">(-11)^2=121</annotation></semantics></math>. Значение <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> у другого выражения: <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-11)^2}=\lvert -11\rvert=11</annotation></semantics></math>.</p>
+    <p>Б: минус вынесен из-под знака корня, и получилось <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><msup><mn>11</mn><mn>2</mn></msup></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">-\sqrt{11^2}=-11</annotation></semantics></math>. Но у <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><msup><mn>11</mn><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-11^2}</annotation></semantics></math> значения нет: под корнем отрицательное число.</p>    <p>Г: под корнем не <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">-11</annotation></semantics></math>, а <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">-11^2=-121</annotation></semantics></math>. Вывод «нет смысла» здесь держится на неверном числе.</p>
+    <p>Д: у знака корня одно значение, неотрицательное. Числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">-11</annotation></semantics></math> и <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> — оба квадратных корня из <math><semantics><mn>121</mn><annotation encoding="application/x-tex">121</annotation></semantics></math>, а под этим корнем вовсе не <math><semantics><mn>121</mn><annotation encoding="application/x-tex">121</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 103
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sign-traps'

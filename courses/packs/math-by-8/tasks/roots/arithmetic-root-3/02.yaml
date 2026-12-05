@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Найди значение выражения −√(a − b) при a = 2,89 и b = 0,64.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mi>a</mi><mo>−</mo><mi>b</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{a-b}</annotation></semantics></math> при <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2,89</mn></mrow><annotation encoding="application/x-tex">a=2{,}89</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0,64</mn></mrow><annotation encoding="application/x-tex">b=0{,}64</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        1,5
+    - id: 2
+      text: >-
+        −0,9
+    - id: 3
+      text: >-
+        −2,25
+    - id: 4
+      text: >-
+        −1,5
+      correct: true
+    - id: 5
+      text: >-
+        −0,15
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Под корнем стоит вся разность: сначала найди её значение, потом извлеки корень и посмотри на знак перед ним.
+explanation:
+  text: |
+    Корень стоит над всей разностью, поэтому сначала найдём её значение:
+
+    a − b = 2,89 − 0,64 = 2,25
+
+    √2,25 = 1,5, так как 1,5 ≥ 0 и 1,5² = 2,25.
+
+    Минус стоит перед корнем, поэтому значение выражения — число, противоположное значению корня:
+
+    −√(a − b) = −√2,25 = −1,5
+
+    Ответ: Г. −1,5.
+  html: |
+    <p>Корень стоит над всей разностью, поэтому сначала найдём её значение:</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>−</mo><mi>b</mi><mo>=</mo><mn>2,89</mn><mo>−</mo><mn>0,64</mn><mo>=</mo><mn>2,25</mn></mrow><annotation encoding="application/x-tex">a-b=2{,}89-0{,}64=2{,}25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>2,25</mn></msqrt><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">\sqrt{2{,}25}=1{,}5</annotation></semantics></math>, так как <math><semantics><mrow><mn>1,5</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1{,}5\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>1,5</mn><mn>2</mn></msup><mo>=</mo><mn>2,25</mn></mrow><annotation encoding="application/x-tex">1{,}5^2=2{,}25</annotation></semantics></math>.</p>
+    <p>Минус стоит перед корнем, поэтому значение выражения — число, противоположное значению корня:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mi>a</mi><mo>−</mo><mi>b</mi></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>2,25</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">-\sqrt{a-b}=-\sqrt{2{,}25}=-1{,}5</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">-1{,}5</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 45
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'substitute-root-expr'

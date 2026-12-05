@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    Сократи дробь (26 − √130)/(√26 − √5).
+  html: |
+    <p>Сократи дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>26</mn><mo>−</mo><msqrt><mn>130</mn></msqrt></mrow><mrow><msqrt><mn>26</mn></msqrt><mo>−</mo><msqrt><mn>5</mn></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{26-\sqrt{130}}{\sqrt{26}-\sqrt5}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √5
+    - id: 2
+      text: >-
+        √26
+      correct: true
+    - id: 3
+      text: >-
+        −√26
+    - id: 4
+      text: >-
+        26
+    - id: 5
+      text: >-
+        1/√26
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: rational-fractions
+  - subject: math
+    concept: factoring
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-3:theory
+  hint:
+    text: >-
+      Разложи число под корнем в числителе так, чтобы получить корни из знаменателя.
+explanation:
+  text: |
+    26 = √26 · √26
+
+    √130 = √(26 · 5) = √26 · √5
+
+    26 − √130 = √26(√26 − √5)
+
+    Так как 26 > 5, то √26 − √5 > 0. Сократим дробь на эту разность:
+
+    (√26(√26 − √5))/(√26 − √5) = √26
+
+    Ответ: Б. √26.
+  html: |
+    <p><math><semantics><mrow><mn>26</mn><mo>=</mo><msqrt><mn>26</mn></msqrt><mo>⋅</mo><msqrt><mn>26</mn></msqrt></mrow><annotation encoding="application/x-tex">26=\sqrt{26}\cdot\sqrt{26}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>130</mn></msqrt><mo>=</mo><msqrt><mrow><mn>26</mn><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>=</mo><msqrt><mn>26</mn></msqrt><mo>⋅</mo><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{130}=\sqrt{26\cdot5}=\sqrt{26}\cdot\sqrt5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>26</mn><mo>−</mo><msqrt><mn>130</mn></msqrt><mo>=</mo><msqrt><mn>26</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>26</mn></msqrt><mo>−</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">26-\sqrt{130}=\sqrt{26}(\sqrt{26}-\sqrt5)</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>26</mn><mo>&gt;</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">26&gt;5</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mn>26</mn></msqrt><mo>−</mo><msqrt><mn>5</mn></msqrt><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{26}-\sqrt5&gt;0</annotation></semantics></math>. Сократим дробь на эту разность:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>26</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>26</mn></msqrt><mo>−</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><msqrt><mn>26</mn></msqrt><mo>−</mo><msqrt><mn>5</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><msqrt><mn>26</mn></msqrt></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{26}(\sqrt{26}-\sqrt5)}{\sqrt{26}-\sqrt5}=\sqrt{26}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><msqrt><mn>26</mn></msqrt><annotation encoding="application/x-tex">\sqrt{26}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 183
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-3'
+    type: 'reduce-root-fraction'

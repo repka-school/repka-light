@@ -1,0 +1,84 @@
+status: active
+question:
+  text: |
+    Для функции y = −3,7/x обозначим буквой a её значение при x = −2,45, а буквой b — при x = −2,54. Какое утверждение верно?
+  html: |
+    <p>Для функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3,7</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{3{,}7}{x}</annotation></semantics></math> обозначим буквой <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> её значение при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,45</mn></mrow><annotation encoding="application/x-tex">x=-2{,}45</annotation></semantics></math>, а буквой <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> — при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,54</mn></mrow><annotation encoding="application/x-tex">x=-2{,}54</annotation></semantics></math>. Какое утверждение верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        a < b, так как при x < 0 функция возрастает
+    - id: 2
+      text: >-
+        a > b, так как при x < 0 функция возрастает
+      correct: true
+    - id: 3
+      text: >-
+        a < b, так как при x < 0 функция убывает
+    - id: 4
+      text: >-
+        a > b, так как при x < 0 значения отрицательны
+    - id: 5
+      text: >-
+        a < b, так как |−2,45| < |−2,54|
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-properties
+  - subject: math
+    concept: rational-numbers
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory
+  hint:
+    text: >-
+      Определи по знаку коэффициента, возрастает функция при отрицательных значениях аргумента или убывает. Потом аккуратно сравни два отрицательных аргумента.
+explanation:
+  text: |
+    Коэффициент k = −3,7 отрицателен, поэтому при x < 0 функция возрастает: большему аргументу соответствует большее значение.
+
+    Сравним аргументы. Из двух отрицательных чисел больше то, у которого модуль меньше. Так как 2,45 < 2,54, то
+
+    −2,45 > −2,54
+
+    Функция возрастает, поэтому знак сравнения сохраняется:
+
+    a > b
+
+    Ответ: Б. a > b, так как при x < 0 функция возрастает.
+
+    Ошибки в других вариантах.
+
+    А: причина верная, но аргументы сравнили неверно: −2,54 < −2,45, а не наоборот.
+
+    В: функция убывает при x < 0, когда k > 0. Здесь k = −3,7 < 0, и функция возрастает.
+
+    Г: при x < 0 в дроби −3,7/x числитель и знаменатель отрицательны, значит, частное положительно.
+
+    Д: меньший модуль аргумента не даёт меньшего значения. Например, при x = −1 значение 3,7, а при x = −2 значение 1,85: у −1 модуль меньше, а значение больше.
+  html: |
+    <p>Коэффициент <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,7</mn></mrow><annotation encoding="application/x-tex">k=-3{,}7</annotation></semantics></math> отрицателен, поэтому при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> функция возрастает: большему аргументу соответствует большее значение.</p>
+    <p>Сравним аргументы. Из двух отрицательных чисел больше то, у которого модуль меньше. Так как <math><semantics><mrow><mn>2,45</mn><mo>&lt;</mo><mn>2,54</mn></mrow><annotation encoding="application/x-tex">2{,}45&lt;2{,}54</annotation></semantics></math>, то</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,45</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2,54</mn></mrow><annotation encoding="application/x-tex">-2{,}45&gt;-2{,}54</annotation></semantics></math></p>
+    <p>Функция возрастает, поэтому знак сравнения сохраняется:</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a&gt;b</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a&gt;b</annotation></semantics></math>, так как при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> функция возрастает.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: причина верная, но аргументы сравнили неверно: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,54</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2,45</mn></mrow><annotation encoding="application/x-tex">-2{,}54&lt;-2{,}45</annotation></semantics></math>, а не наоборот.</p>
+    <p>В: функция убывает при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>, когда <math><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&gt;0</annotation></semantics></math>. Здесь <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,7</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k=-3{,}7&lt;0</annotation></semantics></math>, и функция возрастает.</p>
+    <p>Г: при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> в дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3,7</mn></mrow><mi>x</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{-3{,}7}{x}</annotation></semantics></math> числитель и знаменатель отрицательны, значит, частное положительно.</p>
+    <p>Д: меньший модуль аргумента не даёт меньшего значения. Например, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> значение <math><semantics><mn>3,7</mn><annotation encoding="application/x-tex">3{,}7</annotation></semantics></math>, а при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math> значение <math><semantics><mn>1,85</mn><annotation encoding="application/x-tex">1{,}85</annotation></semantics></math>: у <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> модуль меньше, а значение больше.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 22
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'compare-values'

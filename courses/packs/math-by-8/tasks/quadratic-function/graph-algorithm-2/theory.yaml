@@ -1,0 +1,45 @@
+kind: theory
+status: active
+question:
+  text: |
+    Где прямая y = 12 пересечёт параболу y = x²/4 + 8? В точке пересечения обе формулы дают одну и ту же ординату.
+
+    x²/4 + 8 = 12
+
+    x²/4 = 4
+
+    x² = 16
+
+    x = −4 или x = 4. Прямая проходит через точки (−4; 12) и (4; 12).
+
+    Пунктирная прямая y = 12 пересекает обе ветви параболы. От пересечений опущены перпендикуляры к отметкам −4 и 4 на оси x. Прямая y = 8 проходит через вершину.
+
+    Правило. Чтобы решить уравнение f(x) = g(x) по графикам, найди все их общие точки и прочитай абсциссу каждой. Если нужны координаты точки, запиши и её ординату.
+
+    Посмотрим на прямую y = 8. Она проходит через вершину (0; 8), а все остальные точки параболы лежат выше. При касании общая точка одна, поэтому уравнение x²/4 + 8 = 8 имеет один корень x = 0.
+
+    Обрати внимание: высота горизонтальной прямой задаёт ординату. Корни уравнения читают на горизонтальной оси.
+
+    Запомни: сколько у графиков общих точек, столько у уравнения решений.
+  html: |
+    <p>Где прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">y=12</annotation></semantics></math> пересечёт параболу <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>4</mn></mfrac><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y=\frac{x^2}{4}+8</annotation></semantics></math>? В точке пересечения обе формулы дают одну и ту же ординату.</p>
+    <p><math><semantics><mrow><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>4</mn></mfrac><mo>+</mo><mn>8</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">\frac{x^2}{4}+8=12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>4</mn></mfrac><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\frac{x^2}{4}=4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x^2=16</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math>. Прямая проходит через точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-4;12)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(4;12)</annotation></semantics></math>.</p>
+    <p><img src="images/graph-algorithm-2-theory-question.png" alt="Пунктирная прямая y = 12 пересекает обе ветви параболы. От пересечений опущены перпендикуляры к отметкам −4 и 4 на оси x. Прямая y = 8 проходит через вершину."></p>
+    <p><strong>Правило.</strong> Чтобы решить уравнение <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x)=g(x)</annotation></semantics></math> по графикам, найди все их общие точки и прочитай абсциссу каждой. Если нужны координаты точки, запиши и её ординату.</p>
+    <p>Посмотрим на прямую <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y=8</annotation></semantics></math>. Она проходит через вершину <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;8)</annotation></semantics></math>, а все остальные точки параболы лежат выше. При касании общая точка одна, поэтому уравнение <math><semantics><mrow><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>4</mn></mfrac><mo>+</mo><mn>8</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\frac{x^2}{4}+8=8</annotation></semantics></math> имеет один корень <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>.</p>
+    <p><strong>Обрати внимание:</strong> высота горизонтальной прямой задаёт ординату. Корни уравнения читают на горизонтальной оси.</p>
+    <p><strong>Запомни:</strong> сколько у графиков общих точек, столько у уравнения решений.</p>
+  images:
+  - file: images/graph-algorithm-2-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+learning:
+  title: Где у двух графиков общие точки
+  subject: math

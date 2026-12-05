@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Выбери все утверждения, верные и для y = |x|, и для y = x².
+  html: |
+    <p>Выбери все утверждения, верные и для <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math>, и для <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: График симметричен относительно оси ординат.
+    correct: true
+  - id: 2
+    text: Область значений — все неотрицательные числа.
+    correct: true
+  - id: 3
+    text: Функция возрастает на всей числовой прямой.
+  - id: 4
+    text: При любом ненулевом аргументе значение положительно.
+    correct: true
+  - id: 5
+    text: График целиком совпадает с графиком модуля.
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph-2:theory
+  - math-by-8:functions:absolute-graph:theory-values
+  - math-by-8:quadratic-function:y-ax2:theory
+  hint:
+    text: Проверь каждое свойство для обеих функций. Для опровержения утверждения достаточно одного контрпримера.
+explanation:
+  text: |
+    Сплошные лучи и штриховая парабола симметричны относительно оси ординат. У них общая вершина в начале координат. На две клетки правее оси ординат отмечены две точки: одна на луче на высоте 2, другая на параболе на высоте 4.
+
+    А. У противоположных аргументов одинаковые модули и одинаковые квадраты. Оба графика симметричны относительно оси ординат.
+
+    Б. Модуль и квадрат неотрицательны. Каждое число t ≥ 0 встречается среди значений обеих функций: |t| = t, (√t)² = t.
+
+    В. При движении слева к нулю обе функции убывают. Например, при переходе от −1 к 0 значения обеих уменьшаются с 1 до 0.
+
+    Г. Обе функции обращаются в нуль только при x = 0. При остальных аргументах их значения положительны.
+
+    Д. При x = 2 модуль равен 2, а квадрат равен 4. Стало быть, точка (2; 4) есть только у параболы.
+
+    Ответ: А, Б, Г. Симметрия относительно оси ординат, все неотрицательные значения, положительность вне нуля.
+  html: |
+    <p><img src="images/absolute-graph-2-09-solution.png" alt="Сплошные лучи и штриховая парабола симметричны относительно оси ординат. У них общая вершина в начале координат. На две клетки правее оси ординат отмечены две точки: одна на луче на высоте 2, другая на параболе на высоте 4."></p>
+    <p>А. У противоположных аргументов одинаковые модули и одинаковые квадраты. Оба графика симметричны относительно оси ординат.</p>
+    <p>Б. Модуль и квадрат неотрицательны. Каждое число <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge 0</annotation></semantics></math> встречается среди значений обеих функций: <math><semantics><mrow><mi>|</mi><mi>t</mi><mi>|</mi><mo>=</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">|t|=t</annotation></semantics></math>, <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mi>t</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">(\sqrt{t})^2=t</annotation></semantics></math>.</p>
+    <p>В. При движении слева к нулю обе функции убывают. Например, при переходе от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> к <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> значения обеих уменьшаются с <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> до <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>.</p>
+    <p>Г. Обе функции обращаются в нуль только при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>. При остальных аргументах их значения положительны.</p>
+    <p>Д. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> модуль равен <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, а квадрат равен <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>. Стало быть, точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;4)</annotation></semantics></math> есть только у параболы.</p>
+    <p>Ответ: А, Б, Г. Симметрия относительно оси ординат, все неотрицательные значения, положительность вне нуля.</p>
+  images:
+  - file: images/absolute-graph-2-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph-2
+    type: absolute-square-properties
+  number: 95

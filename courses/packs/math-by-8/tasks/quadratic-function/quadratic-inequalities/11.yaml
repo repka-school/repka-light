@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    При каких x значение выражения 2x² − 392 неположительно?
+  html: |
+    <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значение выражения <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>392</mn></mrow><annotation encoding="application/x-tex">2x^2-392</annotation></semantics></math> неположительно?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−∞; −14] ∪ [14; +∞)
+  - id: 2
+    text: x ∈ [0; 14]
+  - id: 3
+    text: x ∈ [−196; 196]
+  - id: 4
+    text: x ∈ [−14; 14]
+    correct: true
+  - id: 5
+    text: x ∈ (−14; 14)
+explanation:
+  text: |
+    Неположительное значение меньше нуля или равно ему:
+
+    2x² − 392 ≤ 0
+
+    2x² ≤ 392
+
+    x² ≤ 392/2 = 196
+
+    196 = 14²
+
+    Границы найдём из уравнения x² = 196:
+
+    x₁ = −14
+
+    x₂ = 14
+
+    Между нулями выражение 2x² − 392 отрицательно, поскольку ветви параболы направлены вверх. Нули тоже подходят.
+
+    На оси закрашены точки −14 и 14. Штриховка между ними, над ней минус, на внешних промежутках плюсы.
+
+    −14 ≤ x ≤ 14
+
+    Ответ: Г. x ∈ [−14; 14].
+
+    Проверка: при x = −14 значение выражения равно 2 · (−14)² − 392 = 2 · 196 − 392 = 0.
+  html: |
+    <p>Неположительное значение меньше нуля или равно ему:</p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>392</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-392\le0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>392</mn></mrow><annotation encoding="application/x-tex">2x^2\le392</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>392</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">x^2\le\dfrac{392}{2}=196</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>196</mn><mo>=</mo><msup><mn>14</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">196=14^2</annotation></semantics></math></p>
+    <p>Границы найдём из уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">x^2=196</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x_1=-14</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x_2=14</annotation></semantics></math></p>
+    <p>Между нулями выражение <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>392</mn></mrow><annotation encoding="application/x-tex">2x^2-392</annotation></semantics></math> отрицательно, поскольку ветви параболы направлены вверх. Нули тоже подходят.</p>
+    <p><img src="images/quadratic-inequalities-11-solution.png" alt="На оси закрашены точки −14 и 14. Штриховка между ними, над ней минус, на внешних промежутках плюсы."></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14\le x\le14</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo separator="true">;</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-14;14]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x=-14</annotation></semantics></math> значение выражения равно <math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>392</mn><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>196</mn><mo>−</mo><mn>392</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2\cdot(-14)^2-392=2\cdot196-392=0</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-inequalities-11-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:quadratic-equations:incomplete:theory-roots
+  - math-by-8:quadratic-function:quadratic-inequalities:theory-roots
+  hint:
+    text: Запиши условие о знаке выражения в виде неравенства.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: quadratic-inequalities
+    type: formula-sign
+  number: 148

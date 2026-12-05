@@ -1,0 +1,108 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств:
+
+    x² − 19 > 0 и x(x + 6) ≤ 0
+  html: '<p>Реши систему неравенств:</p>
+
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>19</mn><mo>&gt;</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x^2-19&gt;0\\x(x+6)\le0\end{cases}</annotation></semantics></math></p>'
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [−6; −√19)
+    correct: true
+  - id: 2
+    text: x ∈ (−√19; 0]
+  - id: 3
+    text: x ∈ [−6; −√19]
+  - id: 4
+    text: x ∈ [−6; 0]
+  - id: 5
+    text: x ∈ [−6; −√19) ∪ (√19; +∞)
+explanation:
+  text: |
+    Прибавим 19:
+
+    x² > 19
+
+    За пределами отрезка [−√19; √19] квадрат больше 19:
+
+    x ∈ (−∞; −√19) ∪ (√19; +∞)
+
+    Между нулями −6 и 0 множители разных знаков. Нули подходят:
+
+    x ∈ [−6; 0]
+
+    Сравним границы:
+
+    4² < 19 < 5²
+
+    4 < √19 < 5
+
+    −5 < −√19 < −4
+
+    Сверху два открытых луча до −√19 и от √19. Посередине отрезок от −6 до 0. Снизу двойная штриховка от закрашенной точки −6 до пустой точки −√19.
+
+    Только левый луч пересекает отрезок:
+
+    x ∈ [−6; −√19)
+
+    Ответ: А. x ∈ [−6; −√19).
+
+    Проверка: при x = −6 в первой строке 36 − 19 = 17 > 0, во второй (−6) · 0 = 0. При x = −√19 первая строка даёт 19 − 19 = 0, что исключает этот конец.
+  html: '<p>Прибавим <math><semantics><mn>19</mn><annotation encoding="application/x-tex">19</annotation></semantics></math>:</p>
+
+    <p><math display="block"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">x^2&gt;19</annotation></semantics></math></p>
+
+    <p>За пределами отрезка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt><mo separator="true">;</mo><msqrt><mn>19</mn></msqrt><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-\sqrt{19};\sqrt{19}]</annotation></semantics></math> квадрат больше <math><semantics><mn>19</mn><annotation encoding="application/x-tex">19</annotation></semantics></math>:</p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>19</mn></msqrt><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;-\sqrt{19})\cup(\sqrt{19};+\infty)</annotation></semantics></math></p>
+
+    <p>Между нулями <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math> и <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> множители разных знаков. Нули подходят:</p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-6;0]</annotation></semantics></math></p>
+
+    <p>Сравним границы:</p>
+
+    <p><math display="block"><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>&lt;</mo><mn>19</mn><mo>&lt;</mo><msup><mn>5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4^2&lt;19&lt;5^2</annotation></semantics></math></p>
+
+    <p><math display="block"><semantics><mrow><mn>4</mn><mo>&lt;</mo><msqrt><mn>19</mn></msqrt><mo>&lt;</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">4&lt;\sqrt{19}&lt;5</annotation></semantics></math></p>
+
+    <p><math display="block"><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-5&lt;-\sqrt{19}&lt;-4</annotation></semantics></math></p>
+
+    <p><img src="images/inequality-systems-05-solution.png" alt="Сверху два открытых луча до −√19 и от √19. Посередине отрезок от −6 до 0. Снизу двойная штриховка от закрашенной точки −6 до пустой точки −√19."></p>
+
+    <p>Только левый луч пересекает отрезок:</p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in[-6;-\sqrt{19})</annotation></semantics></math></p>
+
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in[-6;-\sqrt{19})</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> в первой строке <math><semantics><mrow><mn>36</mn><mo>−</mo><mn>19</mn><mo>=</mo><mn>17</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">36-19=17&gt;0</annotation></semantics></math>, во второй <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(-6)\cdot0=0</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">x=-\sqrt{19}</annotation></semantics></math> первая строка даёт <math><semantics><mrow><mn>19</mn><mo>−</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">19-19=0</annotation></semantics></math>, что исключает этот конец.</p>'
+  images:
+  - file: images/inequality-systems-05-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems:theory
+  hint:
+    text: |
+      В первой строке прибавь 19 к обеим частям. При каких отрицательных и при каких положительных x квадрат больше 19?
+    html: <p>В первой строке прибавь <math><semantics><mn>19</mn><annotation encoding="application/x-tex">19</annotation></semantics></math> к обеим частям. При каких отрицательных и при каких положительных <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> квадрат больше <math><semantics><mn>19</mn><annotation encoding="application/x-tex">19</annotation></semantics></math>?</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems
+    type: quadratic-intersection
+  number: 190

@@ -1,0 +1,98 @@
+status: active
+question:
+  text: |
+    На каком рисунке изображён график функции y = √(x² − 2x + 1) при −1 ≤ x ≤ 3?
+
+    Пять графиков на одинаковых клетчатых координатных плоскостях, клетка — единица. График 1: отрезок прямой от точки (−1; −2) до точки (3; 2). График 2: ломаная из точки (−1; 0) в точку (0; −1) и в точку (3; 2). График 3: отрезок прямой от точки (−1; 0) до точки (3; 4). График 4: ломаная из точки (−1; 2) в точку (1; 0) и в точку (3; 2). График 5: отрезок прямой от точки (−1; 2) до точки (3; −2).
+  html: |
+    <p>На каком рисунке изображён график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x^2-2x+1}</annotation></semantics></math> при <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-1\le x\le3</annotation></semantics></math>?</p>
+    <p><img src="images/root-properties-5-graphs-question.png" alt="Пять графиков на одинаковых клетчатых координатных плоскостях, клетка — единица. График 1: отрезок прямой от точки (−1; −2) до точки (3; 2). График 2: ломаная из точки (−1; 0) в точку (0; −1) и в точку (3; 2). График 3: отрезок прямой от точки (−1; 0) до точки (3; 4). График 4: ломаная из точки (−1; 2) в точку (1; 0) и в точку (3; 2). График 5: отрезок прямой от точки (−1; 2) до точки (3; −2)."></p>
+  images:
+    - file: images/root-properties-5-graphs-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        График 1
+    - id: 2
+      text: >-
+        График 2
+    - id: 3
+      text: >-
+        График 3
+    - id: 4
+      text: >-
+        График 4
+      correct: true
+    - id: 5
+      text: >-
+        График 5
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Сверни трёхчлен под корнем в квадрат двучлена. Модуль этого двучлена раскрой отдельно для тех x, где двучлен отрицателен, и для тех, где неотрицателен.
+explanation:
+  text: |
+    Трёхчлен под корнем — квадрат разности:
+
+    x² − 2x + 1 = x² − 2 · x · 1 + 1² =
+
+    = (x − 1)²
+
+    y = √((x − 1)²) = |x − 1|
+
+    Двучлен x − 1 равен нулю при x = 1. Эта точка делит значения x от −1 до 3 на две части, и на каждой модуль раскроем по знаку двучлена.
+
+    При −1 ≤ x ≤ 1 двучлен x − 1 ≤ 0, поэтому y = −(x − 1) = 1 − x.
+
+    При 1 ≤ x ≤ 3 двучлен x − 1 ≥ 0, поэтому y = x − 1.
+
+    На каждой части график — отрезок прямой, поэтому достаточно найти значения в точках −1, 1 и 3:
+
+    y(−1) = 1 − (−1) = 1 + 1 = 2
+
+    y(1) = 1 − 1 = 0
+
+    y(3) = 3 − 1 = 2
+
+    График — ломаная из точки (−1; 2) в точку (1; 0) и в точку (3; 2). Это график 4.
+
+    Те же пять графиков. График 4 выделен цветом, на нём отмечены точки (−1; 2), (1; 0) и (3; 2).
+
+    Ответ: Г. График 4.
+  html: |
+    <p>Трёхчлен под корнем — квадрат разности:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mi>x</mi><mo>⋅</mo><mn>1</mn><mo>+</mo><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2-2x+1=x^2-2\cdot x\cdot1+1^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(x-1)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mi>x</mi><mo>−</mo><mn>1</mn><mi>|</mi></mrow><annotation encoding="application/x-tex">y=\sqrt{(x-1)^2}=|x-1|</annotation></semantics></math></p>
+    <p>Двучлен <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x-1</annotation></semantics></math> равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>. Эта точка делит значения <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> от −1 до 3 на две части, и на каждой модуль раскроем по знаку двучлена.</p>
+    <p>При <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1\le x\le1</annotation></semantics></math> двучлен <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>1</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x-1\le0</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">y=-(x-1)=1-x</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mn>1</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">1\le x\le3</annotation></semantics></math> двучлен <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>1</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x-1\ge0</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>x</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=x-1</annotation></semantics></math>.</p>
+    <p>На каждой части график — отрезок прямой, поэтому достаточно найти значения в точках −1, 1 и 3:</p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y(-1)=1-(-1)=1+1=2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y(1)=1-1=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y(3)=3-1=2</annotation></semantics></math></p>
+    <p>График — ломаная из точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-1;2)</annotation></semantics></math> в точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;0)</annotation></semantics></math> и в точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3;2)</annotation></semantics></math>. Это график 4.</p>
+    <p><img src="images/root-properties-5-graphs-solution.png" alt="Те же пять графиков. График 4 выделен цветом, на нём отмечены точки (−1; 2), (1; 0) и (3; 2)."></p>
+    <p>Ответ: Г. График 4.</p>
+  images:
+    - file: images/root-properties-5-graphs-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 123
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'graph-abs-root'

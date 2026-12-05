@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(9² − 2 · 9 · 40 + 40²).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><msup><mn>9</mn><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>40</mn><mo>+</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{9^2-2\cdot9\cdot40+40^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        41
+    - id: 2
+      text: >-
+        −31
+    - id: 3
+      text: >-
+        31
+      correct: true
+    - id: 4
+      text: >-
+        961
+    - id: 5
+      text: >-
+        49
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Посмотри на три слагаемых под корнем: какая формула сокращённого умножения сворачивает их в квадрат?
+explanation:
+  text: |
+    Под корнем развёрнутый квадрат разности a² − 2ab + b² = (a − b)², где a = 9 и b = 40. Свернём его:
+
+    9² − 2 · 9 · 40 + 40² = (9 − 40)² =
+
+    = (−31)² = 961
+
+    31² = (30 + 1)² =
+
+    = 900 + 60 + 1 = 961
+
+    Значение корня не бывает отрицательным, поэтому берём 31, а не −31. Так как 31 ≥ 0 и 31² = 961, по определению √(9² − 2 · 9 · 40 + 40²) = √961 = 31.
+
+    Ответ: В. 31.
+  html: |
+    <p>Под корнем развёрнутый квадрат разности <math><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^2-2ab+b^2=(a-b)^2</annotation></semantics></math>, где <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">a=9</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">b=40</annotation></semantics></math>. Свернём его:</p>
+    <p><math><semantics><mrow><msup><mn>9</mn><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>40</mn><mo>+</mo><msup><mn>40</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>−</mo><mn>40</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">9^2-2\cdot9\cdot40+40^2=(9-40)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>31</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>961</mn></mrow><annotation encoding="application/x-tex">=(-31)^2=961</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>31</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>30</mn><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">31^2=(30+1)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>900</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>961</mn></mrow><annotation encoding="application/x-tex">=900+60+1=961</annotation></semantics></math></p>
+    <p>Значение корня не бывает отрицательным, поэтому берём <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>, а не <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">-31</annotation></semantics></math>. Так как <math><semantics><mrow><mn>31</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">31\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>31</mn><mn>2</mn></msup><mo>=</mo><mn>961</mn></mrow><annotation encoding="application/x-tex">31^2=961</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mrow><msup><mn>9</mn><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>40</mn><mo>+</mo><msup><mn>40</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>961</mn></msqrt><mo>=</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">\sqrt{9^2-2\cdot9\cdot40+40^2}=\sqrt{961}=31</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 43
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-2'
+    type: 'root-via-identities'

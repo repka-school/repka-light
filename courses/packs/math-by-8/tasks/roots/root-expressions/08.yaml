@@ -1,0 +1,86 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √7(√112 + √175).
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><mn>7</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>112</mn></msqrt><mo>+</mo><msqrt><mn>175</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{7}(\sqrt{112}+\sqrt{175})</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7√41
+    - id: 2
+      text: >-
+        63
+      correct: true
+    - id: 3
+      text: >-
+        28 + 5√7
+    - id: 4
+      text: >-
+        18√7
+    - id: 5
+      text: >-
+        441
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory-brackets
+  hint:
+    text: >-
+      Посмотри, какой общий множитель есть у чисел 112 и 175. Как он связан с корнем перед скобками?
+explanation:
+  text: |
+    Умножим √7 на каждое слагаемое в скобках:
+
+    √7(√112 + √175) =
+
+    = √7 · √112 + √7 · √175
+
+    112 = 7 · 16, 175 = 7 · 25
+
+    √7 · √112 = √(7 · 7 · 16) =
+
+    = √49 · √16 = 7 · 4 = 28
+
+    √7 · √175 = √(7 · 7 · 25) =
+
+    = √49 · √25 = 7 · 5 = 35
+
+    28 + 35 = 63
+
+    Ответ: Б. 63.
+
+    Проверка: вынесем множители из-под корней в скобках.
+
+    √112 + √175 = 4√7 + 5√7 = 9√7
+
+    √7 · 9√7 = 9 · 7 = 63
+  html: |
+    <p>Умножим <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7}</annotation></semantics></math> на каждое слагаемое в скобках:</p>
+    <p><math><semantics><mrow><msqrt><mn>7</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>112</mn></msqrt><mo>+</mo><msqrt><mn>175</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{7}(\sqrt{112}+\sqrt{175})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msqrt><mn>112</mn></msqrt><mo>+</mo><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msqrt><mn>175</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{7}\cdot\sqrt{112}+\sqrt{7}\cdot\sqrt{175}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>112</mn><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">112=7\cdot16</annotation></semantics></math>, <math><semantics><mrow><mn>175</mn><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">175=7\cdot25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msqrt><mn>112</mn></msqrt><mo>=</mo><msqrt><mrow><mn>7</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mn>16</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{7}\cdot\sqrt{112}=\sqrt{7\cdot7\cdot16}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>49</mn></msqrt><mo>⋅</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">=\sqrt{49}\cdot\sqrt{16}=7\cdot4=28</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msqrt><mn>175</mn></msqrt><mo>=</mo><msqrt><mrow><mn>7</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mn>25</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{7}\cdot\sqrt{175}=\sqrt{7\cdot7\cdot25}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>49</mn></msqrt><mo>⋅</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">=\sqrt{49}\cdot\sqrt{25}=7\cdot5=35</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>28</mn><mo>+</mo><mn>35</mn><mo>=</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">28+35=63</annotation></semantics></math></p>
+    <p>Ответ: Б. 63.</p>
+    <p>Проверка: вынесем множители из-под корней в скобках.</p>
+    <p><math><semantics><mrow><msqrt><mn>112</mn></msqrt><mo>+</mo><msqrt><mn>175</mn></msqrt><mo>=</mo><mn>4</mn><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>5</mn><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>9</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{112}+\sqrt{175}=4\sqrt{7}+5\sqrt{7}=9\sqrt{7}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>⋅</mo><mn>9</mn><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">\sqrt{7}\cdot9\sqrt{7}=9\cdot7=63</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 164
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'distribute-root'

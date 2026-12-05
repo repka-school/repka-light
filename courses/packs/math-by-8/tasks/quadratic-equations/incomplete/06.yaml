@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Как запишется уравнение ax² + bx + c = 0, если a = −8, b = 0 и c = −13?
+  html: |
+    <p>Как запишется уравнение <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math>, если <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">a=-8</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math> и <math><semantics><mrow><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">c=-13</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −8x² − 13x = 0
+    - id: 2
+      text: >-
+        −8x² − 13 = 0
+      correct: true
+    - id: 3
+      text: >-
+        −8x² + x − 13 = 0
+    - id: 4
+      text: >-
+        8x² − 13 = 0
+    - id: 5
+      text: >-
+        −8x − 13 = 0
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory
+  hint:
+    text: >-
+      Что получится при умножении коэффициента b на x?
+    html: |
+      <p>Что получится при умножении коэффициента <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> на <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>?</p>
+explanation:
+  text: |
+    Подставим коэффициенты в ax² + bx + c = 0:
+
+    −8x² + 0 · x + (−13) = 0
+
+    Произведение 0 · x равно нулю при любом x, поэтому члена с x нет:
+
+    −8x² − 13 = 0
+
+    Ответ: Б. −8x² − 13 = 0.
+  html: |
+    <p>Подставим коэффициенты в <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>⋅</mo><mi>x</mi><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-8x^2+0\cdot x+(-13)=0</annotation></semantics></math></p>
+    <p>Произведение <math><semantics><mrow><mn>0</mn><mo>⋅</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">0\cdot x</annotation></semantics></math> равно нулю при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, поэтому члена с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> нет:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-8x^2-13=0</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-8x^2-13=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 6
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'write-from-coefficients'

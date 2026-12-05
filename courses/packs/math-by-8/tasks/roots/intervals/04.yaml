@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Как записывается луч, заштрихованный на рисунке?
+
+    На прямой у −3,7 закрашенный кружок. Штриховка идёт от него вправо до стрелки.
+  html: |
+    <p>Как записывается луч, заштрихованный на рисунке?</p>
+    <p><img src="images/intervals-04-question.png" alt="На прямой у −3,7 закрашенный кружок. Штриховка идёт от него вправо до стрелки."></p>
+  images:
+  - file: images/intervals-04-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−3,7; +∞)
+  - id: 2
+    text: '[−3,7; +∞)'
+    correct: true
+  - id: 3
+    text: (−∞; −3,7]
+  - id: 4
+    text: '[3,7; +∞)'
+  - id: 5
+    text: '[−3,7; +∞]'
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Проверь направление штриховки и отметку у её начала.
+  theory:
+  - math-by-8:roots:intervals:theory
+explanation:
+  text: |
+    Штриховка идёт вправо от −3,7, поэтому в записи справа стоит +∞ с круглой скобкой.
+
+    Кружок у −3,7 закрашен: этот конец входит в луч. Слева нужна квадратная скобка.
+
+    Ответ: Б. [−3,7; +∞).
+  html: |
+    <p>Штриховка идёт вправо от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,7</mn></mrow><annotation encoding="application/x-tex">-3{,}7</annotation></semantics></math>, поэтому в записи справа стоит <math><semantics><mrow><mo form="prefix" stretchy="false">+</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">+\infty</annotation></semantics></math> с круглой скобкой.</p>
+    <p>Кружок у <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,7</mn></mrow><annotation encoding="application/x-tex">-3{,}7</annotation></semantics></math> закрашен: этот конец входит в луч. Слева нужна квадратная скобка.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>3,7</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-3{,}7;\,+\infty)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: intervals
+    type: interval-from-picture
+  number: 241

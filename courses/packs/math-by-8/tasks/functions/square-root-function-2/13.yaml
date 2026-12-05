@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |
+    Пусть f(x) = √x, a = (10/(√11 − 1))², b = 12 − 2√11. Какое из значений f(a) и f(b) больше и на сколько?
+  html: |
+    <p>Пусть <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">f(x)=\sqrt{x}</annotation></semantics></math>, <math><semantics><mrow><mi>a</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>10</mn><mrow><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>1</mn></mrow></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a=\left(\frac{10}{\sqrt{11}-1}\right)^2</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>12</mn><mo>−</mo><mn>2</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">b=12-2\sqrt{11}</annotation></semantics></math>. Какое из значений <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(a)</annotation></semantics></math> и <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(b)</annotation></semantics></math> больше и на сколько?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      f(a) больше на 1
+  - id: 2
+    text: >-
+      f(a) больше на 2
+    correct: true
+  - id: 3
+    text: >-
+      f(b) больше на 2
+  - id: 4
+    text: >-
+      f(b) больше на 1
+  - id: 5
+    text: >-
+      значения равны
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: square-roots
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:roots:rationalize-denominator:theory-conjugate
+  - math-by-8:roots:root-properties-5:theory-binomial
+  hint:
+    text: >-
+      Какое выражение сопряжено знаменателю? Умножь на него числитель и знаменатель. Во втором аргументе поищи квадрат двучлена.
+explanation:
+  text: |
+    Умножим числитель и знаменатель на √11 + 1. В знаменателе применим разность квадратов:
+
+    (√11 − 1)(√11 + 1) = (√11)² − 1²
+
+    (√11)² − 1² = 11 − 1 = 10
+
+    10/(√11 − 1) = (10(√11 + 1))/10 = √11 + 1
+
+    f(a) = √((√11 + 1)²) = √11 + 1
+
+    Во втором аргументе распознаём квадрат разности:
+
+    b = 11 − 2√11 + 1 = (√11 − 1)²
+
+    Разность √11 − 1 положительна, поэтому
+
+    f(b) = √((√11 − 1)²) = √11 − 1
+
+    f(a) − f(b) = (√11 + 1) − (√11 − 1) = 2
+
+    Ответ: Б. f(a) больше на 2.
+  html: |
+    <p>Умножим числитель и знаменатель на <math><semantics><mrow><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{11}+1</annotation></semantics></math>. В знаменателе применим разность квадратов:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mn>1</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(\sqrt{11}-1)(\sqrt{11}+1)=(\sqrt{11})^2-1^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mn>11</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">(\sqrt{11})^2-1^2=11-1=10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mfrac><mn>10</mn><mrow><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>10</mn></mfrac><mo>=</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\frac{10}{\sqrt{11}-1}=\frac{10(\sqrt{11}+1)}{10}=\sqrt{11}+1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">f(a)=\sqrt{(\sqrt{11}+1)^2}=\sqrt{11}+1</annotation></semantics></math></p>
+    <p>Во втором аргументе распознаём квадрат разности:</p>
+    <p><math><semantics><mrow><mi>b</mi><mo>=</mo><mn>11</mn><mo>−</mo><mn>2</mn><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>1</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">b=11-2\sqrt{11}+1=(\sqrt{11}-1)^2</annotation></semantics></math></p>
+    <p>Разность <math><semantics><mrow><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{11}-1</annotation></semantics></math> положительна, поэтому</p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">f(b)=\sqrt{(\sqrt{11}-1)^2}=\sqrt{11}-1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">f(a)-f(b)=(\sqrt{11}+1)-(\sqrt{11}-1)=2</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(a)</annotation></semantics></math> больше на <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 74
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-compare-complex-arguments

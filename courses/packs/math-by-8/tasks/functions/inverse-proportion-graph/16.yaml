@@ -1,0 +1,86 @@
+status: active
+question:
+  text: |
+    Какое утверждение об области определения и множестве значений функции y = 20/x верно?
+  html: |
+    <p>Какое утверждение об области определения и множестве значений функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{20}{x}</annotation></semantics></math> верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        x — любое число, кроме 0; y — любое число
+    - id: 2
+      text: >-
+        x — любое число, кроме 0; y — любое положительное число
+    - id: 3
+      text: >-
+        x — любое число, кроме 0; y — любое число, кроме 0
+      correct: true
+    - id: 4
+      text: >-
+        x — любое число; y — любое число, кроме 0
+    - id: 5
+      text: >-
+        x — любое положительное число; y — любое положительное число
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-properties
+learning:
+  hint:
+    text: >-
+      Вспомни, на какое число делить нельзя, и подумай, может ли дробь с числителем, не равным нулю, равняться нулю.
+explanation:
+  text: |
+    На нуль делить нельзя, поэтому x может быть любым числом, кроме 0. Это область определения функции.
+
+    Числитель дроби 20/x не равен нулю, поэтому и сама дробь не равна нулю: y ≠ 0.
+
+    Любое другое число функция принимает. Например, значение −5 она принимает при x = 20/(−5) = −4:
+
+    y = 20/(−4) = −5
+
+    Так же для любого числа b ≠ 0: при x = 20/b
+
+    y = 20 : (20/b) = 20 · (b/20) = b
+
+    Значит, множество значений — все числа, кроме 0.
+
+    Ответ: В. x — любое число, кроме 0; y — любое число, кроме 0.
+
+    Ошибки в других вариантах.
+
+    А: значение y = 0 функция не принимает: дробь 20/x нулю не равна.
+
+    Б: при x < 0 дробь 20/x отрицательна, поэтому значения бывают и отрицательными.
+
+    Г: при x = 0 формула не имеет смысла, так как на нуль делить нельзя.
+
+    Д: x может быть и отрицательным, тогда y < 0: эта ветвь лежит в III четверти.
+  html: |
+    <p>На нуль делить нельзя, поэтому <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> может быть любым числом, кроме 0. Это область определения функции.</p>
+    <p>Числитель дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mi>x</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{20}{x}</annotation></semantics></math> не равен нулю, поэтому и сама дробь не равна нулю: <math><semantics><mrow><mi>y</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ne0</annotation></semantics></math>.</p>
+    <p>Любое другое число функция принимает. Например, значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> она принимает при <math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=\dfrac{20}{-5}=-4</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=\dfrac{20}{-4}=-5</annotation></semantics></math></p>
+    <p>Так же для любого числа <math><semantics><mrow><mi>b</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ne0</annotation></semantics></math>: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mi>b</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\dfrac{20}{b}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>20</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mi>b</mi></mfrac></mstyle><mo>=</mo><mn>20</mn><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mn>20</mn></mfrac></mstyle><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">y=20:\dfrac{20}{b}=20\cdot\dfrac{b}{20}=b</annotation></semantics></math></p>
+    <p>Значит, множество значений — все числа, кроме 0.</p>
+    <p>Ответ: В. <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> — любое число, кроме 0; <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> — любое число, кроме 0.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: значение <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math> функция не принимает: дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mi>x</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{20}{x}</annotation></semantics></math> нулю не равна.</p>
+    <p>Б: при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mi>x</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{20}{x}</annotation></semantics></math> отрицательна, поэтому значения бывают и отрицательными.</p>
+    <p>Г: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> формула не имеет смысла, так как на нуль делить нельзя.</p>
+    <p>Д: <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> может быть и отрицательным, тогда <math><semantics><mrow><mi>y</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&lt;0</annotation></semantics></math>: эта ветвь лежит в III четверти.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 16
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'domain-range'

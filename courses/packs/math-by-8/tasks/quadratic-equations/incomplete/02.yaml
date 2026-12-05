@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Чему равны коэффициенты a, b и c в уравнении 17 − 3,2x + 9x² = 0?
+  html: |
+    <p>Чему равны коэффициенты <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> и <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> в уравнении <math><semantics><mrow><mn>17</mn><mo>−</mo><mn>3,2</mn><mi>x</mi><mo>+</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">17-3{,}2x+9x^2=0</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        a = 17, b = −3,2, c = 9
+    - id: 2
+      text: >-
+        a = 9, b = 3,2, c = 17
+    - id: 3
+      text: >-
+        a = 9, b = −3,2, c = 17
+      correct: true
+    - id: 4
+      text: >-
+        a = 9, b = 17, c = −3,2
+    - id: 5
+      text: >-
+        a = 2, b = −3,2, c = 17
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory
+  hint:
+    text: >-
+      Начни с члена, содержащего x², где бы он ни стоял.
+    html: |
+      <p>Начни с члена, содержащего <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, где бы он ни стоял.</p>
+explanation:
+  text: |
+    Запишем члены в порядке ax² + bx + c:
+
+    9x² − 3,2x + 17 = 0
+
+    Коэффициенты берём вместе со знаками:
+
+    a = 9, b = −3,2, c = 17
+
+    Ответ: В. a = 9, b = −3,2, c = 17.
+  html: |
+    <p>Запишем члены в порядке <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">ax^2+bx+c</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3,2</mn><mi>x</mi><mo>+</mo><mn>17</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">9x^2-3{,}2x+17=0</annotation></semantics></math></p>
+    <p>Коэффициенты берём вместе со знаками:</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>9</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,2</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">a=9,\ b=-3{,}2,\ c=17</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>9</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,2</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">a=9,\ b=-3{,}2,\ c=17</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 2
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'read-coefficients'

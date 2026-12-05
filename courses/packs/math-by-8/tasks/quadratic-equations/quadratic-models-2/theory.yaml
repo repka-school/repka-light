@@ -1,0 +1,48 @@
+kind: theory
+status: active
+question:
+  text: |
+    Прямоугольный штамп для книжных наклеек занимает 45 см². Его длина на 4 см больше ширины. Какой путь пройдёт карандаш, если обвести штамп один раз?
+
+    Обозначь ширину через x см. Тогда длина равна (x + 4) см. Площадь — произведение сторон, поэтому x(x + 4) = 45.
+
+    Раскрой скобки: x² + 4x = 45. После переноса получишь x² + 4x − 45 = 0. По теореме, обратной теореме Виета, корни — числа с суммой −4 и произведением −45: −9 + 5 = −4, −9 · 5 = −45. Корни уравнения: −9; 5.
+
+    Ширина положительна, поэтому она равна 5 см. Длина равна 9 см. Для обхода границы сложи все четыре стороны: 2 · (5 + 9) = 28 см. Проверка размеров: 5 · 9 = 45 см².
+
+    Что меняется, если известны площадь S и периметр P? Сумма длины и ширины равна полупериметру. Если одна сторона равна x, другая равна P/2 − x, а их произведение равно S.
+
+    Чтобы составить уравнение по размерам, действуй так.
+
+    1) Вырази обе длины в одних единицах, выбери одну сторону за неизвестную и вырази через неё вторую.
+
+    2) Подставь обе стороны в равенство для площади.
+
+    3) Реши уравнение, проверь положительность длин и вычисли величину из вопроса.
+
+    Обрати внимание: если уравнение имеет два положительных корня, для каждого найди вторую сторону и проверь оба размера по условию.
+
+    Запомни: площадь прямоугольника даёт произведение соседних сторон, а полупериметр — их сумму.
+  html: |-
+    <p>Прямоугольный штамп для книжных наклеек занимает 45 см². Его длина на 4 см больше ширины. Какой путь пройдёт карандаш, если обвести штамп один раз?</p>
+    <p>Обозначь ширину через <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см. Тогда длина равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x+4)</annotation></semantics></math> см. Площадь — произведение сторон, поэтому <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">x(x+4)=45</annotation></semantics></math>.</p>
+    <p>Раскрой скобки: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">x^2+4x=45</annotation></semantics></math>. После переноса получишь <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>45</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+4x-45=0</annotation></semantics></math>. По теореме, обратной теореме Виета, корни — числа с суммой −4 и произведением −45: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>+</mo><mn>5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-9+5=-4</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">-9\cdot5=-45</annotation></semantics></math>. Корни уравнения: −9; 5.</p>
+    <p>Ширина положительна, поэтому она равна 5 см. Длина равна 9 см. Для обхода границы сложи все четыре стороны: <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">2\cdot(5+9)=28</annotation></semantics></math> см. Проверка размеров: <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">5\cdot9=45</annotation></semantics></math> см².</p>
+    <p>Что меняется, если известны площадь <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> и периметр <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>? Сумма длины и ширины равна полупериметру. Если одна сторона равна <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, другая равна <math><semantics><mrow><mfrac><mi>P</mi><mn>2</mn></mfrac><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">\frac{P}{2}-x</annotation></semantics></math>, а их произведение равно <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>.</p>
+    <p>Чтобы составить уравнение по размерам, действуй так.</p>
+    <p>1) Вырази обе длины в одних единицах, выбери одну сторону за неизвестную и вырази через неё вторую.</p>
+    <p>2) Подставь обе стороны в равенство для площади.</p>
+    <p>3) Реши уравнение, проверь положительность длин и вычисли величину из вопроса.</p>
+    <p>Обрати внимание: если уравнение имеет два положительных корня, для каждого найди вторую сторону и проверь оба размера по условию.</p>
+    <p>Запомни: площадь прямоугольника даёт произведение соседних сторон, а полупериметр — их сумму.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+learning:
+  title: Как связать площадь с длинами сторон
+  subject: math
+  prerequisites:
+  - math-by-8:quadratic-equations:vieta:theory

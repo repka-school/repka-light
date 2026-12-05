@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Упрости выражение √(1,44k¹⁶).
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><mrow><mn>1,44</mn><msup><mi>k</mi><mn>16</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{1{,}44k^{16}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        1,2k⁴
+    - id: 2
+      text: >-
+        1,2k⁸
+      correct: true
+    - id: 3
+      text: >-
+        0,12k⁸
+    - id: 4
+      text: >-
+        1,2k¹⁴
+    - id: 5
+      text: >-
+        1,44k⁸
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Запиши подкоренное выражение квадратом одночлена.
+explanation:
+  text: |
+    Запишем подкоренное выражение квадратом одночлена. Показатель 16 делим пополам:
+
+    1,44k¹⁶ = (1,2k⁸)²
+
+    √(1,44k¹⁶) = √((1,2k⁸)²) =
+
+    = |1,2k⁸| = 1,2k⁸
+
+    Модуль снят без условия на k: k⁸ = (k⁴)² ≥ 0 при любом k, поэтому 1,2k⁸ ≥ 0.
+
+    Ответ: Б. 1,2k⁸.
+  html: |
+    <p>Запишем подкоренное выражение квадратом одночлена. Показатель 16 делим пополам:</p>
+    <p><math><semantics><mrow><mn>1,44</mn><msup><mi>k</mi><mn>16</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,2</mn><msup><mi>k</mi><mn>8</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1{,}44k^{16}=(1{,}2k^8)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>1,44</mn><msup><mi>k</mi><mn>16</mn></msup></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,2</mn><msup><mi>k</mi><mn>8</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{1{,}44k^{16}}=\sqrt{(1{,}2k^8)^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>|</mi><mn>1,2</mn><msup><mi>k</mi><mn>8</mn></msup><mi>|</mi><mo>=</mo><mn>1,2</mn><msup><mi>k</mi><mn>8</mn></msup></mrow><annotation encoding="application/x-tex">=|1{,}2k^8|=1{,}2k^8</annotation></semantics></math></p>
+    <p>Модуль снят без условия на <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>: <math><semantics><mrow><msup><mi>k</mi><mn>8</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>k</mi><mn>4</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k^8=(k^4)^2\ge0</annotation></semantics></math> при любом <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>, поэтому <math><semantics><mrow><mn>1,2</mn><msup><mi>k</mi><mn>8</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1{,}2k^8\ge0</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>1,2</mn><msup><mi>k</mi><mn>8</mn></msup></mrow><annotation encoding="application/x-tex">1{,}2k^8</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 114
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-even-power'

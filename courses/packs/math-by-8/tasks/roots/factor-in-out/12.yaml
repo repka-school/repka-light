@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Выбери все выражения, которые неотрицательны при каждом допустимом значении c.
+  html: |
+    <p>Выбери все выражения, которые неотрицательны при каждом допустимом значении <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √((−8c)²)
+      correct: true
+    - id: 2
+      text: >-
+        c√(−c)
+    - id: 3
+      text: >-
+        (√c)²
+      correct: true
+    - id: 4
+      text: >-
+        c√(c²)
+    - id: 5
+      text: >-
+        c√c
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Корень не бывает отрицательным. Для каждого выражения найди, при каких c оно имеет смысл, и узнай знак множителя перед корнем.
+explanation:
+  text: |
+    Сначала выясним, при каких c выражение имеет смысл. На этих значениях проверим знак множителя перед корнем и учтём, когда сам корень равен нулю.
+
+    Корень из квадрата равен модулю, а модуль неотрицателен при любом c:
+
+    √((−8c)²) = |−8c| = 8|c|
+
+    Выражение (√c)² имеет смысл только при c ≥ 0, и тогда (√c)² = c ≥ 0.
+
+    Выражение c√c имеет смысл только при c ≥ 0. Тогда оба множителя неотрицательны, поэтому и произведение неотрицательно.
+
+    Ответ: А, В, Д. √((−8c)²); (√c)²; c√c.
+
+    Ошибки в других вариантах.
+
+    Б: выражение c√(−c) имеет смысл при −c ≥ 0, то есть при c ≤ 0. Множитель c здесь неположителен, поэтому произведение не бывает положительным. При c = −4 оно равно −4 · √(−(−4)) = −4 · √4 = −4 · 2 = −8.
+
+    Г: выражение c√(c²) = c|c| имеет смысл при любом c, и при отрицательном c оно отрицательно. При c = −3 оно равно −3 · √((−3)²) = −3 · √9 = −3 · 3 = −9.
+  html: |
+    <p>Сначала выясним, при каких <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> выражение имеет смысл. На этих значениях проверим знак множителя перед корнем и учтём, когда сам корень равен нулю.</p>
+    <p>Корень из квадрата равен модулю, а модуль неотрицателен при любом <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mi>c</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mo>−</mo><mn>8</mn><mi>c</mi><mi>|</mi><mo>=</mo><mn>8</mn><mi>|</mi><mi>c</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{(-8c)^2}=|-8c|=8|c|</annotation></semantics></math></p>
+    <p>Выражение <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(\sqrt{c})^2</annotation></semantics></math> имеет смысл только при <math><semantics><mrow><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c\ge0</annotation></semantics></math>, и тогда <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(\sqrt{c})^2=c\ge0</annotation></semantics></math>.</p>
+    <p>Выражение <math><semantics><mrow><mi>c</mi><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">c\sqrt{c}</annotation></semantics></math> имеет смысл только при <math><semantics><mrow><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c\ge0</annotation></semantics></math>. Тогда оба множителя неотрицательны, поэтому и произведение неотрицательно.</p>
+    <p>Ответ: А, В, Д. <math><semantics><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mi>c</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><annotation encoding="application/x-tex">\sqrt{(-8c)^2}</annotation></semantics></math>; <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(\sqrt{c})^2</annotation></semantics></math>; <math><semantics><mrow><mi>c</mi><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">c\sqrt{c}</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: выражение <math><semantics><mrow><mi>c</mi><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>c</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">c\sqrt{-c}</annotation></semantics></math> имеет смысл при <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-c\ge0</annotation></semantics></math>, то есть при <math><semantics><mrow><mi>c</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c\le0</annotation></semantics></math>. Множитель <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> здесь неположителен, поэтому произведение не бывает положительным. При <math><semantics><mrow><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">c=-4</annotation></semantics></math> оно равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>⋅</mo><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>⋅</mo><msqrt><mn>4</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-4\cdot\sqrt{-(-4)}=-4\cdot\sqrt{4}=-4\cdot2=-8</annotation></semantics></math>.</p>
+    <p>Г: выражение <math><semantics><mrow><mi>c</mi><msqrt><msup><mi>c</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi>c</mi><mi>|</mi><mi>c</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">c\sqrt{c^2}=c|c|</annotation></semantics></math> имеет смысл при любом <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>, и при отрицательном <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> оно отрицательно. При <math><semantics><mrow><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">c=-3</annotation></semantics></math> оно равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>⋅</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>⋅</mo><msqrt><mn>9</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-3\cdot\sqrt{(-3)^2}=-3\cdot\sqrt{9}=-3\cdot3=-9</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 135
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'domain-nonnegative'

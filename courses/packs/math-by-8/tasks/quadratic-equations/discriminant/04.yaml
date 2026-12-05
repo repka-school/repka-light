@@ -1,0 +1,84 @@
+status: active
+question:
+  text: |
+    Выбери все уравнения, у которых два различных корня.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        7x² + 13x − 8 = 0
+      correct: true
+    - id: 2
+      text: >-
+        9x² − 30x + 25 = 0
+    - id: 3
+      text: >-
+        6x² + 7x + 5 = 0
+    - id: 4
+      text: >-
+        2x² − 17x + 30 = 0
+      correct: true
+    - id: 5
+      text: >-
+        4x² − 11x + 8 = 0
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:discriminant:theory
+  hint:
+    text: >-
+      Сравни знаки a и c. Как знак их произведения влияет на дискриминант?
+    html: |
+      <p>Сравни знаки <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>. Как знак их произведения влияет на дискриминант?</p>
+explanation:
+  text: |
+    Два различных корня у квадратного уравнения бывают, когда D = b² − 4ac > 0.
+
+    В уравнении 7x² + 13x − 8 = 0 коэффициенты a = 7 и c = −8 разных знаков, поэтому 4ac < 0. Из b² ≥ 0 вычитается отрицательное число, значит, D > 0.
+
+    Для уравнения 2x² − 17x + 30 = 0:
+
+    a = 2, b = −17, c = 30
+
+    D = b² − 4ac = (−17)² − 4 · 2 · 30 =
+
+    = 289 − 240 = 49
+
+    Так как D > 0, это уравнение тоже имеет два корня.
+
+    Ответ: А, Г.
+
+    Ошибки в других вариантах.
+
+    Б: D = (−30)² − 4 · 9 · 25 = 900 − 900 = 0, поэтому корень один.
+
+    В: D = 7² − 4 · 6 · 5 = 49 − 120 = −71. Дискриминант отрицателен, поэтому корней нет.
+
+    Д: D = (−11)² − 4 · 4 · 8 = 121 − 128 = −7. Дискриминант отрицателен, поэтому корней нет.
+  html: |
+    <p>Два различных корня у квадратного уравнения бывают, когда <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=b^2-4ac&gt;0</annotation></semantics></math>.</p>
+    <p>В уравнении <math><semantics><mrow><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>−</mo><mn>8</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7x^2+13x-8=0</annotation></semantics></math> коэффициенты <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">a=7</annotation></semantics></math> и <math><semantics><mrow><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">c=-8</annotation></semantics></math> разных знаков, поэтому <math><semantics><mrow><mn>4</mn><mi>a</mi><mi>c</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4ac&lt;0</annotation></semantics></math>. Из <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b^2\ge0</annotation></semantics></math> вычитается отрицательное число, значит, <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>.</p>
+    <p>Для уравнения <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>17</mn><mi>x</mi><mo>+</mo><mn>30</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-17x+30=0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">a=2,\ b=-17,\ c=30</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>30</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=(-17)^2-4\cdot2\cdot30=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>289</mn><mo>−</mo><mn>240</mn><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">=289-240=49</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, это уравнение тоже имеет два корня.</p>
+    <p>Ответ: А, Г.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>25</mn><mo>=</mo><mn>900</mn><mo>−</mo><mn>900</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=(-30)^2-4\cdot9\cdot25=900-900=0</annotation></semantics></math>, поэтому корень один.</p>
+    <p>В: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>49</mn><mo>−</mo><mn>120</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>71</mn></mrow><annotation encoding="application/x-tex">D=7^2-4\cdot6\cdot5=49-120=-71</annotation></semantics></math>. Дискриминант отрицателен, поэтому корней нет.</p>
+    <p>Д: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>8</mn><mo>=</mo><mn>121</mn><mo>−</mo><mn>128</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">D=(-11)^2-4\cdot4\cdot8=121-128=-7</annotation></semantics></math>. Дискриминант отрицателен, поэтому корней нет.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 32
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'discriminant'
+    type: 'select-two-roots'

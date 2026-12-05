@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Как записывается промежуток, заштрихованный на рисунке?
+
+    Заштрихована часть прямой между −5 и 9. У −5 пустой кружок, у 9 закрашенный.
+  html: |
+    <p>Как записывается промежуток, заштрихованный на рисунке?</p>
+    <p><img src="images/intervals-03-question.png" alt="Заштрихована часть прямой между −5 и 9. У −5 пустой кружок, у 9 закрашенный."></p>
+  images:
+  - file: images/intervals-03-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−5; 9]'
+  - id: 2
+    text: (−5; 9)
+  - id: 3
+    text: '[−5; 9)'
+  - id: 4
+    text: (−5; 9]
+    correct: true
+  - id: 5
+    text: (−5; +∞)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Прочитай отметки слева направо и для каждой выбери скобку.
+  theory:
+  - math-by-8:roots:intervals:theory
+explanation:
+  text: |
+    Штриховка начинается у −5 и заканчивается у 9.
+
+    У −5 кружок пустой, поэтому слева ставим круглую скобку. У 9 кружок закрашен, поэтому справа ставим квадратную.
+
+    Ответ: Г. (−5; 9].
+  html: |
+    <p>Штриховка начинается у <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> и заканчивается у <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>.</p>
+    <p>У <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> кружок пустой, поэтому слева ставим круглую скобку. У <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> кружок закрашен, поэтому справа ставим квадратную.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>9</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-5;\,9]</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: intervals
+    type: interval-from-picture
+  number: 240

@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |-
+    Реши уравнение (x − 9)² + 8(x − 9) = −16.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>8</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">(x-9)^2+8(x-9)=-16</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −4
+  - id: 2
+    text: >-
+      5
+    correct: true
+  - id: 3
+    text: >-
+      5 − 4√2; 5 + 4√2
+  - id: 4
+    text: >-
+      13
+  - id: 5
+    text: >-
+      −13
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: variable-substitution
+- subject: math
+  concept: reducible-to-quadratic
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory
+  hint:
+    text: |-
+      Двучлен в скобках встречается в уравнении дважды. Обозначь его одной буквой и посмотри, какое уравнение получится для этой буквы.
+explanation:
+  text: |
+    Обозначим t = x − 9:
+
+    t² + 8t = −16
+
+    t² + 8t + 16 = 0
+
+    D = 8² − 4 · 1 · 16 =
+
+    = 64 − 64 = 0
+
+    Так как D = 0, уравнение имеет один корень:
+
+    t = −8/2 = −4
+
+    Вернёмся к x: из t = x − 9 следует x = t + 9.
+
+    x = −4 + 9 = 5
+
+    Ответ: Б. 5.
+
+    Проверка: после раскрытия скобок в исходном уравнении x² − 18x + 81 + 8x − 72 = −16, то есть x² − 10x + 25 = 0, и 5² − 10 · 5 + 25 = 0.
+  html: |
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><mi>x</mi><mo>−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">t=x-9</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">t^2+8t=-16</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>t</mi><mo>+</mo><mn>16</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2+8t+16=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>8</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>16</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=8^2-4\cdot1\cdot16=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>64</mn><mo>−</mo><mn>64</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=64-64=0</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>, уравнение имеет один корень:</p>
+    <p><math><semantics><mrow><mi>t</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>8</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=\dfrac{-8}{2}=-4</annotation></semantics></math></p>
+    <p>Вернёмся к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>: из <math><semantics><mrow><mi>t</mi><mo>=</mo><mi>x</mi><mo>−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">t=x-9</annotation></semantics></math> следует <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>t</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=t+9</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-4+9=5</annotation></semantics></math></p>
+    <p>Ответ: Б. 5.</p>
+    <p>Проверка: после раскрытия скобок в исходном уравнении <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>+</mo><mn>81</mn><mo>+</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>72</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x^2-18x+81+8x-72=-16</annotation></semantics></math>, то есть <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>25</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-10x+25=0</annotation></semantics></math>, и <math><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><mn>10</mn><mo>⋅</mo><mn>5</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5^2-10\cdot5+25=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 101
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: compare-substitution-expansion

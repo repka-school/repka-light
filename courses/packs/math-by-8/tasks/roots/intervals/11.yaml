@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Найди наибольшее целое число в промежутке (−∞; −26).
+  html: |
+    <p>Найди наибольшее целое число в промежутке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>26</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;-26)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −26
+  - id: 2
+    text: −25
+  - id: 3
+    text: '27'
+  - id: 4
+    text: −28
+  - id: 5
+    text: −27
+    correct: true
+explanation:
+  text: |
+    Открытый луч содержит числа левее −26. Точка −26 в него не входит.
+
+    Открытый луч заштрихован от пустой точки −26 влево, стрелка указывает его продолжение. Под делениями подписаны −29, −28, −27, −26 и −25.
+
+    Ближайшее целое слева от −26 — это −27. Между двумя соседними целыми других целых нет.
+
+    Ответ: Д. −27.
+  html: |
+    <p>Открытый луч содержит числа левее <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">-26</annotation></semantics></math>. Точка <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">-26</annotation></semantics></math> в него не входит.</p>
+    <p><img src="images/intervals-11-solution.png" alt="Открытый луч заштрихован от пустой точки −26 влево, стрелка указывает его продолжение. Под делениями подписаны −29, −28, −27, −26 и −25."></p>
+    <p>Ближайшее целое слева от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">-26</annotation></semantics></math> — это <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">-27</annotation></semantics></math>. Между двумя соседними целыми других целых нет.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">-27</annotation></semantics></math>.</p>
+  images:
+  - file: images/intervals-11-solution.png
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Найди на прямой конец луча и определи, в какую сторону от него идут числа луча.
+  theory:
+  - math-by-8:roots:intervals:theory-numbers
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 248
+  extra:
+    topic: roots
+    lesson: intervals
+    type: extreme-integer

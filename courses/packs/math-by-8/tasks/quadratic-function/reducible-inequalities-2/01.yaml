@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |
+    Реши неравенство (2x − 5)² ≤ 6x + 13.
+  html: <p>Реши неравенство <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">(2x-5)^2\le 6x+13</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (0,5; 6)
+  - id: 2
+    text: x ∈ [0,5; 6]
+    correct: true
+  - id: 3
+    text: x ∈ (−∞; 0,5] ∪ [6; +∞)
+  - id: 4
+    text: x ∈ ∅ (решений нет)
+  - id: 5
+    text: x ∈ [−6; −0,5]
+explanation:
+  text: |
+    4x² − 20x + 25 ≤ 6x + 13
+
+    4x² − 26x + 12 ≤ 0
+
+    Разделим обе части на положительное число 2, знак неравенства сохранится:
+
+    2x² − 13x + 6 ≤ 0
+
+    Найдём нули трёхчлена:
+
+    D = (−13)² − 4 · 2 · 6 =
+
+    = 169 − 48 = 121 = 11²
+
+    x₁ = (13 − 11)/4 = 2/4 = 0,5
+
+    x₂ = (13 + 11)/4 = 24/4 = 6
+
+    Коэффициент при x² равен 2 > 0, поэтому между нулями трёхчлен отрицателен. Нестрогий знак включает оба нуля.
+
+    Закрашены точки 0,5 и 6, выделен отрезок между ними. Над отрезком минус, слева и справа плюсы.
+
+    Ответ: Б. x ∈ [0,5; 6].
+
+    Проверка: при x = 0,5 слева (2 · 0,5 − 5)² = (−4)² = 16, справа 6 · 0,5 + 13 = 3 + 13 = 16. При x = 6 слева (2 · 6 − 5)² = 7² = 49, справа 6 · 6 + 13 = 36 + 13 = 49.
+  html: |
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>20</mn><mi>x</mi><mo>+</mo><mn>25</mn><mo>≤</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">4x^2-20x+25\le 6x+13</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>26</mn><mi>x</mi><mo>+</mo><mn>12</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-26x+12\le0</annotation></semantics></math></p>
+    <p>Разделим обе части на положительное число <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, знак неравенства сохранится:</p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-13x+6\le0</annotation></semantics></math></p>
+    <p>Найдём нули трёхчлена:</p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-13)^2-4\cdot2\cdot6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>169</mn><mo>−</mo><mn>48</mn><mo>=</mo><mn>121</mn><mo>=</mo><msup><mn>11</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=169-48=121=11^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>13</mn><mo>−</mo><mn>11</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{13-11}{4}=\dfrac{2}{4}=0{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>13</mn><mo>+</mo><mn>11</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>24</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{13+11}{4}=\dfrac{24}{4}=6</annotation></semantics></math></p>
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен <math><semantics><mrow><mn>2</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2&gt;0</annotation></semantics></math>, поэтому между нулями трёхчлен отрицателен. Нестрогий знак включает оба нуля.</p>
+    <p><img src="images/reducible-inequalities-2-01-solution.png" alt="Закрашены точки 0,5 и 6, выделен отрезок между ними. Над отрезком минус, слева и справа плюсы."></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>0,5</mn><mo separator="true">;</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[0{,}5;6]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">x=0{,}5</annotation></semantics></math> слева <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>⋅</mo><mn>0,5</mn><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">(2\cdot0{,}5-5)^2=(-4)^2=16</annotation></semantics></math>, справа <math><semantics><mrow><mn>6</mn><mo>⋅</mo><mn>0,5</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>3</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">6\cdot0{,}5+13=3+13=16</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math> слева <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>⋅</mo><mn>6</mn><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">(2\cdot6-5)^2=7^2=49</annotation></semantics></math>, справа <math><semantics><mrow><mn>6</mn><mo>⋅</mo><mn>6</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>36</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">6\cdot6+13=36+13=49</annotation></semantics></math>.</p>
+  images:
+  - file: images/reducible-inequalities-2-01-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: algebraic-expressions
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory
+  hint:
+    text: Раскрой квадрат разности.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: square-identities
+  number: 172

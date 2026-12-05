@@ -1,0 +1,95 @@
+status: active
+question:
+  text: |
+    Дана функция f(x) = 2x² + 12x + 23. Какое рассуждение доказывает, что f(x) > 0 при любом x?
+  html: '<p>Дана функция <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">f(x)=2x^2+12x+23</annotation></semantics></math>. Какое рассуждение доказывает, что <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)&gt;0</annotation></semantics></math> при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>?</p>
+
+    '
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: При x = −1 и x = 1 значения f(x) положительны, значит, так будет при любом x.
+  - id: 2
+    text: Из равенства f(x) = 2(x + 6)² + 5 следует, что при любом x верно f(x) ≥ 5.
+  - id: 3
+    text: При любом x верно f(x) ≥ 2x² + 23, поскольку слагаемое 12x неотрицательно.
+  - id: 4
+    text: Из того, что ветви направлены вверх и f(0) > 0, следует, что весь график выше оси x.
+  - id: 5
+    text: Из равенства f(x) = 2(x + 3)² + 5 следует, что при любом x верно f(x) ≥ 5.
+    correct: true
+explanation:
+  text: |
+    Вынесем 2 из первых двух слагаемых:
+
+    f(x) = 2(x² + 6x) + 23
+
+    Для квадрата суммы в скобках нужно число (6 : 2)² = 3² = 9. Прибавим его в скобках и вычтем снаружи 2 · 9 = 18:
+
+    f(x) = 2(x² + 6x + 9) − 18 + 23
+
+    f(x) = 2(x + 3)² + 5
+
+    Квадрат неотрицателен при любом x. Следовательно, f(x) ≥ 5 > 0.
+
+    Ответ: Д. Из равенства f(x) = 2(x + 3)² + 5 следует, что при любом x верно f(x) ≥ 5.
+
+    Ошибки в других вариантах.
+
+    А: проверка в двух точках не охватывает остальные аргументы.
+
+    Б: при раскрытии скобок получим 2(x² + 12x + 36) + 5 = 2x² + 24x + 77. Это другая функция.
+
+    В: при отрицательном x слагаемое 12x отрицательно.
+
+    Г: указанные условия не определяют высоту вершины. Например, ветви параболы y = (x − 2)² − 1 направлены вверх. При x = 0 имеем y = 4 − 1 = 3, а при x = 2 имеем y = 0 − 1 = −1.
+  html: '<p>Вынесем <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> из первых двух слагаемых:</p>
+
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">f(x)=2(x^2+6x)+23</annotation></semantics></math></p>
+
+    <p>Для квадрата суммы в скобках нужно число <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">(6:2)^2=3^2=9</annotation></semantics></math>. Прибавим его в скобках и вычтем снаружи <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">2\cdot9=18</annotation></semantics></math>: </p>
+
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>18</mn><mo>+</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">f(x)=2(x^2+6x+9)-18+23</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">f(x)=2(x+3)^2+5</annotation></semantics></math></p>
+
+    <p>Квадрат неотрицателен при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Следовательно, <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>5</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)\ge5&gt;0</annotation></semantics></math>.</p>
+
+    <p>Ответ: Д. Из равенства <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">f(x)=2(x+3)^2+5</annotation></semantics></math> следует, что при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> верно <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">f(x)\ge5</annotation></semantics></math>.</p>
+
+    <p>Ошибки в других вариантах.</p>
+
+    <p>А: проверка в двух точках не охватывает остальные аргументы.</p>
+
+    <p>Б: при раскрытии скобок получим <math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>5</mn><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>24</mn><mi>x</mi><mo>+</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">2(x^2+12x+36)+5=2x^2+24x+77</annotation></semantics></math>. Это другая функция.</p>
+
+    <p>В: при отрицательном <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> слагаемое <math><semantics><mrow><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">12x</annotation></semantics></math> отрицательно.</p>
+
+    <p>Г: указанные условия не определяют высоту вершины. Например, ветви параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=(x-2)^2-1</annotation></semantics></math> направлены вверх. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> имеем <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>4</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y=4-1=3</annotation></semantics></math>, а при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> имеем <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn><mo>−</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=0-1=-1</annotation></semantics></math>.</p>
+
+    '
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: abbreviated-multiplication
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:general-form-2:theory
+  - math-by-8:quadratic-function:inequality-special-cases:theory
+  hint:
+    text: Выдели квадрат двучлена в формуле функции.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-special-cases
+    type: global-proof
+  number: 159

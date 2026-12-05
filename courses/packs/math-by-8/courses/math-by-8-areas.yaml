@@ -1,0 +1,32 @@
+title: Площади многоугольников
+description: Площади треугольника и четырёхугольников, теорема Пифагора.
+cover:
+  file: images/cover-math-by-8-areas.png
+  origin: Сгенерировано OpenAI ImageGen для Repka
+tags:
+  topic:
+  - math
+  grade:
+  - '8'
+modules:
+- slug: area
+  title: Площади плоских фигур
+  lessons:
+  - slug: area-basics
+    title: Площадь и равновеликие фигуры
+    tasks:
+    - areas/area-basics/theory
+    - areas/area-basics/01
+    - areas/area-basics/02
+    - areas/area-basics/03
+    - areas/area-basics/04
+    - areas/area-basics/05
+    - areas/area-basics/06
+    - areas/area-basics/theory-equal-area
+    - areas/area-basics/07
+    - areas/area-basics/08
+    - areas/area-basics/09
+    - areas/area-basics/10
+    - areas/area-basics/11
+    - areas/area-basics/12
+    - areas/area-basics/13

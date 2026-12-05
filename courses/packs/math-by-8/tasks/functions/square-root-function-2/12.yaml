@@ -1,0 +1,122 @@
+status: active
+question:
+  text: |
+    На фрагменте сетки пунктиром показан график y = √x. Сплошные линии — участки пяти прямых:
+
+    1 — y = 12 − x, 2 — y = (x + 4)/4, 3 — y = (x − 8)/2, 4 — y = 1,5, 5 — y = (x + 4)/5.
+
+    Какая прямая имеет с графиком корня ровно две общие точки на всей его области определения?
+
+    На фрагменте сетки видны деления x от 8 до 14. Пунктир поднимается вправо. Прямая 1 опускается и пересекает пунктир, прямая 2 идёт выше пунктира. Прямые 3 и 5 поднимаются под пунктиром, а прямая 4 проходит горизонтально ниже него.
+  html: |
+    <p>На фрагменте сетки пунктиром показан график <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math>. Сплошные линии — участки пяти прямых:</p>
+    <p><math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> — <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>12</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">y=12-x</annotation></semantics></math>, <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> — <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{x+4}{4}</annotation></semantics></math>, <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> — <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mn>8</mn></mrow><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{x-8}{2}</annotation></semantics></math>, <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> — <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">y=1{,}5</annotation></semantics></math>, <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> — <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{x+4}{5}</annotation></semantics></math>.</p>
+    <p>Какая прямая имеет с графиком корня ровно две общие точки на всей его области определения?</p>
+    <p><img src="images/square-root-function-2-12-question.png" alt="На фрагменте сетки видны деления x от 8 до 14. Пунктир поднимается вправо. Прямая 1 опускается и пересекает пунктир, прямая 2 идёт выше пунктира. Прямые 3 и 5 поднимаются под пунктиром, а прямая 4 проходит горизонтально ниже него."></p>
+  images:
+  - file: images/square-root-function-2-12-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      прямая 1
+  - id: 2
+    text: >-
+      прямая 2
+  - id: 3
+    text: >-
+      прямая 3
+  - id: 4
+    text: >-
+      прямая 4
+  - id: 5
+    text: >-
+      прямая 5
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: square-roots
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory-intersections
+  - math-by-8:quadratic-equations:trinomial-factoring:theory
+  hint:
+    text: >-
+      На рисунке видна лишь часть каждой прямой. Какие значения может принимать ордината в точке пересечения с графиком корня?
+explanation:
+  text: |
+    Рисунок показывает только часть графиков. Чтобы проверить их за рамкой, обозначим t = √x. Тогда x = t², и каждому t ≥ 0 соответствует ровно одна точка кривой.
+
+    Прямая 1 убывает, а корень возрастает. Видимое пересечение единственное: при x = 9 обе ординаты равны 3.
+
+    Для прямой 2 приравняем её ординату к t:
+
+    4t = t² + 4
+
+    (t − 2)² = 0
+
+    Единственная ордината t = 2 допустима. Касание происходит при x = 4, левее рамки.
+
+    Для прямой 3:
+
+    2t = t² − 8
+
+    t² − 2t − 8 = (t − 4)(t + 2) = 0
+
+    Из двух корней подходит только t = 4: ордината −2 у графика корня невозможна.
+
+    Горизонталь 4 встречает кривую только при x = 1,5² = 2,25.
+
+    Для прямой 5:
+
+    5t = t² + 4
+
+    t² − 5t + 4 = (t − 1)(t − 4) = 0
+
+    Обе ординаты положительны. При t = 1 имеем x = 1, при t = 4 — x = 16. Проверим ординаты в двух точках:
+
+    √1 = (1 + 4)/5 = 1
+
+    √16 = (16 + 4)/5 = 4
+
+    На более широком участке по оси x показаны только прямая 5 и пунктирная кривая корня. Их пересечения отмечены точками (1; 1) и (16; 4).
+
+    Ответ: Д. Прямая 5.
+  html: |
+    <p>Рисунок показывает только часть графиков. Чтобы проверить их за рамкой, обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">t=\sqrt{x}</annotation></semantics></math>. Тогда <math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x=t^2</annotation></semantics></math>, и каждому <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math> соответствует ровно одна точка кривой.</p>
+    <p>Прямая <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> убывает, а корень возрастает. Видимое пересечение единственное: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=9</annotation></semantics></math> обе ординаты равны <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+    <p>Для прямой <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> приравняем её ординату к <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>4</mn><mi>t</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">4t=t^2+4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(t-2)^2=0</annotation></semantics></math></p>
+    <p>Единственная ордината <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=2</annotation></semantics></math> допустима. Касание происходит при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math>, левее рамки.</p>
+    <p>Для прямой <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>t</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2t=t^2-8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>t</mi><mo>−</mo><mn>8</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2-2t-8=(t-4)(t+2)=0</annotation></semantics></math></p>
+    <p>Из двух корней подходит только <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=4</annotation></semantics></math>: ордината <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> у графика корня невозможна.</p>
+    <p>Горизонталь <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> встречает кривую только при <math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mn>1,5</mn><mn>2</mn></msup><mo>=</mo><mn>2,25</mn></mrow><annotation encoding="application/x-tex">x=1{,}5^2=2{,}25</annotation></semantics></math>.</p>
+    <p>Для прямой <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>5</mn><mi>t</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">5t=t^2+4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>t</mi><mo>+</mo><mn>4</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2-5t+4=(t-1)(t-4)=0</annotation></semantics></math></p>
+    <p>Обе ординаты положительны. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=1</annotation></semantics></math> имеем <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>, при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=4</annotation></semantics></math> — <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x=16</annotation></semantics></math>. Проверим ординаты в двух точках:</p>
+    <p><math><semantics><mrow><msqrt><mn>1</mn></msqrt><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mn>4</mn></mrow><mn>5</mn></mfrac><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{1}=\frac{1+4}{5}=1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>16</mn></msqrt><mo>=</mo><mfrac><mrow><mn>16</mn><mo>+</mo><mn>4</mn></mrow><mn>5</mn></mfrac><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sqrt{16}=\frac{16+4}{5}=4</annotation></semantics></math></p>
+    <p><img src="images/square-root-function-2-12-solution.png" alt="На более широком участке по оси x показаны только прямая 5 и пунктирная кривая корня. Их пересечения отмечены точками (1; 1) и (16; 4)."></p>
+    <p>Ответ: Д. Прямая <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>.</p>
+  images:
+  - file: images/square-root-function-2-12-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 73
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-line-choose

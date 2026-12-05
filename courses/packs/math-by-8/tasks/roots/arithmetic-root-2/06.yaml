@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    (2/3)√225 + 108/(3√16)
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><mrow><mfrac><mn>2</mn><mn>3</mn></mfrac><msqrt><mn>225</mn></msqrt><mo>+</mo><mfrac><mn>108</mn><mrow><mn>3</mn><msqrt><mn>16</mn></msqrt></mrow></mfrac></mrow><annotation encoding="application/x-tex">\frac{2}{3}\sqrt{225}+\frac{108}{3\sqrt{16}}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        154
+    - id: 2
+      text: >-
+        19
+      correct: true
+    - id: 3
+      text: >-
+        12,25
+    - id: 4
+      text: >-
+        159
+    - id: 5
+      text: >-
+        37
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: calculation-tricks
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Сначала найди корни. Знаменатель второй дроби — произведение: найди его целиком, а потом дели.
+explanation:
+  text: |
+    Сначала найдём значения корней.
+
+    √225 = 15, так как 15 ≥ 0 и 15² = 225.
+
+    √16 = 4, так как 4 ≥ 0 и 4² = 16.
+
+    Во второй дроби 108 делим на всё произведение 3√16 в знаменателе.
+
+    (2/3)√225 + 108/(3√16) =
+
+    = (2/3) · 15 + 108/(3 · 4) =
+
+    = 10 + 108/12 =
+
+    = 10 + 9 = 19
+
+    Ответ: Б. 19.
+  html: |
+    <p>Сначала найдём значения корней.</p>
+    <p><math><semantics><mrow><msqrt><mn>225</mn></msqrt><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">\sqrt{225}=15</annotation></semantics></math>, так как <math><semantics><mrow><mn>15</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">15\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>15</mn><mn>2</mn></msup><mo>=</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">15^2=225</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sqrt{16}=4</annotation></semantics></math>, так как <math><semantics><mrow><mn>4</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4^2=16</annotation></semantics></math>.</p>
+    <p>Во второй дроби <math><semantics><mn>108</mn><annotation encoding="application/x-tex">108</annotation></semantics></math> делим на всё произведение <math><semantics><mrow><mn>3</mn><msqrt><mn>16</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{16}</annotation></semantics></math> в знаменателе.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><msqrt><mn>225</mn></msqrt><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>108</mn><mrow><mn>3</mn><msqrt><mn>16</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{2}{3}\sqrt{225}+\dfrac{108}{3\sqrt{16}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><mn>15</mn><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>108</mn><mrow><mn>3</mn><mo>⋅</mo><mn>4</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{2}{3}\cdot15+\dfrac{108}{3\cdot4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>10</mn><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>108</mn><mn>12</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=10+\dfrac{108}{12}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>10</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">=10+9=19</annotation></semantics></math></p>
+    <p>Ответ: Б. 19.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 36
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-2'
+    type: 'root-expression'

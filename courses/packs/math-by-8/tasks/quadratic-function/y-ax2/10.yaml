@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    График функции y = ax² проходит через точку M(−6; 8). Найди a.
+  html: |
+    <p>График функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=ax^2</annotation></semantics></math> проходит через точку <math><semantics><mrow><mi>M</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mtext> </mtext><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">M(-6;\ 8)</annotation></semantics></math>. Найди <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −4/3
+    - id: 2
+      text: >-
+        9/2
+    - id: 3
+      text: >-
+        2/9
+      correct: true
+    - id: 4
+      text: >-
+        −3/32
+    - id: 5
+      text: >-
+        −2/3
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+learning:
+  hint:
+    text: >-
+      Если точка лежит на графике, её координаты обращают формулу функции в верное равенство. Подставь их и найди a из этого равенства.
+explanation:
+  text: |
+    Точка лежит на графике, поэтому её координаты обращают формулу в верное равенство. Подставим x = −6 и y = 8:
+
+    8 = a · (−6)²
+
+    (−6)² = (−6) · (−6) = 36
+
+    8 = 36a
+
+    a = 8/36 = 2/9
+
+    Ответ: В. a = 2/9.
+
+    Проверка: (2/9) · (−6)² = (2/9) · 36 = 8.
+  html: |
+    <p>Точка лежит на графике, поэтому её координаты обращают формулу в верное равенство. Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y=8</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>8</mn><mo>=</mo><mi>a</mi><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">8=a\cdot(-6)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">(-6)^2=(-6)\cdot(-6)=36</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>8</mn><mo>=</mo><mn>36</mn><mi>a</mi></mrow><annotation encoding="application/x-tex">8=36a</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>36</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">a=\dfrac{8}{36}=\dfrac{2}{9}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>a</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">a=\dfrac{2}{9}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>9</mn></mfrac></mstyle><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>9</mn></mfrac></mstyle><mo>⋅</mo><mn>36</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\dfrac{2}{9}\cdot(-6)^2=\dfrac{2}{9}\cdot36=8</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 10
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-coef-by-point'

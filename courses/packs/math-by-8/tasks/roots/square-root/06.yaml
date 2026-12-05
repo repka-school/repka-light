@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Найди все квадратные корни из числа 1 7/9.
+  html: |
+    <p>Найди все квадратные корни из числа <math><semantics><mrow><mn>1</mn><mfrac><mn>7</mn><mn>9</mn></mfrac></mrow><annotation encoding="application/x-tex">1\frac{7}{9}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −4/3; 4/3
+      correct: true
+    - id: 2
+      text: >-
+        −8/9; 8/9
+    - id: 3
+      text: >-
+        4/3
+    - id: 4
+      text: >-
+        −16/3; 16/3
+    - id: 5
+      text: >-
+        −4/9; 4/9
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Сначала запиши смешанное число неправильной дробью.
+explanation:
+  text: |
+    Переведём смешанное число в неправильную дробь:
+
+    1 7/9 = (1 · 9 + 7)/9 = 16/9
+
+    Так как 16/9 > 0, квадратных корней два, и они противоположны.
+
+    Числитель и знаменатель — квадраты: 16 = 4² и 9 = 3². Квадрат дроби равен квадрату числителя, делённому на квадрат знаменателя:
+
+    16/9 = 4²/(3²) = (4/3)²
+
+    Квадраты противоположных чисел равны, поэтому второй корень — −4/3.
+
+    Ответ: А. −4/3; 4/3.
+
+    Проверка: (−4/3)² = (4/3) · (4/3) = 16/9 = 1 7/9.
+  html: |
+    <p>Переведём смешанное число в неправильную дробь:</p>
+    <p><math><semantics><mrow><mn>1</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>9</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>⋅</mo><mn>9</mn><mo>+</mo><mn>7</mn></mrow><mn>9</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">1\dfrac{7}{9}=\dfrac{1\cdot9+7}{9}=\dfrac{16}{9}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mfrac><mn>16</mn><mn>9</mn></mfrac><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{16}{9}&gt;0</annotation></semantics></math>, квадратных корней два, и они противоположны.</p>
+    <p>Числитель и знаменатель — квадраты: <math><semantics><mrow><mn>16</mn><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">16=4^2</annotation></semantics></math> и <math><semantics><mrow><mn>9</mn><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">9=3^2</annotation></semantics></math>. Квадрат дроби равен квадрату числителя, делённому на квадрат знаменателя:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>9</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mn>4</mn><mn>2</mn></msup><msup><mn>3</mn><mn>2</mn></msup></mfrac></mstyle><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>3</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\dfrac{16}{9}=\dfrac{4^2}{3^2}=\left(\dfrac{4}{3}\right)^2</annotation></semantics></math></p>
+    <p>Квадраты противоположных чисел равны, поэтому второй корень — <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>4</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{4}{3}</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>4</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{4}{3}</annotation></semantics></math>; <math><semantics><mfrac><mn>4</mn><mn>3</mn></mfrac><annotation encoding="application/x-tex">\frac{4}{3}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mo>⋅</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>16</mn><mn>9</mn></mfrac><mo>=</mo><mn>1</mn><mfrac><mn>7</mn><mn>9</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(-\frac{4}{3}\right)^2=\frac{4}{3}\cdot\frac{4}{3}=\frac{16}{9}=1\frac{7}{9}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 6
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'both-roots'

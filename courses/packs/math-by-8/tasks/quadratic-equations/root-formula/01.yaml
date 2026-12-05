@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |-
+    Реши уравнение 5x² + 17x − 12 = 0.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>17</mn><mi>x</mi><mo>−</mo><mn>12</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5x^2+17x-12=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x = −3/5; x = 4
+  - id: 2
+    text: >-
+      x = −4; x = 3/5
+    correct: true
+  - id: 3
+    text: >-
+      x = −20; x = 3
+  - id: 4
+    text: >-
+      x = −8; x = 6/5
+  - id: 5
+    text: >-
+      x = −23/5; x = 0
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:root-formula:theory
+  hint:
+    text: |-
+      Выпиши коэффициенты вместе с их знаками. Если дискриминант положителен, рассмотри оба знака перед корнем.
+explanation:
+  text: |
+    a = 5, b = 17, c = −12
+
+    D = b² − 4ac = 17² − 4 · 5 · (−12) =
+
+    = 289 + 240 = 529
+
+    √D = √529 = 23
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (−b − √D)/(2a) = (−17 − 23)/10 =
+
+    = −40/10 = −4
+
+    x₂ = (−b + √D)/(2a) = (−17 + 23)/10 =
+
+    = 6/10 = 3/5
+
+    Ответ: Б. x = −4; x = 3/5.
+
+    Проверка: 5 · (−4)² + 17 · (−4) − 12 = 80 − 68 − 12 = 0.
+  html: |
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>5</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>17</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">a=5,\ b=17,\ c=-12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mn>17</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=17^2-4\cdot5\cdot(-12)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>289</mn><mo>+</mo><mn>240</mn><mo>=</mo><mn>529</mn></mrow><annotation encoding="application/x-tex">=289+240=529</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mi>D</mi></msqrt><mo>=</mo><msqrt><mn>529</mn></msqrt><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">\sqrt{D}=\sqrt{529}=23</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>17</mn><mo>−</mo><mn>23</mn></mrow><mn>10</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{-17-23}{10}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>40</mn><mn>10</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">=-\dfrac{40}{10}=-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>17</mn><mo>+</mo><mn>23</mn></mrow><mn>10</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{-17+23}{10}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mn>10</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{6}{10}=\dfrac{3}{5}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>3</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{3}{5}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>17</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>12</mn><mo>=</mo><mn>80</mn><mo>−</mo><mn>68</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5\cdot(-4)^2+17\cdot(-4)-12=80-68-12=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 38
+  extra:
+    topic: quadratic-equations
+    lesson: root-formula
+    type: apply-formula

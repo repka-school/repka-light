@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Найди по графику нули функции.
+
+    Ветви параболы направлены вверх. На горизонтальной оси пересечения приходятся на деления 2 и 6. Вершина находится под делением 4 на уровне −2.
+  html: |
+    <p>Найди по графику нули функции.</p>
+    <p><img src="images/domain-range-zeros-07-question.png" alt="Ветви параболы направлены вверх. На горизонтальной оси пересечения приходятся на деления 2 и 6. Вершина находится под делением 4 на уровне −2."></p>
+  images:
+  - file: images/domain-range-zeros-07-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      0; 0
+  - id: 2
+    text: >-
+      2; 6
+    correct: true
+  - id: 3
+    text: >-
+      2; 4
+  - id: 4
+    text: >-
+      −6; −2
+  - id: 5
+    text: >-
+      −2; 4
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory-zeros
+  hint:
+    text: |
+      Найди на рисунке точки, для которых ордината равна нулю.
+explanation:
+  text: |
+    Левая ветвь пересекает ось абсцисс в точке (2; 0), правая — в точке (6; 0).
+
+    Нули функции — абсциссы этих точек: 2; 6.
+
+    Ответ: Б. 2; 6.
+  html: |
+    <p>Левая ветвь пересекает ось абсцисс в точке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;0)</annotation></semantics></math>, правая — в точке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(6;0)</annotation></semantics></math>.</p>
+    <p>Нули функции — абсциссы этих точек: <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>; <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>; <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования
+    Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: graph-zeros
+  number: 91

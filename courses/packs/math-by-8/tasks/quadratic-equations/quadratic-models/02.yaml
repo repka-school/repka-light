@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |-
+    На табло два положительных числа. Если разделить правое число на левое, получится 5. Если перемножить их, получится 845. Какие числа стоят слева и справа?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      Слева 13, справа 65
+    correct: true
+  - id: 2
+    text: >-
+      Слева 65, справа 13
+  - id: 3
+    text: >-
+      Слева −13, справа −65
+  - id: 4
+    text: >-
+      Слева 13, справа 18
+  - id: 5
+    text: >-
+      Слева 169, справа 845
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models:theory
+  hint:
+    text: |-
+      Обозначь левое число буквой. Как записать правое, если известно их частное?
+explanation:
+  text: |
+    Пусть левое число равно x. Правое в 5 раз больше: 5x.
+
+    По условию произведение чисел равно 845:
+
+    x · 5x = 845
+
+    5x² = 845
+
+    x² = 169
+
+    x₁ = −13
+
+    x₂ = 13
+
+    По условию числа положительны, поэтому x₁ не подходит. Правое число: 5 · 13 = 65.
+
+    Ответ: А. Слева 13, справа 65.
+
+    Проверка: 65 : 13 = 5, 13 · 65 = 845.
+  html: |
+    <p>Пусть левое число равно <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Правое в 5 раз больше: <math><semantics><mrow><mn>5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">5x</annotation></semantics></math>.</p>
+    <p>По условию произведение чисел равно 845:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>⋅</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>845</mn></mrow><annotation encoding="application/x-tex">x\cdot5x=845</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>845</mn></mrow><annotation encoding="application/x-tex">5x^2=845</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">x^2=169</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">x_1=-13</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">x_2=13</annotation></semantics></math></p>
+    <p>По условию числа положительны, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Правое число: <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>13</mn><mo>=</mo><mn>65</mn></mrow><annotation encoding="application/x-tex">5\cdot13=65</annotation></semantics></math>.</p>
+    <p>Ответ: А. Слева 13, справа 65.</p>
+    <p>Проверка: <math><semantics><mrow><mn>65</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>13</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">65:13=5</annotation></semantics></math>, <math><semantics><mrow><mn>13</mn><mo>⋅</mo><mn>65</mn><mo>=</mo><mn>845</mn></mrow><annotation encoding="application/x-tex">13\cdot65=845</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 114
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+    type: ratio-product

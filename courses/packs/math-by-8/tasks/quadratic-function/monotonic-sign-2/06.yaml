@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Выбери все функции, значения которых положительны при любом x.
+  html: |
+    <p>Выбери все функции, значения которых положительны при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: y = −2(x + 7)² + 3
+  - id: 2
+    text: y = 3(x − 9)² + 4
+    correct: true
+  - id: 3
+    text: y = 4(x + 8)²
+  - id: 4
+    text: y = (x − 6)² + 2
+    correct: true
+  - id: 5
+    text: y = 2(x − 11)² − 5
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign-2:theory
+  hint:
+    text: У каждой формулы найди вершину и определи, в какую сторону от неё идут ветви.
+explanation:
+  text: |
+    Квадрат неотрицателен и обращается в нуль, когда выражение в скобках равно нулю.
+
+    Б. При x = 9 функция принимает наименьшее значение 4. При любом другом аргументе к нему прибавляется положительное число.
+
+    Г. При x = 6 квадрат равен нулю. Наименьшее значение функции равно 2, поэтому все значения положительны.
+
+    Ответ: Б, Г.
+
+    Ошибки в других вариантах.
+
+    А: при x = −5 значение отрицательно.
+    −2(−5 + 7)² + 3 =
+    = −2 · 2² + 3 =
+    = −8 + 3 = −5.
+
+    В: при x = −8 квадрат и значение функции равны нулю.
+
+    Д: при x = 11 квадрат равен нулю, а значение функции равно −5.
+  html: |
+    <p>Квадрат неотрицателен и обращается в нуль, когда выражение в скобках равно нулю.</p>
+    <p>Б. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=9</annotation></semantics></math> функция принимает наименьшее значение <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>. При любом другом аргументе к нему прибавляется положительное число.</p>
+    <p>Г. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math> квадрат равен нулю. Наименьшее значение функции равно <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, поэтому все значения положительны.</p>
+    <p><strong>Ответ:</strong> Б, Г.</p>
+    <p><strong>Ошибки в других вариантах.</strong></p>
+    <p>А: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math> значение отрицательно.<br><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">-2(-5+7)^2+3=</annotation></semantics></math><br><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><msup><mn>2</mn><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-2\cdot 2^2+3=</annotation></semantics></math><br><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>+</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">=-8+3=-5</annotation></semantics></math>.</p>
+    <p>В: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=-8</annotation></semantics></math> квадрат и значение функции равны нулю.</p>
+    <p>Д: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=11</annotation></semantics></math> квадрат равен нулю, а значение функции равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: all-positive
+  number: 116

@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Реши двойное неравенство −2,8 < x/6 < 1,7.
+  html: |
+    <p>Реши двойное неравенство <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,8</mn><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>x</mi><mn>6</mn></mfrac></mstyle><mo>&lt;</mo><mn>1,7</mn></mrow><annotation encoding="application/x-tex">-2{,}8&lt;\dfrac{x}{6}&lt;1{,}7</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−2,8; 1,7)
+  - id: 2
+    text: >-
+      (−16,8; 10,2)
+    correct: true
+  - id: 3
+    text: >-
+      (−16,8; 1,7)
+  - id: 4
+    text: >-
+      (−1,68; 1,02)
+  - id: 5
+    text: >-
+      [−16,8; 10,2]
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: На что умножить все три части, чтобы в середине осталась только переменная?
+  theory:
+  - math-by-8:roots:double-inequality:theory
+explanation:
+  text: |
+    Умножим все три части на 6. Множитель положителен, поэтому знаки сохранятся.
+
+    −2,8 · 6 < x < 1,7 · 6
+
+    −16,8 < x < 10,2
+
+    Ответ: Б. (−16,8; 10,2).
+
+    Проверка: на левом конце −16,8/6 = −2,8, на правом 10,2/6 = 1,7. Оба знака строгие, поэтому ни один конец не входит.
+  html: |
+    <p>Умножим все три части на <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>. Множитель положителен, поэтому знаки сохранятся.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,8</mn><mo>⋅</mo><mn>6</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>1,7</mn><mo>⋅</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-2{,}8\cdot6&lt;x&lt;1{,}7\cdot6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16,8</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>10,2</mn></mrow><annotation encoding="application/x-tex">-16{,}8&lt;x&lt;10{,}2</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>16,8</mn><mo separator="true">;</mo><mn>10,2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-16{,}8;10{,}2)</annotation></semantics></math>.</p>
+    <p>Проверка: на левом конце <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>16,8</mn></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,8</mn></mrow><annotation encoding="application/x-tex">\dfrac{-16{,}8}{6}=-2{,}8</annotation></semantics></math>, на правом <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10,2</mn><mn>6</mn></mfrac></mstyle><mo>=</mo><mn>1,7</mn></mrow><annotation encoding="application/x-tex">\dfrac{10{,}2}{6}=1{,}7</annotation></semantics></math>. Оба знака строгие, поэтому ни один конец не входит.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: double-inequality
+    type: double-linear
+  number: 324

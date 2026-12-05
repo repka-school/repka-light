@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    При каком условии вершина параболы y = a(x − m)² + n лежит на оси ординат, но не в начале координат?
+  html: |
+    <p>При каком условии вершина параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math> лежит на оси ординат, но не в начале координат?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        m ≠ 0 и n = 0
+    - id: 2
+      text: >-
+        m = 0 и n ≠ 0
+      correct: true
+    - id: 3
+      text: >-
+        m = 0 и n = 0
+    - id: 4
+      text: >-
+        m любое и n ≠ 0
+    - id: 5
+      text: >-
+        m ≠ 0 и n ≠ 0
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Назови координаты вершины этой параболы. Затем вспомни, какая координата равна нулю у каждой точки оси ординат и чем начало координат отличается от других её точек.
+explanation:
+  text: |
+    Вершина параболы y = a(x − m)² + n — точка (m; n).
+
+    Точка лежит на оси ординат, когда её абсцисса равна нулю. Значит, m = 0, и вершина — точка (0; n).
+
+    Из точек вида (0; n) в начале координат лежит только (0; 0). Поэтому вершина не в начале координат, когда n ≠ 0.
+
+    Ответ: Б. m = 0 и n ≠ 0.
+
+    Ошибки в других вариантах.
+
+    А: при m ≠ 0 и n = 0 вершина (m; 0) лежит на оси абсцисс, а не на оси ординат: оси перепутаны.
+
+    В: при m = 0 и n = 0 вершина — точка (0; 0), то есть начало координат, а оно по условию исключено.
+
+    Г: условие допускает и m ≠ 0, а тогда абсцисса вершины не равна нулю, и вершина не лежит на оси ординат. Например, при m = 1, n = 1 вершина — точка (1; 1).
+
+    Д: при m ≠ 0 и n ≠ 0 вершина не лежит ни на одной из осей.
+  html: |
+    <p>Вершина параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math> — точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo separator="true">;</mo><mtext> </mtext><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(m;\ n)</annotation></semantics></math>.</p>
+    <p>Точка лежит на оси ординат, когда её абсцисса равна нулю. Значит, <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math>, и вершина — точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mtext> </mtext><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\ n)</annotation></semantics></math>.</p>
+    <p>Из точек вида <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mtext> </mtext><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\ n)</annotation></semantics></math> в начале координат лежит только <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mtext> </mtext><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\ 0)</annotation></semantics></math>. Поэтому вершина не в начале координат, когда <math><semantics><mrow><mi>n</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n\ne0</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math> и <math><semantics><mrow><mi>n</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n\ne0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: при <math><semantics><mrow><mi>m</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m\ne0</annotation></semantics></math> и <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n=0</annotation></semantics></math> вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo separator="true">;</mo><mtext> </mtext><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(m;\ 0)</annotation></semantics></math> лежит на оси абсцисс, а не на оси ординат: оси перепутаны.</p>
+    <p>В: при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math> и <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n=0</annotation></semantics></math> вершина — точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mtext> </mtext><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\ 0)</annotation></semantics></math>, то есть начало координат, а оно по условию исключено.</p>
+    <p>Г: условие допускает и <math><semantics><mrow><mi>m</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m\ne0</annotation></semantics></math>, а тогда абсцисса вершины не равна нулю, и вершина не лежит на оси ординат. Например, при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m=1</annotation></semantics></math>, <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n=1</annotation></semantics></math> вершина — точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mtext> </mtext><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;\ 1)</annotation></semantics></math>.</p>
+    <p>Д: при <math><semantics><mrow><mi>m</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m\ne0</annotation></semantics></math> и <math><semantics><mrow><mi>n</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n\ne0</annotation></semantics></math> вершина не лежит ни на одной из осей.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 29
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'vertex-position'

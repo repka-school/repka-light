@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Вычисли 15/(4 + √31) + 15/(4 − √31).
+  html: |
+    <p>Вычисли <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>15</mn><mrow><mn>4</mn><mo>+</mo><msqrt><mn>31</mn></msqrt></mrow></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>15</mn><mrow><mn>4</mn><mo>−</mo><msqrt><mn>31</mn></msqrt></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{15}{4+\sqrt{31}}+\dfrac{15}{4-\sqrt{31}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        8
+    - id: 2
+      text: >-
+        −8
+      correct: true
+    - id: 3
+      text: >-
+        −4
+    - id: 4
+      text: >-
+        120
+    - id: 5
+      text: >-
+        −40/9
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Возьми произведение сопряжённых знаменателей за общий знаменатель.
+  theory:
+    - math-by-8:roots:root-expressions-3:theory-fractions
+explanation:
+  text: |
+    Знаменатели сопряжённые. Их произведение отлично от нуля:
+
+    (4 + √31)(4 − √31) = 16 − 31 = −15
+
+    Умножим числитель и знаменатель каждой дроби на знаменатель другой. Слагаемые с корнем взаимно уничтожатся:
+
+    (15(4 − √31) + 15(4 + √31))/(−15) =
+
+    = (15(4 − √31 + 4 + √31))/(−15) =
+
+    = (15 · 8)/(−15) = −8
+
+    Ответ: Б. −8.
+  html: |
+    <p>Знаменатели сопряжённые. Их произведение отлично от нуля:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>31</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><msqrt><mn>31</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>16</mn><mo>−</mo><mn>31</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">(4+\sqrt{31})(4-\sqrt{31})=16-31=-15</annotation></semantics></math></p>
+    <p>Умножим числитель и знаменатель каждой дроби на знаменатель другой. Слагаемые с корнем взаимно уничтожатся:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><msqrt><mn>31</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>15</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>31</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{15(4-\sqrt{31})+15(4+\sqrt{31})}{-15}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><msqrt><mn>31</mn></msqrt><mo>+</mo><mn>4</mn><mo>+</mo><msqrt><mn>31</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{15(4-\sqrt{31}+4+\sqrt{31})}{-15}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><mo>⋅</mo><mn>8</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">=\dfrac{15\cdot8}{-15}=-8</annotation></semantics></math></p>
+    <p></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 190
+  extra:
+    topic: roots
+    lesson: root-expressions-3
+    type: conjugate-fractions-sum

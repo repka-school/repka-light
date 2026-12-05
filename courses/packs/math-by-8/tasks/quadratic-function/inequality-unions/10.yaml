@@ -1,0 +1,138 @@
+status: active
+question:
+  text: |
+    При каких x ордината точки параболы y = −x² + 6x + 1 не меньше 6 или строго меньше −15?
+  html: <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> ордината точки параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=-x^2+6x+1</annotation></semantics></math> не меньше <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> или строго меньше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-15</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−∞; −2] ∪ [1; 5] ∪ [8; +∞)
+  - id: 2
+    text: x ∈ (−∞; −2) ∪ (1; 5) ∪ (8; +∞)
+  - id: 3
+    text: x ∈ [−2; 1) ∪ (5; 8]
+  - id: 4
+    text: x ∈ (−∞; −2) ∪ (8; +∞)
+  - id: 5
+    text: x ∈ (−∞; −2) ∪ [1; 5] ∪ (8; +∞)
+    correct: true
+explanation:
+  text: |
+    Преобразуем формулу параболы:
+
+    −x² + 6x + 1 = −(x² − 6x) + 1 =
+
+    = −(x² − 6x + 9) + 9 + 1 =
+
+    = −(x − 3)² + 10 =
+
+    = 10 − (x − 3)²
+
+    Для верхнего уровня:
+
+    10 − (x − 3)² ≥ 6
+
+    10 − 6 ≥ (x − 3)²
+
+    (x − 3)² ≤ 4
+
+    −2 ≤ x − 3 ≤ 2
+
+    1 ≤ x ≤ 5
+
+    Для нижнего уровня:
+
+    10 − (x − 3)² < −15
+
+    10 + 15 < (x − 3)²
+
+    (x − 3)² > 25
+
+    Так как 25 = 5², квадрат больше 25, когда выражение в скобках меньше −5 или больше 5:
+
+    x − 3 < −5 или x − 3 > 5
+
+    x < −2 или x > 8
+
+    На параболе с ветвями вниз выделены дуга между закрашенными точками на уровне 6 и две части ветвей ниже пустых точек на уровне −15. На отдельной оси границам отвечают числа −2, 1, 5 и 8 слева направо.
+
+    Ответ: Д. x ∈ (−∞; −2) ∪ [1; 5] ∪ (8; +∞).
+
+    Проверка: при x = 5 ордината допустима:
+
+    −(5²) + 6 · 5 + 1 = −25 + 30 + 1 = 6 ≥ 6
+
+    При x = 8 ордината равна −15, и ни одно сравнение не выполняется:
+
+    −(8²) + 6 · 8 + 1 = −64 + 48 + 1 = −15
+  html: '<p>Преобразуем формулу параболы:</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>1</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">-x^2+6x+1=-(x^2-6x)+1=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>9</mn><mo>+</mo><mn>1</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(x^2-6x+9)+9+1=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>10</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(x-3)^2+10=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mn>10</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=10-(x-3)^2</annotation></semantics></math></p>
+
+    <p>Для верхнего уровня:</p>
+
+    <p><math><semantics><mrow><mn>10</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">10-(x-3)^2\ge6</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>10</mn><mo>−</mo><mn>6</mn><mo>≥</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">10-6\ge(x-3)^2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(x-3)^2\le4</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>≤</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2\le x-3\le2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>1</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">1\le x\le5</annotation></semantics></math></p>
+
+    <p>Для нижнего уровня:</p>
+
+    <p><math><semantics><mrow><mn>10</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">10-(x-3)^2&lt;-15</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>10</mn><mo>+</mo><mn>15</mn><mo>&lt;</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">10+15&lt;(x-3)^2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">(x-3)^2&gt;25</annotation></semantics></math></p>
+
+    <p>Так как <math><semantics><mrow><mn>25</mn><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">25=5^2</annotation></semantics></math>, квадрат больше <math><semantics><mn>25</mn><annotation encoding="application/x-tex">25</annotation></semantics></math>, когда выражение в скобках меньше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> или больше <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>:</p>
+
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>−</mo><mn>3</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>−</mo><mn>3</mn><mo>&gt;</mo><mn>5</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}x-3&lt;-5\\x-3&gt;5\end{array}\right.</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><mn>8</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}x&lt;-2\\x&gt;8\end{array}\right.</annotation></semantics></math></p>
+
+    <p><img src="images/inequality-unions-10-solution.png" alt="На параболе с ветвями вниз выделены дуга между закрашенными точками на уровне 6 и две части ветвей ниже пустых точек на уровне −15. На отдельной оси границам отвечают числа −2, 1, 5 и 8 слева направо."></p>
+
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>1</mn><mo separator="true">;</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;-2)\cup[1;5]\cup(8;+\infty)</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math> ордината допустима:</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>5</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>+</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>25</mn><mo>+</mo><mn>30</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>6</mn><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-(5^2)+6\cdot5+1=-25+30+1=6\ge6</annotation></semantics></math></p>
+
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=8</annotation></semantics></math> ордината равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-15</annotation></semantics></math>, и ни одно сравнение не выполняется:</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>8</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>6</mn><mo>⋅</mo><mn>8</mn><mo>+</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>64</mn><mo>+</mo><mn>48</mn><mo>+</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-(8^2)+6\cdot8+1=-64+48+1=-15</annotation></semantics></math></p>'
+  images:
+  - file: images/inequality-unions-10-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-unions:theory-cases
+  hint:
+    text: Выдели полный квадрат в формуле ординаты.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: outside-horizontal-levels
+  number: 217

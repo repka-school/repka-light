@@ -1,0 +1,49 @@
+kind: theory
+status: active
+question:
+  text: |
+    При t = 45 первый корень в разности √(t − 43) − √(t − 48) имеет смысл. Можно ли вычислить всю разность? Под первым корнем 45 − 43 = 2, а под вторым 45 − 48 = −3. Второй корень извлечь нельзя.
+
+    Определение. Решение системы неравенств — значение переменной, при котором верно каждое неравенство системы.
+
+    Как перейти от условий задачи к системе?
+
+    1) Запишем каждое условие неравенством. Слова «положительно» и «неотрицательно» дают разные знаки: строго больше нуля и больше либо равно нулю.
+
+    2) Если условия должны выполняться одновременно, объединим неравенства фигурной скобкой.
+
+    3) Решим каждое неравенство и найдём общую часть решений.
+
+    Вернёмся к разности корней. Каждый корень имеет смысл, когда выражение под ним неотрицательно:
+
+    t − 43 ≥ 0 и t − 48 ≥ 0
+
+    t ≥ 43 и t ≥ 48
+
+    Если t ≥ 48, то и t ≥ 43. Разность имеет смысл при t ∈ [48; +∞).
+
+    Обрати внимание: при t = 48 второй корень равен √0 = 0. Граница входит в ответ.
+
+    Запомни: когда выражение содержит два квадратных корня, проверь оба подкоренных выражения.
+  html: |
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">t=45</annotation></semantics></math> первый корень в разности <math><semantics><mrow><msqrt><mrow><mi>t</mi><mo>−</mo><mn>43</mn></mrow></msqrt><mo>−</mo><msqrt><mrow><mi>t</mi><mo>−</mo><mn>48</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{t-43}-\sqrt{t-48}</annotation></semantics></math> имеет смысл. Можно ли вычислить всю разность? Под первым корнем <math><semantics><mrow><mn>45</mn><mo>−</mo><mn>43</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">45-43=2</annotation></semantics></math>, а под вторым <math><semantics><mrow><mn>45</mn><mo>−</mo><mn>48</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">45-48=-3</annotation></semantics></math>. Второй корень извлечь нельзя.</p>
+    <p>Определение. Решение системы неравенств — значение переменной, при котором верно каждое неравенство системы.</p>
+    <p>Как перейти от условий задачи к системе?</p>
+    <p>1) Запишем каждое условие неравенством. Слова «положительно» и «неотрицательно» дают разные знаки: строго больше нуля и больше либо равно нулю.</p>
+    <p>2) Если условия должны выполняться одновременно, объединим неравенства фигурной скобкой.</p>
+    <p>3) Решим каждое неравенство и найдём общую часть решений.</p>
+    <p>Вернёмся к разности корней. Каждый корень имеет смысл, когда выражение под ним неотрицательно:</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>t</mi><mo>−</mo><mn>43</mn><mo>≥</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>t</mi><mo>−</mo><mn>48</mn><mo>≥</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}t-43\ge0\\t-48\ge0\end{cases}</annotation></semantics></math></p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>t</mi><mo>≥</mo><mn>43</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>t</mi><mo>≥</mo><mn>48</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}t\ge43\\t\ge48\end{cases}</annotation></semantics></math></p>
+    <p>Если <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">t\ge48</annotation></semantics></math>, то и <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">t\ge43</annotation></semantics></math>. Разность имеет смысл при <math><semantics><mrow><mi>t</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mn>48</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">t\in[48;+\infty)</annotation></semantics></math>.</p>
+    <p>Обрати внимание: при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">t=48</annotation></semantics></math> второй корень равен <math><semantics><mrow><msqrt><mn>0</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{0}=0</annotation></semantics></math>. Граница входит в ответ.</p>
+    <p>Запомни: когда выражение содержит два квадратных корня, проверь оба подкоренных выражения.</p>
+learning:
+  title: От условий к системе
+  subject: math
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3

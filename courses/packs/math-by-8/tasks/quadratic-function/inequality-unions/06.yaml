@@ -1,0 +1,91 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств.
+
+    −x² + 12x − 38 < 0 или (x − 8)(x − 13) ≤ 0
+  html: |
+    <p>Реши совокупность неравенств.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>−</mo><mn>38</mn><mo>&lt;</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}-x^2+12x-38&lt;0\\(x-8)(x-13)\le0\end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [8; 13]
+  - id: 2
+    text: x ∈ (−∞; +∞)
+    correct: true
+  - id: 3
+    text: x ∈ (−∞; 8) ∪ (13; +∞)
+  - id: 4
+    text: x ∈ (6; +∞)
+  - id: 5
+    text: x ∈ (−∞; 6) ∪ (6; +∞)
+points: 2
+difficulty: medium
+explanation:
+  text: |
+    Выделим квадрат.
+
+    −x² + 12x − 38 = −(x² − 12x + 38) =
+
+    = −(x² − 12x + 36 + 2) =
+
+    = −((x − 6)² + 2) =
+
+    = −(x − 6)² − 2
+
+    Квадрат неотрицателен, поэтому трёхчлен не больше −2. Подходит вся прямая.
+
+    Во второй строке множители разных знаков между нулями, равенство допустимо: x ∈ [8; 13]. Вся прямая уже содержит этот отрезок.
+
+    I и объединение: вся прямая. II: отрезок [8; 13] с закрашенными концами.
+
+    Ответ: Б. x ∈ (−∞; +∞).
+
+    Проверка: при x = 0 вторая строка ложна, а первая верна:
+
+    (0 − 8)(0 − 13) = (−8) · (−13) = 104 > 0
+
+    −(0²) + 12 · 0 − 38 = −38 < 0
+
+    При x = 6 первое выражение отрицательно, значит, x = 6 тоже подходит:
+
+    −(6²) + 12 · 6 − 38 = −36 + 72 − 38 =
+
+    = 36 − 38 = −2 < 0
+  html: |
+    <p>Выделим квадрат.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>−</mo><mn>38</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>38</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">-x^2+12x-38=-(x^2-12x+38)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(x^2-12x+36+2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=-((x-6)^2+2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">=-(x-6)^2-2</annotation></semantics></math></p>
+    <p>Квадрат неотрицателен, поэтому трёхчлен не больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>. Подходит вся прямая.</p>
+    <p>Во второй строке множители разных знаков между нулями, равенство допустимо: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>8</mn><mo separator="true">;</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[8;13]</annotation></semantics></math>. Вся прямая уже содержит этот отрезок.</p>
+    <p><img src="images/inequality-unions-06-solution.png" alt="I и объединение: вся прямая. II: отрезок [8; 13] с закрашенными концами."></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x \in  (-\infty ; +\infty )</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> вторая строка ложна, а первая верна:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>104</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(0-8)(0-13)=(-8)\cdot(-13)=104&gt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>0</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>12</mn><mo>⋅</mo><mn>0</mn><mo>−</mo><mn>38</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>38</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-(0^2)+12\cdot0-38=-38&lt;0</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math> первое выражение отрицательно, значит, <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math> тоже подходит:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>6</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>12</mn><mo>⋅</mo><mn>6</mn><mo>−</mo><mn>38</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>36</mn><mo>+</mo><mn>72</mn><mo>−</mo><mn>38</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">-(6^2)+12\cdot6-38=-36+72-38=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>36</mn><mo>−</mo><mn>38</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=36-38=-2&lt;0</annotation></semantics></math></p>
+  images:
+  - file: images/inequality-unions-06-solution.png
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-unions:theory
+  hint:
+    text: Найди наибольшее значение первого трёхчлена, выделив полный квадрат.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: union-fixed-sign
+  number: 213

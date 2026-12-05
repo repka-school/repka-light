@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    Какое утверждение о пересечении графика y = |x| с прямой y = 8 верно?
+  html: |
+    <p>Какое утверждение о пересечении графика <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> с прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y=8</annotation></semantics></math> верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Прямая проходит только через вершину графика
+  - id: 2
+    text: Прямая пересекает только правый луч
+  - id: 3
+    text: У прямой и графика нет общих точек
+  - id: 4
+    text: Прямая пересекает каждый луч в одной точке
+    correct: true
+  - id: 5
+    text: Весь правый луч лежит на прямой
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph-2:theory
+  hint:
+    text: Представь горизонталь на заданной высоте. Проследи обе ветви от вершины вверх.
+explanation:
+  text: |
+    Общие точки лежат на высоте 8, поэтому их абсциссы удовлетворяют уравнению |x| = 8.
+
+    На расстоянии 8 от нуля находятся два числа: −8 и 8.
+
+    Штриховая прямая y = 8 пересекает левый луч над отметкой −8 и правый луч над отметкой 8. Обе точки пересечения выделены.
+
+    Ответ: Г. Прямая пересекает каждый луч в одной точке.
+
+    Ошибки в других вариантах.
+
+    А: ордината вершины равна 0, а прямая проходит выше.
+
+    Б: точка (−8; 8) лежит на левом луче и на прямой.
+
+    В: например, точка (8; 8) принадлежит обоим графикам.
+
+    Д: на правом луче ордината меняется, а на прямой она всюду равна 8.
+  html: |
+    <p>Общие точки лежат на высоте <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>, поэтому их абсциссы удовлетворяют уравнению <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">|x|=8</annotation></semantics></math>.</p>
+    <p>На расстоянии <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math> от нуля находятся два числа: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math> и <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>.</p>
+    <p><img src="images/absolute-graph-2-01-solution.png" alt="Штриховая прямая y = 8 пересекает левый луч над отметкой −8 и правый луч над отметкой 8. Обе точки пересечения выделены."></p>
+    <p>Ответ: Г. Прямая пересекает каждый луч в одной точке.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: ордината вершины равна <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>, а прямая проходит выше.</p>
+    <p>Б: точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo separator="true">;</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-8;8)</annotation></semantics></math> лежит на левом луче и на прямой.</p>
+    <p>В: например, точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo separator="true">;</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(8;8)</annotation></semantics></math> принадлежит обоим графикам.</p>
+    <p>Д: на правом луче ордината меняется, а на прямой она всюду равна <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>.</p>
+  images:
+  - file: images/absolute-graph-2-01-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph-2
+    type: absolute-horizontal-count
+  number: 87

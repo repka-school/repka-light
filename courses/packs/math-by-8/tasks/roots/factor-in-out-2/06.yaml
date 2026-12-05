@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Равны ли значения выражений (2/5)√75 и 2√7,5?
+  html: |
+    <p>Равны ли значения выражений <math><semantics><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><msqrt><mn>75</mn></msqrt></mrow><annotation encoding="application/x-tex">\frac{2}{5}\sqrt{75}</annotation></semantics></math> и <math><semantics><mrow><mn>2</mn><msqrt><mn>7,5</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{7{,}5}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Да: оба равны √30
+    - id: 2
+      text: >-
+        Нет: первое равно √60, второе — √30
+    - id: 3
+      text: >-
+        Нет: первое равно √12, второе — √30
+      correct: true
+    - id: 4
+      text: >-
+        Нет: первое равно √12, второе — √3
+    - id: 5
+      text: >-
+        Нет: первое равно √30, второе — √15
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Внеси множитель под знак корня в каждом выражении и сравни подкоренные числа.
+explanation:
+  text: |
+    Внесём множители под знак корня в каждом выражении. Оба множителя положительны.
+
+    (2/5)√75 = √((4/25) · 75) =
+
+    = √((4 · 75)/25) = √(4 · 3) = √12
+
+    2√7,5 = √(4 · 7,5) = √30
+
+    Так как 12 ≠ 30, то √12 ≠ √30: у разных неотрицательных чисел разные корни. Значения выражений не равны.
+
+    Ответ: В. Нет: первое равно √12, второе — √30.
+
+    Ошибки в других вариантах.
+
+    А: дробь 2/5 внесли под корень без возведения в квадрат: (2/5) · 75 = 30. Но под корень идёт квадрат множителя: (4/25) · 75 = 12.
+
+    Б: в квадрат возвели только числитель дроби: (4/5) · 75 = 60. Квадрат дроби 2/5 равен 4/25: в квадрат возводят и знаменатель.
+
+    Г: ошиблись в разрядах: 4 · 7,5 = 30, а не 3.
+
+    Д: ни один множитель не возвели в квадрат: (2/5) · 75 = 30 и 2 · 7,5 = 15. Ответ «нет» верен, но значения выражений другие.
+  html: |
+    <p>Внесём множители под знак корня в каждом выражении. Оба множителя положительны.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle><msqrt><mn>75</mn></msqrt><mo>=</mo><msqrt><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>25</mn></mfrac></mstyle><mo>⋅</mo><mn>75</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{2}{5}\sqrt{75}=\sqrt{\dfrac{4}{25}\cdot75}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>4</mn><mo>⋅</mo><mn>75</mn></mrow><mn>25</mn></mfrac></mstyle></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt><mo>=</mo><msqrt><mn>12</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{\dfrac{4\cdot75}{25}}=\sqrt{4\cdot3}=\sqrt{12}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msqrt><mn>7,5</mn></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>7,5</mn></mrow></msqrt><mo>=</mo><msqrt><mn>30</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{7{,}5}=\sqrt{4\cdot7{,}5}=\sqrt{30}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>12</mn><mo>≠</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">12\ne30</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mn>12</mn></msqrt><mo>≠</mo><msqrt><mn>30</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{12}\ne\sqrt{30}</annotation></semantics></math>: у разных неотрицательных чисел разные корни. Значения выражений не равны.</p>
+    <p>Ответ: В. Нет: первое равно <math><semantics><msqrt><mn>12</mn></msqrt><annotation encoding="application/x-tex">\sqrt{12}</annotation></semantics></math>, второе — <math><semantics><msqrt><mn>30</mn></msqrt><annotation encoding="application/x-tex">\sqrt{30}</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: дробь <math><semantics><mfrac><mn>2</mn><mn>5</mn></mfrac><annotation encoding="application/x-tex">\frac{2}{5}</annotation></semantics></math> внесли под корень без возведения в квадрат: <math><semantics><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>⋅</mo><mn>75</mn><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">\frac{2}{5}\cdot75=30</annotation></semantics></math>. Но под корень идёт квадрат множителя: <math><semantics><mrow><mfrac><mn>4</mn><mn>25</mn></mfrac><mo>⋅</mo><mn>75</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">\frac{4}{25}\cdot75=12</annotation></semantics></math>.</p>
+    <p>Б: в квадрат возвели только числитель дроби: <math><semantics><mrow><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>⋅</mo><mn>75</mn><mo>=</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">\frac{4}{5}\cdot75=60</annotation></semantics></math>. Квадрат дроби <math><semantics><mfrac><mn>2</mn><mn>5</mn></mfrac><annotation encoding="application/x-tex">\frac{2}{5}</annotation></semantics></math> равен <math><semantics><mfrac><mn>4</mn><mn>25</mn></mfrac><annotation encoding="application/x-tex">\frac{4}{25}</annotation></semantics></math>: в квадрат возводят и знаменатель.</p>
+    <p>Г: ошиблись в разрядах: <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>7,5</mn><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">4\cdot7{,}5=30</annotation></semantics></math>, а не 3.</p>
+    <p>Д: ни один множитель не возвели в квадрат: <math><semantics><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>⋅</mo><mn>75</mn><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">\frac{2}{5}\cdot75=30</annotation></semantics></math> и <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>7,5</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">2\cdot7{,}5=15</annotation></semantics></math>. Ответ «нет» верен, но значения выражений другие.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 142
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'compare-by-bring-in'

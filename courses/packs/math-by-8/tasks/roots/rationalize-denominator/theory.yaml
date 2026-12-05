@@ -1,0 +1,64 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Известно, что √26 ≈ 5,099. Найдём приближённо значение дроби 13/√26.
+
+    Делить 13 на 5,099 вручную долго. Умножим числитель и знаменатель на √26: по основному свойству дроби её значение от этого не изменится. В знаменателе окажется √26 · √26 = 26, так как квадрат корня равен подкоренному числу.
+
+    13/√26 = (13√26)/(√26 · √26) =
+
+    = (13√26)/26 = (√26)/2
+
+    Теперь делить нужно только на 2: (√26)/2 ≈ 5,099 : 2 ≈ 2,55.
+
+    Выражение с корнем в знаменателе называют иррациональностью в знаменателе.
+
+    Определение. Избавиться от иррациональности в знаменателе — значит записать дробь в таком виде, чтобы в её знаменателе не было корня.
+
+    Если перед корнем в знаменателе стоит число, умножаем числитель и знаменатель только на корень: число без корня в знаменателе не мешает.
+
+    26/(3√13) = (26√13)/(3√13 · √13) =
+
+    = (26√13)/(3 · 13) = (26√13)/39 = (2√13)/3
+
+    Если число перед корнем в ответе — дробь, которая записывается конечной десятичной дробью, ответ обычно пишут с десятичным множителем: (√26)/2 = 0,5√26. А 2/3 = 0,666… конечной десятичной дробью не записывается, поэтому ответ оставляем в виде (2√13)/3.
+
+    Если корень есть и в числителе, его тоже умножаем на корень из знаменателя: произведение корней из неотрицательных чисел равно корню из произведения этих чисел.
+
+    (√2)/√13 = (√2 · √13)/(√13 · √13) = (√26)/13
+
+    Чтобы избавиться от корня в знаменателе дроби, нужно:
+    1) умножить числитель и знаменатель на корень, который стоит в знаменателе;
+    2) записать в знаменателе вместо произведения двух одинаковых корней подкоренное число;
+    3) сократить дробь, если это можно сделать.
+
+    Обрати внимание: на корень умножаем и числитель, и знаменатель, иначе значение дроби изменится. В знаменателе √13 · √13 = 13, а не √13 и не 13².
+
+    Запомни: b/√a = (b√a)/a при a > 0.
+  html: |
+    <p>Задача. Известно, что <math><semantics><mrow><msqrt><mn>26</mn></msqrt><mo>≈</mo><mn>5,099</mn></mrow><annotation encoding="application/x-tex">\sqrt{26}\approx5{,}099</annotation></semantics></math>. Найдём приближённо значение дроби <math><semantics><mfrac><mn>13</mn><msqrt><mn>26</mn></msqrt></mfrac><annotation encoding="application/x-tex">\frac{13}{\sqrt{26}}</annotation></semantics></math>.</p>
+    <p>Делить 13 на 5,099 вручную долго. Умножим числитель и знаменатель на <math><semantics><msqrt><mn>26</mn></msqrt><annotation encoding="application/x-tex">\sqrt{26}</annotation></semantics></math>: по основному свойству дроби её значение от этого не изменится. В знаменателе окажется <math><semantics><mrow><msqrt><mn>26</mn></msqrt><mo>⋅</mo><msqrt><mn>26</mn></msqrt><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">\sqrt{26}\cdot\sqrt{26}=26</annotation></semantics></math>, так как квадрат корня равен подкоренному числу.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><msqrt><mn>26</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>13</mn><msqrt><mn>26</mn></msqrt></mrow><mrow><msqrt><mn>26</mn></msqrt><mo>⋅</mo><msqrt><mn>26</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{13}{\sqrt{26}}=\dfrac{13\sqrt{26}}{\sqrt{26}\cdot\sqrt{26}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>13</mn><msqrt><mn>26</mn></msqrt></mrow><mn>26</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>26</mn></msqrt><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{13\sqrt{26}}{26}=\dfrac{\sqrt{26}}{2}</annotation></semantics></math></p>
+    <p>Теперь делить нужно только на 2: <math><semantics><mrow><mfrac><msqrt><mn>26</mn></msqrt><mn>2</mn></mfrac><mo>≈</mo><mn>5,099</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>≈</mo><mn>2,55</mn></mrow><annotation encoding="application/x-tex">\frac{\sqrt{26}}{2}\approx5{,}099:2\approx2{,}55</annotation></semantics></math>.</p>
+    <p>Выражение с корнем в знаменателе называют иррациональностью в знаменателе.</p>
+    <p>Определение. Избавиться от иррациональности в знаменателе — значит записать дробь в таком виде, чтобы в её знаменателе не было корня.</p>
+    <p>Если перед корнем в знаменателе стоит число, умножаем числитель и знаменатель только на корень: число без корня в знаменателе не мешает.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>26</mn><mrow><mn>3</mn><msqrt><mn>13</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>26</mn><msqrt><mn>13</mn></msqrt></mrow><mrow><mn>3</mn><msqrt><mn>13</mn></msqrt><mo>⋅</mo><msqrt><mn>13</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{26}{3\sqrt{13}}=\dfrac{26\sqrt{13}}{3\sqrt{13}\cdot\sqrt{13}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>26</mn><msqrt><mn>13</mn></msqrt></mrow><mrow><mn>3</mn><mo>⋅</mo><mn>13</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>26</mn><msqrt><mn>13</mn></msqrt></mrow><mn>39</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><msqrt><mn>13</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{26\sqrt{13}}{3\cdot13}=\dfrac{26\sqrt{13}}{39}=\dfrac{2\sqrt{13}}{3}</annotation></semantics></math></p>
+    <p>Если число перед корнем в ответе — дробь, которая записывается конечной десятичной дробью, ответ обычно пишут с десятичным множителем: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>26</mn></msqrt><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>0,5</mn><msqrt><mn>26</mn></msqrt></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{26}}{2}=0{,}5\sqrt{26}</annotation></semantics></math>. А <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mn>0,666</mn><mi>…</mi></mrow><annotation encoding="application/x-tex">\dfrac{2}{3}=0{,}666\ldots</annotation></semantics></math> конечной десятичной дробью не записывается, поэтому ответ оставляем в виде <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><msqrt><mn>13</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{2\sqrt{13}}{3}</annotation></semantics></math>.</p>
+    <p>Если корень есть и в числителе, его тоже умножаем на корень из знаменателя: произведение корней из неотрицательных чисел равно корню из произведения этих чисел.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>2</mn></msqrt><msqrt><mn>13</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>2</mn></msqrt><mo>⋅</mo><msqrt><mn>13</mn></msqrt></mrow><mrow><msqrt><mn>13</mn></msqrt><mo>⋅</mo><msqrt><mn>13</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>26</mn></msqrt><mn>13</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{2}}{\sqrt{13}}=\dfrac{\sqrt{2}\cdot\sqrt{13}}{\sqrt{13}\cdot\sqrt{13}}=\dfrac{\sqrt{26}}{13}</annotation></semantics></math></p>
+    <p>Чтобы избавиться от корня в знаменателе дроби, нужно:<br>1) умножить числитель и знаменатель на корень, который стоит в знаменателе;<br>2) записать в знаменателе вместо произведения двух одинаковых корней подкоренное число;<br>3) сократить дробь, если это можно сделать.</p>
+    <p>Обрати внимание: на корень умножаем и числитель, и знаменатель, иначе значение дроби изменится. В знаменателе <math><semantics><mrow><msqrt><mn>13</mn></msqrt><mo>⋅</mo><msqrt><mn>13</mn></msqrt><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\sqrt{13}\cdot\sqrt{13}=13</annotation></semantics></math>, а не <math><semantics><msqrt><mn>13</mn></msqrt><annotation encoding="application/x-tex">\sqrt{13}</annotation></semantics></math> и не <math><semantics><msup><mn>13</mn><mn>2</mn></msup><annotation encoding="application/x-tex">13^2</annotation></semantics></math>.</p>
+    <p>Запомни: <math><semantics><mrow><mfrac><mi>b</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.7143em"></mspace></mrow></msqrt></mfrac><mo>=</mo><mfrac><mrow><mi>b</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.7143em"></mspace></mrow></msqrt></mrow><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">\frac{b}{\sqrt{a}}=\frac{b\sqrt{a}}{a}</annotation></semantics></math> при <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'rationalize-denominator'
+learning:
+  title: Корень в знаменателе
+  subject: math

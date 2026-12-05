@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения (√0,98)/√1,62.
+  html: |
+    <p>Найди значение выражения <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>0,98</mn></msqrt><msqrt><mn>1,62</mn></msqrt></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\sqrt{0{,}98}}{\sqrt{1{,}62}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7/9
+      correct: true
+    - id: 2
+      text: >-
+        9/7
+    - id: 3
+      text: >-
+        49/81
+    - id: 4
+      text: >-
+        0,8
+    - id: 5
+      text: >-
+        7/81
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Запиши частное корней одним корнем из дроби, а в дроби под корнем избавься от запятых.
+explanation:
+  text: |
+    Подкоренное число числителя неотрицательно, знаменателя — положительно, поэтому частное корней равно корню из частного.
+
+    (√0,98)/√1,62 = √(0,98/1,62) =
+
+    Умножим числитель и знаменатель дроби под корнем на 100:
+
+    = √(98/162) =
+
+    Сократим дробь на 2:
+
+    = √(49/81) = (√49)/√81 = 7/9
+
+    Ответ: А. 7/9.
+  html: |
+    <p>Подкоренное число числителя неотрицательно, знаменателя — положительно, поэтому частное корней равно корню из частного.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>0,98</mn></msqrt><msqrt><mn>1,62</mn></msqrt></mfrac></mstyle><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>0,98</mn><mn>1,62</mn></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{0{,}98}}{\sqrt{1{,}62}}=\sqrt{\dfrac{0{,}98}{1{,}62}}=</annotation></semantics></math></p>
+    <p>Умножим числитель и знаменатель дроби под корнем на 100:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>98</mn><mn>162</mn></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{\dfrac{98}{162}}=</annotation></semantics></math></p>
+    <p>Сократим дробь на 2:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>49</mn><mn>81</mn></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>49</mn></msqrt><msqrt><mn>81</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\sqrt{\dfrac{49}{81}}=\dfrac{\sqrt{49}}{\sqrt{81}}=\dfrac{7}{9}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mfrac><mn>7</mn><mn>9</mn></mfrac><annotation encoding="application/x-tex">\frac{7}{9}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 75
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'roots-quotient-merge'

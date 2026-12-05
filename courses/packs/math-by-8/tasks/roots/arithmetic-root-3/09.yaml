@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |
+    Прихватку сшили из двух квадратных кусков ткани площадью 324 см² и 121 см², как на рисунке. Сколько сантиметров тесьмы нужно, чтобы обшить прихватку по краю?
+
+    Два квадрата приложены друг к другу, их нижние стороны лежат на одной прямой. Слева большой квадрат с надписью 324 см², справа меньший с надписью 121 см².
+  html: |
+    <p>Прихватку сшили из двух квадратных кусков ткани площадью 324 см² и 121 см², как на рисунке. Сколько сантиметров тесьмы нужно, чтобы обшить прихватку по краю?</p>
+    <p><img src="images/arithmetic-root-3-potholder-question.png" alt="Два квадрата приложены друг к другу, их нижние стороны лежат на одной прямой. Слева большой квадрат с надписью 324 см², справа меньший с надписью 121 см²."></p>
+  images:
+    - file: images/arithmetic-root-3-potholder-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        94 см
+      correct: true
+    - id: 2
+      text: >-
+        116 см
+    - id: 3
+      text: >-
+        87 см
+    - id: 4
+      text: >-
+        105 см
+    - id: 5
+      text: >-
+        80 см
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: area-perimeter
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Найди сторону каждого квадрата по его площади. Потом обойди прихватку по краю отрезок за отрезком: какие стороны квадратов оказались внутри?
+explanation:
+  text: |
+    Пусть a см — сторона большого квадрата, b см — сторона меньшего. Длины не бывают отрицательными, поэтому a = √324 и b = √121.
+
+    18² = 18 · 18 = 18 · (10 + 8) =
+
+    = 18 · 10 + 18 · 8 =
+
+    = 180 + 144 = 324
+
+    Так как 18 ≥ 0 и 18² = 324, то a = 18.
+
+    Так как 11 ≥ 0 и 11² = 121, то b = 11.
+
+    Общая граница квадратов лежит внутри прихватки, тесьма на неё не идёт. Обойдём край: низ, левая сторона, верх большого квадрата, уступ, верх и правая сторона меньшего.
+
+    Низ: 18 + 11 = 29
+
+    Уступ между верхами: 18 − 11 = 7
+
+    P = 29 + 18 + 18 + 7 + 11 + 11 = 94
+
+    Ответ: А. 94 см.
+
+    Проверка: сумма периметров квадратов 4 · 18 + 4 · 11 = 72 + 44 = 116 см. Общую границу длиной 11 см посчитали у обоих квадратов: 116 − 2 · 11 = 94 см.
+  html: |
+    <p>Пусть <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> см — сторона большого квадрата, <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> см — сторона меньшего. Длины не бывают отрицательными, поэтому <math><semantics><mrow><mi>a</mi><mo>=</mo><msqrt><mn>324</mn></msqrt></mrow><annotation encoding="application/x-tex">a=\sqrt{324}</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>=</mo><msqrt><mn>121</mn></msqrt></mrow><annotation encoding="application/x-tex">b=\sqrt{121}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>18</mn><mn>2</mn></msup><mo>=</mo><mn>18</mn><mo>⋅</mo><mn>18</mn><mo>=</mo><mn>18</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">18^2=18\cdot18=18\cdot(10+8)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>18</mn><mo>⋅</mo><mn>10</mn><mo>+</mo><mn>18</mn><mo>⋅</mo><mn>8</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=18\cdot10+18\cdot8=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>180</mn><mo>+</mo><mn>144</mn><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">=180+144=324</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>18</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">18\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>18</mn><mn>2</mn></msup><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">18^2=324</annotation></semantics></math>, то <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">a=18</annotation></semantics></math>.</p>
+    <p>Так как <math><semantics><mrow><mn>11</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">11\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">11^2=121</annotation></semantics></math>, то <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">b=11</annotation></semantics></math>.</p>
+    <p>Общая граница квадратов лежит внутри прихватки, тесьма на неё не идёт. Обойдём край: низ, левая сторона, верх большого квадрата, уступ, верх и правая сторона меньшего.</p>
+    <p>Низ: <math><semantics><mrow><mn>18</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">18+11=29</annotation></semantics></math></p>
+    <p>Уступ между верхами: <math><semantics><mrow><mn>18</mn><mo>−</mo><mn>11</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">18-11=7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>P</mi><mo>=</mo><mn>29</mn><mo>+</mo><mn>18</mn><mo>+</mo><mn>18</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>94</mn></mrow><annotation encoding="application/x-tex">P=29+18+18+7+11+11=94</annotation></semantics></math></p>
+    <p>Ответ: А. 94 см.</p>
+    <p>Проверка: сумма периметров квадратов <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>18</mn><mo>+</mo><mn>4</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>72</mn><mo>+</mo><mn>44</mn><mo>=</mo><mn>116</mn></mrow><annotation encoding="application/x-tex">4\cdot18+4\cdot11=72+44=116</annotation></semantics></math> см. Общую границу длиной 11 см посчитали у обоих квадратов: <math><semantics><mrow><mn>116</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>94</mn></mrow><annotation encoding="application/x-tex">116-2\cdot11=94</annotation></semantics></math> см.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 52
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'area-to-side-word'

@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |-
+    Площадь прямоугольной вставки для вентиляционной решётки равна 18 дм². Длина вставки на 14 см больше ширины. Каковы размеры вставки в сантиметрах?
+  html: |-
+    <p>Площадь прямоугольной вставки для вентиляционной решётки равна 18 дм². Длина вставки на 14 см больше ширины. Каковы размеры вставки в сантиметрах?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      35 см × 49 см
+  - id: 2
+    text: >-
+      40 см × 45 см
+  - id: 3
+    text: >-
+      18 см × 32 см
+  - id: 4
+    text: >-
+      50 см × 64 см
+  - id: 5
+    text: >-
+      36 см × 50 см
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory
+  hint:
+    text: |-
+      Сколько сантиметров в стороне квадрата площадью 1 дм²? Используй этот квадрат, чтобы перевести площадь вставки в см².
+explanation:
+  text: |
+    Пусть x см — ширина вставки. Тогда её длина равна (x + 14) см.
+
+    В 1 дм² помещается 10 · 10 = 100 см², поэтому площадь вставки равна 18 · 100 = 1800 см².
+
+    По условию площадь равна 1800 см²: x(x + 14) = 1800
+
+    x² + 14x − 1800 = 0
+
+    D = 14² − 4 · 1 · (−1800) =
+
+    = 196 + 7200 = 7396 = 86²
+
+    x₁ = (−14 − 86)/2 = −50
+
+    x₂ = (−14 + 86)/2 = 36
+
+    Ширина положительна, поэтому x₁ не подходит. Ширина вставки 36 см, длина 36 + 14 = 50 см.
+
+    Ответ: Д. 36 см × 50 см.
+
+    Проверка: 36 · 50 = 1800 см², то есть 18 дм²; 50 − 36 = 14 см.
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — ширина вставки. Тогда её длина равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x+14)</annotation></semantics></math> см.</p>
+    <p>В 1 дм² помещается <math><semantics><mrow><mn>10</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">10\cdot10=100</annotation></semantics></math> см², поэтому площадь вставки равна <math><semantics><mrow><mn>18</mn><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>1800</mn></mrow><annotation encoding="application/x-tex">18\cdot100=1800</annotation></semantics></math> см².</p>
+    <p>По условию площадь равна 1800 см²: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1800</mn></mrow><annotation encoding="application/x-tex">x(x+14)=1800</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>14</mn><mi>x</mi><mo>−</mo><mn>1800</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+14x-1800=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>14</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1800</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=14^2-4\cdot1\cdot(-1800)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>196</mn><mo>+</mo><mn>7200</mn><mo>=</mo><mn>7396</mn><mo>=</mo><msup><mn>86</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=196+7200=7396=86^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>14</mn><mo>−</mo><mn>86</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-14-86}{2}=-50</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>14</mn><mo>+</mo><mn>86</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-14+86}{2}=36</annotation></semantics></math></p>
+    <p>Ширина положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Ширина вставки 36 см, длина <math><semantics><mrow><mn>36</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">36+14=50</annotation></semantics></math> см.</p>
+    <p>Ответ: Д. 36 см × 50 см.</p>
+    <p>Проверка: <math><semantics><mrow><mn>36</mn><mo>⋅</mo><mn>50</mn><mo>=</mo><mn>1800</mn></mrow><annotation encoding="application/x-tex">36\cdot50=1800</annotation></semantics></math> см², то есть 18 дм²; <math><semantics><mrow><mn>50</mn><mo>−</mo><mn>36</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">50-36=14</annotation></semantics></math> см.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 126
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: rectangle-area-difference

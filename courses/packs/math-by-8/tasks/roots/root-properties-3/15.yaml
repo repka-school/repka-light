@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    (√(5√7))⁴
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msqrt><mrow><mn>5</mn><msqrt><mn>7</mn></msqrt></mrow></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>4</mn></msup><annotation encoding="application/x-tex">\left(\sqrt{5\sqrt{7}}\right)^4</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        35
+    - id: 2
+      text: >-
+        175
+      correct: true
+    - id: 3
+      text: >-
+        5√7
+    - id: 4
+      text: >-
+        25√7
+    - id: 5
+      text: >-
+        4375
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Запиши четвёртую степень как квадрат квадрата: каждый квадрат снимает один корень.
+explanation:
+  text: |
+    Четвёртая степень — это квадрат квадрата:
+
+    (√(5√7))⁴ =
+
+    = ((√(5√7))²)² =
+
+    Квадрат корня равен подкоренному выражению, поэтому первый квадрат снимает внешний корень:
+
+    = (5√7)² =
+
+    В квадрат возводим и коэффициент, и корень:
+
+    = 5² · (√7)² =
+
+    = 25 · 7 = 175
+
+    Ответ: Б. 175.
+  html: |
+    <p>Четвёртая степень — это квадрат квадрата:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msqrt><mrow><mn>5</mn><msqrt><mn>7</mn></msqrt></mrow></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>4</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">\left(\sqrt{5\sqrt{7}}\right)^4=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msqrt><mrow><mn>5</mn><msqrt><mn>7</mn></msqrt></mrow></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=\left(\left(\sqrt{5\sqrt{7}}\right)^2\right)^2=</annotation></semantics></math></p>
+    <p>Квадрат корня равен подкоренному выражению, поэтому первый квадрат снимает внешний корень:</p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mn>5</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=\left(5\sqrt{7}\right)^2=</annotation></semantics></math></p>
+    <p>В квадрат возводим и коэффициент, и корень:</p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=5^2\cdot\left(\sqrt{7}\right)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>25</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>175</mn></mrow><annotation encoding="application/x-tex">=25\cdot7=175</annotation></semantics></math></p>
+    <p>Ответ: Б. 175.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 97
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'nested-root-power'

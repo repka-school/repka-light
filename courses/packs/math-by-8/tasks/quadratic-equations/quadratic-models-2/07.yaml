@@ -1,0 +1,100 @@
+status: active
+question:
+  text: |
+    Внешние края рамы для печати образуют прямоугольник площадью 770 см². Его длина на 13 см больше ширины. У трёх отсеков прямоугольное дно:
+
+    Отсек | Дно, см
+    № 1 | 36 × 23
+    № 2 | 26 × 30
+    № 3 | 23 × 37
+
+    Раму кладут на дно сторонами вдоль стенок. В какие отсеки она поместится?
+  html: |-
+    <p>Внешние края рамы для печати образуют прямоугольник площадью 770 см². Его длина на 13 см больше ширины. У трёх отсеков прямоугольное дно:</p>
+    <table><tr><th>Отсек</th><th>Дно, см</th></tr><tr><td>№ 1</td><td><math><semantics><mrow><mn>36</mn><mo>×</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">36\times23</annotation></semantics></math></td></tr><tr><td>№ 2</td><td><math><semantics><mrow><mn>26</mn><mo>×</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">26\times30</annotation></semantics></math></td></tr><tr><td>№ 3</td><td><math><semantics><mrow><mn>23</mn><mo>×</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">23\times37</annotation></semantics></math></td></tr></table>
+    <p>Раму кладут на дно сторонами вдоль стенок. В какие отсеки она поместится?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      № 1 и № 3
+    correct: true
+  - id: 2
+    text: >-
+      Только № 1
+  - id: 3
+    text: >-
+      Только № 3
+  - id: 4
+    text: >-
+      Во все три
+  - id: 5
+    text: >-
+      Ни в один
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory
+  hint:
+    text: |-
+      Нужно сравнить две пары длин. Попробуй совместить длинную сторону рамы с длинной стенкой каждого отсека.
+explanation:
+  text: |
+    Пусть x см — ширина рамы. Тогда её длина равна (x + 13) см.
+
+    По условию площадь равна 770 см²: x(x + 13) = 770
+
+    x² + 13x − 770 = 0
+
+    D = 13² − 4 · 1 · (−770) =
+
+    = 169 + 3080 = 3249 = 57²
+
+    x₁ = (−13 − 57)/2 = −35
+
+    x₂ = (−13 + 57)/2 = 22
+
+    Ширина положительна, поэтому x₁ не подходит. Ширина рамы 22 см, длина 22 + 13 = 35 см.
+
+    Раму можно повернуть, поэтому сравним 35 см с длинной стенкой отсека, а 22 см — с короткой:
+
+    № 1: 36 > 35, 23 > 22, помещается.
+
+    № 2: 30 < 35, не помещается.
+
+    № 3: 37 > 35, 23 > 22, помещается.
+
+    Ответ: А. № 1 и № 3.
+
+    Проверка: 22 · 35 = 770 см², 35 − 22 = 13 см.
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — ширина рамы. Тогда её длина равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x+13)</annotation></semantics></math> см.</p>
+    <p>По условию площадь равна 770 см²: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>770</mn></mrow><annotation encoding="application/x-tex">x(x+13)=770</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>−</mo><mn>770</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+13x-770=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>770</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=13^2-4\cdot1\cdot(-770)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>169</mn><mo>+</mo><mn>3080</mn><mo>=</mo><mn>3249</mn><mo>=</mo><msup><mn>57</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=169+3080=3249=57^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>13</mn><mo>−</mo><mn>57</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-13-57}{2}=-35</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>13</mn><mo>+</mo><mn>57</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-13+57}{2}=22</annotation></semantics></math></p>
+    <p>Ширина положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Ширина рамы 22 см, длина <math><semantics><mrow><mn>22</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">22+13=35</annotation></semantics></math> см.</p>
+    <p>Раму можно повернуть, поэтому сравним 35 см с длинной стенкой отсека, а 22 см — с короткой:</p>
+    <p>№ 1: <math><semantics><mrow><mn>36</mn><mo>&gt;</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">36&gt;35</annotation></semantics></math>, <math><semantics><mrow><mn>23</mn><mo>&gt;</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">23&gt;22</annotation></semantics></math>, помещается.</p>
+    <p>№ 2: <math><semantics><mrow><mn>30</mn><mo>&lt;</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">30&lt;35</annotation></semantics></math>, не помещается.</p>
+    <p>№ 3: <math><semantics><mrow><mn>37</mn><mo>&gt;</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">37&gt;35</annotation></semantics></math>, <math><semantics><mrow><mn>23</mn><mo>&gt;</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">23&gt;22</annotation></semantics></math>, помещается.</p>
+    <p>Ответ: А. № 1 и № 3.</p>
+    <p>Проверка: <math><semantics><mrow><mn>22</mn><mo>⋅</mo><mn>35</mn><mo>=</mo><mn>770</mn></mrow><annotation encoding="application/x-tex">22\cdot35=770</annotation></semantics></math> см², <math><semantics><mrow><mn>35</mn><mo>−</mo><mn>22</mn><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">35-22=13</annotation></semantics></math> см.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 131
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: rectangle-fit

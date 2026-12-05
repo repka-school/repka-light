@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |-
+    В питомнике дважды увеличивали площадь под саженцы. Процент второго прироста был втрое больше процента первого. Каждый раз прирост считали от площади перед расширением. Теперь площадь в 2 3/16 раза больше первоначальной. На сколько процентов её увеличили во второй раз?
+  html: |-
+    <p>В питомнике дважды увеличивали площадь под саженцы. Процент второго прироста был втрое больше процента первого. Каждый раз прирост считали от площади перед расширением. Теперь площадь в <math><semantics><mrow><mn>2</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>16</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">2\dfrac{3}{16}</annotation></semantics></math> раза больше первоначальной. На сколько процентов её увеличили во второй раз?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        25 %
+    - id: 2
+      text: >-
+        100 %
+    - id: 3
+      text: >-
+        175 %
+    - id: 4
+      text: >-
+        50 %
+    - id: 5
+      text: >-
+        75 %
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: percent-ratio
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:quadratic-models-3:theory-percent
+  hint:
+    text: >-
+      Вырази второй прирост через первый и запиши, во сколько раз увеличилась площадь при каждом расширении.
+explanation:
+  text: |
+    Обозначим через x долю первоначальной площади, которую прибавили при первом расширении. Во второй раз процент прироста втрое больше: прибавили долю 3x от площади, которая была уже после первого расширения.
+
+    Площадь умножили на 1 + x, затем на 1 + 3x. По условию она выросла в 2 3/16 = 35/16 раза:
+
+    (1 + x)(1 + 3x) = 35/16
+
+    Умножим обе части на 16: 16(1 + 4x + 3x²) = 35
+
+    48x² + 64x − 19 = 0
+
+    D = 64² − 4 · 48 · (−19) =
+
+    = 4096 + 3648 = 7744 = 88²
+
+    x₁ = (−64 − 88)/96 = −19/12
+
+    x₂ = (−64 + 88)/96 = 1/4
+
+    При расширении площадь увеличилась, поэтому отрицательный корень не подходит. Второй прирост составил 3x = 3/4 площади после первого расширения, то есть 75 %.
+
+    Ответ: Д. 75 %.
+
+    Проверка: 16 соток → 20 соток (+25 %) → 35 соток (+75 %), а 35/16 = 2 3/16.
+  html: |-
+    <p>Обозначим через <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> долю первоначальной площади, которую прибавили при первом расширении. Во второй раз процент прироста втрое больше: прибавили долю <math><semantics><mrow><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">3x</annotation></semantics></math> от площади, которая была уже после первого расширения.</p>
+    <p>Площадь умножили на <math><semantics><mrow><mn>1</mn><mo>+</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">1+x</annotation></semantics></math>, затем на <math><semantics><mrow><mn>1</mn><mo>+</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">1+3x</annotation></semantics></math>. По условию она выросла в <math><semantics><mrow><mn>2</mn><mfrac><mn>3</mn><mn>16</mn></mfrac><mo>=</mo><mfrac><mn>35</mn><mn>16</mn></mfrac></mrow><annotation encoding="application/x-tex">2\frac{3}{16}=\frac{35}{16}</annotation></semantics></math> раза:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>3</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>35</mn><mn>16</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">(1+x)(1+3x)=\dfrac{35}{16}</annotation></semantics></math></p>
+    <p>Умножим обе части на 16: <math><semantics><mrow><mn>16</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">16(1+4x+3x^2)=35</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>48</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>64</mn><mi>x</mi><mo>−</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">48x^2+64x-19=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>64</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>48</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=64^2-4\cdot48\cdot(-19)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4096</mn><mo>+</mo><mn>3648</mn><mo>=</mo><mn>7744</mn><mo>=</mo><msup><mn>88</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=4096+3648=7744=88^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>64</mn><mo>−</mo><mn>88</mn></mrow><mn>96</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>19</mn><mn>12</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-64-88}{96}=-\dfrac{19}{12}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>64</mn><mo>+</mo><mn>88</mn></mrow><mn>96</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-64+88}{96}=\dfrac{1}{4}</annotation></semantics></math></p>
+    <p>При расширении площадь увеличилась, поэтому отрицательный корень не подходит. Второй прирост составил <math><semantics><mrow><mn>3</mn><mi>x</mi><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">3x=\frac{3}{4}</annotation></semantics></math> площади после первого расширения, то есть 75 %.</p>
+    <p>Ответ: Д. 75 %.</p>
+    <p>Проверка: 16 соток → 20 соток (+25 %) → 35 соток (+75 %), а <math><semantics><mrow><mfrac><mn>35</mn><mn>16</mn></mfrac><mo>=</mo><mn>2</mn><mfrac><mn>3</mn><mn>16</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{35}{16}=2\frac{3}{16}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 145
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-3
+    type: linked-percent-rates

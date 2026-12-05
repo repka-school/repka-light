@@ -1,0 +1,120 @@
+status: active
+question:
+  text: |
+    Выбери все функции, графики которых — параболы с ветвями вверх.
+  html: |
+    <p>Выбери все функции, графики которых — параболы с ветвями вверх.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = −(x + 3)(x − 2)
+    - id: 2
+      text: >-
+        y = 6 − x + 2x²
+      correct: true
+    - id: 3
+      text: >-
+        y = 2 − (x + 1)²
+    - id: 4
+      text: >-
+        y = (4 − x)(1 − 2x)
+      correct: true
+    - id: 5
+      text: >-
+        y = (1 − 3x)²
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory
+  hint:
+    text: >-
+      Чтобы найти старший коэффициент формулы со скобками, раскрой скобки. Затем вспомни, при каком знаке старшего коэффициента ветви направлены вверх.
+explanation:
+  text: |
+    Ветви параболы направлены вверх, если старший коэффициент a > 0. В формулах со скобками найдём его, раскрыв скобки.
+
+    А:
+
+    −(x + 3)(x − 2) =
+
+    = −(x² − 2x + 3x − 6) =
+
+    = −(x² + x − 6) =
+
+    = −x² − x + 6
+
+    Здесь a = −1 < 0, ветви направлены вниз.
+
+    Б: в формуле y = 6 − x + 2x² старший коэффициент записан последним, a = 2 > 0, ветви направлены вверх.
+
+    В:
+
+    2 − (x + 1)² =
+
+    = 2 − (x² + 2x + 1) =
+
+    = −x² − 2x + 1
+
+    Здесь a = −1 < 0, ветви направлены вниз.
+
+    Г:
+
+    (4 − x)(1 − 2x) =
+
+    = 4 − 8x − x + 2x² =
+
+    = 2x² − 9x + 4
+
+    Произведение (−x) · (−2x) равно 2x². Старший коэффициент a = 2 > 0, поэтому ветви направлены вверх.
+
+    Д:
+
+    (1 − 3x)² =
+
+    = 1 − 6x + 9x²
+
+    Здесь a = 9 > 0, ветви направлены вверх.
+
+    Ответ: Б, Г, Д.
+  html: |
+    <p>Ветви параболы направлены вверх, если старший коэффициент <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>. В формулах со скобками найдём его, раскрыв скобки.</p>
+    <p>А:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">-(x+3)(x-2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(x^2-2x+3x-6)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(x^2+x-6)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=-x^2-x+6</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=-1&lt;0</annotation></semantics></math>, ветви направлены вниз.</p>
+    <p>Б: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>6</mn><mo>−</mo><mi>x</mi><mo>+</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=6-x+2x^2</annotation></semantics></math> старший коэффициент записан последним, <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=2&gt;0</annotation></semantics></math>, ветви направлены вверх.</p>
+    <p>В:</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">2-(x+1)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=2-(x^2+2x+1)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">=-x^2-2x+1</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=-1&lt;0</annotation></semantics></math>, ветви направлены вниз.</p>
+    <p>Г:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(4-x)(1-2x)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mo>−</mo><mn>8</mn><mi>x</mi><mo>−</mo><mi>x</mi><mo>+</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=4-8x-x+2x^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">=2x^2-9x+4</annotation></semantics></math></p>
+    <p>Произведение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(-x)\cdot(-2x)</annotation></semantics></math> равно <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2x^2</annotation></semantics></math>. Старший коэффициент <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=2&gt;0</annotation></semantics></math>, поэтому ветви направлены вверх.</p>
+    <p>Д:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(1-3x)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=1-6x+9x^2</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>9</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=9&gt;0</annotation></semantics></math>, ветви направлены вверх.</p>
+    <p>Ответ: Б, Г, Д.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 35
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'branches-direction'

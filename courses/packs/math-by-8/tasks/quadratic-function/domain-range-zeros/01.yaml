@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    На сетке видна часть параболы с ветвями вверх. На горизонтальной оси виден участок от −6 до 4. Вершина (−1; 2). Стрелки на ветвях показывают их продолжение.
+
+    На рисунке показана часть графика квадратичной функции. Какова область определения функции?
+  html: |
+    <p><img src="images/domain-range-zeros-01-question.png" alt="На сетке видна часть параболы с ветвями вверх. На горизонтальной оси виден участок от −6 до 4. Вершина (−1; 2). Стрелки на ветвях показывают их продолжение."></p>
+    <p>На рисунке показана часть графика квадратичной функции. Какова область определения функции?</p>
+  images:
+  - file: images/domain-range-zeros-01-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−6; 4]'
+  - id: 2
+    text: '[2; +∞)'
+  - id: 3
+    text: (−∞; +∞)
+    correct: true
+  - id: 4
+    text: '[−1; +∞)'
+  - id: 5
+    text: (−∞; −1]
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory
+  hint:
+    text: Проследи, какие абсциссы появляются, если продолжать обе ветви.
+explanation:
+  text: |
+    Область определения читаем по горизонтальной оси. На левой ветви абсциссы идут от вершины влево без границы, на правой — вправо без границы.
+
+    Обе ветви сходятся в вершине. Значит, каждому действительному числу соответствует точка параболы.
+
+    Ответ: В. (−∞; +∞).
+  html: |
+    <p>Область определения читаем по горизонтальной оси. На левой ветви абсциссы идут от вершины влево без границы, на правой — вправо без границы.</p>
+    <p>Обе ветви сходятся в вершине. Значит, каждому действительному числу соответствует точка параболы.</p>
+    <p><strong>Ответ:</strong> В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;+\infty)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: graph-domain
+  number: 85

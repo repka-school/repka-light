@@ -1,0 +1,63 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Сколько корней у уравнения x² + 22x + 124 = 0?
+
+    Заметим, что x² + 22x + 121 = (x + 11)². Средний член равен удвоенному произведению x и 11. Запишем 124 в виде 121 + 3. Тогда исходное уравнение примет вид (x + 11)² + 3 = 0. Получается (x + 11)² = −3. Квадрат не может быть отрицательным, поэтому корней нет.
+
+    Посмотрим, как получить квадрат в уравнении ax² + bx + c = 0, где a ≠ 0. Умножим обе части на 4a и перенесём постоянное слагаемое вправо. Получим 4a²x² + 4abx = −4ac.
+
+    Прибавим b² к обеим частям. Слева получится квадрат суммы, поэтому (2ax + b)² = b² − 4ac.
+
+    Определение. Число D = b² − 4ac называют дискриминантом квадратного уравнения.
+
+    Например, для уравнения 8x² − 18x − 11 = 0 дискриминант равен (−18)² − 4 · 8 · (−11). Здесь произведение 4ac отрицательно. Когда вычитаем его из квадрата, получаем положительное число.
+
+    Почему важен знак D? При D > 0 равенству (2ax + b)² = D удовлетворяют два значения двучлена: √D и −√D. При D = 0 подходит только нуль. При D < 0 ни одно число в квадрате не даёт D. Каждому подходящему значению двучлена соответствует ровно один x, поскольку коэффициент 2a отличен от нуля.
+
+    Как узнать число корней?
+
+    1) Прочитай коэффициенты a, b и c вместе со знаками.
+
+    2) Вычисли D = b² − 4ac или определи его знак.
+
+    3) По знаку D найди число корней:
+
+    Знак D | Число корней
+    D > 0 | два различных
+    D = 0 | один
+    D < 0 | нет корней
+
+    В примере 8x² − 18x − 11 = 0 коэффициенты равны 8, −18 и −11. Дискриминант положителен, значит, уравнение имеет два различных корня.
+
+    Обрати внимание: чтобы узнать квадрат двучлена, проверь и средний член. В квадрате суммы он равен удвоенному произведению с плюсом, в квадрате разности — с минусом.
+  html: |
+    <p>Задача. Сколько корней у уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>22</mn><mi>x</mi><mo>+</mo><mn>124</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+22x+124=0</annotation></semantics></math>?</p>
+    <p>Заметим, что <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>22</mn><mi>x</mi><mo>+</mo><mn>121</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^2+22x+121=(x+11)^2</annotation></semantics></math>. Средний член равен удвоенному произведению <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и 11. Запишем 124 в виде <math><semantics><mrow><mn>121</mn><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">121+3</annotation></semantics></math>. Тогда исходное уравнение примет вид <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x+11)^2+3=0</annotation></semantics></math>. Получается <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">(x+11)^2=-3</annotation></semantics></math>. Квадрат не может быть отрицательным, поэтому корней нет.</p>
+    <p>Посмотрим, как получить квадрат в уравнении <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math>, где <math><semantics><mrow><mi>a</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ne0</annotation></semantics></math>. Умножим обе части на <math><semantics><mrow><mn>4</mn><mi>a</mi></mrow><annotation encoding="application/x-tex">4a</annotation></semantics></math> и перенесём постоянное слагаемое вправо. Получим <math><semantics><mrow><mn>4</mn><msup><mi>a</mi><mn>2</mn></msup><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>a</mi><mi>b</mi><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">4a^2x^2+4abx=-4ac</annotation></semantics></math>.</p>
+    <p>Прибавим <math><semantics><msup><mi>b</mi><mn>2</mn></msup><annotation encoding="application/x-tex">b^2</annotation></semantics></math> к обеим частям. Слева получится квадрат суммы, поэтому <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">(2ax+b)^2=b^2-4ac</annotation></semantics></math>.</p>
+    <p>Определение. Число <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">D=b^2-4ac</annotation></semantics></math> называют дискриминантом квадратного уравнения.</p>
+    <p>Например, для уравнения <math><semantics><mrow><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>−</mo><mn>11</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">8x^2-18x-11=0</annotation></semantics></math> дискриминант равен <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(-18)^2-4\cdot8\cdot(-11)</annotation></semantics></math>. Здесь произведение <math><semantics><mrow><mn>4</mn><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">4ac</annotation></semantics></math> отрицательно. Когда вычитаем его из квадрата, получаем положительное число.</p>
+    <p>Почему важен знак <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>? При <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math> равенству <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">(2ax+b)^2=D</annotation></semantics></math> удовлетворяют два значения двучлена: <math><semantics><msqrt><mi>D</mi></msqrt><annotation encoding="application/x-tex">\sqrt{D}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mi>D</mi></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{D}</annotation></semantics></math>. При <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math> подходит только нуль. При <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math> ни одно число в квадрате не даёт <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>. Каждому подходящему значению двучлена соответствует ровно один <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, поскольку коэффициент <math><semantics><mrow><mn>2</mn><mi>a</mi></mrow><annotation encoding="application/x-tex">2a</annotation></semantics></math> отличен от нуля.</p>
+    <p>Как узнать число корней?</p>
+    <p>1) Прочитай коэффициенты <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> и <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> вместе со знаками.</p>
+    <p>2) Вычисли <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">D=b^2-4ac</annotation></semantics></math> или определи его знак.</p>
+    <p>3) По знаку <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> найди число корней:</p>
+    <table>
+    <tr><th>Знак <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math></th><th>Число корней</th></tr>
+    <tr><td><math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math></td><td>два различных</td></tr>
+    <tr><td><math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math></td><td>один</td></tr>
+    <tr><td><math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math></td><td>нет корней</td></tr>
+    </table>
+    <p>В примере <math><semantics><mrow><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>−</mo><mn>11</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">8x^2-18x-11=0</annotation></semantics></math> коэффициенты равны 8, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-18</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">-11</annotation></semantics></math>. Дискриминант положителен, значит, уравнение имеет два различных корня.</p>
+    <p>Обрати внимание: чтобы узнать квадрат двучлена, проверь и средний член. В квадрате суммы он равен удвоенному произведению с плюсом, в квадрате разности — с минусом.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'discriminant'
+learning:
+  title: 'Почему знак дискриминанта определяет число корней'
+  subject: math

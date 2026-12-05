@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    На рисунке — графики пяти функций вида y = 0,5x² + n. Какая из парабол — график функции y = 0,5x² − 4?
+
+    Клетчатая координатная плоскость, клетка — единица, засечки 1 подписаны на обеих осях. Пять одинаковых парабол с ветвями вверх, вершины всех лежат на оси Oy, параболы не пересекаются. Номер каждой параболы стоит в кружке на её правой ветви. Вершины сверху вниз: парабола 2 — (0; 4), парабола 4 — (0; 0,5), парабола 1 — (0; −2), парабола 3 — (0; −4), парабола 5 — (0; −8).
+  html: |
+    <p>На рисунке — графики пяти функций вида <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=0{,}5x^2+n</annotation></semantics></math>. Какая из парабол — график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=0{,}5x^2-4</annotation></semantics></math>?</p>
+    <p><img src="images/shifts-03-question.png" alt="Клетчатая координатная плоскость, клетка — единица, засечки 1 подписаны на обеих осях. Пять одинаковых парабол с ветвями вверх, вершины всех лежат на оси Oy, параболы не пересекаются. Номер каждой параболы стоит в кружке на её правой ветви. Вершины сверху вниз: парабола 2 — (0; 4), парабола 4 — (0; 0,5), парабола 1 — (0; −2), парабола 3 — (0; −4), парабола 5 — (0; −8)."></p>
+  images:
+    - file: images/shifts-03-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Парабола 1
+    - id: 2
+      text: >-
+        Парабола 2
+    - id: 3
+      text: >-
+        Парабола 3
+      correct: true
+    - id: 4
+      text: >-
+        Парабола 4
+    - id: 5
+      text: >-
+        Парабола 5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: quadratic-function
+learning:
+  hint:
+    text: >-
+      Найди, куда переходит вершина параболы y = 0,5x² при таком сдвиге, и отыщи на рисунке параболу с этой вершиной.
+explanation:
+  text: |
+    Функция y = 0,5x² − 4 имеет вид y = ax² + n, где n = −4. Её график — парабола y = 0,5x², сдвинутая на 4 единицы вниз.
+
+    Вершина (0; 0) переходит в точку (0; −4):
+
+    0,5 · 0² − 4 = 0 − 4 = −4
+
+    Вершина в точке (0; −4), на 4 клетки ниже начала координат, только у параболы 3.
+
+    Те же пять парабол. Парабола 3 выделена цветом, её вершина (0; −4) отмечена точкой.
+
+    Ответ: В. Парабола 3.
+  html: |
+    <p>Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=0{,}5x^2-4</annotation></semantics></math> имеет вид <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=ax^2+n</annotation></semantics></math>, где <math><semantics><mrow><mi>n</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n=-4</annotation></semantics></math>. Её график — парабола <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=0{,}5x^2</annotation></semantics></math>, сдвинутая на 4 единицы вниз.</p>
+    <p>Вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,0)</annotation></semantics></math> переходит в точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,-4)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>0,5</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>=</mo><mn>0</mn><mo>−</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">0{,}5\cdot0^2-4=0-4=-4</annotation></semantics></math></p>
+    <p>Вершина в точке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,-4)</annotation></semantics></math>, на 4 клетки ниже начала координат, только у параболы 3.</p>
+    <p><img src="images/shifts-03-solution.png" alt="Те же пять парабол. Парабола 3 выделена цветом, её вершина (0; −4) отмечена точкой."></p>
+    <p>Ответ: В. Парабола 3.</p>
+  images:
+    - file: images/shifts-03-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 18
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'shift-graph-match'

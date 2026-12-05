@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Реши неравенство −x² ≥ −2,89.
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>2,89</mn></mrow><annotation encoding="application/x-tex">-x^2\ge -2{,}89</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x ∈ (−1,7; 1,7)
+  - id: 2
+    text: >-
+      x ∈ [−2,89; 2,89]
+  - id: 3
+    text: >-
+      x ∈ [0; 1,7]
+  - id: 4
+    text: >-
+      x ∈ (−∞; −1,7] ∪ [1,7; +∞)
+  - id: 5
+    text: >-
+      x ∈ [−1,7; 1,7]
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:quadratic-equations:incomplete:theory-roots
+  - math-by-8:quadratic-function:quadratic-inequalities:theory
+  hint:
+    text: Что произойдёт со знаком сравнения, если перейти к противоположным числам?
+explanation:
+  text: |
+    Умножим обе части на −1. Направление неравенства изменится.
+
+    x² ≤ 2,89
+
+    1,7² = 2,89
+
+    Расстояние от числа до нуля не превышает 1,7. Подходят все числа от −1,7 до 1,7 включительно.
+
+    На оси заштрихован отрезок от −1,7 до 1,7. Оба конца отмечены закрашенными кружками.
+
+    Ответ: Д. x ∈ [−1,7; 1,7].
+  html: |
+    <p>Умножим обе части на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>. Направление неравенства изменится.</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>2,89</mn></mrow><annotation encoding="application/x-tex">x^2\le 2{,}89</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>1,7</mn><mn>2</mn></msup><mo>=</mo><mn>2,89</mn></mrow><annotation encoding="application/x-tex">1{,}7^2=2{,}89</annotation></semantics></math></p>
+    <p>Расстояние от числа до нуля не превышает <math><semantics><mn>1,7</mn><annotation encoding="application/x-tex">1{,}7</annotation></semantics></math>. Подходят все числа от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn></mrow><annotation encoding="application/x-tex">-1{,}7</annotation></semantics></math> до <math><semantics><mn>1,7</mn><annotation encoding="application/x-tex">1{,}7</annotation></semantics></math> включительно.</p>
+    <p><img src="images/quadratic-inequalities-05-solution.png" alt="На оси заштрихован отрезок от −1,7 до 1,7. Оба конца отмечены закрашенными кружками."></p>
+    <p><strong>Ответ:</strong> Д. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn><mo separator="true">;</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in [-1{,}7;1{,}7]</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-inequalities-05-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь
+    29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: quadratic-inequalities
+    type: square-threshold
+  number: 142

@@ -1,0 +1,327 @@
+title: Квадратичная функция
+description: Графики квадратичных функций и квадратные неравенства.
+cover:
+  file: images/cover-math-by-8-quadratic-function.png
+  origin: Сгенерировано OpenAI ImageGen для Repka
+tags:
+  topic:
+  - math
+  grade:
+  - '8'
+modules:
+- slug: quadratic-fn
+  title: Квадратичные функции
+  lessons:
+  - slug: y-ax2
+    title: Функция y = ax²
+    tasks:
+    - quadratic-function/y-ax2/theory
+    - quadratic-function/y-ax2/01
+    - quadratic-function/y-ax2/02
+    - quadratic-function/y-ax2/03
+    - quadratic-function/y-ax2/04
+    - quadratic-function/y-ax2/05
+    - quadratic-function/y-ax2/theory-coefficient
+    - quadratic-function/y-ax2/06
+    - quadratic-function/y-ax2/07
+    - quadratic-function/y-ax2/08
+    - quadratic-function/y-ax2/09
+    - quadratic-function/y-ax2/10
+    - quadratic-function/y-ax2/11
+    - quadratic-function/y-ax2/12
+    - quadratic-function/y-ax2/13
+    - quadratic-function/y-ax2/14
+    - quadratic-function/y-ax2/15
+  - slug: shifts
+    title: Сдвиги параболы
+    tasks:
+    - quadratic-function/shifts/theory
+    - quadratic-function/shifts/01
+    - quadratic-function/shifts/02
+    - quadratic-function/shifts/03
+    - quadratic-function/shifts/04
+    - quadratic-function/shifts/theory-horizontal
+    - quadratic-function/shifts/05
+    - quadratic-function/shifts/06
+    - quadratic-function/shifts/07
+    - quadratic-function/shifts/08
+    - quadratic-function/shifts/theory-vertex
+    - quadratic-function/shifts/09
+    - quadratic-function/shifts/10
+    - quadratic-function/shifts/11
+    - quadratic-function/shifts/12
+    - quadratic-function/shifts/13
+    - quadratic-function/shifts/14
+    - quadratic-function/shifts/15
+    - quadratic-function/shifts/16
+  - slug: general-form
+    title: Функция y = ax² + bx + c
+    tasks:
+    - quadratic-function/general-form/theory
+    - quadratic-function/general-form/01
+    - quadratic-function/general-form/02
+    - quadratic-function/general-form/03
+    - quadratic-function/general-form/04
+    - quadratic-function/general-form/05
+    - quadratic-function/general-form/06
+    - quadratic-function/general-form/07
+    - quadratic-function/general-form/08
+    - quadratic-function/general-form/theory-value
+    - quadratic-function/general-form/09
+    - quadratic-function/general-form/10
+    - quadratic-function/general-form/11
+    - quadratic-function/general-form/12
+    - quadratic-function/general-form/13
+    - quadratic-function/general-form/14
+  - slug: general-form-2
+    title: Вершина параболы y = ax² + bx + c
+    tasks:
+    - quadratic-function/general-form-2/theory
+    - quadratic-function/general-form-2/01
+    - quadratic-function/general-form-2/02
+    - quadratic-function/general-form-2/03
+    - quadratic-function/general-form-2/04
+    - quadratic-function/general-form-2/05
+    - quadratic-function/general-form-2/06
+    - quadratic-function/general-form-2/07
+    - quadratic-function/general-form-2/theory-extremum
+    - quadratic-function/general-form-2/08
+    - quadratic-function/general-form-2/09
+    - quadratic-function/general-form-2/10
+    - quadratic-function/general-form-2/11
+    - quadratic-function/general-form-2/12
+    - quadratic-function/general-form-2/13
+    - quadratic-function/general-form-2/14
+    - quadratic-function/general-form-2/15
+  - slug: graph-algorithm
+    title: Построение параболы по опорным точкам
+    tasks:
+    - quadratic-function/graph-algorithm/theory
+    - quadratic-function/graph-algorithm/01
+    - quadratic-function/graph-algorithm/02
+    - quadratic-function/graph-algorithm/03
+    - quadratic-function/graph-algorithm/04
+    - quadratic-function/graph-algorithm/05
+    - quadratic-function/graph-algorithm/06
+    - quadratic-function/graph-algorithm/theory-read
+    - quadratic-function/graph-algorithm/07
+    - quadratic-function/graph-algorithm/08
+    - quadratic-function/graph-algorithm/09
+    - quadratic-function/graph-algorithm/10
+    - quadratic-function/graph-algorithm/11
+    - quadratic-function/graph-algorithm/12
+    - quadratic-function/graph-algorithm/13
+  - slug: graph-algorithm-2
+    title: Пересечения графиков и знаки коэффициентов
+    tasks:
+    - quadratic-function/graph-algorithm-2/theory
+    - quadratic-function/graph-algorithm-2/01
+    - quadratic-function/graph-algorithm-2/02
+    - quadratic-function/graph-algorithm-2/03
+    - quadratic-function/graph-algorithm-2/04
+    - quadratic-function/graph-algorithm-2/05
+    - quadratic-function/graph-algorithm-2/06
+    - quadratic-function/graph-algorithm-2/theory-signs
+    - quadratic-function/graph-algorithm-2/07
+    - quadratic-function/graph-algorithm-2/08
+    - quadratic-function/graph-algorithm-2/09
+    - quadratic-function/graph-algorithm-2/10
+    - quadratic-function/graph-algorithm-2/11
+  - slug: domain-range-zeros
+    title: Что показывают вершина и пересечения с осями
+    tasks:
+    - quadratic-function/domain-range-zeros/theory
+    - quadratic-function/domain-range-zeros/01
+    - quadratic-function/domain-range-zeros/02
+    - quadratic-function/domain-range-zeros/03
+    - quadratic-function/domain-range-zeros/04
+    - quadratic-function/domain-range-zeros/05
+    - quadratic-function/domain-range-zeros/06
+    - quadratic-function/domain-range-zeros/theory-zeros
+    - quadratic-function/domain-range-zeros/07
+    - quadratic-function/domain-range-zeros/08
+    - quadratic-function/domain-range-zeros/09
+    - quadratic-function/domain-range-zeros/10
+    - quadratic-function/domain-range-zeros/11
+  - slug: monotonic-sign
+    title: Где квадратичная функция возрастает и убывает
+    tasks:
+    - quadratic-function/monotonic-sign/theory
+    - quadratic-function/monotonic-sign/01
+    - quadratic-function/monotonic-sign/02
+    - quadratic-function/monotonic-sign/03
+    - quadratic-function/monotonic-sign/04
+    - quadratic-function/monotonic-sign/05
+    - quadratic-function/monotonic-sign/06
+    - quadratic-function/monotonic-sign/07
+    - quadratic-function/monotonic-sign/08
+    - quadratic-function/monotonic-sign/theory-compare
+    - quadratic-function/monotonic-sign/09
+    - quadratic-function/monotonic-sign/10
+    - quadratic-function/monotonic-sign/11
+    - quadratic-function/monotonic-sign/12
+    - quadratic-function/monotonic-sign/13
+    - quadratic-function/monotonic-sign/14
+    - quadratic-function/monotonic-sign/15
+  - slug: monotonic-sign-2
+    title: Знак квадратичной функции
+    tasks:
+    - quadratic-function/monotonic-sign-2/theory
+    - quadratic-function/monotonic-sign-2/01
+    - quadratic-function/monotonic-sign-2/02
+    - quadratic-function/monotonic-sign-2/03
+    - quadratic-function/monotonic-sign-2/04
+    - quadratic-function/monotonic-sign-2/05
+    - quadratic-function/monotonic-sign-2/06
+    - quadratic-function/monotonic-sign-2/theory-formula
+    - quadratic-function/monotonic-sign-2/07
+    - quadratic-function/monotonic-sign-2/08
+    - quadratic-function/monotonic-sign-2/09
+    - quadratic-function/monotonic-sign-2/10
+    - quadratic-function/monotonic-sign-2/11
+    - quadratic-function/monotonic-sign-2/12
+  - slug: forms
+    title: Три формы записи одной параболы
+    tasks:
+    - quadratic-function/forms/theory
+    - quadratic-function/forms/01
+    - quadratic-function/forms/02
+    - quadratic-function/forms/03
+    - quadratic-function/forms/04
+    - quadratic-function/forms/05
+    - quadratic-function/forms/theory-zeros
+    - quadratic-function/forms/06
+    - quadratic-function/forms/07
+    - quadratic-function/forms/08
+    - quadratic-function/forms/09
+  - slug: extremum-models
+    title: Оптимальное значение в прикладной задаче
+    tasks:
+    - quadratic-function/extremum-models/theory
+    - quadratic-function/extremum-models/01
+    - quadratic-function/extremum-models/02
+    - quadratic-function/extremum-models/03
+    - quadratic-function/extremum-models/theory-vertex
+    - quadratic-function/extremum-models/04
+    - quadratic-function/extremum-models/05
+    - quadratic-function/extremum-models/06
+- slug: quadratic-ineq
+  title: Квадратные неравенства
+  lessons:
+  - slug: quadratic-inequalities
+    title: Решение квадратного неравенства по двум корням
+    tasks:
+    - quadratic-function/quadratic-inequalities/theory
+    - quadratic-function/quadratic-inequalities/01
+    - quadratic-function/quadratic-inequalities/02
+    - quadratic-function/quadratic-inequalities/03
+    - quadratic-function/quadratic-inequalities/04
+    - quadratic-function/quadratic-inequalities/05
+    - quadratic-function/quadratic-inequalities/06
+    - quadratic-function/quadratic-inequalities/07
+    - quadratic-function/quadratic-inequalities/theory-roots
+    - quadratic-function/quadratic-inequalities/08
+    - quadratic-function/quadratic-inequalities/09
+    - quadratic-function/quadratic-inequalities/10
+    - quadratic-function/quadratic-inequalities/11
+    - quadratic-function/quadratic-inequalities/12
+    - quadratic-function/quadratic-inequalities/13
+  - slug: inequality-special-cases
+    title: Неравенства без двух различных корней
+    tasks:
+    - quadratic-function/inequality-special-cases/theory
+    - quadratic-function/inequality-special-cases/01
+    - quadratic-function/inequality-special-cases/02
+    - quadratic-function/inequality-special-cases/03
+    - quadratic-function/inequality-special-cases/04
+    - quadratic-function/inequality-special-cases/05
+    - quadratic-function/inequality-special-cases/theory-tangent
+    - quadratic-function/inequality-special-cases/06
+    - quadratic-function/inequality-special-cases/07
+    - quadratic-function/inequality-special-cases/08
+    - quadratic-function/inequality-special-cases/09
+    - quadratic-function/inequality-special-cases/10
+  - slug: reducible-inequalities
+    title: Как привести неравенство к квадратному
+    tasks:
+    - quadratic-function/reducible-inequalities/theory
+    - quadratic-function/reducible-inequalities/01
+    - quadratic-function/reducible-inequalities/02
+    - quadratic-function/reducible-inequalities/03
+    - quadratic-function/reducible-inequalities/04
+    - quadratic-function/reducible-inequalities/05
+    - quadratic-function/reducible-inequalities/06
+    - quadratic-function/reducible-inequalities/theory-domain
+    - quadratic-function/reducible-inequalities/07
+    - quadratic-function/reducible-inequalities/08
+    - quadratic-function/reducible-inequalities/09
+    - quadratic-function/reducible-inequalities/10
+    - quadratic-function/reducible-inequalities/11
+  - slug: reducible-inequalities-2
+    title: Ограничения в выражениях и прикладных задачах
+    tasks:
+    - quadratic-function/reducible-inequalities-2/theory
+    - quadratic-function/reducible-inequalities-2/01
+    - quadratic-function/reducible-inequalities-2/02
+    - quadratic-function/reducible-inequalities-2/03
+    - quadratic-function/reducible-inequalities-2/04
+    - quadratic-function/reducible-inequalities-2/05
+    - quadratic-function/reducible-inequalities-2/06
+    - quadratic-function/reducible-inequalities-2/07
+    - quadratic-function/reducible-inequalities-2/theory-model
+    - quadratic-function/reducible-inequalities-2/08
+    - quadratic-function/reducible-inequalities-2/09
+    - quadratic-function/reducible-inequalities-2/10
+    - quadratic-function/reducible-inequalities-2/11
+    - quadratic-function/reducible-inequalities-2/12
+    - quadratic-function/reducible-inequalities-2/13
+    - quadratic-function/reducible-inequalities-2/14
+  - slug: inequality-systems
+    title: Общие решения двух неравенств
+    tasks:
+    - quadratic-function/inequality-systems/theory
+    - quadratic-function/inequality-systems/01
+    - quadratic-function/inequality-systems/02
+    - quadratic-function/inequality-systems/03
+    - quadratic-function/inequality-systems/04
+    - quadratic-function/inequality-systems/05
+    - quadratic-function/inequality-systems/06
+    - quadratic-function/inequality-systems/theory-signs
+    - quadratic-function/inequality-systems/07
+    - quadratic-function/inequality-systems/08
+    - quadratic-function/inequality-systems/09
+    - quadratic-function/inequality-systems/10
+    - quadratic-function/inequality-systems/11
+  - slug: inequality-systems-2
+    title: Двойные ограничения и задачи на систему
+    tasks:
+    - quadratic-function/inequality-systems-2/theory
+    - quadratic-function/inequality-systems-2/01
+    - quadratic-function/inequality-systems-2/02
+    - quadratic-function/inequality-systems-2/03
+    - quadratic-function/inequality-systems-2/04
+    - quadratic-function/inequality-systems-2/05
+    - quadratic-function/inequality-systems-2/06
+    - quadratic-function/inequality-systems-2/theory-model
+    - quadratic-function/inequality-systems-2/07
+    - quadratic-function/inequality-systems-2/08
+    - quadratic-function/inequality-systems-2/09
+    - quadratic-function/inequality-systems-2/10
+    - quadratic-function/inequality-systems-2/11
+  - slug: inequality-unions
+    title: Совокупности квадратных неравенств
+    tasks:
+    - quadratic-function/inequality-unions/theory
+    - quadratic-function/inequality-unions/01
+    - quadratic-function/inequality-unions/02
+    - quadratic-function/inequality-unions/03
+    - quadratic-function/inequality-unions/04
+    - quadratic-function/inequality-unions/05
+    - quadratic-function/inequality-unions/06
+    - quadratic-function/inequality-unions/theory-cases
+    - quadratic-function/inequality-unions/07
+    - quadratic-function/inequality-unions/08
+    - quadratic-function/inequality-unions/09
+    - quadratic-function/inequality-unions/10
+    - quadratic-function/inequality-unions/11
+    - quadratic-function/inequality-unions/12

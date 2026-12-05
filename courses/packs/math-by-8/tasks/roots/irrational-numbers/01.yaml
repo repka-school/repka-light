@@ -1,0 +1,66 @@
+status: active
+question:
+  text: >-
+    Выбери все иррациональные числа.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √361
+    - id: 2
+      text: >-
+        √43
+      correct: true
+    - id: 3
+      text: >-
+        −17/23
+    - id: 4
+      text: >-
+        √0,0324
+    - id: 5
+      text: >-
+        −√34
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: real-numbers
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Проверь, какие подкоренные числа можно записать как квадраты рациональных чисел.
+  theory:
+    - math-by-8:roots:irrational-numbers:theory
+explanation:
+  text: |
+    А: √361 = 19, так как 19² = 361. Целое число рационально.
+
+    Б: 6² < 43 < 7². Значит, 43 не является квадратом целого числа, поэтому √43 иррационален.
+
+    В: −17/23 — отношение целого числа к натуральному, значит, число рационально.
+
+    Г: √0,0324 = 0,18, так как 0,18² = 0,0324. Конечная десятичная дробь рациональна.
+
+    Д: 5² < 34 < 6², поэтому √34 иррационален. Если бы −√34 был рационален, то и противоположное ему число √34 было бы рационально.
+
+    Ответ: Б, Д. √43 и −√34.
+  html: |
+    <p>А: <math><semantics><mrow><msqrt><mn>361</mn></msqrt><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">\sqrt{361}=19</annotation></semantics></math>, так как <math><semantics><mrow><msup><mn>19</mn><mn>2</mn></msup><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">19^2=361</annotation></semantics></math>. Целое число рационально.</p>
+    <p>Б: <math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>&lt;</mo><mn>43</mn><mo>&lt;</mo><msup><mn>7</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">6^2&lt;43&lt;7^2</annotation></semantics></math>. Значит, <math><semantics><mn>43</mn><annotation encoding="application/x-tex">43</annotation></semantics></math> не является квадратом целого числа, поэтому <math><semantics><msqrt><mn>43</mn></msqrt><annotation encoding="application/x-tex">\sqrt{43}</annotation></semantics></math> иррационален.</p>
+    <p>В: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>17</mn><mn>23</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{17}{23}</annotation></semantics></math> — отношение целого числа к натуральному, значит, число рационально.</p>
+    <p>Г: <math><semantics><mrow><msqrt><mn>0,0324</mn></msqrt><mo>=</mo><mn>0,18</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}0324}=0{,}18</annotation></semantics></math>, так как <math><semantics><mrow><msup><mn>0,18</mn><mn>2</mn></msup><mo>=</mo><mn>0,0324</mn></mrow><annotation encoding="application/x-tex">0{,}18^2=0{,}0324</annotation></semantics></math>. Конечная десятичная дробь рациональна.</p>
+    <p>Д: <math><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>&lt;</mo><mn>34</mn><mo>&lt;</mo><msup><mn>6</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">5^2&lt;34&lt;6^2</annotation></semantics></math>, поэтому <math><semantics><msqrt><mn>34</mn></msqrt><annotation encoding="application/x-tex">\sqrt{34}</annotation></semantics></math> иррационален. Если бы <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>34</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{34}</annotation></semantics></math> был рационален, то и противоположное ему число <math><semantics><msqrt><mn>34</mn></msqrt><annotation encoding="application/x-tex">\sqrt{34}</annotation></semantics></math> было бы рационально.</p>
+    <p>Ответ: Б, Д. <math><semantics><msqrt><mn>43</mn></msqrt><annotation encoding="application/x-tex">\sqrt{43}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>34</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{34}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 205
+  extra:
+    topic: 'roots'
+    lesson: 'irrational-numbers'
+    type: 'number-kind'

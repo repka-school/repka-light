@@ -1,0 +1,106 @@
+status: active
+question:
+  text: |
+    Дано: x = −(2√3)/3. Выбери все выражения, значение которых записывается без знака корня.
+  html: |
+    <p>Дано: <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{2\sqrt{3}}{3}</annotation></semantics></math>. Выбери все выражения, значение которых записывается без знака корня.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        x²
+      correct: true
+    - id: 2
+      text: >-
+        x³
+    - id: 3
+      text: >-
+        x · √3
+      correct: true
+    - id: 4
+      text: >-
+        x · √6
+    - id: 5
+      text: >-
+        x³ · √3
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Подставь x в каждое выражение и упрости: корень исчезает, когда под одним корнем собирается квадрат.
+explanation:
+  text: |
+    Подставим x в каждое выражение.
+
+    Вариант А. Квадрат дроби равен квадрату числителя, делённому на квадрат знаменателя; квадрат отрицательного числа положителен:
+
+    x² = (−(2√3)/3)² =
+
+    = (2² · (√3)²)/(3²) =
+
+    = (4 · 3)/9 = 4/3
+
+    Корня нет, вариант А верен.
+
+    Вариант В. Произведение корней соберём под один корень: √3 · √3 = √9 = 3.
+
+    x · √3 = −(2√3 · √3)/3 =
+
+    = −(2 · 3)/3 = −2
+
+    Корня нет, вариант В верен.
+
+    Вариант Д. Куб запишем как квадрат, умноженный на x:
+
+    x³ · √3 = x² · (x · √3) =
+
+    Подставим x² = 4/3 и x · √3 = −2 из вариантов А и В:
+
+    = (4/3) · (−2) = −8/3
+
+    Корня нет, вариант Д верен.
+
+    Ответ: А, В, Д.
+
+    Ошибки в других вариантах.
+
+    Б: x³ = x² · x = (4/3) · (−(2√3)/3) = −(8√3)/9. Куб корня — это квадрат корня, умноженный на корень, поэтому один корень остаётся.
+
+    Г: x · √6 = −(2√3 · √6)/3 = −(2√18)/3. Число 18 не квадрат: 4² = 16, 5² = 25. Корень остаётся.
+  html: |
+    <p>Подставим <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> в каждое выражение.</p>
+    <p>Вариант А. Квадрат дроби равен квадрату числителя, делённому на квадрат знаменателя; квадрат отрицательного числа положителен:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2=\left(-\dfrac{2\sqrt{3}}{3}\right)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><msup><mn>3</mn><mn>2</mn></msup></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{2^2\cdot(\sqrt{3})^2}{3^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>4</mn><mo>⋅</mo><mn>3</mn></mrow><mn>9</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{4\cdot3}{9}=\dfrac{4}{3}</annotation></semantics></math></p>
+    <p>Корня нет, вариант А верен.</p>
+    <p>Вариант В. Произведение корней соберём под один корень: <math><semantics><mrow><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\sqrt{3}\cdot\sqrt{3}=\sqrt{9}=3</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>3</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x\cdot\sqrt{3}=-\dfrac{2\sqrt{3}\cdot\sqrt{3}}{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mo>⋅</mo><mn>3</mn></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">=-\dfrac{2\cdot3}{3}=-2</annotation></semantics></math></p>
+    <p>Корня нет, вариант В верен.</p>
+    <p>Вариант Д. Куб запишем как квадрат, умноженный на <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">x^3\cdot\sqrt{3}=x^2\cdot(x\cdot\sqrt{3})=</annotation></semantics></math></p>
+    <p>Подставим <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x^2=\dfrac{4}{3}</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x\cdot\sqrt{3}=-2</annotation></semantics></math> из вариантов А и В:</p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{4}{3}\cdot(-2)=-\dfrac{8}{3}</annotation></semantics></math></p>
+    <p>Корня нет, вариант Д верен.</p>
+    <p>Ответ: А, В, Д.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: <math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>8</mn><msqrt><mn>3</mn></msqrt></mrow><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x^3=x^2\cdot x=\dfrac{4}{3}\cdot\left(-\dfrac{2\sqrt{3}}{3}\right)=-\dfrac{8\sqrt{3}}{9}</annotation></semantics></math>. Куб корня — это квадрат корня, умноженный на корень, поэтому один корень остаётся.</p>
+    <p>Г: <math><semantics><mrow><mi>x</mi><mo>⋅</mo><msqrt><mn>6</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>6</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><msqrt><mn>18</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x\cdot\sqrt{6}=-\dfrac{2\sqrt{3}\cdot\sqrt{6}}{3}=-\dfrac{2\sqrt{18}}{3}</annotation></semantics></math>. Число 18 не квадрат: <math><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4^2=16</annotation></semantics></math>, <math><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">5^2=25</annotation></semantics></math>. Корень остаётся.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 95
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'rational-irrational-check'

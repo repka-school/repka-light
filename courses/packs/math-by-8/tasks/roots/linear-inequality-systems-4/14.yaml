@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    При каких значениях a наименьшее целое решение совокупности равно 16?
+
+    x ≥ 26 или x > a
+  html: |
+    <p>При каких значениях <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> наименьшее целое решение совокупности равно <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>?</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≥</mo><mn>26</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><mi>a</mi></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}x\ge26\\x&gt;a\end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [15; 16)
+    correct: true
+  - id: 2
+    text: >-
+      (15; 16]
+  - id: 3
+    text: >-
+      [16; 17)
+  - id: 4
+    text: >-
+      (15; 16)
+  - id: 5
+    text: >-
+      [15; 16]
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Проверь, какое неравенство выполняется для заданного числа. Подходит ли предыдущее целое?
+  theory:
+  - math-by-8:roots:linear-inequality-systems-4:theory
+  - math-by-8:roots:linear-inequality-systems-4:theory-parameter
+explanation:
+  text: |
+    Луч x ≥ 26 не содержит ни 15, ни 16. Проверим эти числа во втором неравенстве.
+
+    Число 16 подходит при a < 16. Число 15 исключаем: a ≥ 15. Меньшие целые тогда тоже не подходят.
+
+    На оси a закрытый конец 15 луча вправо и открытый конец 16 луча влево. Между ними двойная штриховка.
+
+    Совместим требования к параметру: 15 ≤ a < 16.
+
+    Ответ: А. [15; 16).
+
+    Проверка: при a = 15 число 16 подходит по второму неравенству, а 15 не подходит ни по одному. При a = 16 число 16 не удовлетворяет ни одному неравенству.
+  html: |
+    <p>Луч <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">x\ge26</annotation></semantics></math> не содержит ни <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>, ни <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>. Проверим эти числа во втором неравенстве.</p>
+    <p>Число <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> подходит при <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">a&lt;16</annotation></semantics></math>. Число <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math> исключаем: <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">a\ge15</annotation></semantics></math>. Меньшие целые тогда тоже не подходят.</p>
+    <p><img src="images/linear-inequality-systems-4-14-solution.png" alt="На оси a закрытый конец 15 луча вправо и открытый конец 16 луча влево. Между ними двойная штриховка."></p>
+    <p>Совместим требования к параметру: <math><semantics><mrow><mn>15</mn><mo>≤</mo><mi>a</mi><mo>&lt;</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">15\le a&lt;16</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>15</mn><mo separator="true">;</mo><mn>16</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[15;16)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">a=15</annotation></semantics></math> число <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> подходит по второму неравенству, а <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math> не подходит ни по одному. При <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">a=16</annotation></semantics></math> число <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> не удовлетворяет ни одному неравенству.</p>
+  images:
+  - file: images/linear-inequality-systems-4-14-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+    type: parameter-extreme-integer
+  number: 320

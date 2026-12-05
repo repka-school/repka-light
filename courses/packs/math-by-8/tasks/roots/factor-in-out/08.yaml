@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Вынеси множитель за знак корня: √(28m²), если m < 0.
+  html: |
+    <p>Вынеси множитель за знак корня: <math><semantics><msqrt><mrow><mn>28</mn><msup><mi>m</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{28m^2}</annotation></semantics></math>, если <math><semantics><mrow><mi>m</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        2m√7
+    - id: 2
+      text: >-
+        −2m√7
+      correct: true
+    - id: 3
+      text: >-
+        −4m√7
+    - id: 4
+      text: >-
+        −2m²√7
+    - id: 5
+      text: >-
+        −2m√14
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Найди наибольший множитель-квадрат числа под корнем. Из квадрата буквы выносится её модуль: раскрой его по условию на знак буквы.
+explanation:
+  text: |
+    Наибольший множитель-квадрат числа 28 — это 4: 28 = 4 · 7.
+
+    √(28m²) = √(4 · m² · 7) =
+
+    = √4 · √(m²) · √7 = 2|m|√7
+
+    По условию m < 0, поэтому |m| = −m:
+
+    2|m|√7 = 2 · (−m) · √7 =
+
+    = −2m√7
+
+    Ответ: Б. −2m√7.
+
+    Проверка: при m < 0 число −2m√7 положительно, и его квадрат равен подкоренному выражению: (−2m√7)² = 4m² · 7 = 28m².
+  html: |
+    <p>Наибольший множитель-квадрат числа 28 — это 4: <math><semantics><mrow><mn>28</mn><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">28=4\cdot7</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>28</mn><msup><mi>m</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><msup><mi>m</mi><mn>2</mn></msup><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{28m^2}=\sqrt{4\cdot m^2\cdot7}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>⋅</mo><msqrt><msup><mi>m</mi><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>2</mn><mi>|</mi><mi>m</mi><mi>|</mi><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{4}\cdot\sqrt{m^2}\cdot\sqrt{7}=2|m|\sqrt{7}</annotation></semantics></math></p>
+    <p>По условию <math><semantics><mrow><mi>m</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m&lt;0</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>|</mi><mi>m</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">|m|=-m</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>|</mi><mi>m</mi><mi>|</mi><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msqrt><mn>7</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">2|m|\sqrt{7}=2\cdot(-m)\cdot\sqrt{7}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>m</mi><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">=-2m\sqrt{7}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>m</mi><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">-2m\sqrt{7}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>m</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m&lt;0</annotation></semantics></math> число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>m</mi><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">-2m\sqrt{7}</annotation></semantics></math> положительно, и его квадрат равен подкоренному выражению: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>m</mi><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>m</mi><mn>2</mn></msup><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>28</mn><msup><mi>m</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-2m\sqrt{7})^2=4m^2\cdot7=28m^2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 131
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-sign'

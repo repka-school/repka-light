@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Углы четырёхугольника относятся как 7 : 12 : 12 : 14. На сколько градусов наибольший угол больше наименьшего?
+  html: |
+    <p>Углы четырёхугольника относятся как <math><semantics><mrow><mn>7</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>12</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>12</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">7:12:12:14</annotation></semantics></math>. На сколько градусов наибольший угол больше наименьшего?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        56°
+      correct: true
+    - id: 2
+      text: >-
+        28°
+    - id: 3
+      text: >-
+        112°
+    - id: 4
+      text: >-
+        8°
+    - id: 5
+      text: >-
+        168°
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+  - subject: math
+    concept: percent-ratio
+learning:
+  hint:
+    text: >-
+      Обозначь одну часть отношения буквой и вырази через неё все четыре угла.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory-quadrilateral
+explanation:
+  text: |
+    Обозначим одну часть отношения x. В отношении четыре числа, по одному на каждый угол, поэтому углы равны 7x, 12x, 12x и 14x.
+
+    Сумма углов четырёхугольника равна 360°:
+
+    7x + 12x + 12x + 14x = 360°
+
+    45x = 360°
+
+    x = 360° : 45 = 8°
+
+    Наибольший угол равен 14x, наименьший — 7x. Найдём их разность:
+
+    14x − 7x = 7x
+
+    7x = 7 · 8° = 56°
+
+    Ответ: А. 56°.
+
+    Проверка: углы равны 7 · 8° = 56°, 12 · 8° = 96°, 96° и 14 · 8° = 112°.
+
+    56° + 96° + 96° + 112° =
+
+    = 152° + 208° = 360°
+  html: |
+    <p>Обозначим одну часть отношения <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. В отношении четыре числа, по одному на каждый угол, поэтому углы равны <math><semantics><mrow><mn>7</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">7x</annotation></semantics></math>, <math><semantics><mrow><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">12x</annotation></semantics></math>, <math><semantics><mrow><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">12x</annotation></semantics></math> и <math><semantics><mrow><mn>14</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">14x</annotation></semantics></math>.</p>
+    <p>Сумма углов четырёхугольника равна <math><semantics><msup><mn>360</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">360^\circ</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>7</mn><mi>x</mi><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>14</mn><mi>x</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">7x+12x+12x+14x=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>45</mn><mi>x</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">45x=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>45</mn><mo>=</mo><msup><mn>8</mn><mo form="prefix" stretchy="false">∘</mo></msup></mrow><annotation encoding="application/x-tex">x=360^\circ:45=8^\circ</annotation></semantics></math></p>
+    <p>Наибольший угол равен <math><semantics><mrow><mn>14</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">14x</annotation></semantics></math>, наименьший — <math><semantics><mrow><mn>7</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">7x</annotation></semantics></math>. Найдём их разность:</p>
+    <p><math><semantics><mrow><mn>14</mn><mi>x</mi><mo>−</mo><mn>7</mn><mi>x</mi><mo>=</mo><mn>7</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">14x-7x=7x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>7</mn><mi>x</mi><mo>=</mo><mn>7</mn><mo>⋅</mo><msup><mn>8</mn><mo form="prefix" stretchy="false">∘</mo></msup><mo>=</mo><msup><mn>56</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">7x=7\cdot8^\circ=56^\circ</annotation></semantics></math></p>
+    <p>Ответ: А. 56°.</p>
+    <p>Проверка: углы равны <math><semantics><mrow><mn>7</mn><mo>⋅</mo><msup><mn>8</mn><mo form="prefix" stretchy="false">∘</mo></msup><mo>=</mo><msup><mn>56</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">7\cdot8^\circ=56^\circ</annotation></semantics></math>, <math><semantics><mrow><mn>12</mn><mo>⋅</mo><msup><mn>8</mn><mo form="prefix" stretchy="false">∘</mo></msup><mo>=</mo><msup><mn>96</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">12\cdot8^\circ=96^\circ</annotation></semantics></math>, <math><semantics><msup><mn>96</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">96^\circ</annotation></semantics></math> и <math><semantics><mrow><mn>14</mn><mo>⋅</mo><msup><mn>8</mn><mo form="prefix" stretchy="false">∘</mo></msup><mo>=</mo><msup><mn>112</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">14\cdot8^\circ=112^\circ</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>56</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>96</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>96</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>112</mn><mo>∘</mo></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">56^\circ+96^\circ+96^\circ+112^\circ=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>152</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>208</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">=152^\circ+208^\circ=360^\circ</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 11
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'angles-in-ratio'

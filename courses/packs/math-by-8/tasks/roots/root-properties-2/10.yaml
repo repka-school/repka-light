@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    (3√2)³ · √8
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>⋅</mo><msqrt><mn>8</mn></msqrt></mrow><annotation encoding="application/x-tex">(3\sqrt{2})^3\cdot\sqrt{8}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        24
+    - id: 2
+      text: >-
+        72
+    - id: 3
+      text: >-
+        1728
+    - id: 4
+      text: >-
+        108
+    - id: 5
+      text: >-
+        216
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Возведи в куб отдельно коэффициент и корень, а куб корня запиши как квадрат корня, умноженный на корень.
+explanation:
+  text: |
+    Куб произведения равен произведению кубов множителей:
+
+    (3√2)³ · √8 =
+
+    = 3³ · (√2)³ · √8 =
+
+    Запишем куб корня как квадрат корня, умноженный на корень:
+
+    = 27 · (√2)² · √2 · √8 =
+
+    = 27 · 2 · √(2 · 8) =
+
+    = 54 · √16 = 54 · 4 = 216
+
+    Ответ: Д. 216.
+  html: |
+    <p>Куб произведения равен произведению кубов множителей:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>⋅</mo><msqrt><mn>8</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(3\sqrt{2})^3\cdot\sqrt{8}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>3</mn><mn>3</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>⋅</mo><msqrt><mn>8</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=3^3\cdot(\sqrt{2})^3\cdot\sqrt{8}=</annotation></semantics></math></p>
+    <p>Запишем куб корня как квадрат корня, умноженный на корень:</p>
+    <p><math><semantics><mrow><mo>=</mo><mn>27</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msqrt><mn>2</mn></msqrt><mo>⋅</mo><msqrt><mn>8</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=27\cdot(\sqrt{2})^2\cdot\sqrt{2}\cdot\sqrt{8}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>27</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><msqrt><mrow><mn>2</mn><mo>⋅</mo><mn>8</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=27\cdot2\cdot\sqrt{2\cdot8}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>54</mn><mo>⋅</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>54</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>216</mn></mrow><annotation encoding="application/x-tex">=54\cdot\sqrt{16}=54\cdot4=216</annotation></semantics></math></p>
+    <p>Ответ: Д. 216.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 80
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'root-power-product'

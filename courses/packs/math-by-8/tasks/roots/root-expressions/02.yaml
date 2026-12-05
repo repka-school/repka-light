@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Упрости выражение 3,2√15 − 1,4√21 + 0,5√15 + 2,6√21.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mn>3,2</mn><msqrt><mn>15</mn></msqrt><mo>−</mo><mn>1,4</mn><msqrt><mn>21</mn></msqrt><mo>+</mo><mn>0,5</mn><msqrt><mn>15</mn></msqrt><mo>+</mo><mn>2,6</mn><msqrt><mn>21</mn></msqrt></mrow><annotation encoding="application/x-tex">3{,}2\sqrt{15}-1{,}4\sqrt{21}+0{,}5\sqrt{15}+2{,}6\sqrt{21}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        2,7√15 + 1,2√21
+    - id: 2
+      text: >-
+        3,7√30 + 1,2√42
+    - id: 3
+      text: >-
+        1,8√15 + 3,1√21
+    - id: 4
+      text: >-
+        3,7√15 − 4√21
+    - id: 5
+      text: >-
+        3,7√15 + 1,2√21
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory
+  hint:
+    text: >-
+      Собери в группы слагаемые с одним и тем же числом под корнем.
+explanation:
+  text: |
+    Соберём подобные корни в две группы: с √15 и с √21.
+
+    3,2√15 − 1,4√21 + 0,5√15 + 2,6√21 =
+
+    = (3,2 + 0,5)√15 + (−1,4 + 2,6)√21 =
+
+    = 3,7√15 + 1,2√21
+
+    Ответ: Д. 3,7√15 + 1,2√21.
+  html: |
+    <p>Соберём подобные корни в две группы: с <math><semantics><msqrt><mn>15</mn></msqrt><annotation encoding="application/x-tex">\sqrt{15}</annotation></semantics></math> и с <math><semantics><msqrt><mn>21</mn></msqrt><annotation encoding="application/x-tex">\sqrt{21}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>3,2</mn><msqrt><mn>15</mn></msqrt><mo>−</mo><mn>1,4</mn><msqrt><mn>21</mn></msqrt><mo>+</mo><mn>0,5</mn><msqrt><mn>15</mn></msqrt><mo>+</mo><mn>2,6</mn><msqrt><mn>21</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">3{,}2\sqrt{15}-1{,}4\sqrt{21}+0{,}5\sqrt{15}+2{,}6\sqrt{21}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3,2</mn><mo>+</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>15</mn></msqrt><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,4</mn><mo>+</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>21</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=(3{,}2+0{,}5)\sqrt{15}+(-1{,}4+2{,}6)\sqrt{21}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3,7</mn><msqrt><mn>15</mn></msqrt><mo>+</mo><mn>1,2</mn><msqrt><mn>21</mn></msqrt></mrow><annotation encoding="application/x-tex">=3{,}7\sqrt{15}+1{,}2\sqrt{21}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mn>3,7</mn><msqrt><mn>15</mn></msqrt><mo>+</mo><mn>1,2</mn><msqrt><mn>21</mn></msqrt></mrow><annotation encoding="application/x-tex">3{,}7\sqrt{15}+1{,}2\sqrt{21}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 158
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'like-roots'

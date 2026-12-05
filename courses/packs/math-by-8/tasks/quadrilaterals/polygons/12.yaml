@@ -1,0 +1,87 @@
+status: active
+question:
+  text: |
+    У четырёхугольника ABCD на рисунке два прямых угла. Угол D в 4 раза больше угла C. Найди ∠D.
+
+    Четырёхугольник ABCD. У вершин A и B стоят значки прямого угла. Угол D отмечен цветной дугой без числа, у угла C отметки нет.
+  html: |
+    <p>У четырёхугольника <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> на рисунке два прямых угла. Угол <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> в 4 раза больше угла <math><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>. Найди <math><semantics><mrow><mi>∠</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">\angle D</annotation></semantics></math>.</p>
+    <p><img src="images/polygons-12-question.png" alt="Четырёхугольник ABCD. У вершин A и B стоят значки прямого угла. Угол D отмечен цветной дугой без числа, у угла C отметки нет."></p>
+  images:
+    - file: images/polygons-12-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        36°
+    - id: 2
+      text: >-
+        288°
+    - id: 3
+      text: >-
+        92°
+    - id: 4
+      text: >-
+        144°
+      correct: true
+    - id: 5
+      text: >-
+        216°
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+  - subject: math
+    concept: linear-equations
+learning:
+  hint:
+    text: >-
+      Узнай, сколько градусов приходится на углы C и D вместе, а угол C обозначь буквой.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory-quadrilateral
+explanation:
+  text: |
+    Углы A и B прямые, а сумма углов четырёхугольника равна 360°. На углы C и D вместе остаётся:
+
+    ∠C + ∠D = 360° − (90° + 90°) =
+
+    = 360° − 180° = 180°
+
+    Обозначим ∠C = x. Угол D в 4 раза больше, поэтому ∠D = 4x:
+
+    x + 4x = 180°
+
+    5x = 180°
+
+    x = 180° : 5 = 36°
+
+    ∠D = 4 · 36° = 144°
+
+    Ответ: Г. 144°.
+
+    Проверка: 90° + 90° + 36° + 144° = 180° + 180° = 360°
+
+    144° : 36° = 4
+  html: |
+    <p>Углы <math><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> и <math><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> прямые, а сумма углов четырёхугольника равна <math><semantics><msup><mn>360</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">360^\circ</annotation></semantics></math>. На углы <math><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> и <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> вместе остаётся:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>C</mi><mo>+</mo><mi>∠</mi><mi>D</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>90</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>90</mn><mo>∘</mo></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">\angle C+\angle D=360^\circ-(90^\circ+90^\circ)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">=360^\circ-180^\circ=180^\circ</annotation></semantics></math></p>
+    <p>Обозначим <math><semantics><mrow><mi>∠</mi><mi>C</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">\angle C=x</annotation></semantics></math>. Угол <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> в 4 раза больше, поэтому <math><semantics><mrow><mi>∠</mi><mi>D</mi><mo>=</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">\angle D=4x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>4</mn><mi>x</mi><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">x+4x=180^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">5x=180^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>5</mn><mo>=</mo><msup><mn>36</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">x=180^\circ:5=36^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>D</mi><mo>=</mo><mn>4</mn><mo>⋅</mo><msup><mn>36</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>144</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle D=4\cdot36^\circ=144^\circ</annotation></semantics></math></p>
+    <p>Ответ: Г. 144°.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mn>90</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>90</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>36</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>144</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">90^\circ+90^\circ+36^\circ+144^\circ=180^\circ+180^\circ=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>144</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msup><mn>36</mn><mo>∘</mo></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">144^\circ:36^\circ=4</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 12
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'angles-by-relation'

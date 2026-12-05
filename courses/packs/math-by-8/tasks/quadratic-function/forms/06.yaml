@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    Нули квадратичной функции равны −14 и 5. Запиши уравнение оси симметрии её графика.
+  html: |
+    <p>Нули квадратичной функции равны <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math> и <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>. Запиши уравнение оси симметрии её графика.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −9
+    - id: 2
+      text: >-
+        x = 4,5
+    - id: 3
+      text: >-
+        x = −4,5
+      correct: true
+    - id: 4
+      text: >-
+        x = 9,5
+    - id: 5
+      text: >-
+        x = −11,5
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: symmetry
+learning:
+  theory:
+    - math-by-8:quadratic-function:forms:theory-zeros
+  hint:
+    text: >-
+      Отметь оба нуля на числовой прямой. Где между ними пройдёт ось симметрии?
+explanation:
+  text: |
+    Точки пересечения параболы с осью x симметричны. Найдём абсциссу середины отрезка между ними:
+
+    (−14 + 5)/2 = −9/2 = −4,5
+
+    Ось симметрии — вертикальная прямая через эту середину.
+
+    На числовой прямой отметка −4,5 находится между −14 и 5. От неё до каждого нуля по 9,5 единицы.
+
+    Ответ: В. x = −4,5.
+  html: |
+    <p>Точки пересечения параболы с осью <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> симметричны. Найдём абсциссу середины отрезка между ними:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>14</mn><mo>+</mo><mn>5</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">\dfrac{-14+5}{2}=\dfrac{-9}{2}=-4{,}5</annotation></semantics></math></p>
+    <p>Ось симметрии — вертикальная прямая через эту середину.</p>
+    <img src="images/forms-06-solution.png" alt="На числовой прямой отметка −4,5 находится между −14 и 5. От неё до каждого нуля по 9,5 единицы.">
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">x=-4{,}5</annotation></semantics></math>.</p>
+  images:
+    - file: images/forms-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 128
+  extra:
+    topic: quadratic-function
+    lesson: forms
+    type: axis-from-zeros

@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Реши неравенство −2x² − 13x − 11 < 0.
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mi>x</mi><mo>−</mo><mn>11</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-2x^2-13x-11&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x ∈ (−∞; −5,5)
+  - id: 2
+    text: >-
+      x ∈ (−∞; −5,5] ∪ [−1; +∞)
+  - id: 3
+    text: >-
+      x ∈ (−∞; 1) ∪ (5,5; +∞)
+  - id: 4
+    text: >-
+      x ∈ (−∞; −5,5) ∪ (−1; +∞)
+    correct: true
+  - id: 5
+    text: >-
+      x ∈ (−5,5; −1)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:root-formula:theory
+  - math-by-8:quadratic-function:quadratic-inequalities:theory
+  hint:
+    text: При поиске нулей можно сменить знаки всех коэффициентов. Направление ветвей проверь по исходному выражению.
+explanation:
+  text: |
+    Чтобы найти нули, решим уравнение с противоположными коэффициентами.
+
+    2x² + 13x + 11 = 0
+
+    D = 13² − 4 · 2 · 11 = 169 − 88 = 81
+
+    81 = 9²
+
+    x₁ = (−13 − 9)/4 = −22/4 = −5,5
+
+    x₂ = (−13 + 9)/4 = −4/4 = −1
+
+    У исходного трёхчлена коэффициент при x² отрицателен. Ветви идут вниз и лежат ниже оси за пределами промежутка между корнями. Сами корни строгому неравенству не удовлетворяют.
+
+    Заштрихованы лучи левее −5,5 и правее −1. Пустые кружки в точках −5,5 и −1 показывают, что границы исключены.
+
+    Ответ: Г. x ∈ (−∞; −5,5) ∪ (−1; +∞).
+  html: |
+    <p>Чтобы найти нули, решим уравнение с противоположными коэффициентами.</p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>11</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2+13x+11=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>169</mn><mo>−</mo><mn>88</mn><mo>=</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">D=13^2-4\cdot2\cdot11=169-88=81</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>81</mn><mo>=</mo><msup><mn>9</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">81=9^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>13</mn><mo>−</mo><mn>9</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>22</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5,5</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-13-9}{4}=\dfrac{-22}{4}=-5{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>13</mn><mo>+</mo><mn>9</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-13+9}{4}=\dfrac{-4}{4}=-1</annotation></semantics></math></p>
+    <p>У исходного трёхчлена коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> отрицателен. Ветви идут вниз и лежат ниже оси за пределами промежутка между корнями. Сами корни строгому неравенству не удовлетворяют.</p>
+    <p><img src="images/quadratic-inequalities-07-solution.png" alt="Заштрихованы лучи левее −5,5 и правее −1. Пустые кружки в точках −5,5 и −1 показывают, что границы исключены."></p>
+    <p><strong>Ответ:</strong> Г. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>5,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in (-\infty;-5{,}5)\cup(-1;+\infty)</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-inequalities-07-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь
+    29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: quadratic-inequalities
+    type: two-roots
+  number: 144

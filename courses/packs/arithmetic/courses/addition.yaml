@@ -3,6 +3,7 @@ description: Тренируй сложение в пределах 10, 20 и 100
 cover:
   picture: plus
 tags:
+  topic: [math]
   grade: [1, 2]
 modules:
   - slug: within-20

@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств:
+
+    x ≤ 17 или x > −6
+  html: |
+    <p>Реши совокупность неравенств:</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><mn>17</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l} x\le 17 \\ x&gt;-6 \end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−6; 17]
+  - id: 2
+    text: >-
+      (−∞; 17]
+  - id: 3
+    text: >-
+      (−6; +∞)
+  - id: 4
+    text: >-
+      (−∞; +∞)
+    correct: true
+  - id: 5
+    text: >-
+      (−∞; −6] ∪ (17; +∞)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Определи, какие числа не подходят по первому неравенству. Подходят ли они по второму?
+  theory:
+  - math-by-8:roots:linear-inequality-systems-4:theory
+explanation:
+  text: |
+    Все числа до 17 включительно подходят по первому неравенству.
+
+    Если число больше 17, то оно больше −6 и подходит по второму неравенству.
+
+    Сверху луч идёт влево от закрашенной точки 17, второй — вправо от пустой точки −6. На нижней прямой выделены все числа.
+
+    На прямой не осталось точек вне объединения.
+
+    Ответ: Г. (−∞; +∞).
+  html: |
+    <p>Все числа до <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math> включительно подходят по первому неравенству.</p>
+    <p>Если число больше <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math>, то оно больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math> и подходит по второму неравенству.</p>
+    <p><img src="images/linear-inequality-systems-4-02-solution.png" alt="Сверху луч идёт влево от закрашенной точки 17, второй — вправо от пустой точки −6. На нижней прямой выделены все числа."></p>
+    <p>На прямой не осталось точек вне объединения.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty; +\infty)</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-4-02-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+    type: simple-collection
+  number: 308

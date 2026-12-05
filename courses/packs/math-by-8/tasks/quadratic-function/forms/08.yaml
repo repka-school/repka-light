@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Нули квадратичной функции равны −7 и 3, а старший коэффициент равен 3. Найди наименьшее значение функции.
+  html: |
+    <p>Нули квадратичной функции равны <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math> и <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, а старший коэффициент равен <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>. Найди наименьшее значение функции.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −25
+    - id: 2
+      text: >-
+        −63
+    - id: 3
+      text: >-
+        −2
+    - id: 4
+      text: >-
+        75
+    - id: 5
+      text: >-
+        −75
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:quadratic-function:forms:theory-zeros
+    - math-by-8:quadratic-function:domain-range-zeros:theory
+  hint:
+    text: >-
+      Составь по одному множителю для каждого нуля. Куда поставить старший коэффициент?
+explanation:
+  text: |
+    По нулям и старшему коэффициенту запишем:
+
+    y = 3(x + 7)(x − 3)
+
+    Ветви параболы направлены вверх, так как 3 > 0. Наименьшее значение функция принимает в вершине. Её абсцисса — середина между нулями:
+
+    x = (−7 + 3)/2 = −4/2 = −2
+
+    Найдём ординату при x = −2:
+
+    y = 3 · (−2 + 7) · (−2 − 3) =
+
+    = 3 · 5 · (−5) = −75
+
+    Парабола пересекает горизонтальную ось в точках с абсциссами −7 и 3. Штриховая вертикаль через −2 проходит через нижнюю точку, горизонтальный пунктир доведён от неё до отметки −75 на оси ординат.
+
+    Ответ: Д. −75.
+  html: |
+    <p>По нулям и старшему коэффициенту запишем:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=3(x+7)(x-3)</annotation></semantics></math></p>
+    <p>Ветви параболы направлены вверх, так как <math><semantics><mrow><mn>3</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3&gt;0</annotation></semantics></math>. Наименьшее значение функция принимает в вершине. Её абсцисса — середина между нулями:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>7</mn><mo>+</mo><mn>3</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=\dfrac{-7+3}{2}=\dfrac{-4}{2}=-2</annotation></semantics></math></p>
+    <p>Найдём ординату при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">y=3\cdot(-2+7)\cdot(-2-3)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>75</mn></mrow><annotation encoding="application/x-tex">=3\cdot5\cdot(-5)=-75</annotation></semantics></math></p>
+    <img src="images/forms-08-solution.png" alt="Парабола пересекает горизонтальную ось в точках с абсциссами −7 и 3. Штриховая вертикаль через −2 проходит через нижнюю точку, горизонтальный пунктир доведён от неё до отметки −75 на оси ординат.">
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>75</mn></mrow><annotation encoding="application/x-tex">-75</annotation></semantics></math>.</p>
+  images:
+    - file: images/forms-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 130
+  extra:
+    topic: quadratic-function
+    lesson: forms
+    type: zeros-to-properties

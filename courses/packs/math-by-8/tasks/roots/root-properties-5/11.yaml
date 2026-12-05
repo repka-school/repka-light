@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Упрости выражение √(9x² − 30x + 25), если x < 1.
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><mrow><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>30</mn><mi>x</mi><mo>+</mo><mn>25</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{9x^2-30x+25}</annotation></semantics></math>, если <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x&lt;1</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        5 − 3x
+      correct: true
+    - id: 2
+      text: >-
+        3x − 5
+    - id: 3
+      text: >-
+        3x + 5
+    - id: 4
+      text: >-
+        −3x − 5
+    - id: 5
+      text: >-
+        5 − 9x
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Проверь, не квадрат ли двучлена стоит под корнем: найди, квадраты каких выражений — первый и последний члены трёхчлена.
+explanation:
+  text: |
+    Трёхчлен под корнем — квадрат разности: первый и последний члены — квадраты 3x и 5, а средний член — их удвоенное произведение со знаком минус.
+
+    9x² − 30x + 25 =
+
+    = (3x)² − 2 · 3x · 5 + 5² =
+
+    = (3x − 5)²
+
+    √(9x² − 30x + 25) = √((3x − 5)²) =
+
+    = |3x − 5|
+
+    Из x < 1 следует 3x < 3 и 3x − 5 < −2, поэтому двучлен отрицателен:
+
+    |3x − 5| = −(3x − 5) = 5 − 3x
+
+    Ответ: А. 5 − 3x.
+
+    Проверка: при x = −1 данное выражение равно √(9 · (−1)² − 30 · (−1) + 25) = √(9 + 30 + 25) = √64 = 8, а ответ 5 − 3x равен 5 − 3 · (−1) = 5 + 3 = 8.
+  html: |
+    <p>Трёхчлен под корнем — квадрат разности: первый и последний члены — квадраты <math><semantics><mrow><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">3x</annotation></semantics></math> и 5, а средний член — их удвоенное произведение со знаком минус.</p>
+    <p><math><semantics><mrow><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>30</mn><mi>x</mi><mo>+</mo><mn>25</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">9x^2-30x+25=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><mi>x</mi><mo>⋅</mo><mn>5</mn><mo>+</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(3x)^2-2\cdot3x\cdot5+5^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(3x-5)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>30</mn><mi>x</mi><mo>+</mo><mn>25</mn></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{9x^2-30x+25}=\sqrt{(3x-5)^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>|</mi><mn>3</mn><mi>x</mi><mo>−</mo><mn>5</mn><mi>|</mi></mrow><annotation encoding="application/x-tex">=|3x-5|</annotation></semantics></math></p>
+    <p>Из <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x&lt;1</annotation></semantics></math> следует <math><semantics><mrow><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">3x&lt;3</annotation></semantics></math> и <math><semantics><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mn>5</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3x-5&lt;-2</annotation></semantics></math>, поэтому двучлен отрицателен:</p>
+    <p><math><semantics><mrow><mi>|</mi><mn>3</mn><mi>x</mi><mo>−</mo><mn>5</mn><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>5</mn><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">|3x-5|=-(3x-5)=5-3x</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mn>5</mn><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">5-3x</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> данное выражение равно <math><semantics><mrow><msqrt><mrow><mn>9</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>30</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>25</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><mo>+</mo><mn>30</mn><mo>+</mo><mn>25</mn></mrow></msqrt><mo>=</mo><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\sqrt{9\cdot(-1)^2-30\cdot(-1)+25}=\sqrt{9+30+25}=\sqrt{64}=8</annotation></semantics></math>, а ответ <math><semantics><mrow><mn>5</mn><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">5-3x</annotation></semantics></math> равен <math><semantics><mrow><mn>5</mn><mo>−</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">5-3\cdot(-1)=5+3=8</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 120
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-trinomial-sq'

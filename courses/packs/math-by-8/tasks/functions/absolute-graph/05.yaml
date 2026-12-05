@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Выбери все отмеченные точки, через которые проходит график y = |x|. Шаг сетки по обеим осям равен единице.
+
+    Положение точек отсчитываем в клетках от начала координат. До K — четыре влево и две вверх. До L — две влево и две вверх. До M — две вправо и две вверх. До N — одна вправо и одна вниз. До P — четыре вправо и четыре вверх.
+  html: |
+    <p>Выбери все отмеченные точки, через которые проходит график <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math>. Шаг сетки по обеим осям равен единице.</p>
+    <p><img src="images/absolute-graph-05-question.png" alt="Положение точек отсчитываем в клетках от начала координат. До K — четыре влево и две вверх. До L — две влево и две вверх. До M — две вправо и две вверх. До N — одна вправо и одна вниз. До P — четыре вправо и четыре вверх."></p>
+  images:
+  - file: images/absolute-graph-05-question.png
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: K
+  - id: 2
+    text: L
+    correct: true
+  - id: 3
+    text: M
+    correct: true
+  - id: 4
+    text: N
+  - id: 5
+    text: P
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory
+  hint:
+    text: Считай координаты каждой точки по сетке. Как связаны абсцисса и ордината на каждом луче?
+explanation:
+  text: |
+    А. У точки K абсцисса −4. На графике ей соответствует |−4| = 4, а точка стоит на высоте 2.
+
+    Б. Точка L(−2; 2) лежит на левом луче: |−2| = 2.
+
+    В. Точка M(2; 2) лежит на правом луче: |2| = 2.
+
+    Г. У точки N ордината −1, хотя |1| = 1. Точка под осью абсцисс.
+
+    Д. Точка P(4; 4) лежит на правом луче: |4| = 4.
+
+    Ответ: Б, В, Д. L; M; P.
+  html: |
+    <p>А. У точки <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> абсцисса <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math>. На графике ей соответствует <math><semantics><mrow><mi>|</mi><mo>−</mo><mn>4</mn><mi>|</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">|-4|=4</annotation></semantics></math>, а точка стоит на высоте <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
+    <p>Б. Точка <math><semantics><mrow><mi>L</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(-2;2)</annotation></semantics></math> лежит на левом луче: <math><semantics><mrow><mi>|</mi><mo>−</mo><mn>2</mn><mi>|</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">|-2|=2</annotation></semantics></math>.</p>
+    <p>В. Точка <math><semantics><mrow><mi>M</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">M(2;2)</annotation></semantics></math> лежит на правом луче: <math><semantics><mrow><mi>|</mi><mn>2</mn><mi>|</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">|2|=2</annotation></semantics></math>.</p>
+    <p>Г. У точки <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> ордината <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>, хотя <math><semantics><mrow><mi>|</mi><mn>1</mn><mi>|</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">|1|=1</annotation></semantics></math>. Точка под осью абсцисс.</p>
+    <p>Д. Точка <math><semantics><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(4;4)</annotation></semantics></math> лежит на правом луче: <math><semantics><mrow><mi>|</mi><mn>4</mn><mi>|</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">|4|=4</annotation></semantics></math>.</p>
+    <p>Ответ: Б, В, Д. <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>; <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>; <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-point-membership
+  number: 80

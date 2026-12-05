@@ -1,0 +1,106 @@
+status: active
+question:
+  text: |
+    Реши уравнение:
+
+    2(x² − 2)(x² + 2) − (x² + 6)(x² − 5) = 12x² − 8
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2(x^2-2)(x^2+2)-(x^2+6)(x^2-5)=12x^2-8</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −√10; −√3; √3; √10
+      correct: true
+    - id: 2
+      text: >-
+        −√11; −√2; √2; √11
+    - id: 3
+      text: >-
+        −√6; −√5; √5; √6
+    - id: 4
+      text: >-
+        −√15; √15
+    - id: 5
+      text: >-
+        −2√5; −√3; √3; 2√5
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: reducible-to-quadratic
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  theory:
+    - math-by-8:quadratic-equations:biquadratic:theory-expand
+  hint:
+    text: >-
+      Примени формулу разности квадратов к первым двум скобкам.
+explanation:
+  text: |
+    По формуле разности квадратов: 2(x² − 2)(x² + 2) = 2(x⁴ − 4)
+
+    (x² + 6)(x² − 5) = x⁴ − 5x² + 6x² − 30 =
+
+    = x⁴ + x² − 30
+
+    Минус перед скобками меняет знак каждого слагаемого:
+
+    2x⁴ − 8 − x⁴ − x² + 30 = 12x² − 8
+
+    x⁴ − x² + 22 = 12x² − 8
+
+    x⁴ − 13x² + 30 = 0
+
+    Обозначим t = x², тогда x⁴ = t²:
+
+    t² − 13t + 30 = 0
+
+    Подберём корни по теореме, обратной теореме Виета: их сумма равна 13, а произведение равно 30.
+
+    3 + 10 = 13, 3 · 10 = 30
+
+    t₁ = 3, t₂ = 10
+
+    При t = 3 уравнение x² = 3 имеет два корня:
+
+    x₁ = −√3, x₂ = √3
+
+    При t = 10 уравнение x² = 10 имеет два корня:
+
+    x₃ = −√10, x₄ = √10
+
+    Ответ: А. −√10; −√3; √3; √10.
+
+    Проверка: при x² = 3 левая часть равна 2 · 1 · 5 − 9 · (−2) = 10 + 18 = 28, правая — 12 · 3 − 8 = 28; при x² = 10 левая часть равна 2 · 8 · 12 − 16 · 5 = 192 − 80 = 112, правая — 12 · 10 − 8 = 112.
+  html: |
+    <p>По формуле разности квадратов: <math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">2(x^2-2)(x^2+2)=2(x^4-4)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>30</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">(x^2+6)(x^2-5)=x^4-5x^2+6x^2-30=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">=x^4+x^2-30</annotation></semantics></math></p>
+    <p>Минус перед скобками меняет знак каждого слагаемого:</p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mn>8</mn><mo>−</mo><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>30</mn><mo>=</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2x^4-8-x^4-x^2+30=12x^2-8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>22</mn><mo>=</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x^4-x^2+22=12x^2-8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mn>13</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>30</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^4-13x^2+30=0</annotation></semantics></math></p>
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t=x^2</annotation></semantics></math>, тогда <math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^4=t^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mi>t</mi><mo>+</mo><mn>30</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2-13t+30=0</annotation></semantics></math></p>
+    <p>Подберём корни по теореме, обратной теореме Виета: их сумма равна 13, а произведение равно 30.</p>
+    <p><math><semantics><mrow><mn>3</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>13</mn><mo separator="true">,</mo><mtext> </mtext><mn>3</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">3+10=13,\ 3\cdot10=30</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn><mo separator="true">,</mo><mtext> </mtext><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">t_1=3,\ t_2=10</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">t=3</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x^2=3</annotation></semantics></math> имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>3</mn></msqrt><mo separator="true">,</mo><mtext> </mtext><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{3},\ x_2=\sqrt{3}</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">t=10</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x^2=10</annotation></semantics></math> имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>3</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>10</mn></msqrt><mo separator="true">,</mo><mtext> </mtext><msub><mi>x</mi><mn>4</mn></msub><mo>=</mo><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">x_3=-\sqrt{10},\ x_4=\sqrt{10}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{10}</annotation></semantics></math>; <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{3}</annotation></semantics></math>; <math><semantics><msqrt><mn>3</mn></msqrt><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math>; <math><semantics><msqrt><mn>10</mn></msqrt><annotation encoding="application/x-tex">\sqrt{10}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x^2=3</annotation></semantics></math> левая часть равна <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>5</mn><mo>−</mo><mn>9</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>10</mn><mo>+</mo><mn>18</mn><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">2\cdot1\cdot5-9\cdot(-2)=10+18=28</annotation></semantics></math>, правая — <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>3</mn><mo>−</mo><mn>8</mn><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">12\cdot3-8=28</annotation></semantics></math>; при <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x^2=10</annotation></semantics></math> левая часть равна <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>12</mn><mo>−</mo><mn>16</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>192</mn><mo>−</mo><mn>80</mn><mo>=</mo><mn>112</mn></mrow><annotation encoding="application/x-tex">2\cdot8\cdot12-16\cdot5=192-80=112</annotation></semantics></math>, правая — <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>10</mn><mo>−</mo><mn>8</mn><mo>=</mo><mn>112</mn></mrow><annotation encoding="application/x-tex">12\cdot10-8=112</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 98
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'biquadratic'
+    type: 'expand-to-biquadratic'

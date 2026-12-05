@@ -1,0 +1,123 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств.
+
+    2x² − 3x − 65 > 0 или −3x ≥ 9
+  html: |
+    <p>Реши совокупность неравенств.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>65</mn><mo>&gt;</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>x</mi><mo>≥</mo><mn>9</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}2x^2-3x-65&gt;0\\-3x\ge9\end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−∞; −5) ∪ (6,5; +∞)
+  - id: 2
+    text: x ∈ (−∞; −3) ∪ (6,5; +∞)
+  - id: 3
+    text: x ∈ (−∞; −3] ∪ [6,5; +∞)
+  - id: 4
+    text: x ∈ (−∞; −3] ∪ (6,5; +∞)
+    correct: true
+  - id: 5
+    text: x ∈ (−∞; −5) ∪ [−3; +∞)
+explanation:
+  text: |
+    Найдём нули трёхчлена.
+
+    D = (−3)² − 4 · 2 · (−65) =
+
+    = 9 + 520 = 529 = 23²
+
+    x₁ = (3 − 23)/4 = −5
+
+    x₂ = (3 + 23)/4 = 6,5
+
+    Старший коэффициент 2 > 0, поэтому ветви параболы направлены вверх и трёхчлен положителен левее меньшего корня и правее большего. Первая строка даёт x < −5 или x > 6,5.
+
+    Во второй строке разделим обе части на −3. Делим на отрицательное число, поэтому знак неравенства меняется:
+
+    x ≤ 9 : (−3)
+
+    x ≤ −3
+
+    I: открытые лучи левее −5 и правее 6,5. II: левый луч до −3 включительно. I ∪ II: лучи до −3 включительно и правее 6,5.
+
+    Луч x ≤ −3 поглощает луч x < −5.
+
+    Ответ: Г. x ∈ (−∞; −3] ∪ (6,5; +∞).
+
+    Проверка: при x = −3 вторая строка верна:
+
+    −3 · (−3) = 9 ≥ 9
+
+    При x = 6,5 трёхчлен равен нулю, а вторая строка ложна:
+
+    2 · 6,5² − 3 · 6,5 − 65 =
+
+    = 2 · 42,25 − 19,5 − 65 =
+
+    = 84,5 − 19,5 − 65 = 0
+
+    −3 · 6,5 = −19,5 < 9
+  html: '<p>Найдём нули трёхчлена.</p>
+
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>65</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-3)^2-4\cdot2\cdot(-65)=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>+</mo><mn>520</mn><mo>=</mo><mn>529</mn><mo>=</mo><msup><mn>23</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=9+520=529=23^2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>−</mo><mn>23</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{3-23}{4}=-5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>+</mo><mn>23</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{3+23}{4}=6{,}5</annotation></semantics></math></p>
+
+    <p>Старший коэффициент <math><semantics><mrow><mn>2</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2&gt;0</annotation></semantics></math>, поэтому ветви параболы направлены вверх и трёхчлен положителен левее меньшего корня и правее большего. Первая строка даёт <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x&lt;-5</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">x&gt;6{,}5</annotation></semantics></math>.</p>
+
+    <p>Во второй строке разделим обе части на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math>. Делим на отрицательное число, поэтому знак неравенства меняется:</p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>9</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\le9:(-3)</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x\le-3</annotation></semantics></math></p>
+
+    <p><img src="images/inequality-unions-07-solution.png" alt="I: открытые лучи левее −5 и правее 6,5. II: левый луч до −3 включительно. I ∪ II: лучи до −3 включительно и правее 6,5."></p>
+
+    <p>Луч <math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x\le-3</annotation></semantics></math> поглощает луч <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x&lt;-5</annotation></semantics></math>.</p>
+
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo form="postfix" stretchy="false">]</mo><mo>∪</mo><mo form="prefix" stretchy="false">(</mo><mn>6,5</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in(-\infty;-3]\cup(6{,}5;+\infty)</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> вторая строка верна:</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>9</mn><mo>≥</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-3\cdot(-3)=9\ge9</annotation></semantics></math></p>
+
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">x=6{,}5</annotation></semantics></math> трёхчлен равен нулю, а вторая строка ложна:</p>
+
+    <p><math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mn>6,5</mn><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>⋅</mo><mn>6,5</mn><mo>−</mo><mn>65</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">2\cdot6{,}5^2-3\cdot6{,}5-65=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>42,25</mn><mo>−</mo><mn>19,5</mn><mo>−</mo><mn>65</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=2\cdot42{,}25-19{,}5-65=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mn>84,5</mn><mo>−</mo><mn>19,5</mn><mo>−</mo><mn>65</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=84{,}5-19{,}5-65=0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>⋅</mo><mn>6,5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>19,5</mn><mo>&lt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-3\cdot6{,}5=-19{,}5&lt;9</annotation></semantics></math></p>'
+  images:
+  - file: images/inequality-unions-07-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: linear-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:quadratic-inequalities:theory-roots
+  - math-by-8:quadratic-function:inequality-unions:theory
+  hint:
+    text: Найди нули трёхчлена из первой строки.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: mixed-union
+  number: 214

@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    На рисунке — гипербола. Какая формула задаёт функцию, график которой изображён?
+
+    Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Гипербола, ветви во II и IV четвертях, точки на ней не отмечены. Правая ветвь проходит через узлы сетки (2; −6), (3; −4), (4; −3), (6; −2), левая — через узлы (−2; 6), (−3; 4), (−4; 3), (−6; 2).
+  html: |
+    <p>На рисунке — гипербола. Какая формула задаёт функцию, график которой изображён?</p>
+    <p><img src="images/inverse-proportion-graph-15-question.png" alt="Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Гипербола, ветви во II и IV четвертях, точки на ней не отмечены. Правая ветвь проходит через узлы сетки (2; −6), (3; −4), (4; −3), (6; −2), левая — через узлы (−2; 6), (−3; 4), (−4; 3), (−6; 2)."></p>
+  images:
+    - file: images/inverse-proportion-graph-15-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = 12/x
+    - id: 2
+      text: >-
+        y = −3/x
+    - id: 3
+      text: >-
+        y = −x/12
+    - id: 4
+      text: >-
+        y = −10/x
+    - id: 5
+      text: >-
+        y = −12/x
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Найди на графике точку, которая лежит точно в узле сетки, и прочитай её координаты.
+explanation:
+  text: |
+    Гипербола — график функции y = k/x. Найдём на ней узел сетки: правая ветвь проходит через точку (3; −4), 3 клетки вправо и 4 клетки вниз от начала координат.
+
+    Тот же график. Узел сетки на правой ветви отмечен цветом, от него проведены пунктиры к осям: к отметке 3 на оси x и к отметке −4 на оси y.
+
+    Точка лежит на графике, поэтому k равно произведению её координат:
+
+    k = 3 · (−4) = −12
+
+    Ответ: Д. y = −12/x.
+
+    Проверка: гипербола проходит и через узел (2; −6), и 2 · (−6) = −12. Ветви лежат во II и IV четвертях, как и должно быть при k < 0.
+  html: |
+    <p>Гипербола — график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{k}{x}</annotation></semantics></math>. Найдём на ней узел сетки: правая ветвь проходит через точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3;\ -4)</annotation></semantics></math>, 3 клетки вправо и 4 клетки вниз от начала координат.</p>
+    <p><img src="images/inverse-proportion-graph-15-solution.png" alt="Тот же график. Узел сетки на правой ветви отмечен цветом, от него проведены пунктиры к осям: к отметке 3 на оси x и к отметке −4 на оси y."></p>
+    <p>Точка лежит на графике, поэтому <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> равно произведению её координат:</p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">k=3\cdot(-4)=-12</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{12}{x}</annotation></semantics></math>.</p>
+    <p>Проверка: гипербола проходит и через узел <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;\ -6)</annotation></semantics></math>, и <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">2\cdot(-6)=-12</annotation></semantics></math>. Ветви лежат во II и IV четвертях, как и должно быть при <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math>.</p>
+  images:
+    - file: images/inverse-proportion-graph-15-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 15
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'k-from-graph'

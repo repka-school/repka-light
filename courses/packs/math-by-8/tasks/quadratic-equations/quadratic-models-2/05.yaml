@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Площадь прямоугольного помоста равна 216 м². Его длина на 6 м больше ширины. Вдоль одной короткой стороны ставят ряд микрофонов с шагом 3 м. Крайние микрофоны стоят в углах помоста. Сколько микрофонов в ряду?
+
+    Помост площадью 216 м². Длинная сторона на 6 м длиннее короткой. Выделена одна короткая сторона, кружки на её концах отмечают границы ряда микрофонов.
+  html: |-
+    <p>Площадь прямоугольного помоста равна 216 м². Его длина на 6 м больше ширины. Вдоль одной короткой стороны ставят ряд микрофонов с шагом 3 м. Крайние микрофоны стоят в углах помоста. Сколько микрофонов в ряду?</p>
+    <img src="images/quadratic-models-2-microphones-question.png" alt="Помост площадью 216 м². Длинная сторона на 6 м длиннее короткой. Выделена одна короткая сторона, кружки на её концах отмечают границы ряда микрофонов.">
+  images:
+  - file: images/quadratic-models-2-microphones-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      4
+  - id: 2
+    text: >-
+      5
+    correct: true
+  - id: 3
+    text: >-
+      7
+  - id: 4
+    text: >-
+      3
+  - id: 5
+    text: >-
+      6
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: objects-and-gaps
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory
+  hint:
+    text: |-
+      Отметь на короткой стороне три соседних микрофона. Сколько между ними промежутков по 3 м? Сравни число промежутков и число микрофонов.
+explanation:
+  text: |
+    Пусть x м — ширина помоста. Тогда его длина равна (x + 6) м.
+
+    По условию площадь равна 216 м²: x(x + 6) = 216
+
+    x² + 6x − 216 = 0
+
+    D = 6² − 4 · 1 · (−216) =
+
+    = 36 + 864 = 900 = 30²
+
+    x₁ = (−6 − 30)/2 = −18
+
+    x₂ = (−6 + 30)/2 = 12
+
+    Ширина положительна, поэтому x₁ не подходит. Короткая сторона равна 12 м, на ней 12 : 3 = 4 промежутка по 3 м.
+
+    На выделенной короткой стороне четыре промежутка по 3 м и пять микрофонов: по одному в каждом углу и три между ними.
+
+    Микрофонов на один больше, чем промежутков: 4 + 1 = 5.
+
+    Ответ: Б. 5.
+
+    Проверка: 12 · 18 = 216 м², 18 − 12 = 6 м; микрофоны стоят в 0, 3, 6, 9 и 12 м от угла.
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> м — ширина помоста. Тогда его длина равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x+6)</annotation></semantics></math> м.</p>
+    <p>По условию площадь равна 216 м²: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>216</mn></mrow><annotation encoding="application/x-tex">x(x+6)=216</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>216</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+6x-216=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>6</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>216</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=6^2-4\cdot1\cdot(-216)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>36</mn><mo>+</mo><mn>864</mn><mo>=</mo><mn>900</mn><mo>=</mo><msup><mn>30</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=36+864=900=30^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mo>−</mo><mn>30</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-6-30}{2}=-18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mo>+</mo><mn>30</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-6+30}{2}=12</annotation></semantics></math></p>
+    <p>Ширина положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Короткая сторона равна 12 м, на ней <math><semantics><mrow><mn>12</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>3</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">12:3=4</annotation></semantics></math> промежутка по 3 м.</p>
+    <p><img src="images/quadratic-models-2-microphones-solution.png" alt="На выделенной короткой стороне четыре промежутка по 3 м и пять микрофонов: по одному в каждом углу и три между ними."></p>
+    <p>Микрофонов на один больше, чем промежутков: <math><semantics><mrow><mn>4</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">4+1=5</annotation></semantics></math>.</p>
+    <p>Ответ: Б. 5.</p>
+    <p>Проверка: <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>18</mn><mo>=</mo><mn>216</mn></mrow><annotation encoding="application/x-tex">12\cdot18=216</annotation></semantics></math> м², <math><semantics><mrow><mn>18</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">18-12=6</annotation></semantics></math> м; микрофоны стоят в 0, 3, 6, 9 и 12 м от угла.</p>
+  images:
+  - file: images/quadratic-models-2-microphones-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 129
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: boundary-spacing

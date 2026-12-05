@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(12,1 · 10⁵).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mn>12,1</mn><mo>⋅</mo><msup><mn>10</mn><mn>5</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{12{,}1\cdot10^5}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        1100
+      correct: true
+    - id: 2
+      text: >-
+        110
+    - id: 3
+      text: >-
+        12 100
+    - id: 4
+      text: >-
+        110 000
+    - id: 5
+      text: >-
+        11 000
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: standard-form
+learning:
+  hint:
+    text: >-
+      Перенеси один множитель 10 к десятичной дроби так, чтобы показатель степени десяти стал чётным.
+explanation:
+  text: |
+    Показатель 5 нечётный. Перенесём один множитель 10 к дроби: 12,1 · 10 = 121.
+
+    12,1 · 10⁵ = 12,1 · 10 · 10⁴ = 121 · 10⁴
+
+    Показатель 4 чётный: 10⁴ = (10²)². Корень из произведения равен произведению корней:
+
+    √(12,1 · 10⁵) = √(121 · 10⁴) =
+
+    = √121 · √((10²)²) =
+
+    = 11 · 10² = 1100
+
+    Ответ: А. 1100.
+  html: |
+    <p>Показатель 5 нечётный. Перенесём один множитель 10 к дроби: <math><semantics><mrow><mn>12,1</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">12{,}1\cdot10=121</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>12,1</mn><mo>⋅</mo><msup><mn>10</mn><mn>5</mn></msup><mo>=</mo><mn>12,1</mn><mo>⋅</mo><mn>10</mn><mo>⋅</mo><msup><mn>10</mn><mn>4</mn></msup><mo>=</mo><mn>121</mn><mo>⋅</mo><msup><mn>10</mn><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">12{,}1\cdot10^5=12{,}1\cdot10\cdot10^4=121\cdot10^4</annotation></semantics></math></p>
+    <p>Показатель 4 чётный: <math><semantics><mrow><msup><mn>10</mn><mn>4</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>10</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">10^4=(10^2)^2</annotation></semantics></math>. Корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>12,1</mn><mo>⋅</mo><msup><mn>10</mn><mn>5</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>121</mn><mo>⋅</mo><msup><mn>10</mn><mn>4</mn></msup></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{12{,}1\cdot10^5}=\sqrt{121\cdot10^4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>121</mn></msqrt><mo>⋅</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>10</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{121}\cdot\sqrt{(10^2)^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>11</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>1100</mn></mrow><annotation encoding="application/x-tex">=11\cdot10^2=1100</annotation></semantics></math></p>
+    <p>Ответ: А. 1100.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 112
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-powers-of-ten'

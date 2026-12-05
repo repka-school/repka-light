@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Вынеси за знак корня наибольший возможный множитель: √432.
+  html: |
+    <p>Вынеси за знак корня наибольший возможный множитель: <math><semantics><msqrt><mn>432</mn></msqrt><annotation encoding="application/x-tex">\sqrt{432}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        6√12
+    - id: 2
+      text: >-
+        144√3
+    - id: 3
+      text: >-
+        4√27
+    - id: 4
+      text: >-
+        12√3
+      correct: true
+    - id: 5
+      text: >-
+        3√12
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: primes-factorization
+learning:
+  hint:
+    text: >-
+      Разложи подкоренное число на простые множители и собери из них квадрат побольше.
+explanation:
+  text: |
+    Разложим 432 на простые множители:
+
+    432 = 2⁴ · 3³ = 2⁴ · 3² · 3
+
+    Наибольший квадрат в этом произведении: 2⁴ · 3² = 144 = 12². Остаток — один множитель 3.
+
+    √432 = √(144 · 3) =
+
+    = √144 · √3 = 12√3
+
+    У числа 3 нет множителя-квадрата, кроме 1, поэтому вынесенный множитель 12 — наибольший.
+
+    Ответ: Г. 12√3.
+
+    Проверка: (12√3)² = 144 · 3 = 432.
+  html: |
+    <p>Разложим 432 на простые множители:</p>
+    <p><math><semantics><mrow><mn>432</mn><mo>=</mo><msup><mn>2</mn><mn>4</mn></msup><mo>⋅</mo><msup><mn>3</mn><mn>3</mn></msup><mo>=</mo><msup><mn>2</mn><mn>4</mn></msup><mo>⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo>⋅</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">432=2^4\cdot3^3=2^4\cdot3^2\cdot3</annotation></semantics></math></p>
+    <p>Наибольший квадрат в этом произведении: <math><semantics><mrow><msup><mn>2</mn><mn>4</mn></msup><mo>⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>144</mn><mo>=</mo><msup><mn>12</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^4\cdot3^2=144=12^2</annotation></semantics></math>. Остаток — один множитель 3.</p>
+    <p><math><semantics><mrow><msqrt><mn>432</mn></msqrt><mo>=</mo><msqrt><mrow><mn>144</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{432}=\sqrt{144\cdot3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>144</mn></msqrt><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo><mn>12</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{144}\cdot\sqrt{3}=12\sqrt{3}</annotation></semantics></math></p>
+    <p>У числа 3 нет множителя-квадрата, кроме 1, поэтому вынесенный множитель 12 — наибольший.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mn>12</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">12\sqrt{3}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>12</mn><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>144</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>432</mn></mrow><annotation encoding="application/x-tex">(12\sqrt{3})^2=144\cdot3=432</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 125
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-number'

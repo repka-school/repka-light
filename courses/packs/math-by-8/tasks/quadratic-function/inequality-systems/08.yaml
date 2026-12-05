@@ -1,0 +1,79 @@
+status: active
+question:
+  text: 'Даны функции p(x) = (x + 6)(x − 4) и q(x) = 1 − 2x. При каких x значение p(x) неположительно, а значение q(x) положительно?
+
+    '
+  html: <p>Даны функции <math><semantics><mrow><mi>p</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">p(x)=(x+6)(x-4)</annotation></semantics></math> и <math><semantics><mrow><mi>q</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">q(x)=1-2x</annotation></semantics></math>. При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значение <math><semantics><mrow><mi>p</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">p(x)</annotation></semantics></math> неположительно, а значение <math><semantics><mrow><mi>q</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">q(x)</annotation></semantics></math> положительно?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−6; 0,5)
+  - id: 2
+    text: x ∈ [−6; 0,5)
+    correct: true
+  - id: 3
+    text: x ∈ [−6; 0,5]
+  - id: 4
+    text: x ∈ (0,5; 4]
+  - id: 5
+    text: x ∈ [−6; 4]
+explanation:
+  text: |
+    Нули функции p равны −6 и 4. Ветви её графика направлены вверх, поэтому на оси Ox и ниже неё лежат точки с абсциссами x ∈ [−6; 4].
+
+    Для прямой нужны точки выше оси Ox:
+
+    1 − 2x > 0
+
+    1 > 2x
+
+    x < 0,5.
+
+    На трёх осях отмечены решения: I — [−6; 4], II — (−∞; 0,5), двойная штриховка — [−6; 0,5). Точка −6 закрашена, 0,5 пуста.
+
+    На общей части обеих штриховок x ∈ [−6; 0,5).
+
+    Ответ: Б. x ∈ [−6; 0,5).
+
+    Проверка: при x = −6 имеем p(−6) = 0 и q(−6) = 1 + 12 = 13 > 0. При x = 0,5 значение q(0,5) = 1 − 1 = 0 исключает правый конец.
+  html: '<p>Нули функции <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> равны <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math> и <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>. Ветви её графика направлены вверх, поэтому на оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> и ниже неё лежат точки с абсциссами <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-6;4]</annotation></semantics></math>.</p>
+
+    <p>Для прямой нужны точки выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>:</p>
+
+    <p><math><semantics><mrow><mn>1</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1-2x&gt;0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>1</mn><mo>&gt;</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">1&gt;2x</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">x&lt;0{,}5</annotation></semantics></math>.</p>
+
+    <p><img src="images/inequality-systems-08-solution.png" alt="На трёх осях отмечены решения: I — [−6; 4], II — (−∞; 0,5), двойная штриховка — [−6; 0,5). Точка −6 закрашена, 0,5 пуста."></p>
+
+    <p>На общей части обеих штриховок <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>0,5</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in[-6;0{,}5)</annotation></semantics></math>.</p>
+
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>0,5</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in[-6;0{,}5)</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> имеем <math><semantics><mrow><mi>p</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p(-6)=0</annotation></semantics></math> и <math><semantics><mrow><mi>q</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>13</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q(-6)=1+12=13&gt;0</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">x=0{,}5</annotation></semantics></math> значение <math><semantics><mrow><mi>q</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q(0{,}5)=1-1=0</annotation></semantics></math> исключает правый конец.</p>'
+  images:
+  - file: images/inequality-systems-08-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: linear-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems:theory-signs
+  hint:
+    text: Запиши нужный знак каждой функции и реши оба неравенства по отдельности.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems
+    type: joint-function-signs
+  number: 193

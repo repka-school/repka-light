@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |-
+    Площадь прямоугольной танцплощадки равна 98 м². Её длина вдвое больше ширины. Вдоль всей границы хотят уложить световой шнур в один ряд. Есть 38 м шнура. Сколько метров шнура останется или не хватит?
+  html: |-
+    <p>Площадь прямоугольной танцплощадки равна 98 м². Её длина вдвое больше ширины. Вдоль всей границы хотят уложить световой шнур в один ряд. Есть 38 м шнура. Сколько метров шнура останется или не хватит?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      Останется 17 м
+  - id: 2
+    text: >-
+      Останется 10 м
+  - id: 3
+    text: >-
+      Не хватит 18 м
+  - id: 4
+    text: >-
+      Не хватит 4 м
+    correct: true
+  - id: 5
+    text: >-
+      Не хватит 46 м
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory
+  hint:
+    text: |-
+      Найди ширину через площадь и отношение сторон. Подумай, сколько длин и сколько ширин включает один обход границы.
+explanation:
+  text: |
+    Пусть x м — ширина площадки. Тогда её длина равна 2x м.
+
+    По условию площадь равна 98 м²: x · 2x = 98
+
+    2x² = 98
+
+    x² = 49
+
+    x₁ = −7
+
+    x₂ = 7
+
+    Ширина положительна, поэтому x₁ не подходит. Ширина площадки 7 м, длина 2 · 7 = 14 м.
+
+    Шнур в один ряд по всей границе — это периметр: 2 · (7 + 14) = 42 м. Есть только 38 м, поэтому не хватит 42 − 38 = 4 м.
+
+    Ответ: Г. Не хватит 4 м.
+
+    Проверка: 7 · 14 = 98 м², 14 = 2 · 7.
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> м — ширина площадки. Тогда её длина равна <math><semantics><mrow><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">2x</annotation></semantics></math> м.</p>
+    <p>По условию площадь равна 98 м²: <math><semantics><mrow><mi>x</mi><mo>⋅</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>98</mn></mrow><annotation encoding="application/x-tex">x\cdot2x=98</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>98</mn></mrow><annotation encoding="application/x-tex">2x^2=98</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">x^2=49</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_1=-7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_2=7</annotation></semantics></math></p>
+    <p>Ширина положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Ширина площадки 7 м, длина <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">2\cdot7=14</annotation></semantics></math> м.</p>
+    <p>Шнур в один ряд по всей границе — это периметр: <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">2\cdot(7+14)=42</annotation></semantics></math> м. Есть только 38 м, поэтому не хватит <math><semantics><mrow><mn>42</mn><mo>−</mo><mn>38</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">42-38=4</annotation></semantics></math> м.</p>
+    <p>Ответ: Г. Не хватит 4 м.</p>
+    <p>Проверка: <math><semantics><mrow><mn>7</mn><mo>⋅</mo><mn>14</mn><mo>=</mo><mn>98</mn></mrow><annotation encoding="application/x-tex">7\cdot14=98</annotation></semantics></math> м², <math><semantics><mrow><mn>14</mn><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">14=2\cdot7</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 128
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: perimeter-resources

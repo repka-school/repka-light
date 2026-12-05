@@ -1,0 +1,90 @@
+status: active
+question:
+  text: |-
+    У маленькой прямоугольной этикетки длина на 5 мм больше ширины. Большая этикетка на 9 мм шире маленькой и на 5 мм длиннее. Площадь большой этикетки вдвое больше площади маленькой. Какова их общая площадь?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      300 мм²
+  - id: 2
+    text: >-
+      900 мм²
+    correct: true
+  - id: 3
+    text: >-
+      600 мм²
+  - id: 4
+    text: >-
+      1200 мм²
+  - id: 5
+    text: >-
+      450 мм²
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory-parts
+  hint:
+    text: |-
+      Обозначь ширину маленькой этикетки буквой и вырази через неё стороны большой.
+explanation:
+  text: |
+    Пусть x мм — ширина маленькой этикетки. Выразим через x стороны и площади обеих этикеток:
+
+    Этикетка | Ширина, мм | Длина, мм | Площадь, мм²
+    маленькая | x | x + 5 | x(x + 5)
+    большая | x + 9 | x + 10 | (x + 9)(x + 10)
+
+    По условию площадь большой вдвое больше: (x + 9)(x + 10) = 2x(x + 5)
+
+    x² + 19x + 90 = 2x² + 10x
+
+    x² − 9x − 90 = 0
+
+    D = (−9)² − 4 · 1 · (−90) =
+
+    = 81 + 360 = 441 = 21²
+
+    x₁ = (9 − 21)/2 = −6
+
+    x₂ = (9 + 21)/2 = 15
+
+    Ширина положительна, поэтому x₁ не подходит. Маленькая этикетка 15 мм на 20 мм, её площадь 15 · 20 = 300 мм².
+
+    Большая занимает две такие площади, вместе этикетки — три: 3 · 300 = 900 мм².
+
+    Ответ: Б. 900 мм².
+
+    Проверка: большая этикетка 24 мм на 25 мм, 24 · 25 = 600 = 2 · 300 мм²; 300 + 600 = 900 мм².
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> мм — ширина маленькой этикетки. Выразим через <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> стороны и площади обеих этикеток:</p>
+    <table><tr><th>Этикетка</th><th>Ширина, мм</th><th>Длина, мм</th><th>Площадь, мм²</th></tr><tr><td>маленькая</td><td><math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></td><td><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x+5</annotation></semantics></math></td><td><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x(x+5)</annotation></semantics></math></td></tr><tr><td>большая</td><td><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x+9</annotation></semantics></math></td><td><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x+10</annotation></semantics></math></td><td><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x+9)(x+10)</annotation></semantics></math></td></tr></table>
+    <p>По условию площадь большой вдвое больше: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x+9)(x+10)=2x(x+5)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>19</mn><mi>x</mi><mo>+</mo><mn>90</mn><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">x^2+19x+90=2x^2+10x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi>x</mi><mo>−</mo><mn>90</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-9x-90=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>90</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-9)^2-4\cdot1\cdot(-90)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>81</mn><mo>+</mo><mn>360</mn><mo>=</mo><mn>441</mn><mo>=</mo><msup><mn>21</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=81+360=441=21^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>9</mn><mo>−</mo><mn>21</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{9-21}{2}=-6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>9</mn><mo>+</mo><mn>21</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{9+21}{2}=15</annotation></semantics></math></p>
+    <p>Ширина положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Маленькая этикетка 15 мм на 20 мм, её площадь <math><semantics><mrow><mn>15</mn><mo>⋅</mo><mn>20</mn><mo>=</mo><mn>300</mn></mrow><annotation encoding="application/x-tex">15\cdot20=300</annotation></semantics></math> мм².</p>
+    <p>Большая занимает две такие площади, вместе этикетки — три: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>300</mn><mo>=</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">3\cdot300=900</annotation></semantics></math> мм².</p>
+    <p>Ответ: Б. 900 мм².</p>
+    <p>Проверка: большая этикетка 24 мм на 25 мм, <math><semantics><mrow><mn>24</mn><mo>⋅</mo><mn>25</mn><mo>=</mo><mn>600</mn><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>300</mn></mrow><annotation encoding="application/x-tex">24\cdot25=600=2\cdot300</annotation></semantics></math> мм²; <math><semantics><mrow><mn>300</mn><mo>+</mo><mn>600</mn><mo>=</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">300+600=900</annotation></semantics></math> мм².</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: linked-rectangles
+  number: 133

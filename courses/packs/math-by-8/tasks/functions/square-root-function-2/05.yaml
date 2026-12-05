@@ -1,0 +1,53 @@
+status: active
+question:
+  text: |
+    Какая цепочка верно сравнивает 4√3 с √46?
+  html: |
+    <p>Какая цепочка верно сравнивает <math><semantics><mrow><mn>4</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">4\sqrt{3}</annotation></semantics></math> с <math><semantics><msqrt><mn>46</mn></msqrt><annotation encoding="application/x-tex">\sqrt{46}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: 4√3 = √12 < √46
+  - id: 2
+    text: 4√3 = √48 < √46
+  - id: 3
+    text: 4√3 = √48 > √46
+    correct: true
+  - id: 4
+    text: 4√3 = √19 < √46
+  - id: 5
+    text: 4√3 = √144 > √46
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory
+  hint:
+    text: Как меняется множитель перед корнем, когда его вносят под знак корня?
+explanation:
+  text: |
+    Внесём положительный множитель под знак корня.
+
+    4√3 = √(4² · 3) = √48.
+
+    Так как 48 > 46, то √48 > √46.
+
+    Ответ: В. 4√3 = √48 > √46.
+  html: |
+    <p>Внесём положительный множитель под знак корня.</p>
+    <p><math><semantics><mrow><mn>4</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><msqrt><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>⋅</mo><mn>3</mn></mrow></msqrt><mo>=</mo><msqrt><mn>48</mn></msqrt></mrow><annotation encoding="application/x-tex">4\sqrt{3}=\sqrt{4^2\cdot3}=\sqrt{48}</annotation></semantics></math>.</p>
+    <p>Так как <math><semantics><mrow><mn>48</mn><mo>&gt;</mo><mn>46</mn></mrow><annotation encoding="application/x-tex">48&gt;46</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mn>48</mn></msqrt><mo>&gt;</mo><msqrt><mn>46</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{48}&gt;\sqrt{46}</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mrow><mn>4</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><msqrt><mn>48</mn></msqrt><mo>&gt;</mo><msqrt><mn>46</mn></msqrt></mrow><annotation encoding="application/x-tex">4\sqrt{3}=\sqrt{48}&gt;\sqrt{46}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-compare-numbers
+  number: 66

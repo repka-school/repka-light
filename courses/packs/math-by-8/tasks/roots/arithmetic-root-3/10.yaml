@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Газон имеет форму прямоугольника площадью 735 м². Его ширина составляет 60 % длины. Найди периметр газона.
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        56 м
+    - id: 2
+      text: >-
+        67,2 м
+    - id: 3
+      text: >-
+        784 м
+    - id: 4
+      text: >-
+        112 м
+      correct: true
+    - id: 5
+      text: >-
+        84 м
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: area-perimeter
+  - subject: math
+    concept: percent-ratio
+learning:
+  hint:
+    text: >-
+      Запиши 60 % несократимой дробью. Раздели длину на столько равных частей, каков знаменатель, и разрежь газон на равные квадраты.
+explanation:
+  text: |
+    Ширина составляет 60 %, то есть 60/100 = 3/5 длины.
+
+    Разделим длину на 5 равных частей. В ширине таких частей 3, поэтому газон делится на 5 · 3 = 15 равных квадратов. Пусть a м — сторона одного квадрата.
+
+    Прямоугольник разрезан штриховыми линиями на 15 равных квадратов: 5 по длине и 3 по ширине. Сторона одного квадрата a, длина 5a, ширина 3a.
+
+    Площадь одного квадрата — 735 : 15 = 49 м², поэтому a² = 49.
+
+    Так как 7 ≥ 0 и 7² = 49, то a = √49 = 7.
+
+    Длина: 5 · 7 = 35 м, ширина: 3 · 7 = 21 м.
+
+    P = 2 · (35 + 21) =
+
+    = 2 · 56 = 112
+
+    Ответ: Г. 112 м.
+
+    Проверка: площадь 35 · 21 = 735 м², и 21 : 35 = 0,6, то есть ширина составляет 60 % длины.
+  html: |
+    <p>Ширина составляет 60 %, то есть <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>60</mn><mn>100</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{60}{100}=\dfrac{3}{5}</annotation></semantics></math> длины.</p>
+    <p>Разделим длину на 5 равных частей. В ширине таких частей 3, поэтому газон делится на <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">5\cdot3=15</annotation></semantics></math> равных квадратов. Пусть <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> м — сторона одного квадрата.</p>
+    <p><img src="images/arithmetic-root-3-lawn-solution.png" alt="Прямоугольник разрезан штриховыми линиями на 15 равных квадратов: 5 по длине и 3 по ширине. Сторона одного квадрата a, длина 5a, ширина 3a."></p>
+    <p>Площадь одного квадрата — <math><semantics><mrow><mn>735</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>15</mn><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">735:15=49</annotation></semantics></math> м², поэтому <math><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">a^2=49</annotation></semantics></math>.</p>
+    <p>Так как <math><semantics><mrow><mn>7</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">7^2=49</annotation></semantics></math>, то <math><semantics><mrow><mi>a</mi><mo>=</mo><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">a=\sqrt{49}=7</annotation></semantics></math>.</p>
+    <p>Длина: <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">5\cdot7=35</annotation></semantics></math> м, ширина: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">3\cdot7=21</annotation></semantics></math> м.</p>
+    <p><math><semantics><mrow><mi>P</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>35</mn><mo>+</mo><mn>21</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">P=2\cdot(35+21)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>56</mn><mo>=</mo><mn>112</mn></mrow><annotation encoding="application/x-tex">=2\cdot56=112</annotation></semantics></math></p>
+    <p>Ответ: Г. 112 м.</p>
+    <p>Проверка: площадь <math><semantics><mrow><mn>35</mn><mo>⋅</mo><mn>21</mn><mo>=</mo><mn>735</mn></mrow><annotation encoding="application/x-tex">35\cdot21=735</annotation></semantics></math> м², и <math><semantics><mrow><mn>21</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>35</mn><mo>=</mo><mn>0,6</mn></mrow><annotation encoding="application/x-tex">21:35=0{,}6</annotation></semantics></math>, то есть ширина составляет 60 % длины.</p>
+  images:
+    - file: images/arithmetic-root-3-lawn-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 53
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'area-to-side-word'

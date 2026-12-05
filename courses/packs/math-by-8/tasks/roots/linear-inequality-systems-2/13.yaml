@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Найди наименьшее целое решение системы 5x + 26 > 0 и 3x ≤ −6
+  html: |
+    <p>Найди наименьшее целое решение системы <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>26</mn><mo>&gt;</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>3</mn><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}5x+26&gt;0\\3x\le-6\end{cases}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −5
+    correct: true
+  - id: 2
+    text: >-
+      −6
+  - id: 3
+    text: >-
+      −26
+  - id: 4
+    text: >-
+      5
+  - id: 5
+    text: >-
+      −2
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сравни левую границу с двумя ближайшими целыми числами.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory
+  - math-by-8:roots:linear-inequality-systems-2:theory-integers
+explanation:
+  text: |
+    Из первого неравенства:
+
+    5x > −26
+
+    x > −26/5
+
+    −26/5 = −5,2
+
+    Во втором неравенстве разделим обе части на 3: x ≤ −2.
+
+    Между пустой точкой −5,2 и закрашенной точкой −2 штриховка двойная. Деление −5 чуть правее левой границы.
+
+    Так как −6 < −5,2 < −5, первое целое справа от −5,2 равно −5. Оно входит в (−5,2; −2].
+
+    Ответ: А. −5.
+
+    Проверка: при x = −5 левая часть первого неравенства равна 5 · (−5) + 26 = −25 + 26 = 1 > 0, а 3 · (−5) = −15 ≤ −6.
+  html: |
+    <p>Из первого неравенства:</p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">5x&gt;-26</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>26</mn><mn>5</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x&gt;-\dfrac{26}{5}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>26</mn><mn>5</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5,2</mn></mrow><annotation encoding="application/x-tex">-\dfrac{26}{5}=-5{,}2</annotation></semantics></math></p>
+    <p>Во втором неравенстве разделим обе части на <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>: <math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x\le-2</annotation></semantics></math>.</p>
+    <p><img src="images/linear-inequality-systems-2-13-solution.png" alt="Между пустой точкой −5,2 и закрашенной точкой −2 штриховка двойная. Деление −5 чуть правее левой границы."></p>
+    <p>Так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5,2</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-6&lt;-5{,}2&lt;-5</annotation></semantics></math>, первое целое справа от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5,2</mn></mrow><annotation encoding="application/x-tex">-5{,}2</annotation></semantics></math> равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math>. Оно входит в <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5,2</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-5{,}2;-2]</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math> левая часть первого неравенства равна <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>26</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>25</mn><mo>+</mo><mn>26</mn><mo>=</mo><mn>1</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5\cdot(-5)+26=-25+26=1&gt;0</annotation></semantics></math>, а <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">3\cdot(-5)=-15\le-6</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-2-13-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-extreme-integer
+  number: 293

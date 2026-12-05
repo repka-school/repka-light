@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Прямоугольную грядку обнесли по краю бортиком из досок. Длина всего бортика 20 м, одна сторона грядки равна √47 м. Найди площадь грядки (в м²).
+  html: |
+    <p>Прямоугольную грядку обнесли по краю бортиком из досок. Длина всего бортика 20 м, одна сторона грядки равна <math><semantics><msqrt><mn>47</mn></msqrt><annotation encoding="application/x-tex">\sqrt{47}</annotation></semantics></math> м. Найди площадь грядки (в м²).</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        20√47 − 47
+    - id: 2
+      text: >-
+        9√47
+    - id: 3
+      text: >-
+        10√47 − 47
+      correct: true
+    - id: 4
+      text: >-
+        10√47 − 23,5
+    - id: 5
+      text: >-
+        10√47
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: area-perimeter
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory-brackets
+  hint:
+    text: >-
+      Бортик идёт вдоль всех четырёх сторон грядки. Найди вторую сторону: две соседние стороны вместе составляют половину длины бортика.
+explanation:
+  text: |
+    Бортик идёт вдоль всех четырёх сторон грядки, поэтому его длина — периметр прямоугольника. Две соседние стороны вместе составляют половину периметра: 20 : 2 = 10 (м).
+
+    Вторая сторона равна (10 − √47) м.
+
+    S = √47(10 − √47) =
+
+    = 10√47 − √47 · √47 =
+
+    = 10√47 − 47
+
+    Ответ: В. (10√47 − 47) м².
+
+    Проверка: длина бортика 2(√47 + 10 − √47) = 2 · 10 = 20 (м).
+  html: |
+    <p>Бортик идёт вдоль всех четырёх сторон грядки, поэтому его длина — периметр прямоугольника. Две соседние стороны вместе составляют половину периметра: <math><semantics><mrow><mn>20</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">20:2=10</annotation></semantics></math> (м).</p>
+    <p>Вторая сторона равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>−</mo><msqrt><mn>47</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(10-\sqrt{47})</annotation></semantics></math> м.</p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><msqrt><mn>47</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>−</mo><msqrt><mn>47</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">S=\sqrt{47}(10-\sqrt{47})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>10</mn><msqrt><mn>47</mn></msqrt><mo>−</mo><msqrt><mn>47</mn></msqrt><mo>⋅</mo><msqrt><mn>47</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=10\sqrt{47}-\sqrt{47}\cdot\sqrt{47}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>10</mn><msqrt><mn>47</mn></msqrt><mo>−</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">=10\sqrt{47}-47</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><msqrt><mn>47</mn></msqrt><mo>−</mo><mn>47</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(10\sqrt{47}-47)</annotation></semantics></math> м².</p>
+    <p>Проверка: длина бортика <math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>47</mn></msqrt><mo>+</mo><mn>10</mn><mo>−</mo><msqrt><mn>47</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">2(\sqrt{47}+10-\sqrt{47})=2\cdot10=20</annotation></semantics></math> (м).</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 168
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'perimeter-area'

@@ -1,0 +1,61 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Найдём произведение (√31 + √2)(√31 − √2).
+
+    Скобки различаются только знаком между слагаемыми. Применим формулу разности квадратов:
+
+    (√31 + √2)(√31 − √2) =
+
+    = (√31)² − (√2)² = 31 − 2 = 29
+
+    Формула (a + b)(a − b) = a² − b² действует и тогда, когда вместо a и b стоят корни. При раскрытии скобок появляются −ab и +ab. Их сумма равна нулю.
+
+    Если умножить сумму на саму себя, получится квадрат суммы: (a + b)² = a² + 2ab + b². При умножении ab встречается дважды с одним знаком:
+
+    (√31 + √2)² =
+
+    = (√31)² + 2√31 · √2 + (√2)² =
+
+    = 31 + 2√62 + 2 = 33 + 2√62
+
+    В квадрате разности оба произведения имеют знак минус: (a − b)² = a² − 2ab + b².
+
+    Если скобки разные и под формулу не подходят, умножим каждый член первой скобки на каждый член второй, затем приведём подобные:
+
+    (√31 + √2)(√31 + 2√2) =
+
+    = 31 + 2√62 + √62 + 2 · 2 =
+
+    = 31 + 4 + (2 + 1)√62 = 35 + 3√62
+
+    Обрати внимание: знак минус в квадрате разности стоит у удвоенного произведения. Квадрат вычитаемого прибавляется.
+
+    Запомни: перед раскрытием скобок проверь, одинаковы ли они или различаются только знаком между слагаемыми.
+  html: |
+    <p>Задача. Найдём произведение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>+</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>−</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(\sqrt{31}+\sqrt{2})(\sqrt{31}-\sqrt{2})</annotation></semantics></math>.</p>
+    <p>Скобки различаются только знаком между слагаемыми. Применим формулу разности квадратов:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>+</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>−</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{31}+\sqrt{2})(\sqrt{31}-\sqrt{2})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>31</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">=(\sqrt{31})^2-(\sqrt{2})^2=31-2=29</annotation></semantics></math></p>
+    <p>Формула <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(a+b)(a-b)=a^2-b^2</annotation></semantics></math> действует и тогда, когда вместо <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> стоят корни. При раскрытии скобок появляются <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">-ab</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">+</mo><mi>a</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">+ab</annotation></semantics></math>. Их сумма равна нулю.</p>
+    <p>Если умножить сумму на саму себя, получится квадрат суммы: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(a+b)^2=a^2+2ab+b^2</annotation></semantics></math>. При умножении <math><semantics><mrow><mi>a</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">ab</annotation></semantics></math> встречается дважды с одним знаком:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>+</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{31}+\sqrt{2})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><msqrt><mn>31</mn></msqrt><mo>⋅</mo><msqrt><mn>2</mn></msqrt><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(\sqrt{31})^2+2\sqrt{31}\cdot\sqrt{2}+(\sqrt{2})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>31</mn><mo>+</mo><mn>2</mn><msqrt><mn>62</mn></msqrt><mo>+</mo><mn>2</mn><mo>=</mo><mn>33</mn><mo>+</mo><mn>2</mn><msqrt><mn>62</mn></msqrt></mrow><annotation encoding="application/x-tex">=31+2\sqrt{62}+2=33+2\sqrt{62}</annotation></semantics></math></p>
+    <p>В квадрате разности оба произведения имеют знак минус: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(a-b)^2=a^2-2ab+b^2</annotation></semantics></math>.</p>
+    <p>Если скобки разные и под формулу не подходят, умножим каждый член первой скобки на каждый член второй, затем приведём подобные:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>+</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{31}+\sqrt{2})(\sqrt{31}+2\sqrt{2})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>31</mn><mo>+</mo><mn>2</mn><msqrt><mn>62</mn></msqrt><mo>+</mo><msqrt><mn>62</mn></msqrt><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=31+2\sqrt{62}+\sqrt{62}+2\cdot2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>31</mn><mo>+</mo><mn>4</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>62</mn></msqrt><mo>=</mo><mn>35</mn><mo>+</mo><mn>3</mn><msqrt><mn>62</mn></msqrt></mrow><annotation encoding="application/x-tex">=31+4+(2+1)\sqrt{62}=35+3\sqrt{62}</annotation></semantics></math></p>
+    <p>Обрати внимание: знак минус в квадрате разности стоит у удвоенного произведения. Квадрат вычитаемого прибавляется.</p>
+    <p>Запомни: перед раскрытием скобок проверь, одинаковы ли они или различаются только знаком между слагаемыми.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+learning:
+  title: Разность квадратов и квадрат двучлена с корнями
+  subject: math

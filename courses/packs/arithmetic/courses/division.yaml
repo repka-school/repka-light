@@ -3,6 +3,7 @@ description: Повтори таблицу деления на числа от 2
 cover:
   picture: pairs
 tags:
+  topic: [math]
   grade: [2, 3]
 modules:
   - slug: tables

@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Упрости выражение √((7 − √59)²).
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo>−</mo><msqrt><mn>59</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><annotation encoding="application/x-tex">\sqrt{(7-\sqrt{59})^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7 − √59
+    - id: 2
+      text: >-
+        √59 − 7
+      correct: true
+    - id: 3
+      text: >-
+        √59 + 7
+    - id: 4
+      text: >-
+        √10
+    - id: 5
+      text: >-
+        52
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-4:theory
+  hint:
+    text: >-
+      Сравни квадрат целого числа с числом под внутренним корнем.
+explanation:
+  text: |
+    √((7 − √59)²) = |7 − √59|
+
+    Сравним квадраты: 7² = 49 < 59. Значит, 7 < √59, и разность под знаком модуля отрицательна.
+
+    |7 − √59| = √59 − 7
+
+    Ответ: Б. √59 − 7.
+  html: |
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo>−</mo><msqrt><mn>59</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>7</mn><mo>−</mo><msqrt><mn>59</mn></msqrt><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{(7-\sqrt{59})^2}=|7-\sqrt{59}|</annotation></semantics></math></p>
+    <p>Сравним квадраты: <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mo>&lt;</mo><mn>59</mn></mrow><annotation encoding="application/x-tex">7^2=49&lt;59</annotation></semantics></math>. Значит, <math><semantics><mrow><mn>7</mn><mo>&lt;</mo><msqrt><mn>59</mn></msqrt></mrow><annotation encoding="application/x-tex">7&lt;\sqrt{59}</annotation></semantics></math>, и разность под знаком модуля отрицательна.</p>
+    <p><math><semantics><mrow><mi>|</mi><mn>7</mn><mo>−</mo><msqrt><mn>59</mn></msqrt><mi>|</mi><mo>=</mo><msqrt><mn>59</mn></msqrt><mo>−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">|7-\sqrt{59}|=\sqrt{59}-7</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><msqrt><mn>59</mn></msqrt><mo>−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{59}-7</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 194
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-4'
+    type: 'abs-root-binomial'

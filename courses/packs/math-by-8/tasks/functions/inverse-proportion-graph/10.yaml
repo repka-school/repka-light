@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Какая из точек лежит на графике функции y = −28/x?
+  html: |
+    <p>Какая из точек лежит на графике функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>28</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{28}{x}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        (2; 14)
+    - id: 2
+      text: >-
+        (4; −7)
+      correct: true
+    - id: 3
+      text: >-
+        (−2; 56)
+    - id: 4
+      text: >-
+        (−4; −7)
+    - id: 5
+      text: >-
+        (−56; 2)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Найди произведение координат каждой точки и сравни его с коэффициентом в формуле функции.
+explanation:
+  text: |
+    У каждой точки графика функции y = −28/x произведение координат равно k = −28.
+
+    Из пяти точек произведение −28 только у точки (4; −7):
+
+    4 · (−7) = −28
+
+    Ответ: Б. (4; −7).
+
+    Проверка: y = −28/4 = −7, это ордината точки.
+  html: |
+    <p>У каждой точки графика функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>28</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{28}{x}</annotation></semantics></math> произведение координат равно <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">k=-28</annotation></semantics></math>.</p>
+    <p>Из пяти точек произведение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">-28</annotation></semantics></math> только у точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(4;\ -7)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">4\cdot(-7)=-28</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(4;\ -7)</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>28</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">y=-\dfrac{28}{4}=-7</annotation></semantics></math>, это ордината точки.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 10
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'point-on-graph'

@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |-
+    Выбери все уравнения, для которых можно найти сумму и произведение корней, считая двукратный корень дважды.
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      x² − 13x + 40 = 0
+    correct: true
+  - id: 2
+    text: >-
+      x² + 6x + 13 = 0
+  - id: 3
+    text: >-
+      x² − 6x + 9 = 0
+    correct: true
+  - id: 4
+    text: >-
+      2x² + 18 = 0
+  - id: 5
+    text: >-
+      3x² − 18x = 0
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta:theory
+  hint:
+    text: |-
+      Как по знаку дискриминанта узнать, есть ли у уравнения корни? Если свободного члена нет, проверь, какое число сразу обращает левую часть в ноль.
+explanation:
+  text: |
+    Сумму и произведение корней можно найти, когда корни есть, то есть при D ≥ 0. При D = 0 один и тот же корень входит в обе формулы Виета дважды.
+
+    Для уравнения А дискриминант D = (−13)² − 4 · 1 · 40 = 169 − 160 = 9. Так как D > 0, у уравнения два корня.
+
+    Для уравнения Б D = 6² − 4 · 1 · 13 = 36 − 52 = −16. Так как D < 0, корней нет.
+
+    Для уравнения В D = (−6)² − 4 · 1 · 9 = 36 − 36 = 0. Так как D = 0, у уравнения один двукратный корень.
+
+    В уравнении Г x² = −9, а квадрат числа не бывает отрицательным. Корней нет.
+
+    В уравнении Д вынесем 3x за скобки: 3x(x − 6) = 0. Первый множитель обращается в нуль при x = 0, второй — при x = 6, это корни уравнения Д.
+
+    Ответ: А, В, Д. Уравнения x² − 13x + 40 = 0, x² − 6x + 9 = 0 и 3x² − 18x = 0.
+  html: |
+    <p>Сумму и произведение корней можно найти, когда корни есть, то есть при <math><semantics><mrow><mi>D</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D\ge0</annotation></semantics></math>. При <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math> один и тот же корень входит в обе формулы Виета дважды.</p>
+    <p>Для уравнения А дискриминант <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>40</mn><mo>=</mo><mn>169</mn><mo>−</mo><mn>160</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">D=(-13)^2-4\cdot1\cdot40=169-160=9</annotation></semantics></math>. Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, у уравнения два корня.</p>
+    <p>Для уравнения Б <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>6</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>13</mn><mo>=</mo><mn>36</mn><mo>−</mo><mn>52</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">D=6^2-4\cdot1\cdot13=36-52=-16</annotation></semantics></math>. Так как <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>, корней нет.</p>
+    <p>Для уравнения В <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>36</mn><mo>−</mo><mn>36</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=(-6)^2-4\cdot1\cdot9=36-36=0</annotation></semantics></math>. Так как <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>, у уравнения один двукратный корень.</p>
+    <p>В уравнении Г <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x^2=-9</annotation></semantics></math>, а квадрат числа не бывает отрицательным. Корней нет.</p>
+    <p>В уравнении Д вынесем <math><semantics><mrow><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">3x</annotation></semantics></math> за скобки: <math><semantics><mrow><mn>3</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x(x-6)=0</annotation></semantics></math>. Первый множитель обращается в нуль при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>, второй — при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math>, это корни уравнения Д.</p>
+    <p>Ответ: А, В, Д. Уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>40</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-13x+40=0</annotation></semantics></math>, <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-6x+9=0</annotation></semantics></math> и <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x^2-18x=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 66
+  extra:
+    topic: quadratic-equations
+    lesson: vieta
+    type: choose-real

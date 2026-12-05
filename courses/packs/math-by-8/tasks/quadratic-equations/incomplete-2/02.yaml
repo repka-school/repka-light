@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Реши уравнение:
+
+    (2x² − 5x)/6 = (x² + 4x)/9
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><mfrac><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi></mrow><mn>6</mn></mfrac><mo>=</mo><mfrac><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi></mrow><mn>9</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{2x^2-5x}{6}=\frac{x^2+4x}{9}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = 0; x = 7/4
+    - id: 2
+      text: >-
+        x = 0; x = 23/8
+    - id: 3
+      text: >-
+        x = 0; x = 4/23
+    - id: 4
+      text: >-
+        x = 23/4
+    - id: 5
+      text: >-
+        x = 0; x = 23/4
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: factoring
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory
+  hint:
+    text: >-
+      Найди общий знаменатель двух дробей.
+explanation:
+  text: |
+    Умножим обе части на 18: 3(2x² − 5x) = 2(x² + 4x)
+
+    6x² − 15x = 2x² + 8x
+
+    4x² − 23x = 0
+
+    Вынесем x за скобки: x(4x − 23) = 0
+
+    x = 0 или 4x − 23 = 0
+
+    x₁ = 0
+
+    4x = 23
+
+    x₂ = 23/4
+
+    Ответ: Д. x = 0; x = 23/4.
+
+    Проверка: при x = 23/4 левая часть равна (2 · (23/4)² − 5 · (23/4)) : 6 = (529/8 − 230/8) : 6 = 299/48, правая — ((23/4)² + 4 · (23/4)) : 9 = (529/16 + 368/16) : 9 = 299/48.
+  html: |
+    <p>Умножим обе части на 18: <math><semantics><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">3(2x^2-5x)=2(x^2+4x)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>15</mn><mi>x</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">6x^2-15x=2x^2+8x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>23</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-23x=0</annotation></semantics></math></p>
+    <p>Вынесем <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> за скобки: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(4x-23)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> или <math><semantics><mrow><mn>4</mn><mi>x</mi><mo>−</mo><mn>23</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x-23=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x_1=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mi>x</mi><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">4x=23</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>23</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_2=\dfrac{23}{4}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>23</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{23}{4}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>23</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{23}{4}</annotation></semantics></math> левая часть равна <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>23</mn><mn>4</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>5</mn><mo>⋅</mo><mfrac><mn>23</mn><mn>4</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>6</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>529</mn><mn>8</mn></mfrac><mo>−</mo><mfrac><mn>230</mn><mn>8</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>6</mn><mo>=</mo><mfrac><mn>299</mn><mn>48</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(2\cdot\left(\frac{23}{4}\right)^2-5\cdot\frac{23}{4}\right):6=\left(\frac{529}{8}-\frac{230}{8}\right):6=\frac{299}{48}</annotation></semantics></math>, правая — <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>23</mn><mn>4</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>⋅</mo><mfrac><mn>23</mn><mn>4</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>9</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>529</mn><mn>16</mn></mfrac><mo>+</mo><mfrac><mn>368</mn><mn>16</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>9</mn><mo>=</mo><mfrac><mn>299</mn><mn>48</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\left(\frac{23}{4}\right)^2+4\cdot\frac{23}{4}\right):9=\left(\frac{529}{16}+\frac{368}{16}\right):9=\frac{299}{48}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 14
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'clear-numeric-denominators'

@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Найди абсциссу вершины параболы y = (x + 8 + √6)(x + 8 − √6).
+  html: |
+    <p>Найди абсциссу вершины параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>+</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo>−</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=(x+8+\sqrt{6})(x+8-\sqrt{6})</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −8
+      correct: true
+    - id: 2
+      text: >-
+        8
+    - id: 3
+      text: >-
+        −16
+    - id: 4
+      text: >-
+        √6
+    - id: 5
+      text: >-
+        −6
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: symmetry
+learning:
+  theory:
+    - math-by-8:quadratic-function:forms:theory-zeros
+  hint:
+    text: >-
+      Приравняй к нулю сначала первый множитель, затем второй.
+explanation:
+  text: |
+    Приравняем каждый множитель к нулю:
+
+    x + 8 + √6 = 0, x₁ = −8 − √6
+
+    x + 8 − √6 = 0, x₂ = −8 + √6
+
+    Абсцисса вершины лежит посередине между нулями. Сложим нули: слагаемые с корнями сократятся.
+
+    x₁ + x₂ = (−8 − √6) + (−8 + √6) = −16
+
+    (x₁ + x₂)/2 = −16/2 = −8
+
+    На числовой прямой нули −8 − √6 и −8 + √6 расположены слева и справа от −8 на одинаковом расстоянии √6.
+
+    Ответ: А. −8.
+  html: |
+    <p>Приравняем каждый множитель к нулю:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>8</mn><mo>+</mo><msqrt><mn>6</mn></msqrt><mo>=</mo><mn>0</mn><mo separator="true">,</mo><mspace width="1em"></mspace><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>−</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">x+8+\sqrt{6}=0,\quad x_1=-8-\sqrt{6}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>8</mn><mo>−</mo><msqrt><mn>6</mn></msqrt><mo>=</mo><mn>0</mn><mo separator="true">,</mo><mspace width="1em"></mspace><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>+</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">x+8-\sqrt{6}=0,\quad x_2=-8+\sqrt{6}</annotation></semantics></math></p>
+    <p>Абсцисса вершины лежит посередине между нулями. Сложим нули: слагаемые с корнями сократятся.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>−</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>+</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x_1+x_2=(-8-\sqrt{6})+(-8+\sqrt{6})=-16</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>16</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\dfrac{x_1+x_2}{2}=\dfrac{-16}{2}=-8</annotation></semantics></math></p>
+    <img src="images/forms-07-solution.png" alt="На числовой прямой нули −8 − √6 и −8 + √6 расположены слева и справа от −8 на одинаковом расстоянии √6.">
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math>.</p>
+  images:
+    - file: images/forms-07-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 129
+  extra:
+    topic: quadratic-function
+    lesson: forms
+    type: axis-from-zeros

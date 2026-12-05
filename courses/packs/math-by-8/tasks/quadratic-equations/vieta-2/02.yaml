@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |-
+    Числа u и v — корни уравнения 6x² − x − 15 = 0. Какое значение принимает 12u − 14uv + 12v?
+  html: |
+    <p>Числа <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> — корни уравнения <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>−</mo><mn>15</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">6x^2-x-15=0</annotation></semantics></math>. Какое значение принимает <math><semantics><mrow><mn>12</mn><mi>u</mi><mo>−</mo><mn>14</mn><mi>u</mi><mi>v</mi><mo>+</mo><mn>12</mn><mi>v</mi></mrow><annotation encoding="application/x-tex">12u-14uv+12v</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      33
+  - id: 2
+    text: >-
+      −33
+  - id: 3
+    text: >-
+      47
+  - id: 4
+    text: >-
+      212
+  - id: 5
+    text: >-
+      37
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta-2:theory
+  hint:
+    text: |
+      В выражении 12u − 14uv + 12v у первого и последнего слагаемых общий множитель 12. Как теперь записать всё выражение через сумму и произведение корней?
+    html: |
+      <p>В выражении <math><semantics><mrow><mn>12</mn><mi>u</mi><mo>−</mo><mn>14</mn><mi>u</mi><mi>v</mi><mo>+</mo><mn>12</mn><mi>v</mi></mrow><annotation encoding="application/x-tex">12u-14uv+12v</annotation></semantics></math> у первого и последнего слагаемых общий множитель 12. Как теперь записать всё выражение через сумму и произведение корней?</p>
+explanation:
+  text: |
+    Вынесем множитель 12 за скобки: 12u − 14uv + 12v = 12(u + v) − 14uv
+
+    a = 6, b = −1, c = −15
+
+    D = (−1)² − 4 · 6 · (−15) =
+
+    = 1 + 360 = 361
+
+    Так как D > 0, уравнение имеет два корня. По теореме Виета:
+
+    u + v = −b/a = −(−1)/6 = 1/6
+
+    uv = c/a = −15/6 = −5/2
+
+    12(u + v) − 14uv =
+
+    = 12 · (1/6) − 14 · (−5/2) =
+
+    = 2 + 35 = 37
+
+    Ответ: Д. 37.
+
+    Проверка: по формуле корней x₁ = (1 − 19)/12 = −3/2, x₂ = (1 + 19)/12 = 5/3; 12 · (−3/2) − 14 · (−3/2) · (5/3) + 12 · (5/3) = −18 + 35 + 20 = 37.
+  html: |
+    <p>Вынесем множитель 12 за скобки: <math><semantics><mrow><mn>12</mn><mi>u</mi><mo>−</mo><mn>14</mn><mi>u</mi><mi>v</mi><mo>+</mo><mn>12</mn><mi>v</mi><mo>=</mo><mn>12</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>14</mn><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">12u-14uv+12v=12(u+v)-14uv</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>6</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">a=6,\ b=-1,\ c=-15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-1)^2-4\cdot6\cdot(-15)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>360</mn><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">=1+360=361</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня. По теореме Виета:</p>
+    <p><math><semantics><mrow><mi>u</mi><mo>+</mo><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">u+v=-\dfrac{b}{a}=\dfrac{-(-1)}{6}=\dfrac{1}{6}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>u</mi><mi>v</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>c</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">uv=\dfrac{c}{a}=\dfrac{-15}{6}=-\dfrac{5}{2}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>12</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>14</mn><mi>u</mi><mi>v</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">12(u+v)-14uv=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>12</mn><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle><mo>−</mo><mn>14</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=12\cdot\dfrac{1}{6}-14\cdot\left(-\dfrac{5}{2}\right)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>+</mo><mn>35</mn><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">=2+35=37</annotation></semantics></math></p>
+    <p>Ответ: Д. 37.</p>
+    <p>Проверка: по формуле корней <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mn>19</mn></mrow><mn>12</mn></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>3</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">x_1=\frac{1-19}{12}=-\frac{3}{2}</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mn>19</mn></mrow><mn>12</mn></mfrac><mo>=</mo><mfrac><mn>5</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x_2=\frac{1+19}{12}=\frac{5}{3}</annotation></semantics></math>; <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>3</mn><mn>2</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mn>14</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>3</mn><mn>2</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>⋅</mo><mfrac><mn>5</mn><mn>3</mn></mfrac><mo>+</mo><mn>12</mn><mo>⋅</mo><mfrac><mn>5</mn><mn>3</mn></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo>+</mo><mn>35</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">12\cdot\left(-\frac{3}{2}\right)-14\cdot\left(-\frac{3}{2}\right)\cdot\frac{5}{3}+12\cdot\frac{5}{3}=-18+35+20=37</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 73
+  extra:
+    topic: quadratic-equations
+    lesson: vieta-2
+    type: linear-symmetric

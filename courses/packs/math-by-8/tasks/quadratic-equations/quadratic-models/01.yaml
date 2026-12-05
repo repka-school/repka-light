@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |-
+    Уравнение для числа остановок аудиогида дало два корня: 8 и 13. Для трёх версий экскурсии установили разные пределы: до 7, до 12 и до 18 остановок включительно. Какое утверждение о числе подходящих корней верно для этих версий?
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      До 7 — 0, до 12 — 0, до 18 — 0
+  - id: 2
+    text: >-
+      До 7 — 1, до 12 — 1, до 18 — 1
+  - id: 3
+    text: >-
+      До 7 — 0, до 12 — 1, до 18 — 2
+    correct: true
+  - id: 4
+    text: >-
+      До 7 — 2, до 12 — 2, до 18 — 2
+  - id: 5
+    text: >-
+      До 7 — 2, до 12 — 1, до 18 — 0
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models:theory
+  hint:
+    text: |-
+      Для каждой версии сравни с её пределом сначала один корень, потом другой.
+explanation:
+  text: |
+    При пределе 7 даже меньший корень слишком велик: 8 > 7 и 13 > 7. Подходящих корней нет.
+
+    При пределе 12 подходит только меньший корень: 8 ≤ 12, а 13 > 12.
+
+    При пределе 18 подходят оба корня: 8 ≤ 18 и 13 ≤ 18.
+
+    Ответ: В. До 7 — 0, до 12 — 1, до 18 — 2.
+
+    Ошибки в других вариантах.
+
+    А: число остановок может быть меньше предела. Совпадения с пределом не требуется.
+
+    Б: выбор одного меньшего корня во всех версиях не учитывает, что 8 > 7, а 13 < 18.
+
+    Г: у уравнения действительно два корня, но в первой версии оба превышают предел.
+
+    Д: такой порядок получился бы при нижней границе числа остановок. По условию задан максимум.
+  html: |
+    <p>При пределе 7 даже меньший корень слишком велик: <math><semantics><mrow><mn>8</mn><mo>&gt;</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">8&gt;7</annotation></semantics></math> и <math><semantics><mrow><mn>13</mn><mo>&gt;</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">13&gt;7</annotation></semantics></math>. Подходящих корней нет.</p>
+    <p>При пределе 12 подходит только меньший корень: <math><semantics><mrow><mn>8</mn><mo>≤</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">8\le12</annotation></semantics></math>, а <math><semantics><mrow><mn>13</mn><mo>&gt;</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">13&gt;12</annotation></semantics></math>.</p>
+    <p>При пределе 18 подходят оба корня: <math><semantics><mrow><mn>8</mn><mo>≤</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">8\le18</annotation></semantics></math> и <math><semantics><mrow><mn>13</mn><mo>≤</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">13\le18</annotation></semantics></math>.</p>
+    <p>Ответ: В. До 7 — 0, до 12 — 1, до 18 — 2.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: число остановок может быть меньше предела. Совпадения с пределом не требуется.</p>
+    <p>Б: выбор одного меньшего корня во всех версиях не учитывает, что <math><semantics><mrow><mn>8</mn><mo>&gt;</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">8&gt;7</annotation></semantics></math>, а <math><semantics><mrow><mn>13</mn><mo>&lt;</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">13&lt;18</annotation></semantics></math>.</p>
+    <p>Г: у уравнения действительно два корня, но в первой версии оба превышают предел.</p>
+    <p>Д: такой порядок получился бы при нижней границе числа остановок. По условию задан максимум.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 113
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+    type: model-root-filter

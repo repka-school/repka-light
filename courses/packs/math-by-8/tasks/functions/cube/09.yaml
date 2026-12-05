@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Пусть u = (−6,204)³, v = (−6,24)³. Какое утверждение об этих числах верно?
+  html: <p>Пусть <math><semantics><mrow><mi>u</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,204</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">u=(-6{,}204)^3</annotation></semantics></math>, <math><semantics><mrow><mi>v</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,24</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">v=(-6{,}24)^3</annotation></semantics></math>. Какое утверждение об этих числах верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: u < v, так как −6,204 < −6,24
+    - id: 2
+      text: u = v, так как основания округляются одинаково
+    - id: 3
+      text: u < v, так как куб убывает при x < 0
+    - id: 4
+      text: u > v, так как |−6,204| > |−6,24|
+    - id: 5
+      text: u > v, так как −6,204 > −6,24
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:functions:cube:theory-properties
+  hint:
+    text: Допиши нуль справа в более короткой дроби. Как сравнить два отрицательных числа с разными модулями?
+explanation:
+  text: |
+    У отрицательных чисел больше то, у которого модуль меньше. Запишем оба основания с тремя знаками после запятой.
+
+    −6,204 > −6,240
+
+    При возведении в куб порядок сохраняется, поэтому u > v.
+
+    Ответ: Д. u > v, так как −6,204 > −6,24.
+
+    Ошибки в других вариантах.
+
+    А: 6,204 < 6,240, а у противоположных им чисел порядок обратный.
+
+    Б: равенство округлённых чисел не даёт равенства точных значений.
+
+    В: функция y = x³ возрастает и при x < 0.
+
+    Г: модуль первого основания меньше модуля второго.
+  html: |-
+    <p>У отрицательных чисел больше то, у которого модуль меньше. Запишем оба основания с тремя знаками после запятой.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6,204</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6,240</mn></mrow><annotation encoding="application/x-tex">-6{,}204&gt;-6{,}240</annotation></semantics></math></p>
+    <p>При возведении в куб порядок сохраняется, поэтому <math><semantics><mrow><mi>u</mi><mo>&gt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&gt;v</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>u</mi><mo>&gt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&gt;v</annotation></semantics></math>, так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6,204</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6,24</mn></mrow><annotation encoding="application/x-tex">-6{,}204&gt;-6{,}24</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: <math><semantics><mrow><mn>6,204</mn><mo>&lt;</mo><mn>6,240</mn></mrow><annotation encoding="application/x-tex">6{,}204&lt;6{,}240</annotation></semantics></math>, а у противоположных им чисел порядок обратный.</p>
+    <p>Б: равенство округлённых чисел не даёт равенства точных значений.</p>
+    <p>В: функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math> возрастает и при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>.</p>
+    <p>Г: модуль первого основания меньше модуля второго.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 41
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-compare

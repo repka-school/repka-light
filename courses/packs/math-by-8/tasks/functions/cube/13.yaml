@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    На рисунке показаны графики y = x³ и y = −3x + 36. Найди координаты их общей точки.
+
+    На сетке кубическая парабола и убывающая штриховая прямая. Пересечение находится на три клетки правее оси Oy и на три клетки выше оси Ox. Первое деление справа от начала координат подписано 1, первое деление над началом координат — 9.
+  html: |-
+    <p>На рисунке показаны графики <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">y=-3x+36</annotation></semantics></math>. Найди координаты их общей точки.</p>
+    <p><img src="images/cube-13-question.png" alt="На сетке кубическая парабола и убывающая штриховая прямая. Пересечение находится на три клетки правее оси Oy и на три клетки выше оси Ox. Первое деление справа от начала координат подписано 1, первое деление над началом координат — 9."></p>
+  images:
+    - file: images/cube-13-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: (3; 27)
+      correct: true
+    - id: 2
+      text: (27; 3)
+    - id: 3
+      text: (3; 3)
+    - id: 4
+      text: (0; 36)
+    - id: 5
+      text: (−3; −27)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: linear-function
+learning:
+  theory:
+    - math-by-8:functions:cube:theory
+    - math-by-8:functions:cube:theory-properties
+  hint:
+    text: Посмотри, чему равно одно деление по каждой оси. Прочитай сначала абсциссу пересечения, затем ординату.
+explanation:
+  text: |
+    Точка пересечения на три клетки правее начала координат и на три клетки выше. По горизонтали шаг равен единице, по вертикали — девяти: x = 3, y = 3 · 9 = 27.
+
+    Кубическая парабола возрастает, а прямая убывает, поэтому второй общей точки нет.
+
+    На той же сетке точка пересечения подписана (3; 27). Пунктирные отрезки ведут от точки к каждой оси.
+
+    Ответ: А. (3; 27).
+
+    Проверка: подставим абсциссу в обе формулы.
+
+    3³ = 9 · 3 = 27
+
+    −3 · 3 + 36 = −9 + 36 = 27
+  html: |-
+    <p>Точка пересечения на три клетки правее начала координат и на три клетки выше. По горизонтали шаг равен единице, по вертикали — девяти: <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>, <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">y=3\cdot9=27</annotation></semantics></math>.</p>
+    <p>Кубическая парабола возрастает, а прямая убывает, поэтому второй общей точки нет.</p>
+    <p><img src="images/cube-13-solution.png" alt="На той же сетке точка пересечения подписана (3; 27). Пунктирные отрезки ведут от точки к каждой оси."></p>
+    <p>Ответ: А. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mtext> </mtext><mn>27</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3;\ 27)</annotation></semantics></math>.</p>
+    <p>Проверка: подставим абсциссу в обе формулы.</p>
+    <p><math><semantics><mrow><msup><mn>3</mn><mn>3</mn></msup><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">3^3=9\cdot3=27</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>⋅</mo><mn>3</mn><mo>+</mo><mn>36</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">-3\cdot3+36=-9+36=27</annotation></semantics></math></p>
+  images:
+    - file: images/cube-13-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 45
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-intersections

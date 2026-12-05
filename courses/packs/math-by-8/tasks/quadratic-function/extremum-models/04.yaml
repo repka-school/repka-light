@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    За солнечной панелью наблюдают с семи утра до семи вечера. Через t часов после начала наблюдений её мощность в ваттах равна P(t) = −2t² + 22t + 80. В котором часу мощность панели наибольшая?
+  html: |
+    <p>За солнечной панелью наблюдают с семи утра до семи вечера. Через <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> часов после начала наблюдений её мощность в ваттах равна <math><semantics><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>22</mn><mi>t</mi><mo>+</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">P(t)=-2t^2+22t+80</annotation></semantics></math>. В котором часу мощность панели наибольшая?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        12:05
+    - id: 2
+      text: >-
+        12:30
+      correct: true
+    - id: 3
+      text: >-
+        09:45
+    - id: 4
+      text: >-
+        18:00
+    - id: 5
+      text: >-
+        19:00
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: word-problems
+learning:
+  theory:
+    - math-by-8:quadratic-function:extremum-models:theory-vertex
+  hint:
+    text: >-
+      Как связаны время на часах и абсцисса вершины графика мощности?
+explanation:
+  text: |
+    Ветви направлены вниз, так как старший коэффициент отрицателен. Найдём абсциссу вершины:
+
+    t = −22/(2 · (−2)) = 22/4 = 5,5
+
+    Это время входит в промежуток от 0 до 12 ч. Прибавим к семи утра 5 часов и ещё полчаса. На часах будет 12 ч 30 мин.
+
+    Мощность в ваттах сначала растёт, затем убывает. От вершины проведена штриховая линия к отметке 5,5 часа после начала наблюдений.
+
+    Ответ: Б. 12:30.
+
+    Проверка: в 12 и 13 часов мощность одинакова. Действительно, P(5) = −50 + 110 + 80 = 140 и P(6) = −72 + 132 + 80 = 140. Середина между этими моментами приходится на 12 ч 30 мин.
+  html: |
+    <p>Ветви направлены вниз, так как старший коэффициент отрицателен. Найдём абсциссу вершины:</p>
+    <p><math><semantics><mrow><mi>t</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>22</mn></mrow><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>22</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>5,5</mn></mrow><annotation encoding="application/x-tex">t=\dfrac{-22}{2\cdot(-2)}=\dfrac{22}{4}=5{,}5</annotation></semantics></math></p>
+    <p>Это время входит в промежуток от <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> до <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> ч. Прибавим к семи утра <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> часов и ещё полчаса. На часах будет <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> ч <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math> мин.</p>
+    <img src="images/extremum-models-04-solution.png" alt="Мощность в ваттах сначала растёт, затем убывает. От вершины проведена штриховая линия к отметке 5,5 часа после начала наблюдений.">
+    <p>Ответ: Б. 12:30.</p>
+    <p>Проверка: в <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> и <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math> часов мощность одинакова. Действительно, <math><semantics><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>50</mn><mo>+</mo><mn>110</mn><mo>+</mo><mn>80</mn><mo>=</mo><mn>140</mn></mrow><annotation encoding="application/x-tex">P(5)=-50+110+80=140</annotation></semantics></math> и <math><semantics><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>72</mn><mo>+</mo><mn>132</mn><mo>+</mo><mn>80</mn><mo>=</mo><mn>140</mn></mrow><annotation encoding="application/x-tex">P(6)=-72+132+80=140</annotation></semantics></math>. Середина между этими моментами приходится на <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> ч <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math> мин.</p>
+  images:
+    - file: images/extremum-models-04-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 135
+  extra:
+    topic: quadratic-function
+    lesson: extremum-models
+    type: extremum-word

@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Между двумя опорами над ровной площадкой натянут трос. Расстояние x по горизонтали от левой опоры измеряют в метрах, 0 ≤ x ≤ 8. Высота троса в метрах равна h(x) = 0,2x² − 1,6x + 6,7. На какой наименьшей высоте над площадкой проходит трос?
+  html: |
+    <p>Между двумя опорами над ровной площадкой натянут трос. Расстояние <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> по горизонтали от левой опоры измеряют в метрах, <math><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">0\le x\le8</annotation></semantics></math>. Высота троса в метрах равна <math><semantics><mrow><mi>h</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0,2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1,6</mn><mi>x</mi><mo>+</mo><mn>6,7</mn></mrow><annotation encoding="application/x-tex">h(x)=0{,}2x^2-1{,}6x+6{,}7</annotation></semantics></math>. На какой наименьшей высоте над площадкой проходит трос?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        6,7 м
+    - id: 2
+      text: >-
+        4 м
+    - id: 3
+      text: >-
+        0,3 м
+    - id: 4
+      text: >-
+        3,5 м
+      correct: true
+    - id: 5
+      text: >-
+        3,2 м
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: word-problems
+learning:
+  theory:
+    - math-by-8:quadratic-function:extremum-models:theory-vertex
+  hint:
+    text: >-
+      Какую координату вершины нужно подставить в формулу высоты?
+explanation:
+  text: |
+    Коэффициент при x² положительный, поэтому парабола направлена ветвями вверх. Найдём расстояние по горизонтали от левой опоры до нижней точки троса:
+
+    x = 1,6/(2 · 0,2) = 1,6/0,4 = 4
+
+    Точка лежит между опорами. Найдём её высоту:
+
+    h(4) = 0,2 · 16 − 1,6 · 4 + 6,7 =
+
+    = 3,2 − 6,4 + 6,7 = 3,5
+
+    Участок параболы между опорами проходит через нижнюю точку. От неё пунктир ведёт к расстоянию 4 м на горизонтальной оси и к высоте 3,5 м на вертикальной.
+
+    Ответ: Г. 3,5 м.
+
+    Проверка: высоту можно записать как h(x) = 0,2(x − 4)² + 3,5. При x = 4 квадрат равен нулю, а при любом другом расстоянии он положителен.
+  html: |
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> положительный, поэтому парабола направлена ветвями вверх. Найдём расстояние по горизонтали от левой опоры до нижней точки троса:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1,6</mn><mrow><mn>2</mn><mo>⋅</mo><mn>0,2</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1,6</mn><mn>0,4</mn></mfrac></mstyle><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=\dfrac{1{,}6}{2\cdot0{,}2}=\dfrac{1{,}6}{0{,}4}=4</annotation></semantics></math></p>
+    <p>Точка лежит между опорами. Найдём её высоту:</p>
+    <p><math><semantics><mrow><mi>h</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0,2</mn><mo>⋅</mo><mn>16</mn><mo>−</mo><mn>1,6</mn><mo>⋅</mo><mn>4</mn><mo>+</mo><mn>6,7</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">h(4)=0{,}2\cdot16-1{,}6\cdot4+6{,}7=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3,2</mn><mo>−</mo><mn>6,4</mn><mo>+</mo><mn>6,7</mn><mo>=</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">=3{,}2-6{,}4+6{,}7=3{,}5</annotation></semantics></math></p>
+    <img src="images/extremum-models-05-solution.png" alt="Участок параболы между опорами проходит через нижнюю точку. От неё пунктир ведёт к расстоянию 4 м на горизонтальной оси и к высоте 3,5 м на вертикальной.">
+    <p>Ответ: Г. <math><semantics><mn>3,5</mn><annotation encoding="application/x-tex">3{,}5</annotation></semantics></math> м.</p>
+    <p>Проверка: высоту можно записать как <math><semantics><mrow><mi>h</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0,2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">h(x)=0{,}2(x-4)^2+3{,}5</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> квадрат равен нулю, а при любом другом расстоянии он положителен.</p>
+  images:
+    - file: images/extremum-models-05-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 136
+  extra:
+    topic: quadratic-function
+    lesson: extremum-models
+    type: extremum-word

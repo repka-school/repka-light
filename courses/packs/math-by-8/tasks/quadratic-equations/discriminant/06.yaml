@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    При каких значениях параметра p уравнение 3x² + 12x + 2p − 10 = 0 имеет два различных корня?
+  html: |
+    <p>При каких значениях параметра <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> уравнение <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>p</mi><mo>−</mo><mn>10</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x^2+12x+2p-10=0</annotation></semantics></math> имеет два различных корня?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        p < 11
+      correct: true
+    - id: 2
+      text: >-
+        p ≤ 11
+    - id: 3
+      text: >-
+        p > 11
+    - id: 4
+      text: >-
+        p < 1
+    - id: 5
+      text: >-
+        p < 22
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: linear-inequalities
+learning:
+  theory:
+    - math-by-8:quadratic-equations:discriminant:theory-parameter
+  hint:
+    text: >-
+      Запиши свободный член целиком, прежде чем подставлять его в формулу дискриминанта.
+explanation:
+  text: |
+    Коэффициент при x² равен 3 и не зависит от p, поэтому уравнение квадратное при любом p.
+
+    a = 3, b = 12, c = 2p − 10
+
+    D = b² − 4ac =
+
+    = 12² − 4 · 3 · (2p − 10) =
+
+    = 144 − 24p + 120 =
+
+    = 264 − 24p
+
+    Два различных корня, когда D > 0:
+
+    264 − 24p > 0
+
+    24p < 264
+
+    Разделим обе части на положительное число 24, знак неравенства сохраняется:
+
+    p < 11
+
+    Ответ: А. p < 11.
+  html: |
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен 3 и не зависит от <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>, поэтому уравнение квадратное при любом <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>3</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>12</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>2</mn><mi>p</mi><mo>−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">a=3,\ b=12,\ c=2p-10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>12</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>p</mi><mo>−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=12^2-4\cdot3\cdot(2p-10)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>144</mn><mo>−</mo><mn>24</mn><mi>p</mi><mo>+</mo><mn>120</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=144-24p+120=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>264</mn><mo>−</mo><mn>24</mn><mi>p</mi></mrow><annotation encoding="application/x-tex">=264-24p</annotation></semantics></math></p>
+    <p>Два различных корня, когда <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>264</mn><mo>−</mo><mn>24</mn><mi>p</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">264-24p&gt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>24</mn><mi>p</mi><mo>&lt;</mo><mn>264</mn></mrow><annotation encoding="application/x-tex">24p&lt;264</annotation></semantics></math></p>
+    <p>Разделим обе части на положительное число 24, знак неравенства сохраняется:</p>
+    <p><math><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">p&lt;11</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">p&lt;11</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 34
+  extra:
+    topic: quadratic-equations
+    lesson: discriminant
+    type: parameter-count-range

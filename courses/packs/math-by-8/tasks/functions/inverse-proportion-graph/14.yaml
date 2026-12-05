@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    На рисунке — график функции y = k/x. Отмеченная на нём точка лежит в узле сетки. Найди k.
+
+    Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Гипербола, ветви в I и III четвертях. На ветви в III четверти отмечена точка в узле сетки: 4 клетки влево и 2 клетки вниз от начала координат.
+  html: |
+    <p>На рисунке — график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{k}{x}</annotation></semantics></math>. Отмеченная на нём точка лежит в узле сетки. Найди <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>.</p>
+    <p><img src="images/inverse-proportion-graph-14-question.png" alt="Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Гипербола, ветви в I и III четвертях. На ветви в III четверти отмечена точка в узле сетки: 4 клетки влево и 2 клетки вниз от начала координат."></p>
+  images:
+    - file: images/inverse-proportion-graph-14-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −6
+    - id: 2
+      text: >-
+        2
+    - id: 3
+      text: >-
+        8
+      correct: true
+    - id: 4
+      text: >-
+        0,5
+    - id: 5
+      text: >-
+        −8
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Прочитай по клеткам координаты отмеченной точки и вспомни, как с ними связан коэффициент.
+explanation:
+  text: |
+    Отмеченная точка — (−4; −2): от начала координат 4 клетки влево и 2 клетки вниз.
+
+    Тот же график. Отмеченная точка выделена цветом, от неё проведены пунктиры к осям: к отметке −4 на оси x и к отметке −2 на оси y.
+
+    Точка лежит на графике, поэтому k равно произведению её координат:
+
+    k = (−4) · (−2) = 8
+
+    Ответ: В. k = 8.
+
+    Проверка: 8/(−4) = −2, и ветви лежат в I и III четвертях, как и должно быть при k > 0.
+  html: |
+    <p>Отмеченная точка — <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-4;\ -2)</annotation></semantics></math>: от начала координат 4 клетки влево и 2 клетки вниз.</p>
+    <p><img src="images/inverse-proportion-graph-14-solution.png" alt="Тот же график. Отмеченная точка выделена цветом, от неё проведены пунктиры к осям: к отметке −4 на оси x и к отметке −2 на оси y."></p>
+    <p>Точка лежит на графике, поэтому <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> равно произведению её координат:</p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">k=(-4)\cdot(-2)=8</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">k=8</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\dfrac{8}{-4}=-2</annotation></semantics></math>, и ветви лежат в I и III четвертях, как и должно быть при <math><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&gt;0</annotation></semantics></math>.</p>
+  images:
+    - file: images/inverse-proportion-graph-14-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 14
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'k-from-graph'

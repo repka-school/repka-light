@@ -1,0 +1,100 @@
+status: active
+question:
+  text: |
+    Реши уравнение 9x⁴ + 58x² − 35 = 0.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>9</mn><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>58</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>35</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">9x^4+58x^2-35=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −(√5)/9; (√5)/9
+    - id: 2
+      text: >-
+        −7; 5/9
+    - id: 3
+      text: >-
+        −0,6√5; 0,6√5
+    - id: 4
+      text: >-
+        −(√5)/3; (√5)/3
+      correct: true
+    - id: 5
+      text: >-
+        −√7; −(√5)/3; (√5)/3; √7
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: reducible-to-quadratic
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:quadratic-equations:biquadratic:theory-expand
+  hint:
+    text: >-
+      Обозначь квадрат неизвестного новой буквой.
+explanation:
+  text: |
+    Обозначим t = x², тогда x⁴ = t²:
+
+    9t² + 58t − 35 = 0
+
+    D = 58² − 4 · 9 · (−35) =
+
+    = 3364 + 1260 = 4624
+
+    √D = 68
+
+    Так как D > 0, уравнение имеет два корня:
+
+    t₁ = (−58 − 68)/18 = −126/18 = −7
+
+    t₂ = (−58 + 68)/18 = 10/18 = 5/9
+
+    t = −7 не подходит, так как x² ≥ 0.
+
+    При t = 5/9 уравнение x² = 5/9 имеет два корня:
+
+    x₁ = −√(5/9) = −(√5)/3
+
+    x₂ = √(5/9) = (√5)/3
+
+    Ответ: Г. −(√5)/3; (√5)/3.
+
+    Проверка: при x² = 5/9 левая часть равна:
+
+    9 · (25/81) + 58 · (5/9) − 35 =
+
+    = 25/9 + 290/9 − 315/9 =
+
+    = (25 + 290 − 315)/9 = 0
+  html: |
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t=x^2</annotation></semantics></math>, тогда <math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^4=t^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>9</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>58</mn><mi>t</mi><mo>−</mo><mn>35</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">9t^2+58t-35=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>58</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>35</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=58^2-4\cdot9\cdot(-35)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3364</mn><mo>+</mo><mn>1260</mn><mo>=</mo><mn>4624</mn></mrow><annotation encoding="application/x-tex">=3364+1260=4624</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mi>D</mi></msqrt><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">\sqrt{D}=68</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>58</mn><mo>−</mo><mn>68</mn></mrow><mn>18</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>126</mn></mrow><mn>18</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">t_1=\dfrac{-58-68}{18}=\dfrac{-126}{18}=-7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>58</mn><mo>+</mo><mn>68</mn></mrow><mn>18</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>18</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">t_2=\dfrac{-58+68}{18}=\dfrac{10}{18}=\dfrac{5}{9}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">t=-7</annotation></semantics></math> не подходит, так как <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2\ge0</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mn>5</mn><mn>9</mn></mfrac></mrow><annotation encoding="application/x-tex">t=\frac{5}{9}</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>5</mn><mn>9</mn></mfrac></mrow><annotation encoding="application/x-tex">x^2=\frac{5}{9}</annotation></semantics></math> имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>9</mn></mfrac></mstyle></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>5</mn></msqrt><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{\dfrac{5}{9}}=-\dfrac{\sqrt{5}}{3}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>9</mn></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>5</mn></msqrt><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_2=\sqrt{\dfrac{5}{9}}=\dfrac{\sqrt{5}}{3}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><msqrt><mn>5</mn></msqrt><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{\sqrt{5}}{3}</annotation></semantics></math>; <math><semantics><mfrac><msqrt><mn>5</mn></msqrt><mn>3</mn></mfrac><annotation encoding="application/x-tex">\frac{\sqrt{5}}{3}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>5</mn><mn>9</mn></mfrac></mrow><annotation encoding="application/x-tex">x^2=\frac{5}{9}</annotation></semantics></math> левая часть равна:</p>
+    <p><math><semantics><mrow><mn>9</mn><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>81</mn></mfrac></mstyle><mo>+</mo><mn>58</mn><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>9</mn></mfrac></mstyle><mo>−</mo><mn>35</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">9\cdot\dfrac{25}{81}+58\cdot\dfrac{5}{9}-35=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>9</mn></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>290</mn><mn>9</mn></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>315</mn><mn>9</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{25}{9}+\dfrac{290}{9}-\dfrac{315}{9}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>25</mn><mo>+</mo><mn>290</mn><mo>−</mo><mn>315</mn></mrow><mn>9</mn></mfrac></mstyle><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=\dfrac{25+290-315}{9}=0</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 97
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'biquadratic'
+    type: 'solve-biquadratic'

@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Вершина параболы находится на одну клетку выше оси x и над отметкой −3. Ветви идут вниз по обе стороны от вершины.
+
+    Каким уравнением задаётся ось симметрии изображённой параболы?
+  html: |
+    <p><img src="images/domain-range-zeros-04-question.png" alt="Вершина параболы находится на одну клетку выше оси x и над отметкой −3. Ветви идут вниз по обе стороны от вершины."></p>
+    <p>Каким уравнением задаётся ось симметрии изображённой параболы?</p>
+  images:
+  - file: images/domain-range-zeros-04-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: y = −3
+  - id: 2
+    text: x = 1
+  - id: 3
+    text: x = 3
+  - id: 4
+    text: x = −3
+    correct: true
+  - id: 5
+    text: y = 1
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory
+  hint:
+    text: Представь линию сгиба, по которой одна ветвь совместится с другой.
+explanation:
+  text: |
+    Ось симметрии параболы проходит вертикально через вершину.
+
+    Вершина находится над отметкой −3. У всех точек вертикальной прямой через вершину одна и та же абсцисса x = −3.
+
+    Ответ: Г. x = −3.
+  html: |
+    <p>Ось симметрии параболы проходит вертикально через вершину.</p>
+    <p>Вершина находится над отметкой <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math>. У всех точек вертикальной прямой через вершину одна и та же абсцисса <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math>.</p>
+    <p><strong>Ответ:</strong> Г. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: graph-axis
+  number: 88

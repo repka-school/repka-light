@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Реши неравенство (2x − 3)(x − 2) < (x − 3)(x + 6).
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(2x-3)(x-2)&lt;(x-3)(x+6)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [4; 6]
+  - id: 2
+    text: x ∈ (4; 6)
+    correct: true
+  - id: 3
+    text: x ∈ (−∞; 4) ∪ (6; +∞)
+  - id: 4
+    text: x ∈ (−6; −4)
+  - id: 5
+    text: x ∈ (0; 10)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: polynomials
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities:theory
+  hint:
+    text: Раскрой оба произведения, прежде чем вычитать правую часть.
+explanation:
+  text: |
+    2x² − 4x − 3x + 6 < x² + 6x − 3x − 18
+
+    2x² − 7x + 6 < x² + 3x − 18
+
+    2x² − 7x + 6 − x² − 3x + 18 < 0
+
+    x² − 10x + 24 < 0
+
+    Нули разности имеют сумму 10 и произведение 24.
+
+    4 + 6 = 10
+
+    4 · 6 = 24
+
+    x₁ = 4
+
+    x₂ = 6
+
+    На оси пустые точки 4 и 6. Между ними штриховка и знак минус. Над внешними промежутками стоят плюсы.
+
+    Ветви параболы направлены вверх, поэтому разность отрицательна между нулями. Сами нули исключены.
+
+    Ответ: Б. x ∈ (4; 6).
+
+    Проверка: при x = 4 слева 5 · 2 = 10, справа 1 · 10 = 10. При x = 6 слева 9 · 4 = 36, справа 3 · 12 = 36.
+  html: |
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">2x^2-4x-3x+6&lt;x^2+6x-3x-18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">2x^2-7x+6&lt;x^2+3x-18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-7x+6-x^2-3x+18&lt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>24</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-10x+24&lt;0</annotation></semantics></math></p>
+    <p>Нули разности имеют сумму <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> и произведение <math><semantics><mn>24</mn><annotation encoding="application/x-tex">24</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>4</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">4+6=10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">4\cdot6=24</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_1=4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_2=6</annotation></semantics></math></p>
+    <p><img src="images/reducible-inequalities-06-solution.png" alt="На оси пустые точки 4 и 6. Между ними штриховка и знак минус. Над внешними промежутками стоят плюсы."></p>
+    <p>Ветви параболы направлены вверх, поэтому разность отрицательна между нулями. Сами нули исключены.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(4;6)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> слева <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">5\cdot2=10</annotation></semantics></math>, справа <math><semantics><mrow><mn>1</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">1\cdot10=10</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math> слева <math><semantics><mrow><mn>9</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">9\cdot4=36</annotation></semantics></math>, справа <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>12</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">3\cdot12=36</annotation></semantics></math>.</p>
+  images:
+  - file: images/reducible-inequalities-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities
+    type: expand-products
+  number: 166

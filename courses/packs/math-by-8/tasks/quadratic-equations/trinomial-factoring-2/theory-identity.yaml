@@ -1,0 +1,43 @@
+kind: theory
+status: active
+question:
+  text: |
+    Один из множителей трёхчлена t² − 13t + c равен t − 5. Как найти c, если второй множитель ещё неизвестен?
+
+    При t = 5 множитель t − 5 равен нулю. Значит, при этом значении t и сам трёхчлен равен нулю: 25 − 65 + c = 0. Отсюда c = 40.
+
+    Как найти второй множитель? Чтобы при умножении на t − 5 получился старший член t², нужен двучлен вида t + b. Свободный член произведения равен (−5) · b = 40, поэтому b = −8. Проверим: (t − 5)(t − 8) = t² − 13t + 40.
+
+    Чтобы найти неизвестный коэффициент по заданному множителю, действуй так.
+
+    1) Найди значение переменной, при котором множитель равен нулю.
+
+    2) Подставь это значение в исходный многочлен и приравняй результат к нулю.
+
+    3) Реши полученное уравнение относительно неизвестного коэффициента.
+
+    Как проверить разложение, если переменных две? Например, равно ли произведение (r + 3s)(r + 6s) трёхчлену r² + 9rs + 18s²?
+
+    При раскрытии скобок получатся r², 6rs, 3rs и 18s². Два слагаемых содержат обе переменные. Их сумма 6rs + 3rs = 9rs даёт нужный смешанный член. Совпали все три коэффициента, значит, равенство выполняется при любых r и s.
+
+    Запомни: нуль множителя обращает в нуль всё произведение. Проверяя разложение раскрытием скобок, сравни каждый коэффициент, в том числе при произведении переменных.
+  html: |-
+    <p>Один из множителей трёхчлена <math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mi>t</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">t^2 - 13t + c</annotation></semantics></math> равен <math><semantics><mrow><mi>t</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t - 5</annotation></semantics></math>. Как найти <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>, если второй множитель ещё неизвестен?</p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t = 5</annotation></semantics></math> множитель <math><semantics><mrow><mi>t</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t - 5</annotation></semantics></math> равен нулю. Значит, при этом значении <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> и сам трёхчлен равен нулю: <math><semantics><mrow><mn>25</mn><mo>−</mo><mn>65</mn><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">25 - 65 + c = 0</annotation></semantics></math>. Отсюда <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">c = 40</annotation></semantics></math>.</p>
+    <p>Как найти второй множитель? Чтобы при умножении на <math><semantics><mrow><mi>t</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t - 5</annotation></semantics></math> получился старший член <math><semantics><msup><mi>t</mi><mn>2</mn></msup><annotation encoding="application/x-tex">t^2</annotation></semantics></math>, нужен двучлен вида <math><semantics><mrow><mi>t</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">t+b</annotation></semantics></math>. Свободный член произведения равен <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mi>b</mi><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">(-5)\cdot b=40</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">b=-8</annotation></semantics></math>. Проверим: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mi>t</mi><mo>+</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">(t-5)(t-8)=t^2-13t+40</annotation></semantics></math>.</p>
+    <p>Чтобы найти неизвестный коэффициент по заданному множителю, действуй так.</p>
+    <p>1) Найди значение переменной, при котором множитель равен нулю.</p>
+    <p>2) Подставь это значение в исходный многочлен и приравняй результат к нулю.</p>
+    <p>3) Реши полученное уравнение относительно неизвестного коэффициента.</p>
+    <p>Как проверить разложение, если переменных две? Например, равно ли произведение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mn>3</mn><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mn>6</mn><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(r + 3s)(r + 6s)</annotation></semantics></math> трёхчлену <math><semantics><mrow><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><mi>r</mi><mi>s</mi><mo>+</mo><mn>18</mn><msup><mi>s</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">r^2 + 9rs + 18s^2</annotation></semantics></math>?</p>
+    <p>При раскрытии скобок получатся <math><semantics><msup><mi>r</mi><mn>2</mn></msup><annotation encoding="application/x-tex">r^2</annotation></semantics></math>, <math><semantics><mrow><mn>6</mn><mi>r</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">6rs</annotation></semantics></math>, <math><semantics><mrow><mn>3</mn><mi>r</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">3rs</annotation></semantics></math> и <math><semantics><mrow><mn>18</mn><msup><mi>s</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">18s^2</annotation></semantics></math>. Два слагаемых содержат обе переменные. Их сумма <math><semantics><mrow><mn>6</mn><mi>r</mi><mi>s</mi><mo>+</mo><mn>3</mn><mi>r</mi><mi>s</mi><mo>=</mo><mn>9</mn><mi>r</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">6rs + 3rs = 9rs</annotation></semantics></math> даёт нужный смешанный член. Совпали все три коэффициента, значит, равенство выполняется при любых <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> и <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>.</p>
+    <p>Запомни: нуль множителя обращает в нуль всё произведение. Проверяя разложение раскрытием скобок, сравни каждый коэффициент, в том числе при произведении переменных.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: trinomial-factoring-2
+learning:
+  title: Как проверить линейный множитель
+  subject: math

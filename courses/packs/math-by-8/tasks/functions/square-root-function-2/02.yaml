@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Для функции f(x) = √x обозначим p = f(0,87), q = f(1,07), r = f(1,7), s = f(0,807). Расположи эти значения по возрастанию.
+  html: |
+    <p>Для функции <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">f(x)=\sqrt{x}</annotation></semantics></math> обозначим <math><semantics><mrow><mi>p</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,87</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">p=f(0{,}87)</annotation></semantics></math>, <math><semantics><mrow><mi>q</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,07</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">q=f(1{,}07)</annotation></semantics></math>, <math><semantics><mrow><mi>r</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">r=f(1{,}7)</annotation></semantics></math>, <math><semantics><mrow><mi>s</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,807</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">s=f(0{,}807)</annotation></semantics></math>. Расположи эти значения по возрастанию.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: p < s < q < r
+  - id: 2
+    text: r < q < p < s
+  - id: 3
+    text: s < p < r < q
+  - id: 4
+    text: s < p < q < r
+    correct: true
+  - id: 5
+    text: s < q < r < p
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory
+  hint:
+    text: Допиши нули справа, чтобы в дробях стало поровну знаков после запятой.
+explanation:
+  text: |
+    Дополним короткие дроби нулями справа и сравним по разрядам.
+
+    0,807 < 0,870 < 1,070 < 1,700.
+
+    Функция корня возрастает, поэтому значения идут в том же порядке, что и аргументы: s < p < q < r.
+
+    Ответ: Г. s < p < q < r.
+  html: |
+    <p>Дополним короткие дроби нулями справа и сравним по разрядам.</p>
+    <p><math><semantics><mrow><mn>0,807</mn><mo>&lt;</mo><mn>0,870</mn><mo>&lt;</mo><mn>1,070</mn><mo>&lt;</mo><mn>1,700</mn></mrow><annotation encoding="application/x-tex">0{,}807&lt;0{,}870&lt;1{,}070&lt;1{,}700</annotation></semantics></math>.</p>
+    <p>Функция корня возрастает, поэтому значения идут в том же порядке, что и аргументы: <math><semantics><mrow><mi>s</mi><mo>&lt;</mo><mi>p</mi><mo>&lt;</mo><mi>q</mi><mo>&lt;</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">s&lt;p&lt;q&lt;r</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>s</mi><mo>&lt;</mo><mi>p</mi><mo>&lt;</mo><mi>q</mi><mo>&lt;</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">s&lt;p&lt;q&lt;r</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-order-values
+  number: 63

@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Реши уравнение −49x² = 0.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>49</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-49x^2=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −7; 7
+    - id: 2
+      text: >-
+        только 0
+      correct: true
+    - id: 3
+      text: >-
+        корней нет
+    - id: 4
+      text: >-
+        только −49
+    - id: 5
+      text: >-
+        любое число
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory-roots
+  hint:
+    text: >-
+      Раздели обе части на коэффициент при x².
+    html: |
+      <p>Раздели обе части на коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Разделим обе части на −49: x² = 0
+
+    Квадрат любого другого числа больше нуля, поэтому корень один:
+
+    x = 0
+
+    Ответ: Б. Только 0.
+
+    Проверка: −49 · 0² = 0.
+  html: |
+    <p>Разделим обе части на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">-49</annotation></semantics></math>: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2=0</annotation></semantics></math></p>
+    <p>Квадрат любого другого числа больше нуля, поэтому корень один:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math></p>
+    <p>Ответ: Б. Только 0.</p>
+    <p>Проверка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>49</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-49\cdot0^2=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 11
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'solve-pure-square'

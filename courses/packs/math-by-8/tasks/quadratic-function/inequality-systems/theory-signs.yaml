@@ -1,0 +1,85 @@
+kind: theory
+status: active
+question:
+  text: |
+    Может ли при одном и том же x точка параболы лежать ниже оси Ox, а точка прямой — выше? Возьмём x = 14.
+
+    Для параболы y = p(x), где p(x) = (x − 11)(x − 15):
+
+    p(14) = (14 − 11)(14 − 15) = 3 · (−1) = −3.
+
+    Для прямой y = q(x), где q(x) = 2x − 25:
+
+    q(14) = 2 · 14 − 25 = 28 − 25 = 3.
+
+    При этой абсциссе точка параболы ниже оси, а точка прямой выше.
+
+    Знак значения функции виден по положению точки графика: выше оси абсцисс ордината положительна, ниже — отрицательна, на оси равна нулю. Один и тот же аргумент задаёт точки обоих графиков с одинаковой абсциссой.
+
+    Чтобы найти все x, при которых выполняются оба условия:
+
+    1) Запиши требование к каждой ординате как неравенство.
+
+    2) Реши каждое неравенство и отметь его решения на числовой прямой.
+
+    3) Возьми общую часть. Если нужны целые аргументы, выбери из неё только целые числа.
+
+    Найдём все целые x, при которых p(x) неположительно, а q(x) положительно.
+
+    Нули функции p равны 11 и 15. Ветви параболы направлены вверх, поэтому p(x) ≤ 0 на всём отрезке между этими числами: x ∈ [11; 15].
+
+    Прямая лежит выше оси там, где 2x − 25 > 0, то есть при x > 12,5.
+
+    На трёх осях отмечены решения: I — [11; 15], II — (12,5; +∞), двойная штриховка — (12,5; 15]. Под ней подписаны 13, 14 и 15.
+
+    Двойная штриховка показывает общую часть: x ∈ (12,5; 15]. Целые решения — 13, 14 и 15.
+
+    Обрати внимание: при x = 11 точка параболы лежит на оси, но точка прямой ниже неё: q(11) = 22 − 25 = −3. Этот аргумент не подходит.
+
+    Запомни: при общем аргументе каждый график должен занимать требуемое положение относительно оси абсцисс.
+  html: '<p>Может ли при одном и том же <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> точка параболы лежать ниже оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>, а точка прямой — выше? Возьмём <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x=14</annotation></semantics></math>.</p>
+
+    <p>Для параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>p</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=p(x)</annotation></semantics></math>, где <math><semantics><mrow><mi>p</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">p(x)=(x-11)(x-15)</annotation></semantics></math>:</p>
+
+    <p><math><semantics><mrow><mi>p</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>14</mn><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>14</mn><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">p(14)=(14-11)(14-15)=3\cdot(-1)=-3</annotation></semantics></math>.</p>
+
+    <p>Для прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>q</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=q(x)</annotation></semantics></math>, где <math><semantics><mrow><mi>q</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">q(x)=2x-25</annotation></semantics></math>:</p>
+
+    <p><math><semantics><mrow><mi>q</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>14</mn><mo>−</mo><mn>25</mn><mo>=</mo><mn>28</mn><mo>−</mo><mn>25</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">q(14)=2\cdot14-25=28-25=3</annotation></semantics></math>.</p>
+
+    <p>При этой абсциссе точка параболы ниже оси, а точка прямой выше.</p>
+
+    <p>Знак значения функции виден по положению точки графика: выше оси абсцисс ордината положительна, ниже — отрицательна, на оси равна нулю. Один и тот же аргумент задаёт точки обоих графиков с одинаковой абсциссой.</p>
+
+    <p>Чтобы найти все <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, при которых выполняются оба условия:</p>
+
+    <p>1) Запиши требование к каждой ординате как неравенство.</p>
+
+    <p>2) Реши каждое неравенство и отметь его решения на числовой прямой.</p>
+
+    <p>3) Возьми общую часть. Если нужны целые аргументы, выбери из неё только целые числа.</p>
+
+    <p>Найдём все целые <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, при которых <math><semantics><mrow><mi>p</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">p(x)</annotation></semantics></math> неположительно, а <math><semantics><mrow><mi>q</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">q(x)</annotation></semantics></math> положительно.</p>
+
+    <p>Нули функции <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> равны <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> и <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>. Ветви параболы направлены вверх, поэтому <math><semantics><mrow><mi>p</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p(x)\le0</annotation></semantics></math> на всём отрезке между этими числами: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>11</mn><mo separator="true">;</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[11;15]</annotation></semantics></math>.</p>
+
+    <p>Прямая лежит выше оси там, где <math><semantics><mrow><mn>2</mn><mi>x</mi><mo>−</mo><mn>25</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x-25&gt;0</annotation></semantics></math>, то есть при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>12,5</mn></mrow><annotation encoding="application/x-tex">x&gt;12{,}5</annotation></semantics></math>.</p>
+
+    <p><img src="images/inequality-systems-theory-signs-question.png" alt="На трёх осях отмечены решения: I — [11; 15], II — (12,5; +∞), двойная штриховка — (12,5; 15]. Под ней подписаны 13, 14 и 15."></p>
+
+    <p>Двойная штриховка показывает общую часть: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mn>12,5</mn><mo separator="true">;</mo><mn>15</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x\in(12{,}5;15]</annotation></semantics></math>. Целые решения — <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>, <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> и <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>.</p>
+
+    <p>Обрати внимание: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=11</annotation></semantics></math> точка параболы лежит на оси, но точка прямой ниже неё: <math><semantics><mrow><mi>q</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>22</mn><mo>−</mo><mn>25</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">q(11)=22-25=-3</annotation></semantics></math>. Этот аргумент не подходит.</p>
+
+    <p>Запомни: при общем аргументе каждый график должен занимать требуемое положение относительно оси абсцисс.</p>'
+  images:
+  - file: images/inequality-systems-theory-signs-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems
+learning:
+  title: Два условия на один аргумент
+  subject: math

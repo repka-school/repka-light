@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Упрости выражение √((0,4t + 2)²), если t < −5.
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,4</mn><mi>t</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><annotation encoding="application/x-tex">\sqrt{(0{,}4t+2)^2}</annotation></semantics></math>, если <math><semantics><mrow><mi>t</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t&lt;-5</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,4t + 2
+    - id: 2
+      text: >-
+        −0,4t + 2
+    - id: 3
+      text: >-
+        −0,4t − 2
+      correct: true
+    - id: 4
+      text: >-
+        0,4t − 2
+    - id: 5
+      text: >-
+        выражение не имеет смысла
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: linear-inequalities
+learning:
+  hint:
+    text: >-
+      Узнай из условия, какой знак у двучлена под квадратом, и только потом снимай модуль.
+explanation:
+  text: |
+    Корень из квадрата равен модулю:
+
+    √((0,4t + 2)²) = |0,4t + 2|
+
+    Узнаем знак двучлена. Умножим обе части неравенства t < −5 на положительное число 0,4, знак неравенства сохранится:
+
+    0,4t < −2
+
+    Прибавим 2 к обеим частям:
+
+    0,4t + 2 < 0
+
+    Двучлен отрицателен, поэтому модуль заменяем противоположным выражением:
+
+    |0,4t + 2| = −(0,4t + 2) =
+
+    = −0,4t − 2
+
+    Ответ: В. −0,4t − 2.
+
+    Проверка: при t = −10 двучлен равен 0,4 · (−10) + 2 = −4 + 2 = −2, корень √((−2)²) = √4 = 2, а ответ −0,4t − 2 равен −0,4 · (−10) − 2 = 4 − 2 = 2.
+  html: |
+    <p>Корень из квадрата равен модулю:</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,4</mn><mi>t</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>0,4</mn><mi>t</mi><mo>+</mo><mn>2</mn><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{(0{,}4t+2)^2}=|0{,}4t+2|</annotation></semantics></math></p>
+    <p>Узнаем знак двучлена. Умножим обе части неравенства <math><semantics><mrow><mi>t</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t&lt;-5</annotation></semantics></math> на положительное число <math><semantics><mn>0,4</mn><annotation encoding="application/x-tex">0{,}4</annotation></semantics></math>, знак неравенства сохранится:</p>
+    <p><math><semantics><mrow><mn>0,4</mn><mi>t</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">0{,}4t&lt;-2</annotation></semantics></math></p>
+    <p>Прибавим 2 к обеим частям:</p>
+    <p><math><semantics><mrow><mn>0,4</mn><mi>t</mi><mo>+</mo><mn>2</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}4t+2&lt;0</annotation></semantics></math></p>
+    <p>Двучлен отрицателен, поэтому модуль заменяем противоположным выражением:</p>
+    <p><math><semantics><mrow><mi>|</mi><mn>0,4</mn><mi>t</mi><mo>+</mo><mn>2</mn><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,4</mn><mi>t</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">|0{,}4t+2|=-(0{,}4t+2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,4</mn><mi>t</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">=-0{,}4t-2</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,4</mn><mi>t</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-0{,}4t-2</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">t=-10</annotation></semantics></math> двучлен равен <math><semantics><mrow><mn>0,4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">0{,}4\cdot(-10)+2=-4+2=-2</annotation></semantics></math>, корень <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-2)^2}=\sqrt{4}=2</annotation></semantics></math>, а ответ <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,4</mn><mi>t</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-0{,}4t-2</annotation></semantics></math> равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>2</mn><mo>=</mo><mn>4</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-0{,}4\cdot(-10)-2=4-2=2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 108
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sq-binomial'

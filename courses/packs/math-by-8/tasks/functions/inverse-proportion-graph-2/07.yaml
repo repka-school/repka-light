@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Пусть y(x) — значение функции y = 9/x при аргументе x. Расположи y(−1,8), y(−0,9) и y(−0,45) в порядке убывания.
+  html: |
+    <p>Пусть <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(x)</annotation></semantics></math> — значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{9}{x}</annotation></semantics></math> при аргументе <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Расположи <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-1{,}8)</annotation></semantics></math>, <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-0{,}9)</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,45</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-0{,}45)</annotation></semantics></math> в порядке убывания.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y(−0,45) > y(−0,9) > y(−1,8)
+    - id: 2
+      text: >-
+        y(−1,8) > y(−0,45) > y(−0,9)
+    - id: 3
+      text: >-
+        y(−0,9) > y(−0,45) > y(−1,8)
+    - id: 4
+      text: >-
+        y(−0,9) > y(−1,8) > y(−0,45)
+    - id: 5
+      text: >-
+        y(−1,8) > y(−0,9) > y(−0,45)
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-properties
+  - subject: math
+    concept: fractions-decimals
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory
+  hint:
+    text: >-
+      Определи, возрастает или убывает функция при отрицательных значениях аргумента. Затем расположи три аргумента по возрастанию.
+explanation:
+  text: |
+    Коэффициент k = 9 положителен, поэтому при x < 0 функция убывает: большему аргументу соответствует меньшее значение.
+
+    Все три аргумента отрицательны. Сравним их модули: 0,45 < 0,9 < 1,8. Из двух отрицательных чисел больше то, у которого модуль меньше:
+
+    −1,8 < −0,9 < −0,45
+
+    Функция убывает, поэтому значения стоят в обратном порядке:
+
+    y(−1,8) > y(−0,9) > y(−0,45)
+
+    На рисунке точки ветви идут слева направо, и чем правее точка, тем ниже она лежит.
+
+    Ветвь гиперболы y = 9/x в III четверти, без сетки. Цветом отмечены три точки ветви, от них пунктиры к осям; на оси x подписаны абсциссы −1,8, −0,9 и −0,45. Точка с абсциссой −1,8 лежит выше всех, с абсциссой −0,45 — ниже всех.
+
+    Ответ: Д. y(−1,8) > y(−0,9) > y(−0,45).
+  html: |
+    <p>Коэффициент <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">k=9</annotation></semantics></math> положителен, поэтому при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> функция убывает: большему аргументу соответствует меньшее значение.</p>
+    <p>Все три аргумента отрицательны. Сравним их модули: <math><semantics><mrow><mn>0,45</mn><mo>&lt;</mo><mn>0,9</mn><mo>&lt;</mo><mn>1,8</mn></mrow><annotation encoding="application/x-tex">0{,}45&lt;0{,}9&lt;1{,}8</annotation></semantics></math>. Из двух отрицательных чисел больше то, у которого модуль меньше:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>0,9</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>0,45</mn></mrow><annotation encoding="application/x-tex">-1{,}8&lt;-0{,}9&lt;-0{,}45</annotation></semantics></math></p>
+    <p>Функция убывает, поэтому значения стоят в обратном порядке:</p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,45</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-1{,}8)&gt;y(-0{,}9)&gt;y(-0{,}45)</annotation></semantics></math></p>
+    <p>На рисунке точки ветви идут слева направо, и чем правее точка, тем ниже она лежит.</p>
+    <p><img src="images/inverse-proportion-graph-2-07-solution.png" alt="Ветвь гиперболы y = 9/x в III четверти, без сетки. Цветом отмечены три точки ветви, от них пунктиры к осям; на оси x подписаны абсциссы −1,8, −0,9 и −0,45. Точка с абсциссой −1,8 лежит выше всех, с абсциссой −0,45 — ниже всех."></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,45</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-1{,}8)&gt;y(-0{,}9)&gt;y(-0{,}45)</annotation></semantics></math>.</p>
+  images:
+    - file: images/inverse-proportion-graph-2-07-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 23
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'order-values'

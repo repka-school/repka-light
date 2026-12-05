@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Определи, выше или ниже графика y = √x находится точка M(20,25; 4,8) и на сколько.
+  html: |
+    <p>Определи, выше или ниже графика <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> находится точка <math><semantics><mrow><mi>M</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>20,25</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>4,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">M(20{,}25;\,4{,}8)</annotation></semantics></math> и на сколько.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        на 0,3 ниже
+    - id: 2
+      text: >-
+        на 9,3 выше
+    - id: 3
+      text: >-
+        на самом графике
+    - id: 4
+      text: >-
+        на 15,45 ниже
+    - id: 5
+      text: >-
+        на 0,3 выше
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory-read
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: >-
+      Сравни ординату точки с корнем из её абсциссы.
+explanation:
+  text: |
+    Сначала найдём ординату графика при x = 20,25.
+
+    4,5² = 45²/100 = 2025/100 = 20,25
+
+    √20,25 = 4,5
+
+    Ордината точки M больше. Длина вертикального отрезка от графика до точки равна разности ординат.
+
+    4,8 − 4,5 = 0,3
+
+    На фрагменте графика при абсциссе 20,25 пунктир соединяет точку кривой на уровне 4,5 с точкой M на уровне 4,8 над ней.
+
+    Ответ: Д. на 0,3 выше.
+  html: |
+    <p>Сначала найдём ординату графика при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>20,25</mn></mrow><annotation encoding="application/x-tex">x=20{,}25</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>4,5</mn><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mn>45</mn><mn>2</mn></msup><mn>100</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2025</mn><mn>100</mn></mfrac></mstyle><mo>=</mo><mn>20,25</mn></mrow><annotation encoding="application/x-tex">4{,}5^2=\dfrac{45^2}{100}=\dfrac{2025}{100}=20{,}25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>20,25</mn></msqrt><mo>=</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">\sqrt{20{,}25}=4{,}5</annotation></semantics></math></p>
+    <p>Ордината точки <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> больше. Длина вертикального отрезка от графика до точки равна разности ординат.</p>
+    <p><math><semantics><mrow><mn>4,8</mn><mo>−</mo><mn>4,5</mn><mo>=</mo><mn>0,3</mn></mrow><annotation encoding="application/x-tex">4{,}8-4{,}5=0{,}3</annotation></semantics></math></p>
+    <p><img src="images/square-root-function-12-solution.png" alt="На фрагменте графика при абсциссе 20,25 пунктир соединяет точку кривой на уровне 4,5 с точкой M на уровне 4,8 над ней."></p>
+    <p>Ответ: Д. на <math><semantics><mn>0,3</mn><annotation encoding="application/x-tex">0{,}3</annotation></semantics></math> выше.</p>
+  images:
+    - file: images/square-root-function-12-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 60
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-point-above-below

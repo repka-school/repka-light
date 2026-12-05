@@ -1,0 +1,63 @@
+status: active
+question:
+  text: Выбери все верные включения числовых множеств.
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: N ⊂ Q
+    correct: true
+  - id: 2
+    text: R ⊂ I
+  - id: 3
+    text: Q ⊂ Z
+  - id: 4
+    text: I ⊂ R
+    correct: true
+  - id: 5
+    text: Z ⊂ R
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: real-numbers
+- subject: math
+  concept: sets-euler-circles
+learning:
+  hint:
+    text: Для каждого включения проверь, все ли числа из множества слева входят в множество справа.
+  theory:
+  - math-by-8:roots:real-numbers:theory
+explanation:
+  text: |
+    А: каждое натуральное число можно записать дробью со знаменателем 1. Дробь −1/2 входит в Q и лежит вне N. Значит, N ⊂ Q.
+
+    Г: все иррациональные числа действительны. В R есть и рациональные числа, поэтому I ⊂ R.
+
+    Д: любое целое число рационально, а значит, и действительно. В R есть и нецелые числа, поэтому Z ⊂ R.
+
+    Ошибки в других вариантах.
+
+    Б: например, 5 — действительное число, но оно рационально и в I не входит.
+
+    В: дробь 2/3 принадлежит Q, но не является целым числом.
+
+    Ответ: А, Г, Д. N ⊂ Q, I ⊂ R, Z ⊂ R.
+  html: |
+    <p>А: каждое натуральное число можно записать дробью со знаменателем <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>. Дробь <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{1}{2}</annotation></semantics></math> входит в <math><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> и лежит вне <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>. Значит, <math><semantics><mrow><mi>N</mi><mo>⊂</mo><mi>Q</mi></mrow><annotation encoding="application/x-tex">N\subset Q</annotation></semantics></math>.</p>
+    <p>Г: все иррациональные числа действительны. В <math><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> есть и рациональные числа, поэтому <math><semantics><mrow><mi>I</mi><mo>⊂</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">I\subset R</annotation></semantics></math>.</p>
+    <p>Д: любое целое число рационально, а значит, и действительно. В <math><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> есть и нецелые числа, поэтому <math><semantics><mrow><mi>Z</mi><mo>⊂</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">Z\subset R</annotation></semantics></math>.</p>
+    <p><strong>Ошибки в других вариантах.</strong></p>
+    <p>Б: например, <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> — действительное число, но оно рационально и в <math><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math> не входит.</p>
+    <p>В: дробь <math><semantics><mfrac><mn>2</mn><mn>3</mn></mfrac><annotation encoding="application/x-tex">\frac{2}{3}</annotation></semantics></math> принадлежит <math><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>, но не является целым числом.</p>
+    <p>Ответ: А, Г, Д. <math><semantics><mrow><mi>N</mi><mo>⊂</mo><mi>Q</mi></mrow><annotation encoding="application/x-tex">N\subset Q</annotation></semantics></math>, <math><semantics><mrow><mi>I</mi><mo>⊂</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">I\subset R</annotation></semantics></math>, <math><semantics><mrow><mi>Z</mi><mo>⊂</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">Z\subset R</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 214
+  extra:
+    topic: roots
+    lesson: real-numbers
+    type: set-inclusion

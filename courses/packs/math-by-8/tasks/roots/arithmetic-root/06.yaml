@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √1,69.
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mn>1,69</mn></msqrt><annotation encoding="application/x-tex">\sqrt{1{,}69}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        1,3
+      correct: true
+    - id: 2
+      text: >-
+        0,13
+    - id: 3
+      text: >-
+        13
+    - id: 4
+      text: >-
+        −1,3
+    - id: 5
+      text: >-
+        0,845
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Отбрось запятую и найди корень из получившегося числа. Потом вспомни: у квадрата десятичной дроби знаков после запятой вдвое больше, чем у самой дроби.
+explanation:
+  text: |
+    Если отбросить запятую в числе 1,69, получится 169, а 169 = 13².
+
+    У квадрата десятичной дроби знаков после запятой вдвое больше, чем у самой дроби. У числа 1,69 два знака после запятой, значит, у корня один: подходит 1,3.
+
+    Проверим: 13 · 13 = 169, а в произведении 1,3 · 1,3 после запятой 1 + 1 = 2 знака:
+
+    1,3² = 1,3 · 1,3 = 1,69
+
+    Так как 1,3 ≥ 0 и 1,3² = 1,69, по определению √1,69 = 1,3.
+
+    Ответ: А. 1,3.
+  html: |
+    <p>Если отбросить запятую в числе 1,69, получится 169, а <math><semantics><mrow><mn>169</mn><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">169=13^2</annotation></semantics></math>.</p>
+    <p>У квадрата десятичной дроби знаков после запятой вдвое больше, чем у самой дроби. У числа 1,69 два знака после запятой, значит, у корня один: подходит 1,3.</p>
+    <p>Проверим: <math><semantics><mrow><mn>13</mn><mo>⋅</mo><mn>13</mn><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">13\cdot13=169</annotation></semantics></math>, а в произведении <math><semantics><mrow><mn>1,3</mn><mo>⋅</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">1{,}3\cdot1{,}3</annotation></semantics></math> после запятой <math><semantics><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1+1=2</annotation></semantics></math> знака:</p>
+    <p><math><semantics><mrow><msup><mn>1,3</mn><mn>2</mn></msup><mo>=</mo><mn>1,3</mn><mo>⋅</mo><mn>1,3</mn><mo>=</mo><mn>1,69</mn></mrow><annotation encoding="application/x-tex">1{,}3^2=1{,}3\cdot1{,}3=1{,}69</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>1,3</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1{,}3\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>1,3</mn><mn>2</mn></msup><mo>=</mo><mn>1,69</mn></mrow><annotation encoding="application/x-tex">1{,}3^2=1{,}69</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mn>1,69</mn></msqrt><mo>=</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">\sqrt{1{,}69}=1{,}3</annotation></semantics></math>.</p>
+    <p>Ответ: А. 1,3.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 21
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'extract-root'

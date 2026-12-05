@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |
+    Выбери все верные утверждения о параболе y = −2(x + 1)² + 6.
+  html: |
+    <p>Выбери все верные утверждения о параболе <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=-2(x+1)^2+6</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Ветви параболы направлены вниз.
+      correct: true
+    - id: 2
+      text: >-
+        Вершина параболы — точка (1; 6).
+    - id: 3
+      text: >-
+        Точка (1; −2) лежит на параболе.
+      correct: true
+    - id: 4
+      text: >-
+        Наименьшее значение функции равно 6.
+    - id: 5
+      text: >-
+        Ось симметрии параболы — прямая x = −1.
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Сначала прочитай из формулы вершину и знак коэффициента перед скобкой: от них зависят ветви, ось симметрии и наибольшее или наименьшее значение. Точку проверь подстановкой её абсциссы.
+explanation:
+  text: |
+    Запишем формулу в виде y = a(x − m)² + n:
+
+    y = −2(x − (−1))² + 6
+
+    a = −2, m = −1, n = 6
+
+    Утверждение А верно: a = −2 < 0, поэтому ветви параболы направлены вниз.
+
+    Утверждение В верно: подставим x = 1.
+
+    y = −2(1 + 1)² + 6 =
+
+    = −2 · 2² + 6 =
+
+    = −8 + 6 = −2
+
+    Утверждение Д верно: ось симметрии параболы y = a(x − m)² + n — прямая x = m, здесь x = −1.
+
+    Ответ: А, В, Д.
+
+    Ошибки в других вариантах.
+
+    Б: вершина — точка (m; n) = (−1; 6). Абсцисса 1 получится, если взять число из скобки x + 1 без смены знака.
+
+    Г: при a < 0 слагаемое −2(x + 1)² ≤ 0, поэтому y ≤ 6. Значит, 6 — наибольшее значение функции, а наименьшего нет: ветви уходят вниз.
+  html: |
+    <p>Запишем формулу в виде <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=-2(x-(-1))^2+6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">,</mo><mtext> </mtext><mi>m</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>n</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">a=-2,\ m=-1,\ n=6</annotation></semantics></math></p>
+    <p>Утверждение А верно: <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=-2&lt;0</annotation></semantics></math>, поэтому ветви параболы направлены вниз.</p>
+    <p>Утверждение В верно: подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y=-2(1+1)^2+6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><msup><mn>2</mn><mn>2</mn></msup><mo>+</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-2\cdot2^2+6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>+</mo><mn>6</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">=-8+6=-2</annotation></semantics></math></p>
+    <p>Утверждение Д верно: ось симметрии параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math> — прямая <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">x=m</annotation></semantics></math>, здесь <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math>.</p>
+    <p>Ответ: А, В, Д.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: вершина — точка <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo separator="true">;</mo><mtext> </mtext><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mtext> </mtext><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(m;\ n)=(-1;\ 6)</annotation></semantics></math>. Абсцисса <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> получится, если взять число из скобки <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x+1</annotation></semantics></math> без смены знака.</p>
+    <p>Г: при <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math> слагаемое <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-2(x+1)^2\le0</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y\le6</annotation></semantics></math>. Значит, 6 — наибольшее значение функции, а наименьшего нет: ветви уходят вниз.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 25
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'vertex-form-read'

@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Как запишется уравнение ax² + bx + c = 0, если a = 11, b = −24 и c = 17?
+  html: |
+    <p>Как запишется уравнение <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math>, если <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">a=11</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">b=-24</annotation></semantics></math> и <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">c=17</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        11x² + 17x − 24 = 0
+    - id: 2
+      text: >-
+        2x² − 24x + 17 = 0
+    - id: 3
+      text: >-
+        11x² + 24x + 17 = 0
+    - id: 4
+      text: >-
+        11x² − 24x + 17 = 0
+      correct: true
+    - id: 5
+      text: >-
+        121x² − 24x + 17 = 0
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory
+  hint:
+    text: >-
+      Найди в формуле член ax² и подставь вместо a заданное число.
+    html: |
+      <p>Найди в формуле член <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">ax^2</annotation></semantics></math> и подставь вместо <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> заданное число.</p>
+explanation:
+  text: |
+    Подставим коэффициенты в ax² + bx + c = 0. Квадрат относится только к x:
+
+    11x² + (−24) · x + 17 = 0
+
+    11x² − 24x + 17 = 0
+
+    Ответ: Г. 11x² − 24x + 17 = 0.
+  html: |
+    <p>Подставим коэффициенты в <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math>. Квадрат относится только к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>11</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mi>x</mi><mo>+</mo><mn>17</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">11x^2+(-24)\cdot x+17=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>11</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>24</mn><mi>x</mi><mo>+</mo><mn>17</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">11x^2-24x+17=0</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mn>11</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>24</mn><mi>x</mi><mo>+</mo><mn>17</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">11x^2-24x+17=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 4
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'write-from-coefficients'

@@ -1,0 +1,54 @@
+kind: theory
+status: active
+question:
+  text: |
+    На экране два узора из точек. Первый — один ряд. Второй — квадрат из таких рядов: сколько точек в ряду, столько и рядов. Всего на экране 462 точки. Сколько точек в каждом узоре?
+
+    Если знать число точек в ряду, можно посчитать точки в квадрате. Так одной буквы хватает, чтобы описать оба узора.
+
+    Чтобы составить уравнение по условию:
+
+    1) Выбери неизвестную величину и укажи, какие значения ей подходят.
+
+    2) Вырази через неё другую величину.
+
+    3) Запиши оставшуюся связь уравнением и реши его.
+
+    4) Проверь каждый корень и найди всё, о чём спрашивает задача.
+
+    В нашем примере пусть x — число точек в ряду. Это натуральное число. В квадрате x рядов по x точек, всего x² точек. Вместе оба узора дают уравнение x + x² = 462.
+
+    Слева один ряд точек, над ним подпись x, под ним — x точек. Справа квадрат из таких рядов: сверху подпись x, сбоку x, под ним — x² точек.
+
+    Перенеси 462 влево: x² + x − 462 = 0. Найди дискриминант: D = 1² − 4 · 1 · (−462) = 1 + 1848 = 1849 = 43². Так как D > 0, корней два: x₁ = (−1 − 43)/2 = −22 и x₂ = (−1 + 43)/2 = 21.
+
+    Число точек положительно, поэтому подходит 21. Теперь вернись к вопросу: в первом узоре 21 точка, а во втором 21² = 441 точка. Проверка даёт 21 + 441 = 462.
+
+    Обрати внимание: если поменять ответы местами, число точек в квадрате уже не будет квадратом числа точек в ряду. Когда у величин разные роли, подпиши каждую.
+
+    Запомни: для каждого корня восстанови искомые величины и проверь их по исходному условию.
+  html: |
+    <p>На экране два узора из точек. Первый — один ряд. Второй — квадрат из таких рядов: сколько точек в ряду, столько и рядов. Всего на экране 462 точки. Сколько точек в каждом узоре?</p>
+    <p>Если знать число точек в ряду, можно посчитать точки в квадрате. Так одной буквы хватает, чтобы описать оба узора.</p>
+    <p>Чтобы составить уравнение по условию:</p>
+    <p>1) Выбери неизвестную величину и укажи, какие значения ей подходят.</p>
+    <p>2) Вырази через неё другую величину.</p>
+    <p>3) Запиши оставшуюся связь уравнением и реши его.</p>
+    <p>4) Проверь каждый корень и найди всё, о чём спрашивает задача.</p>
+    <p>В нашем примере пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> — число точек в ряду. Это натуральное число. В квадрате <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> рядов по <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> точек, всего <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> точек. Вместе оба узора дают уравнение <math><semantics><mrow><mi>x</mi><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>462</mn></mrow><annotation encoding="application/x-tex">x+x^2=462</annotation></semantics></math>.</p>
+    <p><img src="images/quadratic-models-dots-question.png" alt="Слева один ряд точек, над ним подпись x, под ним — x точек. Справа квадрат из таких рядов: сверху подпись x, сбоку x, под ним — x² точек."></p>
+    <p>Перенеси 462 влево: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>462</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+x-462=0</annotation></semantics></math>. Найди дискриминант: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>1</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>462</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>1848</mn><mo>=</mo><mn>1849</mn><mo>=</mo><msup><mn>43</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">D=1^2-4\cdot1\cdot(-462)=1+1848=1849=43^2</annotation></semantics></math>. Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, корней два: <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn><mo>−</mo><mn>43</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">x_1=\frac{-1-43}{2}=-22</annotation></semantics></math> и <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn><mo>+</mo><mn>43</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">x_2=\frac{-1+43}{2}=21</annotation></semantics></math>.</p>
+    <p>Число точек положительно, поэтому подходит 21. Теперь вернись к вопросу: в первом узоре 21 точка, а во втором <math><semantics><mrow><msup><mn>21</mn><mn>2</mn></msup><mo>=</mo><mn>441</mn></mrow><annotation encoding="application/x-tex">21^2=441</annotation></semantics></math> точка. Проверка даёт <math><semantics><mrow><mn>21</mn><mo>+</mo><mn>441</mn><mo>=</mo><mn>462</mn></mrow><annotation encoding="application/x-tex">21+441=462</annotation></semantics></math>.</p>
+    <p>Обрати внимание: если поменять ответы местами, число точек в квадрате уже не будет квадратом числа точек в ряду. Когда у величин разные роли, подпиши каждую.</p>
+    <p>Запомни: для каждого корня восстанови искомые величины и проверь их по исходному условию.</p>
+  images:
+  - file: images/quadratic-models-dots-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+learning:
+  title: Как выбрать неизвестное и проверить ответ
+  subject: math

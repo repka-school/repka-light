@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    На каждом рисунке сторона клетки равна единице. Какой график задаётся формулой y = 2(x − 2)² − 3?
+
+    Пять графиков с ветвями вверх, одна клетка — единица. У графика 1 вершина на две клетки левее вертикальной оси и на три ниже горизонтальной. У графика 4 — на две правее и три выше. У графиков 2, 3 и 5 — на две правее и три ниже. За одну клетку вправо от вершины графики 2, 3 и 5 поднимаются соответственно на одну, две и половину клетки.
+  html: |
+    <p>На каждом рисунке сторона клетки равна единице. Какой график задаётся формулой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y=2(x-2)^2-3</annotation></semantics></math>?</p>
+    <p><img src="images/graph-algorithm-05-question.png" alt="Пять графиков с ветвями вверх, одна клетка — единица. У графика 1 вершина на две клетки левее вертикальной оси и на три ниже горизонтальной. У графика 4 — на две правее и три выше. У графиков 2, 3 и 5 — на две правее и три ниже. За одну клетку вправо от вершины графики 2, 3 и 5 поднимаются соответственно на одну, две и половину клетки."></p>
+  images:
+    - file: images/graph-algorithm-05-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        График 1
+    - id: 2
+      text: >-
+        График 2
+    - id: 3
+      text: >-
+        График 3
+      correct: true
+    - id: 4
+      text: >-
+        График 4
+    - id: 5
+      text: >-
+        График 5
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory
+  hint:
+    text: Найди вершину по формуле. Отступи от неё на одну клетку вправо. По формуле определи, на сколько клеток должна подняться ветвь.
+explanation:
+  text: |
+    Вершина параболы — (2; −3). Проверим высоту правой ветви при x = 3.
+
+    y = 2(3 − 2)² − 3 = 2 − 3 = −1
+
+    От вершины до этой точки одна клетка вправо и две вверх. Так проходит график 3.
+
+    График 3. От вершины (2; −3) пунктир идёт на одну клетку вправо и на две вверх до точки (3; −1) на правой ветви параболы.
+
+    Ответ: В. График 3.
+  html: |
+    <p>Вершина параболы — <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;-3)</annotation></semantics></math>. Проверим высоту правой ветви при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>=</mo><mn>2</mn><mo>−</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=2(3-2)^2-3=2-3=-1</annotation></semantics></math></p>
+    <p>От вершины до этой точки одна клетка вправо и две вверх. Так проходит график <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+    <p><img src="images/graph-algorithm-05-solution.png" alt="График 3. От вершины (2; −3) пунктир идёт на одну клетку вправо и на две вверх до точки (3; −1) на правой ветви параболы."></p>
+    <p><strong>Ответ:</strong> В. График <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+  images:
+  - file: images/graph-algorithm-05-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 65
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: graph-build

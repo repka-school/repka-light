@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(4 25/36).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mn>4</mn><mfrac><mn>25</mn><mn>36</mn></mfrac></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{4\frac{25}{36}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        17/6
+    - id: 2
+      text: >-
+        13/6
+      correct: true
+    - id: 3
+      text: >-
+        169/6
+    - id: 4
+      text: >-
+        13/36
+    - id: 5
+      text: >-
+        169/72
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Сначала переведи смешанное число в неправильную дробь.
+explanation:
+  text: |
+    Переведём смешанное число в неправильную дробь:
+
+    4 25/36 = (4 · 36 + 25)/36 =
+
+    = (144 + 25)/36 = 169/36
+
+    Подберём числа, квадраты которых равны числителю и знаменателю: 13² = 169 и 6² = 36.
+
+    (13/6)² = 169/36 = 4 25/36
+
+    Так как 13/6 ≥ 0 и (13/6)² = 4 25/36, по определению √(4 25/36) = 13/6.
+
+    Ответ: Б. 13/6.
+  html: |
+    <p>Переведём смешанное число в неправильную дробь:</p>
+    <p><math><semantics><mrow><mn>4</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>36</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>4</mn><mo>⋅</mo><mn>36</mn><mo>+</mo><mn>25</mn></mrow><mn>36</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">4\dfrac{25}{36}=\dfrac{4\cdot36+25}{36}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>144</mn><mo>+</mo><mn>25</mn></mrow><mn>36</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>169</mn><mn>36</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{144+25}{36}=\dfrac{169}{36}</annotation></semantics></math></p>
+    <p>Подберём числа, квадраты которых равны числителю и знаменателю: <math><semantics><mrow><msup><mn>13</mn><mn>2</mn></msup><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">13^2=169</annotation></semantics></math> и <math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">6^2=36</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>6</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>169</mn><mn>36</mn></mfrac></mstyle><mo>=</mo><mn>4</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>36</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(\dfrac{13}{6}\right)^2=\dfrac{169}{36}=4\dfrac{25}{36}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mfrac><mn>13</mn><mn>6</mn></mfrac><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{13}{6}\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>13</mn><mn>6</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn><mfrac><mn>25</mn><mn>36</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{13}{6}\right)^2=4\frac{25}{36}</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mrow><mn>4</mn><mfrac><mn>25</mn><mn>36</mn></mfrac></mrow></msqrt><mo>=</mo><mfrac><mn>13</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{4\frac{25}{36}}=\frac{13}{6}</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mfrac><mn>13</mn><mn>6</mn></mfrac><annotation encoding="application/x-tex">\frac{13}{6}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 24
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'extract-root'

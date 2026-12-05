@@ -1,0 +1,73 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Упростим √(x² + 12x + 36), если x < −6.
+
+    Первый член равен x², последний — 6². Удвоим произведение x и 6 и получим средний член: 2 · x · 6 = 12x. Значит, под корнем квадрат суммы:
+
+    x² + 12x + 36 = x² + 2 · x · 6 + 6² =
+
+    = (x + 6)²
+
+    Корень из квадрата двучлена равен модулю этого двучлена:
+
+    √(x² + 12x + 36) = √((x + 6)²) = |x + 6|
+
+    Модуль раскрываем по условию. Из x < −6 следует x + 6 < 0, поэтому:
+
+    |x + 6| = −(x + 6) = −x − 6
+
+    Проверим при x = −9: √((−9)² + 12 · (−9) + 36) = √(81 − 108 + 36) = √9 = 3 и −(−9) − 6 = 9 − 6 = 3.
+
+    Если крайние члены трёхчлена — u² и v², проверь средний член. Для квадрата суммы (u + v)² он должен равняться 2uv, а для квадрата разности (u − v)² — −2uv. Разберём пример с двумя буквами:
+
+    a² − 8ab + 16b² =
+
+    = a² − 2 · a · 4b + (4b)² = (a − 4b)²
+
+    Если a < 4b, то a − 4b < 0 и √((a − 4b)²) = |a − 4b| = 4b − a.
+
+    Обрати внимание: корень из суммы не всегда равен сумме корней. Например, √(9 + 16) = √25 = 5, а √9 + √16 = 3 + 4 = 7.
+
+    Функция. Формула y = √(x² + 12x + 36) задаёт функцию y = |x + 6|. Модуль раскрываем по знаку двучлена: при x ≥ −6 функция совпадает с линейной функцией y = x + 6, а при x < −6 — с линейной функцией y = −x − 6. Поэтому её график — два луча, которые выходят из точки (−6; 0).
+
+    График функции y = |x + 6| на клетчатой координатной плоскости: из точки −6 на оси x выходят два луча. Левый луч, подписанный y = −x − 6, идёт вверх влево, правый луч, подписанный y = x + 6, идёт вверх вправо.
+
+    Если трёхчлен под корнем — квадрат двучлена, можно действовать так:
+    1) проверить средний член и записать трёхчлен как квадрат суммы или разности;
+    2) записать корень из квадрата модулем;
+    3) по условию узнать знак выражения под модулем;
+    4) снять модуль: неотрицательное выражение оставить, отрицательное заменить противоположным, взяв его в скобки.
+
+    Запомни: корень из трёхчлена — квадрата двучлена равен модулю этого двучлена.
+  html: |
+    <p>Задача. Упростим <math><semantics><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{x^2+12x+36}</annotation></semantics></math>, если <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x&lt;-6</annotation></semantics></math>.</p>
+    <p>Первый член равен <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, последний — <math><semantics><msup><mn>6</mn><mn>2</mn></msup><annotation encoding="application/x-tex">6^2</annotation></semantics></math>. Удвоим произведение <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> и получим средний член: <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mi>x</mi><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">2\cdot x\cdot6=12x</annotation></semantics></math>. Значит, под корнем квадрат суммы:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mi>x</mi><mo>⋅</mo><mn>6</mn><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2+12x+36=x^2+2\cdot x\cdot6+6^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(x+6)^2</annotation></semantics></math></p>
+    <p>Корень из квадрата двучлена равен модулю этого двучлена:</p>
+    <p><math><semantics><mrow><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mi>x</mi><mo>+</mo><mn>6</mn><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{x^2+12x+36}=\sqrt{(x+6)^2}=|x+6|</annotation></semantics></math></p>
+    <p>Модуль раскрываем по условию. Из <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x&lt;-6</annotation></semantics></math> следует <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>6</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x+6&lt;0</annotation></semantics></math>, поэтому:</p>
+    <p><math><semantics><mrow><mi>|</mi><mi>x</mi><mo>+</mo><mn>6</mn><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">|x+6|=-(x+6)=-x-6</annotation></semantics></math></p>
+    <p>Проверим при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=-9</annotation></semantics></math>: <math><semantics><mrow><msqrt><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>12</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>36</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>81</mn><mo>−</mo><mn>108</mn><mo>+</mo><mn>36</mn></mrow></msqrt><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-9)^2+12\cdot(-9)+36}=\sqrt{81-108+36}=\sqrt{9}=3</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>6</mn><mo>=</mo><mn>9</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-(-9)-6=9-6=3</annotation></semantics></math>.</p>
+    <p>Если крайние члены трёхчлена — <math><semantics><msup><mi>u</mi><mn>2</mn></msup><annotation encoding="application/x-tex">u^2</annotation></semantics></math> и <math><semantics><msup><mi>v</mi><mn>2</mn></msup><annotation encoding="application/x-tex">v^2</annotation></semantics></math>, проверь средний член. Для квадрата суммы <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(u+v)^2</annotation></semantics></math> он должен равняться <math><semantics><mrow><mn>2</mn><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">2uv</annotation></semantics></math>, а для квадрата разности <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>−</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(u-v)^2</annotation></semantics></math> — <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">-2uv</annotation></semantics></math>. Разберём пример с двумя буквами:</p>
+    <p><math><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>a</mi><mi>b</mi><mo>+</mo><mn>16</mn><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">a^2-8ab+16b^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mi>a</mi><mo>⋅</mo><mn>4</mn><mi>b</mi><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><mn>4</mn><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=a^2-2\cdot a\cdot4b+(4b)^2=(a-4b)^2</annotation></semantics></math></p>
+    <p>Если <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>4</mn><mi>b</mi></mrow><annotation encoding="application/x-tex">a&lt;4b</annotation></semantics></math>, то <math><semantics><mrow><mi>a</mi><mo>−</mo><mn>4</mn><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a-4b&lt;0</annotation></semantics></math> и <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><mn>4</mn><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mi>a</mi><mo>−</mo><mn>4</mn><mi>b</mi><mi>|</mi><mo>=</mo><mn>4</mn><mi>b</mi><mo>−</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">\sqrt{(a-4b)^2}=|a-4b|=4b-a</annotation></semantics></math>.</p>
+    <p>Обрати внимание: корень из суммы не всегда равен сумме корней. Например, <math><semantics><mrow><msqrt><mrow><mn>9</mn><mo>+</mo><mn>16</mn></mrow></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sqrt{9+16}=\sqrt{25}=5</annotation></semantics></math>, а <math><semantics><mrow><msqrt><mn>9</mn></msqrt><mo>+</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{9}+\sqrt{16}=3+4=7</annotation></semantics></math>.</p>
+    <p>Функция. Формула <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x^2+12x+36}</annotation></semantics></math> задаёт функцию <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mo>+</mo><mn>6</mn><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x+6|</annotation></semantics></math>. Модуль раскрываем по знаку двучлена: при <math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x\ge-6</annotation></semantics></math> функция совпадает с линейной функцией <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=x+6</annotation></semantics></math>, а при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x&lt;-6</annotation></semantics></math> — с линейной функцией <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=-x-6</annotation></semantics></math>. Поэтому её график — два луча, которые выходят из точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-6;0)</annotation></semantics></math>.</p>
+    <p><img src="images/root-properties-5-abs-graph-question.png" alt="График функции y = |x + 6| на клетчатой координатной плоскости: из точки −6 на оси x выходят два луча. Левый луч, подписанный y = −x − 6, идёт вверх влево, правый луч, подписанный y = x + 6, идёт вверх вправо."></p>
+    <p>Если трёхчлен под корнем — квадрат двучлена, можно действовать так:<br>1) проверить средний член и записать трёхчлен как квадрат суммы или разности;<br>2) записать корень из квадрата модулем;<br>3) по условию узнать знак выражения под модулем;<br>4) снять модуль: неотрицательное выражение оставить, отрицательное заменить противоположным, взяв его в скобки.</p>
+    <p>Запомни: корень из трёхчлена — квадрата двучлена равен модулю этого двучлена.</p>
+  images:
+    - file: images/root-properties-5-abs-graph-question.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+learning:
+  title: Квадрат двучлена под корнем
+  subject: math

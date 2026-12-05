@@ -1,0 +1,106 @@
+status: active
+question:
+  text: |
+    Реши уравнение относительно x при каждом значении параметра m:
+
+    mx² + (m² − 7m)x − 7m² = 0
+  html: |
+    <p>Реши уравнение относительно <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> при каждом значении параметра <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>:</p>
+    <p><math display="block"><semantics><mrow><mi>m</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>−</mo><mn>7</mn><msup><mi>m</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">mx^2+(m^2-7m)x-7m^2=0</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      m = 0: корней нет; m = −7: 7; иначе −m и 7
+  - id: 2
+    text: >-
+      m = 0: 0 и 7; m = −7: 7; иначе −m и 7
+  - id: 3
+    text: >-
+      m = 0: любой x; m = −7: −7; иначе m и −7
+  - id: 4
+    text: >-
+      m = 0: любой x; m = −7: 7; иначе −m и 7
+    correct: true
+  - id: 5
+    text: >-
+      m = 0: любой x; m = 7: 7; иначе −m и 7
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:root-formula-2:theory-parameter
+  hint:
+    text: >-
+      Посмотри, при каком m исчезает член с x². Подставь это m в исходное уравнение.
+    html: |
+      <p>Посмотри, при каком <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> исчезает член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>. Подставь это <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> в исходное уравнение.</p>
+explanation:
+  text: |
+    Коэффициент при x² равен m, поэтому случай m = 0 рассмотрим отдельно.
+
+    При m = 0 все три слагаемых равны нулю: 0 · x² + 0 · x − 0 = 0
+
+    Это равенство верно при любом x.
+
+    При m ≠ 0 разделим обе части на m: x² + (m − 7)x − 7m = 0
+
+    a = 1, b = m − 7, c = −7m
+
+    D = b² − 4ac =
+
+    = (m − 7)² − 4 · 1 · (−7m) =
+
+    = m² − 14m + 49 + 28m =
+
+    = m² + 14m + 49 = (m + 7)²
+
+    √D = |m + 7|
+
+    В формуле корней стоят оба знака, поэтому вместо |m + 7| возьмём m + 7: при m + 7 < 0 корни только поменяются местами.
+
+    x₁ = (−b − √D)/(2a) =
+
+    = (7 − m − (m + 7))/2 = −2m/2 = −m
+
+    x₂ = (−b + √D)/(2a) =
+
+    = (7 − m + m + 7)/2 = 14/2 = 7
+
+    Корни совпадают при −m = 7, то есть при m = −7: тогда корень один, x = 7.
+
+    Ответ: Г. m = 0: любой x; m = −7: 7; иначе −m и 7.
+
+    Проверка: при x = 7 левая часть равна 49m + 7(m² − 7m) − 7m² = 49m + 7m² − 49m − 7m² = 0; при x = −m она равна m · m² − m(m² − 7m) − 7m² = m³ − m³ + 7m² − 7m² = 0.
+  html: |
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>, поэтому случай <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math> рассмотрим отдельно.</p>
+    <p>При <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math> все три слагаемых равны нулю: <math><semantics><mrow><mn>0</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>⋅</mo><mi>x</mi><mo>−</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0\cdot x^2+0\cdot x-0=0</annotation></semantics></math></p>
+    <p>Это равенство верно при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>m</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m\ne0</annotation></semantics></math> разделим обе части на <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>−</mo><mn>7</mn><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+(m-7)x-7m=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">a=1,\ b=m-7,\ c=-7m</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=(m-7)^2-4\cdot1\cdot(-7m)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mn>14</mn><mi>m</mi><mo>+</mo><mn>49</mn><mo>+</mo><mn>28</mn><mi>m</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">=m^2-14m+49+28m=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><mn>14</mn><mi>m</mi><mo>+</mo><mn>49</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=m^2+14m+49=(m+7)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mi>D</mi></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>m</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{D}=\lvert m+7\rvert</annotation></semantics></math></p>
+    <p>В формуле корней стоят оба знака, поэтому вместо <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>m</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><annotation encoding="application/x-tex">\lvert m+7\rvert</annotation></semantics></math> возьмём <math><semantics><mrow><mi>m</mi><mo>+</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">m+7</annotation></semantics></math>: при <math><semantics><mrow><mi>m</mi><mo>+</mo><mn>7</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m+7&lt;0</annotation></semantics></math> корни только поменяются местами.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-b-\sqrt{D}}{2a}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn><mo>−</mo><mi>m</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2</mn><mi>m</mi></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">=\dfrac{7-m-(m+7)}{2}=\dfrac{-2m}{2}=-m</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-b+\sqrt{D}}{2a}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn><mo>−</mo><mi>m</mi><mo>+</mo><mi>m</mi><mo>+</mo><mn>7</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>14</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">=\dfrac{7-m+m+7}{2}=\dfrac{14}{2}=7</annotation></semantics></math></p>
+    <p>Корни совпадают при <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>m</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-m=7</annotation></semantics></math>, то есть при <math><semantics><mrow><mi>m</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">m=-7</annotation></semantics></math>: тогда корень один, <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math>: любой <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>; <math><semantics><mrow><mi>m</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">m=-7</annotation></semantics></math>: 7; иначе <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">-m</annotation></semantics></math> и 7.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math> левая часть равна <math><semantics><mrow><mn>49</mn><mi>m</mi><mo>+</mo><mn>7</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>7</mn><msup><mi>m</mi><mn>2</mn></msup><mo>=</mo><mn>49</mn><mi>m</mi><mo>+</mo><mn>7</mn><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mn>49</mn><mi>m</mi><mo>−</mo><mn>7</mn><msup><mi>m</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">49m+7(m^2-7m)-7m^2=49m+7m^2-49m-7m^2=0</annotation></semantics></math>; при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">x=-m</annotation></semantics></math> она равна <math><semantics><mrow><mi>m</mi><mo>⋅</mo><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mi>m</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>7</mn><msup><mi>m</mi><mn>2</mn></msup><mo>=</mo><msup><mi>m</mi><mn>3</mn></msup><mo>−</mo><msup><mi>m</mi><mn>3</mn></msup><mo>+</mo><mn>7</mn><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><msup><mi>m</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m\cdot m^2-m(m^2-7m)-7m^2=m^3-m^3+7m^2-7m^2=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 55
+  extra:
+    topic: quadratic-equations
+    lesson: root-formula-2
+    type: roots-in-parameter

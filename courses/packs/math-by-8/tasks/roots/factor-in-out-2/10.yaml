@@ -1,0 +1,81 @@
+status: active
+question:
+  text: |
+    При каких значениях p верно равенство 3p√7 = √(63p²)?
+  html: |
+    <p>При каких значениях <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> верно равенство <math><semantics><mrow><mn>3</mn><mi>p</mi><msqrt><mn>7</mn></msqrt><mo>=</mo><msqrt><mrow><mn>63</mn><msup><mi>p</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">3p\sqrt{7}=\sqrt{63p^2}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        При любом p
+    - id: 2
+      text: >-
+        При p ≥ 0
+      correct: true
+    - id: 3
+      text: >-
+        При p ≤ 0
+    - id: 4
+      text: >-
+        Только при p = 0
+    - id: 5
+      text: >-
+        Ни при каком p
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Внеси множитель левой части под знак корня. Рассмотри отдельно случаи, когда множитель неотрицателен и когда он отрицателен.
+explanation:
+  text: |
+    Внесём множитель 3p под знак корня. Как это сделать, зависит от знака множителя.
+
+    Если p ≥ 0, то 3p ≥ 0, и множитель вносим как есть:
+
+    3p√7 = √((3p)² · 7) =
+
+    = √(9p² · 7) = √(63p²)
+
+    Значит, при p ≥ 0 равенство верно.
+
+    Если p < 0, то 3p < 0, и левая часть отрицательна. Корень √(63p²) отрицательным не бывает, поэтому при p < 0 равенство неверно.
+
+    Ответ: Б. При p ≥ 0.
+
+    Ошибки в других вариантах.
+
+    А: равенство верно не при любом p. При p = −1 левая часть равна 3 · (−1) · √7 = −3√7, а правая равна √(63 · (−1)²) = √63 = 3√7.
+
+    В: при отрицательном p левая часть отрицательна, а правая положительна. Условие p ≤ 0 подошло бы к другому равенству: 3p√7 = −√(63p²).
+
+    Г: число 0 подходит, но не только оно. При p = 1 левая часть равна 3√7, и правая равна √(63 · 1²) = √63 = 3√7.
+
+    Д: равенство верно, например, при p = 0: левая часть равна 3 · 0 · √7 = 0, и правая равна √(63 · 0²) = 0.
+  html: |
+    <p>Внесём множитель <math><semantics><mrow><mn>3</mn><mi>p</mi></mrow><annotation encoding="application/x-tex">3p</annotation></semantics></math> под знак корня. Как это сделать, зависит от знака множителя.</p>
+    <p>Если <math><semantics><mrow><mi>p</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p\ge0</annotation></semantics></math>, то <math><semantics><mrow><mn>3</mn><mi>p</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3p\ge0</annotation></semantics></math>, и множитель вносим как есть:</p>
+    <p><math><semantics><mrow><mn>3</mn><mi>p</mi><msqrt><mn>7</mn></msqrt><mo>=</mo><msqrt><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">3p\sqrt{7}=\sqrt{(3p)^2\cdot7}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>9</mn><msup><mi>p</mi><mn>2</mn></msup><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>63</mn><msup><mi>p</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{9p^2\cdot7}=\sqrt{63p^2}</annotation></semantics></math></p>
+    <p>Значит, при <math><semantics><mrow><mi>p</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p\ge0</annotation></semantics></math> равенство верно.</p>
+    <p>Если <math><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p&lt;0</annotation></semantics></math>, то <math><semantics><mrow><mn>3</mn><mi>p</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3p&lt;0</annotation></semantics></math>, и левая часть отрицательна. Корень <math><semantics><msqrt><mrow><mn>63</mn><msup><mi>p</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{63p^2}</annotation></semantics></math> отрицательным не бывает, поэтому при <math><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p&lt;0</annotation></semantics></math> равенство неверно.</p>
+    <p>Ответ: Б. При <math><semantics><mrow><mi>p</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p\ge0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: равенство верно не при любом <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>. При <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p=-1</annotation></semantics></math> левая часть равна <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msqrt><mn>7</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">3\cdot(-1)\cdot\sqrt{7}=-3\sqrt{7}</annotation></semantics></math>, а правая равна <math><semantics><mrow><msqrt><mrow><mn>63</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>63</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{63\cdot(-1)^2}=\sqrt{63}=3\sqrt{7}</annotation></semantics></math>.</p>
+    <p>В: при отрицательном <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> левая часть отрицательна, а правая положительна. Условие <math><semantics><mrow><mi>p</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p\le0</annotation></semantics></math> подошло бы к другому равенству: <math><semantics><mrow><mn>3</mn><mi>p</mi><msqrt><mn>7</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>63</mn><msup><mi>p</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">3p\sqrt{7}=-\sqrt{63p^2}</annotation></semantics></math>.</p>
+    <p>Г: число 0 подходит, но не только оно. При <math><semantics><mrow><mi>p</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p=1</annotation></semantics></math> левая часть равна <math><semantics><mrow><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{7}</annotation></semantics></math>, и правая равна <math><semantics><mrow><msqrt><mrow><mn>63</mn><mo>⋅</mo><msup><mn>1</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>63</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{63\cdot1^2}=\sqrt{63}=3\sqrt{7}</annotation></semantics></math>.</p>
+    <p>Д: равенство верно, например, при <math><semantics><mrow><mi>p</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p=0</annotation></semantics></math>: левая часть равна <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>0</mn><mo>⋅</mo><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3\cdot0\cdot\sqrt{7}=0</annotation></semantics></math>, и правая равна <math><semantics><mrow><msqrt><mrow><mn>63</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{63\cdot0^2}=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 146
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'when-equality-holds'

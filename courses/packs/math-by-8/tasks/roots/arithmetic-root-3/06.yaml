@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    При каком из значений y выражение √(144 − 9y) не имеет смысла?
+  html: |
+    <p>При каком из значений <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> выражение <math><semantics><msqrt><mrow><mn>144</mn><mo>−</mo><mn>9</mn><mi>y</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{144-9y}</annotation></semantics></math> не имеет смысла?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = −20
+    - id: 2
+      text: >-
+        y = −9
+    - id: 3
+      text: >-
+        y = 0
+    - id: 4
+      text: >-
+        y = 16
+    - id: 5
+      text: >-
+        y = 17
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Выражение с корнем не имеет смысла, когда подкоренное выражение отрицательно. Найди его значение при каждом y.
+explanation:
+  text: |
+    Выражение с корнем не имеет смысла, когда подкоренное выражение отрицательно. Найдём значение 144 − 9y при каждом y:
+
+    144 − 9 · (−20) = 144 + 180 = 324
+
+    144 − 9 · (−9) = 144 + 81 = 225
+
+    144 − 9 · 0 = 144 − 0 = 144
+
+    144 − 9 · 16 = 144 − 144 = 0
+
+    144 − 9 · 17 = 144 − 153 = −9
+
+    При y = −20, y = −9 и y = 0 подкоренное выражение положительно, поэтому выражение имеет смысл.
+
+    При y = 16 подкоренное выражение равно нулю. Выражение имеет смысл: √0 = 0.
+
+    При y = 17 подкоренное выражение равно −9. Квадрат никакого числа не равен −9, поэтому при y = 17 выражение не имеет смысла.
+
+    Ответ: Д. y = 17.
+  html: |
+    <p>Выражение с корнем не имеет смысла, когда подкоренное выражение отрицательно. Найдём значение <math><semantics><mrow><mn>144</mn><mo>−</mo><mn>9</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">144-9y</annotation></semantics></math> при каждом <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>144</mn><mo>−</mo><mn>9</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>144</mn><mo>+</mo><mn>180</mn><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">144-9\cdot(-20)=144+180=324</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>144</mn><mo>−</mo><mn>9</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>144</mn><mo>+</mo><mn>81</mn><mo>=</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">144-9\cdot(-9)=144+81=225</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>144</mn><mo>−</mo><mn>9</mn><mo>⋅</mo><mn>0</mn><mo>=</mo><mn>144</mn><mo>−</mo><mn>0</mn><mo>=</mo><mn>144</mn></mrow><annotation encoding="application/x-tex">144-9\cdot0=144-0=144</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>144</mn><mo>−</mo><mn>9</mn><mo>⋅</mo><mn>16</mn><mo>=</mo><mn>144</mn><mo>−</mo><mn>144</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">144-9\cdot16=144-144=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>144</mn><mo>−</mo><mn>9</mn><mo>⋅</mo><mn>17</mn><mo>=</mo><mn>144</mn><mo>−</mo><mn>153</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">144-9\cdot17=144-153=-9</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">y=-20</annotation></semantics></math>, <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">y=-9</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math> подкоренное выражение положительно, поэтому выражение имеет смысл.</p>
+    <p>При <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">y=16</annotation></semantics></math> подкоренное выражение равно нулю. Выражение имеет смысл: <math><semantics><mrow><msqrt><mn>0</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{0}=0</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">y=17</annotation></semantics></math> подкоренное выражение равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math>. Квадрат никакого числа не равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math>, поэтому при <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">y=17</annotation></semantics></math> выражение не имеет смысла.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">y=17</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 49
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'radicand-sign'

@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Дана функция g(x) = 3(x + 8)² + 7. Обозначим u = g(−6,75) и v = g(−6,25). Какое утверждение о сравнении этих чисел верно?
+  html: |
+    <p>Дана функция <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">g(x)=3(x+8)^2+7</annotation></semantics></math>. Обозначим <math><semantics><mrow><mi>u</mi><mo>=</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,75</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">u=g(-6{,}75)</annotation></semantics></math> и <math><semantics><mrow><mi>v</mi><mo>=</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">v=g(-6{,}25)</annotation></semantics></math>. Какое утверждение о сравнении этих чисел верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      u > v, правая ветвь убывает
+  - id: 2
+    text: >-
+      u = v, абсциссы равноудалены от −8
+  - id: 3
+    text: >-
+      u < v, правая ветвь возрастает
+    correct: true
+  - id: 4
+    text: >-
+      u > v, так как −6,75 > −6,25
+  - id: 5
+    text: >-
+      u < v, левая ветвь возрастает
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory-compare
+  hint:
+    text: |
+      По какую сторону от вершины лежат обе точки графика?
+explanation:
+  text: |
+    Абсцисса вершины равна −8. Сравним с ней оба аргумента:
+
+    −8 < −6,75 < −6,25.
+
+    Обе точки лежат на правой ветви. Она поднимается слева направо, так как коэффициент перед квадратом положителен. Большему аргументу соответствует большая ордината, поэтому u < v.
+
+    Ответ: В. u < v, правая ветвь возрастает.
+
+    Ошибки в других вариантах.
+
+    А: правая ветвь этой параболы поднимается.
+
+    Б: обе точки по одну сторону от оси симметрии и находятся от неё на разных расстояниях.
+
+    Г: из двух отрицательных чисел меньше то, у которого модуль больше. Поэтому −6,75 < −6,25.
+
+    Д: знак сравнения верный, но левая ветвь убывает. Обе данные точки лежат справа от вершины.
+  html: |
+    <p>Абсцисса вершины равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math>. Сравним с ней оба аргумента:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6,75</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6,25</mn></mrow><annotation encoding="application/x-tex">-8&lt;-6{,}75&lt;-6{,}25</annotation></semantics></math>.</p>
+    <p>Обе точки лежат на правой ветви. Она поднимается слева направо, так как коэффициент перед квадратом положителен. Большему аргументу соответствует большая ордината, поэтому <math><semantics><mrow><mi>u</mi><mo>&lt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&lt;v</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mrow><mi>u</mi><mo>&lt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&lt;v</annotation></semantics></math>, правая ветвь возрастает.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: правая ветвь этой параболы поднимается.</p>
+    <p>Б: обе точки по одну сторону от оси симметрии и находятся от неё на разных расстояниях.</p>
+    <p>Г: из двух отрицательных чисел меньше то, у которого модуль больше. Поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6,75</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6,25</mn></mrow><annotation encoding="application/x-tex">-6{,}75&lt;-6{,}25</annotation></semantics></math>.</p>
+    <p>Д: знак сравнения верный, но левая ветвь убывает. Обе данные точки лежат справа от вершины.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: compare-one-branch
+  number: 105

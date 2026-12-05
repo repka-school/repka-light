@@ -1,0 +1,53 @@
+status: active
+question:
+  text: |
+    Расположи числа 3, −√15 и √47 в порядке убывания.
+  html: |
+    <p>Расположи числа <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>15</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{15}</annotation></semantics></math> и <math><semantics><msqrt><mn>47</mn></msqrt><annotation encoding="application/x-tex">\sqrt{47}</annotation></semantics></math> в порядке убывания.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −√15 > 3 > √47
+  - id: 2
+    text: √47 > −√15 > 3
+  - id: 3
+    text: 3 > −√15 > √47
+  - id: 4
+    text: √47 > 3 > −√15
+    correct: true
+  - id: 5
+    text: 3 > √47 > −√15
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Сначала сравни знаки трёх чисел.
+  theory:
+  - math-by-8:roots:real-order:theory
+explanation:
+  text: |
+    Число −√15 отрицательное, а два других положительны. При записи по убыванию отрицательное число будет последним.
+
+    3² = 9 < 47, поэтому 3 < √47.
+
+    √47 > 3 > −√15
+
+    Ответ: Г. √47 > 3 > −√15.
+  html: |
+    <p>Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>15</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{15}</annotation></semantics></math> отрицательное, а два других положительны. При записи по убыванию отрицательное число будет последним.</p>
+    <p><math><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><mo>&lt;</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">3^2=9&lt;47</annotation></semantics></math>, поэтому <math><semantics><mrow><mn>3</mn><mo>&lt;</mo><msqrt><mn>47</mn></msqrt></mrow><annotation encoding="application/x-tex">3&lt;\sqrt{47}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mn>47</mn></msqrt><mo>&gt;</mo><mn>3</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>15</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{47}&gt;3&gt;-\sqrt{15}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><msqrt><mn>47</mn></msqrt><mo>&gt;</mo><mn>3</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>15</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{47}&gt;3&gt;-\sqrt{15}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 229
+  extra:
+    topic: roots
+    lesson: real-order
+    type: order-roots

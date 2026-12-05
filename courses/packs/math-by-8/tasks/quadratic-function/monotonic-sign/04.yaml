@@ -1,0 +1,53 @@
+status: active
+question:
+  text: |
+    Квадратичная функция убывает на (−∞; 7] и возрастает на [7; +∞). Запиши уравнение оси симметрии её графика.
+  html: |
+    <p>Квадратичная функция убывает на <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>7</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;7]</annotation></semantics></math> и возрастает на <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>7</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[7;+\infty)</annotation></semantics></math>. Запиши уравнение оси симметрии её графика.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: y = 7
+  - id: 2
+    text: x = −7
+  - id: 3
+    text: y = −7
+  - id: 4
+    text: x = 0
+  - id: 5
+    text: x = 7
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  - math-by-8:quadratic-function:general-form-2:theory
+  hint:
+    text: Через какую точку параболы проходит её ось симметрии?
+explanation:
+  text: |
+    При x = 7 убывание сменяется возрастанием. Здесь находится вершина параболы.
+
+    Ось симметрии проходит через вершину вертикально. У всех точек этой прямой абсцисса равна 7.
+
+    Ответ: Д. x = 7.
+  html: |
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math> убывание сменяется возрастанием. Здесь находится вершина параболы.</p>
+    <p>Ось симметрии проходит через вершину вертикально. У всех точек этой прямой абсцисса равна 7.</p>
+    <p><strong>Ответ:</strong> Д. <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x = 7</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: axis-from-monotonicity
+  number: 99

@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    Выбери все верные равенства.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √16 = 8
+    - id: 2
+      text: >-
+        √36 = 6
+      correct: true
+    - id: 3
+      text: >-
+        √4 = −2
+    - id: 4
+      text: >-
+        √0 = 0
+      correct: true
+    - id: 5
+      text: >-
+        √1 = 1
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Равенство с корнем верно, если число справа не меньше нуля и его квадрат равен числу под корнем. Проверь оба условия в каждом равенстве.
+explanation:
+  text: |
+    По определению √a = b, если b ≥ 0 и b² = a. Проверим оба условия в каждом равенстве.
+
+    Равенство Б верно: 6 ≥ 0 и 6² = 36.
+
+    Равенство Г верно: 0 ≥ 0 и 0² = 0.
+
+    Равенство Д верно: 1 ≥ 0 и 1² = 1.
+
+    Ответ: Б, Г, Д.
+
+    Ошибки в других вариантах.
+
+    А: 8² = 64, а не 16. Корень спутан с половиной числа; на самом деле √16 = 4.
+
+    В: хотя (−2)² = 4, число −2 отрицательное, а значение арифметического корня не бывает отрицательным. На самом деле √4 = 2.
+  html: |
+    <p>По определению <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">\sqrt{a}=b</annotation></semantics></math>, если <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>. Проверим оба условия в каждом равенстве.</p>
+    <p>Равенство Б верно: <math><semantics><mrow><mn>6</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">6\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">6^2=36</annotation></semantics></math>.</p>
+    <p>Равенство Г верно: <math><semantics><mrow><mn>0</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0^2=0</annotation></semantics></math>.</p>
+    <p>Равенство Д верно: <math><semantics><mrow><mn>1</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1^2=1</annotation></semantics></math>.</p>
+    <p>Ответ: Б, Г, Д.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: <math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">8^2=64</annotation></semantics></math>, а не 16. Корень спутан с половиной числа; на самом деле <math><semantics><mrow><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sqrt{16}=4</annotation></semantics></math>.</p>
+    <p>В: хотя <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(-2)^2=4</annotation></semantics></math>, число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> отрицательное, а значение арифметического корня не бывает отрицательным. На самом деле <math><semantics><mrow><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{4}=2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 23
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'root-equalities-choose'

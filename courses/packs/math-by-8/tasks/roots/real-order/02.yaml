@@ -1,0 +1,56 @@
+status: active
+question:
+  text: |
+    Какие два соседних натуральных числа ограничивают √187 снизу и сверху?
+  html: |
+    <p>Какие два соседних натуральных числа ограничивают <math><semantics><msqrt><mn>187</mn></msqrt><annotation encoding="application/x-tex">\sqrt{187}</annotation></semantics></math> снизу и сверху?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 12 и 13
+  - id: 2
+    text: 13 и 14
+    correct: true
+  - id: 3
+    text: 14 и 15
+  - id: 4
+    text: 93 и 94
+  - id: 5
+    text: 18 и 19
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Сравни подкоренное число с квадратами двузначных чисел.
+  theory:
+  - math-by-8:roots:real-order:theory
+explanation:
+  text: |
+    Подберём квадраты соседних чисел, между которыми лежит 187.
+
+    13² = 169, 14² = 196.
+
+    169 < 187 < 196
+
+    13 < √187 < 14
+
+    Ответ: Б. 13 и 14.
+  html: |
+    <p>Подберём квадраты соседних чисел, между которыми лежит <math><semantics><mn>187</mn><annotation encoding="application/x-tex">187</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>13</mn><mn>2</mn></msup><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">13^2=169</annotation></semantics></math>, <math><semantics><mrow><msup><mn>14</mn><mn>2</mn></msup><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">14^2=196</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>169</mn><mo>&lt;</mo><mn>187</mn><mo>&lt;</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">169&lt;187&lt;196</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>13</mn><mo>&lt;</mo><msqrt><mn>187</mn></msqrt><mo>&lt;</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">13&lt;\sqrt{187}&lt;14</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math> и <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 224
+  extra:
+    topic: roots
+    lesson: real-order
+    type: root-between-integers

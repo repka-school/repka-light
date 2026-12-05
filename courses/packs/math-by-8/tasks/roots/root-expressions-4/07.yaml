@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Вычисли √(35 − 4√31) − √(47 + 8√31).
+  html: |
+    <p>Вычисли <math><semantics><mrow><msqrt><mrow><mn>35</mn><mo>−</mo><mn>4</mn><msqrt><mn>31</mn></msqrt></mrow></msqrt><mo>−</mo><msqrt><mrow><mn>47</mn><mo>+</mo><mn>8</mn><msqrt><mn>31</mn></msqrt></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{35-4\sqrt{31}}-\sqrt{47+8\sqrt{31}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −6
+      correct: true
+    - id: 2
+      text: >-
+        6
+    - id: 3
+      text: >-
+        −2
+    - id: 4
+      text: >-
+        2
+    - id: 5
+      text: >-
+        −20
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  hint:
+    text: >-
+      Представь каждое подкоренное выражение как квадрат двучлена.
+  theory:
+    - math-by-8:roots:root-expressions-4:theory
+explanation:
+  text: |
+    В первом корне выделим квадрат разности:
+
+    35 − 4√31 =
+
+    = 31 − 2 · 2√31 + 2² =
+
+    = (√31 − 2)²
+
+    Так как 31 > 2², разность √31 − 2 положительна:
+
+    √(35 − 4√31) = √31 − 2
+
+    Во втором корне выделим квадрат суммы:
+
+    47 + 8√31 =
+
+    = 31 + 2 · 4√31 + 4² =
+
+    = (√31 + 4)²
+
+    √(47 + 8√31) = √31 + 4
+
+    Вычтем вторую сумму целиком:
+
+    (√31 − 2) − (√31 + 4) =
+
+    = √31 − 2 − √31 − 4 = −6
+
+    Ответ: А. −6.
+  html: |
+    <p>В первом корне выделим квадрат разности:</p>
+    <p><math><semantics><mrow><mn>35</mn><mo>−</mo><mn>4</mn><msqrt><mn>31</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">35-4\sqrt{31}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>31</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><msqrt><mn>31</mn></msqrt><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=31-2\cdot2\sqrt{31}+2^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(\sqrt{31}-2)^2</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>31</mn><mo>&gt;</mo><msup><mn>2</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">31&gt;2^2</annotation></semantics></math>, разность <math><semantics><mrow><msqrt><mn>31</mn></msqrt><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{31}-2</annotation></semantics></math> положительна:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>35</mn><mo>−</mo><mn>4</mn><msqrt><mn>31</mn></msqrt></mrow></msqrt><mo>=</mo><msqrt><mn>31</mn></msqrt><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{35-4\sqrt{31}}=\sqrt{31}-2</annotation></semantics></math></p>
+    <p>Во втором корне выделим квадрат суммы:</p>
+    <p><math><semantics><mrow><mn>47</mn><mo>+</mo><mn>8</mn><msqrt><mn>31</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">47+8\sqrt{31}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>31</mn><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>4</mn><msqrt><mn>31</mn></msqrt><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=31+2\cdot4\sqrt{31}+4^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(\sqrt{31}+4)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>47</mn><mo>+</mo><mn>8</mn><msqrt><mn>31</mn></msqrt></mrow></msqrt><mo>=</mo><msqrt><mn>31</mn></msqrt><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sqrt{47+8\sqrt{31}}=\sqrt{31}+4</annotation></semantics></math></p>
+    <p>Вычтем вторую сумму целиком:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>31</mn></msqrt><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{31}-2)-(\sqrt{31}+4)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>31</mn></msqrt><mo>−</mo><mn>2</mn><mo>−</mo><msqrt><mn>31</mn></msqrt><mo>−</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=\sqrt{31}-2-\sqrt{31}-4=-6</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 200
+  extra:
+    topic: roots
+    lesson: root-expressions-4
+    type: nested-sum

@@ -1,0 +1,50 @@
+status: active
+question:
+  text: |
+    Найди ординату точки графика y = |x| с абсциссой −4,7.
+  html: |
+    <p>Найди ординату точки графика <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> с абсциссой <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,7</mn></mrow><annotation encoding="application/x-tex">-4{,}7</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −4,7
+  - id: 2
+    text: '47'
+  - id: 3
+    text: 9,4
+  - id: 4
+    text: '0'
+  - id: 5
+    text: 4,7
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory
+  hint:
+    text: Каково расстояние от этой отметки до нуля на числовой прямой?
+explanation:
+  text: |
+    Абсцисса отрицательна. Ордината равна расстоянию от этой отметки до нуля.
+
+    y = |−4,7| = −(−4,7) = 4,7.
+
+    Ответ: Д. 4,7.
+  html: |
+    <p>Абсцисса отрицательна. Ордината равна расстоянию от этой отметки до нуля.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mo>−</mo><mn>4,7</mn><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>4,7</mn></mrow><annotation encoding="application/x-tex">y=|-4{,}7|=-(-4{,}7)=4{,}7</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mn>4,7</mn><annotation encoding="application/x-tex">4{,}7</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-value-at
+  number: 77

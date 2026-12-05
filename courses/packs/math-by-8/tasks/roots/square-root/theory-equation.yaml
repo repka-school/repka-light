@@ -1,0 +1,49 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Найди все числа x, для которых x² = 324.
+
+    Нужно найти числа, квадрат которых равен 324, то есть квадратные корни из 324. Это 18 и −18, так как 18² = 324 и (−18)² = 324. Значит, у уравнения x² = 324 два корня.
+
+    Запомни: корни уравнения x² = a — это квадратные корни из числа a.
+
+    Поэтому число корней зависит от знака a:
+    • если a > 0, корней два, и они противоположны;
+    • если a = 0, корень один: x = 0;
+    • если a < 0, корней нет, так как квадрат числа не бывает отрицательным.
+
+    Чтобы решить уравнение x² = a, нужно:
+    1) по знаку a определить, сколько у уравнения корней;
+    2) если a > 0, подобрать положительное число b, для которого b² = a;
+    3) записать ответ: при a > 0 — оба корня −b и b, при a = 0 — единственный корень 0, а при a < 0 — «корней нет».
+
+    Например, решим уравнение x² = 0,81. 1) Число 0,81 положительное, поэтому корней два. 2) Так как 0,9² = 0,81, подходит b = 0,9. 3) Ответ: x = −0,9; x = 0,9.
+
+    Корни в ответе записывают через точку с запятой, от меньшего к большему. Если корней нет, так и пишут: «корней нет». Например, у уравнения x² = −9 корней нет.
+
+    Обрати внимание: число −3 не корень уравнения x² = −9, так как (−3)² = 9, а не −9.
+
+    В текстовой задаче проверь, какие корни подходят по смыслу. Например, 484 ученика построились квадратом: рядов столько же, сколько учеников в каждом ряду. Если рядов x, то x² = 484, и корни уравнения x = −22; x = 22. Число рядов не бывает отрицательным, поэтому рядов 22.
+
+    Обрати внимание: если неизвестное обозначает длину, площадь или количество, отрицательный корень не подходит.
+  html: |
+    <p>Задача. Найди все числа <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, для которых <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">x^2=324</annotation></semantics></math>.</p>
+    <p>Нужно найти числа, квадрат которых равен 324, то есть квадратные корни из 324. Это 18 и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-18</annotation></semantics></math>, так как <math><semantics><mrow><msup><mn>18</mn><mn>2</mn></msup><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">18^2=324</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">(-18)^2=324</annotation></semantics></math>. Значит, у уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">x^2=324</annotation></semantics></math> два корня.</p>
+    <p>Запомни: корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x^2=a</annotation></semantics></math> — это квадратные корни из числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p>Поэтому число корней зависит от знака <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>:<br>• если <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>, корней два, и они противоположны;<br>• если <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>, корень один: <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>;<br>• если <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math>, корней нет, так как квадрат числа не бывает отрицательным.</p>
+    <p>Чтобы решить уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x^2=a</annotation></semantics></math>, нужно:<br>1) по знаку <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> определить, сколько у уравнения корней;<br>2) если <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>, подобрать положительное число <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, для которого <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>;<br>3) записать ответ: при <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> — оба корня <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">-b</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, при <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math> — единственный корень 0, а при <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math> — «корней нет».</p>
+    <p>Например, решим уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0,81</mn></mrow><annotation encoding="application/x-tex">x^2=0{,}81</annotation></semantics></math>. 1) Число 0,81 положительное, поэтому корней два. 2) Так как <math><semantics><mrow><msup><mn>0,9</mn><mn>2</mn></msup><mo>=</mo><mn>0,81</mn></mrow><annotation encoding="application/x-tex">0{,}9^2=0{,}81</annotation></semantics></math>, подходит <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0,9</mn></mrow><annotation encoding="application/x-tex">b=0{,}9</annotation></semantics></math>. 3) Ответ: <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,9</mn></mrow><annotation encoding="application/x-tex">x=-0{,}9</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0,9</mn></mrow><annotation encoding="application/x-tex">x=0{,}9</annotation></semantics></math>.</p>
+    <p>Корни в ответе записывают через точку с запятой, от меньшего к большему. Если корней нет, так и пишут: «корней нет». Например, у уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x^2=-9</annotation></semantics></math> корней нет.</p>
+    <p>Обрати внимание: число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> не корень уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x^2=-9</annotation></semantics></math>, так как <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">(-3)^2=9</annotation></semantics></math>, а не <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math>.</p>
+    <p>В текстовой задаче проверь, какие корни подходят по смыслу. Например, 484 ученика построились квадратом: рядов столько же, сколько учеников в каждом ряду. Если рядов <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, то <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>484</mn></mrow><annotation encoding="application/x-tex">x^2=484</annotation></semantics></math>, и корни уравнения <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">x=-22</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">x=22</annotation></semantics></math>. Число рядов не бывает отрицательным, поэтому рядов 22.</p>
+    <p>Обрати внимание: если неизвестное обозначает длину, площадь или количество, отрицательный корень не подходит.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+learning:
+  title: Уравнение x² = a
+  subject: math

@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Пусть f(x) = (x + 1)² − 12, p = f(−3,4), q = f(−5,2) и r = f(−3,9). Расположи p, q и r в порядке убывания.
+  html: |
+    <p>Пусть <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">f(x)=(x+1)^2-12</annotation></semantics></math>, <math><semantics><mrow><mi>p</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">p=f(-3{,}4)</annotation></semantics></math>, <math><semantics><mrow><mi>q</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5,2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">q=f(-5{,}2)</annotation></semantics></math> и <math><semantics><mrow><mi>r</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">r=f(-3{,}9)</annotation></semantics></math>. Расположи <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>, <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> и <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> в порядке убывания.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      q > r > p
+    correct: true
+  - id: 2
+    text: >-
+      p > r > q
+  - id: 3
+    text: >-
+      q > p > r
+  - id: 4
+    text: >-
+      r > q > p
+  - id: 5
+    text: >-
+      p > q > r
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory-compare
+  hint:
+    text: |
+      Сравни аргументы между собой и с абсциссой вершины.
+explanation:
+  text: |
+    Абсцисса вершины равна −1. Сравним с ней три аргумента:
+
+    −5,2 < −3,9 < −3,4 < −1.
+
+    Все три точки слева от вершины. Ветви направлены вверх, поэтому на этом участке при движении вправо ордината уменьшается. Значения идут от большего к меньшему в порядке аргументов −5,2, −3,9, −3,4.
+
+    Ответ: А. q > r > p.
+  html: |
+    <p>Абсцисса вершины равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>. Сравним с ней три аргумента:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5,2</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>3,9</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>3,4</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-5{,}2&lt;-3{,}9&lt;-3{,}4&lt;-1</annotation></semantics></math>.</p>
+    <p>Все три точки слева от вершины. Ветви направлены вверх, поэтому на этом участке при движении вправо ордината уменьшается. Значения идут от большего к меньшему в порядке аргументов <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5,2</mn></mrow><annotation encoding="application/x-tex">-5{,}2</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,9</mn></mrow><annotation encoding="application/x-tex">-3{,}9</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,4</mn></mrow><annotation encoding="application/x-tex">-3{,}4</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mrow><mi>q</mi><mo>&gt;</mo><mi>r</mi><mo>&gt;</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">q&gt;r&gt;p</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: order-one-branch
+  number: 106

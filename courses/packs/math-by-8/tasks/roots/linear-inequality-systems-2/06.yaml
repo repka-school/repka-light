@@ -1,0 +1,100 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств.
+
+    9 − 3(x − 2) ≤ x − 5 и 2(x + 4) < x + 11
+  html: '<p>Реши систему неравенств.</p>
+
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>9</mn><mo>−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mi>x</mi><mo>−</mo><mn>5</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>x</mi><mo>+</mo><mn>11</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}9-3(x-2)\le x-5\\2(x+4)&lt;x+11\end{cases}</annotation></semantics></math></p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[2; 3)'
+  - id: 2
+    text: (−∞; 3)
+  - id: 3
+    text: (3; 5]
+  - id: 4
+    text: '[5; +∞)'
+  - id: 5
+    text: ∅
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Учти минус перед произведением, когда будешь раскрывать первую скобку.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory
+  - math-by-8:roots:linear-inequality-systems:theory-cases
+explanation:
+  text: |
+    При раскрытии первой скобки учтём знак множителя: (−3) · (−2) = 6.
+
+    9 − 3x + 6 ≤ x − 5
+
+    15 − 3x ≤ x − 5
+
+    20 ≤ 4x
+
+    x ≥ 5
+
+    Во втором неравенстве:
+
+    2x + 8 < x + 11
+
+    x < 3
+
+    От 5 штриховка идёт вправо, от 3 — влево. Точка 5 закрашена, кружок в 3 пустой. Двойной штриховки нет.
+
+    Число не может быть одновременно не меньше 5 и меньше 3. Пересечение пусто.
+
+    Ответ: Д. ∅.
+
+    Проверка: при x = 3 обе части второго неравенства равны: 2 · (3 + 4) = 14 = 3 + 11. Строгий знак исключает 3. Для любого x < 3 нарушено первое условие x ≥ 5.
+  html: '<p>При раскрытии первой скобки учтём знак множителя: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">(-3)\cdot(-2)=6</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><mn>9</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>≤</mo><mi>x</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">9-3x+6\le x-5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>15</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>≤</mo><mi>x</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">15-3x\le x-5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>20</mn><mo>≤</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">20\le4x</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x\ge5</annotation></semantics></math></p>
+
+    <p>Во втором неравенстве:</p>
+
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>&lt;</mo><mi>x</mi><mo>+</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">2x+8&lt;x+11</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x&lt;3</annotation></semantics></math></p>
+
+    <p><img src="images/linear-inequality-systems-2-06-solution.png" alt="От 5 штриховка идёт вправо, от 3 — влево. Точка
+    5 закрашена, кружок в 3 пустой. Двойной штриховки нет."></p>
+
+    <p>Число не может быть одновременно не меньше <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> и меньше <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>. Пересечение пусто.</p>
+
+    <p>Ответ: Д. <math><semantics><mi>⌀</mi><annotation encoding="application/x-tex">\varnothing</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> обе части второго неравенства равны: <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>14</mn><mo>=</mo><mn>3</mn><mo>+</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">2\cdot(3+4)=14=3+11</annotation></semantics></math>. Строгий знак исключает <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>. Для
+    любого <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x&lt;3</annotation></semantics></math> нарушено первое условие <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x\ge5</annotation></semantics></math>.</p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-2-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-brackets
+  number: 286

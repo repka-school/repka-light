@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Реши уравнение 0,04x² − 0,05x = 0,26.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>0,04</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>0,05</mn><mi>x</mi><mo>=</mo><mn>0,26</mn></mrow><annotation encoding="application/x-tex">0{,}04x^2-0{,}05x=0{,}26</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −3,25; x = 2
+    - id: 2
+      text: >-
+        x = −2; x = 3,25
+      correct: true
+    - id: 3
+      text: >-
+        x = −4; x = 6,5
+    - id: 4
+      text: >-
+        x = −0,5; x = 13
+    - id: 5
+      text: >-
+        Корней нет
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: fractions-decimals
+learning:
+  theory:
+    - math-by-8:quadratic-equations:root-formula-2:theory
+  hint:
+    text: >-
+      Посмотри, сколько цифр после запятой в коэффициентах, и подбери степень десяти, на которую удобно умножить уравнение.
+explanation:
+  text: |
+    Умножим обе части на 100: 4x² − 5x = 26
+
+    4x² − 5x − 26 = 0
+
+    a = 4, b = −5, c = −26
+
+    D = b² − 4ac = (−5)² − 4 · 4 · (−26) =
+
+    = 25 + 416 = 441
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (−b − √D)/(2a) = (5 − 21)/8 = −2
+
+    x₂ = (−b + √D)/(2a) = (5 + 21)/8 = 3,25
+
+    Ответ: Б. x = −2; x = 3,25.
+
+    Проверка: 0,04 · (−2)² − 0,05 · (−2) = 0,16 + 0,1 = 0,26.
+  html: |
+    <p>Умножим обе части на 100: <math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">4x^2-5x=26</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>26</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-5x-26=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>4</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">a=4,\ b=-5,\ c=-26</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>26</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=(-5)^2-4\cdot4\cdot(-26)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>25</mn><mo>+</mo><mn>416</mn><mo>=</mo><mn>441</mn></mrow><annotation encoding="application/x-tex">=25+416=441</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mo>−</mo><mn>21</mn></mrow><mn>8</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{5-21}{8}=-2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mo>+</mo><mn>21</mn></mrow><mn>8</mn></mfrac></mstyle><mo>=</mo><mn>3,25</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{5+21}{8}=3{,}25</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3,25</mn></mrow><annotation encoding="application/x-tex">x=3{,}25</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>0,04</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>0,05</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0,16</mn><mo>+</mo><mn>0,1</mn><mo>=</mo><mn>0,26</mn></mrow><annotation encoding="application/x-tex">0{,}04\cdot(-2)^2-0{,}05\cdot(-2)=0{,}16+0{,}1=0{,}26</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 51
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'root-formula-2'
+    type: 'clear-denominators'

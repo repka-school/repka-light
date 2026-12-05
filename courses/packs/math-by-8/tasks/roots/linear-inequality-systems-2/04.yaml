@@ -1,0 +1,114 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств.
+
+    3x + 8 ≥ 5x − 10 и 7x + 6 < 4x + 15
+  html: '<p>Реши систему неравенств.</p>
+
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>≥</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>10</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>7</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>&lt;</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>15</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}3x+8\ge5x-10\\7x+6&lt;4x+15\end{cases}</annotation></semantics></math></p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−∞; 9]
+  - id: 2
+    text: (3; 9]
+  - id: 3
+    text: (−∞; 3)
+    correct: true
+  - id: 4
+    text: (−∞; 3]
+  - id: 5
+    text: ∅
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: После переноса слагаемых посмотри на знак коэффициента при переменной.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    3x − 5x ≥ −10 − 8
+
+    −2x ≥ −18
+
+    Делим на отрицательное число −2 и меняем знак:
+
+    x ≤ 9
+
+    Во втором неравенстве:
+
+    7x − 4x < 15 − 6
+
+    3x < 9
+
+    x < 3
+
+    Оба луча идут влево. Точка 9 закрашена, а в 3 кружок пустой. Слева от 3 штриховка двойная.
+
+    Любое число меньше 3 также меньше 9. Поэтому весь открытый луч с концом 3 удовлетворяет обоим условиям.
+
+    Ответ: В. (−∞; 3).
+
+    Проверка: проверим число 2 в исходной системе.
+
+    3 · 2 + 8 ≥ 5 · 2 − 10
+
+    14 ≥ 0
+
+    7 · 2 + 6 < 4 · 2 + 15
+
+    20 < 23
+  html: '<p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mn>5</mn><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">3x-5x\ge-10-8</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-2x\ge-18</annotation></semantics></math></p>
+
+    <p>Делим на отрицательное число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> и меняем знак:</p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x\le9</annotation></semantics></math></p>
+
+    <p>Во втором неравенстве:</p>
+
+    <p><math><semantics><mrow><mn>7</mn><mi>x</mi><mo>−</mo><mn>4</mn><mi>x</mi><mo>&lt;</mo><mn>15</mn><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">7x-4x&lt;15-6</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">3x&lt;9</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x&lt;3</annotation></semantics></math></p>
+
+    <p><img src="images/linear-inequality-systems-2-04-solution.png" alt="Оба луча идут влево. Точка 9 закрашена, а в
+    3 кружок пустой. Слева от 3 штриховка двойная."></p>
+
+    <p>Любое число меньше <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> также меньше <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>. Поэтому весь открытый луч с концом <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> удовлетворяет обоим условиям.</p>
+
+    <p>Ответ: В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,3)</annotation></semantics></math>.</p>
+
+    <p>Проверка: проверим число <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> в исходной системе.</p>
+
+    <p><math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>+</mo><mn>8</mn><mo>≥</mo><mn>5</mn><mo>⋅</mo><mn>2</mn><mo>−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">3\cdot2+8\ge5\cdot2-10</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>14</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">14\ge0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>7</mn><mo>⋅</mo><mn>2</mn><mo>+</mo><mn>6</mn><mo>&lt;</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>+</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">7\cdot2+6&lt;4\cdot2+15</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>20</mn><mo>&lt;</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">20&lt;23</annotation></semantics></math></p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-2-04-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-linear
+  number: 284

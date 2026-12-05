@@ -1,0 +1,49 @@
+kind: theory
+status: active
+question:
+  text: |
+    Где пересекаются графики y = |x| и y = x²/7? На сетке видны встречи слева, справа и в начале координат. В каждой общей точке обе формулы дают одну ординату.
+
+    Два сплошных луча выходят из начала координат вверх. Штриховая парабола касается оси абсцисс в начале координат. От двух боковых пересечений опущены перпендикуляры к оси абсцисс. Их основания стоят на отметках −7 и 7.
+
+    На левом луче x ≤ 0, поэтому |x| = −x. Приравняем ординаты и умножим обе части на 7.
+
+    −7x = x²
+
+    x(x + 7) = 0
+
+    Получаем x = −7 или x = 0. Оба числа удовлетворяют условию x ≤ 0 для левого луча.
+
+    На правом луче x ≥ 0 и |x| = x.
+
+    7x = x²
+
+    x(x − 7) = 0
+
+    Подходят x = 0 и x = 7. Обе ветви дали одну и ту же вершину. Всего три общие точки: (−7; 7), (0; 0) и (7; 7).
+
+    Проверяй знак каждого корня: для левого луча подходит x ≤ 0, для правого — x ≥ 0. Иначе найденная точка лежит на продолжении луча.
+  html: |
+    <p>Где пересекаются графики <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>7</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{x^2}{7}</annotation></semantics></math>? На сетке видны встречи слева, справа и в начале координат. В каждой общей точке обе формулы дают одну ординату.</p>
+    <p><img src="images/absolute-graph-2-theory-graphs-question.png" alt="Два сплошных луча выходят из начала координат вверх. Штриховая парабола касается оси абсцисс в начале координат. От двух боковых пересечений опущены перпендикуляры к оси абсцисс. Их основания стоят на отметках −7 и 7."></p>
+    <p>На левом луче <math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\le 0</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">|x|=-x</annotation></semantics></math>. Приравняем ординаты и умножим обе части на <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mi>x</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-7x=x^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(x+7)=0</annotation></semantics></math></p>
+    <p>Получаем <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=-7</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>. Оба числа удовлетворяют условию <math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\le 0</annotation></semantics></math> для левого луча.</p>
+    <p>На правом луче <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge 0</annotation></semantics></math> и <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">|x|=x</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>7</mn><mi>x</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">7x=x^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(x-7)=0</annotation></semantics></math></p>
+    <p>Подходят <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math>. Обе ветви дали одну и ту же вершину. Всего три общие точки: <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo separator="true">;</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-7;7)</annotation></semantics></math>, <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;0)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo separator="true">;</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(7;7)</annotation></semantics></math>.</p>
+    <p>Проверяй знак каждого корня: для левого луча подходит <math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\le 0</annotation></semantics></math>, для правого — <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge 0</annotation></semantics></math>. Иначе найденная точка лежит на продолжении луча.</p>
+  images:
+  - file: images/absolute-graph-2-theory-graphs-question.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph-2
+learning:
+  title: Как проверить обе ветви
+  subject: math

@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Разложи многочлен −3y³ + 54y² − 243y на множители.
+  html: |-
+    <p>Разложи многочлен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msup><mi>y</mi><mn>3</mn></msup><mo>+</mo><mn>54</mn><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>243</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">-3y^3+54y^2-243y</annotation></semantics></math> на множители.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −3y(y + 9)²
+  - id: 2
+    text: >-
+      −3y(y − 18)²
+  - id: 3
+    text: >-
+      −3y²(y − 9)²
+  - id: 4
+    text: >-
+      −3y(y − 9)
+  - id: 5
+    text: >-
+      −3y(y − 9)²
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: factoring
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:quadratic-equations:trinomial-factoring-2:theory
+  hint:
+    text: |-
+      Вынеси общий одночлен так, чтобы коэффициент при y² в скобках был положительным.
+    html: |
+      <p>Вынеси общий одночлен так, чтобы коэффициент при <math><semantics><msup><mi>y</mi><mn>2</mn></msup><annotation encoding="application/x-tex">y^2</annotation></semantics></math> в скобках был положительным.</p>
+explanation:
+  text: |
+    Вынесем за скобки общий множитель −3y, чтобы старший коэффициент в скобках был положительным:
+
+    −3y³ + 54y² − 243y = −3y(y² − 18y + 81)
+
+    Трёхчлен в скобках — квадрат разности:
+
+    (a − b)² = a² − 2ab + b²
+
+    y² − 18y + 81 = y² − 2 · y · 9 + 9² =
+
+    = (y − 9)²
+
+    −3y³ + 54y² − 243y = −3y(y − 9)²
+
+    Ответ: Д. −3y(y − 9)².
+
+    Проверка: −3y(y − 9)² = −3y(y² − 18y + 81) = −3y³ + 54y² − 243y.
+  html: |
+    <p>Вынесем за скобки общий множитель <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">-3y</annotation></semantics></math>, чтобы старший коэффициент в скобках был положительным:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msup><mi>y</mi><mn>3</mn></msup><mo>+</mo><mn>54</mn><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>243</mn><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>y</mi><mo>+</mo><mn>81</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">-3y^3+54y^2-243y=-3y(y^2-18y+81)</annotation></semantics></math></p>
+    <p>Трёхчлен в скобках — квадрат разности:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(a-b)^2=a^2-2ab+b^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>y</mi><mo>+</mo><mn>81</mn><mo>=</mo><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mi>y</mi><mo>⋅</mo><mn>9</mn><mo>+</mo><msup><mn>9</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">y^2-18y+81=y^2-2\cdot y\cdot9+9^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>y</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(y-9)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msup><mi>y</mi><mn>3</mn></msup><mo>+</mo><mn>54</mn><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>243</mn><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>y</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>y</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-3y^3+54y^2-243y=-3y(y-9)^2</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>y</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>y</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-3y(y-9)^2</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>y</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>y</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>y</mi><mo>+</mo><mn>81</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msup><mi>y</mi><mn>3</mn></msup><mo>+</mo><mn>54</mn><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>243</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">-3y(y-9)^2=-3y(y^2-18y+81)=-3y^3+54y^2-243y</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 161
+  extra:
+    topic: quadratic-equations
+    lesson: trinomial-factoring-2
+    type: monomial-then-quadratic

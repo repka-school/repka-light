@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Найди точку пересечения графика y = √x и прямой y = 1,6.
+  html: |
+    <p>Найди точку пересечения графика <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> и прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">y=1{,}6</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (1,6; 2,56)
+    - id: 2
+      text: >-
+        (3,2; 1,6)
+    - id: 3
+      text: >-
+        (1,6; 1,6)
+    - id: 4
+      text: >-
+        (2,56; 1,6)
+      correct: true
+    - id: 5
+      text: >-
+        (25,6; 1,6)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory-read
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: >-
+      Какая координата у всех точек горизонтальной прямой одинаковая?
+explanation:
+  text: |
+    У всех точек прямой ордината равна 1,6. На кривой такую ординату имеет точка, для которой √x = 1,6.
+
+    x = (1,6)² = 16²/(10²) = 256/100 = 2,56
+
+    Горизонталь на уровне 1,6 пересекает кривую в отмеченной точке. Пунктир опускается из неё к отметке 2,56 на оси x.
+
+    Ответ: Г. (2,56; 1,6).
+
+    Проверка: √2,56 = 1,6, значит, точка лежит и на кривой, и на прямой.
+  html: |
+    <p>У всех точек прямой ордината равна <math><semantics><mn>1,6</mn><annotation encoding="application/x-tex">1{,}6</annotation></semantics></math>. На кривой такую ординату имеет точка, для которой <math><semantics><mrow><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">\sqrt{x}=1{,}6</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mn>16</mn><mn>2</mn></msup><msup><mn>10</mn><mn>2</mn></msup></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>256</mn><mn>100</mn></mfrac></mstyle><mo>=</mo><mn>2,56</mn></mrow><annotation encoding="application/x-tex">x=(1{,}6)^2=\dfrac{16^2}{10^2}=\dfrac{256}{100}=2{,}56</annotation></semantics></math></p>
+    <p><img src="images/square-root-function-13-solution.png" alt="Горизонталь на уровне 1,6 пересекает кривую в отмеченной точке. Пунктир опускается из неё к отметке 2,56 на оси x."></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,56</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>1,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2{,}56;\,1{,}6)</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msqrt><mn>2,56</mn></msqrt><mo>=</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">\sqrt{2{,}56}=1{,}6</annotation></semantics></math>, значит, точка лежит и на кривой, и на прямой.</p>
+  images:
+    - file: images/square-root-function-13-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 61
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-horizontal-line

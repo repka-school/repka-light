@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    При каких значениях p уравнение x² = p + 5 не имеет корней?
+  html: |
+    <p>При каких значениях <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>p</mi><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x^2=p+5</annotation></semantics></math> не имеет корней?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        p < 5
+    - id: 2
+      text: >-
+        p > −5
+    - id: 3
+      text: >-
+        p ≤ −5
+    - id: 4
+      text: >-
+        p = −5
+    - id: 5
+      text: >-
+        p < −5
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: linear-inequalities
+learning:
+  hint:
+    text: >-
+      Корни этого уравнения — квадратные корни из правой части. Вспомни, у каких чисел квадратных корней нет, и запиши это условие неравенством.
+explanation:
+  text: |
+    Корни уравнения x² = p + 5 — это квадратные корни из числа p + 5.
+
+    Квадратных корней нет только у отрицательного числа, поэтому уравнение не имеет корней, когда
+
+    p + 5 < 0
+
+    p < −5
+
+    Граница p = −5 не подходит: при ней уравнение x² = 0 имеет один корень.
+
+    Ответ: Д. p < −5.
+
+    Проверка: при p = −6 уравнение x² = −1 корней не имеет; при p = −4 уравнение x² = 1 имеет два корня, −1 и 1.
+  html: |
+    <p>Корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>p</mi><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x^2=p+5</annotation></semantics></math> — это квадратные корни из числа <math><semantics><mrow><mi>p</mi><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">p+5</annotation></semantics></math>.</p>
+    <p>Квадратных корней нет только у отрицательного числа, поэтому уравнение не имеет корней, когда</p>
+    <p><math><semantics><mrow><mi>p</mi><mo>+</mo><mn>5</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p+5&lt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>p</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">p&lt;-5</annotation></semantics></math></p>
+    <p>Граница <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">p=-5</annotation></semantics></math> не подходит: при ней уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2=0</annotation></semantics></math> имеет один корень.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>p</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">p&lt;-5</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">p=-6</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x^2=-1</annotation></semantics></math> корней не имеет; при <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">p=-4</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x^2=1</annotation></semantics></math> имеет два корня, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> и 1.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 13
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'x2-parameter'

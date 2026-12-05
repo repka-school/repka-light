@@ -1,0 +1,71 @@
+status: active
+question:
+  text: >-
+    Выбери все числа, которые нельзя записать бесконечной периодической десятичной дробью.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √0,73
+      correct: true
+    - id: 2
+      text: >-
+        13/27
+    - id: 3
+      text: >-
+        √0,0081
+    - id: 4
+      text: >-
+        √82
+      correct: true
+    - id: 5
+      text: >-
+        −31/60
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: real-numbers
+  - subject: math
+    concept: rational-numbers
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Определи, какие из чисел рациональны. Конечную дробь можно продолжить нулями.
+  theory:
+    - math-by-8:roots:irrational-numbers:theory
+explanation:
+  text: |
+    Периодическую запись имеют все рациональные числа, поэтому ищем иррациональные.
+
+    А: √0,73 = √(73/100) = (√73)/10. Так как 8² < 73 < 9², числитель иррационален. Частное тоже иррационально: умножив рациональное частное на 10, мы получили бы рациональный числитель.
+
+    Б: 13/27 — обыкновенная дробь. При делении числителя на знаменатель остатки повторяются, поэтому у числа есть периодическая запись.
+
+    В: √0,0081 = 0,09. Эту дробь можно продолжить нулями: 0,09(0).
+
+    Г: 9² < 82 < 10², поэтому √82 иррационален и периода у него нет.
+
+    Д: −31/60 рационально по определению. Знак минус у дроби сохраняется и в её периодической записи.
+
+    Ответ: А, Г. √0,73 и √82.
+  html: |
+    <p>Периодическую запись имеют все рациональные числа, поэтому ищем иррациональные.</p>
+    <p>А: <math><semantics><mrow><msqrt><mn>0,73</mn></msqrt><mo>=</mo><msqrt><mfrac><mn>73</mn><mn>100</mn></mfrac></msqrt><mo>=</mo><mfrac><msqrt><mn>73</mn></msqrt><mn>10</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{0{,}73}=\sqrt{\frac{73}{100}}=\frac{\sqrt{73}}{10}</annotation></semantics></math>. Так как <math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>&lt;</mo><mn>73</mn><mo>&lt;</mo><msup><mn>9</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">8^2&lt;73&lt;9^2</annotation></semantics></math>, числитель иррационален. Частное тоже иррационально: умножив рациональное частное на <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>, мы получили бы рациональный числитель.</p>
+    <p>Б: <math><semantics><mfrac><mn>13</mn><mn>27</mn></mfrac><annotation encoding="application/x-tex">\frac{13}{27}</annotation></semantics></math> — обыкновенная дробь. При делении числителя на знаменатель остатки повторяются, поэтому у числа есть периодическая запись.</p>
+    <p>В: <math><semantics><mrow><msqrt><mn>0,0081</mn></msqrt><mo>=</mo><mn>0,09</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}0081}=0{,}09</annotation></semantics></math>. Эту дробь можно продолжить нулями: <math><semantics><mrow><mn>0,09</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">0{,}09(0)</annotation></semantics></math>.</p>
+    <p>Г: <math><semantics><mrow><msup><mn>9</mn><mn>2</mn></msup><mo>&lt;</mo><mn>82</mn><mo>&lt;</mo><msup><mn>10</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">9^2&lt;82&lt;10^2</annotation></semantics></math>, поэтому <math><semantics><msqrt><mn>82</mn></msqrt><annotation encoding="application/x-tex">\sqrt{82}</annotation></semantics></math> иррационален и периода у него нет.</p>
+    <p>Д: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>31</mn><mn>60</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{31}{60}</annotation></semantics></math> рационально по определению. Знак минус у дроби сохраняется и в её периодической записи.</p>
+    <p>Ответ: А, Г. <math><semantics><msqrt><mn>0,73</mn></msqrt><annotation encoding="application/x-tex">\sqrt{0{,}73}</annotation></semantics></math> и <math><semantics><msqrt><mn>82</mn></msqrt><annotation encoding="application/x-tex">\sqrt{82}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 208
+  extra:
+    topic: 'roots'
+    lesson: 'irrational-numbers'
+    type: 'periodic-or-not'

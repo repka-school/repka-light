@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Сетка с шагом 1. Парабола с ветвями вниз пересекает ось y на высоте 5. Вершина расположена на одну клетку правее и на одну выше этой точки.
+
+    На рисунке изображена парабола. При каком значении k прямая y = k имеет с ней ровно одну общую точку?
+  html: |
+    <p><img src="images/graph-algorithm-2-02-question.png" alt="Сетка с шагом 1. Парабола с ветвями вниз пересекает ось y на высоте 5. Вершина расположена на одну клетку правее и на одну выше этой точки."></p>
+    <p>На рисунке изображена парабола. При каком значении <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">y=k</annotation></semantics></math> имеет с ней ровно одну общую точку?</p>
+  images:
+  - file: images/graph-algorithm-2-02-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      6
+    correct: true
+  - id: 2
+    text: >-
+      1
+  - id: 3
+    text: >-
+      5
+  - id: 4
+    text: >-
+      −6
+  - id: 5
+    text: >-
+      8
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:graph-algorithm-2:theory
+  hint:
+    text: Представь, как меняется число пересечений, когда горизонтальная прямая поднимается.
+explanation:
+  text: |
+    Ветви идут вниз от вершины. Горизонтальная прямая ниже вершины пересечёт обе ветви, а выше вершины пройдёт мимо параболы.
+
+    Касание произойдёт на уровне вершины. От горизонтальной оси до неё шесть единичных клеток вверх.
+
+    Ответ: А. 6.
+  html: |
+    <p>Ветви идут вниз от вершины. Горизонтальная прямая ниже вершины пересечёт обе ветви, а выше вершины пройдёт мимо параболы.</p>
+    <p>Касание произойдёт на уровне вершины. От горизонтальной оси до неё шесть единичных клеток вверх.</p>
+    <p><strong>Ответ:</strong> А. <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 75
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+    type: level-roots-count

@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Какая из формул задаёт квадратичную функцию?
+  html: |
+    <p>Какая из формул задаёт квадратичную функцию?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = 6/x² + 1
+    - id: 2
+      text: >-
+        y = x² − 4√x
+    - id: 3
+      text: >-
+        y = 5x − x²
+      correct: true
+    - id: 4
+      text: >-
+        y = 2x³ + x² − 3
+    - id: 5
+      text: >-
+        y = 8 − 0,5x
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: polynomials
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory
+  hint:
+    text: >-
+      Вспомни определение квадратичной функции: какие слагаемые может содержать её формула и какое из них обязательно.
+explanation:
+  text: |
+    Квадратичная функция задаётся формулой y = ax² + bx + c, где a ≠ 0: аргумент стоит только в слагаемых ax² и bx.
+
+    Запишем формулу y = 5x − x² в этом виде:
+
+    y = −x² + 5x + 0
+
+    a = −1, b = 5, c = 0
+
+    Так как a ≠ 0, функция квадратичная. Свободный член может быть равен нулю.
+
+    Ответ: В. y = 5x − x².
+
+    Ошибки в других вариантах.
+
+    А: в формуле y = 6/x² + 1 аргумент стоит в знаменателе дроби. Такой формулы нет среди формул вида y = ax² + bx + c, функция не квадратичная.
+
+    Б: в формуле y = x² − 4√x есть слагаемое −4√x. В формуле квадратичной функции аргумент под знаком корня не стоит.
+
+    Г: в формуле y = 2x³ + x² − 3 есть слагаемое 2x³. Это многочлен третьей степени, хотя в нём есть и x², поэтому функция не квадратичная.
+
+    Д: в формуле y = 8 − 0,5x нет слагаемого с x², то есть a = 0. Это линейная функция.
+  html: |
+    <p>Квадратичная функция задаётся формулой <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">y=ax^2+bx+c</annotation></semantics></math>, где <math><semantics><mrow><mi>a</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ne0</annotation></semantics></math>: аргумент стоит только в слагаемых <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">ax^2</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">bx</annotation></semantics></math>.</p>
+    <p>Запишем формулу <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=5x-x^2</annotation></semantics></math> в этом виде:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=-x^2+5x+0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>5</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=-1,\ b=5,\ c=0</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>a</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ne0</annotation></semantics></math>, функция квадратичная. Свободный член может быть равен нулю.</p>
+    <p>Ответ: В. <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=5x-x^2</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup></mfrac></mstyle><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=\dfrac{6}{x^2}+1</annotation></semantics></math> аргумент стоит в знаменателе дроби. Такой формулы нет среди формул вида <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">y=ax^2+bx+c</annotation></semantics></math>, функция не квадратичная.</p>
+    <p>Б: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=x^2-4\sqrt{x}</annotation></semantics></math> есть слагаемое <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">-4\sqrt{x}</annotation></semantics></math>. В формуле квадратичной функции аргумент под знаком корня не стоит.</p>
+    <p>Г: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y=2x^3+x^2-3</annotation></semantics></math> есть слагаемое <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">2x^3</annotation></semantics></math>. Это многочлен третьей степени, хотя в нём есть и <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, поэтому функция не квадратичная.</p>
+    <p>Д: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>8</mn><mo>−</mo><mn>0,5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y=8-0{,}5x</annotation></semantics></math> нет слагаемого с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, то есть <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>. Это линейная функция.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 32
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'recognize-quadratic'

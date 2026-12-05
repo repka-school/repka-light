@@ -1,0 +1,87 @@
+status: active
+question:
+  text: |
+    Углы четырёхугольника ABCD относятся как ∠A : ∠B : ∠C : ∠D = 2 : 4 : 5 : 7. Найди наибольший угол этого четырёхугольника.
+
+    Четырёхугольник ABCD; подписаны только вершины, углы не отмечены.
+  html: |
+    <p>Углы четырёхугольника <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> относятся как <math><semantics><mrow><mi>∠</mi><mi>A</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>∠</mi><mi>B</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>∠</mi><mi>C</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>∠</mi><mi>D</mi><mo>=</mo><mn>2</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>4</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>5</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\angle A:\angle B:\angle C:\angle D=2:4:5:7</annotation></semantics></math>. Найди наибольший угол этого четырёхугольника.</p>
+    <p><img src="images/polygons-10-question.png" alt="Четырёхугольник ABCD; подписаны только вершины, углы не отмечены."></p>
+  images:
+    - file: images/polygons-10-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        70°
+    - id: 2
+      text: >-
+        20°
+    - id: 3
+      text: >-
+        40°
+    - id: 4
+      text: >-
+        100°
+    - id: 5
+      text: >-
+        140°
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+  - subject: math
+    concept: percent-ratio
+learning:
+  hint:
+    text: >-
+      Обозначь одну часть отношения буквой и вырази через неё каждый угол.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory-quadrilateral
+explanation:
+  text: |
+    Обозначим одну часть отношения x. Тогда ∠A = 2x, ∠B = 4x, ∠C = 5x, ∠D = 7x.
+
+    Сумма углов четырёхугольника равна 360°:
+
+    2x + 4x + 5x + 7x = 360°
+
+    18x = 360°
+
+    x = 360° : 18 = 20°
+
+    Наибольшее число отношения — 7, поэтому наибольший угол — ∠D:
+
+    ∠D = 7 · 20° = 140°
+
+    Ответ: Д. 140°.
+
+    Проверка: углы равны 2 · 20° = 40°, 4 · 20° = 80°, 5 · 20° = 100° и 140°.
+
+    40° + 80° + 100° + 140° =
+
+    = 120° + 240° = 360°
+  html: |
+    <p>Обозначим одну часть отношения <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Тогда <math><semantics><mrow><mi>∠</mi><mi>A</mi><mo>=</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">\angle A=2x</annotation></semantics></math>, <math><semantics><mrow><mi>∠</mi><mi>B</mi><mo>=</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">\angle B=4x</annotation></semantics></math>, <math><semantics><mrow><mi>∠</mi><mi>C</mi><mo>=</mo><mn>5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">\angle C=5x</annotation></semantics></math>, <math><semantics><mrow><mi>∠</mi><mi>D</mi><mo>=</mo><mn>7</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">\angle D=7x</annotation></semantics></math>.</p>
+    <p>Сумма углов четырёхугольника равна <math><semantics><msup><mn>360</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">360^\circ</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>7</mn><mi>x</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">2x+4x+5x+7x=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>18</mn><mi>x</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">18x=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>18</mn><mo>=</mo><msup><mn>20</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">x=360^\circ:18=20^\circ</annotation></semantics></math></p>
+    <p>Наибольшее число отношения — 7, поэтому наибольший угол — <math><semantics><mrow><mi>∠</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">\angle D</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>D</mi><mo>=</mo><mn>7</mn><mo>⋅</mo><msup><mn>20</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>140</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle D=7\cdot20^\circ=140^\circ</annotation></semantics></math></p>
+    <p>Ответ: Д. 140°.</p>
+    <p>Проверка: углы равны <math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mn>20</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>40</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">2\cdot20^\circ=40^\circ</annotation></semantics></math>, <math><semantics><mrow><mn>4</mn><mo>⋅</mo><msup><mn>20</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>80</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">4\cdot20^\circ=80^\circ</annotation></semantics></math>, <math><semantics><mrow><mn>5</mn><mo>⋅</mo><msup><mn>20</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>100</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">5\cdot20^\circ=100^\circ</annotation></semantics></math> и <math><semantics><msup><mn>140</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">140^\circ</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>40</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>80</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>100</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>140</mn><mo>∘</mo></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">40^\circ+80^\circ+100^\circ+140^\circ=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>120</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>240</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">=120^\circ+240^\circ=360^\circ</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 10
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'angles-in-ratio'

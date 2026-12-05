@@ -1,0 +1,49 @@
+kind: theory
+status: active
+question:
+  text: |
+    Число 2 — корень уравнения x² − qx + 68 = 0. Как найти q? Подставим 2 вместо x. Получим 4 − 2q + 68 = 0. Значит, 2q = 72 и q = 36.
+
+    Буква q здесь обозначает параметр: при каждом его значении получается своё уравнение. Если известен корень, подставь его вместо x. В частности, при x = 0 в левой части уравнения ax² + bx + c = 0 остаётся только c. Поэтому ноль будет корнем, когда c = 0.
+
+    А если известно, что два корня ненулевые и противоположные? Обозначим их через t и −t.
+
+    При x = t получаем at² + bt + c = 0.
+
+    При x = −t получаем at² − bt + c = 0.
+
+    Вычтем второе равенство из первого. Квадратный и свободный члены взаимно уничтожатся, и останется 2bt = 0. Так как t ≠ 0, получаем b = 0.
+
+    Чтобы подобрать параметр для двух противоположных ненулевых корней:
+
+    1) приравняй к нулю коэффициент при x;
+
+    2) подставь найденный параметр и проверь, что a ≠ 0;
+
+    3) вырази квадрат и проверь, что −c/a > 0.
+
+    Например, в уравнении −4x² + (h − 29)x + 676 = 0 линейный член исчезает при h = 29. Остаётся −4x² + 676 = 0. Старший коэффициент −4 отличен от нуля. Получаем x² = 169. Правая часть положительна, поэтому у уравнения есть оба корня, −13 и 13. Значение h = 29 подходит.
+
+    Обрати внимание: когда b = 0, знак правой части уравнения x² = −c/a всё ещё важен. При отрицательной правой части корней нет, а при нулевой есть только один корень.
+  html: |
+    <p>Число 2 — корень уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>q</mi><mi>x</mi><mo>+</mo><mn>68</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-qx+68=0</annotation></semantics></math>. Как найти <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>? Подставим 2 вместо <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Получим <math><semantics><mrow><mn>4</mn><mo>−</mo><mn>2</mn><mi>q</mi><mo>+</mo><mn>68</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4-2q+68=0</annotation></semantics></math>. Значит, <math><semantics><mrow><mn>2</mn><mi>q</mi><mo>=</mo><mn>72</mn></mrow><annotation encoding="application/x-tex">2q=72</annotation></semantics></math> и <math><semantics><mrow><mi>q</mi><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">q=36</annotation></semantics></math>.</p>
+    <p>Буква <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> здесь обозначает параметр: при каждом его значении получается своё уравнение. Если известен корень, подставь его вместо <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. В частности, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> в левой части уравнения <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math> остаётся только <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>. Поэтому ноль будет корнем, когда <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math>.</p>
+    <p>А если известно, что два корня ненулевые и противоположные? Обозначим их через <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">-t</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">x=t</annotation></semantics></math> получаем <math><semantics><mrow><mi>a</mi><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>t</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">at^2+bt+c=0</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">x=-t</annotation></semantics></math> получаем <math><semantics><mrow><mi>a</mi><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mi>b</mi><mi>t</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">at^2-bt+c=0</annotation></semantics></math>.</p>
+    <p>Вычтем второе равенство из первого. Квадратный и свободный члены взаимно уничтожатся, и останется <math><semantics><mrow><mn>2</mn><mi>b</mi><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2bt=0</annotation></semantics></math>. Так как <math><semantics><mrow><mi>t</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ne0</annotation></semantics></math>, получаем <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>.</p>
+    <p>Чтобы подобрать параметр для двух противоположных ненулевых корней:</p>
+    <p>1) приравняй к нулю коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>;</p>
+    <p>2) подставь найденный параметр и проверь, что <math><semantics><mrow><mi>a</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ne0</annotation></semantics></math>;</p>
+    <p>3) вырази квадрат и проверь, что <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mi>c</mi><mi>a</mi></mfrac><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-\frac{c}{a}&gt;0</annotation></semantics></math>.</p>
+    <p>Например, в уравнении <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>h</mi><mo>−</mo><mn>29</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>676</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-4x^2+(h-29)x+676=0</annotation></semantics></math> линейный член исчезает при <math><semantics><mrow><mi>h</mi><mo>=</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">h=29</annotation></semantics></math>. Остаётся <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>676</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-4x^2+676=0</annotation></semantics></math>. Старший коэффициент −4 отличен от нуля. Получаем <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">x^2=169</annotation></semantics></math>. Правая часть положительна, поэтому у уравнения есть оба корня, −13 и 13. Значение <math><semantics><mrow><mi>h</mi><mo>=</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">h=29</annotation></semantics></math> подходит.</p>
+    <p>Обрати внимание: когда <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>, знак правой части уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mi>c</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">x^2=-\frac{c}{a}</annotation></semantics></math> всё ещё важен. При отрицательной правой части корней нет, а при нулевой есть только один корень.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+learning:
+  title: Как условие о корнях помогает найти параметр
+  subject: math

@@ -1,0 +1,96 @@
+status: active
+question:
+  text: |
+    Найди по сетке все общие точки графиков y = |x| и y = 3 − x²/4. Шаг сетки по обеим осям равен 1. Проверь координаты найденных точек подстановкой в обе формулы.
+
+    Сплошные лучи идут из начала координат вверх по диагоналям клеток. Вершина штриховой параболы на три клетки выше начала координат. На одну клетку ниже вершины её ветви встречаются с лучами по разные стороны от оси ординат.
+  html: |
+    <p>Найди по сетке все общие точки графиков <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=3-\dfrac{x^2}{4}</annotation></semantics></math>. Шаг сетки по обеим осям равен <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>. Проверь координаты найденных точек подстановкой в обе формулы.</p>
+    <p><img src="images/absolute-graph-2-08-question.png" alt="Сплошные лучи идут из начала координат вверх по диагоналям клеток. Вершина штриховой параболы на три клетки выше начала координат. На одну клетку ниже вершины её ветви встречаются с лучами по разные стороны от оси ординат."></p>
+  images:
+  - file: images/absolute-graph-2-08-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−6; 6) и (6; 6)
+  - id: 2
+    text: (0; 0) и (0; 3)
+  - id: 3
+    text: (−2; 0) и (2; 0)
+  - id: 4
+    text: (−2; −2) и (2; 2)
+  - id: 5
+    text: (−2; 2) и (2; 2)
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph-2:theory-graphs
+  hint:
+    text: Найди общую точку на каждом луче. Считай её абсциссу и проверь, совпадают ли ординаты по обеим формулам.
+explanation:
+  text: |
+    Отмеченные пересечения на высоте 2 проектируются на ось абсцисс в отметки −2 и 2.
+
+    По сетке обе точки имеют высоту 2: слева это (−2; 2), справа — (2; 2). Проверим каждую ветвь.
+
+    На левом луче x ≤ 0, поэтому |x| = −x.
+
+    −x = 3 − x²/4
+
+    x² − 4x − 12 = 0
+
+    (x − 6)(x + 2) = 0
+
+    Из корней −2 и 6 подходит −2. Ордината равна |−2| = 2.
+
+    На правом луче |x| = x и x ≥ 0.
+
+    x = 3 − x²/4
+
+    x² + 4x − 12 = 0
+
+    (x + 6)(x − 2) = 0
+
+    Из корней −6 и 2 подходит 2. Ордината равна |2| = 2.
+
+    Ответ: Д. (−2; 2) и (2; 2).
+
+    Проверка: (−2)² = 2² = 4.
+
+    3 − 4/4 = 3 − 1 = 2.
+  html: |
+    <p><img src="images/absolute-graph-2-08-solution.png" alt="Отмеченные пересечения на высоте 2 проектируются на ось абсцисс в отметки −2 и 2."></p>
+    <p>По сетке обе точки имеют высоту <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>: слева это <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;2)</annotation></semantics></math>, справа — <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;2)</annotation></semantics></math>. Проверим каждую ветвь.</p>
+    <p>На левом луче <math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\le 0</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">|x|=-x</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>=</mo><mn>3</mn><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-x=3-\dfrac{x^2}{4}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>12</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-4x-12=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-6)(x+2)=0</annotation></semantics></math></p>
+    <p>Из корней <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> и <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> подходит <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>. Ордината равна <math><semantics><mrow><mi>|</mi><mo>−</mo><mn>2</mn><mi>|</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">|-2|=2</annotation></semantics></math>.</p>
+    <p>На правом луче <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">|x|=x</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge 0</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=3-\dfrac{x^2}{4}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>12</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+4x-12=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x+6)(x-2)=0</annotation></semantics></math></p>
+    <p>Из корней <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math> и <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> подходит <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>. Ордината равна <math><semantics><mrow><mi>|</mi><mn>2</mn><mi>|</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">|2|=2</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;2)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;2)</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(-2)^2=2^2=4</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>3</mn><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3-\dfrac{4}{4}=3-1=2</annotation></semantics></math>.</p>
+  images:
+  - file: images/absolute-graph-2-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph-2
+    type: absolute-graph-intersections
+  number: 94

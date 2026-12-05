@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Выбери все уравнения, у которых два корня.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        x² = 361
+      correct: true
+    - id: 2
+      text: >-
+        x² = 0
+    - id: 3
+      text: >-
+        x² = 49/121
+      correct: true
+    - id: 4
+      text: >-
+        x² = −100
+    - id: 5
+      text: >-
+        x² = 1 11/25
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Число корней уравнения x² = a зависит только от знака числа a.
+    html: |
+      <p>Число корней уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x^2=a</annotation></semantics></math> зависит только от знака числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Корни уравнения x² = a — это квадратные корни из a. Поэтому при a > 0 у уравнения два корня, при a = 0 один, при a < 0 ни одного.
+
+    У уравнения x² = 361 правая часть положительна, поэтому корней два: x = −19; x = 19, так как 19² = 361.
+
+    У уравнения x² = 49/121 правая часть положительна, поэтому корней два: x = −7/11; x = 7/11, так как (7/11)² = 49/121.
+
+    Переведём смешанное число в неправильную дробь:
+
+    1 11/25 = (1 · 25 + 11)/25 = 36/25
+
+    У уравнения x² = 36/25 правая часть положительна, поэтому корней два: x = −6/5; x = 6/5, так как (6/5)² = 36/25.
+
+    Ответ: А, В, Д. x² = 361, x² = 49/121 и x² = 1 11/25.
+
+    Ошибки в других вариантах.
+
+    Б: у уравнения x² = 0 один корень x = 0: квадрат любого другого числа больше нуля.
+
+    Г: у уравнения x² = −100 корней нет, так как квадрат числа не бывает отрицательным. Число −10 не корень: (−10)² = 100, а не −100.
+  html: |
+    <p>Корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x^2=a</annotation></semantics></math> — это квадратные корни из <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>. Поэтому при <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> у уравнения два корня, при <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math> один, при <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math> ни одного.</p>
+    <p>У уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">x^2=361</annotation></semantics></math> правая часть положительна, поэтому корней два: <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">x=-19</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">x=19</annotation></semantics></math>, так как <math><semantics><mrow><msup><mn>19</mn><mn>2</mn></msup><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">19^2=361</annotation></semantics></math>.</p>
+    <p>У уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>49</mn><mn>121</mn></mfrac></mrow><annotation encoding="application/x-tex">x^2=\frac{49}{121}</annotation></semantics></math> правая часть положительна, поэтому корней два: <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>7</mn><mn>11</mn></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{7}{11}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>7</mn><mn>11</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{7}{11}</annotation></semantics></math>, так как <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>7</mn><mn>11</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>49</mn><mn>121</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{7}{11}\right)^2=\frac{49}{121}</annotation></semantics></math>.</p>
+    <p>Переведём смешанное число в неправильную дробь:</p>
+    <p><math><semantics><mrow><mn>1</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>11</mn><mn>25</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>⋅</mo><mn>25</mn><mo>+</mo><mn>11</mn></mrow><mn>25</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>36</mn><mn>25</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">1\dfrac{11}{25}=\dfrac{1\cdot25+11}{25}=\dfrac{36}{25}</annotation></semantics></math></p>
+    <p>У уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>36</mn><mn>25</mn></mfrac></mrow><annotation encoding="application/x-tex">x^2=\frac{36}{25}</annotation></semantics></math> правая часть положительна, поэтому корней два: <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>6</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{6}{5}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>6</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{6}{5}</annotation></semantics></math>, так как <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>6</mn><mn>5</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>36</mn><mn>25</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{6}{5}\right)^2=\frac{36}{25}</annotation></semantics></math>.</p>
+    <p>Ответ: А, В, Д. <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">x^2=361</annotation></semantics></math>, <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>49</mn><mn>121</mn></mfrac></mrow><annotation encoding="application/x-tex">x^2=\frac{49}{121}</annotation></semantics></math> и <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn><mfrac><mn>11</mn><mn>25</mn></mfrac></mrow><annotation encoding="application/x-tex">x^2=1\frac{11}{25}</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: у уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2=0</annotation></semantics></math> один корень <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>: квадрат любого другого числа больше нуля.</p>
+    <p>Г: у уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">x^2=-100</annotation></semantics></math> корней нет, так как квадрат числа не бывает отрицательным. Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math> не корень: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">(-10)^2=100</annotation></semantics></math>, а не <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">-100</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 12
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'x2-count-roots'

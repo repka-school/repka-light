@@ -1,0 +1,81 @@
+status: active
+question:
+  text: |
+    Сократи дробь (√80 + √208)/(√45 + √117).
+  html: |
+    <p>Сократи дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>80</mn></msqrt><mo>+</mo><msqrt><mn>208</mn></msqrt></mrow><mrow><msqrt><mn>45</mn></msqrt><mo>+</mo><msqrt><mn>117</mn></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\sqrt{80}+\sqrt{208}}{\sqrt{45}+\sqrt{117}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        1/3
+    - id: 2
+      text: >-
+        4
+    - id: 3
+      text: >-
+        16/9
+    - id: 4
+      text: >-
+        4/3
+      correct: true
+    - id: 5
+      text: >-
+        3/4
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: rational-fractions
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: factoring
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-3:theory
+  hint:
+    text: >-
+      Поищи квадрат, на который делятся оба числа под корнями в числителе.
+explanation:
+  text: |
+    Выделим общий квадрат под корнями в каждой сумме:
+
+    √80 + √208 =
+
+    = √(16 · 5) + √(16 · 13) =
+
+    = 4√5 + 4√13 = 4(√5 + √13)
+
+    √45 + √117 =
+
+    = √(9 · 5) + √(9 · 13) =
+
+    = 3√5 + 3√13 = 3(√5 + √13)
+
+    Сумма √5 + √13 положительна. Сократим дробь на эту сумму:
+
+    (4(√5 + √13))/(3(√5 + √13)) = 4/3
+
+    Ответ: Г. 4/3.
+  html: |
+    <p>Выделим общий квадрат под корнями в каждой сумме:</p>
+    <p><math><semantics><mrow><msqrt><mn>80</mn></msqrt><mo>+</mo><msqrt><mn>208</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{80}+\sqrt{208}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>16</mn><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>+</mo><msqrt><mrow><mn>16</mn><mo>⋅</mo><mn>13</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{16\cdot5}+\sqrt{16\cdot13}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>4</mn><msqrt><mn>13</mn></msqrt><mo>=</mo><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>5</mn></msqrt><mo>+</mo><msqrt><mn>13</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=4\sqrt5+4\sqrt{13}=4(\sqrt5+\sqrt{13})</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>45</mn></msqrt><mo>+</mo><msqrt><mn>117</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{45}+\sqrt{117}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>+</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>13</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{9\cdot5}+\sqrt{9\cdot13}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>13</mn></msqrt><mo>=</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>5</mn></msqrt><mo>+</mo><msqrt><mn>13</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=3\sqrt5+3\sqrt{13}=3(\sqrt5+\sqrt{13})</annotation></semantics></math></p>
+    <p>Сумма <math><semantics><mrow><msqrt><mn>5</mn></msqrt><mo>+</mo><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt5+\sqrt{13}</annotation></semantics></math> положительна. Сократим дробь на эту сумму:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>5</mn></msqrt><mo>+</mo><msqrt><mn>13</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>5</mn></msqrt><mo>+</mo><msqrt><mn>13</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{4(\sqrt5+\sqrt{13})}{3(\sqrt5+\sqrt{13})}=\dfrac43</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>3</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac43</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 184
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-3'
+    type: 'reduce-root-fraction'

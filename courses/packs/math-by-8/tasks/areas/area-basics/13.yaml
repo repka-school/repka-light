@@ -1,0 +1,124 @@
+status: active
+question:
+  text: |
+    Каждую вершину квадрата KLMN соединили отрезком с серединой одной из его сторон, как на рисунке. Внутри получился закрашенный квадрат. Какую часть площади квадрата KLMN он занимает?
+
+    Квадрат KLMN, сторона KL внизу. Половины каждой стороны отмечены штрихами. Из K проведён отрезок к середине LM, из L — к середине MN, из M — к середине NK, из N — к середине KL. Внутри отрезки ограничивают закрашенный квадрат.
+  html: |
+    <p>Каждую вершину квадрата <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> соединили отрезком с серединой одной из его сторон, как на рисунке. Внутри получился закрашенный квадрат. Какую часть площади квадрата <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> он занимает?</p>
+    <p><img src="images/area-basics-13-question.png" alt="Квадрат KLMN, сторона KL внизу. Половины каждой стороны отмечены штрихами. Из K проведён отрезок к середине LM, из L — к середине MN, из M — к середине NK, из N — к середине KL. Внутри отрезки ограничивают закрашенный квадрат."></p>
+  images:
+    - file: images/area-basics-13-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        1/4
+    - id: 2
+      text: >-
+        1/6
+    - id: 3
+      text: >-
+        4/5
+    - id: 4
+      text: >-
+        1/5
+      correct: true
+    - id: 5
+      text: >-
+        1/9
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: equal-area-figures
+  - subject: math
+    concept: triangle-congruence
+  - subject: math
+    concept: midline-thales
+learning:
+  hint:
+    text: >-
+      Сравни с закрашенным квадратом треугольник при стороне KL: разрежь его по отрезку из середины KL и переложи меньшую часть.
+  theory:
+    - math-by-8:areas:area-basics:theory-equal-area
+explanation:
+  text: |
+    Квадрат KLMN состоит из закрашенного квадрата и четырёх треугольников при сторонах, таких как KLX. Рассмотрим треугольник при стороне KL: его вершины K, L и вершина X закрашенного квадрата. Обозначим a сторону закрашенного квадрата и T — середину KL. Отрезок из N идёт в точку T; Y — вершина закрашенного квадрата, в которой пересекаются KX и NT.
+
+    Угол KXL прямой: он смежный с углом закрашенного квадрата при вершине X.
+
+    Отрезок NT проходит через середину T стороны KL и параллелен LX: на этих отрезках лежат противоположные стороны закрашенного квадрата. По теореме Фалеса Y — середина KX:
+
+    KY = YX = a
+
+    Угол KYN тоже прямой: он смежный с углом закрашенного квадрата при вершине Y.
+
+    Сравним углы LKX и KNY. Угол LKN квадрата прямой, и луч KX делит его на углы LKX и XKN:
+
+    ∠LKX + ∠XKN = 90°
+
+    В прямоугольном треугольнике NKY сумма острых углов равна 90°, а ∠NKY = ∠XKN, так как Y лежит на KX:
+
+    ∠KNY + ∠XKN = 90°
+
+    Значит, ∠LKX = ∠KNY.
+
+    Прямоугольные треугольники KLX и NKY равны по гипотенузе и острому углу: KL = NK как стороны квадрата, ∠LKX = ∠KNY. Поэтому:
+
+    LX = KY = a
+
+    Отрежем треугольник KTY и приложим его к отрезку TL так, чтобы K совпала с L, а Y попала в точку Z на продолжении YT, где TZ = TY. Треугольники KTY и LTZ равны по двум сторонам и углу между ними: KT = TL, TY = TZ, а углы при T вертикальные. Поэтому LZ = KY = a и ∠LZT = ∠KYT.
+
+    Угол KYT прямой: он вертикальный с углом закрашенного квадрата при вершине Y. Значит, ∠LZT = 90°.
+
+    В четырёхугольнике YXLZ угол при Z прямой, угол при X — это прямой угол KXL, а угол XYT при Y смежный с углом KYT и тоже прямой. Три угла прямые, значит, YXLZ — прямоугольник. Его соседние стороны равны: YX = XL = a. Значит, YXLZ — квадрат со стороной a, равный закрашенному.
+
+    Треугольник KLX состоит из треугольника KTY и четырёхугольника TYXL, а квадрат YXLZ — из того же четырёхугольника TYXL и треугольника LTZ, равного KTY. Площадь фигуры равна сумме площадей её частей, а равные фигуры имеют равные площади, поэтому треугольник KLX равновелик квадрату YXLZ, а значит, и закрашенному квадрату. Так же перекладываются и три других треугольника.
+
+    Тот же рисунок, точки X и Y отмечены у вершин закрашенного квадрата. У каждой стороны квадрата KLMN маленький треугольник у вершины отрезан и приложен снаружи; при стороне KL это треугольник KTY, перенесённый в LTZ. Получились пять равных квадратов: закрашенный внутри (1) и четыре вокруг него (2–5).
+
+    Обозначим S площадь закрашенного квадрата. Площадь KLMN равна сумме площадей закрашенного квадрата и четырёх треугольников, каждый из которых имеет площадь S:
+
+    S_(KLMN) = S + 4S = 5S
+
+    Закрашенный квадрат занимает такую часть площади KLMN:
+
+    S/(5S) = 1/5
+
+    Ответ: Г. 1/5.
+  html: |
+    <p>Квадрат <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> состоит из закрашенного квадрата и четырёх треугольников при сторонах, таких как <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">KLX</annotation></semantics></math>. Рассмотрим треугольник при стороне <math><semantics><mrow><mi>K</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KL</annotation></semantics></math>: его вершины <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>, <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> и вершина <math><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> закрашенного квадрата. Обозначим <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> сторону закрашенного квадрата и <math><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> — середину <math><semantics><mrow><mi>K</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KL</annotation></semantics></math>. Отрезок из <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> идёт в точку <math><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>; <math><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> — вершина закрашенного квадрата, в которой пересекаются <math><semantics><mrow><mi>K</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">KX</annotation></semantics></math> и <math><semantics><mrow><mi>N</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">NT</annotation></semantics></math>.</p>
+    <p>Угол <math><semantics><mrow><mi>K</mi><mi>X</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KXL</annotation></semantics></math> прямой: он смежный с углом закрашенного квадрата при вершине <math><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>.</p>
+    <p>Отрезок <math><semantics><mrow><mi>N</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">NT</annotation></semantics></math> проходит через середину <math><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> стороны <math><semantics><mrow><mi>K</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KL</annotation></semantics></math> и параллелен <math><semantics><mrow><mi>L</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">LX</annotation></semantics></math>: на этих отрезках лежат противоположные стороны закрашенного квадрата. По теореме Фалеса <math><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> — середина <math><semantics><mrow><mi>K</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">KX</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>K</mi><mi>Y</mi><mo>=</mo><mi>Y</mi><mi>X</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">KY=YX=a</annotation></semantics></math></p>
+    <p>Угол <math><semantics><mrow><mi>K</mi><mi>Y</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KYN</annotation></semantics></math> тоже прямой: он смежный с углом закрашенного квадрата при вершине <math><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>.</p>
+    <p>Сравним углы <math><semantics><mrow><mi>L</mi><mi>K</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">LKX</annotation></semantics></math> и <math><semantics><mrow><mi>K</mi><mi>N</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">KNY</annotation></semantics></math>. Угол <math><semantics><mrow><mi>L</mi><mi>K</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">LKN</annotation></semantics></math> квадрата прямой, и луч <math><semantics><mrow><mi>K</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">KX</annotation></semantics></math> делит его на углы <math><semantics><mrow><mi>L</mi><mi>K</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">LKX</annotation></semantics></math> и <math><semantics><mrow><mi>X</mi><mi>K</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">XKN</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>L</mi><mi>K</mi><mi>X</mi><mo>+</mo><mi>∠</mi><mi>X</mi><mi>K</mi><mi>N</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle LKX+\angle XKN=90^\circ</annotation></semantics></math></p>
+    <p>В прямоугольном треугольнике <math><semantics><mrow><mi>N</mi><mi>K</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">NKY</annotation></semantics></math> сумма острых углов равна <math><semantics><msup><mn>90</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">90^\circ</annotation></semantics></math>, а <math><semantics><mrow><mi>∠</mi><mi>N</mi><mi>K</mi><mi>Y</mi><mo>=</mo><mi>∠</mi><mi>X</mi><mi>K</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">\angle NKY=\angle XKN</annotation></semantics></math>, так как <math><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> лежит на <math><semantics><mrow><mi>K</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">KX</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>K</mi><mi>N</mi><mi>Y</mi><mo>+</mo><mi>∠</mi><mi>X</mi><mi>K</mi><mi>N</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle KNY+\angle XKN=90^\circ</annotation></semantics></math></p>
+    <p>Значит, <math><semantics><mrow><mi>∠</mi><mi>L</mi><mi>K</mi><mi>X</mi><mo>=</mo><mi>∠</mi><mi>K</mi><mi>N</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">\angle LKX=\angle KNY</annotation></semantics></math>.</p>
+    <p>Прямоугольные треугольники <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">KLX</annotation></semantics></math> и <math><semantics><mrow><mi>N</mi><mi>K</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">NKY</annotation></semantics></math> равны по гипотенузе и острому углу: <math><semantics><mrow><mi>K</mi><mi>L</mi><mo>=</mo><mi>N</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">KL=NK</annotation></semantics></math> как стороны квадрата, <math><semantics><mrow><mi>∠</mi><mi>L</mi><mi>K</mi><mi>X</mi><mo>=</mo><mi>∠</mi><mi>K</mi><mi>N</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">\angle LKX=\angle KNY</annotation></semantics></math>. Поэтому:</p>
+    <p><math><semantics><mrow><mi>L</mi><mi>X</mi><mo>=</mo><mi>K</mi><mi>Y</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">LX=KY=a</annotation></semantics></math></p>
+    <p>Отрежем треугольник <math><semantics><mrow><mi>K</mi><mi>T</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">KTY</annotation></semantics></math> и приложим его к отрезку <math><semantics><mrow><mi>T</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">TL</annotation></semantics></math> так, чтобы <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> совпала с <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>, а <math><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> попала в точку <math><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math> на продолжении <math><semantics><mrow><mi>Y</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">YT</annotation></semantics></math>, где <math><semantics><mrow><mi>T</mi><mi>Z</mi><mo>=</mo><mi>T</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">TZ=TY</annotation></semantics></math>. Треугольники <math><semantics><mrow><mi>K</mi><mi>T</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">KTY</annotation></semantics></math> и <math><semantics><mrow><mi>L</mi><mi>T</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">LTZ</annotation></semantics></math> равны по двум сторонам и углу между ними: <math><semantics><mrow><mi>K</mi><mi>T</mi><mo>=</mo><mi>T</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KT=TL</annotation></semantics></math>, <math><semantics><mrow><mi>T</mi><mi>Y</mi><mo>=</mo><mi>T</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">TY=TZ</annotation></semantics></math>, а углы при <math><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> вертикальные. Поэтому <math><semantics><mrow><mi>L</mi><mi>Z</mi><mo>=</mo><mi>K</mi><mi>Y</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">LZ=KY=a</annotation></semantics></math> и <math><semantics><mrow><mi>∠</mi><mi>L</mi><mi>Z</mi><mi>T</mi><mo>=</mo><mi>∠</mi><mi>K</mi><mi>Y</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\angle LZT=\angle KYT</annotation></semantics></math>.</p>
+    <p>Угол <math><semantics><mrow><mi>K</mi><mi>Y</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">KYT</annotation></semantics></math> прямой: он вертикальный с углом закрашенного квадрата при вершине <math><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>. Значит, <math><semantics><mrow><mi>∠</mi><mi>L</mi><mi>Z</mi><mi>T</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle LZT=90^\circ</annotation></semantics></math>.</p>
+    <p>В четырёхугольнике <math><semantics><mrow><mi>Y</mi><mi>X</mi><mi>L</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">YXLZ</annotation></semantics></math> угол при <math><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math> прямой, угол при <math><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> — это прямой угол <math><semantics><mrow><mi>K</mi><mi>X</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KXL</annotation></semantics></math>, а угол <math><semantics><mrow><mi>X</mi><mi>Y</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">XYT</annotation></semantics></math> при <math><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> смежный с углом <math><semantics><mrow><mi>K</mi><mi>Y</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">KYT</annotation></semantics></math> и тоже прямой. Три угла прямые, значит, <math><semantics><mrow><mi>Y</mi><mi>X</mi><mi>L</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">YXLZ</annotation></semantics></math> — прямоугольник. Его соседние стороны равны: <math><semantics><mrow><mi>Y</mi><mi>X</mi><mo>=</mo><mi>X</mi><mi>L</mi><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">YX=XL=a</annotation></semantics></math>. Значит, <math><semantics><mrow><mi>Y</mi><mi>X</mi><mi>L</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">YXLZ</annotation></semantics></math> — квадрат со стороной <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, равный закрашенному.</p>
+    <p>Треугольник <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">KLX</annotation></semantics></math> состоит из треугольника <math><semantics><mrow><mi>K</mi><mi>T</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">KTY</annotation></semantics></math> и четырёхугольника <math><semantics><mrow><mi>T</mi><mi>Y</mi><mi>X</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">TYXL</annotation></semantics></math>, а квадрат <math><semantics><mrow><mi>Y</mi><mi>X</mi><mi>L</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">YXLZ</annotation></semantics></math> — из того же четырёхугольника <math><semantics><mrow><mi>T</mi><mi>Y</mi><mi>X</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">TYXL</annotation></semantics></math> и треугольника <math><semantics><mrow><mi>L</mi><mi>T</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">LTZ</annotation></semantics></math>, равного <math><semantics><mrow><mi>K</mi><mi>T</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">KTY</annotation></semantics></math>. Площадь фигуры равна сумме площадей её частей, а равные фигуры имеют равные площади, поэтому треугольник <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">KLX</annotation></semantics></math> равновелик квадрату <math><semantics><mrow><mi>Y</mi><mi>X</mi><mi>L</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">YXLZ</annotation></semantics></math>, а значит, и закрашенному квадрату. Так же перекладываются и три других треугольника.</p>
+    <p><img src="images/area-basics-13-solution.png" alt="Тот же рисунок, точки X и Y отмечены у вершин закрашенного квадрата. У каждой стороны квадрата KLMN маленький треугольник у вершины отрезан и приложен снаружи; при стороне KL это треугольник KTY, перенесённый в LTZ. Получились пять равных квадратов: закрашенный внутри (1) и четыре вокруг него (2–5)."></p>
+    <p>Обозначим <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> площадь закрашенного квадрата. Площадь <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> равна сумме площадей закрашенного квадрата и четырёх треугольников, каждый из которых имеет площадь <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msub><mi>S</mi><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow></msub><mo>=</mo><mi>S</mi><mo>+</mo><mn>4</mn><mi>S</mi><mo>=</mo><mn>5</mn><mi>S</mi></mrow><annotation encoding="application/x-tex">S_{KLMN}=S+4S=5S</annotation></semantics></math></p>
+    <p>Закрашенный квадрат занимает такую часть площади <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>S</mi><mrow><mn>5</mn><mi>S</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{S}{5S}=\dfrac{1}{5}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{1}{5}</annotation></semantics></math>.</p>
+  images:
+    - file: images/area-basics-13-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Площади многоугольников'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Площади многоугольников».'
+  number: 13
+  extra:
+    topic: 'areas'
+    lesson: 'area-basics'
+    type: 'inner-square-fraction'

@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Упрости выражение √(64/(9p²)).
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>64</mn><mrow><mn>9</mn><msup><mi>p</mi><mn>2</mn></msup></mrow></mfrac></mstyle></msqrt><annotation encoding="application/x-tex">\sqrt{\dfrac{64}{9p^2}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        8/(3p)
+    - id: 2
+      text: >-
+        64/(9|p|)
+    - id: 3
+      text: >-
+        8/(3p²)
+    - id: 4
+      text: >-
+        8/(9|p|)
+    - id: 5
+      text: >-
+        8/(3|p|)
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Корень из частного равен частному корней. Знаменатель запиши квадратом одночлена.
+explanation:
+  text: |
+    Выражение имеет смысл при p ≠ 0, и тогда 9p² > 0. Поэтому корень из частного равен частному корней:
+
+    √(64/(9p²)) = (√64)/(√(9p²)) =
+
+    Запишем знаменатель квадратом одночлена: 9p² = (3p)².
+
+    = 8/(√((3p)²)) = 8/(|3p|) =
+
+    = 8/(3|p|)
+
+    Множитель 3 положителен и выходит из-под модуля. Знак p неизвестен, поэтому модуль у p остаётся.
+
+    Ответ: Д. 8/(3|p|).
+  html: |
+    <p>Выражение имеет смысл при <math><semantics><mrow><mi>p</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p\ne0</annotation></semantics></math>, и тогда <math><semantics><mrow><mn>9</mn><msup><mi>p</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">9p^2&gt;0</annotation></semantics></math>. Поэтому корень из частного равен частному корней:</p>
+    <p><math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>64</mn><mrow><mn>9</mn><msup><mi>p</mi><mn>2</mn></msup></mrow></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>64</mn></msqrt><msqrt><mrow><mn>9</mn><msup><mi>p</mi><mn>2</mn></msup></mrow></msqrt></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{64}{9p^2}}=\dfrac{\sqrt{64}}{\sqrt{9p^2}}=</annotation></semantics></math></p>
+    <p>Запишем знаменатель квадратом одночлена: <math><semantics><mrow><mn>9</mn><msup><mi>p</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">9p^2=(3p)^2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mn>3</mn><mi>p</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{8}{\sqrt{(3p)^2}}=\dfrac{8}{\lvert 3p\rvert}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>p</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{8}{3\lvert p\rvert}</annotation></semantics></math></p>
+    <p>Множитель <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> положителен и выходит из-под модуля. Знак <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> неизвестен, поэтому модуль у <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> остаётся.</p>
+    <p>Ответ: Д. <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>p</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{8}{3\lvert p\rvert}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 101
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sq-to-abs'

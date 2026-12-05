@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Сколько корней у каждого из уравнений?
+
+    1) |x| = 17
+
+    2) x² = 121
+  html: |
+    <p>Сколько корней у каждого из уравнений?</p>
+    <p>1) <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">|x|=17</annotation></semantics></math></p>
+    <p>2) <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">x^2=121</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: 1) один; 2) два
+  - id: 2
+    text: 1) два; 2) два
+    correct: true
+  - id: 3
+    text: 1) два; 2) один
+  - id: 4
+    text: 1) один; 2) один
+  - id: 5
+    text: 1) два; 2) ни одного
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: absolute-value
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph-2:theory
+  hint:
+    text: Найди расстояние от нуля до корня в каждом уравнении. Какие знаки может иметь сам корень?
+explanation:
+  text: |
+    На расстоянии 17 от нуля находятся два числа, −17 и 17. Это оба корня первого уравнения.
+
+    121 = 11².
+
+    Квадраты противоположных чисел равны: (−11)² = 11² = 121. У второго уравнения тоже два корня, −11 и 11.
+
+    Ответ: Б. 1) два; 2) два.
+  html: |
+    <p>На расстоянии <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math> от нуля находятся два числа, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">-17</annotation></semantics></math> и <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math>. Это оба корня первого уравнения.</p>
+    <p><math><semantics><mrow><mn>121</mn><mo>=</mo><msup><mn>11</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">121=11^2</annotation></semantics></math>.</p>
+    <p>Квадраты противоположных чисел равны: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">(-11)^2=11^2=121</annotation></semantics></math>. У второго уравнения тоже два корня, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">-11</annotation></semantics></math> и <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>.</p>
+    <p>Ответ: Б. 1) два; 2) два.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph-2
+    type: absolute-square-root-count
+  number: 88

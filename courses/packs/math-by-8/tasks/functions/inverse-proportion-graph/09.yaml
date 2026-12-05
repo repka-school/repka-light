@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    На рисунке — пять графиков, подписанных цифрами. На каком из них изображён график функции y = 7,5/x?
+
+    Пять графиков, у каждого свои оси без делений, номера 1–5 в кружках над графиками. Все кривые одной формы. График 1: две ветви, во II и IV четвертях. График 2: две ветви, в I и II четвертях. График 3: одна ветвь, в I четверти. График 4: две ветви, в I и III четвертях. График 5: две ветви, в III и IV четвертях.
+  html: |
+    <p>На рисунке — пять графиков, подписанных цифрами. На каком из них изображён график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7,5</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{7{,}5}{x}</annotation></semantics></math>?</p>
+    <p><img src="images/inverse-proportion-graph-09-question.png" alt="Пять графиков, у каждого свои оси без делений, номера 1–5 в кружках над графиками. Все кривые одной формы. График 1: две ветви, во II и IV четвертях. График 2: две ветви, в I и II четвертях. График 3: одна ветвь, в I четверти. График 4: две ветви, в I и III четвертях. График 5: две ветви, в III и IV четвертях."></p>
+  images:
+    - file: images/inverse-proportion-graph-09-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        График 1
+    - id: 2
+      text: >-
+        График 2
+    - id: 3
+      text: >-
+        График 3
+    - id: 4
+      text: >-
+        График 4
+      correct: true
+    - id: 5
+      text: >-
+        График 5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      По знаку коэффициента в формуле определи, в каких координатных четвертях лежат ветви гиперболы.
+explanation:
+  text: |
+    Коэффициент k = 7,5 положителен.
+
+    При x > 0 дробь 7,5/x положительна, поэтому правая ветвь лежит в I четверти. При x < 0 дробь отрицательна, поэтому левая ветвь лежит в III четверти.
+
+    Две ветви в I и III четвертях — только на графике 4.
+
+    Ответ: Г. График 4.
+  html: |
+    <p>Коэффициент <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>7,5</mn></mrow><annotation encoding="application/x-tex">k=7{,}5</annotation></semantics></math> положителен.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7,5</mn><mi>x</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{7{,}5}{x}</annotation></semantics></math> положительна, поэтому правая ветвь лежит в I четверти. При <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> дробь отрицательна, поэтому левая ветвь лежит в III четверти.</p>
+    <p>Две ветви в I и III четвертях — только на графике 4.</p>
+    <p>Ответ: Г. График 4.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 9
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'quadrants-by-k'

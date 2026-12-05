@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Ветви параболы направлены вниз. Верхняя точка на три клетки правее оси ординат и на одну клетку выше оси абсцисс. Шаг сетки по обеим осям равен единице.
+
+    По графику найди наибольший промежуток убывания квадратичной функции.
+  html: |
+    <p><img src="images/monotonic-sign-02-question.png" alt="Ветви параболы направлены вниз. Верхняя точка на три клетки правее оси ординат и на одну клетку выше оси абсцисс. Шаг сетки по обеим осям равен единице."></p>
+    <p>По графику найди наибольший промежуток убывания квадратичной функции.</p>
+  images:
+  - file: images/monotonic-sign-02-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−∞; 3]
+  - id: 2
+    text: '[1; +∞)'
+  - id: 3
+    text: '[−3; +∞)'
+  - id: 4
+    text: '[3; +∞)'
+    correct: true
+  - id: 5
+    text: (−∞; 1]
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  hint:
+    text: Найди на рисунке место, где подъём сменяется спуском.
+explanation:
+  text: |
+    Верхняя точка параболы находится над отметкой 3. До этой точки график поднимается, если идти по нему слева направо.
+
+    Начиная с x = 3 график опускается. Значение в вершине больше любого значения правее неё, поэтому граница луча входит в промежуток убывания.
+
+    Ответ: Г. [3; +∞).
+  html: |
+    <p>Верхняя точка параболы находится над отметкой <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>. До этой точки график поднимается, если идти по нему слева направо.</p>
+    <p>Начиная с <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> график опускается. Значение в вершине больше любого значения правее неё, поэтому граница луча входит в промежуток убывания.</p>
+    <p><strong>Ответ:</strong> Г. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>3</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[3;+\infty)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: graph-monotonicity
+  number: 97

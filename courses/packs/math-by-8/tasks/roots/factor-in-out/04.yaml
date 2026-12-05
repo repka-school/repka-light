@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Упрости выражение −2√99.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mn>99</mn></msqrt></mrow><annotation encoding="application/x-tex">-2\sqrt{99}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        6√11
+    - id: 2
+      text: >-
+        −3√11
+    - id: 3
+      text: >-
+        −18√11
+    - id: 4
+      text: >-
+        −22√3
+    - id: 5
+      text: >-
+        −6√11
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Вынеси множитель за знак корня и умножь его на число, которое стоит перед корнем.
+explanation:
+  text: |
+    Вынесем множитель за знак корня: 99 = 9 · 11, и 9 = 3².
+
+    −2√99 = −2√(9 · 11) =
+
+    = −2 · √9 · √11 =
+
+    = −2 · 3√11 = −6√11
+
+    Ответ: Д. −6√11.
+
+    Проверка: квадрат выражения (−2√99)² = 4 · 99 = 396, а квадрат ответа (−6√11)² = 36 · 11 = 396. Выражение и ответ оба отрицательны, поэтому из равенства квадратов следует равенство чисел.
+  html: |
+    <p>Вынесем множитель за знак корня: <math><semantics><mrow><mn>99</mn><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">99=9\cdot11</annotation></semantics></math>, и <math><semantics><mrow><mn>9</mn><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">9=3^2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mn>99</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>11</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">-2\sqrt{99}=-2\sqrt{9\cdot11}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><msqrt><mn>9</mn></msqrt><mo>⋅</mo><msqrt><mn>11</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=-2\cdot\sqrt{9}\cdot\sqrt{11}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><msqrt><mn>11</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">=-2\cdot3\sqrt{11}=-6\sqrt{11}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">-6\sqrt{11}</annotation></semantics></math>.</p>
+    <p>Проверка: квадрат выражения <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mn>99</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>99</mn><mo>=</mo><mn>396</mn></mrow><annotation encoding="application/x-tex">(-2\sqrt{99})^2=4\cdot99=396</annotation></semantics></math>, а квадрат ответа <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>36</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>396</mn></mrow><annotation encoding="application/x-tex">(-6\sqrt{11})^2=36\cdot11=396</annotation></semantics></math>. Выражение и ответ оба отрицательны, поэтому из равенства квадратов следует равенство чисел.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 127
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-coefficient'

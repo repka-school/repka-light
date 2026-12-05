@@ -1,0 +1,56 @@
+status: active
+question:
+  text: |
+    Начала двух лучей имеют координаты −16 и −9. Какие это лучи, если их пересечение равно [−16; −9)?
+  html: '<p>Начала двух лучей имеют координаты <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">-16</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math>. Какие это лучи, если их пересечение равно <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>9</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-16;\,-9)</annotation></semantics></math>?</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−16; +∞) и (−∞; −9)
+  - id: 2
+    text: '[−16; +∞) и (−∞; −9)'
+    correct: true
+  - id: 3
+    text: '[−16; +∞) и (−∞; −9]'
+  - id: 4
+    text: (−16; +∞) и (−∞; −9]
+  - id: 5
+    text: (−∞; −16] и (−9; +∞)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сначала определи, куда идёт каждый луч, чтобы середина полуинтервала принадлежала обоим.
+  theory:
+  - math-by-8:roots:interval-operations:theory
+explanation:
+  text: |
+    Чтобы оба луча покрывали числа между −16 и −9, луч от −16 должен идти вправо, а луч от −9 — влево.
+
+    Число −16 входит в пересечение, поэтому луч от −16 включает своё начало. Число −9 лежит на луче от −16, но в пересечение не входит. Значит, луч от −9 исключает своё начало.
+
+    Ответ: Б. [−16; +∞) и (−∞; −9).
+  html: '<p>Чтобы оба луча покрывали числа между <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">-16</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math>, луч от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">-16</annotation></semantics></math> должен идти вправо, а луч от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math> — влево.</p>
+
+    <p>Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">-16</annotation></semantics></math> входит в пересечение, поэтому луч от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">-16</annotation></semantics></math> включает своё начало. Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math> лежит на луче от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">-16</annotation></semantics></math>, но в пересечение не входит. Значит, луч от
+    <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math> исключает своё начало.</p>
+
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-16;\,+\infty)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,-9)</annotation></semantics></math>.</p>
+
+    '
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: intersection-reverse
+  number: 258

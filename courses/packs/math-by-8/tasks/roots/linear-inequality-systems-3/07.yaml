@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Мастер будет расписывать кружки четыре дня подряд. Каждый день он планирует расписывать одинаковое число кружек. У него 82 белые кружки. После второго дня должно остаться не больше 41 белой кружки. Утром четвёртого дня привезут ещё 12 белых кружек. Сколько кружек в день может расписывать мастер?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      20–23 кружки
+  - id: 2
+    text: >-
+      21–24 кружки
+  - id: 3
+    text: >-
+      21–27 кружек
+  - id: 4
+    text: >-
+      21–23 кружки
+    correct: true
+  - id: 5
+    text: >-
+      21–31 кружка
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Вырази остаток белых кружек после двух дней через дневную норму.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory-word
+  - math-by-8:roots:linear-inequality-systems-2:theory-integers
+explanation:
+  text: |
+    Пусть x — число кружек, которые мастер расписывает за день.
+
+    К концу дня | Расписано | Осталось белых
+    Второго | 2x | 82 − 2x
+    Четвёртого | 4x | 82 + 12 − 4x
+
+    Первый остаток не больше 41 кружки. Второй должен быть неотрицательным: 82 − 2x ≤ 41 и 82 + 12 − 4x ≥ 0
+
+    82 − 41 ≤ 2x
+
+    x ≥ 41/2 = 20,5
+
+    4x ≤ 82 + 12 = 94
+
+    x ≤ 94/4 = 23,5
+
+    Двойная штриховка от 20,5 до 23,5. Оба конца закрашены. Внутри отмечены 21, 22 и 23.
+
+    В промежутке [20,5; 23,5] три целых числа: 21; 22; 23.
+
+    Ответ: Г. 21–23 кружки.
+
+    Проверка: даже при наименьшей норме после двух дней останется 82 − 2 · 21 = 40 белых кружек. При наибольшей норме до поставки понадобится 3 · 23 = 69 < 82 кружек, а за четыре дня — 4 · 23 = 92 < 94. Запаса хватит при каждой из трёх норм.
+  html: |
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> — число кружек, которые мастер расписывает за день.</p>
+    <table><tr><th>К концу дня</th><th>Расписано</th><th>Осталось белых</th></tr><tr><td>Второго</td><td><math><semantics><mrow><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">2x</annotation></semantics></math></td><td><math><semantics><mrow><mn>82</mn><mo>−</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">82-2x</annotation></semantics></math></td></tr><tr><td>Четвёртого</td><td><math><semantics><mrow><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">4x</annotation></semantics></math></td><td><math><semantics><mrow><mn>82</mn><mo>+</mo><mn>12</mn><mo>−</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">82+12-4x</annotation></semantics></math></td></tr></table>
+    <p>Первый остаток не больше 41 кружки. Второй должен быть неотрицательным: <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>82</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo>≤</mo><mn>41</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>82</mn><mo>+</mo><mn>12</mn><mo>−</mo><mn>4</mn><mi>x</mi><mo>≥</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}82-2x\le41\\82+12-4x\ge0\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>82</mn><mo>−</mo><mn>41</mn><mo>≤</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">82-41\le2x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>41</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>20,5</mn></mrow><annotation encoding="application/x-tex">x\ge\dfrac{41}{2}=20{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mi>x</mi><mo>≤</mo><mn>82</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>94</mn></mrow><annotation encoding="application/x-tex">4x\le82+12=94</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>94</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>23,5</mn></mrow><annotation encoding="application/x-tex">x\le\dfrac{94}{4}=23{,}5</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-3-07-solution.png" alt="Двойная штриховка от 20,5 до 23,5. Оба конца закрашены. Внутри отмечены 21, 22 и 23."></p>
+    <p>В промежутке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>20,5</mn><mo separator="true">;</mo><mn>23,5</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[20{,}5;23{,}5]</annotation></semantics></math> три целых числа: <math><semantics><mrow><mn>21</mn><mo separator="true">;</mo><mn>22</mn><mo separator="true">;</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">21;22;23</annotation></semantics></math>.</p>
+    <p>Ответ: Г. 21–23 кружки.</p>
+    <p>Проверка: даже при наименьшей норме после двух дней останется <math><semantics><mrow><mn>82</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>21</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">82-2\cdot21=40</annotation></semantics></math> белых кружек. При наибольшей норме до поставки понадобится <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>23</mn><mo>=</mo><mn>69</mn><mo>&lt;</mo><mn>82</mn></mrow><annotation encoding="application/x-tex">3\cdot23=69&lt;82</annotation></semantics></math> кружек, а за четыре дня — <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>23</mn><mo>=</mo><mn>92</mn><mo>&lt;</mo><mn>94</mn></mrow><annotation encoding="application/x-tex">4\cdot23=92&lt;94</annotation></semantics></math>. Запаса хватит при каждой из трёх норм.</p>
+  images:
+  - file: images/linear-inequality-systems-3-07-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: word-integer-system
+  number: 302

@@ -1,0 +1,66 @@
+status: active
+question:
+  text: При каком значении p в разложении трёхчлена z² + pz − 102 есть множитель z + 6?
+  html: |
+    <p>При каком значении <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> в разложении трёхчлена <math><semantics><mrow><msup><mi>z</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>z</mi><mo>−</mo><mn>102</mn></mrow><annotation encoding="application/x-tex">z^2+pz-102</annotation></semantics></math> есть множитель <math><semantics><mrow><mi>z</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">z+6</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '11'
+  - id: 2
+    text: '23'
+  - id: 3
+    text: −11
+    correct: true
+  - id: 4
+    text: −66
+  - id: 5
+    text: −17
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: factoring
+- subject: math
+  concept: polynomials
+learning:
+  theory:
+  - math-by-8:quadratic-equations:trinomial-factoring-2:theory-identity
+  hint:
+    text: Какое значение переменной обращает заданный множитель в нуль?
+explanation:
+  text: |
+    Множитель z + 6 равен нулю при z = −6, поэтому при z = −6 равен нулю и весь трёхчлен:
+
+    (−6)² + p · (−6) − 102 = 0
+
+    36 − 6p − 102 = 0
+
+    −6p − 66 = 0
+
+    −6p = 66
+
+    p = 66/(−6) = −11
+
+    Ответ: В. −11.
+
+    Проверка: второй множитель — z − 17, так как 6 · (−17) = −102, и (z + 6)(z − 17) = z² − 17z + 6z − 102 = z² − 11z − 102.
+  html: |
+    <p>Множитель <math><semantics><mrow><mi>z</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">z+6</annotation></semantics></math> равен нулю при <math><semantics><mrow><mi>z</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">z=-6</annotation></semantics></math>, поэтому при <math><semantics><mrow><mi>z</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">z=-6</annotation></semantics></math> равен нулю и весь трёхчлен:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>p</mi><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>102</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(-6)^2+p\cdot(-6)-102=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>36</mn><mo>−</mo><mn>6</mn><mi>p</mi><mo>−</mo><mn>102</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">36-6p-102=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mi>p</mi><mo>−</mo><mn>66</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-6p-66=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mi>p</mi><mo>=</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">-6p=66</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>66</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">p=\dfrac{66}{-6}=-11</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">-11</annotation></semantics></math>.</p>
+    <p>Проверка: второй множитель — <math><semantics><mrow><mi>z</mi><mo>−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">z-17</annotation></semantics></math>, так как <math><semantics><mrow><mn>6</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>102</mn></mrow><annotation encoding="application/x-tex">6\cdot(-17)=-102</annotation></semantics></math>, и <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi><mo>−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>z</mi><mn>2</mn></msup><mo>−</mo><mn>17</mn><mi>z</mi><mo>+</mo><mn>6</mn><mi>z</mi><mo>−</mo><mn>102</mn><mo>=</mo><msup><mi>z</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mi>z</mi><mo>−</mo><mn>102</mn></mrow><annotation encoding="application/x-tex">(z+6)(z-17)=z^2-17z+6z-102=z^2-11z-102</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 164
+  extra:
+    topic: quadratic-equations
+    lesson: trinomial-factoring-2
+    type: parameter-factor

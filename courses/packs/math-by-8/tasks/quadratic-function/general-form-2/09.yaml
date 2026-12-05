@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Какое утверждение о функции y = −0,25x² + 1,5x + 3,25 верно?
+  html: |
+    <p>Какое утверждение о функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,25</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1,5</mn><mi>x</mi><mo>+</mo><mn>3,25</mn></mrow><annotation encoding="application/x-tex">y=-0{,}25x^2+1{,}5x+3{,}25</annotation></semantics></math> верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Наименьшее значение равно 5,5
+  - id: 2
+    text: Наибольшее значение равно 3
+  - id: 3
+    text: Наибольшее значение равно 5,5
+    correct: true
+  - id: 4
+    text: Наибольшее значение равно 3,25
+  - id: 5
+    text: Наименьшего и наибольшего значений нет
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-properties
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory-extremum
+  hint:
+    text: Определи направление ветвей по старшему коэффициенту.
+explanation:
+  text: |
+    Ветви направлены вниз, так как a = −0,25. Вершина — самая высокая точка графика.
+
+    x₀ = −b/(2a) = −1,5/(−0,5) = 3
+
+    y₀ = −0,25 · 3² + 1,5 · 3 + 3,25 =
+
+    = −2,25 + 4,5 + 3,25 = 5,5
+
+    Ответ: В. Наибольшее значение равно 5,5.
+
+    Ошибки в других вариантах.
+
+    А: ордината вершины найдена верно, но ниже вершины есть точки графика. Например, при x = 0 значение равно 3,25.
+
+    Б: число 3 показывает, при каком аргументе функция достигает наибольшего значения.
+
+    Г: число 3,25 — значение при x = 0. Вершина лежит выше этой точки.
+
+    Д: в вершине функция достигает наибольшего значения.
+  html: |
+    <p>Ветви направлены вниз, так как <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,25</mn></mrow><annotation encoding="application/x-tex">a=-0{,}25</annotation></semantics></math>. Вершина — самая высокая точка графика.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1,5</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>0,5</mn></mrow></mfrac></mstyle><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_0=-\dfrac{b}{2a}=\dfrac{-1{,}5}{-0{,}5}=3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,25</mn><mo>⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><mn>1,5</mn><mo>⋅</mo><mn>3</mn><mo>+</mo><mn>3,25</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y_0=-0{,}25\cdot3^2+1{,}5\cdot3+3{,}25=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,25</mn><mo>+</mo><mn>4,5</mn><mo>+</mo><mn>3,25</mn><mo>=</mo><mn>5,5</mn></mrow><annotation encoding="application/x-tex">=-2{,}25+4{,}5+3{,}25=5{,}5</annotation></semantics></math></p>
+    <p>Ответ: В. Наибольшее значение равно <math><semantics><mn>5,5</mn><annotation encoding="application/x-tex">5{,}5</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: ордината вершины найдена верно, но ниже вершины есть точки графика. Например, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> значение равно <math><semantics><mn>3,25</mn><annotation encoding="application/x-tex">3{,}25</annotation></semantics></math>.</p>
+    <p>Б: число <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> показывает, при каком аргументе функция достигает наибольшего значения.</p>
+    <p>Г: число <math><semantics><mn>3,25</mn><annotation encoding="application/x-tex">3{,}25</annotation></semantics></math> — значение при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>. Вершина лежит выше этой точки.</p>
+    <p>Д: в вершине функция достигает наибольшего значения.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 54
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: extremum-value

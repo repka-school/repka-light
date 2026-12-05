@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √((1,96 · 900)/625).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1,96</mn><mo>⋅</mo><mn>900</mn></mrow><mn>625</mn></mfrac></mstyle></msqrt><annotation encoding="application/x-tex">\sqrt{\dfrac{1{,}96\cdot900}{625}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,168
+    - id: 2
+      text: >-
+        50,4
+    - id: 3
+      text: >-
+        1,68
+      correct: true
+    - id: 4
+      text: >-
+        1,256
+    - id: 5
+      text: >-
+        0,0672
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Корень из дроби найди как корень из числителя, делённый на корень из знаменателя; числитель — произведение.
+explanation:
+  text: |
+    Корень из дроби равен корню из числителя, делённому на корень из знаменателя, а корень из числителя-произведения — произведению корней из множителей.
+
+    √1,96 = 1,4, так как 1,4 ≥ 0 и 1,4² = 1,96.
+
+    √((1,96 · 900)/625) =
+
+    = (√(1,96 · 900))/√625 =
+
+    = (√1,96 · √900)/√625 =
+
+    = (1,4 · 30)/25 = 42/25 = 1,68
+
+    Ответ: В. 1,68.
+  html: |
+    <p>Корень из дроби равен корню из числителя, делённому на корень из знаменателя, а корень из числителя-произведения — произведению корней из множителей.</p>
+    <p><math><semantics><mrow><msqrt><mn>1,96</mn></msqrt><mo>=</mo><mn>1,4</mn></mrow><annotation encoding="application/x-tex">\sqrt{1{,}96}=1{,}4</annotation></semantics></math>, так как <math><semantics><mrow><mn>1,4</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1{,}4\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>1,4</mn><mn>2</mn></msup><mo>=</mo><mn>1,96</mn></mrow><annotation encoding="application/x-tex">1{,}4^2=1{,}96</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1,96</mn><mo>⋅</mo><mn>900</mn></mrow><mn>625</mn></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{1{,}96\cdot900}{625}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mrow><mn>1,96</mn><mo>⋅</mo><mn>900</mn></mrow></msqrt><msqrt><mn>625</mn></msqrt></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{\sqrt{1{,}96\cdot900}}{\sqrt{625}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>1,96</mn></msqrt><mo>⋅</mo><msqrt><mn>900</mn></msqrt></mrow><msqrt><mn>625</mn></msqrt></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{\sqrt{1{,}96}\cdot\sqrt{900}}{\sqrt{625}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1,4</mn><mo>⋅</mo><mn>30</mn></mrow><mn>25</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>42</mn><mn>25</mn></mfrac></mstyle><mo>=</mo><mn>1,68</mn></mrow><annotation encoding="application/x-tex">=\dfrac{1{,}4\cdot30}{25}=\dfrac{42}{25}=1{,}68</annotation></semantics></math></p>
+    <p>Ответ: В. 1,68.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 69
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'root-fraction-products'

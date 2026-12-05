@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    На рисунке показаны график y = √x и ветвь гиперболы y = 27/x. Найди их общую точку.
+
+    Кривая корня и убывающая ветвь гиперболы встречаются в узле на три клетки вправо и три вверх от начала координат. По горизонтали одна клетка соответствует трём единицам, по вертикали — одной.
+  html: |
+    <p>На рисунке показаны график <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> и ветвь гиперболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>27</mn><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{27}{x}</annotation></semantics></math>. Найди их общую точку.</p>
+    <p><img src="images/square-root-function-2-08-question.png" alt="Кривая корня и убывающая ветвь гиперболы встречаются в узле на три клетки вправо и три вверх от начала координат. По горизонтали одна клетка соответствует трём единицам, по вертикали — одной."></p>
+  images:
+  - file: images/square-root-function-2-08-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (3; 9)
+  - id: 2
+    text: >-
+      (4; 2)
+  - id: 3
+    text: >-
+      (0; 0)
+  - id: 4
+    text: >-
+      (27; 1)
+  - id: 5
+    text: >-
+      (9; 3)
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory-intersections
+  hint:
+    text: >-
+      Найди место пересечения кривых. Какие отметки на осях ему соответствуют?
+explanation:
+  text: |
+    По оси x одно деление равно 3, а по оси y — единице. В точке пересечения считываем абсциссу 9 и ординату 3.
+
+    От узла пересечения двух кривых пунктир идёт к отметке 9 на оси x и к отметке 3 на оси y.
+
+    Проверим ординату по обеим формулам: √9 = 3 и 27/9 = 3.
+
+    При x > 0 корень возрастает, а дробь 27/x убывает. После пересечения кривая корня остаётся выше ветви гиперболы.
+
+    Ответ: Д. (9; 3).
+  html: |
+    <p>По оси <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> одно деление равно <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, а по оси <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> — единице. В точке пересечения считываем абсциссу <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> и ординату <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+    <p><img src="images/square-root-function-2-08-solution.png" alt="От узла пересечения двух кривых пунктир идёт к отметке 9 на оси x и к отметке 3 на оси y."></p>
+    <p>Проверим ординату по обеим формулам: <math><semantics><mrow><msqrt><mn>9</mn></msqrt><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\sqrt{9}=3</annotation></semantics></math> и <math><semantics><mrow><mfrac><mn>27</mn><mn>9</mn></mfrac><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\frac{27}{9}=3</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> корень возрастает, а дробь <math><semantics><mfrac><mn>27</mn><mi>x</mi></mfrac><annotation encoding="application/x-tex">\frac{27}{x}</annotation></semantics></math> убывает. После пересечения кривая корня остаётся выше ветви гиперболы.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo separator="true">;</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(9;3)</annotation></semantics></math>.</p>
+  images:
+  - file: images/square-root-function-2-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 69
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-graphical-intersection

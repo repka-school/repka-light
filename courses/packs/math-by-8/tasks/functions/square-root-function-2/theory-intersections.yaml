@@ -1,0 +1,39 @@
+kind: theory
+status: active
+question:
+  text: |
+    Сколько общих точек у кривой y = √x и прямой K с уравнением y = x? По сетке видны две точки: начало координат и (1; 1). В первой обе формулы дают нуль, а во второй √1 = 1.
+
+    На координатной сетке кривая корня и две параллельные прямые. Прямая K имеет с кривой две общие точки, а L касается её в одной точке. Общие точки отмечены кружками.
+
+    В общей точке обе функции при одном аргументе принимают одно и то же значение.
+
+    Чтобы найти общие точки, 1) начни с точки (0; 0) и проследи кривую корня вправо до каждого места встречи с прямой; 2) прочитай абсциссу и ординату каждой общей точки; 3) проверь ординату по обеим формулам.
+
+    Например, прямая L с уравнением y = x + 0,25 касается кривой. По клеткам находим точку (0,25; 0,5). Проверим ординату: √0,25 = 0,5 и 0,25 + 0,25 = 0,5.
+
+    Почему второй общей точки у L нет? Разность ординат равна x + 0,25 − √x = (√x − 0,5)². Она равна нулю только при √x = 0,5; в остальных точках прямая выше кривой.
+
+    Обрати внимание: слева и справа от точки касания прямая L проходит выше кривой. В самой точке касания их ординаты равны.
+
+    Запомни: проверяй каждую пару координат по обеим формулам, в том числе в начале координат.
+  html: |
+    <p>Сколько общих точек у кривой <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> и прямой <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> с уравнением <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">y=x</annotation></semantics></math>? По сетке видны две точки: начало координат и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;1)</annotation></semantics></math>. В первой обе формулы дают нуль, а во второй <math><semantics><mrow><msqrt><mn>1</mn></msqrt><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{1}=1</annotation></semantics></math>.</p>
+    <p><img src="images/square-root-function-2-theory-intersections-question.png" alt="На координатной сетке кривая корня и две параллельные прямые. Прямая K имеет с кривой две общие точки, а L касается её в одной точке. Общие точки отмечены кружками."></p>
+    <p>В <strong>общей точке</strong> обе функции при одном аргументе принимают одно и то же значение.</p>
+    <p>Чтобы найти общие точки, 1) начни с точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;0)</annotation></semantics></math> и проследи кривую корня вправо до каждого места встречи с прямой; 2) прочитай абсциссу и ординату каждой общей точки; 3) проверь ординату по обеим формулам.</p>
+    <p>Например, прямая <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> с уравнением <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>0,25</mn></mrow><annotation encoding="application/x-tex">y=x+0{,}25</annotation></semantics></math> касается кривой. По клеткам находим точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,25</mn><mo separator="true">;</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0{,}25;0{,}5)</annotation></semantics></math>. Проверим ординату: <math><semantics><mrow><msqrt><mn>0,25</mn></msqrt><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}25}=0{,}5</annotation></semantics></math> и <math><semantics><mrow><mn>0,25</mn><mo>+</mo><mn>0,25</mn><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">0{,}25+0{,}25=0{,}5</annotation></semantics></math>.</p>
+    <p>Почему второй общей точки у <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> нет? Разность ординат равна <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>0,25</mn><mo>−</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>−</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x+0{,}25-\sqrt{x}=(\sqrt{x}-0{,}5)^2</annotation></semantics></math>. Она равна нулю только при <math><semantics><mrow><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">\sqrt{x}=0{,}5</annotation></semantics></math>; в остальных точках прямая выше кривой.</p>
+    <p>Обрати внимание: слева и справа от точки касания прямая <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> проходит выше кривой. В самой точке касания их ординаты равны.</p>
+    <p>Запомни: проверяй каждую пару координат по обеим формулам, в том числе в начале координат.</p>
+  images:
+  - file: images/square-root-function-2-theory-intersections-question.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+learning:
+  title: Общие точки двух графиков
+  subject: math

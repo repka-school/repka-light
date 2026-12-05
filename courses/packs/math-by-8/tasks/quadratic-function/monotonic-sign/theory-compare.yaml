@@ -1,0 +1,46 @@
+kind: theory
+status: active
+question:
+  text: |
+    Нули квадратичной функции f равны 2 и 11. Ветви её графика направлены вверх. Какая точка графика выше — с абсциссой 8 или с абсциссой 10?
+
+    Нули лежат на равных расстояниях от оси симметрии. Абсцисса вершины — середина между ними:
+
+    x₀ = (2 + 11)/2 = 13/2 = 6,5.
+
+    Обе точки справа от вершины. На этой ветви парабола поднимается слева направо. Точка с абсциссой 10 выше, поэтому f(10) > f(8).
+
+    Парабола пересекает горизонтальную ось в точках с абсциссами 2 и 11. Ось симметрии проходит через деление 6,5. На правой ветви точка над делением 10 расположена выше точки над делением 8.
+
+    Если обе точки лежат на одной ветви параболы, их ординаты можно сравнить без подстановки. Для этого сделай три шага.
+
+    1) Найди абсциссу вершины. В записи y = a(x − h)² + k она равна h. Если даны два нуля, найди их среднее арифметическое.
+
+    2) Определи, на какой ветви находятся обе точки. При a > 0 парабола поднимается справа от вершины, при a < 0 — слева.
+
+    3) Сравни аргументы. На возрастающей ветви большему аргументу отвечает большее значение, на убывающей — меньшее.
+
+    Обрати внимание: если точки лежат по разные стороны вершины, у них могут быть даже равные ординаты. Так бывает у точек, симметричных относительно оси параболы.
+  html: |
+    <p>Нули квадратичной функции <math><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> равны <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> и <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>. Ветви её графика направлены вверх. Какая точка графика выше — с абсциссой <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math> или с абсциссой <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>?</p>
+    <p>Нули лежат на равных расстояниях от оси симметрии. Абсцисса вершины — середина между ними:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mo>+</mo><mn>11</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">x_0=\dfrac{2+11}{2}=\dfrac{13}{2}=6{,}5</annotation></semantics></math>.</p>
+    <p>Обе точки справа от вершины. На этой ветви парабола поднимается слева направо. Точка с абсциссой <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> выше, поэтому <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(10)&gt;f(8)</annotation></semantics></math>.</p>
+    <p><img src="images/monotonic-sign-theory-compare-question.png" alt="Парабола пересекает горизонтальную ось в точках с абсциссами 2 и 11. Ось симметрии проходит через деление 6,5. На правой ветви точка над делением 10 расположена выше точки над делением 8."></p>
+    <p>Если обе точки лежат на одной ветви параболы, их ординаты можно сравнить без подстановки. Для этого сделай три шага.</p>
+    <p>1) Найди абсциссу вершины. В записи <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>h</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">y=a(x-h)^2+k</annotation></semantics></math> она равна <math><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>. Если даны два нуля, найди их среднее арифметическое.</p>
+    <p>2) Определи, на какой ветви находятся обе точки. При <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> парабола поднимается справа от вершины, при <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math> — слева.</p>
+    <p>3) Сравни аргументы. На возрастающей ветви большему аргументу отвечает большее значение, на убывающей — меньшее.</p>
+    <p>Обрати внимание: если точки лежат по разные стороны вершины, у них могут быть даже равные ординаты. Так бывает у точек, симметричных относительно оси параболы.</p>
+  images:
+  - file: images/monotonic-sign-theory-compare-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+learning:
+  title: Сравнение значений на одной ветви
+  subject: math

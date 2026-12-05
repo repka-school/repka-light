@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |
+    Для каких значений переменной выполняется равенство √(t²⁰) = −t¹⁰?
+  html: |
+    <p>Для каких значений переменной выполняется равенство <math><semantics><mrow><msqrt><msup><mi>t</mi><mn>20</mn></msup></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>t</mi><mn>10</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{t^{20}}=-t^{10}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        При любом t
+    - id: 2
+      text: >-
+        При t ≤ 0
+    - id: 3
+      text: >-
+        При t ≥ 0
+    - id: 4
+      text: >-
+        Только при t = 0
+      correct: true
+    - id: 5
+      text: >-
+        Ни при каком t
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Запиши корень модулем степени с вдвое меньшим показателем и сравни знаки левой и правой частей равенства.
+explanation:
+  text: |
+    Запишем подкоренное выражение квадратом степени с вдвое меньшим показателем:
+
+    √(t²⁰) = √((t¹⁰)²) = |t¹⁰| = t¹⁰
+
+    Показатель 10 чётный, поэтому t¹⁰ ≥ 0 при любом t и модуль не нужен.
+
+    t¹⁰ = −t¹⁰
+
+    Левая часть неотрицательна, а правая неположительна, поэтому они равны, только когда обе равны нулю.
+
+    t¹⁰ = 0 только при t = 0.
+
+    Ответ: Г. Только при t = 0.
+
+    Проверка: при t = 0 левая часть равна √(0²⁰) = √0 = 0, правая −0¹⁰ = 0.
+
+    Ошибки в других вариантах.
+
+    А: равенство верно не при любом t. При t = −1 левая часть равна √((−1)²⁰) = √1 = 1, а правая −(−1)¹⁰ = −1.
+
+    Б: при t = −1 равенство неверно, это показано в блоке А. Половина показателя 20 равна 10, это чётное число, поэтому знак t ничего не меняет: при любом t ≠ 0 левая часть положительна, а правая отрицательна.
+
+    В: при t = 1 левая часть равна √(1²⁰) = √1 = 1, а правая −1¹⁰ = −1. Условие t ≥ 0 подошло бы для равенства √(t²²) = t¹¹, где половина показателя нечётна.
+
+    Д: значение t = 0 подходит: обе части равны 0.
+  html: |
+    <p>Запишем подкоренное выражение квадратом степени с вдвое меньшим показателем:</p>
+    <p><math><semantics><mrow><msqrt><msup><mi>t</mi><mn>20</mn></msup></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>10</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><msup><mi>t</mi><mn>10</mn></msup><mi>|</mi><mo>=</mo><msup><mi>t</mi><mn>10</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{t^{20}}=\sqrt{(t^{10})^2}=|t^{10}|=t^{10}</annotation></semantics></math></p>
+    <p>Показатель 10 чётный, поэтому <math><semantics><mrow><msup><mi>t</mi><mn>10</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^{10}\ge0</annotation></semantics></math> при любом <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> и модуль не нужен.</p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>10</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>t</mi><mn>10</mn></msup></mrow><annotation encoding="application/x-tex">t^{10}=-t^{10}</annotation></semantics></math></p>
+    <p>Левая часть неотрицательна, а правая неположительна, поэтому они равны, только когда обе равны нулю.</p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>10</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^{10}=0</annotation></semantics></math> только при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>.</p>
+    <p>Ответ: Г. Только при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math> левая часть равна <math><semantics><mrow><msqrt><msup><mn>0</mn><mn>20</mn></msup></msqrt><mo>=</mo><msqrt><mn>0</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{0^{20}}=\sqrt{0}=0</annotation></semantics></math>, правая <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mn>0</mn><mn>10</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-0^{10}=0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: равенство верно не при любом <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=-1</annotation></semantics></math> левая часть равна <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>20</mn></msup></msqrt><mo>=</mo><msqrt><mn>1</mn></msqrt><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-1)^{20}}=\sqrt{1}=1</annotation></semantics></math>, а правая <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>10</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-(-1)^{10}=-1</annotation></semantics></math>.</p>
+    <p>Б: при <math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=-1</annotation></semantics></math> равенство неверно, это показано в блоке А. Половина показателя 20 равна 10, это чётное число, поэтому знак <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> ничего не меняет: при любом <math><semantics><mrow><mi>t</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ne0</annotation></semantics></math> левая часть положительна, а правая отрицательна.</p>
+    <p>В: при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=1</annotation></semantics></math> левая часть равна <math><semantics><mrow><msqrt><msup><mn>1</mn><mn>20</mn></msup></msqrt><mo>=</mo><msqrt><mn>1</mn></msqrt><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{1^{20}}=\sqrt{1}=1</annotation></semantics></math>, а правая <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mn>1</mn><mn>10</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1^{10}=-1</annotation></semantics></math>. Условие <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math> подошло бы для равенства <math><semantics><mrow><msqrt><msup><mi>t</mi><mn>22</mn></msup></msqrt><mo>=</mo><msup><mi>t</mi><mn>11</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{t^{22}}=t^{11}</annotation></semantics></math>, где половина показателя нечётна.</p>
+    <p>Д: значение <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math> подходит: обе части равны 0.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 117
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-abs-condition'

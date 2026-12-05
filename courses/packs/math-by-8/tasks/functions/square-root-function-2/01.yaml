@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Даны функция f(x) = √x и числа u = f(4,98), v = f(5,03). Какое утверждение верно?
+  html: |
+    <p>Даны функция <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">f(x)=\sqrt{x}</annotation></semantics></math> и числа <math><semantics><mrow><mi>u</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4,98</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">u=f(4{,}98)</annotation></semantics></math>, <math><semantics><mrow><mi>v</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5,03</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">v=f(5{,}03)</annotation></semantics></math>. Какое утверждение верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: u > v, функция убывает
+  - id: 2
+    text: u < v, функция возрастает
+    correct: true
+  - id: 3
+    text: u = v, функция постоянна
+  - id: 4
+    text: u < v, функция убывает
+  - id: 5
+    text: u > v, функция возрастает
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory
+  hint:
+    text: Сравни целые части аргументов. Как меняется высота точки, если двигаться по графику корня вправо?
+explanation:
+  text: |
+    4,98 < 5,03.
+
+    Корень возрастает: большему аргументу соответствует большее значение. Поэтому f(4,98) < f(5,03).
+
+    Ответ: Б. u < v, функция возрастает.
+
+    Ошибки в других вариантах.
+
+    А: функция возрастает, поэтому знак u > v неверен.
+
+    В: у возрастающей функции разным аргументам соответствуют разные значения.
+
+    Г: знак u < v верен. При убывании меньшему аргументу соответствовало бы большее значение.
+
+    Д: свойство названо верно. При возрастании меньшему аргументу соответствует меньшее значение, поэтому знак u > v неверен.
+  html: |
+    <p><math><semantics><mrow><mn>4,98</mn><mo>&lt;</mo><mn>5,03</mn></mrow><annotation encoding="application/x-tex">4{,}98&lt;5{,}03</annotation></semantics></math>.</p>
+    <p>Корень возрастает: большему аргументу соответствует большее значение. Поэтому <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4,98</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5,03</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(4{,}98)&lt;f(5{,}03)</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>u</mi><mo>&lt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&lt;v</annotation></semantics></math>, функция возрастает.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: функция возрастает, поэтому знак <math><semantics><mrow><mi>u</mi><mo>&gt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&gt;v</annotation></semantics></math> неверен.</p>
+    <p>В: у возрастающей функции разным аргументам соответствуют разные значения.</p>
+    <p>Г: знак <math><semantics><mrow><mi>u</mi><mo>&lt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&lt;v</annotation></semantics></math> верен. При убывании меньшему аргументу соответствовало бы большее значение.</p>
+    <p>Д: свойство названо верно. При возрастании меньшему аргументу соответствует меньшее значение, поэтому знак <math><semantics><mrow><mi>u</mi><mo>&gt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&gt;v</annotation></semantics></math> неверен.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-compare-values
+  number: 62

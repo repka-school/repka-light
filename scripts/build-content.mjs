@@ -280,16 +280,22 @@ function readPack(packDir, packId, base, allowEditorialNotes) {
   const writeMedia = (put) => {
     for (const [file, bytes] of media) put(path.join("media", packId, file), bytes);
   };
-  return { packDir, card, image, body, writeMedia, pronunciations: readPronunciations(packDir, packId, base, media) };
+  return { packDir, title: String(pack.title ?? packId), card, image, body, writeMedia, pronunciations: readPronunciations(packDir, packId, base, media) };
 }
 
-function coursesOf(packId, { packDir, image, body, pronunciations }, cardFor, courseFile) {
+function coursesOf(packId, { packDir, title: packTitle, image, body, pronunciations }, cardFor, courseFile) {
   const coursesDir = path.join(packDir, "courses");
-  const courseFiles = courseFile ? [courseFile] : fs.existsSync(coursesDir) ? fs.readdirSync(coursesDir) : [];
+  const packFiles = fs.existsSync(coursesDir) ? fs.readdirSync(coursesDir).filter((f) => f.endsWith(".yaml")) : [];
+  const courseFiles = courseFile ? [courseFile] : packFiles;
+  // A pack of several courses is one group in the course list, under the pack's title.
+  const group = packFiles.length > 1 ? packTitle : undefined;
   return courseFiles.filter((f) => f.endsWith(".yaml")).sort().map((name) => {
     const slug = name.replace(/\.yaml$/, "");
     if (!courseSlug(slug)) throw new Error(`${slug}: invalid course slug`);
     const source = readYaml(path.join(coursesDir, name));
+    // The subject the course list files it under: the first of its topic tags. Without one it goes on a shelf of its own.
+    const subject = source.tags?.topic?.[0];
+    if (subject !== undefined && (typeof subject !== "string" || !PLAIN_SLUG.test(subject))) throw new Error(`${slug}: the subject ${subject} is not a plain name`);
     const coverPicture = source.cover?.picture;
     if (coverPicture !== undefined && (source.cover.file || !THEORY_PICTURES.includes(coverPicture))) {
       throw new Error(`${slug}: invalid course cover picture ${coverPicture}`);
@@ -328,6 +334,8 @@ function coursesOf(packId, { packDir, image, body, pronunciations }, cardFor, co
       ...(coverPicture ? { coverPicture } : {}),
       ...(pronunciations?.voice && { audioVoice: pronunciations.voice }),
       grades: (source.tags?.grade ?? []).map(String),
+      ...(subject ? { subject } : {}),
+      ...(group ? { group } : {}),
       modules,
     };
   });
@@ -338,10 +346,10 @@ const PLAIN_SLUG = /^[a-z0-9][a-z0-9-]*$/;
 
 /**
  * A program: the main topics of a school year, in order, each with the
- * section it belongs to and the points it covers. It is a plan: a topic names no lessons. Fails on a field it does
- * not know, so a misspelt one is not dropped in silence.
+ * section it belongs to and the points it covers. Published topic courses
+ * follow the authoring bundle's <program>-<topic> naming convention.
  */
-function readProgram(root, slug) {
+function readProgram(root, slug, courses) {
   if (typeof slug !== "string" || !PLAIN_SLUG.test(slug)) throw new Error(`program ${slug}: the slug is not a plain name`);
   const file = path.join(root, "programs", `${slug}.yaml`);
   if (!fs.existsSync(file)) throw new Error(`${slug}: missing program file`);
@@ -377,7 +385,12 @@ function readProgram(root, slug) {
     const covers = (topic.covers ?? []).map((point, n) => text(point, where, `point ${n + 1} of covers`));
     if (new Set(covers).size !== covers.length) throw new Error(`${where}: a point of covers is repeated`);
     if (topic.section !== undefined && !sections.some((s) => s.slug === topic.section)) throw new Error(`${where}: an unknown section ${topic.section}`);
-    return { slug: topic.slug, title: text(topic.title, where, "the title"), ...(topic.section ? { section: topic.section } : {}), covers };
+    const course = courses.find((c) => c.slug === `${slug}-${topic.slug}`);
+    const lessons = course?.modules.flatMap((m) => m.lessons);
+    return {
+      slug: topic.slug, title: text(topic.title, where, "the title"), ...(topic.section ? { section: topic.section } : {}), covers,
+      ...(course && { course: { slug: course.slug, lessons: lessons.length, firstLesson: lessons[0].slug, firstLessonTitle: lessons[0].title } }),
+    };
   });
   return {
     slug,
@@ -425,7 +438,7 @@ export function buildContent({ root, out, base = "/", selection, allowEditorialN
     : [...packPaths.keys()].flatMap((packId) => coursesOf(packId, packFor(packId), cardFor));
   if (courses.length === 0) throw new Error("no courses to build");
   if (new Set(courses.map((c) => c.slug)).size !== courses.length) throw new Error("two courses share a slug");
-  const programs = selection ? [] : (bundle.programs ?? []).map((slug) => readProgram(root, slug));
+  const programs = selection ? [] : (bundle.programs ?? []).map((slug) => readProgram(root, slug, courses));
   if (new Set(programs.map((p) => p.slug)).size !== programs.length) throw new Error("two programs share a slug");
 
   const index = {
@@ -440,12 +453,17 @@ export function buildContent({ root, out, base = "/", selection, allowEditorialN
         cover: course.cover,
         ...(course.coverPicture ? { coverPicture: course.coverPicture } : {}),
         grades: course.grades,
+        ...(course.subject ? { subject: course.subject } : {}),
+        ...(course.group ? { group: course.group } : {}),
         lessons: lessons.length,
         questions: cards.filter((c) => c.kind === "question").map((c) => c.id),
         ...(drills.length ? { drills } : {}),
       };
     }),
-    programs: programs.map(({ slug, title, description, grades, topics }) => ({ slug, title, description, grades, topics: topics.length })),
+    programs: programs.map(({ slug, title, description, grades, topics }) => ({
+      slug, title, description, grades, topics: topics.length,
+      ...(topics.some((t) => t.course) && { topicLessons: topics.map((t) => t.course?.lessons ?? 0) }),
+    })),
   };
   const sources = new Map();
   for (const { book, courses: sectionsByCourse } of bundle.sources ?? []) {

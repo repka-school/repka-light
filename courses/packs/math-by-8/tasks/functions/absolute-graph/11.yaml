@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Пусть a = |−3√7| и b = |√65|. Выбери верное сравнение a и b с правильным обоснованием.
+  html: |
+    <p>Пусть <math><semantics><mrow><mi>a</mi><mo>=</mo><mi>|</mi><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mi>|</mi></mrow><annotation encoding="application/x-tex">a=|-3\sqrt{7}|</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>=</mo><mi>|</mi><msqrt><mn>65</mn></msqrt><mi>|</mi></mrow><annotation encoding="application/x-tex">b=|\sqrt{65}|</annotation></semantics></math>. Выбери верное сравнение <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> с правильным обоснованием.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: a < b, так как √21 < √65
+  - id: 2
+    text: a > b, так как √147 > √65
+  - id: 3
+    text: a < b, так как −√63 < √65
+  - id: 4
+    text: a < b, так как √63 < √65
+    correct: true
+  - id: 5
+    text: a = b, так как √63 = √65
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: square-roots
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory-values
+  - math-by-8:functions:square-root-function-2:theory
+  hint:
+    text: Раскрой модули и вырази каждое число одним квадратным корнем.
+explanation:
+  text: |
+    После раскрытия модуля оба числа положительны. Чтобы сравнить корни, внесём множитель под знак корня.
+
+    a = |−3√7| = 3√7, b = |√65| = √65.
+
+    3√7 = √(3² · 7) = √(9 · 7) = √63.
+
+    Так как 63 < 65, то √63 < √65.
+
+    Ответ: Г. a < b, так как √63 < √65.
+
+    Ошибки в других вариантах.
+
+    А: при внесении под корень множитель 3 нужно возвести в квадрат. Под корнем будет 9 · 7, а не 3 · 7.
+
+    Б: число 147 получается как 3 · 7². В квадрат нужно возвести внешний множитель 3.
+
+    В: после раскрытия модуля число a положительно, а −√63 отрицательно.
+
+    Д: равные корни имеют равные квадраты, а здесь квадраты различны.
+  html: |
+    <p>После раскрытия модуля оба числа положительны. Чтобы сравнить корни, внесём множитель под знак корня.</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mi>|</mi><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mi>|</mi><mo>=</mo><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">a=|-3\sqrt{7}|=3\sqrt{7}</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>=</mo><mi>|</mi><msqrt><mn>65</mn></msqrt><mi>|</mi><mo>=</mo><msqrt><mn>65</mn></msqrt></mrow><annotation encoding="application/x-tex">b=|\sqrt{65}|=\sqrt{65}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>=</mo><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>=</mo><msqrt><mn>63</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{7}=\sqrt{3^2\cdot7}=\sqrt{9\cdot7}=\sqrt{63}</annotation></semantics></math>.</p>
+    <p>Так как <math><semantics><mrow><mn>63</mn><mo>&lt;</mo><mn>65</mn></mrow><annotation encoding="application/x-tex">63&lt;65</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mn>63</mn></msqrt><mo>&lt;</mo><msqrt><mn>65</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{63}&lt;\sqrt{65}</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a&lt;b</annotation></semantics></math>, так как <math><semantics><mrow><msqrt><mn>63</mn></msqrt><mo>&lt;</mo><msqrt><mn>65</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{63}&lt;\sqrt{65}</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: при внесении под корень множитель <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> нужно возвести в квадрат. Под корнем будет <math><semantics><mrow><mn>9</mn><mo>⋅</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">9\cdot7</annotation></semantics></math>, а не <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">3\cdot7</annotation></semantics></math>.</p>
+    <p>Б: число <math><semantics><mn>147</mn><annotation encoding="application/x-tex">147</annotation></semantics></math> получается как <math><semantics><mrow><mn>3</mn><mo>⋅</mo><msup><mn>7</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3\cdot7^2</annotation></semantics></math>. В квадрат нужно возвести внешний множитель <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+    <p>В: после раскрытия модуля число <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> положительно, а <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>63</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{63}</annotation></semantics></math> отрицательно.</p>
+    <p>Д: равные корни имеют равные квадраты, а здесь квадраты различны.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-compare
+  number: 86

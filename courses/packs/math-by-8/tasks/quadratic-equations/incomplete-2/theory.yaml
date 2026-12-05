@@ -1,0 +1,49 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Как составить уравнение, у которого один корень равен нулю, а другой равен −17?
+
+    Множитель x равен нулю при x = 0. Множитель x + 17 равен нулю при x = −17. Если приравнять их произведение к нулю, получим x(x + 17) = 0. Это уравнение имеет оба заданных корня и только их. После раскрытия скобок получится x² + 17x = 0.
+
+    Запомни: чтобы получить квадратное уравнение с корнями r и s, можно записать (x − r)(x − s) = 0.
+
+    Чтобы узнать вид уравнения со скобками или дробями, сначала упрости его.
+
+    1) Если есть числовые знаменатели, умножь обе части на их общий знаменатель.
+
+    2) Раскрой скобки. Перенеси все слагаемые в левую часть и приведи подобные.
+
+    3) Посмотри, какие члены остались. Если свободный член исчез, вынеси x за скобки. Если исчез член с x, вырази x².
+
+    Пример. Какие корни у уравнения (x + 6)²/3 = 4x + 47/3?
+
+    Умножим обе части на 3. Получим (x + 6)² = 12x + 47.
+
+    Раскроем квадрат суммы. Получим x² + 12x + 36 = 12x + 47. Перенесём 12x и 47 влево. Члены 12x и −12x взаимно уничтожатся, а 36 − 47 = −11. Останется x² − 11 = 0.
+
+    Член с x исчез. Прибавим 11 к обеим частям и получим x² = 11. Число 11 положительно, поэтому уравнение имеет два корня: x = −√11; x = √11.
+
+    Обрати внимание: на общий знаменатель нужно умножить каждое слагаемое. В примере справа на 3 умножили и дробь, и слагаемое 4x.
+  html: |
+    <p>Задача. Как составить уравнение, у которого один корень равен нулю, а другой равен −17?</p>
+    <p>Множитель <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>. Множитель <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x+17</annotation></semantics></math> равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x=-17</annotation></semantics></math>. Если приравнять их произведение к нулю, получим <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(x+17)=0</annotation></semantics></math>. Это уравнение имеет оба заданных корня и только их. После раскрытия скобок получится <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>17</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+17x=0</annotation></semantics></math>.</p>
+    <p>Запомни: чтобы получить квадратное уравнение с корнями <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> и <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>, можно записать <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-r)(x-s)=0</annotation></semantics></math>.</p>
+    <p>Чтобы узнать вид уравнения со скобками или дробями, сначала упрости его.</p>
+    <p>1) Если есть числовые знаменатели, умножь обе части на их общий знаменатель.</p>
+    <p>2) Раскрой скобки. Перенеси все слагаемые в левую часть и приведи подобные.</p>
+    <p>3) Посмотри, какие члены остались. Если свободный член исчез, вынеси <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> за скобки. Если исчез член с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, вырази <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>.</p>
+    <p>Пример. Какие корни у уравнения <math><semantics><mrow><mfrac><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mn>3</mn></mfrac><mo>=</mo><mn>4</mn><mi>x</mi><mo>+</mo><mfrac><mn>47</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{(x+6)^2}{3}=4x+\frac{47}{3}</annotation></semantics></math>?</p>
+    <p>Умножим обе части на 3. Получим <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">(x+6)^2=12x+47</annotation></semantics></math>.</p>
+    <p>Раскроем квадрат суммы. Получим <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn><mo>=</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">x^2+12x+36=12x+47</annotation></semantics></math>. Перенесём <math><semantics><mrow><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">12x</annotation></semantics></math> и 47 влево. Члены <math><semantics><mrow><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">12x</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">-12x</annotation></semantics></math> взаимно уничтожатся, а <math><semantics><mrow><mn>36</mn><mo>−</mo><mn>47</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">36-47=-11</annotation></semantics></math>. Останется <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-11=0</annotation></semantics></math>.</p>
+    <p>Член с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> исчез. Прибавим 11 к обеим частям и получим <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x^2=11</annotation></semantics></math>. Число 11 положительно, поэтому уравнение имеет два корня: <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">x=-\sqrt{11}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">x=\sqrt{11}</annotation></semantics></math>.</p>
+    <p>Обрати внимание: на общий знаменатель нужно умножить каждое слагаемое. В примере справа на 3 умножили и дробь, и слагаемое <math><semantics><mrow><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">4x</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+learning:
+  title: Сначала приведи уравнение к знакомому виду
+  subject: math

@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    В каких координатных четвертях лежит график функции y = −0,8/x?
+  html: |
+    <p>В каких координатных четвертях лежит график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>0,8</mn><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=-\frac{0{,}8}{x}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        В I и III
+    - id: 2
+      text: >-
+        Во II и IV
+      correct: true
+    - id: 3
+      text: >-
+        В I и II
+    - id: 4
+      text: >-
+        В III и IV
+    - id: 5
+      text: >-
+        Во II и III
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+learning:
+  hint:
+    text: >-
+      Посмотри на знак коэффициента k. Одного ли знака тогда абсцисса и ордината точки графика?
+explanation:
+  text: |
+    Здесь k = −0,8, k < 0. Поэтому координаты x и y каждой точки графика разных знаков.
+
+    При x > 0 значение y < 0, и эта ветвь лежит в IV четверти. Например, при x = 1 значение y = −0,8.
+
+    При x < 0 значение y > 0, и эта ветвь лежит во II четверти. Например, при x = −1 значение y = 0,8.
+
+    Ответ: Б. Во II и IV четвертях.
+  html: |
+    <p>Здесь <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn></mrow><annotation encoding="application/x-tex">k=-0{,}8</annotation></semantics></math>, <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math>. Поэтому координаты <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> каждой точки графика разных знаков.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> значение <math><semantics><mrow><mi>y</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&lt;0</annotation></semantics></math>, и эта ветвь лежит в IV четверти. Например, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> значение <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn></mrow><annotation encoding="application/x-tex">y=-0{,}8</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> значение <math><semantics><mrow><mi>y</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&gt;0</annotation></semantics></math>, и эта ветвь лежит во II четверти. Например, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> значение <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,8</mn></mrow><annotation encoding="application/x-tex">y=0{,}8</annotation></semantics></math>.</p>
+    <p>Ответ: Б. Во II и IV четвертях.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 8
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'quadrants-by-k'

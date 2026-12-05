@@ -1,0 +1,106 @@
+status: active
+question:
+  text: |-
+    Реши уравнение:
+
+    (x² − 10x)² − 3(x² − 10x) = 504
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>504</mn></mrow><annotation encoding="application/x-tex">(x^2-10x)^2-3(x^2-10x)=504</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −12; −7; −3; 2
+  - id: 2
+    text: >-
+      −7; −2; 2; 7
+  - id: 3
+    text: >-
+      −21; −2; 3; 7; 12; 24
+  - id: 4
+    text: >-
+      −2; 3; 7; 12
+    correct: true
+  - id: 5
+    text: >-
+      7; 12
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: variable-substitution
+- subject: math
+  concept: reducible-to-quadratic
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory-return
+  hint:
+    text: |-
+      Какой двучлен встречается и в первой, и во второй степени? Обозначь его одной буквой.
+explanation:
+  text: |
+    Обозначим t = x² − 10x:
+
+    t² − 3t = 504
+
+    t² − 3t − 504 = 0
+
+    D = (−3)² − 4 · 1 · (−504) =
+
+    = 9 + 2016 = 2025
+
+    Так как D > 0, уравнение имеет два корня:
+
+    t₁ = (3 − 45)/2 = −21
+
+    t₂ = (3 + 45)/2 = 24
+
+    Вернёмся к x. При t = −21:
+
+    x² − 10x = −21
+
+    x² − 10x + 21 = 0
+
+    По теореме, обратной теореме Виета, x₁ = 3, x₂ = 7, так как 3 + 7 = 10 и 3 · 7 = 21.
+
+    При t = 24:
+
+    x² − 10x = 24
+
+    x² − 10x − 24 = 0
+
+    По теореме, обратной теореме Виета, x₃ = −2, x₄ = 12, так как −2 + 12 = 10 и −2 · 12 = −24.
+
+    Ответ: Г. −2; 3; 7; 12.
+
+    Проверка: при x = 12 имеем x² − 10x = 144 − 120 = 24 и 24² − 3 · 24 = 576 − 72 = 504.
+  html: |
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">t=x^2-10x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>t</mi><mo>=</mo><mn>504</mn></mrow><annotation encoding="application/x-tex">t^2-3t=504</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>t</mi><mo>−</mo><mn>504</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2-3t-504=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>504</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-3)^2-4\cdot1\cdot(-504)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>+</mo><mn>2016</mn><mo>=</mo><mn>2025</mn></mrow><annotation encoding="application/x-tex">=9+2016=2025</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>−</mo><mn>45</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">t_1=\dfrac{3-45}{2}=-21</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>+</mo><mn>45</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">t_2=\dfrac{3+45}{2}=24</annotation></semantics></math></p>
+    <p>Вернёмся к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">t=-21</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">x^2-10x=-21</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>21</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-10x+21=0</annotation></semantics></math></p>
+    <p>По теореме, обратной теореме Виета, <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_1=3</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_2=7</annotation></semantics></math>, так как <math><semantics><mrow><mn>3</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">3+7=10</annotation></semantics></math> и <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">3\cdot7=21</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">t=24</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">x^2-10x=24</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>−</mo><mn>24</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-10x-24=0</annotation></semantics></math></p>
+    <p>По теореме, обратной теореме Виета, <math><semantics><mrow><msub><mi>x</mi><mn>3</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x_3=-2</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>4</mn></msub><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x_4=12</annotation></semantics></math>, так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-2+12=10</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mn>12</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">-2\cdot12=-24</annotation></semantics></math>.</p>
+    <p>Ответ: Г. −2; 3; 7; 12.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x=12</annotation></semantics></math> имеем <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>=</mo><mn>144</mn><mo>−</mo><mn>120</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">x^2-10x=144-120=24</annotation></semantics></math> и <math><semantics><mrow><msup><mn>24</mn><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>⋅</mo><mn>24</mn><mo>=</mo><mn>576</mn><mo>−</mo><mn>72</mn><mo>=</mo><mn>504</mn></mrow><annotation encoding="application/x-tex">24^2-3\cdot24=576-72=504</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 103
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: repeat-quadratic

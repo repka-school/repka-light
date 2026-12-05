@@ -1,0 +1,45 @@
+kind: theory
+status: active
+question:
+  text: |
+    На складе было 350 м провода. За неделю запас вырос на 30 %, за следующую уменьшился на 20 %. Сколько провода осталось? Процент каждой недели берут от запаса на её начало:
+
+    Неделя | Было, м | Изменение | Стало, м
+    первая | 350 | +30 %, ·1,3 | 455
+    вторая | 455 | −20 %, ·0,8 | 364
+
+    Определение. Коэффициент изменения — число, на которое умножают прежнюю величину, чтобы получить новую. При росте на p % он равен 1 + p/100, при снижении на p % равен 1 − p/100.
+
+    Чтобы восстановить процент, 1) запиши коэффициент каждого изменения, 2) приравняй их произведение к отношению конечной величины к начальной, 3) выбери допустимое значение и проверь итог.
+
+    Например, после двух снижений на один и тот же процент сохранился 81 % первоначального запаса. Пусть k — доля, остающаяся после каждого снижения. Два раза умножили на k, значит, k² = 0,81.
+
+    Остаток положителен и меньше исходного запаса, поэтому 0 < k < 1. Подходит k = 0,9. Каждый раз оставалось 90 % текущего запаса, то есть снижение составляло 10 %. Проверка: 0,9 · 0,9 = 0,81.
+
+    Обрати внимание: во втором изменении за 100 % принимают величину после первого изменения. Сложение двух процентов пропускает эту смену базы.
+
+    Запомни: после двух последовательных изменений начальную величину умножают на произведение их коэффициентов.
+  html: |-
+    <p>На складе было 350 м провода. За неделю запас вырос на 30 %, за следующую уменьшился на 20 %. Сколько провода осталось? Процент каждой недели берут от запаса на её начало:</p>
+    <table>
+    <tr><th>Неделя</th><th>Было, м</th><th>Изменение</th><th>Стало, м</th></tr>
+    <tr><td>первая</td><td>350</td><td>+30 %, <math><semantics><mrow><mo form="prefix" stretchy="false">⋅</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">\cdot1{,}3</annotation></semantics></math></td><td>455</td></tr>
+    <tr><td>вторая</td><td>455</td><td>−20 %, <math><semantics><mrow><mo form="prefix" stretchy="false">⋅</mo><mn>0,8</mn></mrow><annotation encoding="application/x-tex">\cdot0{,}8</annotation></semantics></math></td><td>364</td></tr>
+    </table>
+    <p>Определение. Коэффициент изменения — число, на которое умножают прежнюю величину, чтобы получить новую. При росте на <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> % он равен <math><semantics><mrow><mn>1</mn><mo>+</mo><mfrac><mi>p</mi><mn>100</mn></mfrac></mrow><annotation encoding="application/x-tex">1+\frac{p}{100}</annotation></semantics></math>, при снижении на <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> % равен <math><semantics><mrow><mn>1</mn><mo>−</mo><mfrac><mi>p</mi><mn>100</mn></mfrac></mrow><annotation encoding="application/x-tex">1-\frac{p}{100}</annotation></semantics></math>.</p>
+    <p>Чтобы восстановить процент, 1) запиши коэффициент каждого изменения, 2) приравняй их произведение к отношению конечной величины к начальной, 3) выбери допустимое значение и проверь итог.</p>
+    <p>Например, после двух снижений на один и тот же процент сохранился 81 % первоначального запаса. Пусть <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> — доля, остающаяся после каждого снижения. Два раза умножили на <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>, значит, <math><semantics><mrow><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><mn>0,81</mn></mrow><annotation encoding="application/x-tex">k^2=0{,}81</annotation></semantics></math>.</p>
+    <p>Остаток положителен и меньше исходного запаса, поэтому <math><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>k</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;k&lt;1</annotation></semantics></math>. Подходит <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>0,9</mn></mrow><annotation encoding="application/x-tex">k=0{,}9</annotation></semantics></math>. Каждый раз оставалось 90 % текущего запаса, то есть снижение составляло 10 %. Проверка: <math><semantics><mrow><mn>0,9</mn><mo>⋅</mo><mn>0,9</mn><mo>=</mo><mn>0,81</mn></mrow><annotation encoding="application/x-tex">0{,}9\cdot0{,}9=0{,}81</annotation></semantics></math>.</p>
+    <p>Обрати внимание: во втором изменении за 100 % принимают величину после первого изменения. Сложение двух процентов пропускает эту смену базы.</p>
+    <p>Запомни: после двух последовательных изменений начальную величину умножают на произведение их коэффициентов.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-3
+learning:
+  title: Как связать два изменения одной величины
+  subject: math
+  prerequisites:
+  - math-by-8:quadratic-equations:quadratic-models:theory

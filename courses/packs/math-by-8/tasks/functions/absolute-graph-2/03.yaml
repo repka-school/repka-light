@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Функция задана формулой f(x) = |x|. Вычисли f(−6,3) + f(−4,8) − f(6,3) + f(2,2).
+  html: |
+    <p>Функция задана формулой <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">f(x)=|x|</annotation></semantics></math>. Вычисли <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(-6{,}3)+f(-4{,}8)-f(6{,}3)+f(2{,}2)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −2,6
+  - id: 2
+    text: 19,6
+  - id: 3
+    text: 2,6
+  - id: 4
+    text: '6'
+  - id: 5
+    text: '7'
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: absolute-value
+- subject: math
+  concept: function-properties
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph-2:theory
+  hint:
+    text: Поищи противоположные аргументы. С какими знаками входят соответствующие значения функции?
+explanation:
+  text: |
+    Противоположным аргументам соответствуют равные значения: f(−6,3) = f(6,3). Эти слагаемые входят с разными знаками и сокращаются.
+
+    f(−4,8) + f(2,2) = |−4,8| + |2,2|.
+
+    4,8 + 2,2 = 7.
+
+    Ответ: Д. 7.
+  html: |
+    <p>Противоположным аргументам соответствуют равные значения: <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(-6{,}3)=f(6{,}3)</annotation></semantics></math>. Эти слагаемые входят с разными знаками и сокращаются.</p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>|</mi><mo>−</mo><mn>4,8</mn><mi>|</mi><mo>+</mo><mi>|</mi><mn>2,2</mn><mi>|</mi></mrow><annotation encoding="application/x-tex">f(-4{,}8)+f(2{,}2)=|-4{,}8|+|2{,}2|</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>4,8</mn><mo>+</mo><mn>2,2</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">4{,}8+2{,}2=7</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph-2
+    type: absolute-expression
+  number: 89

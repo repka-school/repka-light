@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Упрости выражение √((6 − 2√17)²) − √((11 − 2√17)²).
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo>−</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>−</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{(6-2\sqrt{17})^2}-\sqrt{(11-2\sqrt{17})^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        4√17 − 17
+      correct: true
+    - id: 2
+      text: >-
+        −5
+    - id: 3
+      text: >-
+        2√17 − 17
+    - id: 4
+      text: >-
+        17 − 4√17
+    - id: 5
+      text: >-
+        −17
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-4:theory
+  hint:
+    text: >-
+      Возведи в квадрат произведение числа и корня. Сравни результат с квадратами обоих целых чисел.
+explanation:
+  text: |
+    (2√17)² = 4 · 17 = 68
+
+    6² = 36, 11² = 121
+
+    Так как 36 < 68 < 121, то 6 < 2√17 < 11. Первая разность отрицательна, вторая положительна:
+
+    √((6 − 2√17)²) = |6 − 2√17| =
+
+    = 2√17 − 6
+
+    √((11 − 2√17)²) = |11 − 2√17| =
+
+    = 11 − 2√17
+
+    (2√17 − 6) − (11 − 2√17) =
+
+    = 2√17 − 6 − 11 + 2√17 =
+
+    = 4√17 − 17
+
+    Ответ: А. 4√17 − 17.
+  html: |
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>17</mn><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">(2\sqrt{17})^2=4\cdot17=68</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn><mo separator="true">,</mo><mspace width="1em"></mspace><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">6^2=36,\quad 11^2=121</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>36</mn><mo>&lt;</mo><mn>68</mn><mo>&lt;</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">36&lt;68&lt;121</annotation></semantics></math>, то <math><semantics><mrow><mn>6</mn><mo>&lt;</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo>&lt;</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">6&lt;2\sqrt{17}&lt;11</annotation></semantics></math>. Первая разность отрицательна, вторая положительна:</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo>−</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>6</mn><mo>−</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mi>|</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(6-2\sqrt{17})^2}=|6-2\sqrt{17}|=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=2\sqrt{17}-6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>11</mn><mo>−</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mi>|</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(11-2\sqrt{17})^2}=|11-2\sqrt{17}|=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>11</mn><mo>−</mo><mn>2</mn><msqrt><mn>17</mn></msqrt></mrow><annotation encoding="application/x-tex">=11-2\sqrt{17}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(2\sqrt{17}-6)-(11-2\sqrt{17})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo>−</mo><mn>6</mn><mo>−</mo><mn>11</mn><mo>+</mo><mn>2</mn><msqrt><mn>17</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=2\sqrt{17}-6-11+2\sqrt{17}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><msqrt><mn>17</mn></msqrt><mo>−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">=4\sqrt{17}-17</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mn>4</mn><msqrt><mn>17</mn></msqrt><mo>−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">4\sqrt{17}-17</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 196
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-4'
+    type: 'abs-root-binomial'

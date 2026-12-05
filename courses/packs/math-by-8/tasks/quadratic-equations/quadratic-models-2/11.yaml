@@ -1,0 +1,103 @@
+status: active
+question:
+  text: |
+    Вокруг керамического панно размером 28 × 14 см выложили кайму одинаковой ширины. Площадь панно вместе с каймой втрое больше площади самого панно. Какова ширина каймы?
+
+    В центре прямоугольника находится панно длиной 28 см и шириной 14 см. Вдоль каждой стороны панно проходит кайма одинаковой ширины.
+  html: |-
+    <p>Вокруг керамического панно размером <math><semantics><mrow><mn>28</mn><mo>×</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">28 \times  14</annotation></semantics></math> см выложили кайму одинаковой ширины. Площадь панно вместе с каймой втрое больше площади самого панно. Какова ширина каймы?</p>
+    <p><img src="images/quadratic-models-2-panel-border-question.png" alt="В центре прямоугольника находится панно длиной 28 см и шириной 14 см. Вдоль каждой стороны панно проходит кайма одинаковой ширины."></p>
+  images:
+  - file: images/quadratic-models-2-panel-border-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      7 см
+    correct: true
+  - id: 2
+    text: >-
+      14 см
+  - id: 3
+    text: >-
+      21 см
+  - id: 4
+    text: >-
+      28 см
+  - id: 5
+    text: >-
+      42 см
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory-parts
+  hint:
+    text: |-
+      Мысленно проведи горизонтальный отрезок через середину панно от левого наружного края каймы до правого. Сколько раз отрезок пересечёт кайму?
+explanation:
+  text: |
+    Пусть x см — ширина каймы.
+
+    Панно 28 см на 14 см. Ширина каймы x отмечена с обеих сторон по длине и с обеих сторон по ширине.
+
+    Внешние размеры (28 + 2x) см и (14 + 2x) см.
+
+    Площадь панно 28 · 14 = 392 см². По условию внешняя площадь втрое больше: (28 + 2x)(14 + 2x) = 3 · 392
+
+    (28 + 2x)(14 + 2x) = 1176
+
+    392 + 84x + 4x² = 1176
+
+    4x² + 84x − 784 = 0
+
+    Разделим обе части на 4: x² + 21x − 196 = 0
+
+    D = 21² − 4 · 1 · (−196) =
+
+    = 441 + 784 = 1225 = 35²
+
+    x₁ = (−21 − 35)/2 = −28
+
+    x₂ = (−21 + 35)/2 = 7
+
+    Ширина каймы положительна, поэтому x₁ не подходит.
+
+    Ответ: А. 7 см.
+
+    Проверка: внешние размеры 28 + 14 = 42 см и 14 + 14 = 28 см, 42 · 28 = 1176 = 3 · 392 см².
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — ширина каймы.</p>
+    <p><img src="images/quadratic-models-2-panel-border-solution.png" alt="Панно 28 см на 14 см. Ширина каймы x отмечена с обеих сторон по длине и с обеих сторон по ширине."></p>
+    <p>Внешние размеры <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>28</mn><mo>+</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(28+2x)</annotation></semantics></math> см и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>14</mn><mo>+</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(14+2x)</annotation></semantics></math> см.</p>
+    <p>Площадь панно <math><semantics><mrow><mn>28</mn><mo>⋅</mo><mn>14</mn><mo>=</mo><mn>392</mn></mrow><annotation encoding="application/x-tex">28\cdot14=392</annotation></semantics></math> см². По условию внешняя площадь втрое больше: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>28</mn><mo>+</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>14</mn><mo>+</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>392</mn></mrow><annotation encoding="application/x-tex">(28+2x)(14+2x)=3\cdot392</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>28</mn><mo>+</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>14</mn><mo>+</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1176</mn></mrow><annotation encoding="application/x-tex">(28+2x)(14+2x)=1176</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>392</mn><mo>+</mo><mn>84</mn><mi>x</mi><mo>+</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>1176</mn></mrow><annotation encoding="application/x-tex">392+84x+4x^2=1176</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>84</mn><mi>x</mi><mo>−</mo><mn>784</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2+84x-784=0</annotation></semantics></math></p>
+    <p>Разделим обе части на 4: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>21</mn><mi>x</mi><mo>−</mo><mn>196</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+21x-196=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>21</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>196</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=21^2-4\cdot1\cdot(-196)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>441</mn><mo>+</mo><mn>784</mn><mo>=</mo><mn>1225</mn><mo>=</mo><msup><mn>35</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=441+784=1225=35^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>21</mn><mo>−</mo><mn>35</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-21-35}{2}=-28</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>21</mn><mo>+</mo><mn>35</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-21+35}{2}=7</annotation></semantics></math></p>
+    <p>Ширина каймы положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит.</p>
+    <p>Ответ: А. 7 см.</p>
+    <p>Проверка: внешние размеры <math><semantics><mrow><mn>28</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">28+14=42</annotation></semantics></math> см и <math><semantics><mrow><mn>14</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">14+14=28</annotation></semantics></math> см, <math><semantics><mrow><mn>42</mn><mo>⋅</mo><mn>28</mn><mo>=</mo><mn>1176</mn><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>392</mn></mrow><annotation encoding="application/x-tex">42\cdot28=1176=3\cdot392</annotation></semantics></math> см².</p>
+  images:
+  - file: images/quadratic-models-2-panel-border-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: rectangular-frame
+  number: 135

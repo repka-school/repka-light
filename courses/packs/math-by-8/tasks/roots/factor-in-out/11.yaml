@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Вынеси множитель за знак корня: √(−24y³).
+  html: |
+    <p>Вынеси множитель за знак корня: <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>24</mn><msup><mi>y</mi><mn>3</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-24y^3}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        2y√(−6y)
+    - id: 2
+      text: >-
+        −2y√(6y)
+    - id: 3
+      text: >-
+        −4y√(−6y)
+    - id: 4
+      text: >-
+        −2y√(−6y)
+      correct: true
+    - id: 5
+      text: >-
+        −2y²√(−6y)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Подкоренное выражение не бывает отрицательным. Узнай из этого знак y, прежде чем выносить множитель.
+explanation:
+  text: |
+    Корень имеет смысл, только если −24y³ ≥ 0, то есть y³ ≤ 0. Нечётная степень имеет тот же знак, что и основание, поэтому y ≤ 0.
+
+    Вынесем множитель-квадрат 4y², а минус оставим под корнем вместе с первой степенью y:
+
+    −24y³ = 4 · y² · (−6y)
+
+    √(−24y³) = √(4 · y² · (−6y)) =
+
+    = √4 · √(y²) · √(−6y) = 2|y|√(−6y)
+
+    Так как y ≤ 0, то |y| = −y:
+
+    2|y|√(−6y) = 2 · (−y) · √(−6y) =
+
+    = −2y√(−6y)
+
+    Ответ: Г. −2y√(−6y).
+
+    Проверка: при y ≤ 0 число −2y√(−6y) неотрицательно, и его квадрат равен подкоренному выражению: (−2y√(−6y))² = 4y² · (−6y) = −24y³.
+  html: |
+    <p>Корень имеет смысл, только если <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>24</mn><msup><mi>y</mi><mn>3</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-24y^3\ge0</annotation></semantics></math>, то есть <math><semantics><mrow><msup><mi>y</mi><mn>3</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y^3\le0</annotation></semantics></math>. Нечётная степень имеет тот же знак, что и основание, поэтому <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\le0</annotation></semantics></math>.</p>
+    <p>Вынесем множитель-квадрат <math><semantics><mrow><mn>4</mn><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4y^2</annotation></semantics></math>, а минус оставим под корнем вместе с первой степенью <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>24</mn><msup><mi>y</mi><mn>3</mn></msup><mo>=</mo><mn>4</mn><mo>⋅</mo><msup><mi>y</mi><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">-24y^3=4\cdot y^2\cdot(-6y)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>24</mn><msup><mi>y</mi><mn>3</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><msup><mi>y</mi><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{-24y^3}=\sqrt{4\cdot y^2\cdot(-6y)}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>⋅</mo><msqrt><msup><mi>y</mi><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mi>y</mi></mrow></msqrt><mo>=</mo><mn>2</mn><mi>|</mi><mi>y</mi><mi>|</mi><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mi>y</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{4}\cdot\sqrt{y^2}\cdot\sqrt{-6y}=2|y|\sqrt{-6y}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\le0</annotation></semantics></math>, то <math><semantics><mrow><mi>|</mi><mi>y</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">|y|=-y</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>|</mi><mi>y</mi><mi>|</mi><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mi>y</mi></mrow></msqrt><mo>=</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mi>y</mi></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">2|y|\sqrt{-6y}=2\cdot(-y)\cdot\sqrt{-6y}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>y</mi><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mi>y</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">=-2y\sqrt{-6y}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>y</mi><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mi>y</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">-2y\sqrt{-6y}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\le0</annotation></semantics></math> число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>y</mi><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mi>y</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">-2y\sqrt{-6y}</annotation></semantics></math> неотрицательно, и его квадрат равен подкоренному выражению: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>y</mi><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mi>y</mi></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>y</mi><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn><msup><mi>y</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">(-2y\sqrt{-6y})^2=4y^2\cdot(-6y)=-24y^3</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 134
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-odd-power'

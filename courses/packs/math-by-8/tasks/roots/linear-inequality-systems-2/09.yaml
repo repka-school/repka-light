@@ -1,0 +1,97 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств (2x + 1)/3 − (x − 2)/4 ≤ 1 и (x + 4)/5 < (x + 5)/2
+  html: |
+    <p>Реши систему неравенств <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mn>3</mn></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow><mn>4</mn></mfrac></mstyle><mo>≤</mo><mn>1</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mn>5</mn></mfrac></mstyle><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>5</mn></mrow><mn>2</mn></mfrac></mstyle></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}\dfrac{2x+1}{3}-\dfrac{x-2}{4}\le1\\\dfrac{x+4}{5}&lt;\dfrac{x+5}{2}\end{cases}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−17/3; −9/5]
+  - id: 2
+    text: >-
+      (−17/3; 2/5]
+    correct: true
+  - id: 3
+    text: >-
+      (−17/3; 14/5]
+  - id: 4
+    text: >-
+      [−17/3; 2/5]
+  - id: 5
+    text: >-
+      (−∞; −17/3)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Подбери для каждого неравенства свой общий знаменатель.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory-integers
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    Умножим первое неравенство на 12. Положительный множитель сохраняет знак.
+
+    4(2x + 1) − 3(x − 2) ≤ 12
+
+    8x + 4 − 3x + 6 ≤ 12
+
+    5x + 10 ≤ 12
+
+    5x ≤ 12 − 10 = 2
+
+    x ≤ 2/5
+
+    Во втором неравенстве умножим обе части на 10.
+
+    2(x + 4) < 5(x + 5)
+
+    2x + 8 < 5x + 25
+
+    8 − 25 < 5x − 2x
+
+    −17 < 3x
+
+    x > −17/3
+
+    Двойная штриховка между −17/3 и 2/5. Левый кружок пустой, правый закрашен.
+
+    Оба неравенства выполняются при −17/3 < x ≤ 2/5.
+
+    Ответ: Б. (−17/3; 2/5].
+
+    Проверка: при x = 0 первая левая часть равна 1/3 + 2/4 = 5/6 ≤ 1, а во втором неравенстве 4/5 < 5/2. Ноль входит в промежуток.
+  html: |
+    <p>Умножим первое неравенство на <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math>. Положительный множитель сохраняет знак.</p>
+    <p><math><semantics><mrow><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">4(2x+1)-3(x-2)\le12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>8</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>≤</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">8x+4-3x+6\le12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>≤</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">5x+10\le12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>≤</mo><mn>12</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">5x\le12-10=2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x\le\dfrac{2}{5}</annotation></semantics></math></p>
+    <p>Во втором неравенстве умножим обе части на <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">2(x+4)&lt;5(x+5)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>&lt;</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">2x+8&lt;5x+25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>8</mn><mo>−</mo><mn>25</mn><mo>&lt;</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">8-25&lt;5x-2x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo>&lt;</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">-17&lt;3x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>17</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x&gt;-\dfrac{17}{3}</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-2-09-solution.png" alt="Двойная штриховка между −17/3 и 2/5. Левый кружок пустой, правый закрашен."></p>
+    <p>Оба неравенства выполняются при <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>17</mn><mn>3</mn></mfrac></mstyle><mo>&lt;</mo><mi>x</mi><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac{17}{3}&lt;x\le\dfrac{2}{5}</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>17</mn><mn>3</mn></mfrac><mo separator="true">;</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\frac{17}{3};\frac{2}{5}]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> первая левая часть равна <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\dfrac13+\dfrac24=\dfrac56\le1</annotation></semantics></math>, а во втором неравенстве <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac45&lt;\dfrac52</annotation></semantics></math>. Ноль входит в промежуток.</p>
+  images:
+  - file: images/linear-inequality-systems-2-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-fractions
+  number: 289

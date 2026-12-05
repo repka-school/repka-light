@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    На рисунке буквой K обозначена вершина параболы y = −0,5x² − 3x + 2. Найди координаты точки K.
+
+    Парабола с ветвями вниз. Буквой K отмечена вершина левее оси ординат и выше оси абсцисс.
+  html: |
+    <p>На рисунке буквой <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> обозначена вершина параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=-0{,}5x^2-3x+2</annotation></semantics></math>. Найди координаты точки <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>.</p>
+    <p><img src="images/graph-algorithm-03-question.png" alt="Парабола с ветвями вниз. Буквой K отмечена вершина левее оси ординат и выше оси абсцисс."></p>
+  images:
+    - file: images/graph-algorithm-03-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (−3; 6,5)
+      correct: true
+    - id: 2
+      text: >-
+        (3; 6,5)
+    - id: 3
+      text: >-
+        (6,5; −3)
+    - id: 4
+      text: >-
+        (−3; 2)
+    - id: 5
+      text: >-
+        (−3; 15,5)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory
+  hint:
+    text: Вычисли абсциссу вершины по коэффициентам трёхчлена и подставь её в формулу функции.
+explanation:
+  text: |
+    В формуле абсциссы вершины возьмём a = −0,5 и b = −3.
+
+    x_в = −(−3)/(2 · (−0,5)) = 3/(−1) = −3
+
+    y_в = −0,5 · (−3)² − 3 · (−3) + 2 =
+
+    = −4,5 + 9 + 2 = 6,5
+
+    На том же графике пунктир от вершины к осям указывает абсциссу −3 и ординату 6,5.
+
+    Ответ: А. (−3; 6,5).
+  html: |
+    <p>В формуле абсциссы вершины возьмём <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">a=-0{,}5</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">b=-3</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mtext>в</mtext></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_{в}=\dfrac{-(-3)}{2\cdot(-0{,}5)}=\dfrac{3}{-1}=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mtext>в</mtext></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>2</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y_{в}=-0{,}5\cdot(-3)^2-3\cdot(-3)+2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">=-4{,}5+9+2=6{,}5</annotation></semantics></math></p>
+    <p><img src="images/graph-algorithm-03-solution.png" alt="На том же графике пунктир от вершины к осям указывает абсциссу −3 и ординату 6,5."></p>
+    <p><strong>Ответ:</strong> А. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>6,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;6{,}5)</annotation></semantics></math>.</p>
+  images:
+    - file: images/graph-algorithm-03-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 63
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: marked-points

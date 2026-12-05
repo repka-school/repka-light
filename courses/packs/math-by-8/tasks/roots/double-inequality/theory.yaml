@@ -1,0 +1,60 @@
+kind: theory
+status: active
+question:
+  text: |
+    На аудиодорожке стоят метки на 41 с и 47 с. Как записать, что время t в секундах лежит строго между этими метками? Время t больше 41 с и меньше 47 с. Одной строкой это записывается так: 41 < t < 47.
+
+    Определение. Двойное неравенство объединяет два неравенства с общей средней частью. Запись a < x < b означает, что одновременно x > a и x < b. Ей соответствует интервал (a; b).
+
+    Чтобы решить двойное неравенство с линейным выражением в середине:
+
+    1) Прибавь или вычти одно и то же число во всех трёх частях, чтобы в середине осталось только слагаемое с переменной.
+
+    2) Раздели все три части на коэффициент при переменной, если он отличен от нуля. При положительном коэффициенте сохрани оба знака, при отрицательном измени оба на противоположные.
+
+    3) Расположи границы по возрастанию. Включи границу в ответ, если на ней разрешено равенство.
+
+    Решим −117 < −5x + 68 ≤ −77. Вычтем 68 из всех трёх частей:
+
+    −117 − 68 < −5x ≤ −77 − 68
+
+    −185 < −5x ≤ −145
+
+    Разделим на −5 и изменим оба знака:
+
+    37 > x ≥ 29
+
+    29 ≤ x < 37
+
+    На прямой отмечены 29, 33 и 37. Штриховка идёт от закрашенной точки 29 до пустой точки 37.
+
+    Обрати внимание: записи x ≥ 29 и 29 ≤ x обе допускают x = 29. Поэтому 29 входит в ответ: [29; 37).
+
+    Запомни: выполняй действие сразу со всеми тремя частями двойного неравенства.
+  html: |
+    <p>На аудиодорожке стоят метки на <math><semantics><mn>41</mn><annotation encoding="application/x-tex">41</annotation></semantics></math> с и <math><semantics><mn>47</mn><annotation encoding="application/x-tex">47</annotation></semantics></math> с. Как записать, что время <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> в секундах лежит строго между этими метками? Время <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> больше <math><semantics><mn>41</mn><annotation encoding="application/x-tex">41</annotation></semantics></math> с и меньше <math><semantics><mn>47</mn><annotation encoding="application/x-tex">47</annotation></semantics></math> с. Одной строкой это записывается так: <math><semantics><mrow><mn>41</mn><mo>&lt;</mo><mi>t</mi><mo>&lt;</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">41&lt;t&lt;47</annotation></semantics></math>.</p>
+    <p>Определение. Двойное неравенство объединяет два неравенства с общей средней частью. Запись <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a&lt;x&lt;b</annotation></semantics></math> означает, что одновременно <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x&gt;a</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">x&lt;b</annotation></semantics></math>. Ей соответствует интервал <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo separator="true">;</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(a;b)</annotation></semantics></math>.</p>
+    <p>Чтобы решить двойное неравенство с линейным выражением в середине:</p>
+    <p>1) Прибавь или вычти одно и то же число во всех трёх частях, чтобы в середине осталось только слагаемое с переменной.</p>
+    <p>2) Раздели все три части на коэффициент при переменной, если он отличен от нуля. При положительном коэффициенте сохрани оба знака, при отрицательном измени оба на противоположные.</p>
+    <p>3) Расположи границы по возрастанию. Включи границу в ответ, если на ней разрешено равенство.</p>
+    <p>Решим <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>117</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>68</mn><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">-117&lt;-5x+68\le-77</annotation></semantics></math>. Вычтем <math><semantics><mn>68</mn><annotation encoding="application/x-tex">68</annotation></semantics></math> из всех трёх частей:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>117</mn><mo>−</mo><mn>68</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>77</mn><mo>−</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">-117-68&lt;-5x\le-77-68</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>185</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>145</mn></mrow><annotation encoding="application/x-tex">-185&lt;-5x\le-145</annotation></semantics></math></p>
+    <p>Разделим на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> и изменим оба знака:</p>
+    <p><math><semantics><mrow><mn>37</mn><mo>&gt;</mo><mi>x</mi><mo>≥</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">37&gt;x\ge29</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>29</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">29\le x&lt;37</annotation></semantics></math></p>
+    <p><img src="images/double-inequality-theory-question.png" alt="На прямой отмечены 29, 33 и 37. Штриховка идёт от закрашенной точки 29 до пустой точки 37."></p>
+    <p>Обрати внимание: записи <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">x\ge29</annotation></semantics></math> и <math><semantics><mrow><mn>29</mn><mo>≤</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">29\le x</annotation></semantics></math> обе допускают <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">x=29</annotation></semantics></math>. Поэтому <math><semantics><mn>29</mn><annotation encoding="application/x-tex">29</annotation></semantics></math> входит в ответ: <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>29</mn><mo separator="true">;</mo><mn>37</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[29;37)</annotation></semantics></math>.</p>
+    <p>Запомни: выполняй действие сразу со всеми тремя частями двойного неравенства.</p>
+  images:
+  - file: images/double-inequality-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: double-inequality
+learning:
+  title: Двойное неравенство
+  subject: math

@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Какое утверждение о функции y = −17/x при x > 0 верно?
+  html: |
+    <p>Какое утверждение о функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>17</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{17}{x}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Возрастает, так как k < 0
+      correct: true
+    - id: 2
+      text: >-
+        Убывает, так как k < 0
+    - id: 3
+      text: >-
+        Убывает, так как при x > 0 значения отрицательны
+    - id: 4
+      text: >-
+        Возрастает, так как при x > 0 график лежит в I четверти
+    - id: 5
+      text: >-
+        Убывает, так как ветви во II и IV четвертях
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory
+  hint:
+    text: >-
+      Вспомни, как знак коэффициента связан с тем, возрастает обратная пропорциональность или убывает.
+explanation:
+  text: |
+    Коэффициент k = −17 отрицателен. При k < 0 функция y = k/x возрастает на каждом из промежутков x < 0 и x > 0.
+
+    Проверим на двух значениях аргумента. При x = 1:
+
+    y = −17/1 = −17
+
+    При x = 2:
+
+    y = −17/2 = −8,5
+
+    −17 < −8,5: большему аргументу соответствует большее значение, функция возрастает.
+
+    Ответ: А. Возрастает, так как k < 0.
+
+    Ошибки в других вариантах.
+
+    Б: для убывания функции y = k/x на промежутке x > 0 нужен положительный коэффициент. Здесь k < 0.
+
+    В: при x > 0 значения отрицательны и растут. Например, −8,5 больше −17.
+
+    Г: при x > 0 ординаты отрицательны, поэтому эта ветвь лежит в IV четверти.
+
+    Д: ветви действительно во II и IV четвертях, но при x > 0 ветвь лежит в IV четверти и слева направо поднимается к оси Ox: функция там возрастает.
+  html: |
+    <p>Коэффициент <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">k=-17</annotation></semantics></math> отрицателен. При <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math> функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{k}{x}</annotation></semantics></math> возрастает на каждом из промежутков <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>.</p>
+    <p>Проверим на двух значениях аргумента. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>17</mn><mn>1</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">y=-\dfrac{17}{1}=-17</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>17</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8,5</mn></mrow><annotation encoding="application/x-tex">y=-\dfrac{17}{2}=-8{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>8,5</mn></mrow><annotation encoding="application/x-tex">-17&lt;-8{,}5</annotation></semantics></math>: большему аргументу соответствует большее значение, функция возрастает.</p>
+    <p>Ответ: А. Возрастает, так как <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: для убывания функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{k}{x}</annotation></semantics></math> на промежутке <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> нужен положительный коэффициент. Здесь <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math>.</p>
+    <p>В: при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> значения отрицательны и растут. Например, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8,5</mn></mrow><annotation encoding="application/x-tex">-8{,}5</annotation></semantics></math> больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">-17</annotation></semantics></math>.</p>
+    <p>Г: при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> ординаты отрицательны, поэтому эта ветвь лежит в IV четверти.</p>
+    <p>Д: ветви действительно во II и IV четвертях, но при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> ветвь лежит в IV четверти и слева направо поднимается к оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>: функция там возрастает.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 19
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'monotonicity'

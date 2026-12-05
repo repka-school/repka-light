@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Найди наибольшее значение функции y = −0,8x² + 6,5 и значение x, при котором функция его принимает.
+  html: |
+    <p>Найди наибольшее значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">y=-0{,}8x^2+6{,}5</annotation></semantics></math> и значение <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, при котором функция его принимает.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        5,7 при x = 1
+    - id: 2
+      text: >-
+        −0,8 при x = 0
+    - id: 3
+      text: >-
+        0 при x = 0
+    - id: 4
+      text: >-
+        Наибольшего значения нет
+    - id: 5
+      text: >-
+        6,5 при x = 0
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-properties
+learning:
+  hint:
+    text: >-
+      Подумай, каким по знаку бывает слагаемое −0,8x² и при каком x оно самое большое.
+explanation:
+  text: |
+    Квадрат любого числа неотрицателен: x² ≥ 0. Коэффициент −0,8 отрицателен, поэтому слагаемое −0,8x² не больше нуля:
+
+    −0,8x² ≤ 0
+
+    −0,8x² + 6,5 ≤ 6,5
+
+    Значит, при любом x значение функции не больше 6,5.
+
+    Слагаемое −0,8x² равно нулю только при x = 0. Тогда значение функции равно 6,5:
+
+    y = −0,8 · 0² + 6,5 = 0 + 6,5 = 6,5
+
+    При любом другом x слагаемое −0,8x² отрицательно, и значение функции меньше 6,5. На графике это вершина (0; 6,5): ветви параболы направлены вниз, и вершина — её самая высокая точка.
+
+    Ответ: Д. 6,5 при x = 0.
+  html: |
+    <p>Квадрат любого числа неотрицателен: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2\ge0</annotation></semantics></math>. Коэффициент <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn></mrow><annotation encoding="application/x-tex">-0{,}8</annotation></semantics></math> отрицателен, поэтому слагаемое <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-0{,}8x^2</annotation></semantics></math> не больше нуля:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-0{,}8x^2\le0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6,5</mn><mo>≤</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">-0{,}8x^2+6{,}5\le6{,}5</annotation></semantics></math></p>
+    <p>Значит, при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значение функции не больше 6,5.</p>
+    <p>Слагаемое <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-0{,}8x^2</annotation></semantics></math> равно нулю только при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>. Тогда значение функции равно 6,5:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>6,5</mn><mo>=</mo><mn>0</mn><mo>+</mo><mn>6,5</mn><mo>=</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">y=-0{,}8\cdot0^2+6{,}5=0+6{,}5=6{,}5</annotation></semantics></math></p>
+    <p>При любом другом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> слагаемое <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,8</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-0{,}8x^2</annotation></semantics></math> отрицательно, и значение функции меньше 6,5. На графике это вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>6,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,6{,}5)</annotation></semantics></math>: ветви параболы направлены вниз, и вершина — её самая высокая точка.</p>
+    <p>Ответ: Д. 6,5 при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 19
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'shift-extremum'

@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    (−0,3√70)²
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn><msqrt><mn>70</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(-0{,}3\sqrt{70})^2</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        6,3
+      correct: true
+    - id: 2
+      text: >-
+        −6,3
+    - id: 3
+      text: >-
+        441
+    - id: 4
+      text: >-
+        21
+    - id: 5
+      text: >-
+        63
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Это квадрат произведения: возведи в квадрат каждый множитель — и число перед корнем, и сам корень.
+explanation:
+  text: |
+    Квадрат произведения равен произведению квадратов, поэтому возведём в квадрат и −0,3, и √70:
+
+    (−0,3√70)² = (−0,3)² · (√70)²
+
+    (−0,3)² = (−0,3) · (−0,3) = 0,09
+
+    (√70)² = 70
+
+    0,09 · 70 = 6,3
+
+    Ответ: А. 6,3.
+  html: |
+    <p>Квадрат произведения равен произведению квадратов, поэтому возведём в квадрат и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn></mrow><annotation encoding="application/x-tex">-0{,}3</annotation></semantics></math>, и <math><semantics><msqrt><mn>70</mn></msqrt><annotation encoding="application/x-tex">\sqrt{70}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn><msqrt><mn>70</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>70</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-0{,}3\sqrt{70})^2=(-0{,}3)^2\cdot(\sqrt{70})^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0,09</mn></mrow><annotation encoding="application/x-tex">(-0{,}3)^2=(-0{,}3)\cdot(-0{,}3)=0{,}09</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>70</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>70</mn></mrow><annotation encoding="application/x-tex">(\sqrt{70})^2=70</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>0,09</mn><mo>⋅</mo><mn>70</mn><mo>=</mo><mn>6,3</mn></mrow><annotation encoding="application/x-tex">0{,}09\cdot70=6{,}3</annotation></semantics></math></p>
+    <p>Ответ: А. 6,3.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 59
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'square-of-root'

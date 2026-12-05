@@ -1,0 +1,56 @@
+status: active
+question:
+  text: |
+    Вычисли f(34,81), если f(x) = √x.
+  html: |
+    <p>Вычисли <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>34,81</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(34{,}81)</annotation></semantics></math>, если <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">f(x)=\sqrt{x}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: 0,59
+    - id: 2
+      text: −5,9
+    - id: 3
+      text: 17,405
+    - id: 4
+      text: 5,9
+      correct: true
+    - id: 5
+      text: '59'
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: Запиши аргумент обыкновенной дробью со знаменателем 100. Квадратами каких чисел являются её числитель и знаменатель?
+explanation:
+  text: |
+    34,81 = 3481/100. Числитель чуть меньше, чем 60² = 3600. Попробуем число на единицу меньше: 59.
+
+    59² = (60 − 1)² = 3600 − 120 + 1 = 3481.
+
+    5,9² = 3481/100 = 34,81.
+
+    5,9 > 0, поэтому f(34,81) = √34,81 = 5,9.
+
+    Ответ: Г. 5,9.
+  html: |
+    <p><math><semantics><mrow><mn>34,81</mn><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3481</mn><mn>100</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">34{,}81=\dfrac{3481}{100}</annotation></semantics></math>. Числитель чуть меньше, чем <math><semantics><mrow><msup><mn>60</mn><mn>2</mn></msup><mo>=</mo><mn>3600</mn></mrow><annotation encoding="application/x-tex">60^2=3600</annotation></semantics></math>. Попробуем число на единицу меньше: <math><semantics><mn>59</mn><annotation encoding="application/x-tex">59</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>59</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>60</mn><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>3600</mn><mo>−</mo><mn>120</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3481</mn></mrow><annotation encoding="application/x-tex">59^2=(60-1)^2=3600-120+1=3481</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>5,9</mn><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3481</mn><mn>100</mn></mfrac></mstyle><mo>=</mo><mn>34,81</mn></mrow><annotation encoding="application/x-tex">5{,}9^2=\dfrac{3481}{100}=34{,}81</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>5,9</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5{,}9&gt;0</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>34,81</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mn>34,81</mn></msqrt><mo>=</mo><mn>5,9</mn></mrow><annotation encoding="application/x-tex">f(34{,}81)=\sqrt{34{,}81}=5{,}9</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mn>5,9</mn><annotation encoding="application/x-tex">5{,}9</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-value
+  number: 51

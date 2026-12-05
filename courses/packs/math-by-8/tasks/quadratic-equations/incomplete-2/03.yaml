@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Реши уравнение 4x(9 − 2x) = 5x² − 3x.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>4</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">4x(9-2x)=5x^2-3x</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = 0; x = 3
+      correct: true
+    - id: 2
+      text: >-
+        x = 3
+    - id: 3
+      text: >-
+        x = 0; x = 13
+    - id: 4
+      text: >-
+        x = 0; x = 12/13
+    - id: 5
+      text: >-
+        x = 0; x = 4,5
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: factoring
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory
+  hint:
+    text: >-
+      Умножь одночлен перед скобками на каждое слагаемое в скобках.
+explanation:
+  text: |
+    36x − 8x² = 5x² − 3x
+
+    39x − 13x² = 0
+
+    Вынесем 13x за скобки: 13x(3 − x) = 0
+
+    13x = 0 или 3 − x = 0
+
+    x₁ = 0
+
+    x₂ = 3
+
+    Ответ: А. x = 0; x = 3.
+
+    Проверка: при x = 3 слева 4 · 3 · (9 − 6) = 36, справа 5 · 9 − 9 = 36.
+  html: |
+    <p><math><semantics><mrow><mn>36</mn><mi>x</mi><mo>−</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">36x-8x^2=5x^2-3x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>39</mn><mi>x</mi><mo>−</mo><mn>13</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">39x-13x^2=0</annotation></semantics></math></p>
+    <p>Вынесем <math><semantics><mrow><mn>13</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">13x</annotation></semantics></math> за скобки: <math><semantics><mrow><mn>13</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">13x(3-x)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>13</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">13x=0</annotation></semantics></math> или <math><semantics><mrow><mn>3</mn><mo>−</mo><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3-x=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x_1=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_2=3</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> слева <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">4\cdot3\cdot(9-6)=36</annotation></semantics></math>, справа <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>9</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">5\cdot9-9=36</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 15
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'expand-products-collect'

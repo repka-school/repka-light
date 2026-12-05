@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    При каких значениях x выражения x² − 23 и 3x² − 121 принимают противоположные значения?
+  html: |
+    <p>При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> выражения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">x^2-23</annotation></semantics></math> и <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">3x^2-121</annotation></semantics></math> принимают противоположные значения?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −7; 7
+    - id: 2
+      text: >-
+        −6; 6
+      correct: true
+    - id: 3
+      text: >-
+        −12; 12
+    - id: 4
+      text: >-
+        6
+    - id: 5
+      text: >-
+        −36; 36
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory-model
+  hint:
+    text: >-
+      Вспомни, чему равна сумма двух противоположных чисел.
+explanation:
+  text: |
+    Сумма противоположных чисел равна нулю, поэтому x² − 23 + 3x² − 121 = 0
+
+    4x² − 144 = 0
+
+    4x² = 144
+
+    x² = 36
+
+    Так как 36 > 0, уравнение имеет два корня:
+
+    x₁ = −√36 = −6
+
+    x₂ = √36 = 6
+
+    Ответ: Б. −6; 6.
+
+    Проверка: при x = −6 и при x = 6 первое выражение равно 36 − 23 = 13, а второе 3 · 36 − 121 = 108 − 121 = −13.
+  html: |
+    <p>Сумма противоположных чисел равна нулю, поэтому <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>23</mn><mo>+</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>121</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-23+3x^2-121=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>144</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-144=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>144</mn></mrow><annotation encoding="application/x-tex">4x^2=144</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">x^2=36</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>36</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">36&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>36</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{36}=-6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_2=\sqrt{36}=6</annotation></semantics></math></p>
+    <p>Ответ: Б. −6; 6.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> и при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math> первое выражение равно <math><semantics><mrow><mn>36</mn><mo>−</mo><mn>23</mn><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">36-23=13</annotation></semantics></math>, а второе <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>36</mn><mo>−</mo><mn>121</mn><mo>=</mo><mn>108</mn><mo>−</mo><mn>121</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">3\cdot36-121=108-121=-13</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 22
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'equal-expression-values'

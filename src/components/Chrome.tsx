@@ -55,6 +55,9 @@ export function SiteHeader() {
   );
 }
 
+/** A link with this state changes the page in place, as a filter does, and keeps the scroll. */
+export const KEEP_SCROLL = { keepScroll: true } as const;
+
 // The course content is CC BY-NC-SA 4.0 (courses/LICENSE.md), the code MIT (LICENSE).
 const CONTENT_LICENSE = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru";
 const CODE_LICENSE = "https://github.com/repka-school/repka-light/blob/main/LICENSE";

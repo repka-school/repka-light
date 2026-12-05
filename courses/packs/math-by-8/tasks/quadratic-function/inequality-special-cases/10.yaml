@@ -1,0 +1,107 @@
+status: active
+question:
+  text: |
+    Пусть d — разность выражений 3x² + 11x + 14 и x + 5. Какое рассуждение доказывает, что d не может равняться 1/2?
+  html: '<p>Пусть <math><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> — разность выражений <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">3x^2+11x+14</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x+5</annotation></semantics></math>. Какое рассуждение доказывает, что <math><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> не может равняться <math><semantics><mfrac><mn>1</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{1}{2}</annotation></semantics></math>?</p>
+
+    '
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Из равенства 3d = (3x + 5)² + 2 следует d ≥ 0, а это исключает значение 1/2.
+  - id: 2
+    text: Если d = 1/2, то 3d = 1/6, хотя по формуле 3d = (3x + 5)² + 2 верно 3d ≥ 2.
+  - id: 3
+    text: Из равенства 3d = (3x + 5)² + 2 следует d ≥ 2/3, а 2/3 > 1/2.
+    correct: true
+  - id: 4
+    text: Разность d целая при любом x, ведь коэффициенты в обоих выражениях целые.
+  - id: 5
+    text: При x = 0 и x = 1 разность d больше 1/2, поэтому она больше 1/2 при любом x.
+explanation:
+  text: |
+    Вычтем второе выражение из первого:
+
+    d = 3x² + 11x + 14 − (x + 5)
+
+    d = 3x² + 11x + 14 − x − 5
+
+    d = 3x² + 10x + 9
+
+    Умножим на 3, чтобы получить квадрат с целыми коэффициентами:
+
+    3d = 9x² + 30x + 27
+
+    3d = (9x² + 30x + 25) + 2
+
+    3d = (3x + 5)² + 2
+
+    Квадрат неотрицателен, поэтому 3d ≥ 2 и d ≥ 2/3. В шестых долях 2/3 = 4/6, а 1/2 = 3/6. Поэтому d ≥ 2/3 > 1/2.
+
+    Ответ: В. Из равенства 3d = (3x + 5)² + 2 следует d ≥ 2/3, а 2/3 > 1/2.
+
+    Ошибки в других вариантах.
+
+    А: условие d ≥ 0 допускает значение 1/2.
+
+    Б: при d = 1/2 произведение равно 3 · (1/2) = 3/2.
+
+    Г: аргумент может быть дробным. Например, при x = 1/2 получим d = 3/4 + 5 + 9 = 14 3/4.
+
+    Д: два значения разности не доказывают неравенство для каждого аргумента.
+  html: '<p>Вычтем второе выражение из первого:</p>
+
+    <p><math><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>14</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">d=3x^2+11x+14-(x+5)</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>14</mn><mo>−</mo><mi>x</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">d=3x^2+11x+14-x-5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">d=3x^2+10x+9</annotation></semantics></math></p>
+
+    <p>Умножим на <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, чтобы получить квадрат с целыми коэффициентами:</p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>d</mi><mo>=</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>30</mn><mi>x</mi><mo>+</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">3d=9x^2+30x+27</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>d</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>30</mn><mi>x</mi><mo>+</mo><mn>25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3d=(9x^2+30x+25)+2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>d</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3d=(3x+5)^2+2</annotation></semantics></math></p>
+
+    <p>Квадрат неотрицателен, поэтому <math><semantics><mrow><mn>3</mn><mi>d</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3d\ge2</annotation></semantics></math> и <math><semantics><mrow><mi>d</mi><mo>≥</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">d\ge\tfrac{2}{3}</annotation></semantics></math>. В шестых долях <math><semantics><mrow><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>4</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\tfrac{2}{3}=\tfrac{4}{6}</annotation></semantics></math>, а <math><semantics><mrow><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>3</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\tfrac{1}{2}=\tfrac{3}{6}</annotation></semantics></math>. Поэтому <math><semantics><mrow><mi>d</mi><mo>≥</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo>&gt;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">d\ge\tfrac{2}{3}&gt;\tfrac{1}{2}</annotation></semantics></math>.</p>
+
+    <p>Ответ: В. Из равенства <math><semantics><mrow><mn>3</mn><mi>d</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3d=(3x+5)^2+2</annotation></semantics></math> следует <math><semantics><mrow><mi>d</mi><mo>≥</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">d\ge\tfrac{2}{3}</annotation></semantics></math>, а <math><semantics><mrow><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo>&gt;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\tfrac{2}{3}&gt;\tfrac{1}{2}</annotation></semantics></math>.</p>
+
+    <p>Ошибки в других вариантах.</p>
+
+    <p>А: условие <math><semantics><mrow><mi>d</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">d\ge0</annotation></semantics></math> допускает значение <math><semantics><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><annotation encoding="application/x-tex">\tfrac{1}{2}</annotation></semantics></math>.</p>
+
+    <p>Б: при <math><semantics><mrow><mi>d</mi><mo>=</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">d=\tfrac{1}{2}</annotation></semantics></math> произведение равно <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">3\cdot\tfrac{1}{2}=\tfrac{3}{2}</annotation></semantics></math>.</p>
+
+    <p>Г: аргумент может быть дробным. Например, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\tfrac{1}{2}</annotation></semantics></math> получим <math><semantics><mrow><mi>d</mi><mo>=</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo>+</mo><mn>5</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>14</mn><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">d=\tfrac{3}{4}+5+9=14\tfrac{3}{4}</annotation></semantics></math>.</p>
+
+    <p>Д: два значения разности не доказывают неравенство для каждого аргумента.</p>
+
+    '
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: abbreviated-multiplication
+- subject: math
+  concept: polynomials
+learning:
+  theory:
+  - math-by-8:quadratic-function:general-form-2:theory
+  - math-by-8:quadratic-function:inequality-special-cases:theory
+  hint:
+    text: Запиши разность и приведи подобные слагаемые.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-special-cases
+    type: global-proof
+  number: 160

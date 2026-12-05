@@ -1,0 +1,58 @@
+status: active
+question:
+  text: Выбери все промежутки, в которых нет ни одного целого числа.
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: (6; 7)
+    correct: true
+  - id: 2
+    text: '[−7,4; −6,6]'
+  - id: 3
+    text: '[2,2; 2,8)'
+    correct: true
+  - id: 4
+    text: (−1; 0]
+  - id: 5
+    text: (−12,9; −12,1]
+    correct: true
+explanation:
+  text: |
+    А. Числа 6 и 7 соседние целые. Оба конца исключены, а между ними целых нет.
+
+    Б. В этом отрезке есть целое: −7,4 < −7 < −6,6.
+
+    В. Весь полуинтервал лежит строго между соседними целыми 2 и 3, поэтому не содержит целых.
+
+    Г. Квадратная скобка справа включает целое число 0.
+
+    Д. Оба конца лежат строго между −13 и −12. Весь полуинтервал тоже лежит между ними, так что целых в нём нет.
+
+    Ответ: А, В, Д. (6; 7), [2,2; 2,8), (−12,9; −12,1].
+  html: |
+    <p>А. Числа <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> и <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> соседние целые. Оба конца исключены, а между ними целых нет.</p>
+    <p>Б. В этом отрезке есть целое: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7,4</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6,6</mn></mrow><annotation encoding="application/x-tex">-7{,}4&lt;-7&lt;-6{,}6</annotation></semantics></math>.</p>
+    <p>В. Весь полуинтервал лежит строго между соседними целыми <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> и <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, поэтому не содержит целых.</p>
+    <p>Г. Квадратная скобка справа включает целое число <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>.</p>
+    <p>Д. Оба конца лежат строго между <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-13</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">-12</annotation></semantics></math>. Весь полуинтервал тоже лежит между ними, так что целых в нём нет.</p>
+    <p>Ответ: А, В, Д. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo separator="true">;</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(6;7)</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>2,2</mn><mo separator="true">;</mo><mn>2,8</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[2{,}2;2{,}8)</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12,9</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>12,1</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-12{,}9;-12{,}1]</annotation></semantics></math>.</p>
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Посмотри, какие соседние целые расположены рядом с границами. Проверь и те целые, которые совпали с концами.
+  theory:
+  - math-by-8:roots:intervals:theory-numbers
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 250
+  extra:
+    topic: roots
+    lesson: intervals
+    type: integers-in-interval

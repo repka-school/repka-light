@@ -1,0 +1,89 @@
+status: active
+question:
+  text: |
+    Реши уравнение:
+
+    (2u − 5)(2u + 5) = (u − 8)(u + 2)
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>u</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>u</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(2u-5)(2u+5)=(u-8)(u+2)</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        u = −5/2; u = 5/2
+    - id: 2
+      text: >-
+        u = −2; u = 8
+    - id: 3
+      text: >-
+        корней нет
+    - id: 4
+      text: >-
+        u = −1; u = 3
+    - id: 5
+      text: >-
+        u = −3; u = 1
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:root-formula:theory-expressions
+    - math-by-8:quadratic-equations:root-formula:theory
+  hint:
+    text: >-
+      Посмотри, какое произведение можно раскрыть по формуле разности квадратов.
+explanation:
+  text: |
+    Левую часть раскроем по формуле разности квадратов: 4u² − 25 = (u − 8)(u + 2)
+
+    4u² − 25 = u² + 2u − 8u − 16
+
+    4u² − 25 = u² − 6u − 16
+
+    3u² + 6u − 9 = 0
+
+    a = 3, b = 6, c = −9
+
+    D = b² − 4ac = 6² − 4 · 3 · (−9) =
+
+    = 36 + 108 = 144
+
+    Так как D > 0, уравнение имеет два корня:
+
+    u₁ = (−b − √D)/(2a) = (−6 − 12)/6 = −3
+
+    u₂ = (−b + √D)/(2a) = (−6 + 12)/6 = 1
+
+    Ответ: Д. u = −3; u = 1.
+
+    Проверка: при u = 1 левая часть (2 − 5)(2 + 5) = (−3) · 7 = −21, правая (1 − 8)(1 + 2) = (−7) · 3 = −21.
+  html: |
+    <p>Левую часть раскроем по формуле разности квадратов: <math><semantics><mrow><mn>4</mn><msup><mi>u</mi><mn>2</mn></msup><mo>−</mo><mn>25</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">4u^2-25=(u-8)(u+2)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>u</mi><mn>2</mn></msup><mo>−</mo><mn>25</mn><mo>=</mo><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>u</mi><mo>−</mo><mn>8</mn><mi>u</mi><mo>−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4u^2-25=u^2+2u-8u-16</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>u</mi><mn>2</mn></msup><mo>−</mo><mn>25</mn><mo>=</mo><msup><mi>u</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>u</mi><mo>−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4u^2-25=u^2-6u-16</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>u</mi><mo>−</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3u^2+6u-9=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>3</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>6</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">a=3,\ b=6,\ c=-9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mn>6</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=6^2-4\cdot3\cdot(-9)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>36</mn><mo>+</mo><mn>108</mn><mo>=</mo><mn>144</mn></mrow><annotation encoding="application/x-tex">=36+108=144</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>u</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mo>−</mo><mn>12</mn></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">u_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{-6-12}{6}=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>u</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mo>+</mo><mn>12</mn></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{-6+12}{6}=1</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>u</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">u=-3</annotation></semantics></math>; <math><semantics><mrow><mi>u</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u=1</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>u</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u=1</annotation></semantics></math> левая часть <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>7</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">(2-5)(2+5)=(-3)\cdot7=-21</annotation></semantics></math>, правая <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">(1-8)(1+2)=(-7)\cdot3=-21</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 47
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'root-formula'
+    type: 'expand-products'

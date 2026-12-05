@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    Выбери все функции, которые принимают положительные значения при x < 0.
+  html: |
+    <p>Выбери все функции, которые принимают положительные значения при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = −13/x
+      correct: true
+    - id: 2
+      text: >-
+        y = (√3)/x
+    - id: 3
+      text: >-
+        y = −((−1,6)/x)
+    - id: 4
+      text: >-
+        y = 19/x
+    - id: 5
+      text: >-
+        y = −0,4/x
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory
+  hint:
+    text: >-
+      Найди коэффициент каждой функции. Какого знака он должен быть, чтобы при отрицательном аргументе значение функции было положительным?
+explanation:
+  text: |
+    При x < 0 знаменатель дроби k/x отрицателен. Частное положительно, когда делимое и делитель одного знака, поэтому функция положительна при x < 0 только при k < 0.
+
+    Найдём коэффициент каждой функции.
+
+    Функция y = −13/x: k = −13 < 0, подходит.
+
+    Функция y = (√3)/x: k = √3 > 0, при x < 0 её значения отрицательны, не подходит.
+
+    Функция y = −((−1,6)/x): перед дробью с отрицательным числителем стоит минус, два минуса дают плюс:
+
+    −((−1,6)/x) = 1,6/x
+
+    k = 1,6 > 0, не подходит.
+
+    Функция y = 19/x: k = 19 > 0, не подходит.
+
+    Функция y = −0,4/x: k = −0,4 < 0, подходит.
+
+    Ответ: А, Д. y = −13/x и y = −0,4/x.
+  html: |
+    <p>При <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> знаменатель дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{k}{x}</annotation></semantics></math> отрицателен. Частное положительно, когда делимое и делитель одного знака, поэтому функция положительна при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> только при <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math>.</p>
+    <p>Найдём коэффициент каждой функции.</p>
+    <p>Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{13}{x}</annotation></semantics></math>: <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k=-13&lt;0</annotation></semantics></math>, подходит.</p>
+    <p>Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>3</mn></msqrt><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{\sqrt3}{x}</annotation></semantics></math>: <math><semantics><mrow><mi>k</mi><mo>=</mo><msqrt><mn>3</mn></msqrt><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k=\sqrt3&gt;0</annotation></semantics></math>, при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> её значения отрицательны, не подходит.</p>
+    <p>Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=-\left(\dfrac{(-1{,}6)}{x}\right)</annotation></semantics></math>: перед дробью с отрицательным числителем стоит минус, два минуса дают плюс:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1,6</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\left(\dfrac{(-1{,}6)}{x}\right)=\dfrac{1{,}6}{x}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mn>1,6</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k=1{,}6&gt;0</annotation></semantics></math>, не подходит.</p>
+    <p>Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>19</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{19}{x}</annotation></semantics></math>: <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>19</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k=19&gt;0</annotation></semantics></math>, не подходит.</p>
+    <p>Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>0,4</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{0{,}4}{x}</annotation></semantics></math>: <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,4</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k=-0{,}4&lt;0</annotation></semantics></math>, подходит.</p>
+    <p>Ответ: А, Д. <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{13}{x}</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>0,4</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{0{,}4}{x}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 18
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'sign-intervals'

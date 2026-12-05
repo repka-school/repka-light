@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Пусть t = √(1 + √5).
+
+    Вычисли √(2 + t) · √(2 − t) · √(3 + √5).
+  html: |
+    <p>Пусть <math><semantics><mrow><mi>t</mi><mo>=</mo><msqrt><mrow><mn>1</mn><mo>+</mo><msqrt><mn>5</mn></msqrt></mrow></msqrt></mrow><annotation encoding="application/x-tex">t=\sqrt{1+\sqrt{5}}</annotation></semantics></math>.</p>
+    <p>Вычисли <math><semantics><mrow><msqrt><mrow><mn>2</mn><mo>+</mo><mi>t</mi></mrow></msqrt><mo>⋅</mo><msqrt><mrow><mn>2</mn><mo>−</mo><mi>t</mi></mrow></msqrt><mo>⋅</mo><msqrt><mrow><mn>3</mn><mo>+</mo><msqrt><mn>5</mn></msqrt></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2+t}\cdot\sqrt{2-t}\cdot\sqrt{3+\sqrt{5}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        4
+    - id: 2
+      text: >-
+        √14
+    - id: 3
+      text: >-
+        2
+      correct: true
+    - id: 4
+      text: >-
+        −2
+    - id: 5
+      text: >-
+        √6
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Найди пару множителей, у которых подкоренные выражения различаются одним знаком.
+  theory:
+    - math-by-8:roots:root-expressions-4:theory-levels
+explanation:
+  text: |
+    Так как √5 < 3, то t² < 4 и 0 < t < 2. Оба выражения 2 + t и 2 − t положительны. Объединим первые два корня:
+
+    √(2 + t) · √(2 − t) =
+
+    = √((2 + t)(2 − t)) =
+
+    = √(4 − t²) = √(4 − (1 + √5)) =
+
+    = √(3 − √5)
+
+    Умножим на третий корень. Снова применим разность квадратов:
+
+    √(3 − √5) · √(3 + √5) =
+
+    = √((3 − √5)(3 + √5)) =
+
+    = √(9 − 5) = √4 = 2
+
+    Ответ: В. 2.
+  html: |
+    <p>Так как <math><semantics><mrow><msqrt><mn>5</mn></msqrt><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\sqrt{5}&lt;3</annotation></semantics></math>, то <math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t^2&lt;4</annotation></semantics></math> и <math><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>t</mi><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">0&lt;t&lt;2</annotation></semantics></math>. Оба выражения <math><semantics><mrow><mn>2</mn><mo>+</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">2+t</annotation></semantics></math> и <math><semantics><mrow><mn>2</mn><mo>−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">2-t</annotation></semantics></math> положительны. Объединим первые два корня:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>2</mn><mo>+</mo><mi>t</mi></mrow></msqrt><mo>⋅</mo><msqrt><mrow><mn>2</mn><mo>−</mo><mi>t</mi></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{2+t}\cdot\sqrt{2-t}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{(2+t)(2-t)}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>4</mn><mo>−</mo><msup><mi>t</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>+</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{4-t^2}=\sqrt{4-(1+\sqrt{5})}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>3</mn><mo>−</mo><msqrt><mn>5</mn></msqrt></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{3-\sqrt{5}}</annotation></semantics></math></p>
+    <p>Умножим на третий корень. Снова применим разность квадратов:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>3</mn><mo>−</mo><msqrt><mn>5</mn></msqrt></mrow></msqrt><mo>⋅</mo><msqrt><mrow><mn>3</mn><mo>+</mo><msqrt><mn>5</mn></msqrt></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{3-\sqrt{5}}\cdot\sqrt{3+\sqrt{5}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>+</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{(3-\sqrt{5})(3+\sqrt{5})}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>9</mn><mo>−</mo><mn>5</mn></mrow></msqrt><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">=\sqrt{9-5}=\sqrt{4}=2</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 203
+  extra:
+    topic: roots
+    lesson: root-expressions-4
+    type: nested-product

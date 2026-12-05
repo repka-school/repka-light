@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    При каком значении p у прямой y = 3x + p и параболы y = (x + 2)(x − 5) есть общая точка на оси ординат?
+  html: |
+    <p>При каком значении <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> у прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">y=3x+p</annotation></semantics></math> и параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=(x+2)(x-5)</annotation></semantics></math> есть общая точка на оси ординат?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      10
+  - id: 2
+    text: >-
+      −13
+  - id: 3
+    text: >-
+      −10
+    correct: true
+  - id: 4
+    text: >-
+      −30
+  - id: 5
+    text: >-
+      3
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:graph-algorithm:theory
+  - math-by-8:quadratic-function:graph-algorithm-2:theory
+  hint:
+    text: Какая координата известна у каждой точки на оси ординат?
+explanation:
+  text: |
+    В общей точке на оси ординат x = 0. Найдём ординату параболы.
+
+    y = (0 + 2)(0 − 5) = 2 · (−5) = −10
+
+    На той же оси ордината точки прямой равна 3 · 0 + p = p. Приравняем её к ординате параболы.
+
+    p = −10
+
+    Прямая и парабола проходят через отмеченную на оси y точку (0; −10).
+
+    Ответ: В. −10.
+
+    Проверка: при p = −10 прямая проходит через (0; −10): 3 · 0 − 10 = −10.
+  html: |
+    <p>В общей точке на оси ординат <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>. Найдём ординату параболы.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">y=(0+2)(0-5)=2\cdot(-5)=-10</annotation></semantics></math></p>
+    <p>На той же оси ордината точки прямой равна <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>0</mn><mo>+</mo><mi>p</mi><mo>=</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">3\cdot0+p=p</annotation></semantics></math>. Приравняем её к ординате параболы.</p>
+    <p><math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">p=-10</annotation></semantics></math></p>
+    <p><img src="images/graph-algorithm-2-06-solution.png" alt="Прямая и парабола проходят через отмеченную на оси y точку (0; −10)."></p>
+    <p><strong>Ответ:</strong> В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math>.</p>
+    <p><strong>Проверка:</strong> при <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">p=-10</annotation></semantics></math> прямая проходит через <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;-10)</annotation></semantics></math>: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>0</mn><mo>−</mo><mn>10</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">3\cdot0-10=-10</annotation></semantics></math>.</p>
+  images:
+  - file: images/graph-algorithm-2-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 79
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+    type: line-meets-on-axis

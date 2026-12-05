@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |
+    Упрости выражение √((2y − 3)²) − √((y + 4)²) + 4y, если −3 < y < 1.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>y</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>−</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>y</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>+</mo><mn>4</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">\sqrt{(2y-3)^2}-\sqrt{(y+4)^2}+4y</annotation></semantics></math>, если <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>&lt;</mo><mi>y</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-3&lt;y&lt;1</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        y + 7
+    - id: 2
+      text: >-
+        y − 1
+      correct: true
+    - id: 3
+      text: >-
+        5y − 7
+    - id: 4
+      text: >-
+        3y + 7
+    - id: 5
+      text: >-
+        7y + 1
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: linear-inequalities
+learning:
+  hint:
+    text: >-
+      Запиши каждый корень модулем и по промежутку узнай знак каждого двучлена.
+explanation:
+  text: |
+    Каждый корень из квадрата запишем модулем:
+
+    √((2y − 3)²) − √((y + 4)²) + 4y =
+
+    = |2y − 3| − |y + 4| + 4y
+
+    Знак каждого двучлена узнаем по промежутку. Из y < 1 следует 2y < 2 и 2y − 3 < −1, поэтому первый двучлен отрицателен:
+
+    |2y − 3| = −(2y − 3) = 3 − 2y
+
+    Из y > −3 следует y + 4 > 1, поэтому второй двучлен положителен:
+
+    |y + 4| = y + 4
+
+    Перед вторым модулем стоит минус, поэтому двучлен y + 4 берём в скобки:
+
+    3 − 2y − (y + 4) + 4y =
+
+    = 3 − 2y − y − 4 + 4y =
+
+    = y − 1
+
+    Ответ: Б. y − 1.
+
+    Проверка: при y = 0 данное выражение равно √((−3)²) − √(4²) + 0 = 3 − 4 = −1, а ответ y − 1 равен 0 − 1 = −1.
+  html: |
+    <p>Каждый корень из квадрата запишем модулем:</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>y</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>−</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>y</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>+</mo><mn>4</mn><mi>y</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(2y-3)^2}-\sqrt{(y+4)^2}+4y=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>|</mi><mn>2</mn><mi>y</mi><mo>−</mo><mn>3</mn><mi>|</mi><mo>−</mo><mi>|</mi><mi>y</mi><mo>+</mo><mn>4</mn><mi>|</mi><mo>+</mo><mn>4</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">=|2y-3|-|y+4|+4y</annotation></semantics></math></p>
+    <p>Знак каждого двучлена узнаем по промежутку. Из <math><semantics><mrow><mi>y</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y&lt;1</annotation></semantics></math> следует <math><semantics><mrow><mn>2</mn><mi>y</mi><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2y&lt;2</annotation></semantics></math> и <math><semantics><mrow><mn>2</mn><mi>y</mi><mo>−</mo><mn>3</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2y-3&lt;-1</annotation></semantics></math>, поэтому первый двучлен отрицателен:</p>
+    <p><math><semantics><mrow><mi>|</mi><mn>2</mn><mi>y</mi><mo>−</mo><mn>3</mn><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>y</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><mo>−</mo><mn>2</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">|2y-3|=-(2y-3)=3-2y</annotation></semantics></math></p>
+    <p>Из <math><semantics><mrow><mi>y</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y&gt;-3</annotation></semantics></math> следует <math><semantics><mrow><mi>y</mi><mo>+</mo><mn>4</mn><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y+4&gt;1</annotation></semantics></math>, поэтому второй двучлен положителен:</p>
+    <p><math><semantics><mrow><mi>|</mi><mi>y</mi><mo>+</mo><mn>4</mn><mi>|</mi><mo>=</mo><mi>y</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">|y+4|=y+4</annotation></semantics></math></p>
+    <p>Перед вторым модулем стоит минус, поэтому двучлен <math><semantics><mrow><mi>y</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y+4</annotation></semantics></math> берём в скобки:</p>
+    <p><math><semantics><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mi>y</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>y</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>4</mn><mi>y</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">3-2y-(y+4)+4y=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mo>−</mo><mn>2</mn><mi>y</mi><mo>−</mo><mi>y</mi><mo>−</mo><mn>4</mn><mo>+</mo><mn>4</mn><mi>y</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">=3-2y-y-4+4y=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>y</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">=y-1</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>y</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y-1</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math> данное выражение равно <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>−</mo><msqrt><msup><mn>4</mn><mn>2</mn></msup></msqrt><mo>+</mo><mn>0</mn><mo>=</mo><mn>3</mn><mo>−</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-3)^2}-\sqrt{4^2}+0=3-4=-1</annotation></semantics></math>, а ответ <math><semantics><mrow><mi>y</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y-1</annotation></semantics></math> равен <math><semantics><mrow><mn>0</mn><mo>−</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0-1=-1</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 109
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sq-binomial'

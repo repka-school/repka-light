@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    На рисунке изображён график функции y = g(x).
+
+    Ветви параболы идут вверх. Вершина лежит на горизонтальной оси справа от вертикальной.
+
+    Сколько решений у неравенства g(x) ≤ 0?
+  html: |
+    <p>На рисунке изображён график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=g(x)</annotation></semantics></math>.</p>
+    <p><img src="images/inequality-special-cases-02-question.png" alt="Ветви параболы идут вверх. Вершина лежит на горизонтальной оси справа от вертикальной."></p>
+    <p>Сколько решений у неравенства <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">g(x)\le 0</annotation></semantics></math>?</p>
+  images:
+  - file: images/inequality-special-cases-02-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      Два решения
+  - id: 2
+    text: >-
+      Одно решение
+    correct: true
+  - id: 3
+    text: >-
+      Бесконечно много
+  - id: 4
+    text: >-
+      Три решения
+  - id: 5
+    text: >-
+      Ни одного решения
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+  - math-by-8:quadratic-function:quadratic-inequalities:theory
+  hint:
+    text: Где лежит точка с нулевой ординатой? Учитывает ли её знак неравенства?
+explanation:
+  text: |
+    Для g(x) ≤ 0 нужны точки ниже оси Ox или на самой оси. На рисунке обе ветви поднимаются от вершины, а вершина лежит на оси.
+
+    Только у вершины ордината равна нулю. Подходит одна абсцисса.
+
+    Ответ: Б. Одно решение.
+  html: |
+    <p>Для <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">g(x)\le 0</annotation></semantics></math> нужны точки ниже оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> или на самой оси. На рисунке обе ветви поднимаются от вершины, а вершина лежит на оси.</p>
+    <p>Только у вершины ордината равна нулю. Подходит одна абсцисса.</p>
+    <p><strong>Ответ:</strong> Б. Одно решение.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-special-cases
+    type: graph-count
+  number: 152

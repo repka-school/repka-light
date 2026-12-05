@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    На рисунке отмечены четыре числа. Найди пересечение интервалов (t₁; t₂) и (t₃; t₄).
+
+    На прямой слева направо отмечены t₃, t₁, t₄ и t₂.
+  html: |
+    <p>На рисунке отмечены четыре числа. Найди пересечение интервалов <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>t</mi><mn>1</mn></msub><mo separator="true">;</mo><mspace width="0.1667em"></mspace><msub><mi>t</mi><mn>2</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(t_1;\,t_2)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>t</mi><mn>3</mn></msub><mo separator="true">;</mo><mspace width="0.1667em"></mspace><msub><mi>t</mi><mn>4</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(t_3;\,t_4)</annotation></semantics></math>.</p>
+    <p><img src="images/interval-operations-13-question.png" alt="На прямой слева направо отмечены t₃, t₁, t₄ и t₂."></p>
+  images:
+  - file: images/interval-operations-13-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (t₃; t₂)
+  - id: 2
+    text: (t₃; t₁)
+  - id: 3
+    text: (t₁; t₄)
+    correct: true
+  - id: 4
+    text: (t₄; t₂)
+  - id: 5
+    text: (t₁; t₂)
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Отметь оба интервала на одной прямой и сравни положения их левых концов, а затем правых.
+  theory:
+  - math-by-8:roots:interval-operations:theory
+explanation:
+  text: |
+    Первый интервал начинается правее второго, а второй заканчивается раньше первого. Поэтому двойная штриховка идёт от t₁ до t₄.
+
+    Сверху штриховка от t₁ до t₂, снизу от t₃ до t₄. На нижней прямой выделена общая часть от t₁ до t₄. Все кружки пустые.
+
+    Точка t₁ не входит в первый интервал, а t₄ — во второй. Поэтому оба конца пересечения исключены.
+
+    Ответ: В. (t₁; t₄).
+  html: |
+    <p>Первый интервал начинается правее второго, а второй заканчивается раньше первого. Поэтому двойная штриховка идёт от <math><semantics><msub><mi>t</mi><mn>1</mn></msub><annotation encoding="application/x-tex">t_1</annotation></semantics></math> до <math><semantics><msub><mi>t</mi><mn>4</mn></msub><annotation encoding="application/x-tex">t_4</annotation></semantics></math>.</p>
+    <p><img src="images/interval-operations-13-solution.png" alt="Сверху штриховка от t₁ до t₂, снизу от t₃ до t₄. На нижней прямой выделена общая часть от t₁ до t₄. Все кружки пустые."></p>
+    <p>Точка <math><semantics><msub><mi>t</mi><mn>1</mn></msub><annotation encoding="application/x-tex">t_1</annotation></semantics></math> не входит в первый интервал, а <math><semantics><msub><mi>t</mi><mn>4</mn></msub><annotation encoding="application/x-tex">t_4</annotation></semantics></math> — во второй. Поэтому оба конца пересечения исключены.</p>
+    <p>Ответ: В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>t</mi><mn>1</mn></msub><mo separator="true">;</mo><mspace width="0.1667em"></mspace><msub><mi>t</mi><mn>4</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(t_1;\,t_4)</annotation></semantics></math>.</p>
+  images:
+  - file: images/interval-operations-13-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: letter-endpoints
+  number: 265

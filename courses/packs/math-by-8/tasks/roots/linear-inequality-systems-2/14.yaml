@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Найди наибольшее целое решение системы 3x + 42 ≥ 0 и x + √53 ≤ −2
+  html: |
+    <p>Найди наибольшее целое решение системы <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>42</mn><mo>≥</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>+</mo><msqrt><mn>53</mn></msqrt><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}3x+42\ge0\\x+\sqrt{53}\le-2\end{cases}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −14
+  - id: 2
+    text: >-
+      −9
+  - id: 3
+    text: >-
+      −10
+    correct: true
+  - id: 4
+    text: >-
+      −8
+  - id: 5
+    text: >-
+      5
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Между какими соседними полными квадратами лежит подкоренное число?
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory
+  - math-by-8:roots:linear-inequality-systems-2:theory-integers
+explanation:
+  text: |
+    Из первого неравенства:
+
+    3x ≥ −42
+
+    x ≥ −14
+
+    Из второго неравенства: x ≤ −2 − √53.
+
+    Оценим правую границу:
+
+    7² = 49 < 53 < 64 = 8²
+
+    7 < √53 < 8
+
+    При умножении на −1 порядок меняется:
+
+    −8 < −√53 < −7
+
+    Вычтем 2 из всех частей:
+
+    −10 < −2 − √53 < −9
+
+    От −14 до −2 − √53 штриховка двойная, оба конца закрашены. Деление −10 внутри промежутка, деление −9 правее него.
+
+    Число −10 лежит между −14 и правой границей. Следующее целое −9 уже за границей. Наибольшее целое решение равно −10.
+
+    Ответ: В. −10.
+
+    Проверка: при x = −10 первое условие выполнено: 3 · (−10) + 42 = −30 + 42 = 12 ≥ 0. Из √53 < 8 следует −10 + √53 < −10 + 8 = −2.
+  html: |
+    <p>Из первого неравенства:</p>
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">3x\ge-42</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x\ge-14</annotation></semantics></math></p>
+    <p>Из второго неравенства: <math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>−</mo><msqrt><mn>53</mn></msqrt></mrow><annotation encoding="application/x-tex">x\le-2-\sqrt{53}</annotation></semantics></math>.</p>
+    <p>Оценим правую границу:</p>
+    <p><math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mo>&lt;</mo><mn>53</mn><mo>&lt;</mo><mn>64</mn><mo>=</mo><msup><mn>8</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">7^2=49&lt;53&lt;64=8^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>7</mn><mo>&lt;</mo><msqrt><mn>53</mn></msqrt><mo>&lt;</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">7&lt;\sqrt{53}&lt;8</annotation></semantics></math></p>
+    <p>При умножении на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> порядок меняется:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>53</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-8&lt;-\sqrt{53}&lt;-7</annotation></semantics></math></p>
+    <p>Вычтем <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> из всех частей:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>−</mo><msqrt><mn>53</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-10&lt;-2-\sqrt{53}&lt;-9</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-2-14-solution.png" alt="От −14 до −2 − √53 штриховка двойная, оба конца закрашены. Деление −10 внутри промежутка, деление −9 правее него."></p>
+    <p>Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math> лежит между <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math> и правой границей. Следующее целое <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math> уже за границей. Наибольшее целое решение равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x=-10</annotation></semantics></math> первое условие выполнено: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>42</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn><mo>+</mo><mn>42</mn><mo>=</mo><mn>12</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3\cdot(-10)+42=-30+42=12\ge0</annotation></semantics></math>. Из <math><semantics><mrow><msqrt><mn>53</mn></msqrt><mo>&lt;</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\sqrt{53}&lt;8</annotation></semantics></math> следует <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo>+</mo><msqrt><mn>53</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo>+</mo><mn>8</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-10+\sqrt{53}&lt;-10+8=-2</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-2-14-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-extreme-integer
+  number: 294

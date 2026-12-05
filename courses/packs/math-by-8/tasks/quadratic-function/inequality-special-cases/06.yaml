@@ -1,0 +1,91 @@
+status: active
+question:
+  text: |
+    Реши неравенство 3x² + 42x + 147 ≤ 0.
+  html: '<p>Реши неравенство <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>42</mn><mi>x</mi><mo>+</mo><mn>147</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x^2+42x+147\le0</annotation></semantics></math>.</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−∞; −7]
+  - id: 2
+    text: x = −7
+    correct: true
+  - id: 3
+    text: x = 7
+  - id: 4
+    text: Решений нет
+  - id: 5
+    text: x ∈ (−∞; +∞)
+explanation:
+  text: |
+    Вынесем общий множитель и свернём квадрат суммы:
+
+    3x² + 42x + 147 = 3(x² + 14x + 49)
+
+    3(x² + 14x + 49) = 3(x + 7)²
+
+    3(x + 7)² ≤ 0
+
+    Квадрат неотрицателен. Множитель 3 положителен, поэтому подходит только нулевое значение квадрата.
+
+    x + 7 = 0
+
+    x = −7
+
+    На оси закрашена только точка −7. Над ней стоит нуль, слева и справа стоят плюсы.
+
+    Ответ: Б. x = −7.
+
+    Проверка: 3 · (−7)² + 42 · (−7) + 147 =
+
+    = 147 − 294 + 147 = 0.
+  html: '<p>Вынесем общий множитель и свернём квадрат суммы:</p>
+
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>42</mn><mi>x</mi><mo>+</mo><mn>147</mn><mo>=</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>14</mn><mi>x</mi><mo>+</mo><mn>49</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">3x^2+42x+147=3(x^2+14x+49)</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>14</mn><mi>x</mi><mo>+</mo><mn>49</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3(x^2+14x+49)=3(x+7)^2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3(x+7)^2\le0</annotation></semantics></math></p>
+
+    <p>Квадрат неотрицателен. Множитель <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> положителен, поэтому подходит только нулевое значение квадрата.</p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x+7=0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=-7</annotation></semantics></math></p>
+
+    <p><img src="images/inequality-special-cases-06-solution.png" alt="На оси закрашена только точка −7. Над ней стоит нуль, слева и справа стоят плюсы."></p>
+
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=-7</annotation></semantics></math>.</p>
+
+    <p>Проверка: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>42</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>147</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">3\cdot(-7)^2+42\cdot(-7)+147=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mn>147</mn><mo>−</mo><mn>294</mn><mo>+</mo><mn>147</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=147-294+147=0</annotation></semantics></math>.</p>
+
+    '
+  images:
+  - file: images/inequality-special-cases-06-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: factoring
+learning:
+  theory:
+  - math-by-8:quadratic-function:general-form-2:theory
+  - math-by-8:quadratic-function:inequality-special-cases:theory-tangent
+  hint:
+    text: Вынеси общий числовой множитель из левой части.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-special-cases
+    type: double-zero
+  number: 156

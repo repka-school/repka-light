@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Ось симметрии параболы y = −2x² + (t² − 13)x − 19 задана уравнением x = −1. Найди координаты вершины.
+  html: |
+    <p>Ось симметрии параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">y=-2x^2+(t^2-13)x-19</annotation></semantics></math> задана уравнением <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math>. Найди координаты вершины.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−1; −25)
+  - id: 2
+    text: (−1; −19)
+  - id: 3
+    text: (−1; −13)
+  - id: 4
+    text: (−1; −17)
+    correct: true
+  - id: 5
+    text: (−1; −15)
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-properties
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory
+  hint:
+    text: |
+      Обозначь коэффициент при x буквой b. Какое число из уравнения оси нужно подставить вместо x₀ в формулу x₀ = −b/(2a)?
+    html: |
+      <p>Обозначь коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> буквой <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>. Какое число из уравнения оси нужно подставить вместо <math><semantics><msub><mi>x</mi><mn>0</mn></msub><annotation encoding="application/x-tex">x_0</annotation></semantics></math> в формулу <math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_0=-\dfrac{b}{2a}</annotation></semantics></math>?</p>
+explanation:
+  text: |
+    Абсцисса вершины равна −1. Обозначим коэффициент при x через b = t² − 13. Для вычисления ординаты достаточно найти b.
+
+    −b/(2 · (−2)) = −1
+
+    b/4 = −1
+
+    b = −4
+
+    y₀ = −2 · (−1)² − 4 · (−1) − 19 =
+
+    = −2 + 4 − 19 = −17
+
+    Ответ: Г. (−1; −17).
+
+    Проверка: при x = 0 значение равно −19. При x = −2 оно такое же: −2 · 4 + 8 − 19 = −19.
+  html: |
+    <p>Абсцисса вершины равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>. Обозначим коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> через <math><semantics><mrow><mi>b</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">b=t^2-13</annotation></semantics></math>. Для вычисления ординаты достаточно найти <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-\dfrac{b}{2\cdot(-2)}=-1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\dfrac{b}{4}=-1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">b=-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>19</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y_0=-2\cdot(-1)^2-4\cdot(-1)-19=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>−</mo><mn>19</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">=-2+4-19=-17</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-1;-17)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> значение равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">-19</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math> оно такое же: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mn>4</mn><mo>+</mo><mn>8</mn><mo>−</mo><mn>19</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">-2\cdot4+8-19=-19</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 59
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: axis-parameter

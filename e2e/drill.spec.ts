@@ -28,7 +28,9 @@ async function options(page: Page) {
 
 test("the multiplication course opens with theory and ends with squares through 20", async ({ page }) => {
   await page.goto("courses");
-  await page.getByRole("link", { name: "Таблица умножения", exact: true }).click();
+  const arithmetic = page.locator('[data-group="Арифметика"]');
+  await arithmetic.locator("summary").click();
+  await arithmetic.getByRole("link", { name: "Таблица умножения", exact: true }).click();
   await expect(page.locator(".lesson-item")).toHaveCount(16);
   await expect(page.locator(".lesson-title").last()).toHaveText("Квадраты чисел до 20");
   await page.locator("#course-primary-start").click();

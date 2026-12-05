@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Для какой функции луч (−∞; 6] служит наибольшим промежутком убывания?
+  html: |
+    <p>Для какой функции луч <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>6</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;6]</annotation></semantics></math> служит наибольшим промежутком убывания?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      y = 3(x + 6)² + 2
+  - id: 2
+    text: >-
+      y = −3(x − 6)² + 2
+  - id: 3
+    text: >-
+      y = 3(x − 8)² + 2
+  - id: 4
+    text: >-
+      y = 3(x − 6)² + 2
+    correct: true
+  - id: 5
+    text: >-
+      y = 3(x − 4)² + 2
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  - math-by-8:quadratic-function:shifts:theory-vertex
+  hint:
+    text: |
+      Какую абсциссу должна иметь вершина и куда должны быть направлены ветви?
+explanation:
+  text: |
+    Правый конец наибольшего луча убывания совпадает с абсциссой вершины, значит, квадрат в формуле обращается в нуль при x = 6.
+
+    На левой ветви функция должна убывать при движении вправо, поэтому ветви направлены вверх. Оба условия выполнены в записи y = 3(x − 6)² + 2.
+
+    Ответ: Г. y = 3(x − 6)² + 2.
+  html: |
+    <p>Правый конец наибольшего луча убывания совпадает с абсциссой вершины, значит, квадрат в формуле обращается в нуль при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math>.</p>
+    <p>На левой ветви функция должна убывать при движении вправо, поэтому ветви направлены вверх. Оба условия выполнены в записи <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=3(x-6)^2+2</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=3(x-6)^2+2</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: select-one-monotone
+  number: 107

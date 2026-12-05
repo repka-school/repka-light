@@ -1,0 +1,81 @@
+status: active
+question:
+  text: |
+    Выбери все функции, графики которых не пересекают ось абсцисс и не касаются её.
+  html: |
+    <p>Выбери все функции, графики которых не пересекают ось абсцисс и не касаются её.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = x² + 2x + 4
+      correct: true
+    - id: 2
+      text: >-
+        y = (x − 3)² − 1
+    - id: 3
+      text: >-
+        y = −(x + 2)² − 2
+      correct: true
+    - id: 4
+      text: >-
+        y = (x − 1)(x − 4)
+    - id: 5
+      text: >-
+        y = −(x − 2)²
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory
+  hint:
+    text: Сравни ординату вершины с нулём и посмотри, куда идут ветви. В записи произведением нули видны по множителям.
+explanation:
+  text: |
+    График без нулей целиком лежит по одну сторону от оси абсцисс.
+
+    А. Выделим полный квадрат.
+
+    x² + 2x + 4 = (x + 1)² + 3 ≥ 3
+
+    Вершина выше оси абсцисс, ветви направлены вверх. Нулей нет.
+
+    Б. Вершина (3; −1) ниже оси, ветви направлены вверх и пересекают ось в двух точках.
+
+    В. Так как −(x + 2)² ≤ 0, ордината любой точки не больше −2. Вершина ниже оси, ветви направлены вниз. Нулей нет.
+
+    Г. При x = 1 или x = 4 один из множителей равен нулю, поэтому у функции два нуля.
+
+    Д. При x = 2 квадрат равен нулю. Вершина лежит на оси, график касается её.
+
+    У графиков А и В нет общих точек с осью абсцисс. У Б и Г отмечено по две точки пересечения с осью. У Д отмечена одна точка касания.
+
+    Ответ: А, В.
+  html: |
+    <p>График без нулей целиком лежит по одну сторону от оси абсцисс.</p>
+    <p>А. Выделим полный квадрат.</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>≥</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x^2+2x+4=(x+1)^2+3\ge3</annotation></semantics></math></p>
+    <p>Вершина выше оси абсцисс, ветви направлены вверх. Нулей нет.</p>
+    <p>Б. Вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3;-1)</annotation></semantics></math> ниже оси, ветви направлены вверх и пересекают ось в двух точках.</p>
+    <p>В. Так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-(x+2)^2\le0</annotation></semantics></math>, ордината любой точки не больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>. Вершина ниже оси, ветви направлены вниз. Нулей нет.</p>
+    <p>Г. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> один из множителей равен нулю, поэтому у функции два нуля.</p>
+    <p>Д. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> квадрат равен нулю. Вершина лежит на оси, график касается её.</p>
+    <p><img src="images/graph-algorithm-06-solution.png" alt="У графиков А и В нет общих точек с осью абсцисс. У Б и Г отмечено по две точки пересечения с осью. У Д отмечена одна точка касания."></p>
+    <p><strong>Ответ:</strong> А, В.</p>
+  images:
+    - file: images/graph-algorithm-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 66
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: no-zeros

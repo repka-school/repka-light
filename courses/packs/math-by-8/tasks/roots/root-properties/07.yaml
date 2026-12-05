@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    Для каких чисел t выполняется равенство (√t)² = t?
+  html: |
+    <p>Для каких чисел <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> выполняется равенство <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mi>t</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">(\sqrt{t})^2=t</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        при любых значениях t
+    - id: 2
+      text: >-
+        при положительных t
+    - id: 3
+      text: >-
+        при неотрицательных t
+      correct: true
+    - id: 4
+      text: >-
+        при отрицательных t
+    - id: 5
+      text: >-
+        ни при каких значениях t
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Подумай, при каких значениях подкоренного выражения корень имеет смысл и что тогда говорит определение арифметического корня.
+explanation:
+  text: |
+    Выражение √t имеет смысл только при t ≥ 0: квадрат никакого числа не бывает отрицательным.
+
+    При t ≥ 0 число √t по определению неотрицательно и его квадрат равен t. Поэтому равенство верно при каждом t ≥ 0, в том числе при t = 0: (√0)² = 0² = 0.
+
+    Ответ: В. При неотрицательных t.
+
+    Ошибки в других вариантах.
+
+    А: при отрицательном t левая часть не имеет смысла. Например, у √(−4) нет значения, поэтому нет и значения у (√(−4))².
+
+    Б: равенство верно и при t = 0, а нуль — не положительное число.
+
+    Г: при отрицательных t выражение √t не имеет смысла, и равенство не может быть верным.
+
+    Д: равенство верно, например, при t = 9: (√9)² = 3² = 9.
+  html: |
+    <p>Выражение <math><semantics><msqrt><mi>t</mi></msqrt><annotation encoding="application/x-tex">\sqrt{t}</annotation></semantics></math> имеет смысл только при <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>: квадрат никакого числа не бывает отрицательным.</p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math> число <math><semantics><msqrt><mi>t</mi></msqrt><annotation encoding="application/x-tex">\sqrt{t}</annotation></semantics></math> по определению неотрицательно и его квадрат равен <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>. Поэтому равенство верно при каждом <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>, в том числе при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>0</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(\sqrt{0})^2=0^2=0</annotation></semantics></math>.</p>
+    <p>Ответ: В. При неотрицательных <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: при отрицательном <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> левая часть не имеет смысла. Например, у <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-4}</annotation></semantics></math> нет значения, поэтому нет и значения у <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(\sqrt{-4})^2</annotation></semantics></math>.</p>
+    <p>Б: равенство верно и при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>, а нуль — не положительное число.</p>
+    <p>Г: при отрицательных <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> выражение <math><semantics><msqrt><mi>t</mi></msqrt><annotation encoding="application/x-tex">\sqrt{t}</annotation></semantics></math> не имеет смысла, и равенство не может быть верным.</p>
+    <p>Д: равенство верно, например, при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">t=9</annotation></semantics></math>: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>9</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">(\sqrt{9})^2=3^2=9</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 63
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'property-conditions'

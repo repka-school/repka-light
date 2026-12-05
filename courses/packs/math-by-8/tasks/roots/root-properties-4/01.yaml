@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √((−19)²) + √((−4,5)²).
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>+</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{(-19)^2}+\sqrt{(-4{,}5)^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −23,5
+    - id: 2
+      text: >-
+        23,5
+      correct: true
+    - id: 3
+      text: >-
+        14,5
+    - id: 4
+      text: >-
+        381,25
+    - id: 5
+      text: >-
+        выражение не имеет смысла
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Корень из квадрата числа равен модулю этого числа, а модуль не бывает отрицательным.
+explanation:
+  text: |
+    Корень из квадрата числа равен модулю этого числа: √(a²) = |a|. Под каждым корнем квадрат, он неотрицателен, поэтому выражение имеет смысл.
+
+    √((−19)²) + √((−4,5)²) =
+
+    = |−19| + |−4,5| =
+
+    = 19 + 4,5 = 23,5
+
+    Ответ: Б. 23,5.
+  html: |
+    <p>Корень из квадрата числа равен модулю этого числа: <math><semantics><mrow><msqrt><msup><mi>a</mi><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{a^2}=\lvert a\rvert</annotation></semantics></math>. Под каждым корнем квадрат, он неотрицателен, поэтому выражение имеет смысл.</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>+</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(-19)^2}+\sqrt{(-4{,}5)^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=\lvert -19\rvert+\lvert -4{,}5\rvert=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>19</mn><mo>+</mo><mn>4,5</mn><mo>=</mo><mn>23,5</mn></mrow><annotation encoding="application/x-tex">=19+4{,}5=23{,}5</annotation></semantics></math></p>
+    <p>Ответ: Б. 23,5.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 98
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sq-number'

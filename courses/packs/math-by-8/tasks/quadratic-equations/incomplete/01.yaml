@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Выбери все квадратные уравнения.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        8² − 9x = 0
+    - id: 2
+      text: >-
+        13 + x − 8x² = 0
+      correct: true
+    - id: 3
+      text: >-
+        x³ − 6x² = 0
+    - id: 4
+      text: >-
+        0 · x² + 19x = 0
+    - id: 5
+      text: >-
+        14x² − 3x = 0
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory
+  hint:
+    text: >-
+      Посмотри, к чему относится показатель степени в каждом слагаемом.
+explanation:
+  text: |
+    У квадратного уравнения после упрощения наибольшая степень переменной равна двум.
+
+    В уравнении 13 + x − 8x² = 0 старший член −8x² стоит последним. Порядок слагаемых на степень не влияет.
+
+    В уравнении 14x² − 3x = 0 квадратный член имеет коэффициент 14. Более высокой степени переменной здесь нет.
+
+    Ответ: Б, Д. 13 + x − 8x² = 0 и 14x² − 3x = 0.
+
+    Ошибки в других вариантах.
+
+    А: в квадрат возведено число 8. В уравнении 64 − 9x = 0 переменная входит только в первой степени.
+
+    В: член x³ имеет степень три. Наличие члена −6x² не делает это уравнение квадратным.
+
+    Г: произведение 0 · x² равно нулю при любом x. Остаётся линейное уравнение 19x = 0.
+  html: |
+    <p>У квадратного уравнения после упрощения наибольшая степень переменной равна двум.</p>
+    <p>В уравнении <math><semantics><mrow><mn>13</mn><mo>+</mo><mi>x</mi><mo>−</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">13+x-8x^2=0</annotation></semantics></math> старший член <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-8x^2</annotation></semantics></math> стоит последним. Порядок слагаемых на степень не влияет.</p>
+    <p>В уравнении <math><semantics><mrow><mn>14</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">14x^2-3x=0</annotation></semantics></math> квадратный член имеет коэффициент 14. Более высокой степени переменной здесь нет.</p>
+    <p>Ответ: Б, Д. <math><semantics><mrow><mn>13</mn><mo>+</mo><mi>x</mi><mo>−</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">13+x-8x^2=0</annotation></semantics></math> и <math><semantics><mrow><mn>14</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">14x^2-3x=0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: в квадрат возведено число 8. В уравнении <math><semantics><mrow><mn>64</mn><mo>−</mo><mn>9</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">64-9x=0</annotation></semantics></math> переменная входит только в первой степени.</p>
+    <p>В: член <math><semantics><msup><mi>x</mi><mn>3</mn></msup><annotation encoding="application/x-tex">x^3</annotation></semantics></math> имеет степень три. Наличие члена <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-6x^2</annotation></semantics></math> не делает это уравнение квадратным.</p>
+    <p>Г: произведение <math><semantics><mrow><mn>0</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">0\cdot x^2</annotation></semantics></math> равно нулю при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Остаётся линейное уравнение <math><semantics><mrow><mn>19</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">19x=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 1
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'recognize-quadratic'

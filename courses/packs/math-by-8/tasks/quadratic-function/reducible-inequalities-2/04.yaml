@@ -1,0 +1,134 @@
+status: active
+question:
+  text: |
+    Реши неравенство 1 1/2 · x² + (x − 7)/4 ≥ (5x + 4)/2.
+  html: <p>Реши неравенство <math><semantics><mrow><mn>1</mn><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mn>7</mn></mrow><mn>4</mn></mfrac><mo>≥</mo><mfrac><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">1\frac{1}{2}\cdot x^2+\frac{x-7}{4}\ge\frac{5x+4}{2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [−1; 2,5]
+  - id: 2
+    text: x ∈ (−∞; −1) ∪ (2,5; +∞)
+  - id: 3
+    text: x ∈ (−∞; −2,5] ∪ [1; +∞)
+  - id: 4
+    text: x ∈ [2,5; +∞)
+  - id: 5
+    text: x ∈ (−∞; −1] ∪ [2,5; +∞)
+    correct: true
+explanation:
+  text: |
+    Запишем смешанное число неправильной дробью: 1 1/2 = 3/2.
+
+    (3/2) · x² + (x − 7)/4 ≥ (5x + 4)/2
+
+    Умножим обе части на положительное число 4:
+
+    6x² + x − 7 ≥ 2(5x + 4)
+
+    6x² + x − 7 ≥ 10x + 8
+
+    6x² − 9x − 15 ≥ 0
+
+    Разделим обе части на положительное число 3, знак неравенства сохранится:
+
+    2x² − 3x − 5 ≥ 0
+
+    D = (−3)² − 4 · 2 · (−5) =
+
+    = 9 + 40 = 49 = 7²
+
+    x₁ = (3 − 7)/4 = −4/4 = −1
+
+    x₂ = (3 + 7)/4 = 10/4 = 2,5
+
+    Коэффициент при x² равен 2 > 0, поэтому трёхчлен положителен левее −1 и правее 2,5. Оба корня тоже подходят, так как знак нестрогий.
+
+    Закрашены точки −1 и 2,5. Выделены внешние лучи со знаками плюс, между точками минус.
+
+    Ответ: Д. x ∈ (−∞; −1] ∪ [2,5; +∞).
+
+    Проверка: при x = −1 левая часть равна
+
+    (3/2) · (−1)² + (−1 − 7)/4 =
+
+    = (3/2) · 1 + (−8/4) =
+
+    = 3/2 + (−2) =
+
+    = 3/2 − 2 = −1/2
+
+    а правая часть равна
+
+    (5 · (−1) + 4)/2 = (−5 + 4)/2 = −1/2
+
+    При x = 2,5 запишем 1 1/2 = 1,5. Левая часть равна
+
+    1,5 · 2,5² + (2,5 − 7)/4 =
+
+    = 1,5 · 6,25 + (−4,5/4) =
+
+    = 9,375 + (−1,125) =
+
+    = 9,375 − 1,125 = 8,25
+
+    а правая часть равна
+
+    (5 · 2,5 + 4)/2 = (12,5 + 4)/2 =
+
+    = 16,5/2 = 8,25
+  html: |
+    <p>Запишем смешанное число неправильной дробью: <math><semantics><mrow><mn>1</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">1\dfrac{1}{2}=\dfrac{3}{2}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>7</mn></mrow><mn>4</mn></mfrac></mstyle><mo>≥</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{3}{2}\cdot x^2+\dfrac{x-7}{4}\ge\dfrac{5x+4}{2}</annotation></semantics></math></p>
+    <p>Умножим обе части на положительное число <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo>≥</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">6x^2+x-7\ge2(5x+4)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo>≥</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">6x^2+x-7\ge10x+8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">6x^2-9x-15\ge0</annotation></semantics></math></p>
+    <p>Разделим обе части на положительное число <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, знак неравенства сохранится:</p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>5</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-3x-5\ge0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-3)^2-4\cdot2\cdot(-5)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>+</mo><mn>40</mn><mo>=</mo><mn>49</mn><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=9+40=49=7^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>−</mo><mn>7</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{3-7}{4}=\dfrac{-4}{4}=-1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>+</mo><mn>7</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{3+7}{4}=\dfrac{10}{4}=2{,}5</annotation></semantics></math></p>
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен <math><semantics><mrow><mn>2</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2&gt;0</annotation></semantics></math>, поэтому трёхчлен положителен левее <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> и правее <math><semantics><mn>2,5</mn><annotation encoding="application/x-tex">2{,}5</annotation></semantics></math>. Оба корня тоже подходят, так как знак нестрогий.</p>
+    <p><img src="images/reducible-inequalities-2-04-solution.png" alt="Закрашены точки −1 и 2,5. Выделены внешние лучи со знаками плюс, между точками минус."></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo form="postfix" stretchy="false">]</mo><mo>∪</mo><mo form="prefix" stretchy="false">[</mo><mn>2,5</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in(-\infty;-1]\cup[2{,}5;+\infty)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> левая часть равна</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn><mo>−</mo><mn>7</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{3}{2}\cdot(-1)^2+\dfrac{-1-7}{4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><mo>⋅</mo><mn>1</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>4</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{3}{2}\cdot1+\left(-\dfrac{8}{4}\right)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{3}{2}+(-2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><mo>−</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{3}{2}-2=-\dfrac{1}{2}</annotation></semantics></math></p>
+    <p>а правая часть равна</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>4</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn><mo>+</mo><mn>4</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{5\cdot(-1)+4}{2}=\dfrac{-5+4}{2}=-\dfrac{1}{2}</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x=2{,}5</annotation></semantics></math> запишем <math><semantics><mrow><mn>1</mn><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">1\frac{1}{2}=1{,}5</annotation></semantics></math>. Левая часть равна</p>
+    <p><math><semantics><mrow><mn>1,5</mn><mo>⋅</mo><msup><mn>2,5</mn><mn>2</mn></msup><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2,5</mn><mo>−</mo><mn>7</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">1{,}5\cdot2{,}5^2+\dfrac{2{,}5-7}{4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1,5</mn><mo>⋅</mo><mn>6,25</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4,5</mn><mn>4</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=1{,}5\cdot6{,}25+\left(-\dfrac{4{,}5}{4}\right)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9,375</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,125</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=9{,}375+(-1{,}125)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9,375</mn><mo>−</mo><mn>1,125</mn><mo>=</mo><mn>8,25</mn></mrow><annotation encoding="application/x-tex">=9{,}375-1{,}125=8{,}25</annotation></semantics></math></p>
+    <p>а правая часть равна</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mo>⋅</mo><mn>2,5</mn><mo>+</mo><mn>4</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>12,5</mn><mo>+</mo><mn>4</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{5\cdot2{,}5+4}{2}=\dfrac{12{,}5+4}{2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16,5</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>8,25</mn></mrow><annotation encoding="application/x-tex">=\dfrac{16{,}5}{2}=8{,}25</annotation></semantics></math></p>
+  images:
+  - file: images/reducible-inequalities-2-04-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: fractions-decimals
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory
+  hint:
+    text: Представь смешанное число неправильной дробью.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: clear-denominators
+  number: 175

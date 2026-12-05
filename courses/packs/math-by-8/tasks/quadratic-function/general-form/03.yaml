@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    График какой из функций — парабола с ветвями вниз?
+  html: |
+    <p>График какой из функций — парабола с ветвями вниз?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = −7x + 2x²
+    - id: 2
+      text: >-
+        y = 4 + 3x − x²
+      correct: true
+    - id: 3
+      text: >-
+        y = x² + 2x − 8
+    - id: 4
+      text: >-
+        y = 5 − 2x
+    - id: 5
+      text: >-
+        y = 6 − 5x + 0,5x²
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory
+  hint:
+    text: >-
+      Найди в каждой формуле старший коэффициент, где бы ни стояло его слагаемое. Вспомни, при каком его знаке ветви параболы направлены вниз.
+explanation:
+  text: |
+    Направление ветвей параболы задаёт знак старшего коэффициента a — числа при x², где бы ни стояло это слагаемое. Ветви направлены вниз, если a < 0.
+
+    В формуле y = 4 + 3x − x² слагаемое с x² записано последним:
+
+    a = −1 < 0
+
+    Поэтому график этой функции — парабола с ветвями вниз.
+
+    Ответ: Б. y = 4 + 3x − x².
+
+    Ошибки в других вариантах.
+
+    А: в формуле y = −7x + 2x² коэффициент при x равен −7. При x² коэффициент равен 2, поэтому ветви направлены вверх.
+
+    В: в формуле y = x² + 2x − 8 отрицателен свободный член, но a = 1 > 0, поэтому ветви направлены вверх.
+
+    Г: в формуле y = 5 − 2x нет слагаемого с x². Это линейная функция, её график — прямая, а не парабола.
+
+    Д: в формуле y = 6 − 5x + 0,5x² отрицателен коэффициент при x, но a = 0,5 > 0, поэтому ветви направлены вверх.
+  html: |
+    <p>Направление ветвей параболы задаёт знак старшего коэффициента <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> — числа при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, где бы ни стояло это слагаемое. Ветви направлены вниз, если <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math>.</p>
+    <p>В формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>4</mn><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=4+3x-x^2</annotation></semantics></math> слагаемое с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> записано последним:</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=-1&lt;0</annotation></semantics></math></p>
+    <p>Поэтому график этой функции — парабола с ветвями вниз.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>4</mn><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=4+3x-x^2</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-7x+2x^2</annotation></semantics></math> коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math>. При <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> коэффициент равен <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, поэтому ветви направлены вверх.</p>
+    <p>В: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y=x^2+2x-8</annotation></semantics></math> отрицателен свободный член, но <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=1&gt;0</annotation></semantics></math>, поэтому ветви направлены вверх.</p>
+    <p>Г: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>5</mn><mo>−</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y=5-2x</annotation></semantics></math> нет слагаемого с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>. Это линейная функция, её график — прямая, а не парабола.</p>
+    <p>Д: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=6-5x+0{,}5x^2</annotation></semantics></math> отрицателен коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, но <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>0,5</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0{,}5&gt;0</annotation></semantics></math>, поэтому ветви направлены вверх.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 34
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'branches-direction'

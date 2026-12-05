@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Найди сумму углов выпуклого 23-угольника.
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3600°
+    - id: 2
+      text: >-
+        3780°
+      correct: true
+    - id: 3
+      text: >-
+        3960°
+    - id: 4
+      text: >-
+        4138°
+    - id: 5
+      text: >-
+        4140°
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+learning:
+  hint:
+    text: >-
+      Рисовать 23 стороны не нужно: подставь число сторон в формулу суммы углов выпуклого многоугольника.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory
+explanation:
+  text: |
+    Сумма углов выпуклого n-угольника равна 180° · (n − 2). Здесь n = 23:
+
+    180° · (n − 2) = 180° · (23 − 2) =
+
+    = 180° · 21 =
+
+    = 180° · 20 + 180° · 1 =
+
+    = 3600° + 180° = 3780°
+
+    Ответ: Б. 3780°.
+  html: |
+    <p>Сумма углов выпуклого <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольника равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)</annotation></semantics></math>. Здесь <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">n=23</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>23</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)=180^\circ\cdot(23-2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mn>21</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=180^\circ\cdot21=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mn>20</mn><mo>+</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mn>1</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=180^\circ\cdot20+180^\circ\cdot1=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>3600</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>3780</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">=3600^\circ+180^\circ=3780^\circ</annotation></semantics></math></p>
+    <p>Ответ: Б. 3780°.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 2
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'angle-sum'

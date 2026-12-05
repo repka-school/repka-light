@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Даны функции g(x) = |3x − 0,09| и f(x) = √x. Найди f(g(−1,44)).
+  html: |
+    <p>Даны функции <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>|</mi><mn>3</mn><mi>x</mi><mo>−</mo><mn>0,09</mn><mi>|</mi></mrow><annotation encoding="application/x-tex">g(x)=|3x-0{,}09|</annotation></semantics></math> и <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">f(x)=\sqrt{x}</annotation></semantics></math>. Найди <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,44</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(g(-1{,}44))</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      4,41
+  - id: 2
+    text: >-
+      −2,1
+  - id: 3
+    text: >-
+      2,1
+    correct: true
+  - id: 4
+    text: >-
+      0,21
+  - id: 5
+    text: >-
+      не определено
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: function-composition
+- subject: math
+  concept: absolute-value
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:roots:root-properties-4:theory-open
+  - math-by-8:roots:arithmetic-root:theory-extract
+  hint:
+    text: >-
+      Начни с функции во внутренних скобках. Какое число после вычисления модуля попадёт под корень?
+explanation:
+  text: |
+    В записи f(g(−1,44)) аргументом внешней функции служит значение g. Сначала вычислим выражение под модулем:
+
+    3 · (−1,44) − 0,09 = −4,32 − 0,09 = −4,41
+
+    g(−1,44) = |−4,41| = 4,41
+
+    Теперь аргумент корня положителен:
+
+    f(4,41) = √4,41 = 2,1
+
+    Проверка: 2,1² = 4,41.
+
+    Ответ: В. 2,1.
+  html: |
+    <p>В записи <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,44</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(g(-1{,}44))</annotation></semantics></math> аргументом внешней функции служит значение <math><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>. Сначала вычислим выражение под модулем:</p>
+    <p><math><semantics><mrow><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,44</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>0,09</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4,32</mn><mo>−</mo><mn>0,09</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4,41</mn></mrow><annotation encoding="application/x-tex">3\cdot(-1{,}44)-0{,}09=-4{,}32-0{,}09=-4{,}41</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,44</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>|</mi><mo>−</mo><mn>4,41</mn><mi>|</mi><mo>=</mo><mn>4,41</mn></mrow><annotation encoding="application/x-tex">g(-1{,}44)=|-4{,}41|=4{,}41</annotation></semantics></math></p>
+    <p>Теперь аргумент корня положителен:</p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4,41</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mn>4,41</mn></msqrt><mo>=</mo><mn>2,1</mn></mrow><annotation encoding="application/x-tex">f(4{,}41)=\sqrt{4{,}41}=2{,}1</annotation></semantics></math></p>
+    <p>Проверка: <math><semantics><mrow><msup><mn>2,1</mn><mn>2</mn></msup><mo>=</mo><mn>4,41</mn></mrow><annotation encoding="application/x-tex">2{,}1^2=4{,}41</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mn>2,1</mn><annotation encoding="application/x-tex">2{,}1</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 75
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-abs-composition

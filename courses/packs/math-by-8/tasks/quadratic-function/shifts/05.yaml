@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    На сколько единиц и в какую сторону нужно сдвинуть график функции y = −0,5x², чтобы получить график функции y = −0,5(x + 6)²?
+  html: |
+    <p>На сколько единиц и в какую сторону нужно сдвинуть график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-0{,}5x^2</annotation></semantics></math>, чтобы получить график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-0{,}5(x+6)^2</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        На 6 единиц вправо
+    - id: 2
+      text: >-
+        На 6 единиц влево
+      correct: true
+    - id: 3
+      text: >-
+        На 6 единиц вверх
+    - id: 4
+      text: >-
+        На 18 единиц вниз
+    - id: 5
+      text: >-
+        На 6 единиц вниз
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: quadratic-function
+learning:
+  hint:
+    text: >-
+      Запиши выражение в скобке в виде x − m и найди m. Вспомни, в какую сторону сдвигается парабола при таком знаке m.
+explanation:
+  text: |
+    Запишем формулу в виде y = a(x − m)²:
+
+    x + 6 = x − (−6)
+
+    Значит, m = −6.
+
+    Функция y = −0,5x² принимает значение 0 при x = 0, а функция y = −0,5(x + 6)² — при x = −6:
+
+    −0,5 · (−6 + 6)² = −0,5 · 0² = 0
+
+    Так как m = −6 < 0, график сдвигается вдоль оси Ox влево на |m| = 6 единиц: вершина (0; 0) переходит в точку (−6; 0).
+
+    Ответ: Б. На 6 единиц влево.
+  html: |
+    <p>Запишем формулу в виде <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=a(x-m)^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo><mi>x</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x+6=x-(-6)</annotation></semantics></math></p>
+    <p>Значит, <math><semantics><mrow><mi>m</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">m=-6</annotation></semantics></math>.</p>
+    <p>Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-0{,}5x^2</annotation></semantics></math> принимает значение 0 при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>, а функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-0{,}5(x+6)^2</annotation></semantics></math> — при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-0{,}5\cdot(-6+6)^2=-0{,}5\cdot0^2=0</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>m</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=-6&lt;0</annotation></semantics></math>, график сдвигается вдоль оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> влево на <math><semantics><mrow><mi>|</mi><mi>m</mi><mi>|</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">|m|=6</annotation></semantics></math> единиц: вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,0)</annotation></semantics></math> переходит в точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-6;\,0)</annotation></semantics></math>.</p>
+    <p>Ответ: Б. На 6 единиц влево.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 20
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'shift-describe'

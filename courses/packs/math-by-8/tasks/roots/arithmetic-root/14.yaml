@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    Известно, что √2209 = 47. Найди значение выражения √(22 090 000).
+  html: |
+    <p>Известно, что <math><semantics><mrow><msqrt><mn>2209</mn></msqrt><mo>=</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">\sqrt{2209}=47</annotation></semantics></math>. Найди значение выражения <math><semantics><msqrt><mrow><mn>22</mn><mspace width="0.1667em"></mspace><mn>090</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{22\,090\,000}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        470 000
+    - id: 2
+      text: >-
+        470
+    - id: 3
+      text: >-
+        4700
+      correct: true
+    - id: 4
+      text: >-
+        0,47
+    - id: 5
+      text: >-
+        47 000
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Сравни подкоренное число с 2209: во сколько раз оно больше? Во сколько раз нужно увеличить число, чтобы его квадрат вырос во столько же раз?
+explanation:
+  text: |
+    Подкоренное число больше 2209 в 10 000 раз:
+
+    22 090 000 = 2209 · 10 000
+
+    Если число умножить на 100, его квадрат умножится на 100² = 10 000. Поэтому возьмём 47 · 100 = 4700:
+
+    4700² = 47² · 100² =
+
+    = 2209 · 10 000 = 22 090 000
+
+    Так как 4700 ≥ 0 и 4700² = 22 090 000, по определению √(22 090 000) = 4700.
+
+    Ответ: В. 4700.
+  html: |
+    <p>Подкоренное число больше 2209 в 10 000 раз:</p>
+    <p><math><semantics><mrow><mn>22</mn><mspace width="0.1667em"></mspace><mn>090</mn><mspace width="0.1667em"></mspace><mn>000</mn><mo>=</mo><mn>2209</mn><mo>⋅</mo><mn>10</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">22\,090\,000=2209\cdot10\,000</annotation></semantics></math></p>
+    <p>Если число умножить на 100, его квадрат умножится на <math><semantics><mrow><msup><mn>100</mn><mn>2</mn></msup><mo>=</mo><mn>10</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">100^2=10\,000</annotation></semantics></math>. Поэтому возьмём <math><semantics><mrow><mn>47</mn><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>4700</mn></mrow><annotation encoding="application/x-tex">47\cdot100=4700</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mn>4700</mn><mn>2</mn></msup><mo>=</mo><msup><mn>47</mn><mn>2</mn></msup><mo>⋅</mo><msup><mn>100</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">4700^2=47^2\cdot100^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2209</mn><mo>⋅</mo><mn>10</mn><mspace width="0.1667em"></mspace><mn>000</mn><mo>=</mo><mn>22</mn><mspace width="0.1667em"></mspace><mn>090</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">=2209\cdot10\,000=22\,090\,000</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>4700</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4700\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>4700</mn><mn>2</mn></msup><mo>=</mo><mn>22</mn><mspace width="0.1667em"></mspace><mn>090</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">4700^2=22\,090\,000</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mrow><mn>22</mn><mspace width="0.1667em"></mspace><mn>090</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow></msqrt><mo>=</mo><mn>4700</mn></mrow><annotation encoding="application/x-tex">\sqrt{22\,090\,000}=4700</annotation></semantics></math>.</p>
+    <p>Ответ: В. 4700.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 29
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'root-scale-100'

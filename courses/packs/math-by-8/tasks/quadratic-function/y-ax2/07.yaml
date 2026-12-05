@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    На рисунке — графики пяти функций вида y = ax². Какая из парабол — график функции y = −(1/3)x²?
+
+    Клетчатая координатная плоскость, клетка — единица. Пять парабол с вершиной в начале координат, номер каждой, обведённый кружком, стоит у обоих концов. Засечки 1 подписаны на обеих осях. Ветви вверх: парабола 1 проходит через точку (1; 3), парабола 4 — через точку (3; 3). Ветви вниз: парабола 2 проходит через точку (3; −3), парабола 3 — через точку (1; −3), парабола 5 — через точку (2; −4).
+  html: |
+    <p>На рисунке — графики пяти функций вида <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=ax^2</annotation></semantics></math>. Какая из парабол — график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-\frac{1}{3}x^2</annotation></semantics></math>?</p>
+    <p><img src="images/y-ax2-family-question.png" alt="Клетчатая координатная плоскость, клетка — единица. Пять парабол с вершиной в начале координат, номер каждой, обведённый кружком, стоит у обоих концов. Засечки 1 подписаны на обеих осях. Ветви вверх: парабола 1 проходит через точку (1; 3), парабола 4 — через точку (3; 3). Ветви вниз: парабола 2 проходит через точку (3; −3), парабола 3 — через точку (1; −3), парабола 5 — через точку (2; −4)."></p>
+  images:
+    - file: images/y-ax2-family-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Парабола 1
+    - id: 2
+      text: >-
+        Парабола 2
+      correct: true
+    - id: 3
+      text: >-
+        Парабола 3
+    - id: 4
+      text: >-
+        Парабола 4
+    - id: 5
+      text: >-
+        Парабола 5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Знак коэффициента a показывает, куда направлены ветви. Чтобы выбрать среди оставшихся парабол, найди значение функции при удобном x и отыщи эту точку на рисунке.
+explanation:
+  text: |
+    Коэффициент a = −1/3 отрицателен, поэтому ветви параболы направлены вниз. Вниз направлены ветви парабол 2, 3 и 5.
+
+    Чтобы выбрать из них, найдём точку графика с целыми координатами. Подставим x = 3:
+
+    y = −(1/3) · 3² = −(1/3) · 9 = −3
+
+    Через точку (3; −3) из трёх парабол проходит только парабола 2.
+
+    Те же пять парабол. Парабола 2 выделена цветом, на ней отмечена точка (3; −3).
+
+    Ответ: Б. Парабола 2.
+  html: |
+    <p>Коэффициент <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">a=-\frac{1}{3}</annotation></semantics></math> отрицателен, поэтому ветви параболы направлены вниз. Вниз направлены ветви парабол 2, 3 и 5.</p>
+    <p>Чтобы выбрать из них, найдём точку графика с целыми координатами. Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><mn>9</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y=-\dfrac{1}{3}\cdot3^2=-\dfrac{1}{3}\cdot9=-3</annotation></semantics></math></p>
+    <p>Через точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3;\,-3)</annotation></semantics></math> из трёх парабол проходит только парабола 2.</p>
+    <p><img src="images/y-ax2-family-solution.png" alt="Те же пять парабол. Парабола 2 выделена цветом, на ней отмечена точка (3; −3)."></p>
+    <p>Ответ: Б. Парабола 2.</p>
+  images:
+    - file: images/y-ax2-family-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 7
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'family-ax2'

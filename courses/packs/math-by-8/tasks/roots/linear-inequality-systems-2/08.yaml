@@ -1,0 +1,119 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств.
+
+    (x − 5)/3 − (x + 1)/6 ≥ −2 и 8x − 13 < 5x + 5
+  html: '<p>Реши систему неравенств.</p>
+
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>5</mn></mrow><mn>3</mn></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mn>6</mn></mfrac></mstyle><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>8</mn><mi>x</mi><mo>−</mo><mn>13</mn><mo>&lt;</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}\dfrac{x-5}{3}-\dfrac{x+1}{6}\ge-2\\8x-13&lt;5x+5\end{cases}</annotation></semantics></math></p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−1; 6)'
+    correct: true
+  - id: 2
+    text: '[−3; 6)'
+  - id: 3
+    text: '[−6; 6)'
+  - id: 4
+    text: (−1; 6)
+  - id: 5
+    text: '[−1; 6]'
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Подбери общий положительный знаменатель дробей и умножь на него обе части первого неравенства.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory-integers
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    Умножим обе части первого неравенства на общий знаменатель 6. Он положителен, поэтому знак сохранится.
+
+    2(x − 5) − (x + 1) ≥ −12
+
+    2x − 10 − x − 1 ≥ −12
+
+    x − 11 ≥ −12
+
+    x ≥ −1
+
+    Во втором неравенстве:
+
+    8x − 5x < 5 + 13
+
+    3x < 18
+
+    x < 6
+
+    Штриховка идёт вправо от закрашенной точки −1 и влево от пустого кружка 6.
+
+    Штриховки перекрываются от −1 до 6. Левую границу берём, правую исключаем.
+
+    Ответ: А. [−1; 6).
+
+    Проверка: проверим левый конец x = −1 в исходной системе.
+
+    (−1 − 5)/3 − (−1 + 1)/6 ≥ −2
+
+    −2 ≥ −2
+
+    8 · (−1) − 13 < 5 · (−1) + 5
+
+    −21 < 0
+  html: '<p>Умножим обе части первого неравенства на общий знаменатель <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>. Он положителен, поэтому знак сохранится.</p>
+
+    <p><math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">2(x-5)-(x+1)\ge-12</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>−</mo><mn>10</mn><mo>−</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">2x-10-x-1\ge-12</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>−</mo><mn>11</mn><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x-11\ge-12</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x\ge-1</annotation></semantics></math></p>
+
+    <p>Во втором неравенстве:</p>
+
+    <p><math><semantics><mrow><mn>8</mn><mi>x</mi><mo>−</mo><mn>5</mn><mi>x</mi><mo>&lt;</mo><mn>5</mn><mo>+</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">8x-5x&lt;5+13</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">3x&lt;18</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x&lt;6</annotation></semantics></math></p>
+
+    <p><img src="images/linear-inequality-systems-2-08-solution.png" alt="Штриховка идёт вправо от закрашенной точки
+    −1 и влево от пустого кружка 6."></p>
+
+    <p>Штриховки перекрываются от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> до <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>. Левую границу берём, правую исключаем.</p>
+
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>6</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-1;\,6)</annotation></semantics></math>.</p>
+
+    <p>Проверка: проверим левый конец <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> в исходной системе.</p>
+
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn><mo>−</mo><mn>5</mn></mrow><mn>3</mn></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn><mo>+</mo><mn>1</mn></mrow><mn>6</mn></mfrac></mstyle><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\dfrac{-1-5}{3}-\dfrac{-1+1}{6}\ge-2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2\ge-2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>8</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>13</mn><mo>&lt;</mo><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">8\cdot(-1)-13&lt;5\cdot(-1)+5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>21</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-21&lt;0</annotation></semantics></math></p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-2-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-fractions
+  number: 288

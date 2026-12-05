@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Внеси множитель под знак корня: (t − 1)√(1 − t).
+  html: |
+    <p>Внеси множитель под знак корня: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mi>t</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">(t-1)\sqrt{1-t}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √((1 − t)³)
+    - id: 2
+      text: >-
+        −√((1 − t)²)
+    - id: 3
+      text: >-
+        √((t − 1)³)
+    - id: 4
+      text: >-
+        −√((1 − t)³)
+      correct: true
+    - id: 5
+      text: >-
+        −√((t − 1)³)
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+  - subject: math
+    concept: linear-inequalities
+learning:
+  hint:
+    text: >-
+      Узнай знак множителя из того, что подкоренное выражение не бывает отрицательным. Сравни множитель с двучленом под корнем.
+explanation:
+  text: |
+    Корень имеет смысл, только если 1 − t ≥ 0, то есть t ≤ 1.
+
+    При t = 1 выражение равно нулю, а при t < 1 множитель t − 1 отрицателен, и минус остаётся перед корнем. Множитель противоположен подкоренному двучлену: t − 1 = −(1 − t).
+
+    (t − 1)√(1 − t) = −(1 − t)√(1 − t) =
+
+    = −√((1 − t)²(1 − t)) =
+
+    = −√((1 − t)³)
+
+    Ответ: Г. −√((1 − t)³).
+
+    Проверка: квадрат выражения ((t − 1)√(1 − t))² = (t − 1)²(1 − t) = (1 − t)²(1 − t) = (1 − t)³, а квадрат ответа (−√((1 − t)³))² = (1 − t)³. При t = 1 выражение и ответ равны нулю, а при t < 1 оба отрицательны; квадраты у них равны, значит, они равны.
+  html: |
+    <p>Корень имеет смысл, только если <math><semantics><mrow><mn>1</mn><mo>−</mo><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1-t\ge0</annotation></semantics></math>, то есть <math><semantics><mrow><mi>t</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t\le1</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=1</annotation></semantics></math> выражение равно нулю, а при <math><semantics><mrow><mi>t</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t&lt;1</annotation></semantics></math> множитель <math><semantics><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t-1</annotation></semantics></math> отрицателен, и минус остаётся перед корнем. Множитель противоположен подкоренному двучлену: <math><semantics><mrow><mi>t</mi><mo>−</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">t-1=-(1-t)</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mi>t</mi></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mi>t</mi></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(t-1)\sqrt{1-t}=-(1-t)\sqrt{1-t}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=-\sqrt{(1-t)^2(1-t)}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{(1-t)^3}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{(1-t)^3}</annotation></semantics></math>.</p>
+    <p>Проверка: квадрат выражения <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mi>t</mi></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">((t-1)\sqrt{1-t})^2=(t-1)^2(1-t)=(1-t)^2(1-t)=(1-t)^3</annotation></semantics></math>, а квадрат ответа <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">(-\sqrt{(1-t)^3})^2=(1-t)^3</annotation></semantics></math>. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=1</annotation></semantics></math> выражение и ответ равны нулю, а при <math><semantics><mrow><mi>t</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t&lt;1</annotation></semantics></math> оба отрицательны; квадраты у них равны, значит, они равны.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 148
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'bring-in-domain'

@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Для гирлянды шьют флажки высотой 27 см. Верхняя часть флажка — квадрат со стороной x см, нижняя — треугольник, основанием которого служит сторона квадрата. Сторону квадрата выбирают от 6 до 15 см включительно. Какой формулой можно вычислить площадь треугольной части в квадратных сантиметрах по длине стороны квадрата x?
+
+    Флажок состоит из квадрата и треугольника под ним. Их общая сторона длиной x см отмечена штриховой линией. Справа показана вся высота флажка, 27 см.
+  html: |
+    <p>Для гирлянды шьют флажки высотой <math><semantics><mn>27</mn><annotation encoding="application/x-tex">27</annotation></semantics></math> см. Верхняя часть флажка — квадрат со стороной <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см, нижняя — треугольник, основанием которого служит сторона квадрата. Сторону квадрата выбирают от <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> до <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math> см включительно. Какой формулой можно вычислить площадь треугольной части в квадратных сантиметрах по длине стороны квадрата <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>?</p>
+    <p><img src="images/extremum-models-03-question.png" alt="Флажок состоит из квадрата и треугольника под ним. Их общая сторона длиной x см отмечена штриховой линией. Справа показана вся высота флажка, 27 см."></p>
+  images:
+  - file: images/extremum-models-03-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 0,5x(27 + x)
+  - id: 2
+    text: x(27 − x)
+  - id: 3
+    text: 0,5x(27 − 2x)
+  - id: 4
+    text: 0,5(27 − x)²
+  - id: 5
+    text: 0,5x(27 − x)
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-function:extremum-models:theory
+  hint:
+    text: 'Посмотри на чертёж: какая часть общей высоты флажка приходится на треугольник?'
+explanation:
+  text: |
+    Основание треугольника равно x см. Квадрат занимает x см общей высоты, поэтому высота треугольника равна 27 − x см. Она положительна даже при наибольшей стороне квадрата: 27 − 15 = 12.
+
+    Площадь треугольника равна половине произведения основания на высоту:
+
+    S = 0,5x(27 − x)
+
+    Ответ: Д. 0,5x(27 − x).
+
+    Проверка: при стороне квадрата 9 см высота треугольника равна 18 см. Его площадь равна 9 · 18 : 2 = 81 см². По формуле 0,5 · 9 · (27 − 9) = 81.
+  html: |
+    <p>Основание треугольника равно <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см. Квадрат занимает <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см общей высоты, поэтому высота треугольника равна <math><semantics><mrow><mn>27</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">27-x</annotation></semantics></math> см. Она положительна даже при наибольшей стороне квадрата: <math><semantics><mrow><mn>27</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">27-15=12</annotation></semantics></math>.</p>
+    <p>Площадь треугольника равна половине произведения основания на высоту:</p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><mn>0,5</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>27</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">S=0{,}5x(27-x)</annotation></semantics></math></p>
+    <p><strong>Ответ:</strong> Д. <math><semantics><mrow><mn>0,5</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>27</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">0{,}5x(27-x)</annotation></semantics></math>.</p>
+    <p>Проверка: при стороне квадрата <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> см высота треугольника равна <math><semantics><mn>18</mn><annotation encoding="application/x-tex">18</annotation></semantics></math> см. Его площадь равна <math><semantics><mrow><mn>9</mn><mo>⋅</mo><mn>18</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">9\cdot18:2=81</annotation></semantics></math> см². По формуле <math><semantics><mrow><mn>0,5</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>27</mn><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">0{,}5\cdot9\cdot(27-9)=81</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 134
+  extra:
+    topic: quadratic-function
+    lesson: extremum-models
+    type: extremum-word

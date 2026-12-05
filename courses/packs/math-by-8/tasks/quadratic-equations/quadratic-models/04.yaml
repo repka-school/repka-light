@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |-
+    В протоколе игры указали сумму очков двух команд — 41. Произведение их результатов равно 378. Какие два результата были у команд?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      18 и 21
+  - id: 2
+    text: >-
+      14 и 27
+    correct: true
+  - id: 3
+    text: >-
+      20 и 21
+  - id: 4
+    text: >-
+      14 и 55
+  - id: 5
+    text: >-
+      41 и 378
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models:theory
+  hint:
+    text: |-
+      Обозначь результат одной команды буквой. Сколько из общего числа очков тогда остаётся другой?
+explanation:
+  text: |
+    Пусть одна команда набрала x очков. Тогда другая набрала 41 − x очков.
+
+    По условию произведение результатов равно 378:
+
+    x(41 − x) = 378
+
+    41x − x² = 378
+
+    x² − 41x + 378 = 0
+
+    D = (−41)² − 4 · 1 · 378 =
+
+    = 1681 − 1512 = 169 = 13²
+
+    x₁ = (41 − 13)/2 = 14
+
+    x₂ = (41 + 13)/2 = 27
+
+    При x = 14 у другой команды 41 − 14 = 27 очков, при x = 27 — 41 − 27 = 14. Оба корня дают одну пару результатов.
+
+    Ответ: Б. 14 и 27 очков.
+
+    Проверка: 14 + 27 = 41, 14 · 27 = 378.
+  html: |
+    <p>Пусть одна команда набрала <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> очков. Тогда другая набрала <math><semantics><mrow><mn>41</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">41-x</annotation></semantics></math> очков.</p>
+    <p>По условию произведение результатов равно 378:</p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>41</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>378</mn></mrow><annotation encoding="application/x-tex">x(41-x)=378</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>41</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>378</mn></mrow><annotation encoding="application/x-tex">41x-x^2=378</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>41</mn><mi>x</mi><mo>+</mo><mn>378</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-41x+378=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>41</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>378</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-41)^2-4\cdot1\cdot378=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1681</mn><mo>−</mo><mn>1512</mn><mo>=</mo><mn>169</mn><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=1681-1512=169=13^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>41</mn><mo>−</mo><mn>13</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{41-13}{2}=14</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>41</mn><mo>+</mo><mn>13</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{41+13}{2}=27</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x=14</annotation></semantics></math> у другой команды <math><semantics><mrow><mn>41</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">41-14=27</annotation></semantics></math> очков, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">x=27</annotation></semantics></math> — <math><semantics><mrow><mn>41</mn><mo>−</mo><mn>27</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">41-27=14</annotation></semantics></math>. Оба корня дают одну пару результатов.</p>
+    <p>Ответ: Б. 14 и 27 очков.</p>
+    <p>Проверка: <math><semantics><mrow><mn>14</mn><mo>+</mo><mn>27</mn><mo>=</mo><mn>41</mn></mrow><annotation encoding="application/x-tex">14+27=41</annotation></semantics></math>, <math><semantics><mrow><mn>14</mn><mo>⋅</mo><mn>27</mn><mo>=</mo><mn>378</mn></mrow><annotation encoding="application/x-tex">14\cdot27=378</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 116
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+    type: sum-product

@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √6 · √12 · √18.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><mn>6</mn></msqrt><mo>⋅</mo><msqrt><mn>12</mn></msqrt><mo>⋅</mo><msqrt><mn>18</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{6}\cdot\sqrt{12}\cdot\sqrt{18}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        6
+    - id: 2
+      text: >-
+        36
+      correct: true
+    - id: 3
+      text: >-
+        1296
+    - id: 4
+      text: >-
+        34
+    - id: 5
+      text: >-
+        24
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Собери все три корня под один знак корня. Перемножать числа под корнем не спеши: разложи 12 на множители и поищи среди множителей одинаковые.
+explanation:
+  text: |
+    Все три подкоренных числа неотрицательны, поэтому произведение корней равно корню из произведения.
+
+    √6 · √12 · √18 =
+
+    = √(6 · 12 · 18) =
+
+    Запишем 12 как 6 · 2:
+
+    = √(6 · 6 · 2 · 18) =
+
+    Перемножим множители парами: 6 · 6 = 36 и 2 · 18 = 36:
+
+    = √(36 · 36) =
+
+    Корень из произведения равен произведению корней:
+
+    = √36 · √36 = 6 · 6 = 36
+
+    Ответ: Б. 36.
+  html: |
+    <p>Все три подкоренных числа неотрицательны, поэтому произведение корней равно корню из произведения.</p>
+    <p><math><semantics><mrow><msqrt><mn>6</mn></msqrt><mo>⋅</mo><msqrt><mn>12</mn></msqrt><mo>⋅</mo><msqrt><mn>18</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{6}\cdot\sqrt{12}\cdot\sqrt{18}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>6</mn><mo>⋅</mo><mn>12</mn><mo>⋅</mo><mn>18</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{6\cdot12\cdot18}=</annotation></semantics></math></p>
+    <p>Запишем 12 как <math><semantics><mrow><mn>6</mn><mo>⋅</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">6\cdot2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>6</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>18</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{6\cdot6\cdot2\cdot18}=</annotation></semantics></math></p>
+    <p>Перемножим множители парами: <math><semantics><mrow><mn>6</mn><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">6\cdot6=36</annotation></semantics></math> и <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>18</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">2\cdot18=36</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>36</mn><mo>⋅</mo><mn>36</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{36\cdot36}=</annotation></semantics></math></p>
+    <p>Корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>36</mn></msqrt><mo>⋅</mo><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">=\sqrt{36}\cdot\sqrt{36}=6\cdot6=36</annotation></semantics></math></p>
+    <p>Ответ: Б. 36.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 73
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'roots-product-merge'

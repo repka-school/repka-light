@@ -1,0 +1,64 @@
+status: active
+question:
+  text: Мелодия и звонок вместе должны длиться не больше 18 с. Звонок длится 2,5 с, а мелодия — не меньше 9 с. Какие значения в секундах может принимать длительность мелодии?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [9; 15,5]
+    correct: true
+  - id: 2
+    text: >-
+      (9; 15,5]
+  - id: 3
+    text: >-
+      [9; 18]
+  - id: 4
+    text: >-
+      [9; 20,5]
+  - id: 5
+    text: >-
+      [9; 15,5)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Вычти время звонка из общего запаса времени.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory-cases
+explanation:
+  text: |
+    Оставим в общем времени место для звонка.
+
+    Что звучит | Длительность, с
+    Мелодия | Не меньше 9
+    Звонок | 2,5
+    Вместе | Не больше 18
+
+    На мелодию останется не больше 18 − 2,5 = 15,5 с.
+
+    Нижний предел 9 с и верхний предел 15,5 с допустимы. Оба конца отрезка включим.
+
+    Ответ: А. [9; 15,5] с.
+
+    Проверка: при самой длинной мелодии общее время равно 15,5 + 2,5 = 18 с.
+  html: |
+    <p>Оставим в общем времени место для звонка.</p>
+    <table><tr><th>Что звучит</th><th>Длительность, с</th></tr><tr><td>Мелодия</td><td>Не меньше 9</td></tr><tr><td>Звонок</td><td>2,5</td></tr><tr><td>Вместе</td><td>Не больше 18</td></tr></table>
+    <p>На мелодию останется не больше <math><semantics><mrow><mn>18</mn><mo>−</mo><mn>2,5</mn><mo>=</mo><mn>15,5</mn></mrow><annotation encoding="application/x-tex">18-2{,}5=15{,}5</annotation></semantics></math> с.</p>
+    <p>Нижний предел <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> с и верхний предел <math><semantics><mn>15,5</mn><annotation encoding="application/x-tex">15{,}5</annotation></semantics></math> с допустимы. Оба конца отрезка включим.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>9</mn><mo separator="true">;</mo><mn>15,5</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[9;15{,}5]</annotation></semantics></math> с.</p>
+    <p>Проверка: при самой длинной мелодии общее время равно <math><semantics><mrow><mn>15,5</mn><mo>+</mo><mn>2,5</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">15{,}5+2{,}5=18</annotation></semantics></math> с.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: word-two-bounds
+  number: 278

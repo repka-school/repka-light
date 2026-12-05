@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Представь x² − 12x + 23 в виде (x − m)² + n.
+  html: |
+    <p>Представь <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">x^2-12x+23</annotation></semantics></math> в виде <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">(x-m)^2+n</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (x − 6)² − 13
+      correct: true
+    - id: 2
+      text: >-
+        (x + 6)² − 13
+    - id: 3
+      text: >-
+        (x − 6)² + 23
+    - id: 4
+      text: >-
+        (x − 12)² − 121
+    - id: 5
+      text: >-
+        (x − 6)² + 59
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory
+  hint:
+    text: |
+      В квадрате (x − m)² средний член равен −2mx. Сравни его с −12x в трёхчлене.
+    html: |
+      <p>В квадрате <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(x-m)^2</annotation></semantics></math> средний член равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>m</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">-2mx</annotation></semantics></math>. Сравни его с <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">-12x</annotation></semantics></math> в трёхчлене.</p>
+explanation:
+  text: |
+    В квадрате разности среднее слагаемое равно −2 · x · 6 = −12x. Дополним первые два слагаемых до квадрата:
+
+    x² − 12x + 23 =
+
+    = (x² − 12x + 36) − 36 + 23 =
+
+    = (x − 6)² − 13
+
+    Ответ: А. (x − 6)² − 13.
+
+    Проверка: (x − 6)² − 13 = x² − 12x + 36 − 13 = x² − 12x + 23.
+  html: |
+    <p>В квадрате разности среднее слагаемое равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mi>x</mi><mo>⋅</mo><mn>6</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">-2\cdot x\cdot6=-12x</annotation></semantics></math>. Дополним первые два слагаемых до квадрата:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>23</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2-12x+23=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>36</mn><mo>+</mo><mn>23</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=(x^2-12x+36)-36+23=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">=(x-6)^2-13</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">(x-6)^2-13</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>13</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn><mo>−</mo><mn>13</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">(x-6)^2-13=x^2-12x+36-13=x^2-12x+23</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: complete-square-vertex
+  number: 49

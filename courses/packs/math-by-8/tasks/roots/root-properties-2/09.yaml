@@ -1,0 +1,122 @@
+status: active
+question:
+  text: |
+    Выбери все пары взаимно обратных чисел.
+  html: |
+    <p>Выбери все пары взаимно обратных чисел.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        4√6 и −4√6
+    - id: 2
+      text: >-
+        √10 и (√10)/10
+      correct: true
+    - id: 3
+      text: >-
+        √11 и 1/11
+    - id: 4
+      text: >-
+        √148 и (√333)/222
+      correct: true
+    - id: 5
+      text: >-
+        2√5 и (√5)/10
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Для каждой пары найди произведение чисел и сравни его с единицей.
+explanation:
+  text: |
+    Два числа взаимно обратны, если их произведение равно 1.
+
+    Пара Б:
+
+    √10 · ((√10)/10) = (√10)²/10 =
+
+    = 10/10 = 1
+
+    Произведение равно 1, пара Б взаимно обратна.
+
+    Пара Г: корни соберём под один корень.
+
+    √148 · ((√333)/222) =
+
+    = (√(148 · 333))/222 =
+
+    Разложим на множители: 148 = 4 · 37 и 333 = 9 · 37.
+
+    = (√(4 · 37 · 9 · 37))/222 =
+
+    Перемножим 4 · 9 = 36:
+
+    = (√(36 · 37 · 37))/222 =
+
+    Корень из произведения равен произведению корней:
+
+    = (√36 · √(37 · 37))/222 =
+
+    По определению √(37 · 37) = 37: число 37 неотрицательно, и его квадрат равен 37 · 37.
+
+    = (6 · 37)/222 = 222/222 = 1
+
+    Произведение равно 1, пара Г взаимно обратна.
+
+    Пара Д:
+
+    2√5 · ((√5)/10) = (2 · (√5)²)/10 =
+
+    = (2 · 5)/10 = 10/10 = 1
+
+    Произведение равно 1, пара Д взаимно обратна.
+
+    Ответ: Б, Г, Д.
+
+    Ошибки в других вариантах.
+
+    А: 4√6 · (−4√6) = −16 · (√6)² = −16 · 6 = −96. Числа 4√6 и −4√6 противоположные: их сумма равна нулю, а произведение равно −96, а не 1.
+
+    В: √11 · (1/11) = (√11)/11. Возведём эту дробь в квадрат: ((√11)/11)² = (√11)²/(11²) = 11/121 = 1/11. Квадрат единицы равен 1, а не 1/11. Значит, дробь не равна 1, и произведение не равно 1. Число 1/11 обратно числу 11, а не числу √11.
+  html: |
+    <p>Два числа взаимно обратны, если их произведение равно 1.</p>
+    <p>Пара Б:</p>
+    <p><math><semantics><mrow><msqrt><mn>10</mn></msqrt><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>10</mn></msqrt><mn>10</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>10</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mn>10</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{10}\cdot\dfrac{\sqrt{10}}{10}=\dfrac{(\sqrt{10})^2}{10}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>10</mn></mfrac></mstyle><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">=\dfrac{10}{10}=1</annotation></semantics></math></p>
+    <p>Произведение равно 1, пара Б взаимно обратна.</p>
+    <p>Пара Г: корни соберём под один корень.</p>
+    <p><math><semantics><mrow><msqrt><mn>148</mn></msqrt><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>333</mn></msqrt><mn>222</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{148}\cdot\dfrac{\sqrt{333}}{222}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mrow><mn>148</mn><mo>⋅</mo><mn>333</mn></mrow></msqrt><mn>222</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{\sqrt{148\cdot333}}{222}=</annotation></semantics></math></p>
+    <p>Разложим на множители: <math><semantics><mrow><mn>148</mn><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">148=4\cdot37</annotation></semantics></math> и <math><semantics><mrow><mn>333</mn><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">333=9\cdot37</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>37</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>37</mn></mrow></msqrt><mn>222</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{\sqrt{4\cdot37\cdot9\cdot37}}{222}=</annotation></semantics></math></p>
+    <p>Перемножим <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">4\cdot9=36</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mrow><mn>36</mn><mo>⋅</mo><mn>37</mn><mo>⋅</mo><mn>37</mn></mrow></msqrt><mn>222</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{\sqrt{36\cdot37\cdot37}}{222}=</annotation></semantics></math></p>
+    <p>Корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>36</mn></msqrt><mo>⋅</mo><msqrt><mrow><mn>37</mn><mo>⋅</mo><mn>37</mn></mrow></msqrt></mrow><mn>222</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{\sqrt{36}\cdot\sqrt{37\cdot37}}{222}=</annotation></semantics></math></p>
+    <p>По определению <math><semantics><mrow><msqrt><mrow><mn>37</mn><mo>⋅</mo><mn>37</mn></mrow></msqrt><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">\sqrt{37\cdot37}=37</annotation></semantics></math>: число 37 неотрицательно, и его квадрат равен <math><semantics><mrow><mn>37</mn><mo>⋅</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">37\cdot37</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mo>⋅</mo><mn>37</mn></mrow><mn>222</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>222</mn><mn>222</mn></mfrac></mstyle><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">=\dfrac{6\cdot37}{222}=\dfrac{222}{222}=1</annotation></semantics></math></p>
+    <p>Произведение равно 1, пара Г взаимно обратна.</p>
+    <p>Пара Д:</p>
+    <p><math><semantics><mrow><mn>2</mn><msqrt><mn>5</mn></msqrt><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>5</mn></msqrt><mn>10</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><mn>10</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">2\sqrt{5}\cdot\dfrac{\sqrt{5}}{10}=\dfrac{2\cdot(\sqrt{5})^2}{10}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mo>⋅</mo><mn>5</mn></mrow><mn>10</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>10</mn></mfrac></mstyle><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">=\dfrac{2\cdot5}{10}=\dfrac{10}{10}=1</annotation></semantics></math></p>
+    <p>Произведение равно 1, пара Д взаимно обратна.</p>
+    <p>Ответ: Б, Г, Д.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: <math><semantics><mrow><mn>4</mn><msqrt><mn>6</mn></msqrt><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn><mo>⋅</mo><mn>6</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>96</mn></mrow><annotation encoding="application/x-tex">4\sqrt{6}\cdot(-4\sqrt{6})=-16\cdot(\sqrt{6})^2=-16\cdot6=-96</annotation></semantics></math>. Числа <math><semantics><mrow><mn>4</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">4\sqrt{6}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">-4\sqrt{6}</annotation></semantics></math> противоположные: их сумма равна нулю, а произведение равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>96</mn></mrow><annotation encoding="application/x-tex">-96</annotation></semantics></math>, а не 1.</p>
+    <p>В: <math><semantics><mrow><msqrt><mn>11</mn></msqrt><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>11</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>11</mn></msqrt><mn>11</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\sqrt{11}\cdot\dfrac{1}{11}=\dfrac{\sqrt{11}}{11}</annotation></semantics></math>. Возведём эту дробь в квадрат: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>11</mn></msqrt><mn>11</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><msup><mn>11</mn><mn>2</mn></msup></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>11</mn><mn>121</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>11</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(\dfrac{\sqrt{11}}{11}\right)^2=\dfrac{(\sqrt{11})^2}{11^2}=\dfrac{11}{121}=\dfrac{1}{11}</annotation></semantics></math>. Квадрат единицы равен 1, а не <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>11</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{1}{11}</annotation></semantics></math>. Значит, дробь не равна 1, и произведение не равно 1. Число <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>11</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{1}{11}</annotation></semantics></math> обратно числу 11, а не числу <math><semantics><msqrt><mn>11</mn></msqrt><annotation encoding="application/x-tex">\sqrt{11}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 79
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'reciprocal-check'

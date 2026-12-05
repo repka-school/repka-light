@@ -1,0 +1,84 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств:
+
+    (x + 7)(x − 2) ≤ 0 и (x + 3)(x − 8) < 0
+  html: '<p>Реши систему неравенств:</p>
+
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}(x+7)(x-2)\le0\\(x+3)(x-8)&lt;0\end{cases}</annotation></semantics></math></p>'
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [−7; 8)
+  - id: 2
+    text: x ∈ (−3; 2]
+    correct: true
+  - id: 3
+    text: x ∈ [−3; 2]
+  - id: 4
+    text: x ∈ [−7; 2]
+  - id: 5
+    text: x ∈ (−3; 2)
+explanation:
+  text: |
+    Между нулями каждого произведения множители разных знаков.
+
+    Первая строка допускает нули −7 и 2:
+
+    x ∈ [−7; 2]
+
+    Вторая строка исключает нули −3 и 8:
+
+    x ∈ (−3; 8)
+
+    Сверху отрезок от −7 до 2, посередине открытый интервал от −3 до 8. Снизу двойная штриховка от пустой точки −3 до закрашенной точки 2.
+
+    Нижняя ось показывает пересечение:
+
+    x ∈ (−3; 2]
+
+    Ответ: Б. x ∈ (−3; 2].
+
+    Проверка: при x = −3 второе произведение равно 0, а требуется строго отрицательное. При x = 2 в первой строке 9 · 0 = 0, во второй 5 · (−6) = −30 < 0.
+  html: '<p>Между нулями каждого произведения множители разных знаков.</p>
+
+    <p>Первая строка допускает нули <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math> и <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>:</p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-7;2]</annotation></semantics></math></p>
+
+    <p>Вторая строка исключает нули <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> и <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>:</p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-3;8)</annotation></semantics></math></p>
+
+    <p><img src="images/inequality-systems-03-solution.png" alt="Сверху отрезок от −7 до 2, посередине открытый интервал от −3 до 8. Снизу двойная штриховка от пустой точки −3 до закрашенной точки 2."></p>
+
+    <p>Нижняя ось показывает пересечение:</p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>2</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x\in(-3;2]</annotation></semantics></math></p>
+
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>2</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x\in(-3;2]</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> второе произведение равно <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>, а требуется строго отрицательное. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> в первой строке <math><semantics><mrow><mn>9</mn><mo>⋅</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">9\cdot0=0</annotation></semantics></math>, во второй <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5\cdot(-6)=-30&lt;0</annotation></semantics></math>.</p>'
+  images:
+  - file: images/inequality-systems-03-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems:theory
+  hint:
+    text: Найди нули каждого произведения и отметь промежутки, где оно неположительно или отрицательно.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems
+    type: quadratic-intersection
+  number: 188

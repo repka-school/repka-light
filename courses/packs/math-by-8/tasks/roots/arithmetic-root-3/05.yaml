@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(24 − 10x) при x = −2,5.
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mn>24</mn><mo>−</mo><mn>10</mn><mi>x</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{24-10x}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x=-2{,}5</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −1
+    - id: 2
+      text: >-
+        49
+    - id: 3
+      text: >-
+        7
+      correct: true
+    - id: 4
+      text: >-
+        −7
+    - id: 5
+      text: >-
+        выражение не имеет смысла
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Подставь значение x в подкоренное выражение и следи за знаком, когда умножаешь на отрицательное число.
+explanation:
+  text: |
+    Подставим значение x и найдём значение подкоренного выражения:
+
+    24 − 10x = 24 − 10 · (−2,5) =
+
+    = 24 − (−25) =
+
+    = 24 + 25 = 49
+
+    Подкоренное выражение положительно, поэтому выражение имеет смысл.
+
+    Так как 7 ≥ 0 и 7² = 49, то √(24 − 10x) = √49 = 7.
+
+    Ответ: В. 7.
+  html: |
+    <p>Подставим значение <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и найдём значение подкоренного выражения:</p>
+    <p><math><semantics><mrow><mn>24</mn><mo>−</mo><mn>10</mn><mi>x</mi><mo>=</mo><mn>24</mn><mo>−</mo><mn>10</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">24-10x=24-10\cdot(-2{,}5)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>24</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=24-(-25)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>24</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">=24+25=49</annotation></semantics></math></p>
+    <p>Подкоренное выражение положительно, поэтому выражение имеет смысл.</p>
+    <p>Так как <math><semantics><mrow><mn>7</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">7^2=49</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mrow><mn>24</mn><mo>−</mo><mn>10</mn><mi>x</mi></mrow></msqrt><mo>=</mo><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{24-10x}=\sqrt{49}=7</annotation></semantics></math>.</p>
+    <p>Ответ: В. 7.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 48
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'radicand-sign'

@@ -1,0 +1,90 @@
+status: active
+question:
+  text: 'Выбери все числа, которые являются решениями системы
+
+
+    x > −4,5 и x ≤ 3
+
+    '
+  html: '<p>Выбери все числа, которые являются решениями системы</p>
+
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><mo
+    form="prefix" stretchy="false">−</mo><mn>4,5</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><mn>3</mn></mrow></mtd></mtr></mtable><mo
+    fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x&gt;-4{,}5\\x\le3\end{cases}</annotation></semantics></math></p>
+
+    '
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: −4,5
+  - id: 2
+    text: −3/2
+    correct: true
+  - id: 3
+    text: √7
+    correct: true
+  - id: 4
+    text: '3'
+    correct: true
+  - id: 5
+    text: 3,2
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Для каждого числа проверь оба сравнения. У границы посмотри, допускает ли знак равенство.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory-system
+  - math-by-8:roots:real-order:theory
+explanation:
+  text: |
+    −4,5 равно нижней границе, а первое неравенство строгое.
+
+    −3/2 = −1,5. Это число больше −4,5 и меньше 3.
+
+    Из 2² < 7 < 3² следует 2 < √7 < 3. Значит, корень удовлетворяет обоим неравенствам.
+
+    3 > −4,5 и 3 ≤ 3. Верхняя граница входит в решение.
+
+    3,2 > 3, поэтому второе неравенство не выполнено.
+
+    Ответ: Б, В, Г. −3/2; √7; 3.
+  html: '<p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">-4{,}5</annotation></semantics></math>
+    равно нижней границе, а первое неравенство строгое.</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>3</mn><mn>2</mn></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation
+    encoding="application/x-tex">-\frac{3}{2}=-1{,}5</annotation></semantics></math>. Это число больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn></mrow><annotation
+    encoding="application/x-tex">-4{,}5</annotation></semantics></math> и меньше <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+
+    <p>Из <math><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>&lt;</mo><mn>7</mn><mo>&lt;</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation
+    encoding="application/x-tex">2^2&lt;7&lt;3^2</annotation></semantics></math> следует <math><semantics><mrow><mn>2</mn><mo>&lt;</mo><msqrt><mn>7</mn></msqrt><mo>&lt;</mo><mn>3</mn></mrow><annotation
+    encoding="application/x-tex">2&lt;\sqrt{7}&lt;3</annotation></semantics></math>. Значит, корень удовлетворяет обоим неравенствам.</p>
+
+    <p><math><semantics><mrow><mn>3</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">3&gt;-4{,}5</annotation></semantics></math>
+    и <math><semantics><mrow><mn>3</mn><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">3\le3</annotation></semantics></math>. Верхняя
+    граница входит в решение.</p>
+
+    <p><math><semantics><mrow><mn>3,2</mn><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">3{,}2&gt;3</annotation></semantics></math>,
+    поэтому второе неравенство не выполнено.</p>
+
+    <p>Ответ: Б, В, Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>3</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{3}{2}</annotation></semantics></math>;
+    <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7}</annotation></semantics></math>; <math><semantics><mn>3</mn><annotation
+    encoding="application/x-tex">3</annotation></semantics></math>.</p>
+
+    '
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132),
+    8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: number-solves-system
+  number: 271

@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Ветви параболы направлены вниз. При x = −6 парабола касается оси абсцисс. При каких значениях x функция отрицательна?
+  html: |
+    <p>Ветви параболы направлены вниз. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> парабола касается оси абсцисс. При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> функция отрицательна?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−∞; −6] ∪ [−6; +∞)
+  - id: 2
+    text: (−∞; −6)
+  - id: 3
+    text: (−∞; −6) ∪ (−6; +∞)
+    correct: true
+  - id: 4
+    text: (−∞; 6) ∪ (6; +∞)
+  - id: 5
+    text: '{−6}'
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign-2:theory
+  hint:
+    text: Сравни высоту точки касания с высотой точек слева и справа от неё.
+explanation:
+  text: |
+    Точка касания — вершина параболы. Её ордината равна нулю.
+
+    Обе ветви идут от вершины вниз. Поэтому по обе стороны от x = −6 ординаты отрицательны, а саму абсциссу касания исключаем.
+
+    Парабола обращена ветвями вниз. Её вершина лежит на горизонтальной оси у отметки −6. Обе ветви расположены ниже этой оси.
+
+    Ответ: В. (−∞; −6) ∪ (−6; +∞).
+  html: |
+    <p>Точка касания — вершина параболы. Её ордината равна нулю.</p>
+    <p>Обе ветви идут от вершины вниз. Поэтому по обе стороны от <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> ординаты отрицательны, а саму абсциссу касания исключаем.</p>
+    <p><img src="images/monotonic-sign-2-05-solution.png" alt="Парабола обращена ветвями вниз. Её вершина лежит на горизонтальной оси у отметки −6. Обе ветви расположены ниже этой оси."></p>
+    <p><strong>Ответ:</strong> В. <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(-\infty;-6)\cup(-6;+\infty)</annotation></semantics></math>.</p>
+  images:
+  - file: images/monotonic-sign-2-05-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: given-sign-structure
+  number: 115

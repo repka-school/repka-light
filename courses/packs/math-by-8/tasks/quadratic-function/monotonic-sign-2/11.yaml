@@ -1,0 +1,92 @@
+status: active
+question:
+  text: |
+    При каких значениях m функция g(x) = −4x² − 12x + m отрицательна при любом x?
+  html: |
+    <p>При каких значениях <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> функция <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">g(x)=-4x^2-12x+m</annotation></semantics></math> отрицательна при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      m ≤ −9
+  - id: 2
+    text: >-
+      m > −9
+  - id: 3
+    text: >-
+      m < 0
+  - id: 4
+    text: >-
+      m < −9
+    correct: true
+  - id: 5
+    text: >-
+      m < 9
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign-2:theory-formula
+  - math-by-8:quadratic-equations:root-formula:theory
+  hint:
+    text: |
+      Сколько общих точек может быть с осью абсцисс, если весь график лежит ниже неё?
+explanation:
+  text: |
+    Ветви направлены вниз, так как −4 < 0. Поэтому значения всюду отрицательны тогда и только тогда, когда нулей нет, то есть D < 0.
+
+    D = (−12)² − 4 · (−4)m = 144 + 16m
+
+    144 + 16m < 0
+
+    16m < −144
+
+    m < −9
+
+    При m = −9 найдём координаты вершины:
+
+    x₀ = 12/(2 · (−4)) = 12/(−8) = −1,5
+
+    g(−1,5) = −4 · (−1,5)² − 12 · (−1,5) − 9
+
+    = −4 · 2,25 + 18 − 9 =
+
+    = −9 + 18 − 9 = 0
+
+    График касается оси, поэтому граничное значение исключаем.
+
+    При m = −9 парабола с ветвями вниз касается оси абсцисс в вершине с абсциссой −1,5.
+
+    Ответ: Г. m < −9.
+  html: |
+    <p>Ветви направлены вниз, так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-4&lt;0</annotation></semantics></math>. Поэтому значения всюду отрицательны тогда и только тогда, когда нулей нет, то есть <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>m</mi><mo>=</mo><mn>144</mn><mo>+</mo><mn>16</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">D=(-12)^2-4\cdot(-4)m=144+16m</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>144</mn><mo>+</mo><mn>16</mn><mi>m</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">144+16m&lt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>16</mn><mi>m</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>144</mn></mrow><annotation encoding="application/x-tex">16m&lt;-144</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>m</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">m&lt;-9</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>m</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">m=-9</annotation></semantics></math> найдём координаты вершины:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12</mn><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>8</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">x_0=\dfrac{12}{2\cdot(-4)}=\dfrac{12}{-8}=-1{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>12</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">g(-1{,}5)=-4\cdot(-1{,}5)^2-12\cdot(-1{,}5)-9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>⋅</mo><mn>2,25</mn><mo>+</mo><mn>18</mn><mo>−</mo><mn>9</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-4\cdot2{,}25+18-9=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>+</mo><mn>18</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=-9+18-9=0</annotation></semantics></math></p>
+    <p>График касается оси, поэтому граничное значение исключаем.</p>
+    <p><img src="images/monotonic-sign-2-11-solution.png" alt="При m = −9 парабола с ветвями вниз касается оси абсцисс в вершине с абсциссой −1,5."></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>m</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">m&lt;-9</annotation></semantics></math>.</p>
+  images:
+  - file: images/monotonic-sign-2-11-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: parameter-global-sign
+  number: 121

@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    При каком значении x функция y = x³ принимает значение −216?
+  html: |
+    <p>При каком значении <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math> принимает значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>216</mn></mrow><annotation encoding="application/x-tex">-216</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        6
+    - id: 2
+      text: >-
+        −72
+    - id: 3
+      text: >-
+        −36
+    - id: 4
+      text: >-
+        −216
+    - id: 5
+      text: >-
+        −6
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: powers
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:functions:cube:theory
+  hint:
+    text: >-
+      Какого знака должно быть число, чтобы его куб был отрицательным? Подбери число, куб которого по модулю равен 216.
+explanation:
+  text: |
+    x³ = −216
+
+    Ищем отрицательное число. Разложим модуль правой части на одинаковые множители.
+
+    216 = 6 · 36 = 6 · 6 · 6
+
+    x = −6
+
+    Ответ: Д. −6.
+
+    Проверка: (−6)³ = 36 · (−6) = −216.
+  html: |
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>216</mn></mrow><annotation encoding="application/x-tex">x^3=-216</annotation></semantics></math></p>
+    <p>Ищем отрицательное число. Разложим модуль правой части на одинаковые множители.</p>
+    <p><math><semantics><mrow><mn>216</mn><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>36</mn><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">216=6\cdot36=6\cdot6\cdot6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><mn>36</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>216</mn></mrow><annotation encoding="application/x-tex">(-6)^3=36\cdot(-6)=-216</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 38
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-argument

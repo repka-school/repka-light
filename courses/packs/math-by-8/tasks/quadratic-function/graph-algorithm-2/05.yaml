@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Пересекаются ли параболы y = (x + 4)² + 2 и y = −(x − 2)² − 3? Выбери ответ с верным обоснованием.
+  html: |
+    <p>Пересекаются ли параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=(x+4)^2+2</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y=-(x-2)^2-3</annotation></semantics></math>? Выбери ответ с верным обоснованием.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      Да, ветви направлены в разные стороны.
+  - id: 2
+    text: >-
+      Нет, оси симметрии различны.
+  - id: 3
+    text: >-
+      Да, обе пересекают ось ординат.
+  - id: 4
+    text: >-
+      Нет, первая целиком выше второй.
+    correct: true
+  - id: 5
+    text: >-
+      Нет, у парабол разные вершины.
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+  - math-by-8:quadratic-function:graph-algorithm-2:theory
+  - math-by-8:quadratic-function:shifts:theory-vertex
+  hint:
+    text: Сравни наименьшую ординату первой параболы с наибольшей ординатой второй.
+explanation:
+  text: |
+    Квадрат неотрицателен. Ординаты первой параболы удовлетворяют условию y ≥ 2, а второй — условию y ≤ −3.
+
+    Даже самая низкая точка первой параболы выше самой высокой точки второй. Общих точек у парабол нет.
+
+    Нижняя точка первой параболы (−4; 2) выше верхней точки второй (2; −3).
+
+    Ответ: Г. Нет, первая целиком выше второй.
+
+    Ошибки в других вариантах.
+
+    А: направление ветвей показывает, по какую сторону от вершины лежит каждая парабола. Для сравнения нужны ещё высоты вершин.
+
+    Б: параболы с разными осями симметрии могут пересекаться. Например, графики y = x² и y = (x − 2)² проходят через (1; 1).
+
+    В: на оси ординат у каждой параболы есть точка, но высоты этих точек различны.
+
+    Д: общая точка может лежать на ветвях, даже когда вершины различны. Это видно в примере к варианту Б.
+  html: |
+    <p>Квадрат неотрицателен. Ординаты первой параболы удовлетворяют условию <math><semantics><mrow><mi>y</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y\ge2</annotation></semantics></math>, а второй — условию <math><semantics><mrow><mi>y</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y\le-3</annotation></semantics></math>.</p>
+    <p>Даже самая низкая точка первой параболы выше самой высокой точки второй. Общих точек у парабол нет.</p>
+    <p><img src="images/graph-algorithm-2-05-solution.png" alt="Нижняя точка первой параболы (−4; 2) выше верхней точки второй (2; −3)."></p>
+    <p><strong>Ответ:</strong> Г. Нет, первая целиком выше второй.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: направление ветвей показывает, по какую сторону от вершины лежит каждая парабола. Для сравнения нужны ещё высоты вершин.</p>
+    <p>Б: параболы с разными осями симметрии могут пересекаться. Например, графики <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=(x-2)^2</annotation></semantics></math> проходят через <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;1)</annotation></semantics></math>.</p>
+    <p>В: на оси ординат у каждой параболы есть точка, но высоты этих точек различны.</p>
+    <p>Д: общая точка может лежать на ветвях, даже когда вершины различны. Это видно в примере к варианту Б.</p>
+  images:
+  - file: images/graph-algorithm-2-05-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 78
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+    type: two-parabolas-common

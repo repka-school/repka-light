@@ -1,0 +1,65 @@
+status: active
+question:
+  text: 'Какое неравенство задаёт луч на рисунке?
+
+
+    На оси x у отметки −18 пустой кружок, штриховка идёт от него влево.
+
+    '
+  html: '<p>Какое неравенство задаёт луч на рисунке?</p>
+
+    <p><img src="images/linear-inequality-systems-03-question.png" alt="На оси x у отметки −18 пустой кружок, штриховка идёт от него влево."></p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-03-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: x ≤ −18
+  - id: 2
+    text: x > −18
+  - id: 3
+    text: x < −18
+    correct: true
+  - id: 4
+    text: x ≥ −18
+  - id: 5
+    text: x < 18
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Посмотри, с какой стороны от отметки заштрихована ось.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory
+explanation:
+  text: |
+    Слева от −18 лежат меньшие числа.
+
+    Кружок пустой, поэтому само −18 в луч не входит. Обе особенности передаёт знак «меньше».
+
+    Ответ: В. x < −18.
+  html: '<p>Слева от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-18</annotation></semantics></math>
+    лежат меньшие числа.</p>
+
+    <p>Кружок пустой, поэтому само <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-18</annotation></semantics></math>
+    в луч не входит. Обе особенности передаёт знак «меньше».</p>
+
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">x&lt;-18</annotation></semantics></math>.</p>
+
+    '
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132),
+    8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: interval-picture-to-inequality
+  number: 268

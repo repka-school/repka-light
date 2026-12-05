@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    Парабола на единичной сетке проходит через точку (0; 4). Вершина лежит на две клетки левее вертикальной оси, на уровне отметки 6. Обе ветви уходят вниз.
+
+    Найди множество значений функции по её графику.
+  html: |
+    <p><img src="images/graph-algorithm-08-question.png" alt="Парабола на единичной сетке проходит через точку (0; 4). Вершина лежит на две клетки левее вертикальной оси, на уровне отметки 6. Обе ветви уходят вниз."></p>
+    <p>Найди множество значений функции по её графику.</p>
+  images:
+  - file: images/graph-algorithm-08-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      y ≥ 6
+  - id: 2
+    text: >-
+      y ≤ 6
+    correct: true
+  - id: 3
+    text: >-
+      y < 6
+  - id: 4
+    text: >-
+      y ≤ −2
+  - id: 5
+    text: >-
+      y ≤ 4
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory-read
+  hint:
+    text: |
+      Прочитай ординату вершины. Как меняются ординаты, если двигаться от вершины вдоль ветви?
+    html: |
+      <p>Прочитай ординату вершины. Как меняются ординаты, если двигаться от вершины вдоль ветви?</p>
+explanation:
+  text: |
+    Вершина лежит на уровне y = 6. Это наибольшее значение функции, так как ветви направлены вниз.
+
+    Каждая горизонтальная прямая ниже вершины пересекает параболу. Значит, функция принимает все значения, меньшие 6, и само число 6.
+
+    Ответ: Б. y ≤ 6.
+  html: |
+    <p>Вершина лежит на уровне <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=6</annotation></semantics></math>. Это наибольшее значение функции, так как ветви направлены вниз.</p>
+    <p>Каждая горизонтальная прямая ниже вершины пересекает параболу. Значит, функция принимает все значения, меньшие <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>, и само число <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y\le6</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: read-graph-properties
+  number: 68

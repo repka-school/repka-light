@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    На рисунке показана парабола y = 3x². Сплошная граница входит в выделенную полосу, пунктирная граница исключена.
+
+    Парабола с ветвями вверх. Выделенная горизонтальная полоса ограничена снизу сплошной прямой на уровне 12, сверху пунктирной прямой на уровне 48.
+
+    При каких x точка параболы лежит в этой полосе?
+  html: |
+    <p>На рисунке показана парабола <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=3x^2</annotation></semantics></math>. Сплошная граница входит в выделенную полосу, пунктирная граница исключена.</p>
+    <p><img src="images/inequality-systems-2-03-question.png" alt="Парабола с ветвями вверх. Выделенная горизонтальная полоса ограничена снизу сплошной прямой на уровне 12, сверху пунктирной прямой на уровне 48."></p>
+    <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> точка параболы лежит в этой полосе?</p>
+  images:
+  - file: images/inequality-systems-2-03-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−4; −2] ∪ [2; 4)
+    correct: true
+  - id: 2
+    text: x ∈ [−4; −2) ∪ (2; 4]
+  - id: 3
+    text: x ∈ [2; 4)
+  - id: 4
+    text: x ∈ (−∞; −2] ∪ [2; +∞)
+  - id: 5
+    text: x ∈ [−4; −2] ∪ [2; 4]
+points: 2
+difficulty: medium
+explanation:
+  text: |
+    Уровень 12 входит в полосу, а уровень 48 исключён.
+
+    12 ≤ 3x² < 48
+
+    4 ≤ x² < 16
+
+    Неравенство x² ≥ 4 допускает x ≤ −2 или x ≥ 2. Для x² < 16 нужно −4 < x < 4. На каждой ветви остаётся по одному участку.
+
+    Ответ: А. x ∈ (−4; −2] ∪ [2; 4).
+
+    Проверка: при x = ±2 ордината равна 3 · 4 = 12 и точка входит в полосу. При x = ±4 ордината равна 3 · 16 = 48 и точка лежит на исключённой границе.
+  html: |
+    <p>Уровень <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> входит в полосу, а уровень <math><semantics><mn>48</mn><annotation encoding="application/x-tex">48</annotation></semantics></math> исключён.</p>
+    <p><math><semantics><mrow><mn>12</mn><mo>≤</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">12\le3x^2&lt;48</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mo>≤</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4\le x^2&lt;16</annotation></semantics></math></p>
+    <p>Неравенство <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x^2\ge4</annotation></semantics></math> допускает <math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x\le-2</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x\ge2</annotation></semantics></math>. Для <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x^2&lt;16</annotation></semantics></math> нужно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4&lt;x&lt;4</annotation></semantics></math>. На каждой ветви остаётся по одному участку.</p>
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo form="postfix" stretchy="false">]</mo><mo>∪</mo><mo form="prefix" stretchy="false">[</mo><mn>2</mn><mo separator="true">;</mo><mn>4</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in (-4;-2]\cup[2;4)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">±</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=\pm2</annotation></semantics></math> ордината равна <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">3\cdot4=12</annotation></semantics></math> и точка входит в полосу. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">±</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=\pm4</annotation></semantics></math> ордината равна <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>16</mn><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">3\cdot16=48</annotation></semantics></math> и точка лежит на исключённой границе.</p>
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems-2:theory
+  hint:
+    text: Запиши условие на ординату по двум подписям у границ полосы.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2
+    type: horizontal-band
+  number: 199

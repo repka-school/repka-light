@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Числа r и s связаны равенством 10r² = 13rs + 3s². Вырази s через r.
+  html: |
+    <p>Числа <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> и <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> связаны равенством <math><semantics><mrow><mn>10</mn><msup><mi>r</mi><mn>2</mn></msup><mo>=</mo><mn>13</mn><mi>r</mi><mi>s</mi><mo>+</mo><mn>3</mn><msup><mi>s</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">10r^2=13rs+3s^2</annotation></semantics></math>. Вырази <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> через <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      s = −r/5 или s = 3r/2
+  - id: 2
+    text: >-
+      s = −5r или s = 2r/3
+    correct: true
+  - id: 3
+    text: >-
+      s = −2r/3 или s = 5r
+  - id: 4
+    text: >-
+      s = −10r или s = 4r/3
+  - id: 5
+    text: >-
+      s = −r или s = −10r/3
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:root-formula-2:theory-parameter
+  hint:
+    text: >-
+      Считай r заданным числом. Перепиши равенство как квадратное уравнение относительно s.
+    html: |
+      <p>Считай <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> заданным числом. Перепиши равенство как квадратное уравнение относительно <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Неизвестное здесь s, а r считаем заданным числом. Запишем равенство по степеням s: 3s² + 13rs − 10r² = 0
+
+    a = 3, b = 13r, c = −10r²
+
+    Так как a = 3 ≠ 0, уравнение квадратное при любом r.
+
+    D = b² − 4ac =
+
+    = (13r)² − 4 · 3 · (−10r²) =
+
+    = 169r² + 120r² = 289r²
+
+    √D = √((17r)²) = 17|r|
+
+    В формуле корней стоят оба знака, поэтому вместо 17|r| возьмём 17r: при r < 0 значения только поменяются местами.
+
+    s₁ = (−b − √D)/(2a) = (−13r − 17r)/6 =
+
+    = −30r/6 = −5r
+
+    s₂ = (−b + √D)/(2a) = (−13r + 17r)/6 =
+
+    = 4r/6 = 2r/3
+
+    При r = 0 оба выражения дают s = 0; при остальных r значения разные.
+
+    Ответ: Б. s = −5r или s = 2r/3.
+
+    Проверка: при s = −5r правая часть равна 13r · (−5r) + 3 · 25r² = −65r² + 75r² = 10r²; при s = 2r/3 она равна 13r · (2r/3) + 3 · (4r²/9) = 26r²/3 + 4r²/3 = 10r².
+  html: |
+    <p>Неизвестное здесь <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>, а <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> считаем заданным числом. Запишем равенство по степеням <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>: <math><semantics><mrow><mn>3</mn><msup><mi>s</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>r</mi><mi>s</mi><mo>−</mo><mn>10</mn><msup><mi>r</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3s^2+13rs-10r^2=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>3</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>13</mn><mi>r</mi><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a=3,\ b=13r,\ c=-10r^2</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>3</mn><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=3\ne0</annotation></semantics></math>, уравнение квадратное при любом <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>13</mn><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><msup><mi>r</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=(13r)^2-4\cdot3\cdot(-10r^2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>169</mn><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>120</mn><msup><mi>r</mi><mn>2</mn></msup><mo>=</mo><mn>289</mn><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=169r^2+120r^2=289r^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mi>D</mi></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>17</mn><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mn>17</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{D}=\sqrt{(17r)^2}=17\lvert r\rvert</annotation></semantics></math></p>
+    <p>В формуле корней стоят оба знака, поэтому вместо <math><semantics><mrow><mn>17</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">17\lvert r\rvert</annotation></semantics></math> возьмём <math><semantics><mrow><mn>17</mn><mi>r</mi></mrow><annotation encoding="application/x-tex">17r</annotation></semantics></math>: при <math><semantics><mrow><mi>r</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r&lt;0</annotation></semantics></math> значения только поменяются местами.</p>
+    <p><math><semantics><mrow><msub><mi>s</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>13</mn><mi>r</mi><mo>−</mo><mn>17</mn><mi>r</mi></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">s_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{-13r-17r}{6}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>30</mn><mi>r</mi></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>r</mi></mrow><annotation encoding="application/x-tex">=\dfrac{-30r}{6}=-5r</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>s</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>13</mn><mi>r</mi><mo>+</mo><mn>17</mn><mi>r</mi></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">s_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{-13r+17r}{6}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>4</mn><mi>r</mi></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>r</mi></mrow><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{4r}{6}=\dfrac{2r}{3}</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>r</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r=0</annotation></semantics></math> оба выражения дают <math><semantics><mrow><mi>s</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s=0</annotation></semantics></math>; при остальных <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> значения разные.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>s</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>r</mi></mrow><annotation encoding="application/x-tex">s=-5r</annotation></semantics></math> или <math><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>r</mi></mrow><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">s=\frac{2r}{3}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>s</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>r</mi></mrow><annotation encoding="application/x-tex">s=-5r</annotation></semantics></math> правая часть равна <math><semantics><mrow><mn>13</mn><mi>r</mi><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>3</mn><mo>⋅</mo><mn>25</mn><msup><mi>r</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>65</mn><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>75</mn><msup><mi>r</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">13r\cdot(-5r)+3\cdot25r^2=-65r^2+75r^2=10r^2</annotation></semantics></math>; при <math><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>r</mi></mrow><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">s=\frac{2r}{3}</annotation></semantics></math> она равна <math><semantics><mrow><mn>13</mn><mi>r</mi><mo>⋅</mo><mfrac><mrow><mn>2</mn><mi>r</mi></mrow><mn>3</mn></mfrac><mo>+</mo><mn>3</mn><mo>⋅</mo><mfrac><mrow><mn>4</mn><msup><mi>r</mi><mn>2</mn></msup></mrow><mn>9</mn></mfrac><mo>=</mo><mfrac><mrow><mn>26</mn><msup><mi>r</mi><mn>2</mn></msup></mrow><mn>3</mn></mfrac><mo>+</mo><mfrac><mrow><mn>4</mn><msup><mi>r</mi><mn>2</mn></msup></mrow><mn>3</mn></mfrac><mo>=</mo><mn>10</mn><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">13r\cdot\frac{2r}{3}+3\cdot\frac{4r^2}{9}=\frac{26r^2}{3}+\frac{4r^2}{3}=10r^2</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 56
+  extra:
+    topic: quadratic-equations
+    lesson: root-formula-2
+    type: express-one-variable

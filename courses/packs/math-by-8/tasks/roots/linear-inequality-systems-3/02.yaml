@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Найди множество значений x, при которых имеет смысл разность √((x − 29)/5) − √(27 − x).
+  html: |
+    <p>Найди множество значений <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, при которых имеет смысл разность <math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>29</mn></mrow><mn>5</mn></mfrac></mstyle></msqrt><mo>−</mo><msqrt><mrow><mn>27</mn><mo>−</mo><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{x-29}{5}}-\sqrt{27-x}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [27; 29]
+  - id: 2
+    text: >-
+      ∅
+    correct: true
+  - id: 3
+    text: >-
+      [29; +∞)
+  - id: 4
+    text: >-
+      (−∞; 27]
+  - id: 5
+    text: >-
+      (−∞; 27] ∪ [29; +∞)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Определи, когда дробь под первым корнем неотрицательна, и сравни это условие с ограничением второго корня.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory
+  - math-by-8:roots:linear-inequality-systems:theory-cases
+explanation:
+  text: |
+    Запишем условия существования обоих корней.
+
+    (x − 29)/5 ≥ 0 и 27 − x ≥ 0
+
+    Знаменатель 5 положителен, поэтому x − 29 ≥ 0.
+
+    x ≥ 29
+
+    Из второго неравенства x ≤ 27.
+
+    Справа от закрашенной точки 29 и слева от закрашенной точки 27 идут два луча. На нижней оси нет общих точек.
+
+    Число, которое не меньше 29, превышает 27. Допустимых значений нет.
+
+    Ответ: Б. ∅.
+  html: |
+    <p>Запишем условия существования обоих корней.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>29</mn></mrow><mn>5</mn></mfrac></mstyle><mo>≥</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>27</mn><mo>−</mo><mi>x</mi><mo>≥</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}\dfrac{x-29}{5}\ge0\\27-x\ge0\end{cases}</annotation></semantics></math></p>
+    <p>Знаменатель <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> положителен, поэтому <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>29</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x-29\ge0</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">x\ge29</annotation></semantics></math></p>
+    <p>Из второго неравенства <math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">x\le27</annotation></semantics></math>.</p>
+    <p><img src="images/linear-inequality-systems-3-02-solution.png" alt="Справа от закрашенной точки 29 и слева от закрашенной точки 27 идут два луча. На нижней оси нет общих точек."></p>
+    <p>Число, которое не меньше <math><semantics><mn>29</mn><annotation encoding="application/x-tex">29</annotation></semantics></math>, превышает <math><semantics><mn>27</mn><annotation encoding="application/x-tex">27</annotation></semantics></math>. Допустимых значений нет.</p>
+    <p>Ответ: Б. <math><semantics><mi>⌀</mi><annotation encoding="application/x-tex">\varnothing</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-3-02-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: root-domain-system
+  number: 297

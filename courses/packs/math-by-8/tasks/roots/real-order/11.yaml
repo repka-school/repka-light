@@ -1,0 +1,56 @@
+status: active
+question:
+  text: |
+    Известно, что 5,5677 < √31 < 5,5678. Сравни √31 и 5,569 по первому различающемуся разряду.
+  html: <p>Известно, что <math><semantics><mrow><mn>5,5677</mn><mo>&lt;</mo><msqrt><mn>31</mn></msqrt><mo>&lt;</mo><mn>5,5678</mn></mrow><annotation encoding="application/x-tex">5{,}5677&lt;\sqrt{31}&lt;5{,}5678</annotation></semantics></math>. Сравни <math><semantics><msqrt><mn>31</mn></msqrt><annotation encoding="application/x-tex">\sqrt{31}</annotation></semantics></math> и <math><semantics><mn>5,569</mn><annotation encoding="application/x-tex">5{,}569</annotation></semantics></math> по первому различающемуся разряду.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: √31 < 5,569, по сотым
+  - id: 2
+    text: √31 > 5,569, по тысячным
+  - id: 3
+    text: √31 < 5,569, по тысячным
+    correct: true
+  - id: 4
+    text: √31 > 5,569, по сотым
+  - id: 5
+    text: √31 < 5,569, по десятитысячным
+explanation:
+  text: |
+    Обе границы корня начинаются с 5,567, значит, у корня те же первые три цифры после запятой.
+
+    Целые части совпадают, десятые и сотые тоже. В тысячных у корня стоит 7, а у второго числа — 9.
+
+    7 < 9, поэтому √31 < 5,569.
+
+    Ответ: В. √31 < 5,569, по тысячным.
+  html: '<p>Обе границы корня начинаются с <math><semantics><mn>5,567</mn><annotation encoding="application/x-tex">5{,}567</annotation></semantics></math>, значит, у корня те же первые три цифры после запятой.</p>
+
+    <p>Целые части совпадают, десятые и сотые тоже. В тысячных у корня стоит <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>, а у второго числа — <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><mn>7</mn><mo>&lt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">7&lt;9</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mn>31</mn></msqrt><mo>&lt;</mo><mn>5,569</mn></mrow><annotation encoding="application/x-tex">\sqrt{31}&lt;5{,}569</annotation></semantics></math>.</p>
+
+    <p>Ответ: В. <math><semantics><mrow><msqrt><mn>31</mn></msqrt><mo>&lt;</mo><mn>5,569</mn></mrow><annotation encoding="application/x-tex">\sqrt{31}&lt;5{,}569</annotation></semantics></math>, по тысячным.</p>'
+difficulty: medium
+points: 2
+classification:
+- subject: math
+  concept: real-numbers
+- subject: math
+  concept: fractions-decimals
+learning:
+  theory:
+  - math-by-8:roots:real-order:theory-decimals
+  hint:
+    text: Сравни сначала десятые, затем переходи к следующим разрядам.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: real-order
+    type: compare-by-decimals
+  number: 233

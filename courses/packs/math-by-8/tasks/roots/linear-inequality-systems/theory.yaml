@@ -1,0 +1,59 @@
+kind: theory
+status: active
+question:
+  text: |
+    Можно ли отметить на прямой все числа меньше 41? Да. Поставь пустой кружок в точке 41 и заштрихуй прямую влево. Само число 41 меньше себя быть не может.
+
+    Определение. Решение неравенства — значение переменной, при котором неравенство верно. Множество всех решений x < 41 — открытый числовой луч (−∞; 41).
+
+    Сравни четыре неравенства с одной и той же границей a.
+
+    У всех четырёх лучей граница a. Для x < a штриховка идёт влево, кружок пустой. Для x ≤ a штриховка идёт влево, кружок закрашен. Для x > a штриховка идёт вправо, кружок пустой. Для x ≥ a штриховка идёт вправо, кружок закрашен.
+
+    Граница | Левый луч | Правый луч
+    Не входит | (−∞; a) | (a; +∞)
+    Входит | (−∞; a] | [a; +∞)
+
+    1) По словам «меньше» или «больше» выбери направление луча.
+
+    2) Проверь, допускает ли знак равенство. Если допускает, закрась точку на прямой и поставь у границы квадратную скобку. Если знак строгий, оставь кружок пустым и поставь круглую скобку.
+
+    Обрати внимание: у −∞ и +∞ всегда стоит круглая скобка. Так обозначают, что луч продолжается без конца.
+
+    Запомни: направление луча показывает, какие числа выбрать, а кружок и скобка — входит ли граница.
+  html: '<p>Можно ли отметить на прямой все числа меньше <math><semantics><mn>41</mn><annotation encoding="application/x-tex">41</annotation></semantics></math>? Да. Поставь пустой кружок в точке <math><semantics><mn>41</mn><annotation encoding="application/x-tex">41</annotation></semantics></math> и заштрихуй прямую влево. Само число <math><semantics><mn>41</mn><annotation encoding="application/x-tex">41</annotation></semantics></math> меньше
+    себя быть не может.</p>
+
+    <p>Определение. Решение неравенства — значение переменной, при котором неравенство верно. Множество всех решений <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>41</mn></mrow><annotation encoding="application/x-tex">x&lt;41</annotation></semantics></math> — открытый числовой луч
+    <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>41</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,41)</annotation></semantics></math>.</p>
+
+    <p>Сравни четыре неравенства с одной и той же границей <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+
+    <p><img src="images/linear-inequality-systems-theory-question.png" alt="У всех четырёх лучей граница a. Для x &lt; a штриховка идёт влево, кружок пустой. Для x ≤ a штриховка идёт влево, кружок закрашен. Для x &gt; a штриховка идёт вправо, кружок пустой. Для x ≥ a штриховка идёт вправо, кружок закрашен."></p>
+
+    <table><tr><th>Граница</th><th>Левый луч</th><th>Правый луч</th></tr><tr><td>Не входит</td><td><math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,a)</annotation></semantics></math></td><td><math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(a;\,+\infty)</annotation></semantics></math></td></tr><tr><td>Входит</td><td><math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mi>a</mi><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,a]</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mi>a</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[a;\,+\infty)</annotation></semantics></math></td></tr></table>
+
+    <p>1) По словам «меньше» или «больше» выбери направление луча.</p>
+
+    <p>2) Проверь, допускает ли знак равенство. Если допускает, закрась точку на прямой и поставь у границы квадратную скобку. Если знак строгий, оставь
+    кружок пустым и поставь круглую скобку.</p>
+
+    <p>Обрати внимание: у <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">-\infty</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">+</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">+\infty</annotation></semantics></math> всегда стоит круглая скобка. Так обозначают, что луч продолжается без конца.</p>
+
+    <p>Запомни: направление луча показывает, какие числа выбрать, а кружок и скобка — входит ли граница.</p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132),
+    8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+learning:
+  title: Решения неравенства на прямой и промежутком
+  subject: math
+  prerequisites:
+  - math-by-8:roots:intervals:theory

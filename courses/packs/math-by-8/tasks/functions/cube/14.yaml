@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    Выбери все верные утверждения о функциях y = x³ и y = x.
+  html: <p>Выбери все верные утверждения о функциях <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">y=x</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: Графики имеют только одну общую точку
+    - id: 2
+      text: Обе функции возрастают на всей числовой прямой
+      correct: true
+    - id: 3
+      text: При x < 0 значения функций противоположны по знаку
+    - id: 4
+      text: При 0 < x < 1 кубическая парабола ниже прямой
+      correct: true
+    - id: 5
+      text: При x < −1 кубическая парабола выше прямой
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-properties
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:functions:cube:theory-properties
+  hint:
+    text: Для общих точек приравняй ординаты. Чтобы сравнить высоты графиков, представь куб в виде произведения аргумента на его квадрат.
+explanation:
+  text: |
+    С ростом аргумента увеличиваются и сам аргумент, и его куб. Значит, обе функции возрастают.
+
+    Если 0 < x < 1, то 0 < x² < 1. Множитель x² уменьшает положительное число x, поэтому x³ < x. На этом промежутке кубическая парабола проходит ниже прямой.
+
+    Сплошная кубическая парабола y = x³ и штриховая прямая y = x. Отмечены три пересечения: (−1; −1), (0; 0) и (1; 1). Между x = 0 и x = 1 кривая проходит ниже прямой.
+
+    Ответ: Б, Г. Обе функции возрастают на всей числовой прямой, а при 0 < x < 1 кубическая парабола ниже прямой.
+
+    Ошибки в других вариантах.
+
+    А: уже при x = 0 и при x = 1 ординаты совпадают, так как 0³ = 0 и 1³ = 1. Это две разные общие точки.
+
+    В: при x < 0 оба значения отрицательны.
+
+    Д: при x < −1 множитель x² больше единицы. При умножении отрицательного x на такой множитель значение уменьшается: x³ < x.
+  html: |-
+    <p>С ростом аргумента увеличиваются и сам аргумент, и его куб. Значит, обе функции возрастают.</p>
+    <p>Если <math><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;x&lt;1</annotation></semantics></math>, то <math><semantics><mrow><mn>0</mn><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;x^2&lt;1</annotation></semantics></math>. Множитель <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> уменьшает положительное число <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, поэтому <math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">x^3&lt;x</annotation></semantics></math>. На этом промежутке кубическая парабола проходит ниже прямой.</p>
+    <p><img src="images/cube-14-solution.png" alt="Сплошная кубическая парабола y = x³ и штриховая прямая y = x. Отмечены три пересечения: (−1; −1), (0; 0) и (1; 1). Между x = 0 и x = 1 кривая проходит ниже прямой."></p>
+    <p>Ответ: Б, Г. Обе функции возрастают на всей числовой прямой, а при <math><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;x&lt;1</annotation></semantics></math> кубическая парабола ниже прямой.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: уже при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> и при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> ординаты совпадают, так как <math><semantics><mrow><msup><mn>0</mn><mn>3</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0^3=0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>1</mn><mn>3</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1^3=1</annotation></semantics></math>. Это две разные общие точки.</p>
+    <p>В: при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> оба значения отрицательны.</p>
+    <p>Д: при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x&lt;-1</annotation></semantics></math> множитель <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> больше единицы. При умножении отрицательного <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> на такой множитель значение уменьшается: <math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>&lt;</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">x^3&lt;x</annotation></semantics></math>.</p>
+  images:
+    - file: images/cube-14-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 46
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-vs-identity-fn

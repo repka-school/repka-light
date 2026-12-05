@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    Сократи дробь (3 + √3)²/(8 + 4√3).
+  html: |
+    <p>Сократи дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mrow><mn>8</mn><mo>+</mo><mn>4</mn><msqrt><mn>3</mn></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{(3+\sqrt3)^2}{8+4\sqrt3}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3/2
+      correct: true
+    - id: 2
+      text: >-
+        2/3
+    - id: 3
+      text: >-
+        6
+    - id: 4
+      text: >-
+        6 − 3√3
+    - id: 5
+      text: >-
+        1/4
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: rational-fractions
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-3:theory
+  hint:
+    text: >-
+      Раскрой квадрат суммы в числителе.
+explanation:
+  text: |
+    (3 + √3)² = 3² + 2 · 3√3 + (√3)² =
+
+    = 9 + 6√3 + 3 = 12 + 6√3 =
+
+    = 6(2 + √3)
+
+    8 + 4√3 = 4(2 + √3)
+
+    Сумма 2 + √3 положительна. Сократим дробь:
+
+    (6(2 + √3))/(4(2 + √3)) = 6/4 = 3/2
+
+    Ответ: А. 3/2.
+  html: |
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(3+\sqrt3)^2=3^2+2\cdot3\sqrt3+(\sqrt3)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>+</mo><mn>6</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>3</mn><mo>=</mo><mn>12</mn><mo>+</mo><mn>6</mn><msqrt><mn>3</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=9+6\sqrt3+3=12+6\sqrt3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>6</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=6(2+\sqrt3)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>8</mn><mo>+</mo><mn>4</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">8+4\sqrt3=4(2+\sqrt3)</annotation></semantics></math></p>
+    <p>Сумма <math><semantics><mrow><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">2+\sqrt3</annotation></semantics></math> положительна. Сократим дробь:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{6(2+\sqrt3)}{4(2+\sqrt3)}=\dfrac64=\dfrac32</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac32</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 185
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-3'
+    type: 'reduce-square-fraction'

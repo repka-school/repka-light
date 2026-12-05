@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Значение какого выражения записывается без знака корня?
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √24(√54 + 3) − √24
+    - id: 2
+      text: >-
+        √6(√12 + √5) − √30
+    - id: 3
+      text: >-
+        √3(√12 + √13)
+    - id: 4
+      text: >-
+        √17(√68 − √2) + √34
+      correct: true
+    - id: 5
+      text: >-
+        √2(√18 + √7) − √7
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory-brackets
+  hint:
+    text: >-
+      В каждом выражении раскрой скобки и посмотри, какие корни остались: исчезают ли они все.
+explanation:
+  text: |
+    Раскроем скобки в выражении Г. Заметим, что 68 = 17 · 4:
+
+    √17(√68 − √2) + √34 =
+
+    = √17 · √68 − √17 · √2 + √34 =
+
+    = √(17 · 17 · 4) − √34 + √34 =
+
+    = 17 · 2 − √34 + √34 = 34
+
+    Ответ: Г. √17(√68 − √2) + √34.
+
+    Ошибки в других вариантах.
+
+    А: 24 = 6 · 4 и 54 = 6 · 9, поэтому √24 · √54 = √(6 · 6 · 4 · 9) = 6 · 2 · 3 = 36, и выражение равно 36 + 3√24 − √24 = 36 + 2√24. Корни подобны, но коэффициенты у них разные, и корень остаётся.
+
+    Б: корни √30 и −√30 вместе дают 0, но √6 · √12 = √72 = √(36 · 2) = 6√2: число 72 не квадрат, и корень остаётся.
+
+    В: √3 · √12 = √36 = 6, но √3 · √13 = √39, а не √(3 + 13) = 4. Выражение равно 6 + √39.
+
+    Д: √2 умножаем на оба слагаемых: √2 · √18 + √2 · √7 − √7 = 6 + √14 − √7. Корни √14 и √7 не подобны и остаются.
+  html: |
+    <p>Раскроем скобки в выражении Г. Заметим, что <math><semantics><mrow><mn>68</mn><mo>=</mo><mn>17</mn><mo>⋅</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">68=17\cdot4</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msqrt><mn>17</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>68</mn></msqrt><mo>−</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><msqrt><mn>34</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{17}(\sqrt{68}-\sqrt{2})+\sqrt{34}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>17</mn></msqrt><mo>⋅</mo><msqrt><mn>68</mn></msqrt><mo>−</mo><msqrt><mn>17</mn></msqrt><mo>⋅</mo><msqrt><mn>2</mn></msqrt><mo>+</mo><msqrt><mn>34</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{17}\cdot\sqrt{68}-\sqrt{17}\cdot\sqrt{2}+\sqrt{34}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>17</mn><mo>⋅</mo><mn>17</mn><mo>⋅</mo><mn>4</mn></mrow></msqrt><mo>−</mo><msqrt><mn>34</mn></msqrt><mo>+</mo><msqrt><mn>34</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{17\cdot17\cdot4}-\sqrt{34}+\sqrt{34}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>17</mn><mo>⋅</mo><mn>2</mn><mo>−</mo><msqrt><mn>34</mn></msqrt><mo>+</mo><msqrt><mn>34</mn></msqrt><mo>=</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">=17\cdot2-\sqrt{34}+\sqrt{34}=34</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><msqrt><mn>17</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>68</mn></msqrt><mo>−</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><msqrt><mn>34</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{17}(\sqrt{68}-\sqrt{2})+\sqrt{34}</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: <math><semantics><mrow><mn>24</mn><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">24=6\cdot4</annotation></semantics></math> и <math><semantics><mrow><mn>54</mn><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">54=6\cdot9</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mn>24</mn></msqrt><mo>⋅</mo><msqrt><mn>54</mn></msqrt><mo>=</mo><msqrt><mrow><mn>6</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>9</mn></mrow></msqrt><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">\sqrt{24}\cdot\sqrt{54}=\sqrt{6\cdot6\cdot4\cdot9}=6\cdot2\cdot3=36</annotation></semantics></math>, и выражение равно <math><semantics><mrow><mn>36</mn><mo>+</mo><mn>3</mn><msqrt><mn>24</mn></msqrt><mo>−</mo><msqrt><mn>24</mn></msqrt><mo>=</mo><mn>36</mn><mo>+</mo><mn>2</mn><msqrt><mn>24</mn></msqrt></mrow><annotation encoding="application/x-tex">36+3\sqrt{24}-\sqrt{24}=36+2\sqrt{24}</annotation></semantics></math>. Корни подобны, но коэффициенты у них разные, и корень остаётся.</p>
+    <p>Б: корни <math><semantics><msqrt><mn>30</mn></msqrt><annotation encoding="application/x-tex">\sqrt{30}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>30</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{30}</annotation></semantics></math> вместе дают 0, но <math><semantics><mrow><msqrt><mn>6</mn></msqrt><mo>⋅</mo><msqrt><mn>12</mn></msqrt><mo>=</mo><msqrt><mn>72</mn></msqrt><mo>=</mo><msqrt><mrow><mn>36</mn><mo>⋅</mo><mn>2</mn></mrow></msqrt><mo>=</mo><mn>6</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{6}\cdot\sqrt{12}=\sqrt{72}=\sqrt{36\cdot2}=6\sqrt{2}</annotation></semantics></math>: число 72 не квадрат, и корень остаётся.</p>
+    <p>В: <math><semantics><mrow><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>12</mn></msqrt><mo>=</mo><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\sqrt{3}\cdot\sqrt{12}=\sqrt{36}=6</annotation></semantics></math>, но <math><semantics><mrow><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>13</mn></msqrt><mo>=</mo><msqrt><mn>39</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{3}\cdot\sqrt{13}=\sqrt{39}</annotation></semantics></math>, а не <math><semantics><mrow><msqrt><mrow><mn>3</mn><mo>+</mo><mn>13</mn></mrow></msqrt><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sqrt{3+13}=4</annotation></semantics></math>. Выражение равно <math><semantics><mrow><mn>6</mn><mo>+</mo><msqrt><mn>39</mn></msqrt></mrow><annotation encoding="application/x-tex">6+\sqrt{39}</annotation></semantics></math>.</p>
+    <p>Д: <math><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math> умножаем на оба слагаемых: <math><semantics><mrow><msqrt><mn>2</mn></msqrt><mo>⋅</mo><msqrt><mn>18</mn></msqrt><mo>+</mo><msqrt><mn>2</mn></msqrt><mo>⋅</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>6</mn><mo>+</mo><msqrt><mn>14</mn></msqrt><mo>−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2}\cdot\sqrt{18}+\sqrt{2}\cdot\sqrt{7}-\sqrt{7}=6+\sqrt{14}-\sqrt{7}</annotation></semantics></math>. Корни <math><semantics><msqrt><mn>14</mn></msqrt><annotation encoding="application/x-tex">\sqrt{14}</annotation></semantics></math> и <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7}</annotation></semantics></math> не подобны и остаются.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 167
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'value-without-root'

@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Выбери все корни, которые больше 7 и меньше 8.
+  html: |
+    <p>Выбери все корни, которые больше <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> и меньше <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: √49
+  - id: 2
+    text: √52
+    correct: true
+  - id: 3
+    text: √63
+    correct: true
+  - id: 4
+    text: √68
+  - id: 5
+    text: √46
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Сначала возведи обе границы в квадрат.
+  theory:
+  - math-by-8:roots:real-order:theory
+explanation:
+  text: |
+    7² = 49, 8² = 64. Подкоренное число должно быть строго между 49 и 64.
+
+    √49 = 7. Нижняя граница не подходит.
+
+    √52 подходит: 49 < 52 < 64.
+
+    √63 подходит: 49 < 63 < 64.
+
+    √68 > 8, поскольку 68 > 64. Этот корень лежит выше верхней границы.
+
+    √46 < 7, поскольку 46 < 49. Этот корень лежит ниже нижней границы.
+
+    Ответ: Б, В. √52 и √63.
+  html: |
+    <p><math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">7^2=49</annotation></semantics></math>, <math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">8^2=64</annotation></semantics></math>. Подкоренное число должно быть строго между <math><semantics><mn>49</mn><annotation encoding="application/x-tex">49</annotation></semantics></math> и <math><semantics><mn>64</mn><annotation encoding="application/x-tex">64</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{49}=7</annotation></semantics></math>. Нижняя граница не подходит.</p>
+    <p><math><semantics><msqrt><mn>52</mn></msqrt><annotation encoding="application/x-tex">\sqrt{52}</annotation></semantics></math> подходит: <math><semantics><mrow><mn>49</mn><mo>&lt;</mo><mn>52</mn><mo>&lt;</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">49&lt;52&lt;64</annotation></semantics></math>.</p>
+    <p><math><semantics><msqrt><mn>63</mn></msqrt><annotation encoding="application/x-tex">\sqrt{63}</annotation></semantics></math> подходит: <math><semantics><mrow><mn>49</mn><mo>&lt;</mo><mn>63</mn><mo>&lt;</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">49&lt;63&lt;64</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mn>68</mn></msqrt><mo>&gt;</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\sqrt{68}&gt;8</annotation></semantics></math>, поскольку <math><semantics><mrow><mn>68</mn><mo>&gt;</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">68&gt;64</annotation></semantics></math>. Этот корень лежит выше верхней границы.</p>
+    <p><math><semantics><mrow><msqrt><mn>46</mn></msqrt><mo>&lt;</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{46}&lt;7</annotation></semantics></math>, поскольку <math><semantics><mrow><mn>46</mn><mo>&lt;</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">46&lt;49</annotation></semantics></math>. Этот корень лежит ниже нижней границы.</p>
+    <p>Ответ: Б, В. <math><semantics><msqrt><mn>52</mn></msqrt><annotation encoding="application/x-tex">\sqrt{52}</annotation></semantics></math> и <math><semantics><msqrt><mn>63</mn></msqrt><annotation encoding="application/x-tex">\sqrt{63}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 225
+  extra:
+    topic: roots
+    lesson: real-order
+    type: roots-in-interval

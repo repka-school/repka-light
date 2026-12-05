@@ -1,0 +1,66 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Найдём значение выражения √(49 · 169).
+
+    Можно сначала перемножить: 49 · 169 = 8281, но корень из большого числа подобрать трудно. Каждый множитель — квадрат: 49 = 7² и 169 = 13². Квадрат произведения равен произведению квадратов: (7 · 13)² = 7² · 13² = 49 · 169. Поэтому проверим число 7 · 13 = 91.
+
+    Так как 91 ≥ 0 и 91² = 8281, то √(49 · 169) = 91.
+
+    Получилось, что √(49 · 169) = √49 · √169. Так бывает всегда, когда множители неотрицательны.
+
+    Свойство 1. Если a ≥ 0 и b ≥ 0, то √(ab) = √a · √b.
+
+    Докажем его по определению арифметического корня: проверим, что число √a · √b неотрицательно и его квадрат равен ab.
+    1) √a ≥ 0 и √b ≥ 0, поэтому √a · √b ≥ 0.
+    2) (√a · √b)² = (√a)² · (√b)² = ab.
+
+    Свойство верно и для трёх и более неотрицательных множителей: корень из произведения равен произведению корней из множителей.
+
+    Обрати внимание: если оба множителя отрицательны, произведение положительно, но корней из множителей нет. Например, √((−4) · (−25)) = √100 = 10, а выражения √(−4) и √(−25) не имеют смысла.
+
+    Свойство 2. Если a ≥ 0 и b > 0, то √(a/b) = (√a)/√b.
+
+    Его доказывают так же. Знаменатель b не равен нулю: на нуль делить нельзя. Например:
+
+    √(81/400) = (√81)/√400 = 9/20
+
+    Частное корней записывают и знаком деления: √(a/b) = √a : √b.
+
+    Обрати внимание: правило для произведения нельзя переносить на сумму. Сравни:
+
+    √(9 + 16) = √25 = 5, а √9 + √16 = 3 + 4 = 7.
+
+    Поэтому нельзя извлекать корень отдельно из целой и из дробной части смешанного числа: смешанное число 5 4/9 — это сумма 5 + 4/9. Сначала смешанное число обращают в неправильную дробь:
+
+    √(5 4/9) = √(49/9) = (√49)/√9 = 7/3
+
+    Запомни: чтобы найти корень из произведения неотрицательных чисел, перемножь корни из каждого числа; для дроби с неотрицательным числителем и положительным знаменателем раздели корень из числителя на корень из знаменателя.
+  html: |
+    <p>Задача. Найдём значение выражения <math><semantics><msqrt><mrow><mn>49</mn><mo>⋅</mo><mn>169</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{49\cdot169}</annotation></semantics></math>.</p>
+    <p>Можно сначала перемножить: <math><semantics><mrow><mn>49</mn><mo>⋅</mo><mn>169</mn><mo>=</mo><mn>8281</mn></mrow><annotation encoding="application/x-tex">49\cdot169=8281</annotation></semantics></math>, но корень из большого числа подобрать трудно. Каждый множитель — квадрат: <math><semantics><mrow><mn>49</mn><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">49=7^2</annotation></semantics></math> и <math><semantics><mrow><mn>169</mn><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">169=13^2</annotation></semantics></math>. Квадрат произведения равен произведению квадратов: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo>⋅</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup><mo>⋅</mo><msup><mn>13</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mo>⋅</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">(7\cdot13)^2=7^2\cdot13^2=49\cdot169</annotation></semantics></math>. Поэтому проверим число <math><semantics><mrow><mn>7</mn><mo>⋅</mo><mn>13</mn><mo>=</mo><mn>91</mn></mrow><annotation encoding="application/x-tex">7\cdot13=91</annotation></semantics></math>.</p>
+    <p>Так как <math><semantics><mrow><mn>91</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">91\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>91</mn><mn>2</mn></msup><mo>=</mo><mn>8281</mn></mrow><annotation encoding="application/x-tex">91^2=8281</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mrow><mn>49</mn><mo>⋅</mo><mn>169</mn></mrow></msqrt><mo>=</mo><mn>91</mn></mrow><annotation encoding="application/x-tex">\sqrt{49\cdot169}=91</annotation></semantics></math>.</p>
+    <p>Получилось, что <math><semantics><mrow><msqrt><mrow><mn>49</mn><mo>⋅</mo><mn>169</mn></mrow></msqrt><mo>=</mo><msqrt><mn>49</mn></msqrt><mo>⋅</mo><msqrt><mn>169</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{49\cdot169}=\sqrt{49}\cdot\sqrt{169}</annotation></semantics></math>. Так бывает всегда, когда множители неотрицательны.</p>
+    <p>Свойство 1. Если <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mrow><mi>a</mi><mi>b</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{ab}=\sqrt{a}\cdot\sqrt{b}</annotation></semantics></math>.</p>
+    <p>Докажем его по определению арифметического корня: проверим, что число <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a}\cdot\sqrt{b}</annotation></semantics></math> неотрицательно и его квадрат равен <math><semantics><mrow><mi>a</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">ab</annotation></semantics></math>.<br>1) <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{a}\ge0</annotation></semantics></math> и <math><semantics><mrow><msqrt><mi>b</mi></msqrt><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{b}\ge0</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{a}\cdot\sqrt{b}\ge0</annotation></semantics></math>.<br>2) <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mi>b</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>a</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">(\sqrt{a}\cdot\sqrt{b})^2=(\sqrt{a})^2\cdot(\sqrt{b})^2=ab</annotation></semantics></math>.</p>
+    <p>Свойство верно и для трёх и более неотрицательных множителей: корень из произведения равен произведению корней из множителей.</p>
+    <p>Обрати внимание: если оба множителя отрицательны, произведение положительно, но корней из множителей нет. Например, <math><semantics><mrow><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-4)\cdot(-25)}=\sqrt{100}=10</annotation></semantics></math>, а выражения <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-4}</annotation></semantics></math> и <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>25</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-25}</annotation></semantics></math> не имеют смысла.</p>
+    <p>Свойство 2. Если <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&gt;0</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>a</mi><mi>b</mi></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><msqrt><mi>b</mi></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{a}{b}}=\dfrac{\sqrt{a}}{\sqrt{b}}</annotation></semantics></math>.</p>
+    <p>Его доказывают так же. Знаменатель <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> не равен нулю: на нуль делить нельзя. Например:</p>
+    <p><math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>81</mn><mn>400</mn></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>81</mn></msqrt><msqrt><mn>400</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>20</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{81}{400}}=\dfrac{\sqrt{81}}{\sqrt{400}}=\dfrac{9}{20}</annotation></semantics></math></p>
+    <p>Частное корней записывают и знаком деления: <math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>a</mi><mi>b</mi></mfrac></mstyle></msqrt><mo>=</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{a}{b}}=\sqrt{a}:\sqrt{b}</annotation></semantics></math>.</p>
+    <p>Обрати внимание: правило для произведения нельзя переносить на сумму. Сравни:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>9</mn><mo>+</mo><mn>16</mn></mrow></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sqrt{9+16}=\sqrt{25}=5</annotation></semantics></math>, а <math><semantics><mrow><msqrt><mn>9</mn></msqrt><mo>+</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{9}+\sqrt{16}=3+4=7</annotation></semantics></math>.</p>
+    <p>Поэтому нельзя извлекать корень отдельно из целой и из дробной части смешанного числа: смешанное число <math><semantics><mrow><mn>5</mn><mfrac><mn>4</mn><mn>9</mn></mfrac></mrow><annotation encoding="application/x-tex">5\frac{4}{9}</annotation></semantics></math> — это сумма <math><semantics><mrow><mn>5</mn><mo>+</mo><mfrac><mn>4</mn><mn>9</mn></mfrac></mrow><annotation encoding="application/x-tex">5+\frac{4}{9}</annotation></semantics></math>. Сначала смешанное число обращают в неправильную дробь:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>5</mn><mfrac><mn>4</mn><mn>9</mn></mfrac></mrow></msqrt><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>49</mn><mn>9</mn></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>49</mn></msqrt><msqrt><mn>9</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\sqrt{5\frac{4}{9}}=\sqrt{\dfrac{49}{9}}=\dfrac{\sqrt{49}}{\sqrt{9}}=\dfrac{7}{3}</annotation></semantics></math></p>
+    <p>Запомни: чтобы найти корень из произведения неотрицательных чисел, перемножь корни из каждого числа; для дроби с неотрицательным числителем и положительным знаменателем раздели корень из числителя на корень из знаменателя.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+learning:
+  title: Корень из произведения и из частного
+  subject: math

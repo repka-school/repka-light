@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Сравни √8 и 2,7 по их квадратам.
+  html: |
+    <p>Сравни <math><semantics><msqrt><mn>8</mn></msqrt><annotation encoding="application/x-tex">\sqrt{8}</annotation></semantics></math> и <math><semantics><mn>2,7</mn><annotation encoding="application/x-tex">2{,}7</annotation></semantics></math> по их квадратам.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: √8 > 2,7, ведь 2,7² = 7,29
+    correct: true
+  - id: 2
+    text: √8 < 2,7, ведь 2,7² = 72,9
+  - id: 3
+    text: √8 > 2,7, ведь 2,7² = 4,49
+  - id: 4
+    text: √8 < 2,7, ведь 2,7² = 7,29
+  - id: 5
+    text: √8 > 2,7, ведь 2,7² = 5,4
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Запиши десятичную дробь в виде дроби со знаменателем десять, чтобы возвести её в квадрат.
+  theory:
+  - math-by-8:roots:real-order:theory
+explanation:
+  text: |
+    2,7² = 27²/(10²) = 729/100 = 7,29
+
+    (√8)² = 8 > 7,29. У большего положительного числа больше квадрат, поэтому √8 > 2,7.
+
+    Ответ: А. √8 > 2,7, ведь 2,7² = 7,29.
+
+    Ошибки в других вариантах.
+
+    Б: при умножении десятых на десятые получаются сотые. В произведении 729 нужно отделить запятой две цифры.
+
+    В: отдельно возвели в квадрат 2 и 0,7, пропустив удвоенное произведение этих чисел.
+
+    Г: квадрат найден верно, но знак сравнения перевёрнут.
+
+    Д: 5,4 = 2,7 + 2,7. Это сумма двух равных слагаемых.
+  html: |
+    <p><math><semantics><mrow><msup><mn>2,7</mn><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mn>27</mn><mn>2</mn></msup><msup><mn>10</mn><mn>2</mn></msup></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>729</mn><mn>100</mn></mfrac></mstyle><mo>=</mo><mn>7,29</mn></mrow><annotation encoding="application/x-tex">2{,}7^2=\dfrac{27^2}{10^2}=\dfrac{729}{100}=7{,}29</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>8</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>8</mn><mo>&gt;</mo><mn>7,29</mn></mrow><annotation encoding="application/x-tex">(\sqrt{8})^2=8&gt;7{,}29</annotation></semantics></math>. У большего положительного числа больше квадрат, поэтому <math><semantics><mrow><msqrt><mn>8</mn></msqrt><mo>&gt;</mo><mn>2,7</mn></mrow><annotation encoding="application/x-tex">\sqrt{8}&gt;2{,}7</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mrow><msqrt><mn>8</mn></msqrt><mo>&gt;</mo><mn>2,7</mn></mrow><annotation encoding="application/x-tex">\sqrt{8}&gt;2{,}7</annotation></semantics></math>, ведь <math><semantics><mrow><msup><mn>2,7</mn><mn>2</mn></msup><mo>=</mo><mn>7,29</mn></mrow><annotation encoding="application/x-tex">2{,}7^2=7{,}29</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: при умножении десятых на десятые получаются сотые. В произведении <math><semantics><mn>729</mn><annotation encoding="application/x-tex">729</annotation></semantics></math> нужно отделить запятой две цифры.</p>
+    <p>В: отдельно возвели в квадрат <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> и <math><semantics><mn>0,7</mn><annotation encoding="application/x-tex">0{,}7</annotation></semantics></math>, пропустив удвоенное произведение этих чисел.</p>
+    <p>Г: квадрат найден верно, но знак сравнения перевёрнут.</p>
+    <p>Д: <math><semantics><mrow><mn>5,4</mn><mo>=</mo><mn>2,7</mn><mo>+</mo><mn>2,7</mn></mrow><annotation encoding="application/x-tex">5{,}4=2{,}7+2{,}7</annotation></semantics></math>. Это сумма двух равных слагаемых.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 227
+  extra:
+    topic: roots
+    lesson: real-order
+    type: compare-root-number

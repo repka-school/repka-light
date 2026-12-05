@@ -1,0 +1,96 @@
+status: active
+question:
+  text: |
+    Вычисли √(50 − 6√(33 + 8√17)).
+  html: |
+    <p>Вычисли <math><semantics><msqrt><mrow><mn>50</mn><mo>−</mo><mn>6</mn><msqrt><mrow><mn>33</mn><mo>+</mo><mn>8</mn><msqrt><mn>17</mn></msqrt></mrow></msqrt></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{50-6\sqrt{33+8\sqrt{17}}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3 − √17
+    - id: 2
+      text: >-
+        4 + √17
+    - id: 3
+      text: >-
+        3 + √17
+    - id: 4
+      text: >-
+        26 − 6√17
+    - id: 5
+      text: >-
+        √17 − 3
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  hint:
+    text: |
+      Представь 33 + 8√17 в виде квадрата суммы.
+    html: |
+      <p>Представь <math><semantics><mrow><mn>33</mn><mo>+</mo><mn>8</mn><msqrt><mn>17</mn></msqrt></mrow><annotation encoding="application/x-tex">33+8\sqrt{17}</annotation></semantics></math> в виде квадрата суммы.</p>
+  theory:
+    - math-by-8:roots:root-expressions-4:theory-levels
+explanation:
+  text: |
+    Внутренний корень извлекается из квадрата положительной суммы:
+
+    33 + 8√17 =
+
+    = 4² + 2 · 4√17 + 17 =
+
+    = (4 + √17)²
+
+    √(33 + 8√17) = 4 + √17
+
+    Подставим эту сумму под внешний корень:
+
+    √(50 − 6(4 + √17)) =
+
+    = √(50 − 24 − 6√17) =
+
+    = √(26 − 6√17)
+
+    Здесь 26 = 3² + 17, а 6√17 = 2 · 3√17:
+
+    √(26 − 6√17) =
+
+    = √((3 − √17)²) = |3 − √17|
+
+    Так как 3² < 17, разность 3 − √17 отрицательна:
+
+    |3 − √17| = √17 − 3
+
+    Ответ: Д. √17 − 3.
+  html: |
+    <p>Внутренний корень извлекается из квадрата положительной суммы:</p>
+    <p><math><semantics><mrow><mn>33</mn><mo>+</mo><mn>8</mn><msqrt><mn>17</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">33+8\sqrt{17}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>4</mn><msqrt><mn>17</mn></msqrt><mo>+</mo><mn>17</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=4^2+2\cdot4\sqrt{17}+17=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(4+\sqrt{17})^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>33</mn><mo>+</mo><mn>8</mn><msqrt><mn>17</mn></msqrt></mrow></msqrt><mo>=</mo><mn>4</mn><mo>+</mo><msqrt><mn>17</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{33+8\sqrt{17}}=4+\sqrt{17}</annotation></semantics></math></p>
+    <p>Подставим эту сумму под внешний корень:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>50</mn><mo>−</mo><mn>6</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{50-6(4+\sqrt{17})}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>50</mn><mo>−</mo><mn>24</mn><mo>−</mo><mn>6</mn><msqrt><mn>17</mn></msqrt></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{50-24-6\sqrt{17}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>26</mn><mo>−</mo><mn>6</mn><msqrt><mn>17</mn></msqrt></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{26-6\sqrt{17}}</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><mn>26</mn><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">26=3^2+17</annotation></semantics></math>, а <math><semantics><mrow><mn>6</mn><msqrt><mn>17</mn></msqrt><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><msqrt><mn>17</mn></msqrt></mrow><annotation encoding="application/x-tex">6\sqrt{17}=2\cdot3\sqrt{17}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>26</mn><mo>−</mo><mn>6</mn><msqrt><mn>17</mn></msqrt></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{26-6\sqrt{17}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>3</mn><mo>−</mo><msqrt><mn>17</mn></msqrt><mi>|</mi></mrow><annotation encoding="application/x-tex">=\sqrt{(3-\sqrt{17})^2}=|3-\sqrt{17}|</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>&lt;</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">3^2&lt;17</annotation></semantics></math>, разность <math><semantics><mrow><mn>3</mn><mo>−</mo><msqrt><mn>17</mn></msqrt></mrow><annotation encoding="application/x-tex">3-\sqrt{17}</annotation></semantics></math> отрицательна:</p>
+    <p><math><semantics><mrow><mi>|</mi><mn>3</mn><mo>−</mo><msqrt><mn>17</mn></msqrt><mi>|</mi><mo>=</mo><msqrt><mn>17</mn></msqrt><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">|3-\sqrt{17}|=\sqrt{17}-3</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><msqrt><mn>17</mn></msqrt><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\sqrt{17}-3</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 202
+  extra:
+    topic: roots
+    lesson: root-expressions-4
+    type: nested-multilevel

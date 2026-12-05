@@ -1,0 +1,154 @@
+status: active
+question:
+  text: |
+    К школьной ярмарке нужен общий тираж не меньше 252 оттисков с гравюры. По первому плану каждый ученик печатает по экземпляру для каждого участника группы, включая себя, и ещё 4 для гостей. По второму плану один ученик нумерует листы. Каждый из остальных печатает по экземпляру для каждого участника, включая того, кто нумерует листы, и ещё 8 для гостей.
+
+    Сколько учеников как минимум нужно в группе, чтобы подошёл хотя бы один план?
+  html: '<p>К школьной ярмарке нужен общий тираж не меньше <math><semantics><mn>252</mn><annotation encoding="application/x-tex">252</annotation></semantics></math> оттисков с гравюры. По первому плану каждый ученик печатает по экземпляру для каждого участника группы, включая себя, и ещё <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> для гостей. По второму плану один ученик нумерует листы. Каждый из остальных печатает по экземпляру для каждого участника, включая того, кто нумерует листы, и ещё <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math> для гостей.</p>
+
+    <p>Сколько учеников как минимум нужно в группе, чтобы подошёл хотя бы один план?</p>'
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '13'
+    correct: true
+  - id: 2
+    text: '14'
+  - id: 3
+    text: '12'
+  - id: 4
+    text: '18'
+  - id: 5
+    text: '21'
+explanation:
+  text: |
+    Пусть n — число учеников. Укажем число печатающих и число оттисков у каждого.
+
+    План | Печатают | У каждого
+    Первый | n | n + 4
+    Второй | n − 1 | n + 8
+
+    По первому плану нужно n(n + 4) ≥ 252.
+
+    n² + 4n ≥ 252
+
+    Выделим полный квадрат, прибавив 4 к обеим частям: n² + 4n + 4 ≥ 252 + 4
+
+    (n + 2)² ≥ 256
+
+    (n + 2)² ≥ 16²
+
+    Число n + 2 положительно, поэтому из квадратов можно перейти к основаниям:
+
+    n + 2 ≥ 16
+
+    n ≥ 14
+
+    По второму плану (n − 1)(n + 8) ≥ 252.
+
+    n² + 8n − n − 8 ≥ 252
+
+    n² + 7n − 8 ≥ 252
+
+    n² + 7n − 8 − 252 ≥ 0
+
+    n² + 7n − 260 ≥ 0
+
+    Нули трёхчлена:
+
+    D = 7² − 4 · 1 · (−260) =
+
+    = 49 + 1040 = 1089 = 33²
+
+    n₁ = (−7 − 33)/2 = −20
+
+    n₂ = (−7 + 33)/2 = 13
+
+    Старший коэффициент положителен, поэтому подходят n ≤ −20 или n ≥ 13. Для положительного числа учеников остаётся n ≥ 13.
+
+    Подходит хотя бы один план:
+
+    n ≥ 14 или n ≥ 13
+
+    n ≥ 13
+
+    Наименьшее такое n равно 13.
+
+    Ответ: А. 13 учеников.
+
+    Проверка: при 13 учениках по второму плану получится 12 · 21 = 252 оттиска. При 12 учениках первый план даст 12 · 16 = 192, второй — 11 · 20 = 220. Оба числа меньше 252.
+  html: '<p>Пусть <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — число учеников. Укажем число печатающих и число оттисков у каждого.</p>
+
+    <table><tr><th>План</th><th>Печатают</th><th>У каждого</th></tr><tr><td>Первый</td><td><math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math></td><td><math><semantics><mrow><mi>n</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n+4</annotation></semantics></math></td></tr><tr><td>Второй</td><td><math><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math></td><td><math><semantics><mrow><mi>n</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">n+8</annotation></semantics></math></td></tr></table>
+
+    <p>По первому плану нужно <math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>252</mn></mrow><annotation encoding="application/x-tex">n(n+4)\ge252</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>n</mi><mo>≥</mo><mn>252</mn></mrow><annotation encoding="application/x-tex">n^2+4n\ge252</annotation></semantics></math></p>
+
+    <p>Выделим полный квадрат, прибавив <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> к обеим частям: <math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>n</mi><mo>+</mo><mn>4</mn><mo>≥</mo><mn>252</mn><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n^2+4n+4\ge252+4</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><mn>256</mn></mrow><annotation encoding="application/x-tex">(n+2)^2\ge256</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><msup><mn>16</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(n+2)^2\ge16^2</annotation></semantics></math></p>
+
+    <p>Число <math><semantics><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n+2</annotation></semantics></math> положительно, поэтому из квадратов можно перейти к основаниям:</p>
+
+    <p><math><semantics><mrow><mi>n</mi><mo>+</mo><mn>2</mn><mo>≥</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">n+2\ge16</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>n</mi><mo>≥</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">n\ge14</annotation></semantics></math></p>
+
+    <p>По второму плану <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>252</mn></mrow><annotation encoding="application/x-tex">(n-1)(n+8)\ge252</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>n</mi><mo>−</mo><mi>n</mi><mo>−</mo><mn>8</mn><mo>≥</mo><mn>252</mn></mrow><annotation encoding="application/x-tex">n^2+8n-n-8\ge252</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>n</mi><mo>−</mo><mn>8</mn><mo>≥</mo><mn>252</mn></mrow><annotation encoding="application/x-tex">n^2+7n-8\ge252</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>n</mi><mo>−</mo><mn>8</mn><mo>−</mo><mn>252</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n^2+7n-8-252\ge0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>n</mi><mo>−</mo><mn>260</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n^2+7n-260\ge0</annotation></semantics></math></p>
+
+    <p>Нули трёхчлена:</p>
+
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>260</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=7^2-4\cdot1\cdot(-260)=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mn>49</mn><mo>+</mo><mn>1040</mn><mo>=</mo><mn>1089</mn><mo>=</mo><msup><mn>33</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=49+1040=1089=33^2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>7</mn><mo>−</mo><mn>33</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">n_1=\dfrac{-7-33}{2}=-20</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>7</mn><mo>+</mo><mn>33</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">n_2=\dfrac{-7+33}{2}=13</annotation></semantics></math></p>
+
+    <p>Старший коэффициент положителен, поэтому подходят <math><semantics><mrow><mi>n</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">n\le-20</annotation></semantics></math> или <math><semantics><mrow><mi>n</mi><mo>≥</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">n\ge13</annotation></semantics></math>. Для положительного числа учеников остаётся <math><semantics><mrow><mi>n</mi><mo>≥</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">n\ge13</annotation></semantics></math>.</p>
+
+    <p>Подходит хотя бы один план:</p>
+
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>n</mi><mo>≥</mo><mn>14</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>n</mi><mo>≥</mo><mn>13</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}n\ge14\\n\ge13\end{array}\right.</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>n</mi><mo>≥</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">n\ge13</annotation></semantics></math></p>
+
+    <p>Наименьшее такое <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> равно <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
+
+    <p>Ответ: А. <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math> учеников.</p>
+
+    <p>Проверка: при <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math> учениках по второму плану получится <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>21</mn><mo>=</mo><mn>252</mn></mrow><annotation encoding="application/x-tex">12\cdot21=252</annotation></semantics></math> оттиска. При <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> учениках первый план даст <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>16</mn><mo>=</mo><mn>192</mn></mrow><annotation encoding="application/x-tex">12\cdot16=192</annotation></semantics></math>, второй — <math><semantics><mrow><mn>11</mn><mo>⋅</mo><mn>20</mn><mo>=</mo><mn>220</mn></mrow><annotation encoding="application/x-tex">11\cdot20=220</annotation></semantics></math>. Оба числа меньше <math><semantics><mn>252</mn><annotation encoding="application/x-tex">252</annotation></semantics></math>.</p>'
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-unions:theory-cases
+  hint:
+    text: Вырази число печатающих и количество оттисков у каждого через размер всей группы.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: alternative-products
+  number: 218

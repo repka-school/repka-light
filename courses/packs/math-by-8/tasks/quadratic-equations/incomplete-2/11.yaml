@@ -1,0 +1,81 @@
+status: active
+question:
+  text: |
+    Две тележки одновременно тронулись с одной отметки и поехали в одну сторону по прямой. За t секунд первая тележка проезжает t² сантиметров. Вторая едет с постоянной скоростью 25 см/с. Через сколько секунд после старта тележки снова поравняются?
+  html: |
+    <p>Две тележки одновременно тронулись с одной отметки и поехали в одну сторону по прямой. За <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> секунд первая тележка проезжает <math><semantics><msup><mi>t</mi><mn>2</mn></msup><annotation encoding="application/x-tex">t^2</annotation></semantics></math> сантиметров. Вторая едет с постоянной скоростью 25 см/с. Через сколько секунд после старта тележки снова поравняются?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0 с
+    - id: 2
+      text: >-
+        1/25 с
+    - id: 3
+      text: >-
+        5 с
+    - id: 4
+      text: >-
+        25 с
+      correct: true
+    - id: 5
+      text: >-
+        625 с
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: word-problems
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory-model
+  hint:
+    text: >-
+      Вырази через t путь второй тележки до встречи.
+    html: |
+      <p>Вырази через <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> путь второй тележки до встречи.</p>
+explanation:
+  text: |
+    За t секунд вторая тележка проедет 25t см.
+
+    Тележки едут от одной отметки в одну сторону, поэтому в момент встречи их пути равны: t² = 25t
+
+    t² − 25t = 0
+
+    Вынесем t за скобки: t(t − 25) = 0
+
+    t = 0 или t − 25 = 0
+
+    t₁ = 0
+
+    t₂ = 25
+
+    При t = 0 тележки только трогаются с места, а спрашивают о встрече после старта, поэтому t₁ = 0 не подходит.
+
+    Ответ: Г. 25 с.
+
+    Проверка: за 25 с первая тележка проедет 25² = 625 см, а вторая 25 · 25 = 625 см.
+  html: |
+    <p>За <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> секунд вторая тележка проедет <math><semantics><mrow><mn>25</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">25t</annotation></semantics></math> см.</p>
+    <p>Тележки едут от одной отметки в одну сторону, поэтому в момент встречи их пути равны: <math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>25</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">t^2=25t</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>25</mn><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2-25t=0</annotation></semantics></math></p>
+    <p>Вынесем <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> за скобки: <math><semantics><mrow><mi>t</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t(t-25)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math> или <math><semantics><mrow><mi>t</mi><mo>−</mo><mn>25</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t-25=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t_1=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">t_2=25</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math> тележки только трогаются с места, а спрашивают о встрече после старта, поэтому <math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t_1=0</annotation></semantics></math> не подходит.</p>
+    <p>Ответ: Г. 25 с.</p>
+    <p>Проверка: за 25 с первая тележка проедет <math><semantics><mrow><msup><mn>25</mn><mn>2</mn></msup><mo>=</mo><mn>625</mn></mrow><annotation encoding="application/x-tex">25^2=625</annotation></semantics></math> см, а вторая <math><semantics><mrow><mn>25</mn><mo>⋅</mo><mn>25</mn><mo>=</mo><mn>625</mn></mrow><annotation encoding="application/x-tex">25\cdot25=625</annotation></semantics></math> см.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 23
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'square-multiple-model'

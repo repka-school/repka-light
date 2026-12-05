@@ -1,0 +1,95 @@
+status: active
+question:
+  text: |
+    Вычисли 42/(√37 + √16) +42/(√58 + √37) +42/(√79 + √58) +42/(√100 + √79).
+  html: |
+    <p>Вычисли <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>42</mn><mrow><msqrt><mn>37</mn></msqrt><mo>+</mo><msqrt><mn>16</mn></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{42}{\sqrt{37}+\sqrt{16}}</annotation></semantics></math> <math><semantics><mrow><mo form="prefix" stretchy="false">+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>42</mn><mrow><msqrt><mn>58</mn></msqrt><mo>+</mo><msqrt><mn>37</mn></msqrt></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">+\dfrac{42}{\sqrt{58}+\sqrt{37}}</annotation></semantics></math> <math><semantics><mrow><mo form="prefix" stretchy="false">+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>42</mn><mrow><msqrt><mn>79</mn></msqrt><mo>+</mo><msqrt><mn>58</mn></msqrt></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">+\dfrac{42}{\sqrt{79}+\sqrt{58}}</annotation></semantics></math> <math><semantics><mrow><mo form="prefix" stretchy="false">+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>42</mn><mrow><msqrt><mn>100</mn></msqrt><mo>+</mo><msqrt><mn>79</mn></msqrt></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">+\dfrac{42}{\sqrt{100}+\sqrt{79}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        12
+      correct: true
+    - id: 2
+      text: >-
+        252
+    - id: 3
+      text: >-
+        −12
+    - id: 4
+      text: >-
+        28
+    - id: 5
+      text: >-
+        6
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      В первых двух дробях умножь числитель и знаменатель на разность корней. Сравни знаки общего корня в новых числителях.
+  theory:
+    - math-by-8:roots:root-expressions-3:theory-fractions
+explanation:
+  text: |
+    В знаменателе каждой дроби сумма положительных корней. Домножим числитель и знаменатель первой дроби на разность этих корней:
+
+    42/(√37 + √16) =
+
+    = (42(√37 − √16))/(37 − 16) =
+
+    = (42/21)(√37 − √16) = 2(√37 − √16)
+
+    У соседних подкоренных чисел одна и та же разность:
+
+    58 − 37 = 79 − 58 = 100 − 79 = 21
+
+    Поэтому и каждая из остальных дробей равна удвоенной разности соседних корней. Сложим первые две дроби:
+
+    2(√37 − √16 + √58 − √37) =
+
+    = 2(√58 − √16)
+
+    Прибавим третью, затем четвёртую:
+
+    2(√58 − √16 + √79 − √58) =
+
+    = 2(√79 − √16)
+
+    2(√79 − √16 + √100 − √79) =
+
+    = 2(√100 − √16) = 2(10 − 4) = 12
+
+    Ответ: А. 12.
+  html: |
+    <p>В знаменателе каждой дроби сумма положительных корней. Домножим числитель и знаменатель первой дроби на разность этих корней:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>42</mn><mrow><msqrt><mn>37</mn></msqrt><mo>+</mo><msqrt><mn>16</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{42}{\sqrt{37}+\sqrt{16}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>42</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>37</mn></msqrt><mo>−</mo><msqrt><mn>16</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>37</mn><mo>−</mo><mn>16</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{42(\sqrt{37}-\sqrt{16})}{37-16}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>42</mn><mn>21</mn></mfrac></mstyle><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>37</mn></msqrt><mo>−</mo><msqrt><mn>16</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>37</mn></msqrt><mo>−</mo><msqrt><mn>16</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=\dfrac{42}{21}(\sqrt{37}-\sqrt{16})=2(\sqrt{37}-\sqrt{16})</annotation></semantics></math></p>
+    <p>У соседних подкоренных чисел одна и та же разность:</p>
+    <p><math><semantics><mrow><mn>58</mn><mo>−</mo><mn>37</mn><mo>=</mo><mn>79</mn><mo>−</mo><mn>58</mn><mo>=</mo><mn>100</mn><mo>−</mo><mn>79</mn><mo>=</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">58-37=79-58=100-79=21</annotation></semantics></math></p>
+    <p>Поэтому и каждая из остальных дробей равна удвоенной разности соседних корней. Сложим первые две дроби:</p>
+    <p><math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>37</mn></msqrt><mo>−</mo><msqrt><mn>16</mn></msqrt><mo>+</mo><msqrt><mn>58</mn></msqrt><mo>−</mo><msqrt><mn>37</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">2(\sqrt{37}-\sqrt{16}+\sqrt{58}-\sqrt{37})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>58</mn></msqrt><mo>−</mo><msqrt><mn>16</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=2(\sqrt{58}-\sqrt{16})</annotation></semantics></math></p>
+    <p>Прибавим третью, затем четвёртую:</p>
+    <p><math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>58</mn></msqrt><mo>−</mo><msqrt><mn>16</mn></msqrt><mo>+</mo><msqrt><mn>79</mn></msqrt><mo>−</mo><msqrt><mn>58</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">2(\sqrt{58}-\sqrt{16}+\sqrt{79}-\sqrt{58})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>79</mn></msqrt><mo>−</mo><msqrt><mn>16</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=2(\sqrt{79}-\sqrt{16})</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>79</mn></msqrt><mo>−</mo><msqrt><mn>16</mn></msqrt><mo>+</mo><msqrt><mn>100</mn></msqrt><mo>−</mo><msqrt><mn>79</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">2(\sqrt{79}-\sqrt{16}+\sqrt{100}-\sqrt{79})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>100</mn></msqrt><mo>−</mo><msqrt><mn>16</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">=2(\sqrt{100}-\sqrt{16})=2(10-4)=12</annotation></semantics></math></p>
+    <p></p>
+    <p>Ответ: А. <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 193
+  extra:
+    topic: roots
+    lesson: root-expressions-3
+    type: telescoping-roots

@@ -1,0 +1,42 @@
+kind: theory
+status: active
+question:
+  text: |
+    Какой корень больше, √a или √b, если 0 ≤ a < b? На графике y = √x точка с абсциссой b лежит правее точки с абсциссой a и выше неё.
+
+    На графике корня точка над b правее и выше точки над a. Пунктир ведёт от обеих точек к осям.
+
+    Функция корня возрастает на всей области определения. Поэтому √a < √b.
+
+    Чтобы сравнить произведение с корнем, внесём положительный множитель под знак корня. Для этого возведём множитель в квадрат.
+
+    0,5√148 = √(0,25 · 148) = √37.
+
+    Оценим √37 по соседним целым. Так как 6² < 37 < 7², то 6 < √37 < 7. Для противоположного числа границы меняют знаки и порядок: −7 < −√37 < −6.
+
+    Проверим, лежит ли 6,1 между √37 и √38. Квадрат положительного числа покажет его место.
+
+    6,1² = 37,21.
+
+    37 < 37,21 < 38, поэтому √37 < 6,1 < √38.
+  html: |
+    <p>Какой корень больше, <math><semantics><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{a}</annotation></semantics></math> или <math><semantics><msqrt><mi>b</mi></msqrt><annotation encoding="application/x-tex">\sqrt{b}</annotation></semantics></math>, если <math><semantics><mrow><mn>0</mn><mo>≤</mo><mi>a</mi><mo>&lt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">0\le a&lt;b</annotation></semantics></math>? На графике <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> точка с абсциссой <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> лежит правее точки с абсциссой <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и выше неё.</p>
+    <p><img src="images/square-root-function-2-theory-question.png" alt="На графике корня точка над b правее и выше точки над a. Пунктир ведёт от обеих точек к осям."></p>
+    <p>Функция корня возрастает на всей области определения. Поэтому <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>&lt;</mo><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a}&lt;\sqrt{b}</annotation></semantics></math>.</p>
+    <p>Чтобы сравнить произведение с корнем, внесём положительный множитель под знак корня. Для этого возведём множитель в квадрат.</p>
+    <p><math><semantics><mrow><mn>0,5</mn><msqrt><mn>148</mn></msqrt><mo>=</mo><msqrt><mrow><mn>0,25</mn><mo>⋅</mo><mn>148</mn></mrow></msqrt><mo>=</mo><msqrt><mn>37</mn></msqrt></mrow><annotation encoding="application/x-tex">0{,}5\sqrt{148}=\sqrt{0{,}25\cdot148}=\sqrt{37}</annotation></semantics></math>.</p>
+    <p>Оценим <math><semantics><msqrt><mn>37</mn></msqrt><annotation encoding="application/x-tex">\sqrt{37}</annotation></semantics></math> по соседним целым. Так как <math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>&lt;</mo><mn>37</mn><mo>&lt;</mo><msup><mn>7</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">6^2&lt;37&lt;7^2</annotation></semantics></math>, то <math><semantics><mrow><mn>6</mn><mo>&lt;</mo><msqrt><mn>37</mn></msqrt><mo>&lt;</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">6&lt;\sqrt{37}&lt;7</annotation></semantics></math>. Для противоположного числа границы меняют знаки и порядок: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>37</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-7&lt;-\sqrt{37}&lt;-6</annotation></semantics></math>.</p>
+    <p>Проверим, лежит ли <math><semantics><mn>6,1</mn><annotation encoding="application/x-tex">6{,}1</annotation></semantics></math> между <math><semantics><msqrt><mn>37</mn></msqrt><annotation encoding="application/x-tex">\sqrt{37}</annotation></semantics></math> и <math><semantics><msqrt><mn>38</mn></msqrt><annotation encoding="application/x-tex">\sqrt{38}</annotation></semantics></math>. Квадрат положительного числа покажет его место.</p>
+    <p><math><semantics><mrow><msup><mn>6,1</mn><mn>2</mn></msup><mo>=</mo><mn>37,21</mn></mrow><annotation encoding="application/x-tex">6{,}1^2=37{,}21</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>37</mn><mo>&lt;</mo><mn>37,21</mn><mo>&lt;</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">37&lt;37{,}21&lt;38</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mn>37</mn></msqrt><mo>&lt;</mo><mn>6,1</mn><mo>&lt;</mo><msqrt><mn>38</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{37}&lt;6{,}1&lt;\sqrt{38}</annotation></semantics></math>.</p>
+  images:
+  - file: images/square-root-function-2-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+learning:
+  title: Как сравнить числа с корнями
+  subject: math

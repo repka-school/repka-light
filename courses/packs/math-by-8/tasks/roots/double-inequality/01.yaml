@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    Реши двойное неравенство 28 < x + 16 ≤ 50.
+  html: |
+    <p>Реши двойное неравенство <math><semantics><mrow><mn>28</mn><mo>&lt;</mo><mi>x</mi><mo>+</mo><mn>16</mn><mo>≤</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">28&lt;x+16\le50</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (44; 66]
+  - id: 2
+    text: >-
+      (28; 50]
+  - id: 3
+    text: >-
+      (12; 34]
+    correct: true
+  - id: 4
+    text: >-
+      (12; 50]
+  - id: 5
+    text: >-
+      [12; 34)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Что нужно вычесть из всех трёх частей, чтобы в середине осталась только переменная?
+  theory:
+  - math-by-8:roots:double-inequality:theory
+explanation:
+  text: |
+    Вычтем 16 из всех трёх частей.
+
+    28 − 16 < x ≤ 50 − 16
+
+    12 < x ≤ 34
+
+    На прямой отмечены 12, 23 и 34. Заштрихованы числа от пустой точки 12 до закрашенной точки 34.
+
+    Ответ: В. (12; 34].
+
+    Проверка: при x = 12 сумма равна 12 + 16 = 28, а равенство с 28 исключено. При x = 34 сумма равна 34 + 16 = 50, и равенство с 50 разрешено.
+  html: |
+    <p>Вычтем <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> из всех трёх частей.</p>
+    <p><math><semantics><mrow><mn>28</mn><mo>−</mo><mn>16</mn><mo>&lt;</mo><mi>x</mi><mo>≤</mo><mn>50</mn><mo>−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">28-16&lt;x\le50-16</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>12</mn><mo>&lt;</mo><mi>x</mi><mo>≤</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">12&lt;x\le34</annotation></semantics></math></p>
+    <p><img src="images/double-inequality-01-solution.png" alt="На прямой отмечены 12, 23 и 34. Заштрихованы числа от пустой точки 12 до закрашенной точки 34."></p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>12</mn><mo separator="true">;</mo><mn>34</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(12;34]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x=12</annotation></semantics></math> сумма равна <math><semantics><mrow><mn>12</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">12+16=28</annotation></semantics></math>, а равенство с <math><semantics><mn>28</mn><annotation encoding="application/x-tex">28</annotation></semantics></math> исключено. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">x=34</annotation></semantics></math> сумма равна <math><semantics><mrow><mn>34</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">34+16=50</annotation></semantics></math>, и равенство с <math><semantics><mn>50</mn><annotation encoding="application/x-tex">50</annotation></semantics></math> разрешено.</p>
+  images:
+  - file: images/double-inequality-01-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: double-inequality
+    type: double-linear
+  number: 321

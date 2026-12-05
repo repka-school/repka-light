@@ -1,0 +1,67 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Найдём √(3¹⁰), не вычисляя 3¹⁰.
+
+    Показатель 10 чётный, поэтому степень можно записать квадратом степени с вдвое меньшим показателем: 3¹⁰ = (3⁵)². Корень из квадрата равен модулю:
+
+    √(3¹⁰) = √((3⁵)²) = |3⁵| =
+
+    = 3⁵ = 243
+
+    Свойство. Чтобы извлечь корень из чётной степени, показатель делим пополам и ставим модуль: √(a²ⁿ) = √((aⁿ)²) = |aⁿ|.
+
+    Модуль нужен, когда половина показателя нечётна. Например, √(a⁶) = |a³|: половина показателя 3 нечётна, а у a³ тот же знак, что у a. При a = −2 корень √((−2)⁶) = √64 = 8, а (−2)³ = −8, поэтому без модуля не обойтись.
+
+    Модуль не нужен, когда половина показателя чётна: a¹⁸ = (a⁹)² ≥ 0 при любом a.
+
+    √(a³⁶) = √((a¹⁸)²) = |a¹⁸| = a¹⁸
+
+    Обрати внимание: показатель делим пополам, а не уменьшаем на 2 и не извлекаем из него корень: √(a³⁶) = a¹⁸, а не a³⁴ и не a⁶.
+
+    Число в стандартном виде. Найдём √(2,5 · 10³). Показатель 3 нечётный, поэтому перенесём один множитель 10 к дроби: 2,5 · 10 = 25. Тогда показатель станет чётным, а под корнем окажется квадрат.
+
+    √(2,5 · 10³) = √(25 · 10²) =
+
+    = √25 · √(10²) = 5 · 10 = 50
+
+    При отрицательном показателе так же. Найдём √(1,6 · 10⁻³). Показатель −3 нечётный, перенесём один множитель 10 к дроби: 1,6 · 10 = 16.
+
+    1,6 · 10⁻³ = 1,6 · 10 · 10⁻⁴ = 16 · 10⁻⁴
+
+    √(16 · 10⁻⁴) = √16 · √((10⁻²)²) =
+
+    = 4 · 10⁻² = 0,04
+
+    Обрати внимание: √2,5 не равен 0,5, так как 0,5² = 0,25. Множитель 10 переносим так, чтобы под корнем стояло число-квадрат: 25, а не 2,5.
+
+    Запомни: √(a²ⁿ) = |aⁿ|; если n чётное, модуль не нужен.
+  html: |
+    <p>Задача. Найдём <math><semantics><msqrt><msup><mn>3</mn><mn>10</mn></msup></msqrt><annotation encoding="application/x-tex">\sqrt{3^{10}}</annotation></semantics></math>, не вычисляя <math><semantics><msup><mn>3</mn><mn>10</mn></msup><annotation encoding="application/x-tex">3^{10}</annotation></semantics></math>.</p>
+    <p>Показатель 10 чётный, поэтому степень можно записать квадратом степени с вдвое меньшим показателем: <math><semantics><mrow><msup><mn>3</mn><mn>10</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>3</mn><mn>5</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3^{10}=(3^5)^2</annotation></semantics></math>. Корень из квадрата равен модулю:</p>
+    <p><math><semantics><mrow><msqrt><msup><mn>3</mn><mn>10</mn></msup></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>3</mn><mn>5</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><msup><mn>3</mn><mn>5</mn></msup><mi>|</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{3^{10}}=\sqrt{(3^5)^2}=|3^5|=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>3</mn><mn>5</mn></msup><mo>=</mo><mn>243</mn></mrow><annotation encoding="application/x-tex">=3^5=243</annotation></semantics></math></p>
+    <p>Свойство. Чтобы извлечь корень из чётной степени, показатель делим пополам и ставим модуль: <math><semantics><mrow><msqrt><msup><mi>a</mi><mrow><mn>2</mn><mi>n</mi></mrow></msup></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>a</mi><mi>n</mi></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><msup><mi>a</mi><mi>n</mi></msup><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{a^{2n}}=\sqrt{(a^n)^2}=|a^n|</annotation></semantics></math>.</p>
+    <p>Модуль нужен, когда половина показателя нечётна. Например, <math><semantics><mrow><msqrt><msup><mi>a</mi><mn>6</mn></msup></msqrt><mo>=</mo><mi>|</mi><msup><mi>a</mi><mn>3</mn></msup><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{a^6}=|a^3|</annotation></semantics></math>: половина показателя 3 нечётна, а у <math><semantics><msup><mi>a</mi><mn>3</mn></msup><annotation encoding="application/x-tex">a^3</annotation></semantics></math> тот же знак, что у <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>. При <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">a=-2</annotation></semantics></math> корень <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>6</mn></msup></msqrt><mo>=</mo><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-2)^6}=\sqrt{64}=8</annotation></semantics></math>, а <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">(-2)^3=-8</annotation></semantics></math>, поэтому без модуля не обойтись.</p>
+    <p>Модуль не нужен, когда половина показателя чётна: <math><semantics><mrow><msup><mi>a</mi><mn>18</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>a</mi><mn>9</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a^{18}=(a^9)^2\ge0</annotation></semantics></math> при любом <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><msup><mi>a</mi><mn>36</mn></msup></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>a</mi><mn>18</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><msup><mi>a</mi><mn>18</mn></msup><mi>|</mi><mo>=</mo><msup><mi>a</mi><mn>18</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{a^{36}}=\sqrt{(a^{18})^2}=|a^{18}|=a^{18}</annotation></semantics></math></p>
+    <p>Обрати внимание: показатель делим пополам, а не уменьшаем на 2 и не извлекаем из него корень: <math><semantics><mrow><msqrt><msup><mi>a</mi><mn>36</mn></msup></msqrt><mo>=</mo><msup><mi>a</mi><mn>18</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{a^{36}}=a^{18}</annotation></semantics></math>, а не <math><semantics><msup><mi>a</mi><mn>34</mn></msup><annotation encoding="application/x-tex">a^{34}</annotation></semantics></math> и не <math><semantics><msup><mi>a</mi><mn>6</mn></msup><annotation encoding="application/x-tex">a^6</annotation></semantics></math>.</p>
+    <p>Число в стандартном виде. Найдём <math><semantics><msqrt><mrow><mn>2,5</mn><mo>⋅</mo><msup><mn>10</mn><mn>3</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{2{,}5\cdot10^3}</annotation></semantics></math>. Показатель 3 нечётный, поэтому перенесём один множитель 10 к дроби: <math><semantics><mrow><mn>2,5</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">2{,}5\cdot10=25</annotation></semantics></math>. Тогда показатель станет чётным, а под корнем окажется квадрат.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>2,5</mn><mo>⋅</mo><msup><mn>10</mn><mn>3</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>25</mn><mo>⋅</mo><msup><mn>10</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{2{,}5\cdot10^3}=\sqrt{25\cdot10^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>⋅</mo><msqrt><msup><mn>10</mn><mn>2</mn></msup></msqrt><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">=\sqrt{25}\cdot\sqrt{10^2}=5\cdot10=50</annotation></semantics></math></p>
+    <p>При отрицательном показателе так же. Найдём <math><semantics><msqrt><mrow><mn>1,6</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{1{,}6\cdot10^{-3}}</annotation></semantics></math>. Показатель −3 нечётный, перенесём один множитель 10 к дроби: <math><semantics><mrow><mn>1,6</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">1{,}6\cdot10=16</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>1,6</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></msup><mo>=</mo><mn>1,6</mn><mo>⋅</mo><mn>10</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></msup><mo>=</mo><mn>16</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1{,}6\cdot10^{-3}=1{,}6\cdot10\cdot10^{-4}=16\cdot10^{-4}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>16</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></msup></mrow></msqrt><mo>=</mo><msqrt><mn>16</mn></msqrt><mo>⋅</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2</mn></mrow></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{16\cdot10^{-4}}=\sqrt{16}\cdot\sqrt{(10^{-2})^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2</mn></mrow></msup><mo>=</mo><mn>0,04</mn></mrow><annotation encoding="application/x-tex">=4\cdot10^{-2}=0{,}04</annotation></semantics></math></p>
+    <p>Обрати внимание: <math><semantics><msqrt><mn>2,5</mn></msqrt><annotation encoding="application/x-tex">\sqrt{2{,}5}</annotation></semantics></math> не равен 0,5, так как <math><semantics><mrow><msup><mn>0,5</mn><mn>2</mn></msup><mo>=</mo><mn>0,25</mn></mrow><annotation encoding="application/x-tex">0{,}5^2=0{,}25</annotation></semantics></math>. Множитель 10 переносим так, чтобы под корнем стояло число-квадрат: 25, а не 2,5.</p>
+    <p>Запомни: <math><semantics><mrow><msqrt><msup><mi>a</mi><mrow><mn>2</mn><mi>n</mi></mrow></msup></msqrt><mo>=</mo><mi>|</mi><msup><mi>a</mi><mi>n</mi></msup><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{a^{2n}}=|a^n|</annotation></semantics></math>; если <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> чётное, модуль не нужен.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+learning:
+  title: Корень из чётной степени
+  subject: math

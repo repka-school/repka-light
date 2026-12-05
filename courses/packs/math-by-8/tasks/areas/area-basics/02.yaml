@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Вырази 7 дм² в квадратных сантиметрах.
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        70 см²
+    - id: 2
+      text: >-
+        49 см²
+    - id: 3
+      text: >-
+        700 см²
+      correct: true
+    - id: 4
+      text: >-
+        7000 см²
+    - id: 5
+      text: >-
+        0,07 см²
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: area-perimeter
+  - subject: math
+    concept: time-and-measures
+learning:
+  hint:
+    text: >-
+      Узнай, сколько квадратных сантиметров помещается в квадрате со стороной 1 дм: вспомни, сколько сантиметров в 1 дм, и посчитай ряды.
+  theory:
+    - math-by-8:areas:area-basics:theory
+explanation:
+  text: |
+    Сторона 1 дм равна 10 см, поэтому квадрат со стороной 1 дм разбивается на квадраты со стороной 1 см.
+
+    Квадрат со стороной 1 дм = 10 см разбит на 10 рядов по 10 квадратов со стороной 1 см; один такой квадрат в левом нижнем углу выделен и подписан 1 см².
+
+    В нём 10 рядов по 10 квадратных сантиметров:
+
+    10 · 10 = 100
+
+    Значит, в 1 дм² содержится 100 см². В 7 дм² квадратных сантиметров в 7 раз больше:
+
+    7 · 100 = 700
+
+    Ответ: В. 700 см².
+  html: |
+    <p>Сторона 1 дм равна 10 см, поэтому квадрат со стороной 1 дм разбивается на квадраты со стороной 1 см.</p>
+    <p><img src="images/area-basics-02-solution.png" alt="Квадрат со стороной 1 дм = 10 см разбит на 10 рядов по 10 квадратов со стороной 1 см; один такой квадрат в левом нижнем углу выделен и подписан 1 см²."></p>
+    <p>В нём 10 рядов по 10 квадратных сантиметров:</p>
+    <p><math><semantics><mrow><mn>10</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">10\cdot10=100</annotation></semantics></math></p>
+    <p>Значит, в 1 дм² содержится 100 см². В 7 дм² квадратных сантиметров в 7 раз больше:</p>
+    <p><math><semantics><mrow><mn>7</mn><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>700</mn></mrow><annotation encoding="application/x-tex">7\cdot100=700</annotation></semantics></math></p>
+    <p>Ответ: В. 700 см².</p>
+  images:
+    - file: images/area-basics-02-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Площади многоугольников'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Площади многоугольников».'
+  number: 2
+  extra:
+    topic: 'areas'
+    lesson: 'area-basics'
+    type: 'area-units'

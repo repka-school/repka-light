@@ -1,0 +1,84 @@
+status: active
+question:
+  text: |
+    При каких значениях x функция y = x² + x − 2 принимает значение 10?
+  html: |
+    <p>При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=x^2+x-2</annotation></semantics></math> принимает значение <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −3; x = 4
+    - id: 2
+      text: >-
+        x = −2; x = 1
+    - id: 3
+      text: >-
+        x = 3
+    - id: 4
+      text: >-
+        x = −4; x = 3
+      correct: true
+    - id: 5
+      text: >-
+        корней нет
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory-value
+  hint:
+    text: >-
+      Приравняй формулу функции к данному значению и перенеси его в левую часть. Останется решить квадратное уравнение.
+explanation:
+  text: |
+    Функция принимает значение 10 при тех x, которые являются корнями уравнения:
+
+    x² + x − 2 = 10
+
+    x² + x − 12 = 0
+
+    D = 1² − 4 · 1 · (−12) =
+
+    = 1 + 48 = 49 = 7²
+
+    x₁ = (−1 − 7)/2 = −4
+
+    x₂ = (−1 + 7)/2 = 3
+
+    На графике это две общие точки параболы и прямой y = 10.
+
+    Клетчатая координатная плоскость, клетка — единица. Парабола y = x² + x − 2 с ветвями вверх и штриховая горизонтальная прямая y = 10. Прямая пересекает параболу в двух отмеченных точках (−4; 10) и (3; 10).
+
+    Ответ: Г. x = −4; x = 3.
+
+    Проверка: (−4)² + (−4) − 2 = 16 − 4 − 2 = 10 и 3² + 3 − 2 = 9 + 3 − 2 = 10.
+  html: |
+    <p>Функция принимает значение <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> при тех <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, которые являются корнями уравнения:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x^2+x-2=10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>12</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+x-12=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>1</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=1^2-4\cdot1\cdot(-12)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>48</mn><mo>=</mo><mn>49</mn><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=1+48=49=7^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn><mo>−</mo><mn>7</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-1-7}{2}=-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn><mo>+</mo><mn>7</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-1+7}{2}=3</annotation></semantics></math></p>
+    <p>На графике это две общие точки параболы и прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">y=10</annotation></semantics></math>.</p>
+    <p><img src="images/general-form-09-solution.png" alt="Клетчатая координатная плоскость, клетка — единица. Парабола y = x² + x − 2 с ветвями вверх и штриховая горизонтальная прямая y = 10. Прямая пересекает параболу в двух отмеченных точках (−4; 10) и (3; 10)."></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>2</mn><mo>=</mo><mn>16</mn><mo>−</mo><mn>4</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">(-4)^2+(-4)-2=16-4-2=10</annotation></semantics></math> и <math><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>9</mn><mo>+</mo><mn>3</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">3^2+3-2=9+3-2=10</annotation></semantics></math>.</p>
+  images:
+    - file: images/general-form-09-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 40
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'solve-for-value'

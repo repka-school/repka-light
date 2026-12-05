@@ -1,0 +1,96 @@
+status: active
+question:
+  text: |
+    Даны числа r и s, для которых r + s = −p и rs = q. Как доказать, что r и s — все корни уравнения x² + px + q = 0, в том числе когда r = s?
+  html: |
+    <p>Даны числа <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> и <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>, для которых <math><semantics><mrow><mi>r</mi><mo>+</mo><mi>s</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">r+s=-p</annotation></semantics></math> и <math><semantics><mrow><mi>r</mi><mi>s</mi><mo>=</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">rs=q</annotation></semantics></math>. Как доказать, что <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> и <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> — все корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>x</mi><mo>+</mo><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+px+q=0</annotation></semantics></math>, в том числе когда <math><semantics><mrow><mi>r</mi><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">r=s</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Из (x − r)(x − s) = 0 делением на x − r следует x = s
+    - id: 2
+      text: >-
+        Из (x + r)(x + s) = 0 следует x = −r или x = −s
+    - id: 3
+      text: >-
+        Из (x − r)(x − s) = 0 следует x − r = 0 и x − s = 0
+    - id: 4
+      text: >-
+        Из (x − r)(x − s) = 0 следует x = r или x = s
+      correct: true
+    - id: 5
+      text: >-
+        Из x(x − r − s) = 0 следует x = 0 или x = r + s
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: vieta-theorem
+  - subject: math
+    concept: factoring
+learning:
+  theory:
+    - math-by-8:quadratic-equations:vieta-converse:theory
+  hint:
+    text: >-
+      Подставь в левую часть выражения для p и q через r и s.
+    html: |
+      <p>Подставь в левую часть выражения для <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> и <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> через <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> и <math><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Так как p = −(r + s) и q = rs, левая часть уравнения равна:
+
+    x² − (r + s)x + rs =
+
+    = x² − rx − sx + rs =
+
+    Вынесем x из первых двух слагаемых и −s из последних двух:
+
+    = x(x − r) − s(x − r) =
+
+    = (x − r)(x − s)
+
+    (x − r)(x − s) = 0
+
+    Произведение равно нулю, когда хотя бы один множитель равен нулю, поэтому x = r или x = s. При любом другом x оба множителя отличны от нуля, и других корней нет.
+
+    Если r = s, то (x − r)(x − s) = (x − r)², и обе записи дают один корень x = r.
+
+    Ответ: Г. Из (x − r)(x − s) = 0 следует x = r или x = s.
+
+    Ошибки в других вариантах.
+
+    А: при x = r делитель x − r равен нулю, и при таком делении корень x = r теряется.
+
+    Б: в произведении (x + r)(x + s) коэффициент при x равен r + s, а по условию он равен −(r + s).
+
+    В: произведение равно нулю, когда нулю равен хотя бы один множитель. Оба множителя сразу равны нулю только при r = s, а при r ≠ s так теряются оба корня.
+
+    Д: произведение x(x − r − s) равно x² − (r + s)x, в нём нет свободного члена rs.
+  html: |
+    <p>Так как <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">p=-(r+s)</annotation></semantics></math> и <math><semantics><mrow><mi>q</mi><mo>=</mo><mi>r</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">q=rs</annotation></semantics></math>, левая часть уравнения равна:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mi>r</mi><mi>s</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2-(r+s)x+rs=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>r</mi><mi>x</mi><mo>−</mo><mi>s</mi><mi>x</mi><mo>+</mo><mi>r</mi><mi>s</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">=x^2-rx-sx+rs=</annotation></semantics></math></p>
+    <p>Вынесем <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> из первых двух слагаемых и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">-s</annotation></semantics></math> из последних двух:</p>
+    <p><math><semantics><mrow><mo>=</mo><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>s</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=x(x-r)-s(x-r)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=(x-r)(x-s)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-r)(x-s)=0</annotation></semantics></math></p>
+    <p>Произведение равно нулю, когда хотя бы один множитель равен нулю, поэтому <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">x=r</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">x=s</annotation></semantics></math>. При любом другом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> оба множителя отличны от нуля, и других корней нет.</p>
+    <p>Если <math><semantics><mrow><mi>r</mi><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">r=s</annotation></semantics></math>, то <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(x-r)(x-s)=(x-r)^2</annotation></semantics></math>, и обе записи дают один корень <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">x=r</annotation></semantics></math>.</p>
+    <p>Ответ: Г. Из <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-r)(x-s)=0</annotation></semantics></math> следует <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">x=r</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">x=s</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">x=r</annotation></semantics></math> делитель <math><semantics><mrow><mi>x</mi><mo>−</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">x-r</annotation></semantics></math> равен нулю, и при таком делении корень <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">x=r</annotation></semantics></math> теряется.</p>
+    <p>Б: в произведении <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x+r)(x+s)</annotation></semantics></math> коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен <math><semantics><mrow><mi>r</mi><mo>+</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">r+s</annotation></semantics></math>, а по условию он равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">-(r+s)</annotation></semantics></math>.</p>
+    <p>В: произведение равно нулю, когда нулю равен хотя бы один множитель. Оба множителя сразу равны нулю только при <math><semantics><mrow><mi>r</mi><mo>=</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">r=s</annotation></semantics></math>, а при <math><semantics><mrow><mi>r</mi><mo>≠</mo><mi>s</mi></mrow><annotation encoding="application/x-tex">r\ne s</annotation></semantics></math> так теряются оба корня.</p>
+    <p>Д: произведение <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>r</mi><mo>−</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x(x-r-s)</annotation></semantics></math> равно <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mi>s</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">x^2-(r+s)x</annotation></semantics></math>, в нём нет свободного члена <math><semantics><mrow><mi>r</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">rs</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 91
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'vieta-converse'
+    type: 'justify-converse'

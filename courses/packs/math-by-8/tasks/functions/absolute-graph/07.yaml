@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Найди все значения x, при которых |x| = 2,75.
+  html: |
+    <p>Найди все значения <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, при которых <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mn>2,75</mn></mrow><annotation encoding="application/x-tex">|x|=2{,}75</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: Только x = 2,75
+  - id: 2
+    text: Только x = −2,75
+  - id: 3
+    text: x = 0; x = 2,75
+  - id: 4
+    text: x = −2,75; x = 2,75
+    correct: true
+  - id: 5
+    text: x = −1,375; x = 1,375
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory-values
+  hint:
+    text: Отложи заданное расстояние от нуля в обе стороны.
+explanation:
+  text: |
+    На расстоянии 2,75 от нуля лежат два числа: −2,75 слева и 2,75 справа. На графике им отвечают две точки на одной высоте.
+
+    Горизонталь y = 2,75 пересекает оба луча графика. От пересечений опущены перпендикуляры к отметкам −2,75 и 2,75 на оси x.
+
+    |−2,75| = 2,75 и |2,75| = 2,75.
+
+    Ответ: Г. x = −2,75; x = 2,75.
+  html: |
+    <p>На расстоянии <math><semantics><mn>2,75</mn><annotation encoding="application/x-tex">2{,}75</annotation></semantics></math> от нуля лежат два числа: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,75</mn></mrow><annotation encoding="application/x-tex">-2{,}75</annotation></semantics></math> слева и <math><semantics><mn>2,75</mn><annotation encoding="application/x-tex">2{,}75</annotation></semantics></math> справа. На графике им отвечают две точки на одной высоте.</p>
+    <p><img src="images/absolute-graph-07-solution.png" alt="Горизонталь y = 2,75 пересекает оба луча графика. От пересечений опущены перпендикуляры к отметкам −2,75 и 2,75 на оси x."></p>
+    <p><math><semantics><mrow><mi>|</mi><mo>−</mo><mn>2,75</mn><mi>|</mi><mo>=</mo><mn>2,75</mn></mrow><annotation encoding="application/x-tex">|-2{,}75|=2{,}75</annotation></semantics></math> и <math><semantics><mrow><mi>|</mi><mn>2,75</mn><mi>|</mi><mo>=</mo><mn>2,75</mn></mrow><annotation encoding="application/x-tex">|2{,}75|=2{,}75</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,75</mn></mrow><annotation encoding="application/x-tex">x=-2{,}75</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2,75</mn></mrow><annotation encoding="application/x-tex">x=2{,}75</annotation></semantics></math>.</p>
+  images:
+  - file: images/absolute-graph-07-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-preimages
+  number: 82

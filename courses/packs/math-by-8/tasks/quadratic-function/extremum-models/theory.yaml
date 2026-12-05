@@ -1,0 +1,42 @@
+kind: theory
+status: active
+question:
+  text: |
+    На ярмарке каждая из пяти мастерских хочет послать по открытке каждой другой. Сколько открыток понадобится? От каждой мастерской уйдут четыре открытки. Всего их 5 · 4 = 20.
+
+    Пять строк обозначают мастерские-отправители, пять столбцов — получателей. В каждой строке четыре точки. Клетки, где номер отправителя совпадает с номером получателя, пусты.
+
+    Определение. Квадратичная модель — это зависимость между величинами задачи, которую задаёт квадратичная функция.
+
+    Чтобы составить модель, действуй по шагам.
+
+    1. Выбери величину, от которой зависит результат. У нас n — число мастерских. Для обмена нужны хотя бы две, поэтому n — целое число, n ≥ 2.
+
+    2. Вырази остальные величины через выбранную. У одной мастерской n − 1 адресатов. Умножь число отправителей на число адресатов у каждого: K(n) = n(n − 1) = n² − n открыток.
+
+    3. Проверь формулу на знакомом случае. Для пяти мастерских K(5) = 5² − 5 = 25 − 5 = 20. Столько же точек на рисунке.
+
+    Обрати внимание: дробное число мастерских в формулу подставить можно, но в задаче такого числа мастерских быть не может.
+
+    Запомни: подставляй в модель только допустимые значения и указывай, что измеряет результат.
+  html: |
+    <p>На ярмарке каждая из пяти мастерских хочет послать по открытке каждой другой. Сколько открыток понадобится? От каждой мастерской уйдут четыре открытки. Всего их <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">5\cdot4=20</annotation></semantics></math>.</p>
+    <p><img src="images/extremum-models-theory-question.png" alt="Пять строк обозначают мастерские-отправители, пять столбцов — получателей. В каждой строке четыре точки. Клетки, где номер отправителя совпадает с номером получателя, пусты."></p>
+    <p><strong>Определение.</strong> Квадратичная модель — это зависимость между величинами задачи, которую задаёт квадратичная функция.</p>
+    <p>Чтобы составить модель, действуй по шагам.</p>
+    <p>1. Выбери величину, от которой зависит результат. У нас <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — число мастерских. Для обмена нужны хотя бы две, поэтому <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — целое число, <math><semantics><mrow><mi>n</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n\ge2</annotation></semantics></math>.</p>
+    <p>2. Вырази остальные величины через выбранную. У одной мастерской <math><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math> адресатов. Умножь число отправителей на число адресатов у каждого: <math><semantics><mrow><mi>K</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">K(n)=n(n-1)=n^2-n</annotation></semantics></math> открыток.</p>
+    <p>3. Проверь формулу на знакомом случае. Для пяти мастерских <math><semantics><mrow><mi>K</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><mn>5</mn><mo>=</mo><mn>25</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">K(5)=5^2-5=25-5=20</annotation></semantics></math>. Столько же точек на рисунке.</p>
+    <p><strong>Обрати внимание:</strong> дробное число мастерских в формулу подставить можно, но в задаче такого числа мастерских быть не может.</p>
+    <p><strong>Запомни:</strong> подставляй в модель только допустимые значения и указывай, что измеряет результат.</p>
+  images:
+  - file: images/extremum-models-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: extremum-models
+learning:
+  title: От условия к квадратичной модели
+  subject: math

@@ -1,0 +1,53 @@
+status: active
+question:
+  text: |
+    У функции f(x) = |x| обозначим a = f(−6,09), b = f(−6,9) и c = f(−6,19). Расположи a, b и c по убыванию.
+  html: |
+    <p>У функции <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">f(x)=|x|</annotation></semantics></math> обозначим <math><semantics><mrow><mi>a</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,09</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">a=f(-6{,}09)</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">b=f(-6{,}9)</annotation></semantics></math> и <math><semantics><mrow><mi>c</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,19</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">c=f(-6{,}19)</annotation></semantics></math>. Расположи <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> и <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> по убыванию.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: a > c > b
+  - id: 2
+    text: b > c > a
+    correct: true
+  - id: 3
+    text: b > a > c
+  - id: 4
+    text: c > b > a
+  - id: 5
+    text: c > a > b
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory-values
+  hint:
+    text: Запиши расстояния от нуля с одинаковым числом знаков после запятой.
+explanation:
+  text: |
+    Чем дальше аргумент от нуля, тем больше его модуль.
+
+    a = 6,09, b = 6,90, c = 6,19.
+
+    6,90 > 6,19 > 6,09.
+
+    Ответ: Б. b > c > a.
+  html: |
+    <p>Чем дальше аргумент от нуля, тем больше его модуль.</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>6,09</mn></mrow><annotation encoding="application/x-tex">a=6{,}09</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>6,90</mn></mrow><annotation encoding="application/x-tex">b=6{,}90</annotation></semantics></math>, <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>6,19</mn></mrow><annotation encoding="application/x-tex">c=6{,}19</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>6,90</mn><mo>&gt;</mo><mn>6,19</mn><mo>&gt;</mo><mn>6,09</mn></mrow><annotation encoding="application/x-tex">6{,}90&gt;6{,}19&gt;6{,}09</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>b</mi><mo>&gt;</mo><mi>c</mi><mo>&gt;</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b&gt;c&gt;a</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-order
+  number: 84

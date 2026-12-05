@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    На каком рисунке изображён график функции y = √x?
+
+    Пять эскизов на одинаковых осях. От начала координат кривая 1 идёт вправо вниз, кривая 2 — вправо вверх всё круче, кривая 3 — вправо вверх всё положе, кривая 4 — влево вверх. На рисунке 5 из начала координат выходит прямой луч вправо вверх.
+  html: |
+    <p>На каком рисунке изображён график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math>?</p>
+    <p><img src="images/square-root-function-01-question.png" alt="Пять эскизов на одинаковых осях. От начала координат кривая 1 идёт вправо вниз, кривая 2 — вправо вверх всё круче, кривая 3 — вправо вверх всё положе, кривая 4 — влево вверх. На рисунке 5 из начала координат выходит прямой луч вправо вверх."></p>
+  images:
+    - file: images/square-root-function-01-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: '1'
+    - id: 2
+      text: '2'
+    - id: 3
+      text: '3'
+      correct: true
+    - id: 4
+      text: '4'
+    - id: 5
+      text: '5'
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: Проследи, куда идёт ветвь от начала координат и как меняется её наклон.
+explanation:
+  text: |
+    При x = 0 корень равен нулю. При положительных аргументах он положителен: ветвь идёт из начала координат вправо вверх.
+
+    От x = 0 до x = 1 значение увеличивается на 1. От x = 1 до x = 2 оно увеличивается меньше чем на 1, так как √2 < 2. Такой подъём, всё более пологий, виден на рисунке 3.
+
+    Ответ: В. 3.
+  html: |
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> корень равен нулю. При положительных аргументах он положителен: ветвь идёт из начала координат вправо вверх.</p>
+    <p>От <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> до <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> значение увеличивается на <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>. От <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> до <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> оно увеличивается меньше чем на <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, так как <math><semantics><mrow><msqrt><mn>2</mn></msqrt><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{2}&lt;2</annotation></semantics></math>. Такой подъём, всё более пологий, виден на рисунке 3.</p>
+    <p>Ответ: В. <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-build-graph
+  number: 49

@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Найди наименьшую десятичную дробь с одним знаком после запятой, которая лежит между √7 и √8.
+  html: |
+    <p>Найди наименьшую десятичную дробь с одним знаком после запятой, которая лежит между <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7}</annotation></semantics></math> и <math><semantics><msqrt><mn>8</mn></msqrt><annotation encoding="application/x-tex">\sqrt{8}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 2,6
+  - id: 2
+    text: 2,8
+  - id: 3
+    text: 7,5
+  - id: 4
+    text: 2,7
+    correct: true
+  - id: 5
+    text: 2,9
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory
+  hint:
+    text: Между какими целыми лежат оба корня? Проверяй числа с одним знаком после запятой. Где должны лежать их квадраты?
+explanation:
+  text: |
+    Оба корня лежат между 2 и 3. Начнём с середины этого промежутка и будем увеличивать число на 0,1, пока его квадрат не превысит 7.
+
+    2,5² = 6,25 < 7.
+
+    2,6² = 6,76 < 7.
+
+    2,7² = 7,29.
+
+    7 < 7,29 < 8, значит, √7 < 2,7 < √8.
+
+    Предыдущее число с одним знаком после запятой, 2,6, меньше √7. Значит, 2,7 — наименьшая подходящая дробь.
+
+    Ответ: Г. 2,7.
+  html: |
+    <p>Оба корня лежат между <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> и <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>. Начнём с середины этого промежутка и будем увеличивать число на <math><semantics><mn>0,1</mn><annotation encoding="application/x-tex">0{,}1</annotation></semantics></math>, пока его квадрат не превысит <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>2,5</mn><mn>2</mn></msup><mo>=</mo><mn>6,25</mn><mo>&lt;</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">2{,}5^2=6{,}25&lt;7</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>2,6</mn><mn>2</mn></msup><mo>=</mo><mn>6,76</mn><mo>&lt;</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">2{,}6^2=6{,}76&lt;7</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>2,7</mn><mn>2</mn></msup><mo>=</mo><mn>7,29</mn></mrow><annotation encoding="application/x-tex">2{,}7^2=7{,}29</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>7</mn><mo>&lt;</mo><mn>7,29</mn><mo>&lt;</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">7&lt;7{,}29&lt;8</annotation></semantics></math>, значит, <math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>&lt;</mo><mn>2,7</mn><mo>&lt;</mo><msqrt><mn>8</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{7}&lt;2{,}7&lt;\sqrt{8}</annotation></semantics></math>.</p>
+    <p>Предыдущее число с одним знаком после запятой, <math><semantics><mn>2,6</mn><annotation encoding="application/x-tex">2{,}6</annotation></semantics></math>, меньше <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7}</annotation></semantics></math>. Значит, <math><semantics><mn>2,7</mn><annotation encoding="application/x-tex">2{,}7</annotation></semantics></math> — наименьшая подходящая дробь.</p>
+    <p>Ответ: Г. <math><semantics><mn>2,7</mn><annotation encoding="application/x-tex">2{,}7</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: rational-between-roots
+  number: 68

@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Парабола раскрыта вверх. Вершина расположена на две клетки правее оси y и на три клетки ниже оси x. По горизонтали одна клетка соответствует единице, по вертикали две клетки соответствуют единице.
+
+    Найди наименьшее значение функции по её графику.
+  html: |
+    <p><img src="images/domain-range-zeros-03-question.png" alt="Парабола раскрыта вверх. Вершина расположена на две клетки правее оси y и на три клетки ниже оси x. По горизонтали одна клетка соответствует единице, по вертикали две клетки соответствуют единице."></p>
+    <p>Найди наименьшее значение функции по её графику.</p>
+  images:
+  - file: images/domain-range-zeros-03-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −3
+  - id: 2
+    text: −1,5
+    correct: true
+  - id: 3
+    text: '2'
+  - id: 4
+    text: 1,5
+  - id: 5
+    text: −0,5
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory
+  hint:
+    text: Посмотри, сколько клеток составляют единицу на вертикальной оси.
+explanation:
+  text: |
+    У параболы с ветвями вверх нижняя точка — вершина. Она на три клетки ниже оси x.
+
+    По вертикали единица занимает две клетки, значит, высота одной клетки равна 0,5.
+
+    Ордината вершины равна −3 · 0,5 = −1,5.
+
+    Ответ: Б. −1,5.
+  html: |
+    <p>У параболы с ветвями вверх нижняя точка — вершина. Она на три клетки ниже оси <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+    <p>По вертикали единица занимает две клетки, значит, высота одной клетки равна <math><semantics><mn>0,5</mn><annotation encoding="application/x-tex">0{,}5</annotation></semantics></math>.</p>
+    <p>Ордината вершины равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>⋅</mo><mn>0,5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">-3\cdot 0{,}5=-1{,}5</annotation></semantics></math>.</p>
+    <p><strong>Ответ:</strong> Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">-1{,}5</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: graph-extreme
+  number: 87

@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Каждая клетка соответствует единице по обеим осям. Парабола с ветвями вниз пересекает горизонтальную ось на две клетки левее и на четыре клетки правее вертикальной оси. Вершина на три клетки выше горизонтальной оси.
+
+    При каких значениях x функция на рисунке принимает положительные значения?
+  html: |
+    <p><img src="images/monotonic-sign-2-02-question.png" alt="Каждая клетка соответствует единице по обеим осям. Парабола с ветвями вниз пересекает горизонтальную ось на две клетки левее и на четыре клетки правее вертикальной оси. Вершина на три клетки выше горизонтальной оси."></p>
+    <p>При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> функция на рисунке принимает положительные значения?</p>
+  images:
+  - file: images/monotonic-sign-2-02-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−2; 4]'
+  - id: 2
+    text: (−∞; −2) ∪ (4; +∞)
+  - id: 3
+    text: (0; 3]
+  - id: 4
+    text: (−2; 4)
+    correct: true
+  - id: 5
+    text: (1; 4)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign-2:theory
+  hint:
+    text: Проследи дугу над горизонтальной осью. Что происходит с ординатой на концах этой дуги?
+explanation:
+  text: |
+    Положительным значениям соответствует часть параболы выше горизонтальной оси. Она лежит между пересечениями при x = −2 и x = 4.
+
+    В точках пересечения ордината равна нулю. Обе границы исключаем.
+
+    Ответ: Г. (−2; 4).
+  html: |
+    <p>Положительным значениям соответствует часть параболы выше горизонтальной оси. Она лежит между пересечениями при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math>.</p>
+    <p>В точках пересечения ордината равна нулю. Обе границы исключаем.</p>
+    <p><strong>Ответ:</strong> Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;4)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: graph-sign-intervals
+  number: 112

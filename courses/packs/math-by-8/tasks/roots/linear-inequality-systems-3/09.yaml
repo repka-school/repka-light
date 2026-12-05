@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    У прямоугольного щита одна сторона равна 27 см. Для окантовки всего щита есть лента длиной 138 см. Лишнюю ленту можно отрезать. Какой длины может быть другая сторона, если ленту кладут без нахлёста?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [0; 42] см
+  - id: 2
+    text: >-
+      (0; 111] см
+  - id: 3
+    text: >-
+      (0; 42) см
+  - id: 4
+    text: >-
+      (0; 84] см
+  - id: 5
+    text: >-
+      (0; 42] см
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+- subject: math
+  concept: area-perimeter
+learning:
+  hint:
+    text: Сколько ленты уйдёт на две стороны известной длины?
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory-word
+explanation:
+  text: |
+    Пусть x см — длина другой стороны. На две известные стороны нужно 2 · 27 = 54 см ленты, на две оставшиеся — 2x см.
+
+    Ленты должно хватить на периметр, а длина стороны положительна: 54 + 2x ≤ 138 и x > 0
+
+    2x ≤ 138 − 54 = 84
+
+    x ≤ 84/2 = 42
+
+    Двойная штриховка от 0 до 42. Точка 0 пустая, точка 42 закрашена.
+
+    Подходят все длины от нуля до 42 см, кроме нуля.
+
+    Ответ: Д. (0; 42] см.
+
+    Проверка: при стороне 42 см на периметр уйдёт 2 · (27 + 42) = 2 · 69 = 138 см ленты.
+  html: |
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — длина другой стороны. На две известные стороны нужно <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>27</mn><mo>=</mo><mn>54</mn></mrow><annotation encoding="application/x-tex">2\cdot27=54</annotation></semantics></math> см ленты, на две оставшиеся — <math><semantics><mrow><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">2x</annotation></semantics></math> см.</p>
+    <p>Ленты должно хватить на периметр, а длина стороны положительна: <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>54</mn><mo>+</mo><mn>2</mn><mi>x</mi><mo>≤</mo><mn>138</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}54+2x\le138\\x&gt;0\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>≤</mo><mn>138</mn><mo>−</mo><mn>54</mn><mo>=</mo><mn>84</mn></mrow><annotation encoding="application/x-tex">2x\le138-54=84</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>84</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">x\le\dfrac{84}{2}=42</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-3-09-solution.png" alt="Двойная штриховка от 0 до 42. Точка 0 пустая, точка 42 закрашена."></p>
+    <p>Подходят все длины от нуля до 42 см, кроме нуля.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>42</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(0;42]</annotation></semantics></math> см.</p>
+    <p>Проверка: при стороне 42 см на периметр уйдёт <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>27</mn><mo>+</mo><mn>42</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>69</mn><mo>=</mo><mn>138</mn></mrow><annotation encoding="application/x-tex">2\cdot(27+42)=2\cdot69=138</annotation></semantics></math> см ленты.</p>
+  images:
+  - file: images/linear-inequality-systems-3-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: word-geometry-system
+  number: 304

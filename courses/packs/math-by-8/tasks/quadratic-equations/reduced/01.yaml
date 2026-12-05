@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Сравни пять уравнений.
+
+    1) 8x² + x − 9 = 0
+
+    2) x² − 16x + 23 = 0
+
+    3) −x² + 6x − 11 = 0
+
+    4) 4x² − 12x + 20 = 0
+
+    5) 13x² − 2x + 1 = 0
+
+    Какое из них уже записано в приведённом виде?
+  html: |
+    <p>Сравни пять уравнений.</p>
+    <p>1) <math><semantics><mrow><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">8x^2+x-9=0</annotation></semantics></math></p>
+    <p>2) <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>23</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-16x+23=0</annotation></semantics></math></p>
+    <p>3) <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>11</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-x^2+6x-11=0</annotation></semantics></math></p>
+    <p>4) <math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>20</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-12x+20=0</annotation></semantics></math></p>
+    <p>5) <math><semantics><mrow><mn>13</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">13x^2-2x+1=0</annotation></semantics></math></p>
+    <p>Какое из них уже записано в приведённом виде?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        № 1
+    - id: 2
+      text: >-
+        № 2
+      correct: true
+    - id: 3
+      text: >-
+        № 3
+    - id: 4
+      text: >-
+        № 4
+    - id: 5
+      text: >-
+        № 5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:reduced:theory
+  hint:
+    text: |
+      Прочитай коэффициент при x² вместе с его знаком. Если число перед x² не записано, подумай, какой множитель подразумевается.
+    html: |
+      <p>Прочитай коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> вместе с его знаком. Если число перед <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> не записано, подумай, какой множитель подразумевается.</p>
+explanation:
+  text: |
+    Уравнение приведённое, если коэффициент при x² равен 1.
+
+    В первом уравнении старший коэффициент равен 8.
+
+    Во втором уравнении он равен 1, так как x² = 1 · x².
+
+    В третьем уравнении он равен −1: минус перед x² означает множитель −1.
+
+    В четвёртом и пятом уравнениях старшие коэффициенты равны 4 и 13.
+
+    Ответ: Б. № 2.
+  html: |
+    <p>Уравнение приведённое, если коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен 1.</p>
+    <p>В первом уравнении старший коэффициент равен 8.</p>
+    <p>Во втором уравнении он равен 1, так как <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^2=1\cdot x^2</annotation></semantics></math>.</p>
+    <p>В третьем уравнении он равен −1: минус перед <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> означает множитель −1.</p>
+    <p>В четвёртом и пятом уравнениях старшие коэффициенты равны 4 и 13.</p>
+    <p>Ответ: Б. № 2.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 57
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'reduced'
+    type: 'recognize-monic'

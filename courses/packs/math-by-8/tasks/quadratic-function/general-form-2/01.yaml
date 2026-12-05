@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Найди абсциссу вершины параболы y = 2x² + 28x + 9.
+  html: |
+    <p>Найди абсциссу вершины параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>28</mn><mi>x</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">y=2x^2+28x+9</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7
+    - id: 2
+      text: >-
+        −14
+    - id: 3
+      text: >-
+        −28
+    - id: 4
+      text: >-
+        −7
+      correct: true
+    - id: 5
+      text: >-
+        9
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory
+  hint:
+    text: |
+      Найди коэффициент a при x² и коэффициент b при x.
+    html: |
+      <p>Найди коэффициент <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> и коэффициент <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    a = 2, b = 28
+
+    x₀ = −b/(2a) = −28/(2 · 2) =
+
+    = −28/4 = −7
+
+    Ответ: Г. −7.
+
+    Проверка: если x₀ = −7, то −2ax₀ = −2 · 2 · (−7) = 28. Это коэффициент при x.
+  html: |
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mi>b</mi><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">a=2,\quad b=28</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>28</mn><mrow><mn>2</mn><mo>⋅</mo><mn>2</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_0=-\dfrac{b}{2a}=-\dfrac{28}{2\cdot2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>28</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">=-\dfrac{28}{4}=-7</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math>.</p>
+    <p>Проверка: если <math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_0=-7</annotation></semantics></math>, то <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>a</mi><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">-2ax_0=-2\cdot2\cdot(-7)=28</annotation></semantics></math>. Это коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: vertex-general
+  number: 46

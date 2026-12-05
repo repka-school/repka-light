@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Избавься от иррациональности в знаменателе дроби 21/√7.
+  html: |
+    <p>Избавься от иррациональности в знаменателе дроби <math><semantics><mfrac><mn>21</mn><msqrt><mn>7</mn></msqrt></mfrac><annotation encoding="application/x-tex">\frac{21}{\sqrt{7}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3
+    - id: 2
+      text: >-
+        3√7
+      correct: true
+    - id: 3
+      text: >-
+        (3√7)/7
+    - id: 4
+      text: >-
+        21
+    - id: 5
+      text: >-
+        √3
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Умножь числитель и знаменатель на корень, который стоит в знаменателе, и вспомни, чему равен квадрат корня.
+explanation:
+  text: |
+    Умножим числитель и знаменатель на √7:
+
+    21/√7 = (21√7)/(√7 · √7) =
+
+    = (21√7)/7 = 3√7
+
+    Ответ: Б. 3√7.
+
+    Проверка: 3√7 · √7 = 3 · 7 = 21, значит, 21 : √7 = 3√7.
+  html: |
+    <p>Умножим числитель и знаменатель на <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>21</mn><msqrt><mn>7</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>21</mn><msqrt><mn>7</mn></msqrt></mrow><mrow><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msqrt><mn>7</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{21}{\sqrt{7}}=\dfrac{21\sqrt{7}}{\sqrt{7}\cdot\sqrt{7}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>21</mn><msqrt><mn>7</mn></msqrt></mrow><mn>7</mn></mfrac></mstyle><mo>=</mo><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">=\dfrac{21\sqrt{7}}{7}=3\sqrt{7}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{7}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">3\sqrt{7}\cdot\sqrt{7}=3\cdot7=21</annotation></semantics></math>, значит, <math><semantics><mrow><mn>21</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">21:\sqrt{7}=3\sqrt{7}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 149
+  extra:
+    topic: 'roots'
+    lesson: 'rationalize-denominator'
+    type: 'rationalize-monomial'

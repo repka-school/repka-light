@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Реши неравенство 3x² > 507.
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>507</mn></mrow><annotation encoding="application/x-tex">3x^2&gt;507</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x ∈ (−∞; −13) ∪ (13; +∞)
+    correct: true
+  - id: 2
+    text: >-
+      x ∈ (−13; 13)
+  - id: 3
+    text: >-
+      x ∈ (−∞; −13] ∪ [13; +∞)
+  - id: 4
+    text: >-
+      x ∈ (13; +∞)
+  - id: 5
+    text: >-
+      x ∈ (−∞; −169) ∪ (169; +∞)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:quadratic-equations:incomplete:theory-roots
+  - math-by-8:quadratic-function:quadratic-inequalities:theory
+  hint:
+    text: Сначала оставь в левой части только квадрат. Свяжи его значение с расстоянием от числа до нуля.
+explanation:
+  text: |
+    Разделим обе части на 3:
+
+    x² > 507/3 = 169
+
+    13² = 169
+
+    Квадрат больше 169, когда расстояние от числа до нуля больше 13. Подходят числа левее −13 и правее 13.
+
+    На числовой оси заштрихованы два луча, левее −13 и правее 13. В точках −13 и 13 пустые кружки.
+
+    Ответ: А. x ∈ (−∞; −13) ∪ (13; +∞).
+  html: |
+    <p>Разделим обе части на <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>507</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">x^2&gt;\dfrac{507}{3}=169</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>13</mn><mn>2</mn></msup><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">13^2=169</annotation></semantics></math></p>
+    <p>Квадрат больше <math><semantics><mn>169</mn><annotation encoding="application/x-tex">169</annotation></semantics></math>, когда расстояние от числа до нуля больше <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>. Подходят числа левее <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-13</annotation></semantics></math> и правее <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
+    <p><img src="images/quadratic-inequalities-04-solution.png" alt="На числовой оси заштрихованы два луча, левее −13 и правее 13. В точках −13 и 13 пустые кружки."></p>
+    <p><strong>Ответ:</strong> А. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>13</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in (-\infty;-13)\cup(13;+\infty)</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-inequalities-04-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь
+    29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: quadratic-inequalities
+    type: square-threshold
+  number: 141

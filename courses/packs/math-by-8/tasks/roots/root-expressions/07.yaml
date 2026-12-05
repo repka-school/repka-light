@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения (√275 − √99)².
+  html: |
+    <p>Найди значение выражения <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>275</mn></msqrt><mo>−</mo><msqrt><mn>99</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(\sqrt{275}-\sqrt{99})^2</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        44
+      correct: true
+    - id: 2
+      text: >-
+        176
+    - id: 3
+      text: >-
+        22
+    - id: 4
+      text: >-
+        4√11
+    - id: 5
+      text: >-
+        374
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory
+  hint:
+    text: >-
+      Сначала упрости каждый корень вынесением множителя и вычти подобные корни, а потом возводи в квадрат.
+explanation:
+  text: |
+    Сведём корни к подобным вынесением множителя, затем возведём в квадрат: 275 = 25 · 11, 99 = 9 · 11.
+
+    (√275 − √99)² =
+
+    = (√(25 · 11) − √(9 · 11))² =
+
+    = (5√11 − 3√11)² =
+
+    = (2√11)² = 2² · (√11)² =
+
+    = 4 · 11 = 44
+
+    Ответ: А. 44.
+  html: |
+    <p>Сведём корни к подобным вынесением множителя, затем возведём в квадрат: <math><semantics><mrow><mn>275</mn><mo>=</mo><mn>25</mn><mo>⋅</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">275=25\cdot11</annotation></semantics></math>, <math><semantics><mrow><mn>99</mn><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">99=9\cdot11</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>275</mn></msqrt><mo>−</mo><msqrt><mn>99</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{275}-\sqrt{99})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mn>25</mn><mo>⋅</mo><mn>11</mn></mrow></msqrt><mo>−</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>11</mn></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(\sqrt{25\cdot11}-\sqrt{9\cdot11})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>3</mn><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(5\sqrt{11}-3\sqrt{11})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(2\sqrt{11})^2=2^2\cdot(\sqrt{11})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">=4\cdot11=44</annotation></semantics></math></p>
+    <p>Ответ: А. 44.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 163
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'square-root-sum'

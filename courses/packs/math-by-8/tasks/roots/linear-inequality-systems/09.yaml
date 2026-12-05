@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств x < −16 и x ≤ −7
+  html: |
+    <p>Реши систему неравенств <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x&lt;-16\\x\le-7\end{cases}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [−16; −7]
+  - id: 2
+    text: >-
+      (−∞; −16)
+    correct: true
+  - id: 3
+    text: >-
+      (−∞; −7]
+  - id: 4
+    text: >-
+      (−∞; −16]
+  - id: 5
+    text: >-
+      (−16; +∞)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сравни, какое из двух условий строже.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory-system
+  - math-by-8:roots:linear-inequality-systems:theory-cases
+explanation:
+  text: |
+    Если x < −16, то и x < −7. Значит, весь первый луч входит во второй.
+
+    От −16 и от −7 штриховка идёт влево. Слева от −16 она двойная. У −16 кружок пустой, у −7 закрашенный.
+
+    Общая часть лучей заканчивается у −16, и этот конец в неё не входит.
+
+    Ответ: Б. (−∞; −16).
+
+    Проверка: −17 < −16 и −17 ≤ −7. Сама граница −16 не удовлетворяет первому условию.
+  html: |
+    <p>Если <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x&lt;-16</annotation></semantics></math>, то и <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x&lt;-7</annotation></semantics></math>. Значит, весь первый луч входит во второй.</p>
+    <p><img src="images/linear-inequality-systems-09-solution.png" alt="От −16 и от −7 штриховка идёт влево. Слева от −16 она двойная. У −16 кружок пустой, у −7 закрашенный."></p>
+    <p>Общая часть лучей заканчивается у <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">-16</annotation></semantics></math>, и этот конец в неё не входит.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;-16)</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">-17&lt;-16</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-17\le-7</annotation></semantics></math>. Сама граница <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">-16</annotation></semantics></math> не удовлетворяет первому условию.</p>
+  images:
+  - file: images/linear-inequality-systems-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: simple-system
+  number: 274

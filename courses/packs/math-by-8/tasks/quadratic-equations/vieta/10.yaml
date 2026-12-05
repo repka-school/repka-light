@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    У уравнения x² + px + q = 0 дискриминант D положителен. При выводе теоремы Виета произведение корней записали в виде x₁x₂ = ((−p − √D)(−p + √D))/4. Числитель свернули по формуле разности квадратов и подставили D = p² − 4q. Какое выражение получилось, пока скобки ещё не раскрыты?
+  html: |
+    <p>У уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>x</mi><mo>+</mo><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+px+q=0</annotation></semantics></math> дискриминант <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> положителен. При выводе теоремы Виета произведение корней записали в виде <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi><mo>−</mo><msqrt><mi>D</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi><mo>+</mo><msqrt><mi>D</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">x_1x_2=\frac{(-p-\sqrt{D})(-p+\sqrt{D})}{4}</annotation></semantics></math>. Числитель свернули по формуле разности квадратов и подставили <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>q</mi></mrow><annotation encoding="application/x-tex">D=p^2-4q</annotation></semantics></math>. Какое выражение получилось, пока скобки ещё не раскрыты?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      p² + (p² − 4q)
+  - id: 2
+    text: >-
+      −p² − (p² − 4q)
+  - id: 3
+    text: >-
+      p² − (p² − 4q)
+    correct: true
+  - id: 4
+    text: >-
+      p² − (p² + 4q)
+  - id: 5
+    text: >-
+      p² − 2(p² − 4q)
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: vieta-theorem
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta:theory-signs
+  hint:
+    text: |
+      Сравни множители числителя с множителями в формуле (u − v)(u + v).
+    html: |
+      <p>Сравни множители числителя с множителями в формуле <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>−</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(u-v)(u+v)</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Применим формулу (u − v)(u + v) = u² − v², где u = −p, v = √D:
+
+    (−p − √D)(−p + √D) =
+
+    = (−p)² − (√D)² = p² − D
+
+    У приведённого уравнения D = p² − 4q. Дискриминант вычитается целиком, поэтому его выражение ставим в скобки:
+
+    p² − D = p² − (p² − 4q)
+
+    Ответ: В. p² − (p² − 4q).
+
+    Проверка: при p = −9, q = 14 дискриминант D = 81 − 56 = 25, исходный числитель (9 − 5)(9 + 5) = 4 · 14 = 56, и найденная запись даёт то же: 81 − (81 − 56) = 56.
+  html: |
+    <p>Применим формулу <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>−</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>u</mi><mn>2</mn></msup><mo>−</mo><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(u-v)(u+v)=u^2-v^2</annotation></semantics></math>, где <math><semantics><mrow><mi>u</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">u=-p</annotation></semantics></math>, <math><semantics><mrow><mi>v</mi><mo>=</mo><msqrt><mi>D</mi></msqrt></mrow><annotation encoding="application/x-tex">v=\sqrt{D}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi><mo>−</mo><msqrt><mi>D</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi><mo>+</mo><msqrt><mi>D</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(-p-\sqrt{D})(-p+\sqrt{D})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mi>D</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">=(-p)^2-(\sqrt{D})^2=p^2-D</annotation></semantics></math></p>
+    <p>У приведённого уравнения <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>q</mi></mrow><annotation encoding="application/x-tex">D=p^2-4q</annotation></semantics></math>. Дискриминант вычитается целиком, поэтому его выражение ставим в скобки:</p>
+    <p><math><semantics><mrow><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mi>D</mi><mo>=</mo><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>q</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">p^2-D=p^2-(p^2-4q)</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>q</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">p^2-(p^2-4q)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">p=-9</annotation></semantics></math>, <math><semantics><mrow><mi>q</mi><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">q=14</annotation></semantics></math> дискриминант <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>81</mn><mo>−</mo><mn>56</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">D=81-56=25</annotation></semantics></math>, исходный числитель <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>14</mn><mo>=</mo><mn>56</mn></mrow><annotation encoding="application/x-tex">(9-5)(9+5)=4\cdot14=56</annotation></semantics></math>, и найденная запись даёт то же: <math><semantics><mrow><mn>81</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>81</mn><mo>−</mo><mn>56</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>56</mn></mrow><annotation encoding="application/x-tex">81-(81-56)=56</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 71
+  extra:
+    topic: quadratic-equations
+    lesson: vieta
+    type: justify-direct

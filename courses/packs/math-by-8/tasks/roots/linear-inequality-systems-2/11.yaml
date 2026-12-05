@@ -1,0 +1,91 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств (x − 6)² < x² + 108 и (x − 7)(x + 7) ≥ x² + 4x − 101
+  html: |
+    <p>Реши систему неравенств <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>108</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>101</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}(x-6)^2&lt;x^2+108\\(x-7)(x+7)\ge x^2+4x-101\end{cases}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−∞; 13]
+  - id: 2
+    text: >-
+      (−6; 37,5]
+  - id: 3
+    text: >-
+      (−∞; −6)
+  - id: 4
+    text: >-
+      [−6; 13]
+  - id: 5
+    text: >-
+      (−6; 13]
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Раскрой квадрат разности в первом неравенстве. Во втором примени формулу разности квадратов.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory-integers
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    Раскроем квадрат в первом неравенстве:
+
+    x² − 12x + 36 < x² + 108
+
+    −12x < 108 − 36 = 72
+
+    Делим на отрицательное число, поэтому x > −6.
+
+    Второе произведение раскроем по формуле разности квадратов:
+
+    x² − 49 ≥ x² + 4x − 101
+
+    −49 ≥ 4x − 101
+
+    101 − 49 ≥ 4x
+
+    52 ≥ 4x
+
+    x ≤ 13
+
+    Пустая точка −6 и закрашенная точка 13 ограничивают область двойной штриховки.
+
+    Оба условия задают полуинтервал (−6; 13].
+
+    Ответ: Д. (−6; 13].
+
+    Проверка: при x = −6 слева в первом неравенстве (−6 − 6)² = (−12)² = 144, справа (−6)² + 108 = 36 + 108 = 144. Части равны, а знак строгий, поэтому левая граница исключена.
+  html: |
+    <p>Раскроем квадрат в первом неравенстве:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>36</mn><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>108</mn></mrow><annotation encoding="application/x-tex">x^2-12x+36&lt;x^2+108</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mi>x</mi><mo>&lt;</mo><mn>108</mn><mo>−</mo><mn>36</mn><mo>=</mo><mn>72</mn></mrow><annotation encoding="application/x-tex">-12x&lt;108-36=72</annotation></semantics></math></p>
+    <p>Делим на отрицательное число, поэтому <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x&gt;-6</annotation></semantics></math>.</p>
+    <p>Второе произведение раскроем по формуле разности квадратов:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>49</mn><mo>≥</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>101</mn></mrow><annotation encoding="application/x-tex">x^2-49\ge x^2+4x-101</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>49</mn><mo>≥</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>101</mn></mrow><annotation encoding="application/x-tex">-49\ge4x-101</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>101</mn><mo>−</mo><mn>49</mn><mo>≥</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">101-49\ge4x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>52</mn><mo>≥</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">52\ge4x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">x\le13</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-2-11-solution.png" alt="Пустая точка −6 и закрашенная точка 13 ограничивают область двойной штриховки."></p>
+    <p>Оба условия задают полуинтервал <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>13</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-6;13]</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>13</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-6;13]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> слева в первом неравенстве <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>144</mn></mrow><annotation encoding="application/x-tex">(-6-6)^2=(-12)^2=144</annotation></semantics></math>, справа <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>108</mn><mo>=</mo><mn>36</mn><mo>+</mo><mn>108</mn><mo>=</mo><mn>144</mn></mrow><annotation encoding="application/x-tex">(-6)^2+108=36+108=144</annotation></semantics></math>. Части равны, а знак строгий, поэтому левая граница исключена.</p>
+  images:
+  - file: images/linear-inequality-systems-2-11-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-squares
+  number: 291

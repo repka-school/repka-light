@@ -3,6 +3,7 @@ description: Реши примеры из нескольких действий.
 cover:
   picture: brackets
 tags:
+  topic: [math]
   grade: [2, 3]
 lessons:
   - slug: left-to-right

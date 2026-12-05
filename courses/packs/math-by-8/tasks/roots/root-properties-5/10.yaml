@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Упрости выражение √(0,04u⁴v⁶), если u < 0 и v < 0.
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><mrow><mn>0,04</mn><msup><mi>u</mi><mn>4</mn></msup><msup><mi>v</mi><mn>6</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{0{,}04u^4v^6}</annotation></semantics></math>, если <math><semantics><mrow><mi>u</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>v</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,2u²v³
+    - id: 2
+      text: >-
+        −0,02u²v³
+    - id: 3
+      text: >-
+        −0,04u²v³
+    - id: 4
+      text: >-
+        −0,2u²v⁴
+    - id: 5
+      text: >-
+        −0,2u²v³
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Запиши каждый множитель под корнем квадратом и для каждой буквы реши, нужен ли модуль: условие на знак нужно не каждой букве.
+explanation:
+  text: |
+    Каждый множитель под корнем — квадрат: 0,04 = 0,2², u⁴ = (u²)², v⁶ = (v³)².
+
+    √(0,04u⁴v⁶) = √((0,2u²v³)²) =
+
+    = |0,2u²v³| = 0,2 · |u²| · |v³|
+
+    Показатель 2 чётный, поэтому u² ≥ 0 и |u²| = u² при любом u: условие u < 0 здесь не нужно.
+
+    Показатель 3 нечётный, поэтому при v < 0 степень v³ < 0 и |v³| = −v³.
+
+    0,2 · |u²| · |v³| = 0,2 · u² · (−v³) =
+
+    = −0,2u²v³
+
+    Ответ: Д. −0,2u²v³.
+
+    Проверка: при u = −1 и v = −2 данное выражение равно √(0,04 · 1 · 64) = √2,56 = 1,6, а ответ равен −0,2 · (−1)² · (−2)³ = −0,2 · 1 · (−8) = 1,6.
+  html: |
+    <p>Каждый множитель под корнем — квадрат: <math><semantics><mrow><mn>0,04</mn><mo>=</mo><msup><mn>0,2</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">0{,}04=0{,}2^2</annotation></semantics></math>, <math><semantics><mrow><msup><mi>u</mi><mn>4</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>u</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">u^4=(u^2)^2</annotation></semantics></math>, <math><semantics><mrow><msup><mi>v</mi><mn>6</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>v</mi><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">v^6=(v^3)^2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>0,04</mn><msup><mi>u</mi><mn>4</mn></msup><msup><mi>v</mi><mn>6</mn></msup></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,2</mn><msup><mi>u</mi><mn>2</mn></msup><msup><mi>v</mi><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{0{,}04u^4v^6}=\sqrt{(0{,}2u^2v^3)^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>|</mi><mn>0,2</mn><msup><mi>u</mi><mn>2</mn></msup><msup><mi>v</mi><mn>3</mn></msup><mi>|</mi><mo>=</mo><mn>0,2</mn><mo>⋅</mo><mi>|</mi><msup><mi>u</mi><mn>2</mn></msup><mi>|</mi><mo>⋅</mo><mi>|</mi><msup><mi>v</mi><mn>3</mn></msup><mi>|</mi></mrow><annotation encoding="application/x-tex">=|0{,}2u^2v^3|=0{,}2\cdot|u^2|\cdot|v^3|</annotation></semantics></math></p>
+    <p>Показатель 2 чётный, поэтому <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u^2\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>|</mi><msup><mi>u</mi><mn>2</mn></msup><mi>|</mi><mo>=</mo><msup><mi>u</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">|u^2|=u^2</annotation></semantics></math> при любом <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>: условие <math><semantics><mrow><mi>u</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u&lt;0</annotation></semantics></math> здесь не нужно.</p>
+    <p>Показатель 3 нечётный, поэтому при <math><semantics><mrow><mi>v</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v&lt;0</annotation></semantics></math> степень <math><semantics><mrow><msup><mi>v</mi><mn>3</mn></msup><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v^3&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>|</mi><msup><mi>v</mi><mn>3</mn></msup><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>v</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">|v^3|=-v^3</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>0,2</mn><mo>⋅</mo><mi>|</mi><msup><mi>u</mi><mn>2</mn></msup><mi>|</mi><mo>⋅</mo><mi>|</mi><msup><mi>v</mi><mn>3</mn></msup><mi>|</mi><mo>=</mo><mn>0,2</mn><mo>⋅</mo><msup><mi>u</mi><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>v</mi><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">0{,}2\cdot|u^2|\cdot|v^3|=0{,}2\cdot u^2\cdot(-v^3)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,2</mn><msup><mi>u</mi><mn>2</mn></msup><msup><mi>v</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">=-0{,}2u^2v^3</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,2</mn><msup><mi>u</mi><mn>2</mn></msup><msup><mi>v</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">-0{,}2u^2v^3</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>u</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u=-1</annotation></semantics></math> и <math><semantics><mrow><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">v=-2</annotation></semantics></math> данное выражение равно <math><semantics><mrow><msqrt><mrow><mn>0,04</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>64</mn></mrow></msqrt><mo>=</mo><msqrt><mn>2,56</mn></msqrt><mo>=</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}04\cdot1\cdot64}=\sqrt{2{,}56}=1{,}6</annotation></semantics></math>, а ответ равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,2</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">-0{,}2\cdot(-1)^2\cdot(-2)^3=-0{,}2\cdot1\cdot(-8)=1{,}6</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 119
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-monomial-even'

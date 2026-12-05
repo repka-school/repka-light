@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |-
+    Выбери все трёхчлены, у которых есть хотя бы один нуль.
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      2x² + 3x − 8
+    correct: true
+  - id: 2
+    text: >-
+      6x² − 7x + 11
+  - id: 3
+    text: >-
+      25x² − 70x + 49
+    correct: true
+  - id: 4
+    text: >-
+      −4x² + 6x − 7
+  - id: 5
+    text: >-
+      x² + 3x + 5
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: polynomials
+learning:
+  theory:
+  - math-by-8:quadratic-equations:trinomial-factoring:theory
+  hint:
+    text: |-
+      Вспомни, какие знаки дискриминанта допускают хотя бы один корень.
+explanation:
+  text: |
+    У трёхчлена есть хотя бы один нуль, если у уравнения ax² + bx + c = 0 есть корень, то есть D ≥ 0.
+
+    Для 2x² + 3x − 8: D = 3² − 4 · 2 · (−8) = 9 + 64 = 73. Так как D > 0, у трёхчлена два нуля.
+
+    Для 6x² − 7x + 11: D = (−7)² − 4 · 6 · 11 = 49 − 264 = −215. Так как D < 0, нулей нет.
+
+    Для 25x² − 70x + 49: D = (−70)² − 4 · 25 · 49 = 4900 − 4900 = 0. Так как D = 0, нуль один, и этого достаточно.
+
+    Для −4x² + 6x − 7: D = 6² − 4 · (−4) · (−7) = 36 − 112 = −76. Так как D < 0, нулей нет.
+
+    Для x² + 3x + 5: D = 3² − 4 · 1 · 5 = 9 − 20 = −11. Так как D < 0, нулей нет.
+
+    Ответ: А, В. Подходят 2x² + 3x − 8 и 25x² − 70x + 49.
+
+    Проверка: нуль трёхчлена 25x² − 70x + 49 равен 70/(2 · 25) = 7/5, и 25 · (7/5)² − 70 · (7/5) + 49 = 49 − 98 + 49 = 0.
+  html: |
+    <p>У трёхчлена есть хотя бы один нуль, если у уравнения <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math> есть корень, то есть <math><semantics><mrow><mi>D</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D\ge0</annotation></semantics></math>.</p>
+    <p>Для <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2x^2+3x-8</annotation></semantics></math>: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>9</mn><mo>+</mo><mn>64</mn><mo>=</mo><mn>73</mn></mrow><annotation encoding="application/x-tex">D=3^2-4\cdot2\cdot(-8)=9+64=73</annotation></semantics></math>. Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, у трёхчлена два нуля.</p>
+    <p>Для <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">6x^2-7x+11</annotation></semantics></math>: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>49</mn><mo>−</mo><mn>264</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>215</mn></mrow><annotation encoding="application/x-tex">D=(-7)^2-4\cdot6\cdot11=49-264=-215</annotation></semantics></math>. Так как <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>, нулей нет.</p>
+    <p>Для <math><semantics><mrow><mn>25</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>70</mn><mi>x</mi><mo>+</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">25x^2-70x+49</annotation></semantics></math>: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>70</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>25</mn><mo>⋅</mo><mn>49</mn><mo>=</mo><mn>4900</mn><mo>−</mo><mn>4900</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=(-70)^2-4\cdot25\cdot49=4900-4900=0</annotation></semantics></math>. Так как <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>, нуль один, и этого достаточно.</p>
+    <p>Для <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-4x^2+6x-7</annotation></semantics></math>: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>6</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>36</mn><mo>−</mo><mn>112</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>76</mn></mrow><annotation encoding="application/x-tex">D=6^2-4\cdot(-4)\cdot(-7)=36-112=-76</annotation></semantics></math>. Так как <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>, нулей нет.</p>
+    <p>Для <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x^2+3x+5</annotation></semantics></math>: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>9</mn><mo>−</mo><mn>20</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">D=3^2-4\cdot1\cdot5=9-20=-11</annotation></semantics></math>. Так как <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>, нулей нет.</p>
+    <p>Ответ: А, В. Подходят <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2x^2+3x-8</annotation></semantics></math> и <math><semantics><mrow><mn>25</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>70</mn><mi>x</mi><mo>+</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">25x^2-70x+49</annotation></semantics></math>.</p>
+    <p>Проверка: нуль трёхчлена <math><semantics><mrow><mn>25</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>70</mn><mi>x</mi><mo>+</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">25x^2-70x+49</annotation></semantics></math> равен <math><semantics><mrow><mfrac><mn>70</mn><mrow><mn>2</mn><mo>⋅</mo><mn>25</mn></mrow></mfrac><mo>=</mo><mfrac><mn>7</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{70}{2\cdot25}=\frac{7}{5}</annotation></semantics></math>, и <math><semantics><mrow><mn>25</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>7</mn><mn>5</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>70</mn><mo>⋅</mo><mfrac><mn>7</mn><mn>5</mn></mfrac><mo>+</mo><mn>49</mn><mo>=</mo><mn>49</mn><mo>−</mo><mn>98</mn><mo>+</mo><mn>49</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">25\cdot\left(\frac{7}{5}\right)^2-70\cdot\frac{7}{5}+49=49-98+49=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 151
+  extra:
+    topic: quadratic-equations
+    lesson: trinomial-factoring
+    type: select-trinomials

@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    При каком значении аргумента функция y = √x принимает значение 1,3?
+  html: |
+    <p>При каком значении аргумента функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> принимает значение <math><semantics><mn>1,3</mn><annotation encoding="application/x-tex">1{,}3</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        1,69
+      correct: true
+    - id: 2
+      text: >-
+        1,3
+    - id: 3
+      text: >-
+        0,169
+    - id: 4
+      text: >-
+        2,6
+    - id: 5
+      text: >-
+        16,9
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory-read
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: >-
+      Какое действие отменяет извлечение арифметического квадратного корня?
+explanation:
+  text: |
+    Искомое число под корнем равно квадрату заданного значения.
+
+    x = (1,3)² = 13²/(10²) = 169/100 = 1,69
+
+    Ответ: А. 1,69.
+
+    Проверка: √1,69 = 1,3.
+  html: |
+    <p>Искомое число под корнем равно квадрату заданного значения.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mn>13</mn><mn>2</mn></msup><msup><mn>10</mn><mn>2</mn></msup></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>169</mn><mn>100</mn></mfrac></mstyle><mo>=</mo><mn>1,69</mn></mrow><annotation encoding="application/x-tex">x=(1{,}3)^2=\dfrac{13^2}{10^2}=\dfrac{169}{100}=1{,}69</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mn>1,69</mn><annotation encoding="application/x-tex">1{,}69</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msqrt><mn>1,69</mn></msqrt><mo>=</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">\sqrt{1{,}69}=1{,}3</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 57
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-argument

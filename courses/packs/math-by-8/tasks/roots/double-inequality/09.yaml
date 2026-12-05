@@ -1,0 +1,90 @@
+status: active
+question:
+  text: |
+    Реши двойное неравенство 2x + 7 ≤ 5x − 8 < 3x − 16.
+  html: |
+    <p>Реши двойное неравенство <math><semantics><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>≤</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>8</mn><mo>&lt;</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">2x+7\le5x-8&lt;3x-16</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [5; +∞)
+  - id: 2
+    text: >-
+      (−4; 5]
+  - id: 3
+    text: >-
+      ∅
+    correct: true
+  - id: 4
+    text: >-
+      (−∞; −4)
+  - id: 5
+    text: >-
+      (−∞; −4) ∪ [5; +∞)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сравни левую часть со средней, а среднюю — с правой.
+  theory:
+  - math-by-8:roots:double-inequality:theory-range
+explanation:
+  text: |
+    Сравним левую часть со средней.
+
+    2x + 7 ≤ 5x − 8
+
+    7 + 8 ≤ 5x − 2x
+
+    15 ≤ 3x
+
+    x ≥ 5
+
+    Сравним среднюю часть с правой.
+
+    5x − 8 < 3x − 16
+
+    5x − 3x < −16 + 8
+
+    2x < −8
+
+    x < −4
+
+    Один луч идёт влево от пустой точки −4, другой вправо от закрашенной точки 5. Между лучами разрыв.
+
+    Число, которое не меньше 5, не может быть меньше −4. Общих решений нет.
+
+    Ответ: В. ∅.
+
+    Проверка: при x = −4 средняя и правая части равны 5 · (−4) − 8 = 3 · (−4) − 16 = −28, что нарушает строгое сравнение. При x = 5 средняя часть 5 · 5 − 8 = 17 больше правой 3 · 5 − 16 = −1.
+  html: |
+    <p>Сравним левую часть со средней.</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>≤</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2x+7\le5x-8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>7</mn><mo>+</mo><mn>8</mn><mo>≤</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">7+8\le5x-2x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>15</mn><mo>≤</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">15\le3x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x\ge5</annotation></semantics></math></p>
+    <p>Сравним среднюю часть с правой.</p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>8</mn><mo>&lt;</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">5x-8&lt;3x-16</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>3</mn><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">5x-3x&lt;-16+8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2x&lt;-8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x&lt;-4</annotation></semantics></math></p>
+    <p><img src="images/double-inequality-09-solution.png" alt="Один луч идёт влево от пустой точки −4, другой вправо от закрашенной точки 5. Между лучами разрыв."></p>
+    <p>Число, которое не меньше <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>, не может быть меньше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math>. Общих решений нет.</p>
+    <p>Ответ: В. <math><semantics><mi>⌀</mi><annotation encoding="application/x-tex">\varnothing</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math> средняя и правая части равны <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>8</mn><mo>=</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>16</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">5\cdot(-4)-8=3\cdot(-4)-16=-28</annotation></semantics></math>, что нарушает строгое сравнение. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math> средняя часть <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>5</mn><mo>−</mo><mn>8</mn><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">5\cdot5-8=17</annotation></semantics></math> больше правой <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>5</mn><mo>−</mo><mn>16</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">3\cdot5-16=-1</annotation></semantics></math>.</p>
+  images:
+  - file: images/double-inequality-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 329
+  extra:
+    topic: roots
+    lesson: double-inequality
+    type: double-three-parts

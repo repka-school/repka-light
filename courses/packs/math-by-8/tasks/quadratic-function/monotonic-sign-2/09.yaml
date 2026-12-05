@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Какая из функций принимает положительные значения ровно при −7 < x < −2?
+  html: |
+    <p>Какая из функций принимает положительные значения ровно при <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-7&lt;x&lt;-2</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      y = 3(x + 7)(x + 2)
+  - id: 2
+    text: >-
+      y = −3(x + 7)(x + 2)
+    correct: true
+  - id: 3
+    text: >-
+      y = −3(x − 7)(x − 2)
+  - id: 4
+    text: >-
+      y = −3(x + 7)(x − 2)
+  - id: 5
+    text: >-
+      y = −3(x − 7)(x + 2)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-properties
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign-2:theory-formula
+  hint:
+    text: |
+      Какие множители дают нули на концах интервала?
+explanation:
+  text: |
+    Чтобы положительный участок начинался при x = −7 и заканчивался при x = −2, эти числа должны быть нулями. Им отвечают множители x + 7 и x + 2.
+
+    Между корнями x + 7 > 0, а x + 2 < 0. Их произведение отрицательно. После умножения на −3 функция между корнями положительна.
+
+    При x < −7 и при x > −2 у множителей одинаковые знаки, поэтому после умножения на −3 функция отрицательна. В обоих концах интервала она равна нулю.
+
+    Ответ: Б. y = −3(x + 7)(x + 2).
+  html: |
+    <p>Чтобы положительный участок начинался при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=-7</annotation></semantics></math> и заканчивался при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math>, эти числа должны быть нулями. Им отвечают множители <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x+7</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x+2</annotation></semantics></math>.</p>
+    <p>Между корнями <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>7</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x+7&gt;0</annotation></semantics></math>, а <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x+2&lt;0</annotation></semantics></math>. Их произведение отрицательно. После умножения на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> функция между корнями положительна.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x&lt;-7</annotation></semantics></math> и при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x&gt;-2</annotation></semantics></math> у множителей одинаковые знаки, поэтому после умножения на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> функция отрицательна. В обоих концах интервала она равна нулю.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=-3(x+7)(x+2)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: invent-signs
+  number: 119

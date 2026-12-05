@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Избавься от иррациональности в знаменателе выражения −33/√44.
+  html: |
+    <p>Избавься от иррациональности в знаменателе выражения <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>33</mn><msqrt><mn>44</mn></msqrt></mfrac></mrow><annotation encoding="application/x-tex">-\frac{33}{\sqrt{44}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        1,5√11
+    - id: 2
+      text: >-
+        −3√11
+    - id: 3
+      text: >-
+        −0,75
+    - id: 4
+      text: >-
+        −1,5√11
+      correct: true
+    - id: 5
+      text: >-
+        −0,75√11
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Умножь числитель и знаменатель на корень из знаменателя, а потом посмотри, какой множитель можно вынести из-под корня в числителе.
+explanation:
+  text: |
+    Умножим числитель и знаменатель на √44, минус перед дробью сохраним:
+
+    −33/√44 = −(33√44)/(√44 · √44) =
+
+    = −(33√44)/44
+
+    Вынесем множитель из-под знака корня:
+
+    = −(33√(4 · 11))/44 = −(33 · 2√11)/44 =
+
+    = −(66√11)/44 = −(3√11)/2 =
+
+    = −1,5√11
+
+    Ответ: Г. −1,5√11.
+
+    Проверка: −1,5√11 · √44 = −1,5√(11 · 44) =
+
+    = −1,5√(4 · 11 · 11) =
+
+    = −1,5 · 2 · 11 = −33, значит, −33 : √44 = −1,5√11.
+  html: |
+    <p>Умножим числитель и знаменатель на <math><semantics><msqrt><mn>44</mn></msqrt><annotation encoding="application/x-tex">\sqrt{44}</annotation></semantics></math>, минус перед дробью сохраним:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>33</mn><msqrt><mn>44</mn></msqrt></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>33</mn><msqrt><mn>44</mn></msqrt></mrow><mrow><msqrt><mn>44</mn></msqrt><mo>⋅</mo><msqrt><mn>44</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">-\dfrac{33}{\sqrt{44}}=-\dfrac{33\sqrt{44}}{\sqrt{44}\cdot\sqrt{44}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>33</mn><msqrt><mn>44</mn></msqrt></mrow><mn>44</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=-\dfrac{33\sqrt{44}}{44}</annotation></semantics></math></p>
+    <p>Вынесем множитель из-под знака корня:</p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>33</mn><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>11</mn></mrow></msqrt></mrow><mn>44</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>33</mn><mo>⋅</mo><mn>2</mn><msqrt><mn>11</mn></msqrt></mrow><mn>44</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=-\dfrac{33\sqrt{4\cdot11}}{44}=-\dfrac{33\cdot2\sqrt{11}}{44}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>66</mn><msqrt><mn>11</mn></msqrt></mrow><mn>44</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><msqrt><mn>11</mn></msqrt></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=-\dfrac{66\sqrt{11}}{44}=-\dfrac{3\sqrt{11}}{2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">=-1{,}5\sqrt{11}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">-1{,}5\sqrt{11}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><msqrt><mn>11</mn></msqrt><mo>⋅</mo><msqrt><mn>44</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><msqrt><mrow><mn>11</mn><mo>⋅</mo><mn>44</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">-1{,}5\sqrt{11}\cdot\sqrt{44}=-1{,}5\sqrt{11\cdot44}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>11</mn><mo>⋅</mo><mn>11</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=-1{,}5\sqrt{4\cdot11\cdot11}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">=-1{,}5\cdot2\cdot11=-33</annotation></semantics></math>, значит, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>33</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>44</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">-33:\sqrt{44}=-1{,}5\sqrt{11}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 152
+  extra:
+    topic: 'roots'
+    lesson: 'rationalize-denominator'
+    type: 'rationalize-monomial'

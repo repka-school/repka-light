@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Выбери все выражения, которые не имеют смысла.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √(−16)
+      correct: true
+    - id: 2
+      text: >-
+        √121
+    - id: 3
+      text: >-
+        √0
+    - id: 4
+      text: >-
+        √(−0,25)
+      correct: true
+    - id: 5
+      text: >-
+        √0,0009
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Посмотри на знак числа под корнем: у каких чисел нет ни одного квадратного корня?
+explanation:
+  text: |
+    Квадрат любого числа не меньше нуля. Поэтому у отрицательного числа нет квадратных корней, и корень из него не извлекается.
+
+    Так как −16 < 0, выражение √(−16) не имеет смысла.
+
+    Так как −0,25 < 0, выражение √(−0,25) тоже не имеет смысла.
+
+    Ответ: А, Г.
+
+    Ошибки в других вариантах.
+
+    Б: √121 = 11, так как 11 ≥ 0 и 11² = 121.
+
+    В: из нуля корень извлекается: √0 = 0, так как 0 ≥ 0 и 0² = 0.
+
+    Д: 0,0009 > 0, и √0,0009 = 0,03, так как 0,03 ≥ 0 и 0,03² = 0,0009.
+  html: |
+    <p>Квадрат любого числа не меньше нуля. Поэтому у отрицательного числа нет квадратных корней, и корень из него не извлекается.</p>
+    <p>Так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>16</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-16&lt;0</annotation></semantics></math>, выражение <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>16</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-16}</annotation></semantics></math> не имеет смысла.</p>
+    <p>Так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,25</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-0{,}25&lt;0</annotation></semantics></math>, выражение <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>0,25</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-0{,}25}</annotation></semantics></math> тоже не имеет смысла.</p>
+    <p>Ответ: А, Г.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: <math><semantics><mrow><msqrt><mn>121</mn></msqrt><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">\sqrt{121}=11</annotation></semantics></math>, так как <math><semantics><mrow><mn>11</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">11\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">11^2=121</annotation></semantics></math>.</p>
+    <p>В: из нуля корень извлекается: <math><semantics><mrow><msqrt><mn>0</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{0}=0</annotation></semantics></math>, так как <math><semantics><mrow><mn>0</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0^2=0</annotation></semantics></math>.</p>
+    <p>Д: <math><semantics><mrow><mn>0,0009</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}0009&gt;0</annotation></semantics></math>, и <math><semantics><mrow><msqrt><mn>0,0009</mn></msqrt><mo>=</mo><mn>0,03</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}0009}=0{,}03</annotation></semantics></math>, так как <math><semantics><mrow><mn>0,03</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}03\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>0,03</mn><mn>2</mn></msup><mo>=</mo><mn>0,0009</mn></mrow><annotation encoding="application/x-tex">0{,}03^2=0{,}0009</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 18
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'root-exists'

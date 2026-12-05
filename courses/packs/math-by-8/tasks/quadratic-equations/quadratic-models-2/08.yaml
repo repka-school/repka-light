@@ -1,0 +1,100 @@
+status: active
+question:
+  text: |
+    Витраж длиной 50 см собран из двух стёкол одинаковой высоты. Квадратное стекло занимает левую часть, прямоугольное — всю правую. Площадь правого стекла на 272 см² больше площади левого. Какой может быть высота витража?
+
+    Витраж длиной 50 см из двух стёкол одной высоты: слева квадрат, справа прямоугольник, площадь которого больше на 272 см².
+  html: |-
+    <p>Витраж длиной 50 см собран из двух стёкол одинаковой высоты. Квадратное стекло занимает левую часть, прямоугольное — всю правую. Площадь правого стекла на 272 см² больше площади левого. Какой может быть высота витража?</p>
+    <p><img src="images/quadratic-models-2-stained-glass-question.png" alt="Витраж длиной 50 см из двух стёкол одной высоты: слева квадрат, справа прямоугольник, площадь которого больше на 272 см²."></p>
+  images:
+  - file: images/quadratic-models-2-stained-glass-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      Только 17 см
+  - id: 2
+    text: >-
+      33 см или 42 см
+  - id: 3
+    text: >-
+      16 см или 34 см
+  - id: 4
+    text: >-
+      8 см или 17 см
+    correct: true
+  - id: 5
+    text: >-
+      8 см или 42 см
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory-parts
+  hint:
+    text: |-
+      Обозначь высоту витража одной буквой. Какая часть длины остаётся справа от квадрата?
+explanation:
+  text: |
+    Пусть x см — высота витража. Тогда сторона квадрата равна x см, а ширина правого стекла (50 − x) см.
+
+    Высота витража и сторона квадрата подписаны x, ширина правого стекла 50 − x; общая длина 50 см.
+
+    Площадь левого стекла x² см², правого — x(50 − x) см². По условию правое больше на 272 см²:
+
+    x(50 − x) − x² = 272
+
+    50x − 2x² = 272
+
+    2x² − 50x + 272 = 0
+
+    Разделим обе части на 2: x² − 25x + 136 = 0
+
+    D = (−25)² − 4 · 1 · 136 =
+
+    = 625 − 544 = 81 = 9²
+
+    x₁ = (25 − 9)/2 = 8
+
+    x₂ = (25 + 9)/2 = 17
+
+    Оба корня положительны и меньше 50, поэтому при каждом из них правое стекло есть. Подходят оба.
+
+    Ответ: Г. 8 см или 17 см.
+
+    Проверка: при высоте 8 см площади стёкол 8² = 64 см² и 8 · 42 = 336 см², 336 − 64 = 272; при высоте 17 см — 17² = 289 см² и 17 · 33 = 561 см², 561 − 289 = 272.
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — высота витража. Тогда сторона квадрата равна <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см, а ширина правого стекла <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>50</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(50-x)</annotation></semantics></math> см.</p>
+    <p><img src="images/quadratic-models-2-stained-glass-solution.png" alt="Высота витража и сторона квадрата подписаны x, ширина правого стекла 50 − x; общая длина 50 см."></p>
+    <p>Площадь левого стекла <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> см², правого — <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>50</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x(50-x)</annotation></semantics></math> см². По условию правое больше на 272 см²:</p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>50</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>272</mn></mrow><annotation encoding="application/x-tex">x(50-x)-x^2=272</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>50</mn><mi>x</mi><mo>−</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>272</mn></mrow><annotation encoding="application/x-tex">50x-2x^2=272</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>50</mn><mi>x</mi><mo>+</mo><mn>272</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-50x+272=0</annotation></semantics></math></p>
+    <p>Разделим обе части на 2: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>25</mn><mi>x</mi><mo>+</mo><mn>136</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-25x+136=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>136</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-25)^2-4\cdot1\cdot136=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>625</mn><mo>−</mo><mn>544</mn><mo>=</mo><mn>81</mn><mo>=</mo><msup><mn>9</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=625-544=81=9^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>25</mn><mo>−</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{25-9}{2}=8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>25</mn><mo>+</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{25+9}{2}=17</annotation></semantics></math></p>
+    <p>Оба корня положительны и меньше 50, поэтому при каждом из них правое стекло есть. Подходят оба.</p>
+    <p>Ответ: Г. 8 см или 17 см.</p>
+    <p>Проверка: при высоте 8 см площади стёкол <math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">8^2=64</annotation></semantics></math> см² и <math><semantics><mrow><mn>8</mn><mo>⋅</mo><mn>42</mn><mo>=</mo><mn>336</mn></mrow><annotation encoding="application/x-tex">8\cdot42=336</annotation></semantics></math> см², <math><semantics><mrow><mn>336</mn><mo>−</mo><mn>64</mn><mo>=</mo><mn>272</mn></mrow><annotation encoding="application/x-tex">336-64=272</annotation></semantics></math>; при высоте 17 см — <math><semantics><mrow><msup><mn>17</mn><mn>2</mn></msup><mo>=</mo><mn>289</mn></mrow><annotation encoding="application/x-tex">17^2=289</annotation></semantics></math> см² и <math><semantics><mrow><mn>17</mn><mo>⋅</mo><mn>33</mn><mo>=</mo><mn>561</mn></mrow><annotation encoding="application/x-tex">17\cdot33=561</annotation></semantics></math> см², <math><semantics><mrow><mn>561</mn><mo>−</mo><mn>289</mn><mo>=</mo><mn>272</mn></mrow><annotation encoding="application/x-tex">561-289=272</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-models-2-stained-glass-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: square-adjacent-area
+  number: 132

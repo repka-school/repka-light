@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Выбери все формулы, которые задают обратную пропорциональность.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        xy = −10
+      correct: true
+    - id: 2
+      text: >-
+        y = x/9
+    - id: 3
+      text: >-
+        y = 3/(5x)
+      correct: true
+    - id: 4
+      text: >-
+        y = 6/x + 2
+    - id: 5
+      text: >-
+        y = −2,5/x
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+learning:
+  hint:
+    text: >-
+      Проверь, можно ли переписать формулу так, чтобы числителем было постоянное ненулевое число, а знаменателем — сам аргумент.
+explanation:
+  text: |
+    Формула задаёт обратную пропорциональность, если её можно записать в виде y = k/x, где k — число, не равное нулю.
+
+    Вариант А верен. Произведение xy = −10 не равно нулю, поэтому x ≠ 0. Разделим обе части на x:
+
+    y = −10/x, k = −10
+
+    Вариант В верен. В формуле y = 3/(5x) число 3 делится на произведение 5x. Разделить на произведение — значит разделить сначала на 5, потом на x:
+
+    3/(5x) = 3 : (5x) = 3 : 5 : x = (3/5) : x = 0,6/x, k = 0,6
+
+    Вариант Д верен: y = −2,5/x, k = −2,5. Отрицательный и дробный коэффициент тоже подходит.
+
+    Вариант Б неверен: в формуле y = x/9 = (1/9)x аргумент стоит в числителе. Это прямая пропорциональность.
+
+    Вариант Г неверен: к дроби прибавлено число 2. При x = 1 значение y = 6/1 + 2 = 8, при x = 2 значение y = 6/2 + 2 = 5.
+
+    Аргумент увеличился в 2 раза, а значение уменьшилось не в 2 раза. Значит, y = 6/x + 2 — не обратная пропорциональность.
+
+    Ответ: А, В, Д.
+  html: |
+    <p>Формула задаёт обратную пропорциональность, если её можно записать в виде <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mi>k</mi><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{k}{x}</annotation></semantics></math>, где <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> — число, не равное нулю.</p>
+    <p>Вариант А верен. Произведение <math><semantics><mrow><mi>x</mi><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">xy=-10</annotation></semantics></math> не равно нулю, поэтому <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne0</annotation></semantics></math>. Разделим обе части на <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>10</mn></mrow><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{-10}{x}</annotation></semantics></math>, <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">k=-10</annotation></semantics></math></p>
+    <p>Вариант В верен. В формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>3</mn><mrow><mn>5</mn><mi>x</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{3}{5x}</annotation></semantics></math> число 3 делится на произведение <math><semantics><mrow><mn>5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">5x</annotation></semantics></math>. Разделить на произведение — значит разделить сначала на 5, потом на <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mrow><mn>5</mn><mi>x</mi></mrow></mfrac></mstyle><mo>=</mo><mn>3</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>5</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>0,6</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{3}{5x}=3:(5x)=3:5:x=\dfrac{3}{5}:x=\dfrac{0{,}6}{x}</annotation></semantics></math>, <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>0,6</mn></mrow><annotation encoding="application/x-tex">k=0{,}6</annotation></semantics></math></p>
+    <p>Вариант Д верен: <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2,5</mn></mrow><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{-2{,}5}{x}</annotation></semantics></math>, <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">k=-2{,}5</annotation></semantics></math>. Отрицательный и дробный коэффициент тоже подходит.</p>
+    <p>Вариант Б неверен: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mi>x</mi><mn>9</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>9</mn></mfrac><mi>x</mi></mrow><annotation encoding="application/x-tex">y=\frac{x}{9}=\frac{1}{9}x</annotation></semantics></math> аргумент стоит в числителе. Это прямая пропорциональность.</p>
+    <p>Вариант Г неверен: к дроби прибавлено число 2. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> значение <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>6</mn><mn>1</mn></mfrac><mo>+</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y=\frac{6}{1}+2=8</annotation></semantics></math>, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> значение <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>6</mn><mn>2</mn></mfrac><mo>+</mo><mn>2</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=\frac{6}{2}+2=5</annotation></semantics></math>.</p>
+    <p>Аргумент увеличился в 2 раза, а значение уменьшилось не в 2 раза. Значит, <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>6</mn><mi>x</mi></mfrac><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=\frac{6}{x}+2</annotation></semantics></math> — не обратная пропорциональность.</p>
+    <p>Ответ: А, В, Д.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 2
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'recognize-inverse'

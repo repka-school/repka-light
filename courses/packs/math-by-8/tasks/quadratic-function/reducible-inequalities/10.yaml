@@ -1,0 +1,89 @@
+status: active
+question:
+  text: |
+    Реши неравенство (3x + 10)² > 64.
+  html: <p>Реши неравенство <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">(3x+10)^2&gt;64</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−6; −2/3)
+  - id: 2
+    text: x ∈ (−∞; −6) ∪ (−2/3; +∞)
+    correct: true
+  - id: 3
+    text: x ∈ (−∞; −6] ∪ [−2/3; +∞)
+  - id: 4
+    text: x ∈ (−2/3; +∞)
+  - id: 5
+    text: x ∈ (−∞; −18) ∪ (−2; +∞)
+explanation:
+  text: |
+    Так как 64 = 8², основание квадрата должно быть меньше −8 или больше 8. Решим каждое неравенство:
+
+    3x + 10 < −8
+
+    3x < −8 − 10 = −18
+
+    x < −6
+
+    Для второго луча:
+
+    3x + 10 > 8
+
+    3x > 8 − 10 = −2
+
+    x > −2/3
+
+    На оси x пустыми кружками отмечены −6 и −2/3. Выделены лучи левее первой и правее второй точки.
+
+    Ответ: Б. x ∈ (−∞; −6) ∪ (−2/3; +∞).
+
+    Проверка: при x = −6 левая часть равна (−18 + 10)² = (−8)² = 64. При x = −2/3 она равна (−2 + 10)² = 8² = 64. Строгое неравенство исключает оба конца.
+  html: '<p>Так как <math><semantics><mrow><mn>64</mn><mo>=</mo><msup><mn>8</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">64=8^2</annotation></semantics></math>, основание квадрата должно быть меньше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math> или больше <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>. Решим каждое неравенство:</p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">3x+10&lt;-8</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>−</mo><mn>10</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">3x&lt;-8-10=-18</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x&lt;-6</annotation></semantics></math></p>
+
+    <p>Для второго луча:</p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>&gt;</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">3x+10&gt;8</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>&gt;</mo><mn>8</mn><mo>−</mo><mn>10</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3x&gt;8-10=-2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x&gt;-\dfrac{2}{3}</annotation></semantics></math></p>
+
+    <p><img src="images/reducible-inequalities-10-solution.png" alt="На оси x пустыми кружками отмечены −6 и −2/3. Выделены лучи левее первой
+    и правее второй точки."></p>
+
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;-6)\cup(-\frac{2}{3};+\infty)</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> левая часть равна <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">(-18+10)^2=(-8)^2=64</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{2}{3}</annotation></semantics></math> она равна <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">(-2+10)^2=8^2=64</annotation></semantics></math>. Строгое неравенство исключает
+    оба конца.</p>'
+  images:
+  - file: images/reducible-inequalities-10-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: linear-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities:theory-domain
+  hint:
+    text: Запиши правую часть как квадрат положительного числа.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities
+    type: shifted-square-bound
+  number: 170

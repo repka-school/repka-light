@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Избавься от иррациональности в знаменателе дроби 5/(√17 + √14).
+  html: |
+    <p>Избавься от иррациональности в знаменателе дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mrow><msqrt><mn>17</mn></msqrt><mo>+</mo><msqrt><mn>14</mn></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{5}{\sqrt{17}+\sqrt{14}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (5√17 + 5√14)/3
+    - id: 2
+      text: >-
+        (5√3)/3
+    - id: 3
+      text: >-
+        5/3
+    - id: 4
+      text: >-
+        (5√31)/31
+    - id: 5
+      text: >-
+        (5√17 − 5√14)/3
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  hint:
+    text: >-
+      Знаменатель — сумма двух корней. Умножь числитель и знаменатель на выражение, сопряжённое знаменателю.
+explanation:
+  text: |
+    Умножим числитель и знаменатель на выражение √17 − √14, сопряжённое знаменателю. Знаменатель найдём по формуле разности квадратов:
+
+    (√17 + √14)(√17 − √14) =
+
+    = (√17)² − (√14)² = 17 − 14 = 3
+
+    5/(√17 + √14) = (5(√17 − √14))/3 =
+
+    = (5√17 − 5√14)/3
+
+    Сократить дробь нельзя: 5 не делится на 3.
+
+    Ответ: Д. (5√17 − 5√14)/3.
+
+    Проверка: ответ, умноженный на знаменатель, равен числителю:
+
+    (5(√17 − √14)(√17 + √14))/3 =
+
+    = (5 · (17 − 14))/3 = (5 · 3)/3 = 5
+  html: |
+    <p>Умножим числитель и знаменатель на выражение <math><semantics><mrow><msqrt><mn>17</mn></msqrt><mo>−</mo><msqrt><mn>14</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{17}-\sqrt{14}</annotation></semantics></math>, сопряжённое знаменателю. Знаменатель найдём по формуле разности квадратов:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>+</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>−</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{17}+\sqrt{14})(\sqrt{17}-\sqrt{14})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>17</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">=(\sqrt{17})^2-(\sqrt{14})^2=17-14=3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mrow><msqrt><mn>17</mn></msqrt><mo>+</mo><msqrt><mn>14</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>−</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{5}{\sqrt{17}+\sqrt{14}}=\dfrac{5(\sqrt{17}-\sqrt{14})}{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><msqrt><mn>17</mn></msqrt><mo>−</mo><mn>5</mn><msqrt><mn>14</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{5\sqrt{17}-5\sqrt{14}}{3}</annotation></semantics></math></p>
+    <p>Сократить дробь нельзя: 5 не делится на 3.</p>
+    <p>Ответ: Д. <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><msqrt><mn>17</mn></msqrt><mo>−</mo><mn>5</mn><msqrt><mn>14</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{5\sqrt{17}-5\sqrt{14}}{3}</annotation></semantics></math>.</p>
+    <p>Проверка: ответ, умноженный на знаменатель, равен числителю:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>−</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>+</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{5(\sqrt{17}-\sqrt{14})(\sqrt{17}+\sqrt{14})}{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>17</mn><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mo>⋅</mo><mn>3</mn></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">=\dfrac{5\cdot(17-14)}{3}=\dfrac{5\cdot3}{3}=5</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 154
+  extra:
+    topic: 'roots'
+    lesson: 'rationalize-denominator'
+    type: 'rationalize-conjugate'

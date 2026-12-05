@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Составь систему двух неравенств, множество решений которой — полуинтервал (−27; −19].
+  html: |
+    <p>Составь систему двух неравенств, множество решений которой — полуинтервал <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-27;-19]</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x ≥ −27 и x < −19
+  - id: 2
+    text: >-
+      x > −27 и x < −19
+  - id: 3
+    text: >-
+      x > −27 и x ≤ −19
+    correct: true
+  - id: 4
+    text: >-
+      x ≥ −27 и x ≤ −19
+  - id: 5
+    text: >-
+      x > −27 и x ≥ −19
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Прочитай левую и правую скобки по отдельности.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory
+  - math-by-8:roots:linear-inequality-systems:theory-system
+explanation:
+  text: |
+    Круглая скобка слева даёт условие x > −27.
+
+    Квадратная скобка справа включает число −19, поэтому x ≤ −19.
+
+    Оба условия должны выполняться вместе: x > −27 и x ≤ −19.
+
+    Ответ: В. x > −27 и x ≤ −19.
+
+    Проверка: −19 > −27 и −19 ≤ −19, а число −27 нарушает первое неравенство.
+  html: |
+    <p>Круглая скобка слева даёт условие <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">x&gt;-27</annotation></semantics></math>.</p>
+    <p>Квадратная скобка справа включает число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">-19</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">x\le-19</annotation></semantics></math>.</p>
+    <p>Оба условия должны выполняться вместе: <math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x&gt;-27\\x\le-19\end{cases}</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">x&gt;-27</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">x\le-19</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">-19&gt;-27</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">-19\le-19</annotation></semantics></math>, а число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">-27</annotation></semantics></math> нарушает первое неравенство.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: compose-system
+  number: 280

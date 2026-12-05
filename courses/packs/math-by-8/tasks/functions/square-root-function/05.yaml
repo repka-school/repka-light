@@ -1,0 +1,52 @@
+status: active
+question:
+  text: |
+    Какое из этих чисел не может быть значением функции y = √x?
+  html: |
+    <p>Какое из этих чисел не может быть значением функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: '0'
+    - id: 2
+      text: '27'
+    - id: 3
+      text: 0,16
+    - id: 4
+      text: 1/3
+    - id: 5
+      text: −14
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-properties
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: Вспомни, какой знак может иметь арифметический квадратный корень.
+explanation:
+  text: |
+    Каждое неотрицательное число можно получить как значение функции: для этого возьмём аргумент, равный квадрату этого числа.
+
+    Число −14 отрицательно. Арифметический квадратный корень ни при каком аргументе не равен −14.
+
+    Ответ: Д. −14.
+  html: |
+    <p>Каждое неотрицательное число можно получить как значение функции: для этого возьмём аргумент, равный квадрату этого числа.</p>
+    <p>Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math> отрицательно. Арифметический квадратный корень ни при каком аргументе не равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-range-check
+  number: 53

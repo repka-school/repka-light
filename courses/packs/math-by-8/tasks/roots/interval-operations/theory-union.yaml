@@ -1,0 +1,43 @@
+kind: theory
+status: active
+question:
+  text: |
+    В промежутке [26; 28) нет числа 28. Останется ли в этом месте пропуск, если добавить отрезок [28; 31]? На рисунке видно, что второй промежуток включает 28. Вместе они заполняют весь отрезок от 26 до 31.
+
+    Над прямой штриховка от закрашенной точки 26 до пустого кружка 28. Под прямой штриховка от 28 до 31 с закрашенными концами. На нижней прямой заштрихован весь отрезок от 26 до 31.
+
+    Определение. Объединение двух промежутков состоит из всех чисел, которые принадлежат хотя бы одному из них. Знак объединения — ∪.
+
+    Например, [26; 28) ∪ [28; 31] = [26; 31]. Квадратные скобки у 26 и 31 показывают, что оба внешних конца входят.
+
+    Чтобы найти объединение:
+
+    1) Отметь первый промежуток над прямой, а второй под ней.
+
+    2) Найди все участки, где есть хотя бы одна штриховка. Проверь по кружкам, какие концы входят.
+
+    3) Если пропусков между этими участками нет, запиши один промежуток. Если есть, соедини записи частей знаком ∪.
+
+    Обрати внимание: если взять [26; 28) и (28; 31], ни один из них не включает 28. Тогда останутся два промежутка: [26; 28) ∪ (28; 31].
+
+    Запомни: в объединение входит каждая точка, которая отмечена хотя бы в одном промежутке.
+  html: |
+    <p>В промежутке <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>26</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>28</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[26;\,28)</annotation></semantics></math> нет числа <math><semantics><mn>28</mn><annotation encoding="application/x-tex">28</annotation></semantics></math>. Останется ли в этом месте пропуск, если добавить отрезок <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>28</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>31</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[28;\,31]</annotation></semantics></math>? На рисунке видно, что второй промежуток включает <math><semantics><mn>28</mn><annotation encoding="application/x-tex">28</annotation></semantics></math>. Вместе они заполняют весь отрезок от <math><semantics><mn>26</mn><annotation encoding="application/x-tex">26</annotation></semantics></math> до <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>.</p>
+    <p><img src="images/interval-operations-theory-union-question.png" alt="Над прямой штриховка от закрашенной точки 26 до пустого кружка 28. Под прямой штриховка от 28 до 31 с закрашенными концами. На нижней прямой заштрихован весь отрезок от 26 до 31."></p>
+    <p>Определение. <strong>Объединение</strong> двух промежутков состоит из всех чисел, которые принадлежат хотя бы одному из них. Знак объединения — <math><semantics><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">∪</mo><annotation encoding="application/x-tex">\cup</annotation></semantics></math>.</p>
+    <p>Например, <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>26</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>28</mn><mo form="postfix" stretchy="false">)</mo><mo>∪</mo><mo form="prefix" stretchy="false">[</mo><mn>28</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>31</mn><mo form="postfix" stretchy="false">]</mo><mo>=</mo><mo form="prefix" stretchy="false">[</mo><mn>26</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>31</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[26;\,28) \cup [28;\,31]=[26;\,31]</annotation></semantics></math>. Квадратные скобки у <math><semantics><mn>26</mn><annotation encoding="application/x-tex">26</annotation></semantics></math> и <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math> показывают, что оба внешних конца входят.</p>
+    <p>Чтобы найти объединение:</p>
+    <ol><li>Отметь первый промежуток над прямой, а второй под ней.</li><li>Найди все участки, где есть хотя бы одна штриховка. Проверь по кружкам, какие концы входят.</li><li>Если пропусков между этими участками нет, запиши один промежуток. Если есть, соедини записи частей знаком <math><semantics><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">∪</mo><annotation encoding="application/x-tex">\cup</annotation></semantics></math>.</li></ol>
+    <p>Обрати внимание: если взять <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>26</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>28</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[26;\,28)</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>28</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>31</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(28;\,31]</annotation></semantics></math>, ни один из них не включает <math><semantics><mn>28</mn><annotation encoding="application/x-tex">28</annotation></semantics></math>. Тогда останутся два промежутка: <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>26</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>28</mn><mo form="postfix" stretchy="false">)</mo><mo>∪</mo><mo form="prefix" stretchy="false">(</mo><mn>28</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>31</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[26;\,28) \cup (28;\,31]</annotation></semantics></math>.</p>
+    <p>Запомни: в объединение входит каждая точка, которая отмечена хотя бы в одном промежутке.</p>
+  images:
+  - file: images/interval-operations-theory-union-question.png
+learning:
+  title: Объединение промежутков
+  subject: math
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations

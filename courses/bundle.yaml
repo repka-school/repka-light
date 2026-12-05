@@ -3,11 +3,11 @@ target: light
 packs:
   - math-olympiad-2
   - graph-theory
-  - multiplication
   - arithmetic
   - sequences
   - expressions-roots-equations-7-8
   - english-2
+  - math-by-8
 programs:
   - math-by-8
 sources:

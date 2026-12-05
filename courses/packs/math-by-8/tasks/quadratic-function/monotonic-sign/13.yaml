@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Выбери все функции, которые возрастают на всём луче [5; +∞).
+  html: |
+    <p>Выбери все функции, которые возрастают на всём луче <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>5</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[5;+\infty)</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      y = −(x − 5)² + 4
+  - id: 2
+    text: >-
+      y = (x − 5)² − 4
+    correct: true
+  - id: 3
+    text: >-
+      y = (x − 7)² + 4
+  - id: 4
+    text: >-
+      y = −(x − 9)² + 4
+  - id: 5
+    text: >-
+      y = 4x² + 14x − 19
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  - math-by-8:quadratic-function:general-form-2:theory
+  hint:
+    text: |
+      Где вершина каждой параболы? Возрастает ли функция для всех аргументов заданного луча?
+explanation:
+  text: |
+    Чтобы функция возрастала от 5 до бесконечности, ветви должны идти вверх, а вершина должна находиться при x = 5 или левее.
+
+    А. Вершина при x = 5, но ветви идут вниз. На заданном луче функция убывает.
+
+    Б. Вершина при x = 5, ветви идут вверх. От x = 5 вправо функция возрастает.
+
+    В. Вершина при x = 7. На участке от 5 до 7 функция убывает.
+
+    Г. Вершина при x = 9, ветви идут вниз. После 9 функция убывает.
+
+    Д. Абсцисса вершины:
+
+    x₀ = −14/(2 · 4) = −14/8 = −1,75.
+
+    Ветви идут вверх. Функция возрастает при x ≥ −1,75, значит, и при x ≥ 5.
+
+    Ответ: Б, Д. y = (x − 5)² − 4 и y = 4x² + 14x − 19.
+  html: |
+    <p>Чтобы функция возрастала от <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> до бесконечности, ветви должны идти вверх, а вершина должна находиться при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math> или левее.</p>
+    <p>А. Вершина при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math>, но ветви идут вниз. На заданном луче функция убывает.</p>
+    <p>Б. Вершина при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math>, ветви идут вверх. От <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math> вправо функция возрастает.</p>
+    <p>В. Вершина при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math>. На участке от <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> до <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> функция убывает.</p>
+    <p>Г. Вершина при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=9</annotation></semantics></math>, ветви идут вниз. После <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> функция убывает.</p>
+    <p>Д. Абсцисса вершины:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>14</mn></mrow><mrow><mn>2</mn><mo>⋅</mo><mn>4</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>14</mn></mrow><mn>8</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,75</mn></mrow><annotation encoding="application/x-tex">x_0=\dfrac{-14}{2\cdot4}=\dfrac{-14}{8}=-1{,}75</annotation></semantics></math>.</p>
+    <p>Ветви идут вверх. Функция возрастает при <math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>1,75</mn></mrow><annotation encoding="application/x-tex">x\ge-1{,}75</annotation></semantics></math>, значит, и при <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x\ge5</annotation></semantics></math>.</p>
+    <p>Ответ: Б, Д. <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=(x-5)^2-4</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>14</mn><mi>x</mi><mo>−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">y=4x^2+14x-19</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: select-monotone
+  number: 108

@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    У каждого из двух квадратных неравенств есть решения. Может ли их система не иметь ни одного решения? Выбери ответ с верным обоснованием.
+  html: |-
+    <p>У каждого из двух квадратных неравенств есть решения. Может ли их система не иметь ни одного решения? Выбери ответ с верным обоснованием.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Нет. Каждый непустой отрезок решений содержит нуль.
+  - id: 2
+    text: Да. Достаточно взять два отрезка решений разной длины.
+  - id: 3
+    text: Да. Достаточно вложить один отрезок решений в другой.
+  - id: 4
+    text: Нет. Любые два непустых отрезка имеют общую точку.
+  - id: 5
+    text: Да, если один отрезок лежит целиком левее другого.
+    correct: true
+explanation:
+  text: |
+    Произведение (x + 9)(x + 8) неположительно на отрезке [−9; −8], а (x − 8)(x − 9) — на [8; 9]. Первый отрезок лежит целиком левее второго. Оба непусты, а их пересечение пусто.
+
+    Ошибки в других вариантах.
+
+    А: отрезок [8; 9] не содержит нуля.
+
+    Б: разная длина не исключает общих точек. Например, [8; 9] и [8; 10] содержат число 8.
+
+    В: если один непустой отрезок вложен в другой, весь меньший отрезок входит в пересечение.
+
+    Г: у отрезков [−9; −8] и [8; 9] нет общей точки.
+
+    Ответ: Д. Да, если один отрезок лежит целиком левее другого.
+
+    Проверка: любое число первого отрезка не больше −8. Любое число второго не меньше 8, а −8 < 8.
+  html: '<p>Произведение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x+9)(x+8)</annotation></semantics></math> неположительно на отрезке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-9;-8]</annotation></semantics></math>, а <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x-8)(x-9)</annotation></semantics></math> — на <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>8</mn><mo separator="true">;</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[8;9]</annotation></semantics></math>. Первый отрезок лежит целиком левее второго. Оба непусты, а их пересечение пусто.</p>
+
+    <p>Ошибки в других вариантах.</p>
+
+    <p>А: отрезок <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>8</mn><mo separator="true">;</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[8;9]</annotation></semantics></math> не содержит нуля.</p>
+
+    <p>Б: разная длина не исключает общих точек. Например, <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>8</mn><mo separator="true">;</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[8;9]</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>8</mn><mo separator="true">;</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[8;10]</annotation></semantics></math> содержат число <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>.</p>
+
+    <p>В: если один непустой отрезок вложен в другой, весь меньший отрезок входит в пересечение.</p>
+
+    <p>Г: у отрезков <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-9;-8]</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>8</mn><mo separator="true">;</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[8;9]</annotation></semantics></math> нет общей точки.</p>
+
+    <p>Ответ: Д. Да, если один отрезок лежит целиком левее другого.</p>
+
+    <p>Проверка: любое число первого отрезка не больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math>. Любое число второго не меньше <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>, а <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>&lt;</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8&lt;8</annotation></semantics></math>.</p>'
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems:theory
+  hint:
+    text: Нарисуй два отрезка и посмотри, при каком их расположении пересечение пусто.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems
+    type: possible-intersection
+  number: 187

@@ -1,0 +1,34 @@
+kind: theory
+status: active
+question:
+  text: |
+    На какое число нужно умножить обе части уравнения (2x² − x)/5 − (x − 4)/10 = 2, чтобы исчезли обе дроби?
+
+    1) Найди число, которое делится на каждый знаменатель. Здесь подойдёт 10, потому что оно делится и на 5, и на 10.
+
+    2) Умножь на это число каждое слагаемое обеих частей. После сокращения дробей получится 2(2x² − x) − (x − 4) = 20.
+
+    3) Раскрой скобки. В нашем примере получится 4x² − 2x − x + 4 = 20. Теперь можно привести уравнение к виду 4x² − 3x − 16 = 0 и применить формулу корней.
+
+    Как поступить с десятичными дробями? В уравнении 0,006x² + 0,12x = 0,5 у первого коэффициента три цифры после запятой, у остальных чисел их меньше. Умножь обе части на 1000 и получишь 6x² + 120x = 500.
+
+    Обрати внимание: если перед дробью стоит минус, при сокращении сохрани скобки вокруг её числителя. Так знак минус подействует на каждое слагаемое в скобках.
+
+    Запомни: если умножить обе части уравнения на общее ненулевое кратное всех знаменателей, дроби сократятся, а корни сохранятся.
+  html: |
+    <p>На какое число нужно умножить обе части уравнения <math><semantics><mrow><mfrac><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi></mrow><mn>5</mn></mfrac><mo>−</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><mn>10</mn></mfrac><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\frac{2x^2-x}{5}-\frac{x-4}{10}=2</annotation></semantics></math>, чтобы исчезли обе дроби?</p>
+    <p>1) Найди число, которое делится на каждый знаменатель. Здесь подойдёт 10, потому что оно делится и на 5, и на 10.</p>
+    <p>2) Умножь на это число каждое слагаемое обеих частей. После сокращения дробей получится <math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">2(2x^2-x)-(x-4)=20</annotation></semantics></math>.</p>
+    <p>3) Раскрой скобки. В нашем примере получится <math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>−</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">4x^2-2x-x+4=20</annotation></semantics></math>. Теперь можно привести уравнение к виду <math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>16</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-3x-16=0</annotation></semantics></math> и применить формулу корней.</p>
+    <p>Как поступить с десятичными дробями? В уравнении <math><semantics><mrow><mn>0,006</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>0,12</mn><mi>x</mi><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">0{,}006x^2+0{,}12x=0{,}5</annotation></semantics></math> у первого коэффициента три цифры после запятой, у остальных чисел их меньше. Умножь обе части на 1000 и получишь <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>120</mn><mi>x</mi><mo>=</mo><mn>500</mn></mrow><annotation encoding="application/x-tex">6x^2+120x=500</annotation></semantics></math>.</p>
+    <p>Обрати внимание: если перед дробью стоит минус, при сокращении сохрани скобки вокруг её числителя. Так знак минус подействует на каждое слагаемое в скобках.</p>
+    <p>Запомни: если умножить обе части уравнения на общее ненулевое кратное всех знаменателей, дроби сократятся, а корни сохранятся.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'root-formula-2'
+learning:
+  title: Как убрать числовые знаменатели
+  subject: math

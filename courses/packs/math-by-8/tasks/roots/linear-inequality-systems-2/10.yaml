@@ -1,0 +1,91 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств (x + 8)(x − 3) ≥ x² + 1 и 31 − 2x > 11
+  html: |
+    <p>Реши систему неравенств <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>31</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mn>11</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}(x+8)(x-3)\ge x^2+1\\31-2x&gt;11\end{cases}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (5; 10)
+  - id: 2
+    text: >-
+      [5; 10]
+  - id: 3
+    text: >-
+      [−23/5; 10)
+  - id: 4
+    text: >-
+      [5; 10)
+    correct: true
+  - id: 5
+    text: >-
+      (10; +∞)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Раскрой произведение в первом неравенстве.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory-integers
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    Раскроем произведение:
+
+    x² − 3x + 8x − 24 ≥ x² + 1
+
+    x² + 5x − 24 ≥ x² + 1
+
+    Вычтем x² из обеих частей.
+
+    5x − 24 ≥ 1
+
+    5x ≥ 1 + 24 = 25
+
+    x ≥ 5
+
+    Из второго неравенства:
+
+    −2x > 11 − 31 = −20
+
+    При делении на −2 знак меняется: x < 10.
+
+    Двойная штриховка от 5 до 10. Точка 5 закрашена, точка 10 выколота.
+
+    Пересечение лучей задаёт две границы: 5 ≤ x < 10.
+
+    Ответ: Г. [5; 10).
+
+    Проверка: при x = 5 произведение равно 13 · 2 = 26, а 5² + 1 = 26. Второе условие тоже выполнено: 31 − 2 · 5 = 21 > 11.
+  html: |
+    <p>Раскроем произведение:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>24</mn><mo>≥</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x^2-3x+8x-24\ge x^2+1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>24</mn><mo>≥</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x^2+5x-24\ge x^2+1</annotation></semantics></math></p>
+    <p>Вычтем <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> из обеих частей.</p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>24</mn><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">5x-24\ge1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>≥</mo><mn>1</mn><mo>+</mo><mn>24</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">5x\ge1+24=25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x\ge5</annotation></semantics></math></p>
+    <p>Из второго неравенства:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mn>11</mn><mo>−</mo><mn>31</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">-2x&gt;11-31=-20</annotation></semantics></math></p>
+    <p>При делении на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> знак меняется: <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x&lt;10</annotation></semantics></math>.</p>
+    <p><img src="images/linear-inequality-systems-2-10-solution.png" alt="Двойная штриховка от 5 до 10. Точка 5 закрашена, точка 10 выколота."></p>
+    <p>Пересечение лучей задаёт две границы: <math><semantics><mrow><mn>5</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">5\le x&lt;10</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>5</mn><mo separator="true">;</mo><mn>10</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[5;10)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math> произведение равно <math><semantics><mrow><mn>13</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">13\cdot2=26</annotation></semantics></math>, а <math><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><mn>1</mn><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">5^2+1=26</annotation></semantics></math>. Второе условие тоже выполнено: <math><semantics><mrow><mn>31</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>21</mn><mo>&gt;</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">31-2\cdot5=21&gt;11</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-2-10-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-squares
+  number: 290

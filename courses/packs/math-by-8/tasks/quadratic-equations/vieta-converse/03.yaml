@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |-
+    Составь приведённое квадратное уравнение с корнями −2,4 и 3,5.
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x² + 1,1x − 8,4 = 0
+  - id: 2
+    text: >-
+      x² − 1,1x + 8,4 = 0
+  - id: 3
+    text: >-
+      x² − 5,9x − 8,4 = 0
+  - id: 4
+    text: >-
+      x² + 8,4x + 1,1 = 0
+  - id: 5
+    text: >-
+      x² − 1,1x − 8,4 = 0
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta-converse:theory
+  hint:
+    text: |-
+      Найди сумму заданных корней с учётом их знаков.
+explanation:
+  text: |
+    Найдём сумму и произведение корней:
+
+    x₁ + x₂ = −2,4 + 3,5 = 1,1
+
+    x₁x₂ = (−2,4) · 3,5 = −8,4
+
+    По теореме, обратной теореме Виета, коэффициент при x равен сумме корней с противоположным знаком, а свободный член — их произведению:
+
+    x² − 1,1x − 8,4 = 0
+
+    Ответ: Д. x² − 1,1x − 8,4 = 0.
+
+    Проверка: 3,5² − 1,1 · 3,5 − 8,4 = 12,25 − 3,85 − 8,4 = 0; (−2,4)² − 1,1 · (−2,4) − 8,4 = 5,76 + 2,64 − 8,4 = 0.
+  html: |
+    <p>Найдём сумму и произведение корней:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn><mo>+</mo><mn>3,5</mn><mo>=</mo><mn>1,1</mn></mrow><annotation encoding="application/x-tex">x_1+x_2=-2{,}4+3{,}5=1{,}1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>3,5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8,4</mn></mrow><annotation encoding="application/x-tex">x_1x_2=(-2{,}4)\cdot3{,}5=-8{,}4</annotation></semantics></math></p>
+    <p>По теореме, обратной теореме Виета, коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен сумме корней с противоположным знаком, а свободный член — их произведению:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1,1</mn><mi>x</mi><mo>−</mo><mn>8,4</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-1{,}1x-8{,}4=0</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1,1</mn><mi>x</mi><mo>−</mo><mn>8,4</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-1{,}1x-8{,}4=0</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mn>3,5</mn><mn>2</mn></msup><mo>−</mo><mn>1,1</mn><mo>⋅</mo><mn>3,5</mn><mo>−</mo><mn>8,4</mn><mo>=</mo><mn>12,25</mn><mo>−</mo><mn>3,85</mn><mo>−</mo><mn>8,4</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3{,}5^2-1{,}1\cdot3{,}5-8{,}4=12{,}25-3{,}85-8{,}4=0</annotation></semantics></math>; <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>1,1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>8,4</mn><mo>=</mo><mn>5,76</mn><mo>+</mo><mn>2,64</mn><mo>−</mo><mn>8,4</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(-2{,}4)^2-1{,}1\cdot(-2{,}4)-8{,}4=5{,}76+2{,}64-8{,}4=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 84
+  extra:
+    topic: quadratic-equations
+    lesson: vieta-converse
+    type: construct-from-roots

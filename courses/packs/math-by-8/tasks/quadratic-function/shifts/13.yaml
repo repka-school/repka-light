@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Парабола на рисунке получена из параболы y = x² или y = −x² сдвигом вдоль оси Ox и сдвигом вдоль оси Oy. Её вершина лежит в узле сетки. Какая формула задаёт эту параболу?
+
+    Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Парабола с ветвями вниз; её вершина лежит в узле сетки на 2 клетки левее оси y и на 4 клетки выше оси x. Парабола проходит через начало координат.
+  html: |
+    <p>Парабола на рисунке получена из параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math> или <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-x^2</annotation></semantics></math> сдвигом вдоль оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> и сдвигом вдоль оси <math><semantics><mrow><mi>O</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Oy</annotation></semantics></math>. Её вершина лежит в узле сетки. Какая формула задаёт эту параболу?</p>
+    <p><img src="images/shifts-13-question.png" alt="Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Парабола с ветвями вниз; её вершина лежит в узле сетки на 2 клетки левее оси y и на 4 клетки выше оси x. Парабола проходит через начало координат."></p>
+  images:
+    - file: images/shifts-13-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = −(x − 2)² + 4
+    - id: 2
+      text: >-
+        y = (x + 2)² + 4
+    - id: 3
+      text: >-
+        y = −(x + 4)² + 2
+    - id: 4
+      text: >-
+        y = −(x + 2)² − 4
+    - id: 5
+      text: >-
+        y = −(x + 2)² + 4
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: quadratic-function
+learning:
+  hint:
+    text: >-
+      Прочитай по клеткам координаты вершины и посмотри, куда направлены ветви. Затем вспомни, как вершина и коэффициент входят в формулу параболы с двумя сдвигами.
+explanation:
+  text: |
+    Вершина параболы — точка (−2; 4): от начала координат 2 клетки влево и 4 клетки вверх.
+
+    Тот же график. Вершина выделена цветом, от неё проведены пунктиры к осям: к отметке −2 на оси x (это ось симметрии параболы) и к отметке 4 на оси y.
+
+    Ветви направлены вниз, поэтому парабола получена из y = −x², и a = −1.
+
+    Парабола с вершиной (m; n) задаётся формулой y = a(x − m)² + n:
+
+    y = −(x − (−2))² + 4
+
+    y = −(x + 2)² + 4
+
+    Ответ: Д. y = −(x + 2)² + 4.
+
+    Проверка: парабола на рисунке проходит через начало координат, и при x = 0 значение −(0 + 2)² + 4 = −4 + 4 = 0.
+  html: |
+    <p>Вершина параболы — точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mtext> </mtext><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;\ 4)</annotation></semantics></math>: от начала координат 2 клетки влево и 4 клетки вверх.</p>
+    <p><img src="images/shifts-13-solution.png" alt="Тот же график. Вершина выделена цветом, от неё проведены пунктиры к осям: к отметке −2 на оси x (это ось симметрии параболы) и к отметке 4 на оси y."></p>
+    <p>Ветви направлены вниз, поэтому парабола получена из <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-x^2</annotation></semantics></math>, и <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a=-1</annotation></semantics></math>.</p>
+    <p>Парабола с вершиной <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo separator="true">;</mo><mtext> </mtext><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(m;\ n)</annotation></semantics></math> задаётся формулой <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=-(x-(-2))^2+4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=-(x+2)^2+4</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=-(x+2)^2+4</annotation></semantics></math>.</p>
+    <p>Проверка: парабола на рисунке проходит через начало координат, и при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-(0+2)^2+4=-4+4=0</annotation></semantics></math>.</p>
+  images:
+    - file: images/shifts-13-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 28
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'shift-graph-to-formula'

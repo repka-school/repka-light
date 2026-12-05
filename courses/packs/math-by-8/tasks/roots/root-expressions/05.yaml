@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Упрости выражение (4/5)√150 − (1/6)√216 + (2/7)√294.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><msqrt><mn>150</mn></msqrt><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle><msqrt><mn>216</mn></msqrt><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle><msqrt><mn>294</mn></msqrt></mrow><annotation encoding="application/x-tex">\dfrac{4}{5}\sqrt{150}-\dfrac{1}{6}\sqrt{216}+\dfrac{2}{7}\sqrt{294}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7√6
+    - id: 2
+      text: >-
+        5√6
+      correct: true
+    - id: 3
+      text: >-
+        √6
+    - id: 4
+      text: >-
+        28√6
+    - id: 5
+      text: >-
+        6√6
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory
+  hint:
+    text: >-
+      Вынеси множитель за знак каждого корня и умножь вынесенное число на дробь, которая стоит перед корнем.
+explanation:
+  text: |
+    Вынесем множитель за знак каждого корня и умножим на дробь перед корнем: 150 = 25 · 6, 216 = 36 · 6, 294 = 49 · 6.
+
+    (4/5)√150 = (4/5)√(25 · 6) =
+
+    = (4/5) · 5√6 = 4√6
+
+    (1/6)√216 = (1/6)√(36 · 6) =
+
+    = (1/6) · 6√6 = √6
+
+    (2/7)√294 = (2/7)√(49 · 6) =
+
+    = (2/7) · 7√6 = 2√6
+
+    Корни стали подобными:
+
+    4√6 − √6 + 2√6 = (4 − 1 + 2)√6 = 5√6
+
+    Ответ: Б. 5√6.
+  html: |
+    <p>Вынесем множитель за знак каждого корня и умножим на дробь перед корнем: <math><semantics><mrow><mn>150</mn><mo>=</mo><mn>25</mn><mo>⋅</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">150=25\cdot6</annotation></semantics></math>, <math><semantics><mrow><mn>216</mn><mo>=</mo><mn>36</mn><mo>⋅</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">216=36\cdot6</annotation></semantics></math>, <math><semantics><mrow><mn>294</mn><mo>=</mo><mn>49</mn><mo>⋅</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">294=49\cdot6</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><msqrt><mn>150</mn></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><msqrt><mrow><mn>25</mn><mo>⋅</mo><mn>6</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{4}{5}\sqrt{150}=\dfrac{4}{5}\sqrt{25\cdot6}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><mo>⋅</mo><mn>5</mn><msqrt><mn>6</mn></msqrt><mo>=</mo><mn>4</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">=\dfrac{4}{5}\cdot5\sqrt{6}=4\sqrt{6}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle><msqrt><mn>216</mn></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle><msqrt><mrow><mn>36</mn><mo>⋅</mo><mn>6</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{1}{6}\sqrt{216}=\dfrac{1}{6}\sqrt{36\cdot6}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle><mo>⋅</mo><mn>6</mn><msqrt><mn>6</mn></msqrt><mo>=</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">=\dfrac{1}{6}\cdot6\sqrt{6}=\sqrt{6}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle><msqrt><mn>294</mn></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle><msqrt><mrow><mn>49</mn><mo>⋅</mo><mn>6</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{2}{7}\sqrt{294}=\dfrac{2}{7}\sqrt{49\cdot6}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle><mo>⋅</mo><mn>7</mn><msqrt><mn>6</mn></msqrt><mo>=</mo><mn>2</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">=\dfrac{2}{7}\cdot7\sqrt{6}=2\sqrt{6}</annotation></semantics></math></p>
+    <p>Корни стали подобными:</p>
+    <p><math><semantics><mrow><mn>4</mn><msqrt><mn>6</mn></msqrt><mo>−</mo><msqrt><mn>6</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>6</mn></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>6</mn></msqrt><mo>=</mo><mn>5</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">4\sqrt{6}-\sqrt{6}+2\sqrt{6}=(4-1+2)\sqrt{6}=5\sqrt{6}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>5</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">5\sqrt{6}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 161
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'simplify-sum-factor-out'

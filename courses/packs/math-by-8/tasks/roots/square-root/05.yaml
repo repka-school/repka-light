@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    У какого из чисел нет квадратных корней?
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        0
+    - id: 2
+      text: >-
+        0,01
+    - id: 3
+      text: >-
+        −1
+      correct: true
+    - id: 4
+      text: >-
+        1/4
+    - id: 5
+      text: >-
+        1
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Подумай, каким бывает квадрат любого числа: положительным, отрицательным или нулём.
+explanation:
+  text: |
+    Квадратный корень из числа a — это число, квадрат которого равен a. Значит, корней нет у того числа, которое не бывает квадратом.
+
+    Квадрат положительного числа положителен, квадрат отрицательного числа тоже положителен, а 0² = 0. Поэтому квадрат любого числа не меньше нуля.
+
+    Среди данных чисел отрицательное только одно, и оно не может быть квадратом никакого числа.
+
+    Ответ: В. −1.
+
+    Ошибки в других вариантах.
+
+    А: у нуля один квадратный корень — само число 0, так как 0² = 0.
+
+    Б: у маленькой десятичной дроби тоже есть корни: 0,01 = 0,1² = (−0,1)², поэтому корни — −0,1 и 0,1.
+
+    Г: квадрат числа бывает меньше самого числа, если число между 0 и 1: (1/2)² = 1/4. Корни из 1/4 — это −1/2 и 1/2.
+
+    Д: корни из 1 — это −1 и 1, так как 1² = 1 и (−1)² = 1. Число может быть квадратным корнем из самого себя.
+  html: |
+    <p>Квадратный корень из числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> — это число, квадрат которого равен <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>. Значит, корней нет у того числа, которое не бывает квадратом.</p>
+    <p>Квадрат положительного числа положителен, квадрат отрицательного числа тоже положителен, а <math><semantics><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0^2=0</annotation></semantics></math>. Поэтому квадрат любого числа не меньше нуля.</p>
+    <p>Среди данных чисел отрицательное только одно, и оно не может быть квадратом никакого числа.</p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: у нуля один квадратный корень — само число 0, так как <math><semantics><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0^2=0</annotation></semantics></math>.</p>
+    <p>Б: у маленькой десятичной дроби тоже есть корни: <math><semantics><mrow><mn>0,01</mn><mo>=</mo><msup><mn>0,1</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">0{,}01=0{,}1^2=(-0{,}1)^2</annotation></semantics></math>, поэтому корни — <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,1</mn></mrow><annotation encoding="application/x-tex">-0{,}1</annotation></semantics></math> и 0,1.</p>
+    <p>Г: квадрат числа бывает меньше самого числа, если число между 0 и 1: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{1}{2}\right)^2=\frac{1}{4}</annotation></semantics></math>. Корни из <math><semantics><mfrac><mn>1</mn><mn>4</mn></mfrac><annotation encoding="application/x-tex">\frac{1}{4}</annotation></semantics></math> — это <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{1}{2}</annotation></semantics></math> и <math><semantics><mfrac><mn>1</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{1}{2}</annotation></semantics></math>.</p>
+    <p>Д: корни из 1 — это <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> и 1, так как <math><semantics><mrow><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1^2=1</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(-1)^2=1</annotation></semantics></math>. Число может быть квадратным корнем из самого себя.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 5
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'root-exists'

@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    При каких значениях x значение функции y = x² равно 16/49?
+  html: |
+    <p>При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math> равно <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>49</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{16}{49}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −4/7; x = 4/7
+      correct: true
+    - id: 2
+      text: >-
+        x = 4/7
+    - id: 3
+      text: >-
+        x = −8/49; x = 8/49
+    - id: 4
+      text: >-
+        x = −4/49; x = 4/49
+    - id: 5
+      text: >-
+        x = −16/49; x = 16/49
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Запиши уравнение: квадрат x равен данному значению. Вспомни, сколько чисел имеют один и тот же положительный квадрат.
+explanation:
+  text: |
+    Значение функции равно 16/49, поэтому:
+
+    x² = 16/49
+
+    Запишем правую часть квадратом дроби:
+
+    16/49 = 4²/(7²) = (4/7)²
+
+    Квадрат, равный положительному числу, имеют два противоположных числа:
+
+    x₁ = −4/7
+
+    x₂ = 4/7
+
+    Ответ: А. x = −4/7; x = 4/7.
+
+    Проверка: (−4/7)² = 16/49 и (4/7)² = 16/49.
+  html: |
+    <p>Значение функции равно <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>49</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{16}{49}</annotation></semantics></math>, поэтому:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>49</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x^2=\dfrac{16}{49}</annotation></semantics></math></p>
+    <p>Запишем правую часть квадратом дроби:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>49</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mn>4</mn><mn>2</mn></msup><msup><mn>7</mn><mn>2</mn></msup></mfrac></mstyle><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\dfrac{16}{49}=\dfrac{4^2}{7^2}=\left(\dfrac{4}{7}\right)^2</annotation></semantics></math></p>
+    <p>Квадрат, равный положительному числу, имеют два противоположных числа:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1=-\dfrac{4}{7}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_2=\dfrac{4}{7}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=-\dfrac{4}{7}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\dfrac{4}{7}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>49</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(-\dfrac{4}{7}\right)^2=\dfrac{16}{49}</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>49</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(\dfrac{4}{7}\right)^2=\dfrac{16}{49}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 3
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-argument'

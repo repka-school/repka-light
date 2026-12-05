@@ -1,0 +1,99 @@
+status: active
+question:
+  text: |
+    Датчик записывал температуру образца первые четыре минуты после включения сушильной камеры. Через t минут температура в градусах Цельсия равна T = 72 − (t − 6)². Достигла ли температура 70 °C за время записи? Выбери ответ с верным обоснованием.
+  html: |-
+    <p>Датчик записывал температуру образца первые четыре минуты после включения сушильной камеры. Через <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> минут температура в градусах Цельсия равна <math><semantics><mrow><mi>T</mi><mo>=</mo><mn>72</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">T=72-(t-6)^2</annotation></semantics></math>. Достигла ли температура <math><semantics><mn>70</mn><annotation encoding="application/x-tex">70</annotation></semantics></math> °C за время записи? Выбери ответ с верным обоснованием.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Да, в вершине температура 72 °C
+  - id: 2
+    text: Нет, в начале температура 36 °C
+  - id: 3
+    text: Нет, максимум за запись 68 °C
+    correct: true
+  - id: 4
+    text: Да, в конце температура 70 °C
+  - id: 5
+    text: Нет, максимум за запись 56 °C
+explanation:
+  text: |
+    Запишем формулу в виде T = −(t − 6)² + 72. Коэффициент при t² равен −1 < 0, поэтому ветви параболы направлены вниз, а вершина лежит при t = 6.
+
+    До вершины температура растёт. Запись кончилась при t = 4, раньше вершины, поэтому за время записи температура самая высокая при t = 4. Значение T при t = 4 обозначим T(4):
+
+    T(4) = 72 − (4 − 6)² =
+
+    = 72 − (−2)² =
+
+    = 72 − 4 = 68
+
+    В начале записи, при t = 0:
+
+    T(0) = 72 − (0 − 6)² =
+
+    = 72 − (−6)² = 72 − 36 = 36
+
+    На участке от 0 до 4 минут температура растёт от 36 до 68 °C. Конец дуги лежит ниже штриховой прямой на уровне 70 °C.
+
+    Наибольшая температура за время записи — 68 °C, это ниже порога 70 °C.
+
+    Ответ: В. Нет, максимум за запись 68 °C.
+
+    Проверка: для достижения порога нужно (t − 6)² = 72 − 70 = 2. Во время записи расстояние от t до 6 не меньше 2, значит, его квадрат не меньше 2² = 4, а 4 > 2.
+
+    Ошибки в других вариантах.
+
+    А: вершина соответствует шестой минуте и лежит за границей записи.
+
+    Б: по одной начальной температуре нельзя судить о максимуме.
+
+    Г: из 72 надо вычесть квадрат разности, то есть 4.
+
+    Д: в квадрат возводится 4 − 6, а не 4.
+  html: |
+    <p>Запишем формулу в виде <math><semantics><mrow><mi>T</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>72</mn></mrow><annotation encoding="application/x-tex">T=-(t-6)^2+72</annotation></semantics></math>. Коэффициент при <math><semantics><msup><mi>t</mi><mn>2</mn></msup><annotation encoding="application/x-tex">t^2</annotation></semantics></math> равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-1&lt;0</annotation></semantics></math>, поэтому ветви параболы направлены вниз, а вершина лежит при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">t=6</annotation></semantics></math>.</p>
+    <p>До вершины температура растёт. Запись кончилась при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=4</annotation></semantics></math>, раньше вершины, поэтому за время записи температура самая высокая при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=4</annotation></semantics></math>. Значение <math><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=4</annotation></semantics></math> обозначим <math><semantics><mrow><mi>T</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">T(4)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>T</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>72</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">T(4)=72-(4-6)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>72</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=72-(-2)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>72</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>68</mn></mrow><annotation encoding="application/x-tex">=72-4=68</annotation></semantics></math></p>
+    <p>В начале записи, при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>T</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>72</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">T(0)=72-(0-6)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>72</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>72</mn><mo>−</mo><mn>36</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">=72-(-6)^2=72-36=36</annotation></semantics></math></p>
+    <p><img src="images/reducible-inequalities-2-11-solution.png" alt="На участке от 0 до 4 минут температура растёт от 36 до 68 °C. Конец дуги лежит ниже штриховой прямой на уровне 70 °C."></p>
+    <p>Наибольшая температура за время записи — <math><semantics><mn>68</mn><annotation encoding="application/x-tex">68</annotation></semantics></math> °C, это ниже порога <math><semantics><mn>70</mn><annotation encoding="application/x-tex">70</annotation></semantics></math> °C.</p>
+    <p>Ответ: В. Нет, максимум за запись <math><semantics><mn>68</mn><annotation encoding="application/x-tex">68</annotation></semantics></math> °C.</p>
+    <p>Проверка: для достижения порога нужно <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>72</mn><mo>−</mo><mn>70</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">(t-6)^2=72-70=2</annotation></semantics></math>. Во время записи расстояние от <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> до <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> не меньше <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, значит, его квадрат не меньше <math><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">2^2=4</annotation></semantics></math>, а <math><semantics><mrow><mn>4</mn><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">4&gt;2</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: вершина соответствует шестой минуте и лежит за границей записи.</p>
+    <p>Б: по одной начальной температуре нельзя судить о максимуме.</p>
+    <p>Г: из <math><semantics><mn>72</mn><annotation encoding="application/x-tex">72</annotation></semantics></math> надо вычесть квадрат разности, то есть <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>.</p>
+    <p>Д: в квадрат возводится <math><semantics><mrow><mn>4</mn><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">4-6</annotation></semantics></math>, а не <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>.</p>
+  images:
+  - file: images/reducible-inequalities-2-11-solution.png
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory-model
+  - math-by-8:quadratic-function:general-form-2:theory-extremum
+  hint:
+    text: |
+      Сравни момент окончания записи с абсциссой вершины параболы.
+    html: <p>Сравни момент окончания записи с абсциссой вершины параболы.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: model-peak
+  number: 182

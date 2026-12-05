@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    При каком значении p число 0 будет корнем уравнения (p − 8)x² + (p + 6)x + 3p − 51 = 0?
+  html: |
+    <p>При каком значении <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> число 0 будет корнем уравнения <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>3</mn><mi>p</mi><mo>−</mo><mn>51</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(p-8)x^2+(p+6)x+3p-51=0</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −6
+    - id: 2
+      text: >-
+        17
+      correct: true
+    - id: 3
+      text: >-
+        8
+    - id: 4
+      text: >-
+        0
+    - id: 5
+      text: >-
+        −17
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: linear-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory-parameter
+  hint:
+    text: >-
+      Подставь известный корень вместо неизвестного x.
+    html: |
+      <p>Подставь известный корень вместо неизвестного <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Подставим x = 0 в уравнение:
+
+    (p − 8) · 0² + (p + 6) · 0 + 3p − 51 = 0
+
+    3p − 51 = 0
+
+    3p = 51
+
+    p = 17
+
+    Ответ: Б. 17.
+
+    Проверка: при p = 17 и x = 0 левая часть равна (17 − 8) · 0² + (17 + 6) · 0 + 3 · 17 − 51 = 51 − 51 = 0.
+  html: |
+    <p>Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> в уравнение:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>0</mn><mo>+</mo><mn>3</mn><mi>p</mi><mo>−</mo><mn>51</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(p-8)\cdot0^2+(p+6)\cdot0+3p-51=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><mi>p</mi><mo>−</mo><mn>51</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3p-51=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><mi>p</mi><mo>=</mo><mn>51</mn></mrow><annotation encoding="application/x-tex">3p=51</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>p</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">p=17</annotation></semantics></math></p>
+    <p>Ответ: Б. 17.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>p</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">p=17</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> левая часть равна <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>17</mn><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>17</mn><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>0</mn><mo>+</mo><mn>3</mn><mo>⋅</mo><mn>17</mn><mo>−</mo><mn>51</mn><mo>=</mo><mn>51</mn><mo>−</mo><mn>51</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(17-8)\cdot0^2+(17+6)\cdot0+3\cdot17-51=51-51=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 26
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'zero-root-parameter'

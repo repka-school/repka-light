@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    На одних осях построены графики y = √x и y = x/4. Найди все их общие точки.
+
+    Прямая встречает кривую в начале координат и в узле на четыре клетки вправо и четыре вверх от начала. По горизонтали одна клетка соответствует четырём единицам, по вертикали — одной.
+  html: |
+    <p>На одних осях построены графики <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mi>x</mi><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{x}{4}</annotation></semantics></math>. Найди все их общие точки.</p>
+    <p><img src="images/square-root-function-2-09-question.png" alt="Прямая встречает кривую в начале координат и в узле на четыре клетки вправо и четыре вверх от начала. По горизонтали одна клетка соответствует четырём единицам, по вертикали — одной."></p>
+  images:
+  - file: images/square-root-function-2-09-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (0; 0) и (16; 4)
+    correct: true
+  - id: 2
+    text: >-
+      только (16; 4)
+  - id: 3
+    text: >-
+      (0; 0) и (4; 16)
+  - id: 4
+    text: >-
+      (0; 0) и (4; 2)
+  - id: 5
+    text: >-
+      только (0; 0)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory-intersections
+  hint:
+    text: >-
+      Проследи кривую от её первой точки. Что происходит с прямой в этой точке и дальше вправо?
+explanation:
+  text: |
+    Оба графика проходят через начало координат: √0 = 0/4 = 0. Ещё одну общую точку видим на вертикали x = 16: √16 = 16/4 = 4.
+
+    Кружки отмечают начало координат и вторую общую точку. Пунктир от неё приходит к отметкам 16 и 4 на осях.
+
+    Проверим, что других точек нет. Подставим t = √x и x = t² в уравнение √x = x/4.
+
+    t = t²/4
+
+    4t = t²
+
+    t(t − 4) = 0
+
+    Только t = 0 и t = 4 дают равные ординаты.
+
+    Ответ: А. (0; 0) и (16; 4).
+  html: |
+    <p>Оба графика проходят через начало координат: <math><semantics><mrow><msqrt><mn>0</mn></msqrt><mo>=</mo><mfrac><mn>0</mn><mn>4</mn></mfrac><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{0}=\frac{0}{4}=0</annotation></semantics></math>. Ещё одну общую точку видим на вертикали <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x=16</annotation></semantics></math>: <math><semantics><mrow><msqrt><mn>16</mn></msqrt><mo>=</mo><mfrac><mn>16</mn><mn>4</mn></mfrac><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sqrt{16}=\frac{16}{4}=4</annotation></semantics></math>.</p>
+    <p><img src="images/square-root-function-2-09-solution.png" alt="Кружки отмечают начало координат и вторую общую точку. Пунктир от неё приходит к отметкам 16 и 4 на осях."></p>
+    <p>Проверим, что других точек нет. Подставим <math><semantics><mrow><mi>t</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">t=\sqrt{x}</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x=t^2</annotation></semantics></math> в уравнение <math><semantics><mrow><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mfrac><mi>x</mi><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{x}=\frac{x}{4}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><msup><mi>t</mi><mn>2</mn></msup><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">t=\frac{t^2}{4}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mi>t</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4t=t^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>t</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t(t-4)=0</annotation></semantics></math></p>
+    <p>Только <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math> и <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=4</annotation></semantics></math> дают равные ординаты.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;0)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>16</mn><mo separator="true">;</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(16;4)</annotation></semantics></math>.</p>
+  images:
+  - file: images/square-root-function-2-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 70
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-graphical-intersection

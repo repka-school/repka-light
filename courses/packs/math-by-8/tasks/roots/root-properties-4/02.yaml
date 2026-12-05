@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(15²) − 4√((−7)²).
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><msup><mn>15</mn><mn>2</mn></msup></msqrt><mo>−</mo><mn>4</mn><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{15^2}-4\sqrt{(-7)^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        43
+    - id: 2
+      text: >-
+        13
+    - id: 3
+      text: >-
+        −97
+    - id: 4
+      text: >-
+        −13
+      correct: true
+    - id: 5
+      text: >-
+        −181
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Замени каждый корень из квадрата модулем его основания. Множитель перед корнем умножай уже на найденный модуль.
+explanation:
+  text: |
+    Каждый корень из квадрата заменим модулем основания: √(a²) = |a|.
+
+    √(15²) − 4√((−7)²) =
+
+    = |15| − 4 · |−7| =
+
+    = 15 − 4 · 7 =
+
+    = 15 − 28 = −13
+
+    Каждый корень неотрицателен, но значение разности отрицательно: вычитаемое 4 · 7 больше, чем 15.
+
+    Ответ: Г. −13.
+  html: |
+    <p>Каждый корень из квадрата заменим модулем основания: <math><semantics><mrow><msqrt><msup><mi>a</mi><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{a^2}=\lvert a\rvert</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><msup><mn>15</mn><mn>2</mn></msup></msqrt><mo>−</mo><mn>4</mn><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{15^2}-4\sqrt{(-7)^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=\lvert 15\rvert-4\cdot\lvert -7\rvert=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>15</mn><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>7</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=15-4\cdot7=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>15</mn><mo>−</mo><mn>28</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">=15-28=-13</annotation></semantics></math></p>
+    <p>Каждый корень неотрицателен, но значение разности отрицательно: вычитаемое <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">4\cdot7</annotation></semantics></math> больше, чем <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>.</p>
+    <p>Ответ: Г. −13.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 99
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sq-number'

@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    Сравни числа (−1,7)² и 1,7². Какое утверждение верно?
+  html: |
+    <p>Сравни числа <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(-1{,}7)^2</annotation></semantics></math> и <math><semantics><msup><mn>1,7</mn><mn>2</mn></msup><annotation encoding="application/x-tex">1{,}7^2</annotation></semantics></math>. Какое утверждение верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Первое меньше, так как −1,7 < 1,7.
+    - id: 2
+      text: >-
+        Первое меньше, так как (−1,7)² = −2,89.
+    - id: 3
+      text: >-
+        Числа равны: каждое равно 3,4.
+    - id: 4
+      text: >-
+        Числа равны: каждое равно 2,89.
+      correct: true
+    - id: 5
+      text: >-
+        Числа равны: каждое равно 1,49.
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Квадрат числа — это произведение числа на само себя. Запиши оба квадрата произведениями и вспомни, какой знак у произведения двух отрицательных чисел.
+explanation:
+  text: |
+    Квадрат числа — произведение двух одинаковых множителей, а произведение двух отрицательных чисел положительно:
+
+    (−1,7)² = (−1,7) · (−1,7) = 1,7 · 1,7
+
+    В произведении 1,7 · 1,7 после запятой 1 + 1 = 2 знака, а 17 · 17 = 289:
+
+    1,7 · 1,7 = 2,89
+
+    Значит, (−1,7)² = 1,7² = 2,89: квадраты противоположных чисел равны.
+
+    Ответ: Г. Числа равны: каждое равно 2,89.
+
+    Ошибки в других вариантах.
+
+    А: сравнили сами числа −1,7 и 1,7, а не их квадраты. Квадрат отрицательного числа положителен.
+
+    Б: (−1,7)² спутали с −1,7² = −(1,7 · 1,7) = −2,89. В записи (−1,7)² в квадрат возводят число −1,7 вместе со знаком.
+
+    В: квадрат спутали с удвоением: 1,7 · 2 = 3,4, а 1,7 · 1,7 = 2,89.
+
+    Д: квадрат суммы 1 + 0,7 сосчитали как 1² + 0,7² = 1 + 0,49 = 1,49. Так нельзя: 1,7 · 1,7 = 2,89.
+  html: |
+    <p>Квадрат числа — произведение двух одинаковых множителей, а произведение двух отрицательных чисел положительно:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1,7</mn><mo>⋅</mo><mn>1,7</mn></mrow><annotation encoding="application/x-tex">(-1{,}7)^2=(-1{,}7)\cdot(-1{,}7)=1{,}7\cdot1{,}7</annotation></semantics></math></p>
+    <p>В произведении <math><semantics><mrow><mn>1,7</mn><mo>⋅</mo><mn>1,7</mn></mrow><annotation encoding="application/x-tex">1{,}7\cdot1{,}7</annotation></semantics></math> после запятой <math><semantics><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1+1=2</annotation></semantics></math> знака, а <math><semantics><mrow><mn>17</mn><mo>⋅</mo><mn>17</mn><mo>=</mo><mn>289</mn></mrow><annotation encoding="application/x-tex">17\cdot17=289</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>1,7</mn><mo>⋅</mo><mn>1,7</mn><mo>=</mo><mn>2,89</mn></mrow><annotation encoding="application/x-tex">1{,}7\cdot1{,}7=2{,}89</annotation></semantics></math></p>
+    <p>Значит, <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>1,7</mn><mn>2</mn></msup><mo>=</mo><mn>2,89</mn></mrow><annotation encoding="application/x-tex">(-1{,}7)^2=1{,}7^2=2{,}89</annotation></semantics></math>: квадраты противоположных чисел равны.</p>
+    <p>Ответ: Г. Числа равны: каждое равно 2,89.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: сравнили сами числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn></mrow><annotation encoding="application/x-tex">-1{,}7</annotation></semantics></math> и 1,7, а не их квадраты. Квадрат отрицательного числа положителен.</p>
+    <p>Б: <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(-1{,}7)^2</annotation></semantics></math> спутали с <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mn>1,7</mn><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,7</mn><mo>⋅</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,89</mn></mrow><annotation encoding="application/x-tex">-1{,}7^2=-(1{,}7\cdot1{,}7)=-2{,}89</annotation></semantics></math>. В записи <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(-1{,}7)^2</annotation></semantics></math> в квадрат возводят число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,7</mn></mrow><annotation encoding="application/x-tex">-1{,}7</annotation></semantics></math> вместе со знаком.</p>
+    <p>В: квадрат спутали с удвоением: <math><semantics><mrow><mn>1,7</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>3,4</mn></mrow><annotation encoding="application/x-tex">1{,}7\cdot2=3{,}4</annotation></semantics></math>, а <math><semantics><mrow><mn>1,7</mn><mo>⋅</mo><mn>1,7</mn><mo>=</mo><mn>2,89</mn></mrow><annotation encoding="application/x-tex">1{,}7\cdot1{,}7=2{,}89</annotation></semantics></math>.</p>
+    <p>Д: квадрат суммы <math><semantics><mrow><mn>1</mn><mo>+</mo><mn>0,7</mn></mrow><annotation encoding="application/x-tex">1+0{,}7</annotation></semantics></math> сосчитали как <math><semantics><mrow><msup><mn>1</mn><mn>2</mn></msup><mo>+</mo><msup><mn>0,7</mn><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>+</mo><mn>0,49</mn><mo>=</mo><mn>1,49</mn></mrow><annotation encoding="application/x-tex">1^2+0{,}7^2=1+0{,}49=1{,}49</annotation></semantics></math>. Так нельзя: <math><semantics><mrow><mn>1,7</mn><mo>⋅</mo><mn>1,7</mn><mo>=</mo><mn>2,89</mn></mrow><annotation encoding="application/x-tex">1{,}7\cdot1{,}7=2{,}89</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 1
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'square-sign-compare'

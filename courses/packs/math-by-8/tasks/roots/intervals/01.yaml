@@ -1,0 +1,50 @@
+status: active
+question:
+  text: |
+    Как называется промежуток [−14; 2,8)?
+  html: |
+    <p>Как называется промежуток <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>2,8</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-14;\,2{,}8)</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Отрезок
+  - id: 2
+    text: Интервал
+  - id: 3
+    text: Полуинтервал
+    correct: true
+  - id: 4
+    text: Числовой луч
+  - id: 5
+    text: Открытый числовой луч
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Посмотри, сколько у промежутка конечных границ и какие у них скобки.
+  theory:
+  - math-by-8:roots:intervals:theory
+explanation:
+  text: |
+    У промежутка две конечные границы. Квадратная скобка включает −14, а круглая скобка исключает 2,8.
+
+    Промежуток между двумя числами, в который входит только один конец, называется полуинтервалом.
+
+    Ответ: В. Полуинтервал.
+  html: |
+    <p>У промежутка две конечные границы. Квадратная скобка включает <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math>, а круглая скобка исключает <math><semantics><mn>2,8</mn><annotation encoding="application/x-tex">2{,}8</annotation></semantics></math>.</p>
+    <p>Промежуток между двумя числами, в который входит только один конец, называется полуинтервалом.</p>
+    <p>Ответ: В. Полуинтервал.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: intervals
+    type: interval-name
+  number: 238

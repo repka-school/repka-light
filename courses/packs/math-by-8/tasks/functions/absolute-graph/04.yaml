@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Выбери все точки, которые лежат на графике y = |x|.
+  html: |
+    <p>Выбери все точки, которые лежат на графике <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: (−6,8; 6,8)
+    correct: true
+  - id: 2
+    text: (5,4; −5,4)
+  - id: 3
+    text: (−7,2; 2,7)
+  - id: 4
+    text: (8,6; 8,6)
+    correct: true
+  - id: 5
+    text: (−9,5; −9,5)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: absolute-value
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory
+  hint:
+    text: В каждой паре сравни вторую координату с модулем первой.
+explanation:
+  text: |
+    А. |−6,8| = 6,8. Ордината совпадает с модулем абсциссы, точка лежит на левом луче.
+
+    Б. |5,4| = 5,4. Вторая координата −5,4 отрицательна, точка ниже графика.
+
+    В. |−7,2| = 7,2. Ордината 2,7 меньше, точка ниже графика.
+
+    Г. |8,6| = 8,6. Точка лежит на правом луче.
+
+    Д. |−9,5| = 9,5. Ордината −9,5 не подходит, хотя координаты и равны.
+
+    Ответ: А, Г. (−6,8; 6,8); (8,6; 8,6).
+  html: |
+    <p>А. <math><semantics><mrow><mi>|</mi><mo>−</mo><mn>6,8</mn><mi>|</mi><mo>=</mo><mn>6,8</mn></mrow><annotation encoding="application/x-tex">|-6{,}8|=6{,}8</annotation></semantics></math>. Ордината совпадает с модулем абсциссы, точка лежит на левом луче.</p>
+    <p>Б. <math><semantics><mrow><mi>|</mi><mn>5,4</mn><mi>|</mi><mo>=</mo><mn>5,4</mn></mrow><annotation encoding="application/x-tex">|5{,}4|=5{,}4</annotation></semantics></math>. Вторая координата <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5,4</mn></mrow><annotation encoding="application/x-tex">-5{,}4</annotation></semantics></math> отрицательна, точка ниже графика.</p>
+    <p>В. <math><semantics><mrow><mi>|</mi><mo>−</mo><mn>7,2</mn><mi>|</mi><mo>=</mo><mn>7,2</mn></mrow><annotation encoding="application/x-tex">|-7{,}2|=7{,}2</annotation></semantics></math>. Ордината <math><semantics><mn>2,7</mn><annotation encoding="application/x-tex">2{,}7</annotation></semantics></math> меньше, точка ниже графика.</p>
+    <p>Г. <math><semantics><mrow><mi>|</mi><mn>8,6</mn><mi>|</mi><mo>=</mo><mn>8,6</mn></mrow><annotation encoding="application/x-tex">|8{,}6|=8{,}6</annotation></semantics></math>. Точка лежит на правом луче.</p>
+    <p>Д. <math><semantics><mrow><mi>|</mi><mo>−</mo><mn>9,5</mn><mi>|</mi><mo>=</mo><mn>9,5</mn></mrow><annotation encoding="application/x-tex">|-9{,}5|=9{,}5</annotation></semantics></math>. Ордината <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9,5</mn></mrow><annotation encoding="application/x-tex">-9{,}5</annotation></semantics></math> не подходит, хотя координаты и равны.</p>
+    <p>Ответ: А, Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6,8</mn><mo separator="true">;</mo><mn>6,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-6{,}8;6{,}8)</annotation></semantics></math>; <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8,6</mn><mo separator="true">;</mo><mn>8,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(8{,}6;8{,}6)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-point-membership
+  number: 79

@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Квадрат числа равен произведению этого же числа и числа −23. Какие числа обладают таким свойством?
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        лишь −23
+    - id: 2
+      text: >-
+        0; 23
+    - id: 3
+      text: >-
+        −1/23; 0
+    - id: 4
+      text: >-
+        лишь 0
+    - id: 5
+      text: >-
+        −23; 0
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: factoring
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory-model
+  hint:
+    text: >-
+      Запиши квадрат числа и указанное произведение с помощью одной буквы.
+explanation:
+  text: |
+    Обозначим искомое число через x. По условию x² = −23x
+
+    x² + 23x = 0
+
+    Вынесем x за скобки: x(x + 23) = 0
+
+    x = 0 или x + 23 = 0
+
+    x₁ = 0
+
+    x₂ = −23
+
+    Ответ: Д. −23; 0.
+
+    Проверка: (−23)² = 529 и −23 · (−23) = 529; 0² = 0 и −23 · 0 = 0.
+  html: |
+    <p>Обозначим искомое число через <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. По условию <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">x^2=-23x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>23</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+23x=0</annotation></semantics></math></p>
+    <p>Вынесем <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> за скобки: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(x+23)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>23</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x+23=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x_1=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">x_2=-23</annotation></semantics></math></p>
+    <p>Ответ: Д. −23; 0.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>529</mn></mrow><annotation encoding="application/x-tex">(-23)^2=529</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>529</mn></mrow><annotation encoding="application/x-tex">-23\cdot(-23)=529</annotation></semantics></math>; <math><semantics><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0^2=0</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo>⋅</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-23\cdot0=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 21
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'square-multiple-model'

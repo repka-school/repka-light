@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Даны числа a = 3,418³ и b = 3,4179³. Какое утверждение об их сравнении верно?
+  html: |
+    <p>Даны числа <math><semantics><mrow><mi>a</mi><mo>=</mo><msup><mn>3,418</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">a=3{,}418^3</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>=</mo><msup><mn>3,4179</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">b=3{,}4179^3</annotation></semantics></math>. Какое утверждение об их сравнении верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        a < b, у второй дроби больше знаков.
+    - id: 2
+      text: >-
+        a = b, аргументы совпадают после округления.
+    - id: 3
+      text: >-
+        a > b, функция y = x³ возрастает.
+      correct: true
+    - id: 4
+      text: >-
+        a < b, функция y = x³ убывает.
+    - id: 5
+      text: >-
+        a > b, куб возрастает только при x > 0.
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-properties
+  - subject: math
+    concept: rational-numbers
+learning:
+  theory:
+    - math-by-8:functions:cube:theory-properties
+  hint:
+    text: >-
+      Припиши нуль справа к дроби с более короткой записью.
+explanation:
+  text: |
+    Допишем нуль справа у первой дроби: 3,418 = 3,4180. Сравним тысячные: у первой дроби это 8, а у второй — 7. Поэтому 3,418 > 3,4179.
+
+    Функция y = x³ возрастает: большему аргументу соответствует большее значение. Значит, a > b.
+
+    Ответ: В. a > b, функция y = x³ возрастает.
+
+    Ошибки в других вариантах.
+
+    А: дроби сравнивают по первому различающемуся разряду. Длина записи сама по себе ничего не говорит о значении дроби.
+
+    Б: округление может дать одинаковый результат у разных чисел. В условии даны точные значения.
+
+    Г: при увеличении положительного аргумента его куб растёт.
+
+    Д: знак верен, но куб возрастает и при отрицательных аргументах. Например, −3 < −2 и (−3)³ = −27 < −8 = (−2)³.
+  html: |
+    <p>Допишем нуль справа у первой дроби: <math><semantics><mrow><mn>3,418</mn><mo>=</mo><mn>3,4180</mn></mrow><annotation encoding="application/x-tex">3{,}418=3{,}4180</annotation></semantics></math>. Сравним тысячные: у первой дроби это <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>, а у второй — <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>. Поэтому <math><semantics><mrow><mn>3,418</mn><mo>&gt;</mo><mn>3,4179</mn></mrow><annotation encoding="application/x-tex">3{,}418&gt;3{,}4179</annotation></semantics></math>.</p>
+    <p>Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math> возрастает: большему аргументу соответствует большее значение. Значит, <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a&gt;b</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a&gt;b</annotation></semantics></math>, функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math> возрастает.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: дроби сравнивают по первому различающемуся разряду. Длина записи сама по себе ничего не говорит о значении дроби.</p>
+    <p>Б: округление может дать одинаковый результат у разных чисел. В условии даны точные значения.</p>
+    <p>Г: при увеличении положительного аргумента его куб растёт.</p>
+    <p>Д: знак верен, но куб возрастает и при отрицательных аргументах. Например, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-3&lt;-2</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">(-3)^3=-27&lt;-8=(-2)^3</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 40
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-compare

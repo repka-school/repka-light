@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Найди пересечение луча (−∞; 1,8] и интервала (0,6; 3).
+  html: '<p>Найди пересечение луча <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>1,8</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,1{,}8]</annotation></semantics></math> и интервала <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,6</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0{,}6;\,3)</annotation></semantics></math>.</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[0,6; 1,8]'
+  - id: 2
+    text: (−∞; 3)
+  - id: 3
+    text: (0,6; 3)
+  - id: 4
+    text: (0,6; 1,8)
+  - id: 5
+    text: (0,6; 1,8]
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Нарисуй луч и посмотри, какую часть интервала он покрывает.
+  theory:
+  - math-by-8:roots:interval-operations:theory
+explanation:
+  text: |
+    Отметим луч над осью, а интервал под ней.
+
+    Луч идёт влево от закрашенной точки 1,8. Интервал отмечен между пустыми кружками 0,6 и 3. На оси выделен их общий участок.
+
+    Число 0,6 исключено из интервала, поэтому общая часть начинается с пустого кружка. Верхнюю границу задаёт луч: он заканчивается в 1,8 и включает это число. В интервале 1,8 лежит между концами.
+
+    Ответ: Д. (0,6; 1,8].
+  html: '<p>Отметим луч над осью, а интервал под ней.</p>
+
+    <p><img src="images/roots-interval-operations-02-solution.png" alt="Луч идёт влево от закрашенной точки 1,8. Интервал отмечен между пустыми кружками 0,6 и 3.
+    На оси выделен их общий участок."></p>
+
+    <p>Число <math><semantics><mn>0,6</mn><annotation encoding="application/x-tex">0{,}6</annotation></semantics></math> исключено из интервала, поэтому общая часть начинается с пустого кружка. Верхнюю границу задаёт луч: он заканчивается в <math><semantics><mn>1,8</mn><annotation encoding="application/x-tex">1{,}8</annotation></semantics></math> и включает это
+    число. В интервале <math><semantics><mn>1,8</mn><annotation encoding="application/x-tex">1{,}8</annotation></semantics></math> лежит между концами.</p>
+
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>0,6</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>1,8</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(0{,}6;\,1{,}8]</annotation></semantics></math>.</p>
+
+    '
+  images:
+  - file: images/roots-interval-operations-02-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: interval-intersection
+  number: 254

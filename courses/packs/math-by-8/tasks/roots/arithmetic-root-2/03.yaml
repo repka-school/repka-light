@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √625 − √49.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><mn>625</mn></msqrt><mo>−</mo><msqrt><mn>49</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{625}-\sqrt{49}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        18
+      correct: true
+    - id: 2
+      text: >-
+        24
+    - id: 3
+      text: >-
+        32
+    - id: 4
+      text: >-
+        576
+    - id: 5
+      text: >-
+        288
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Сначала найди значение каждого корня, а потом вычитай.
+explanation:
+  text: |
+    Сначала найдём значение каждого корня.
+
+    √625 = 25, так как 25 ≥ 0 и 25² = 625.
+
+    √49 = 7, так как 7 ≥ 0 и 7² = 49.
+
+    √625 − √49 = 25 − 7 = 18
+
+    Ответ: А. 18.
+  html: |
+    <p>Сначала найдём значение каждого корня.</p>
+    <p><math><semantics><mrow><msqrt><mn>625</mn></msqrt><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">\sqrt{625}=25</annotation></semantics></math>, так как <math><semantics><mrow><mn>25</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">25\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>25</mn><mn>2</mn></msup><mo>=</mo><mn>625</mn></mrow><annotation encoding="application/x-tex">25^2=625</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{49}=7</annotation></semantics></math>, так как <math><semantics><mrow><mn>7</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">7^2=49</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mn>625</mn></msqrt><mo>−</mo><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>25</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">\sqrt{625}-\sqrt{49}=25-7=18</annotation></semantics></math></p>
+    <p>Ответ: А. 18.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 33
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-2'
+    type: 'root-sum-simple'

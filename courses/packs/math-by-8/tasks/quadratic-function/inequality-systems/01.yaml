@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    На рисунке показаны две системы. В каждой паре осей отмечены решения первого и второго неравенств. В каком примере у системы ровно одно решение и почему?
+
+    Первый пример: на оси I отрезок от a до b, на оси II отрезок от b до c, все концы закрашены. Второй пример: на оси I от a до b оба конца пустые, на оси II от b до c оба конца закрашены. Во всех строках a левее b, а b левее c.
+  html: '<p>На рисунке показаны две системы. В каждой паре осей отмечены решения первого и второго неравенств. В каком примере у системы ровно одно решение и почему?</p>
+
+    <p><img src="images/inequality-systems-01-question.png" alt="Первый пример: на оси I отрезок от a до b, на оси II отрезок от b до c, все концы закрашены. Второй пример: на оси I от a до b оба конца пустые, на оси II от b до c оба конца закрашены. Во всех строках a левее b, а b левее c."></p>'
+  images:
+  - file: images/inequality-systems-01-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: 'В обоих примерах: одинаковой подписи у концов достаточно.'
+  - id: 2
+    text: 'Во втором примере: одного закрашенного конца достаточно.'
+  - id: 3
+    text: 'В первом примере: оба промежутка включают общий конец.'
+    correct: true
+  - id: 4
+    text: 'Ни в одном: промежутки должны наложиться на участке оси.'
+  - id: 5
+    text: 'Ни в одном: промежутки должны совпасть целиком.'
+explanation:
+  text: |
+    В каждой паре осей промежутки подходят к b с разных сторон. В первом примере оба кружка в b закрашены. Значит, подходит ровно одно число — b.
+
+    Ошибки в других вариантах.
+
+    А: во втором примере одинаковые подписи обозначают одну координату, но в верхней строке кружок пустой.
+
+    Б: нижняя строка второго примера включает b, а верхняя исключает.
+
+    Г: отрезки могут иметь одну общую точку, даже если у них нет общего участка положительной длины.
+
+    Д: в первом примере внешние концы a и c различны, но оба отрезка включают точку соприкосновения b. Во втором примере концы тоже соприкасаются, но b входит только в один промежуток.
+
+    Ответ: В. В первом примере: оба промежутка включают общий конец.
+
+    Проверка: число левее b не входит во второй отрезок первого примера, а число правее b — в первый. Других общих точек нет.
+  html: '<p>В каждой паре осей промежутки подходят к <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> с разных сторон. В первом примере оба кружка в <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> закрашены. Значит, подходит ровно одно число — <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.</p>
+
+    <p>Ошибки в других вариантах.</p>
+
+    <p>А: во втором примере одинаковые подписи обозначают одну координату, но в верхней строке кружок пустой.</p>
+
+    <p>Б: нижняя строка второго примера включает <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, а верхняя исключает.</p>
+
+    <p>Г: отрезки могут иметь одну общую точку, даже если у них нет общего участка положительной длины.</p>
+
+    <p>Д: в первом примере внешние концы <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> различны, но оба отрезка включают точку соприкосновения <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>. Во втором примере концы тоже соприкасаются, но <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> входит только в один промежуток.</p>
+
+    <p>Ответ: В. В первом примере: оба промежутка включают общий конец.</p>
+
+    <p>Проверка: число левее <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> не входит во второй отрезок первого примера, а число правее <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> — в первый. Других общих точек нет.</p>'
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems:theory
+  hint:
+    text: Сравни кружки у точки, в которой встречаются промежутки каждой пары.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems
+    type: possible-intersection
+  number: 186

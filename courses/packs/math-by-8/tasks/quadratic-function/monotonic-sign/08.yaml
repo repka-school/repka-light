@@ -1,0 +1,58 @@
+status: active
+question:
+  text: |
+    Найди наибольший промежуток возрастания функции y = −3(x − 1,5)² + 6.
+  html: |
+    <p>Найди наибольший промежуток возрастания функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=-3(x-1{,}5)^2+6</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−∞; 1,5]
+    correct: true
+  - id: 2
+    text: '[1,5; +∞)'
+  - id: 3
+    text: (−∞; −1,5]
+  - id: 4
+    text: (−∞; 6]
+  - id: 5
+    text: '[−3; +∞)'
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:shifts:theory-vertex
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  hint:
+    text: При каком аргументе квадрат обращается в нуль? На какой ветви график поднимается при движении слева направо?
+explanation:
+  text: |
+    Квадрат равен нулю при x = 1,5. Это абсцисса вершины.
+
+    Коэффициент −3 отрицателен, поэтому ветви идут вниз. Слева значения растут вплоть до вершины, а справа убывают.
+
+    До отметки 1,5 жирная стрелка идёт вверх, после неё тонкая стрелка идёт вниз.
+
+    Ответ: А. (−∞; 1,5].
+  html: |
+    <p>Квадрат равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">x=1{,}5</annotation></semantics></math>. Это абсцисса вершины.</p>
+    <p>Коэффициент <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> отрицателен, поэтому ветви идут вниз. Слева значения растут вплоть до вершины, а справа убывают.</p>
+    <p><img src="images/monotonic-sign-08-solution.png" alt="До отметки 1,5 жирная стрелка идёт вверх, после неё тонкая стрелка идёт вниз."></p>
+    <p><strong>Ответ:</strong> А. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>1,5</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;1{,}5]</annotation></semantics></math>.</p>
+  images:
+  - file: images/monotonic-sign-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: formula-monotonicity
+  number: 103

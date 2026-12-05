@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(106² − 90²).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><msup><mn>106</mn><mn>2</mn></msup><mo>−</mo><msup><mn>90</mn><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{106^2-90^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        16
+    - id: 2
+      text: >-
+        14
+    - id: 3
+      text: >-
+        3136
+    - id: 4
+      text: >-
+        56
+      correct: true
+    - id: 5
+      text: >-
+        224
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  hint:
+    text: >-
+      Не возводи числа в квадрат. Запиши разность квадратов как произведение разности и суммы чисел.
+explanation:
+  text: |
+    Под корнем разность квадратов. Разложим её на множители:
+
+    106² − 90² = (106 − 90)(106 + 90) =
+
+    = 16 · 196
+
+    Оба множителя — квадраты: 16 = 4² и 196 = 14². Они положительны, поэтому корень из произведения равен произведению корней:
+
+    √(106² − 90²) = √(16 · 196) =
+
+    = √16 · √196 = 4 · 14 = 56
+
+    Ответ: Г. 56.
+  html: |
+    <p>Под корнем разность квадратов. Разложим её на множители:</p>
+    <p><math><semantics><mrow><msup><mn>106</mn><mn>2</mn></msup><mo>−</mo><msup><mn>90</mn><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>106</mn><mo>−</mo><mn>90</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>106</mn><mo>+</mo><mn>90</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">106^2-90^2=(106-90)(106+90)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>16</mn><mo>⋅</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">=16\cdot196</annotation></semantics></math></p>
+    <p>Оба множителя — квадраты: <math><semantics><mrow><mn>16</mn><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">16=4^2</annotation></semantics></math> и <math><semantics><mrow><mn>196</mn><mo>=</mo><msup><mn>14</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">196=14^2</annotation></semantics></math>. Они положительны, поэтому корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><msqrt><mrow><msup><mn>106</mn><mn>2</mn></msup><mo>−</mo><msup><mn>90</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>16</mn><mo>⋅</mo><mn>196</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{106^2-90^2}=\sqrt{16\cdot196}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>16</mn></msqrt><mo>⋅</mo><msqrt><mn>196</mn></msqrt><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>14</mn><mo>=</mo><mn>56</mn></mrow><annotation encoding="application/x-tex">=\sqrt{16}\cdot\sqrt{196}=4\cdot14=56</annotation></semantics></math></p>
+    <p>Ответ: Г. 56.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 85
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'root-diff-squares'

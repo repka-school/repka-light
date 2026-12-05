@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Реши неравенство 7x² − 56x < 0.
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>56</mn><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7x^2-56x&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [0; 8]
+  - id: 2
+    text: x ∈ (−∞; 0) ∪ (8; +∞)
+  - id: 3
+    text: x ∈ (0; 8)
+    correct: true
+  - id: 4
+    text: x ∈ (−∞; 8)
+  - id: 5
+    text: x ∈ (0; 56)
+explanation:
+  text: |
+    Найдём нули левой части, вынеся общий множитель:
+
+    7x² − 56x = 7x(x − 8)
+
+    7x(x − 8) = 0
+
+    x = 0 или x − 8 = 0
+
+    x₁ = 0
+
+    x₂ = 8
+
+    Коэффициент при x² положителен, поэтому ветви направлены вверх. Между нулями парабола ниже оси, а в самих нулях строгое неравенство не выполняется.
+
+    Между пустыми точками 0 и 8 проведена штриховка. Над этим промежутком стоит минус, слева и справа — плюсы.
+
+    0 < x < 8
+
+    Ответ: В. x ∈ (0; 8).
+
+    Проверка: при x = 4 левая часть равна 7 · 4² − 56 · 4 = 112 − 224 = −112 < 0.
+  html: |
+    <p>Найдём нули левой части, вынеся общий множитель:</p>
+    <p><math><semantics><mrow><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>56</mn><mi>x</mi><mo>=</mo><mn>7</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">7x^2-56x=7x(x-8)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>7</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7x(x-8)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>8</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x-8=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x_1=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x_2=8</annotation></semantics></math></p>
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> положителен, поэтому ветви направлены вверх. Между нулями парабола ниже оси, а в самих нулях строгое неравенство не выполняется.</p>
+    <p><img src="images/quadratic-inequalities-08-solution.png" alt="Между пустыми точками 0 и 8 проведена штриховка. Над этим промежутком стоит минус, слева и справа — плюсы."></p>
+    <p><math><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">0&lt;x&lt;8</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(0;8)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> левая часть равна <math><semantics><mrow><mn>7</mn><mo>⋅</mo><msup><mn>4</mn><mn>2</mn></msup><mo>−</mo><mn>56</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>112</mn><mo>−</mo><mn>224</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>112</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7\cdot4^2-56\cdot4=112-224=-112&lt;0</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-inequalities-08-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: factoring
+learning:
+  theory:
+  - math-by-8:quadratic-equations:incomplete:theory-roots
+  - math-by-8:quadratic-function:quadratic-inequalities:theory-roots
+  hint:
+    text: Вынеси общий множитель из левой части.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: quadratic-inequalities
+    type: factor-variable
+  number: 145

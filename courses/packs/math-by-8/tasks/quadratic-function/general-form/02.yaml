@@ -1,0 +1,126 @@
+status: active
+question:
+  text: |
+    Выбери все квадратичные функции.
+  html: |
+    <p>Выбери все квадратичные функции.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = (x − 3)(2x + 1)
+      correct: true
+    - id: 2
+      text: >-
+        y = (x − 1)(x + 6) − x²
+    - id: 3
+      text: >-
+        y = 4x(x − 2)
+      correct: true
+    - id: 4
+      text: >-
+        y = (x + 1) + (2x − 5)
+    - id: 5
+      text: >-
+        y = (3 − x)(x + 2)
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: polynomials
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory
+  hint:
+    text: >-
+      В каждой формуле раскрой скобки и приведи подобные слагаемые. Затем посмотри, осталось ли слагаемое с квадратом аргумента.
+explanation:
+  text: |
+    Раскроем скобки в каждой формуле и приведём подобные слагаемые. Функция квадратичная, если после этого коэффициент при x² не равен нулю.
+
+    А:
+
+    (x − 3)(2x + 1) =
+
+    = 2x² + x − 6x − 3 =
+
+    = 2x² − 5x − 3
+
+    Здесь a = 2 ≠ 0, функция квадратичная.
+
+    Б:
+
+    (x − 1)(x + 6) − x² =
+
+    = x² + 6x − x − 6 − x² =
+
+    = 5x − 6
+
+    Слагаемые x² и −x² уничтожились, a = 0: функция линейная, а не квадратичная.
+
+    В:
+
+    4x(x − 2) = 4x² − 8x
+
+    Здесь a = 4 ≠ 0, функция квадратичная. Свободный член равен нулю, так может быть.
+
+    Г:
+
+    (x + 1) + (2x − 5) =
+
+    = x + 1 + 2x − 5 =
+
+    = 3x − 4
+
+    Скобки здесь складываются, а не перемножаются, и слагаемого с x² нет: функция линейная.
+
+    Д:
+
+    (3 − x)(x + 2) =
+
+    = 3x + 6 − x² − 2x =
+
+    = −x² + x + 6
+
+    Здесь a = −1 ≠ 0, функция квадратичная.
+
+    Ответ: А, В, Д.
+  html: |
+    <p>Раскроем скобки в каждой формуле и приведём подобные слагаемые. Функция квадратичная, если после этого коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> не равен нулю.</p>
+    <p>А:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(x-3)(2x+1)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=2x^2+x-6x-3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">=2x^2-5x-3</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=2\ne0</annotation></semantics></math>, функция квадратичная.</p>
+    <p>Б:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(x-1)(x+6)-x^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>−</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=x^2+6x-x-6-x^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=5x-6</annotation></semantics></math></p>
+    <p>Слагаемые <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-x^2</annotation></semantics></math> уничтожились, <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>: функция линейная, а не квадратичная.</p>
+    <p>В:</p>
+    <p><math><semantics><mrow><mn>4</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">4x(x-2)=4x^2-8x</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>4</mn><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=4\ne0</annotation></semantics></math>, функция квадратичная. Свободный член равен нулю, так может быть.</p>
+    <p>Г:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(x+1)+(2x-5)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>5</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=x+1+2x-5=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">=3x-4</annotation></semantics></math></p>
+    <p>Скобки здесь складываются, а не перемножаются, и слагаемого с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> нет: функция линейная.</p>
+    <p>Д:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(3-x)(x+2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">=3x+6-x^2-2x=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=-x^2+x+6</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=-1\ne0</annotation></semantics></math>, функция квадратичная.</p>
+    <p>Ответ: А, В, Д.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 33
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'recognize-quadratic'

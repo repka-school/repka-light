@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Пусть f(x) = |x|, a = f(−2,6) и b = f(2,35). Выбери верное сравнение a и b с правильным обоснованием.
+  html: |
+    <p>Пусть <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">f(x)=|x|</annotation></semantics></math>, <math><semantics><mrow><mi>a</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">a=f(-2{,}6)</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,35</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">b=f(2{,}35)</annotation></semantics></math>. Выбери верное сравнение <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> с правильным обоснованием.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: a < b, так как −2,6 < 2,35
+  - id: 2
+    text: a > b, так как 2,6 > −2,35
+  - id: 3
+    text: a = b, так как 2 = 2
+  - id: 4
+    text: a > b, так как 26 > 2,35
+  - id: 5
+    text: a > b, так как 2,60 > 2,35
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory-values
+  hint:
+    text: Сравни расстояния до нуля по разрядам, начиная с целой части.
+explanation:
+  text: |
+    Сравним расстояния аргументов от нуля.
+
+    На числовой оси над отрезком от −2,6 до 0 указана длина 2,6, над отрезком от 0 до 2,35 — длина 2,35.
+
+    a = |−2,6| = 2,60, b = |2,35| = 2,35.
+
+    Целые части равны, а в разряде десятых 6 > 3.
+
+    Ответ: Д. a > b, так как 2,60 > 2,35.
+
+    Ошибки в других вариантах.
+
+    А: здесь сравнили аргументы. Чтобы найти a, нужно взять модуль первого аргумента.
+
+    Б: второму аргументу поменяли знак. Модуль положительного числа 2,35 равен самому числу.
+
+    В: равны только целые части. Дробные части у этих чисел различны.
+
+    Г: в числе 2,6 потеряли запятую. Число 26 в десять раз больше a.
+  html: |
+    <p>Сравним расстояния аргументов от нуля.</p>
+    <p><img src="images/absolute-graph-10-solution.png" alt="На числовой оси над отрезком от −2,6 до 0 указана длина 2,6, над отрезком от 0 до 2,35 — длина 2,35."></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mi>|</mi><mo>−</mo><mn>2,6</mn><mi>|</mi><mo>=</mo><mn>2,60</mn></mrow><annotation encoding="application/x-tex">a=|-2{,}6|=2{,}60</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>=</mo><mi>|</mi><mn>2,35</mn><mi>|</mi><mo>=</mo><mn>2,35</mn></mrow><annotation encoding="application/x-tex">b=|2{,}35|=2{,}35</annotation></semantics></math>.</p>
+    <p>Целые части равны, а в разряде десятых <math><semantics><mrow><mn>6</mn><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">6&gt;3</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a&gt;b</annotation></semantics></math>, так как <math><semantics><mrow><mn>2,60</mn><mo>&gt;</mo><mn>2,35</mn></mrow><annotation encoding="application/x-tex">2{,}60&gt;2{,}35</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: здесь сравнили аргументы. Чтобы найти <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, нужно взять модуль первого аргумента.</p>
+    <p>Б: второму аргументу поменяли знак. Модуль положительного числа <math><semantics><mn>2,35</mn><annotation encoding="application/x-tex">2{,}35</annotation></semantics></math> равен самому числу.</p>
+    <p>В: равны только целые части. Дробные части у этих чисел различны.</p>
+    <p>Г: в числе <math><semantics><mn>2,6</mn><annotation encoding="application/x-tex">2{,}6</annotation></semantics></math> потеряли запятую. Число <math><semantics><mn>26</mn><annotation encoding="application/x-tex">26</annotation></semantics></math> в десять раз больше <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+  images:
+  - file: images/absolute-graph-10-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-compare
+  number: 85

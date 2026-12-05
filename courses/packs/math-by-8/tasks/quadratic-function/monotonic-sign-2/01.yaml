@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Выбери все верные утверждения о значениях функции в отмеченных точках графика.
+
+    Шаг сетки по обеим осям — единица. Отмечено пять точек параболы. Первая точка на четыре клетки левее и на пять клеток выше начала координат. Вторая на горизонтальной оси, на три клетки левее начала. Третья на одну клетку левее начала и на четыре ниже. Четвёртая на вертикальной оси, на три клетки ниже начала. Пятая на одну клетку правее начала, на горизонтальной оси.
+  html: |
+    <p>Выбери все верные утверждения о значениях функции в отмеченных точках графика.</p>
+    <p><img src="images/monotonic-sign-2-01-question.png" alt="Шаг сетки по обеим осям — единица. Отмечено пять точек параболы. Первая точка на четыре клетки левее и на пять клеток выше начала координат. Вторая на горизонтальной оси, на три клетки левее начала. Третья на одну клетку левее начала и на четыре ниже. Четвёртая на вертикальной оси, на три клетки ниже начала. Пятая на одну клетку правее начала, на горизонтальной оси."></p>
+  images:
+  - file: images/monotonic-sign-2-01-question.png
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: При x = −4 значение положительно
+    correct: true
+  - id: 2
+    text: При x = −3 значение отрицательно
+  - id: 3
+    text: При x = −1 значение отрицательно
+    correct: true
+  - id: 4
+    text: При x = 0 значение равно нулю
+  - id: 5
+    text: При x = 1 значение равно нулю
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign-2:theory
+  hint:
+    text: Найди на горизонтальной оси указанную абсциссу и проследи по вертикали до точки параболы.
+explanation:
+  text: |
+    Сравним положение каждой отмеченной точки с горизонтальной осью.
+
+    А. При x = −4 точка выше горизонтальной оси, поэтому значение положительно.
+
+    В. При x = −1 точка ниже оси, поэтому значение отрицательно.
+
+    Д. При x = 1 точка на оси, поэтому значение равно нулю.
+
+    Ответ: А, В, Д.
+
+    Ошибки в других вариантах.
+
+    Б: при x = −3 точка на горизонтальной оси. Её ордината равна нулю.
+
+    Г: при x = 0 точка на вертикальной оси, ниже начала координат. Её ордината отрицательна.
+  html: |
+    <p>Сравним положение каждой отмеченной точки с горизонтальной осью.</p>
+    <p>А. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math> точка выше горизонтальной оси, поэтому значение положительно.</p>
+    <p>В. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> точка ниже оси, поэтому значение отрицательно.</p>
+    <p>Д. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> точка на оси, поэтому значение равно нулю.</p>
+    <p><strong>Ответ:</strong> А, В, Д.</p>
+    <p><strong>Ошибки в других вариантах.</strong></p>
+    <p>Б: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> точка на горизонтальной оси. Её ордината равна нулю.</p>
+    <p>Г: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> точка на вертикальной оси, ниже начала координат. Её ордината отрицательна.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: sign-at-graph-point
+  number: 111

@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Внеси множитель под знак корня: x√15, если x ≥ 0.
+  html: |
+    <p>Внеси множитель под знак корня: <math><semantics><mrow><mi>x</mi><msqrt><mn>15</mn></msqrt></mrow><annotation encoding="application/x-tex">x\sqrt{15}</annotation></semantics></math>, если <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −√(15x²)
+    - id: 2
+      text: >-
+        √(15x)
+    - id: 3
+      text: >-
+        √(225x²)
+    - id: 4
+      text: >-
+        √(15x²)
+      correct: true
+    - id: 5
+      text: >-
+        √(15 + x²)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Неотрицательное число — это корень из своего квадрата. Запиши множитель так и перемножь корни.
+explanation:
+  text: |
+    По условию x ≥ 0, поэтому множитель — корень из своего квадрата: x = √(x²).
+
+    x√15 = √(x²) · √15 =
+
+    = √(x² · 15) = √(15x²)
+
+    Ответ: Г. √(15x²).
+
+    Проверка: квадрат выражения (x√15)² = x² · 15 = 15x², а квадрат ответа (√(15x²))² = 15x². При x ≥ 0 выражение и ответ неотрицательны, и квадраты у них равны, значит, они равны.
+  html: |
+    <p>По условию <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math>, поэтому множитель — корень из своего квадрата: <math><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">x=\sqrt{x^2}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><msqrt><mn>15</mn></msqrt><mo>=</mo><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mn>15</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">x\sqrt{15}=\sqrt{x^2}\cdot\sqrt{15}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mn>15</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>15</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{x^2\cdot15}=\sqrt{15x^2}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><msqrt><mrow><mn>15</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{15x^2}</annotation></semantics></math>.</p>
+    <p>Проверка: квадрат выражения <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><msqrt><mn>15</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mn>15</mn><mo>=</mo><mn>15</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(x\sqrt{15})^2=x^2\cdot15=15x^2</annotation></semantics></math>, а квадрат ответа <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mn>15</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>15</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(\sqrt{15x^2})^2=15x^2</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math> выражение и ответ неотрицательны, и квадраты у них равны, значит, они равны.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 143
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'bring-in-sign'

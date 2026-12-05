@@ -1,0 +1,50 @@
+status: active
+question:
+  text: |
+    Как называется промежуток (−∞; −18)?
+  html: |
+    <p>Как называется промежуток <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,-18)</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Открытый числовой луч
+    correct: true
+  - id: 2
+    text: Полуинтервал
+  - id: 3
+    text: Интервал
+  - id: 4
+    text: Вся числовая прямая
+  - id: 5
+    text: Числовой луч с включённым концом
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Найди конечную границу и посмотри на скобку рядом с ней.
+  theory:
+  - math-by-8:roots:intervals:theory
+explanation:
+  text: |
+    Знак −∞ показывает, что промежуток продолжается без конца влево. Конечная граница всего одна: −18.
+
+    Круглая скобка исключает границу. Это открытый числовой луч.
+
+    Ответ: А. Открытый числовой луч.
+  html: |
+    <p>Знак <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">-\infty</annotation></semantics></math> показывает, что промежуток продолжается без конца влево. Конечная граница всего одна: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-18</annotation></semantics></math>.</p>
+    <p>Круглая скобка исключает границу. Это открытый числовой луч.</p>
+    <p>Ответ: А. Открытый числовой луч.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: intervals
+    type: interval-name
+  number: 239

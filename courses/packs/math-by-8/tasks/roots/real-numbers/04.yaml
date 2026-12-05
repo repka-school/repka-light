@@ -1,0 +1,50 @@
+status: active
+question:
+  text: |
+    Даны числа −31, 11/6 и 24. Среди множеств N, Z, Q, I, R найди наименьшее по включению, которое содержит все три числа.
+  html: |
+    <p>Даны числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">-31</annotation></semantics></math>, <math><semantics><mfrac><mn>11</mn><mn>6</mn></mfrac><annotation encoding="application/x-tex">\frac{11}{6}</annotation></semantics></math> и <math><semantics><mn>24</mn><annotation encoding="application/x-tex">24</annotation></semantics></math>. Среди множеств <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>, <math><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>, <math><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>, <math><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>, <math><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> найди наименьшее по включению, которое содержит все три числа.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Z
+  - id: 2
+    text: R
+  - id: 3
+    text: Q
+    correct: true
+  - id: 4
+    text: N
+  - id: 5
+    text: I
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: real-numbers
+learning:
+  hint:
+    text: Начни с дроби и определи, между какими целыми числами она лежит.
+  theory:
+  - math-by-8:roots:real-numbers:theory
+explanation:
+  text: |
+    1 < 11/6 < 2. Дробь рациональна и не является целым числом. Поэтому ни N, ни Z не содержат весь набор.
+
+    Остальные числа, −31 и 24, целые, поэтому тоже рациональны. Все три числа лежат в Q и в R. Из этих двух множеств меньшее по включению — Q.
+
+    Ответ: В. Q.
+  html: |
+    <p><math><semantics><mrow><mn>1</mn><mo>&lt;</mo><mfrac><mn>11</mn><mn>6</mn></mfrac><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1&lt;\frac{11}{6}&lt;2</annotation></semantics></math>. Дробь рациональна и не является целым числом. Поэтому ни <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>, ни <math><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math> не содержат весь набор.</p>
+    <p>Остальные числа, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">-31</annotation></semantics></math> и <math><semantics><mn>24</mn><annotation encoding="application/x-tex">24</annotation></semantics></math>, целые, поэтому тоже рациональны. Все три числа лежат в <math><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> и в <math><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>. Из этих двух множеств меньшее по включению — <math><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 217
+  extra:
+    topic: roots
+    lesson: real-numbers
+    type: common-set

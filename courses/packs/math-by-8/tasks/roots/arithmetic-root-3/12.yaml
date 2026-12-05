@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    Круглый пруд занимает площадь 379,94 м². Считай, что π = 3,14. Сколько метров бордюра нужно, чтобы обложить пруд по краю?
+  html: |
+    <p>Круглый пруд занимает площадь 379,94 м². Считай, что <math><semantics><mrow><mi>π</mi><mo>=</mo><mn>3,14</mn></mrow><annotation encoding="application/x-tex">\pi=3{,}14</annotation></semantics></math>. Сколько метров бордюра нужно, чтобы обложить пруд по краю?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        34,54 м
+    - id: 2
+      text: >-
+        138,16 м
+    - id: 3
+      text: >-
+        22 м
+    - id: 4
+      text: >-
+        759,88 м
+    - id: 5
+      text: >-
+        69,08 м
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: circles
+learning:
+  hint:
+    text: >-
+      Бордюр идёт по окружности. Чтобы найти её длину, нужен радиус: запиши площадь круга через радиус и найди сначала квадрат радиуса.
+explanation:
+  text: |
+    Пусть r м — радиус пруда. Площадь круга равна πr²:
+
+    3,14 · r² = 379,94
+
+    r² = 379,94 : 3,14 =
+
+    = 37 994 : 314 = 121
+
+    Деление проверим умножением: 314 · 121 = 314 · 100 + 314 · 21 = 31 400 + 6 594 = 37 994.
+
+    Радиус не бывает отрицательным. Так как 11 ≥ 0 и 11² = 121, то r = √121 = 11.
+
+    Бордюр идёт по окружности, её длина равна 2πr:
+
+    C = 2 · 3,14 · 11 =
+
+    = 6,28 · 11 = 69,08
+
+    Ответ: Д. 69,08 м.
+
+    Проверка: площадь 3,14 · 11² = 3,14 · 121 = 379,94 м².
+  html: |
+    <p>Пусть <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> м — радиус пруда. Площадь круга равна <math><semantics><mrow><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\pi r^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>3,14</mn><mo>⋅</mo><msup><mi>r</mi><mn>2</mn></msup><mo>=</mo><mn>379,94</mn></mrow><annotation encoding="application/x-tex">3{,}14\cdot r^2=379{,}94</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>r</mi><mn>2</mn></msup><mo>=</mo><mn>379,94</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>3,14</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">r^2=379{,}94:3{,}14=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>37</mn><mspace width="0.1667em"></mspace><mn>994</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>314</mn><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">=37\,994:314=121</annotation></semantics></math></p>
+    <p>Деление проверим умножением: <math><semantics><mrow><mn>314</mn><mo>⋅</mo><mn>121</mn><mo>=</mo><mn>314</mn><mo>⋅</mo><mn>100</mn><mo>+</mo><mn>314</mn><mo>⋅</mo><mn>21</mn><mo>=</mo><mn>31</mn><mspace width="0.1667em"></mspace><mn>400</mn><mo>+</mo><mn>6</mn><mspace width="0.1667em"></mspace><mn>594</mn><mo>=</mo><mn>37</mn><mspace width="0.1667em"></mspace><mn>994</mn></mrow><annotation encoding="application/x-tex">314\cdot121=314\cdot100+314\cdot21=31\,400+6\,594=37\,994</annotation></semantics></math>.</p>
+    <p>Радиус не бывает отрицательным. Так как <math><semantics><mrow><mn>11</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">11\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">11^2=121</annotation></semantics></math>, то <math><semantics><mrow><mi>r</mi><mo>=</mo><msqrt><mn>121</mn></msqrt><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">r=\sqrt{121}=11</annotation></semantics></math>.</p>
+    <p>Бордюр идёт по окружности, её длина равна <math><semantics><mrow><mn>2</mn><mi>π</mi><mi>r</mi></mrow><annotation encoding="application/x-tex">2\pi r</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>C</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>3,14</mn><mo>⋅</mo><mn>11</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">C=2\cdot3{,}14\cdot11=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>6,28</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>69,08</mn></mrow><annotation encoding="application/x-tex">=6{,}28\cdot11=69{,}08</annotation></semantics></math></p>
+    <p>Ответ: Д. 69,08 м.</p>
+    <p>Проверка: площадь <math><semantics><mrow><mn>3,14</mn><mo>⋅</mo><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>3,14</mn><mo>⋅</mo><mn>121</mn><mo>=</mo><mn>379,94</mn></mrow><annotation encoding="application/x-tex">3{,}14\cdot11^2=3{,}14\cdot121=379{,}94</annotation></semantics></math> м².</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 55
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'circle-radius-word'

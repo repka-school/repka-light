@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Сколько общих точек у графика y = |x| и прямой h на рисунке?
+
+    Два луча выходят из начала координат вверх. Штриховая прямая h горизонтальна и расположена ниже оси x.
+  html: |
+    <p>Сколько общих точек у графика <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> и прямой <math><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> на рисунке?</p>
+    <p><img src="images/absolute-graph-08-question.png" alt="Два луча выходят из начала координат вверх. Штриховая прямая h горизонтальна и расположена ниже оси x."></p>
+  images:
+  - file: images/absolute-graph-08-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Одна точка
+  - id: 2
+    text: Две точки
+  - id: 3
+    text: Общих точек нет
+    correct: true
+  - id: 4
+    text: Три точки
+  - id: 5
+    text: Все точки прямой
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory-values
+  hint:
+    text: Сравни знак ординат на прямой и на графике модуля.
+explanation:
+  text: |
+    На прямой h ординаты отрицательные.
+
+    На графике y = |x| ординаты неотрицательные, даже когда x < 0. Поэтому ни одна точка не принадлежит им обоим.
+
+    Ответ: В. Общих точек нет.
+  html: |
+    <p>На прямой <math><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> ординаты отрицательные.</p>
+    <p>На графике <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> ординаты неотрицательные, даже когда <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>. Поэтому ни одна точка не принадлежит им обоим.</p>
+    <p>Ответ: В. Общих точек нет.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-horizontal-count
+  number: 83

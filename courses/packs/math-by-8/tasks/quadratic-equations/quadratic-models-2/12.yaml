@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    В центре крышки размером 46 × 32 см вырезали прямоугольное окно. По всем четырём краям оставили рамку одинаковой ширины. Площадь рамки равна 432 см². Чему равна короткая сторона окна?
+
+    Крышка 46 см на 32 см, в её центре прямоугольное окно, вокруг окна рамка.
+  html: |-
+    <p>В центре крышки размером <math><semantics><mrow><mn>46</mn><mo>×</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">46 \times  32</annotation></semantics></math> см вырезали прямоугольное окно. По всем четырём краям оставили рамку одинаковой ширины. Площадь рамки равна 432 см². Чему равна короткая сторона окна?</p>
+    <p><img src="images/quadratic-models-2-frame-question.png" alt="Крышка 46 см на 32 см, в её центре прямоугольное окно, вокруг окна рамка."></p>
+  images:
+  - file: images/quadratic-models-2-frame-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      40 см
+  - id: 2
+    text: >-
+      29 см
+  - id: 3
+    text: >-
+      26 см
+    correct: true
+  - id: 4
+    text: >-
+      3 см
+  - id: 5
+    text: >-
+      38 см
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory-parts
+  hint:
+    text: |-
+      На сколько ширин рамки уменьшается каждая сторона крышки при переходе к окну? Что при этом происходит с разностью длины и ширины?
+explanation:
+  text: |
+    Пусть x см — короткая сторона окна.
+
+    Рамка укорачивает каждую сторону крышки на две свои ширины, поэтому стороны окна различаются на столько же, на сколько стороны крышки: 46 − 32 = 14 см. Длинная сторона окна равна (x + 14) см.
+
+    Ширина рамки отмечена у обоих концов каждой стороны крышки. Стороны окна подписаны x и x + 14.
+
+    Площадь окна — площадь крышки без рамки: 46 · 32 − 432 = 1472 − 432 = 1040 см². Значит, x(x + 14) = 1040
+
+    x² + 14x − 1040 = 0
+
+    D = 14² − 4 · 1 · (−1040) =
+
+    = 196 + 4160 = 4356 = 66²
+
+    x₁ = (−14 − 66)/2 = −40
+
+    x₂ = (−14 + 66)/2 = 26
+
+    Сторона окна положительна, поэтому x₁ не подходит.
+
+    Ответ: В. 26 см.
+
+    Проверка: окно 26 см на 26 + 14 = 40 см, рамка шириной (32 − 26)/2 = (46 − 40)/2 = 3 см, её площадь 1472 − 26 · 40 = 1472 − 1040 = 432 см².
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — короткая сторона окна.</p>
+    <p>Рамка укорачивает каждую сторону крышки на две свои ширины, поэтому стороны окна различаются на столько же, на сколько стороны крышки: <math><semantics><mrow><mn>46</mn><mo>−</mo><mn>32</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">46-32=14</annotation></semantics></math> см. Длинная сторона окна равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x+14)</annotation></semantics></math> см.</p>
+    <p><img src="images/quadratic-models-2-frame-solution.png" alt="Ширина рамки отмечена у обоих концов каждой стороны крышки. Стороны окна подписаны x и x + 14."></p>
+    <p>Площадь окна — площадь крышки без рамки: <math><semantics><mrow><mn>46</mn><mo>⋅</mo><mn>32</mn><mo>−</mo><mn>432</mn><mo>=</mo><mn>1472</mn><mo>−</mo><mn>432</mn><mo>=</mo><mn>1040</mn></mrow><annotation encoding="application/x-tex">46\cdot32-432=1472-432=1040</annotation></semantics></math> см². Значит, <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1040</mn></mrow><annotation encoding="application/x-tex">x(x+14)=1040</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>14</mn><mi>x</mi><mo>−</mo><mn>1040</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+14x-1040=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>14</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1040</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=14^2-4\cdot1\cdot(-1040)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>196</mn><mo>+</mo><mn>4160</mn><mo>=</mo><mn>4356</mn><mo>=</mo><msup><mn>66</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=196+4160=4356=66^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>14</mn><mo>−</mo><mn>66</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-14-66}{2}=-40</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>14</mn><mo>+</mo><mn>66</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-14+66}{2}=26</annotation></semantics></math></p>
+    <p>Сторона окна положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит.</p>
+    <p>Ответ: В. 26 см.</p>
+    <p>Проверка: окно 26 см на <math><semantics><mrow><mn>26</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">26+14=40</annotation></semantics></math> см, рамка шириной <math><semantics><mrow><mfrac><mrow><mn>32</mn><mo>−</mo><mn>26</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>46</mn><mo>−</mo><mn>40</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\frac{32-26}{2}=\frac{46-40}{2}=3</annotation></semantics></math> см, её площадь <math><semantics><mrow><mn>1472</mn><mo>−</mo><mn>26</mn><mo>⋅</mo><mn>40</mn><mo>=</mo><mn>1472</mn><mo>−</mo><mn>1040</mn><mo>=</mo><mn>432</mn></mrow><annotation encoding="application/x-tex">1472-26\cdot40=1472-1040=432</annotation></semantics></math> см².</p>
+  images:
+  - file: images/quadratic-models-2-frame-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: rectangular-frame
+  number: 136

@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств при a > −22.
+
+    15x + 62 ≤ 13x + 18 или x > a
+  html: |
+    <p>Реши совокупность неравенств при <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">a&gt;-22</annotation></semantics></math>.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>15</mn><mi>x</mi><mo>+</mo><mn>62</mn><mo>≤</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>18</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><mi>a</mi></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}15x+62\le13x+18\\x&gt;a\end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−∞; −22) ∪ (a; +∞)
+  - id: 2
+    text: >-
+      (−∞; −22] ∪ (a; +∞)
+    correct: true
+  - id: 3
+    text: >-
+      (−∞; −22] ∪ [a; +∞)
+  - id: 4
+    text: >-
+      (−∞; a] ∪ (−22; +∞)
+  - id: 5
+    text: >-
+      (−22; a]
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сравни параметр с концом луча, который задаёт первое неравенство.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-4:theory-parameter
+  - math-by-8:roots:linear-inequality-systems-4:theory
+explanation:
+  text: |
+    15x − 13x ≤ 18 − 62
+
+    2x ≤ −44
+
+    x ≤ −44/2 = −22
+
+    По условию a > −22, поэтому луч x > a начинается правее −22. Между лучами есть разрыв.
+
+    Сверху отмечены левый луч с закрашенным концом −22 и правый луч с пустым концом a. На нижней прямой выделены оба луча с разрывом между ними.
+
+    Берём объединение. Первый луч включает −22, второй исключает a.
+
+    Ответ: Б. (−∞; −22] ∪ (a; +∞).
+
+    Проверка: при a = −20 проверим x = −22:
+
+    15 · (−22) + 62 = −330 + 62 = −268
+
+    13 · (−22) + 18 = −286 + 18 = −268
+
+    Равенство допускается. Проверим второй конец x = −20:
+
+    15 · (−20) + 62 = −300 + 62 = −238
+
+    13 · (−20) + 18 = −260 + 18 = −242
+
+    Первое условие нарушено: −238 > −242. Во втором части равны. Строгий знак исключает −20.
+  html: |
+    <p><math><semantics><mrow><mn>15</mn><mi>x</mi><mo>−</mo><mn>13</mn><mi>x</mi><mo>≤</mo><mn>18</mn><mo>−</mo><mn>62</mn></mrow><annotation encoding="application/x-tex">15x-13x\le18-62</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">2x\le-44</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>44</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">x\le\dfrac{-44}{2}=-22</annotation></semantics></math></p>
+    <p>По условию <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">a&gt;-22</annotation></semantics></math>, поэтому луч <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x&gt;a</annotation></semantics></math> начинается правее <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">-22</annotation></semantics></math>. Между лучами есть разрыв.</p>
+    <p><img src="images/linear-inequality-systems-4-12-solution.png" alt="Сверху отмечены левый луч с закрашенным концом −22 и правый луч с пустым концом a. На нижней прямой выделены оба луча с разрывом между ними."></p>
+    <p>Берём объединение. Первый луч включает <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">-22</annotation></semantics></math>, второй исключает <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn><mo form="postfix" stretchy="false">]</mo><mo>∪</mo><mo form="prefix" stretchy="false">(</mo><mi>a</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;-22]\cup(a;+\infty)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">a=-20</annotation></semantics></math> проверим <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">x=-22</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>15</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>62</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>330</mn><mo>+</mo><mn>62</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>268</mn></mrow><annotation encoding="application/x-tex">15\cdot(-22)+62=-330+62=-268</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>13</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>18</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>286</mn><mo>+</mo><mn>18</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>268</mn></mrow><annotation encoding="application/x-tex">13\cdot(-22)+18=-286+18=-268</annotation></semantics></math></p>
+    <p>Равенство допускается. Проверим второй конец <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">x=-20</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>15</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>62</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>300</mn><mo>+</mo><mn>62</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>238</mn></mrow><annotation encoding="application/x-tex">15\cdot(-20)+62=-300+62=-238</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>13</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>18</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>260</mn><mo>+</mo><mn>18</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>242</mn></mrow><annotation encoding="application/x-tex">13\cdot(-20)+18=-260+18=-242</annotation></semantics></math></p>
+    <p>Первое условие нарушено: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>238</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>242</mn></mrow><annotation encoding="application/x-tex">-238&gt;-242</annotation></semantics></math>. Во втором части равны. Строгий знак исключает <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">-20</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-4-12-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+    type: parameter-solve
+  number: 318

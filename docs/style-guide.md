@@ -138,6 +138,20 @@ on the tag says the same as the colour.
 - **Covers** are 192px squares. Never draw one larger than 192px; give it room
   with a tinted panel or blob behind it instead.
 
+## The course list
+
+- **Shelves.** The courses not yet started stand on a shelf per subject, each
+  headed by an `h2` with the subject's name. The heading is left out when
+  there is one shelf and nothing started above it.
+- The catalog filters sit between the started courses and the shelves. Subject chips select the available grades. A compact two-handle slider shares the subject row where it fits, spans those grades and shows the selected interval beside the track. Both handles can meet to select one grade. A filter appears when there is more than one choice. The address keeps the subject and grades, for example `?subject=math&grade=7-9` or `?grade=8`.
+- **A group** (`.catalog-group`) is a card that opens into the course cards
+  of one pack: the covers of up to four of them as a 2×2 mosaic (left out on
+  a phone), the pack's title in the course-title size, the count and grades
+  as a meta chip, and the courses' titles in `--muted-foreground`. Opened,
+  its cards stand on `--muted`.
+- **The index page** names the subjects under the counts, each a link to
+  the list narrowed to it, when there is more than one.
+
 ## Programs
 
 A program is a plan of topics, so its pages reuse the course's pieces and
@@ -150,16 +164,14 @@ change what stands for progress.
 - **The ring of topics** (`.topic-ring`) stands where a course has its cover:
   one arc for each topic, with the number of topics in the middle, 136px on a
   card and 176px on the program's page. A planned topic, one without lessons,
-  is a hollow arc outlined in `--control-border`.
+  is a hollow arc outlined in `--control-border`. A topic with lessons has a solid arc in `--primary`.
 - **A topic** is a step of the numbered path, like a lesson. A planned one is
   dashed, step and row, on the page's own ground. Its section, «Алгебра» or
   «Геометрия», is told by a 40px drawing before the title (32px on a phone)
   and named under the title in `--type-xs` and `--muted-foreground`: the
   drawing only decorates, the word says the same. Its row opens to
   the points it covers: `--type-sm`, in two columns where two fit.
-- **«Уроков пока нет»** is said once on a page: in the quiet `--muted` panel
-  where a course has its progress, and in one line on the program's card.
-  Never write «скоро»: it is a promise.
+- Programs with lessons show their lesson count on the card and beside the first lesson link on the program page. A topic with lessons opens to a course link above its covered points. A program with no lessons shows «Уроков пока нет» on its card and in the quiet panel above its topics.
 
 ## Theory cards
 

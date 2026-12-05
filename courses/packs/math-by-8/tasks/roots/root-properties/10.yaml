@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(16/961).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>961</mn></mfrac></mstyle></msqrt><annotation encoding="application/x-tex">\sqrt{\dfrac{16}{961}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        4/31
+      correct: true
+    - id: 2
+      text: >-
+        4/961
+    - id: 3
+      text: >-
+        16/31
+    - id: 4
+      text: >-
+        8/31
+    - id: 5
+      text: >-
+        4/29
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Извлеки корень отдельно из числителя и из знаменателя.
+explanation:
+  text: |
+    Числитель неотрицателен, знаменатель положителен, поэтому корень из дроби равен корню из числителя, делённому на корень из знаменателя.
+
+    Число 961 оканчивается на 1, поэтому его корень оканчивается на 1 или на 9. Так как 30² = 900 < 961, а 32² = 1024 > 961, проверим 31.
+
+    √961 = 31, так как 31 ≥ 0 и 31² = 961.
+
+    √(16/961) = (√16)/√961 = 4/31
+
+    Ответ: А. 4/31.
+  html: |
+    <p>Числитель неотрицателен, знаменатель положителен, поэтому корень из дроби равен корню из числителя, делённому на корень из знаменателя.</p>
+    <p>Число 961 оканчивается на 1, поэтому его корень оканчивается на 1 или на 9. Так как <math><semantics><mrow><msup><mn>30</mn><mn>2</mn></msup><mo>=</mo><mn>900</mn><mo>&lt;</mo><mn>961</mn></mrow><annotation encoding="application/x-tex">30^2=900&lt;961</annotation></semantics></math>, а <math><semantics><mrow><msup><mn>32</mn><mn>2</mn></msup><mo>=</mo><mn>1024</mn><mo>&gt;</mo><mn>961</mn></mrow><annotation encoding="application/x-tex">32^2=1024&gt;961</annotation></semantics></math>, проверим 31.</p>
+    <p><math><semantics><mrow><msqrt><mn>961</mn></msqrt><mo>=</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">\sqrt{961}=31</annotation></semantics></math>, так как <math><semantics><mrow><mn>31</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">31\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>31</mn><mn>2</mn></msup><mo>=</mo><mn>961</mn></mrow><annotation encoding="application/x-tex">31^2=961</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>961</mn></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>16</mn></msqrt><msqrt><mn>961</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>31</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{16}{961}}=\dfrac{\sqrt{16}}{\sqrt{961}}=\dfrac{4}{31}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mfrac><mn>4</mn><mn>31</mn></mfrac><annotation encoding="application/x-tex">\frac{4}{31}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 66
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'root-of-quotient'

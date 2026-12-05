@@ -1,0 +1,55 @@
+kind: theory
+status: active
+question:
+  text: |
+    Что нужно прибавить к x² + 12x, чтобы получился квадрат суммы?
+
+    Квадрат со стороной x и площадью x². Справа к нему примыкает полоса 6 на x, снизу — такая же полоса; в каждой написано 6x. Угол 6 на 6 справа внизу обведён штрихом, в нём знак вопроса.
+
+    На рисунке 12x — площадь двух полос по 6x. Между ними не хватает квадрата со стороной 6, значит, нужно прибавить 6². В формуле (x + t)² = x² + 2tx + t² тот же размер находим по среднему члену: 2t = 12, значит, t = 6.
+
+    Тот же рисунок: угол 6 на 6 закрыт квадратом 6², и вся фигура стала квадратом со стороной x + 6.
+
+    Запомни: если к x² + px прибавить квадрат половины коэффициента p, получится квадрат двучлена: x² + px + (p/2)² = (x + p/2)².
+
+    Чтобы решить приведённое уравнение выделением квадрата:
+
+    1) Перенеси свободный член вправо.
+
+    2) Найди половину коэффициента при x. Прибавь её квадрат к обеим частям и запиши левую часть в виде квадрата двучлена.
+
+    3) Посмотри, чему равен квадрат. Если справа положительное число, перенеси его влево и разложи разность квадратов на множители. Если справа нуль, приравняй к нулю сам двучлен. Если справа отрицательное число, корней нет.
+
+    Например, решим уравнение x² + 12x + 32 = 0. После переноса получим x² + 12x = −32.
+
+    Прибавим 6² к обеим частям. Получим (x + 6)² = −32 + 36 = 4.
+
+    Число 4 равно 2², поэтому (x + 6)² − 2² = 0. По формуле разности квадратов получаем (x + 6 − 2)(x + 6 + 2) = 0. Множитель x + 8 равен нулю при x = −8, а множитель x + 4 равен нулю при x = −4.
+
+    Обрати внимание: если (x + 11)² = 0, то x + 11 = 0. В этом случае корень только один: x = −11.
+  html: |
+    <p>Что нужно прибавить к <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">x^2+12x</annotation></semantics></math>, чтобы получился квадрат суммы?</p>
+    <p><img src="images/reduced-square-question.png" alt="Квадрат со стороной x и площадью x². Справа к нему примыкает полоса 6 на x, снизу — такая же полоса; в каждой написано 6x. Угол 6 на 6 справа внизу обведён штрихом, в нём знак вопроса."></p>
+    <p>На рисунке <math><semantics><mrow><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">12x</annotation></semantics></math> — площадь двух полос по <math><semantics><mrow><mn>6</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">6x</annotation></semantics></math>. Между ними не хватает квадрата со стороной 6, значит, нужно прибавить <math><semantics><msup><mn>6</mn><mn>2</mn></msup><annotation encoding="application/x-tex">6^2</annotation></semantics></math>. В формуле <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>t</mi><mi>x</mi><mo>+</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(x+t)^2=x^2+2tx+t^2</annotation></semantics></math> тот же размер находим по среднему члену: <math><semantics><mrow><mn>2</mn><mi>t</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">2t=12</annotation></semantics></math>, значит, <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">t=6</annotation></semantics></math>.</p>
+    <p><img src="images/reduced-square-solution.png" alt="Тот же рисунок: угол 6 на 6 закрыт квадратом 6², и вся фигура стала квадратом со стороной x + 6."></p>
+    <p>Запомни: если к <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">x^2+px</annotation></semantics></math> прибавить квадрат половины коэффициента <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>, получится квадрат двучлена: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>x</mi><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mi>p</mi><mn>2</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mi>x</mi><mo>+</mo><mfrac><mi>p</mi><mn>2</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^2+px+\left(\frac{p}{2}\right)^2=\left(x+\frac{p}{2}\right)^2</annotation></semantics></math>.</p>
+    <p>Чтобы решить приведённое уравнение выделением квадрата:</p>
+    <p>1) Перенеси свободный член вправо.</p>
+    <p>2) Найди половину коэффициента при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Прибавь её квадрат к обеим частям и запиши левую часть в виде квадрата двучлена.</p>
+    <p>3) Посмотри, чему равен квадрат. Если справа положительное число, перенеси его влево и разложи разность квадратов на множители. Если справа нуль, приравняй к нулю сам двучлен. Если справа отрицательное число, корней нет.</p>
+    <p>Например, решим уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>32</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+12x+32=0</annotation></semantics></math>. После переноса получим <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">x^2+12x=-32</annotation></semantics></math>.</p>
+    <p>Прибавим <math><semantics><msup><mn>6</mn><mn>2</mn></msup><annotation encoding="application/x-tex">6^2</annotation></semantics></math> к обеим частям. Получим <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>32</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(x+6)^2=-32+36=4</annotation></semantics></math>.</p>
+    <p>Число 4 равно <math><semantics><msup><mn>2</mn><mn>2</mn></msup><annotation encoding="application/x-tex">2^2</annotation></semantics></math>, поэтому <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x+6)^2-2^2=0</annotation></semantics></math>. По формуле разности квадратов получаем <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x+6-2)(x+6+2)=0</annotation></semantics></math>. Множитель <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x+8</annotation></semantics></math> равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=-8</annotation></semantics></math>, а множитель <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x+4</annotation></semantics></math> равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math>.</p>
+    <p>Обрати внимание: если <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x+11)^2=0</annotation></semantics></math>, то <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>11</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x+11=0</annotation></semantics></math>. В этом случае корень только один: <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=-11</annotation></semantics></math>.</p>
+  images:
+  - file: images/reduced-square-question.png
+  - file: images/reduced-square-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'reduced'
+learning:
+  title: Как дополнить трёхчлен до квадрата
+  subject: math

@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств:
+
+    x < −12 или x ≤ 9
+  html: |
+    <p>Реши совокупность неравенств:</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><mn>9</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l} x&lt;-12 \\ x\le 9 \end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−∞; −12)
+  - id: 2
+    text: >-
+      (−∞; 9]
+    correct: true
+  - id: 3
+    text: >-
+      (−∞; 9)
+  - id: 4
+    text: >-
+      [9; +∞)
+  - id: 5
+    text: >-
+      [−12; 9]
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сравни, до какой точки доходит каждый левый луч.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-4:theory
+explanation:
+  text: |
+    Если число меньше −12, то оно меньше 9. Значит, весь первый луч входит во второй.
+
+    Сверху оба луча направлены влево. В точке −12 конец пустой, в точке 9 закрашен. На нижней прямой выделен луч влево с закрашенным концом 9.
+
+    В объединении остаётся больший луч. Его конец 9 входит по второму неравенству.
+
+    Ответ: Б. (−∞; 9].
+  html: |
+    <p>Если число меньше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">-12</annotation></semantics></math>, то оно меньше <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>. Значит, весь первый луч входит во второй.</p>
+    <p><img src="images/linear-inequality-systems-4-01-solution.png" alt="Сверху оба луча направлены влево. В точке −12 конец пустой, в точке 9 закрашен. На нижней прямой выделен луч влево с закрашенным концом 9."></p>
+    <p>В объединении остаётся больший луч. Его конец <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> входит по второму неравенству.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>9</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty; 9]</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-4-01-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+    type: simple-collection
+  number: 307

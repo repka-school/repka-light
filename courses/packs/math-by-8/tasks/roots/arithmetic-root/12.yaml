@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √7396.
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mn>7396</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7396}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        86
+      correct: true
+    - id: 2
+      text: >-
+        84
+    - id: 3
+      text: >-
+        76
+    - id: 4
+      text: >-
+        96
+    - id: 5
+      text: >-
+        83
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: estimation-rounding
+learning:
+  hint:
+    text: >-
+      Прикинь, между квадратами каких двух соседних круглых чисел лежит подкоренное число.
+explanation:
+  text: |
+    Прикинем десяток корня:
+
+    80² = 6400, 90² = 8100
+
+    6400 < 7396 < 8100, поэтому корень между 80 и 90.
+
+    Число 7396 оканчивается на 6. Квадрат оканчивается на 6, если число оканчивается на 4 или на 6, поэтому корень — 84 или 86.
+
+    Сравним подкоренное число с квадратом числа 85:
+
+    85² = (80 + 5)² =
+
+    = 6400 + 800 + 25 = 7225
+
+    7225 < 7396, поэтому корень больше 85, это 86.
+
+    86² = (80 + 6)² =
+
+    = 6400 + 960 + 36 = 7396
+
+    Так как 86 ≥ 0 и 86² = 7396, по определению √7396 = 86.
+
+    Ответ: А. 86.
+  html: |
+    <p>Прикинем десяток корня:</p>
+    <p><math><semantics><mrow><msup><mn>80</mn><mn>2</mn></msup><mo>=</mo><mn>6400</mn></mrow><annotation encoding="application/x-tex">80^2=6400</annotation></semantics></math>, <math><semantics><mrow><msup><mn>90</mn><mn>2</mn></msup><mo>=</mo><mn>8100</mn></mrow><annotation encoding="application/x-tex">90^2=8100</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>6400</mn><mo>&lt;</mo><mn>7396</mn><mo>&lt;</mo><mn>8100</mn></mrow><annotation encoding="application/x-tex">6400&lt;7396&lt;8100</annotation></semantics></math>, поэтому корень между 80 и 90.</p>
+    <p>Число 7396 оканчивается на 6. Квадрат оканчивается на 6, если число оканчивается на 4 или на 6, поэтому корень — 84 или 86.</p>
+    <p>Сравним подкоренное число с квадратом числа 85:</p>
+    <p><math><semantics><mrow><msup><mn>85</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>80</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">85^2=(80+5)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>6400</mn><mo>+</mo><mn>800</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>7225</mn></mrow><annotation encoding="application/x-tex">=6400+800+25=7225</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>7225</mn><mo>&lt;</mo><mn>7396</mn></mrow><annotation encoding="application/x-tex">7225&lt;7396</annotation></semantics></math>, поэтому корень больше 85, это 86.</p>
+    <p><math><semantics><mrow><msup><mn>86</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>80</mn><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">86^2=(80+6)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>6400</mn><mo>+</mo><mn>960</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>7396</mn></mrow><annotation encoding="application/x-tex">=6400+960+36=7396</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>86</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">86\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>86</mn><mn>2</mn></msup><mo>=</mo><mn>7396</mn></mrow><annotation encoding="application/x-tex">86^2=7396</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mn>7396</mn></msqrt><mo>=</mo><mn>86</mn></mrow><annotation encoding="application/x-tex">\sqrt{7396}=86</annotation></semantics></math>.</p>
+    <p>Ответ: А. 86.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 27
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'extract-root-large'

@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Реши уравнение −15x² − 135 = 0.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>135</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-15x^2-135=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −3; x = 3
+    - id: 2
+      text: >-
+        x = −3
+    - id: 3
+      text: >-
+        x = −9
+    - id: 4
+      text: >-
+        корней нет
+      correct: true
+    - id: 5
+      text: >-
+        x = −9; x = 9
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory-roots
+  hint:
+    text: >-
+      Вырази квадрат неизвестного и посмотри на знак полученного числа.
+explanation:
+  text: |
+    −15x² = 135
+
+    Разделим обе части на −15: x² = 135/(−15) = −9
+
+    Квадрат любого числа неотрицателен, а −9 < 0, поэтому корней нет.
+
+    Ответ: Г. Корней нет.
+
+    Проверка: при любом x слагаемое −15x² ≤ 0, поэтому −15x² − 135 ≤ −135, и левая часть в ноль не обращается.
+  html: |
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>135</mn></mrow><annotation encoding="application/x-tex">-15x^2=135</annotation></semantics></math></p>
+    <p>Разделим обе части на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-15</annotation></semantics></math>: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>135</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x^2=\dfrac{135}{-15}=-9</annotation></semantics></math></p>
+    <p>Квадрат любого числа неотрицателен, а <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-9&lt;0</annotation></semantics></math>, поэтому корней нет.</p>
+    <p>Ответ: Г. Корней нет.</p>
+    <p>Проверка: при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> слагаемое <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-15x^2\le0</annotation></semantics></math>, поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>135</mn><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>135</mn></mrow><annotation encoding="application/x-tex">-15x^2-135\le-135</annotation></semantics></math>, и левая часть в ноль не обращается.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 10
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'solve-zero-linear'

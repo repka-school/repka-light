@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Левый полуинтервал начинается в точке 9, а правый заканчивается в точке 22. Какие это полуинтервалы, если их пересечение равно {14}?
+  html: '<p>Левый полуинтервал начинается в точке <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>, а правый заканчивается в точке <math><semantics><mn>22</mn><annotation encoding="application/x-tex">22</annotation></semantics></math>. Какие это полуинтервалы, если их пересечение равно <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{14\}</annotation></semantics></math>?</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[9; 14) и [14; 22)'
+  - id: 2
+    text: (9; 14] и (14; 22]
+  - id: 3
+    text: (9; 14] и [14; 22)
+    correct: true
+  - id: 4
+    text: '[9; 14) и (14; 22]'
+  - id: 5
+    text: (9; 15] и [14; 22)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Отметь три заданные точки. Где могут встретиться полуинтервалы?
+  theory:
+  - math-by-8:roots:interval-operations:theory
+explanation:
+  text: |
+    Оба полуинтервала содержат 14. Если бы левый полуинтервал продолжался правее 14, общими были бы и числа сразу справа от 14. Значит, левый полуинтервал заканчивается в этой точке.
+
+    Если бы правый полуинтервал начинался левее 14, общими были бы и числа сразу слева от 14. Значит, правый полуинтервал начинается в этой точке.
+
+    Оба полуинтервала включают общий конец. У каждого полуинтервала один конец исключён, поэтому скобки у 9 и 22 круглые.
+
+    Ответ: В. (9; 14] и [14; 22).
+  html: '<p>Оба полуинтервала содержат <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>. Если бы левый полуинтервал продолжался правее <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>, общими были бы и числа сразу справа от <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>. Значит, левый полуинтервал
+    заканчивается в этой точке.</p>
+
+    <p>Если бы правый полуинтервал начинался левее <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>, общими были бы и числа сразу слева от <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>. Значит, правый полуинтервал начинается в этой точке.</p>
+
+    <p>Оба полуинтервала включают общий конец. У каждого полуинтервала один конец исключён, поэтому скобки у <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> и <math><semantics><mn>22</mn><annotation encoding="application/x-tex">22</annotation></semantics></math> круглые.</p>
+
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>9</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>14</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(9;\,14]</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>14</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>22</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[14;\,22)</annotation></semantics></math>.</p>
+
+    '
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: intersection-reverse
+  number: 259

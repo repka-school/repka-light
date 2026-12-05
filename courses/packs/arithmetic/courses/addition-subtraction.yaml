@@ -3,6 +3,7 @@ description: В каждой игре есть примеры на сложен�
 cover:
   picture: plusminus
 tags:
+  topic: [math]
   grade: [1, 2]
 modules:
   - slug: examples

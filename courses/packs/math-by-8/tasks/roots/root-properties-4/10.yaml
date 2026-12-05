@@ -1,0 +1,86 @@
+status: active
+question:
+  text: |
+    Число a отрицательно. Какое из выражений √(a²), (√a)², √(−a²) имеет смысл и чему оно равно?
+  html: |
+    <p>Число <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> отрицательно. Какое из выражений <math><semantics><msqrt><msup><mi>a</mi><mn>2</mn></msup></msqrt><annotation encoding="application/x-tex">\sqrt{a^2}</annotation></semantics></math>, <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(\sqrt{a})^2</annotation></semantics></math>, <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-a^2}</annotation></semantics></math> имеет смысл и чему оно равно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        (√a)² = a
+    - id: 2
+      text: >-
+        √(−a²) = −a
+    - id: 3
+      text: >-
+        √(a²) = a
+    - id: 4
+      text: >-
+        √(a²) = −a
+      correct: true
+    - id: 5
+      text: >-
+        ни одно из трёх не имеет смысла
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Для каждого выражения узнай, какой знак при отрицательном a у того, что стоит под корнем.
+explanation:
+  text: |
+    Выражение с корнем имеет смысл, когда под корнем стоит неотрицательное число. Проверим каждое выражение при a < 0.
+
+    Квадрат отрицательного числа положителен: a² > 0. Поэтому √(a²) имеет смысл.
+
+    В (√a)² под корнем само a, а a < 0. Корень √a не имеет смысла, поэтому не имеет смысла и его квадрат.
+
+    В √(−a²) сначала возводим a в квадрат, потом ставим минус. Поэтому −a² < 0, и это выражение тоже не имеет смысла.
+
+    Корень из квадрата равен модулю, а модуль отрицательного числа равен противоположному числу:
+
+    √(a²) = |a| = −a
+
+    Например, при a = −12: √((−12)²) = √144 = 12 и −a = −(−12) = 12.
+
+    Ответ: Г. √(a²) = −a.
+
+    Ошибки в других вариантах.
+
+    А: (√a)² = a верно только при a ≥ 0. При a < 0 корня √a нет, поэтому нет и его квадрата.
+
+    Б: −a² прочитали как (−a)². Но минус стоит перед квадратом: −a² = −(a²), а это отрицательное число, и корня из него нет.
+
+    В: √(a²) = a верно только при a ≥ 0. При a < 0 правая часть отрицательна, а корень отрицательным не бывает.
+
+    Д: под первым корнем стоит не a, а a², а квадрат отрицательного числа положителен. Поэтому √(a²) имеет смысл.
+  html: |
+    <p>Выражение с корнем имеет смысл, когда под корнем стоит неотрицательное число. Проверим каждое выражение при <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math>.</p>
+    <p>Квадрат отрицательного числа положителен: <math><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a^2&gt;0</annotation></semantics></math>. Поэтому <math><semantics><msqrt><msup><mi>a</mi><mn>2</mn></msup></msqrt><annotation encoding="application/x-tex">\sqrt{a^2}</annotation></semantics></math> имеет смысл.</p>
+    <p>В <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(\sqrt{a})^2</annotation></semantics></math> под корнем само <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, а <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math>. Корень <math><semantics><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{a}</annotation></semantics></math> не имеет смысла, поэтому не имеет смысла и его квадрат.</p>
+    <p>В <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-a^2}</annotation></semantics></math> сначала возводим <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> в квадрат, потом ставим минус. Поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>a</mi><mn>2</mn></msup><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-a^2&lt;0</annotation></semantics></math>, и это выражение тоже не имеет смысла.</p>
+    <p>Корень из квадрата равен модулю, а модуль отрицательного числа равен противоположному числу:</p>
+    <p><math><semantics><mrow><msqrt><msup><mi>a</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mi>a</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">\sqrt{a^2}=|a|=-a</annotation></semantics></math></p>
+    <p>Например, при <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">a=-12</annotation></semantics></math>: <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><msqrt><mn>144</mn></msqrt><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-12)^2}=\sqrt{144}=12</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">-a=-(-12)=12</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><msqrt><msup><mi>a</mi><mn>2</mn></msup></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">\sqrt{a^2}=-a</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">(\sqrt{a})^2=a</annotation></semantics></math> верно только при <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math>. При <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math> корня <math><semantics><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{a}</annotation></semantics></math> нет, поэтому нет и его квадрата.</p>
+    <p>Б: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-a^2</annotation></semantics></math> прочитали как <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(-a)^2</annotation></semantics></math>. Но минус стоит перед квадратом: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">-a^2=-(a^2)</annotation></semantics></math>, а это отрицательное число, и корня из него нет.</p>
+    <p>В: <math><semantics><mrow><msqrt><msup><mi>a</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">\sqrt{a^2}=a</annotation></semantics></math> верно только при <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math>. При <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math> правая часть отрицательна, а корень отрицательным не бывает.</p>
+    <p>Д: под первым корнем стоит не <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, а <math><semantics><msup><mi>a</mi><mn>2</mn></msup><annotation encoding="application/x-tex">a^2</annotation></semantics></math>, а квадрат отрицательного числа положителен. Поэтому <math><semantics><msqrt><msup><mi>a</mi><mn>2</mn></msup></msqrt><annotation encoding="application/x-tex">\sqrt{a^2}</annotation></semantics></math> имеет смысл.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 107
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sign-traps'

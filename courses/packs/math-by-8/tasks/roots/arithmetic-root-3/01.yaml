@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √x + y при x = 225 и y = −29.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>+</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">\sqrt{x}+y</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">x=225</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">y=-29</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        14
+    - id: 2
+      text: >-
+        −14
+      correct: true
+    - id: 3
+      text: >-
+        44
+    - id: 4
+      text: >-
+        196
+    - id: 5
+      text: >-
+        83,5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Посмотри, что стоит под чертой корня: корень извлекают только из x, а y прибавляют уже к значению корня.
+explanation:
+  text: |
+    Корень стоит только над x, поэтому сначала извлечём корень из значения x, а y прибавим к результату.
+
+    √225 = 15, так как 15 ≥ 0 и 15² = 225.
+
+    √x + y = √225 + (−29) =
+
+    = 15 + (−29) =
+
+    = 15 − 29 = −14
+
+    Ответ: Б. −14.
+  html: |
+    <p>Корень стоит только над <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, поэтому сначала извлечём корень из значения <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, а <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> прибавим к результату.</p>
+    <p><math><semantics><mrow><msqrt><mn>225</mn></msqrt><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">\sqrt{225}=15</annotation></semantics></math>, так как <math><semantics><mrow><mn>15</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">15\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>15</mn><mn>2</mn></msup><mo>=</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">15^2=225</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>+</mo><mi>y</mi><mo>=</mo><msqrt><mn>225</mn></msqrt><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>29</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{x}+y=\sqrt{225}+(-29)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>15</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>29</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=15+(-29)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>15</mn><mo>−</mo><mn>29</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">=15-29=-14</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 44
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'substitute-root-expr'

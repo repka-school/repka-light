@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств.
+
+    (x + 8)(x − 2) ≤ 0 или (x + 1)(x − 7) < 0
+  html: |
+    <p>Реши совокупность неравенств.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}(x+8)(x-2)\le0\\(x+1)(x-7)&lt;0\end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−1; 2]
+  - id: 2
+    text: x ∈ [−8; 7)
+    correct: true
+  - id: 3
+    text: x ∈ [−8; 7]
+  - id: 4
+    text: x ∈ [−8; 2]
+  - id: 5
+    text: x ∈ (−8; 7)
+points: 2
+difficulty: medium
+explanation:
+  text: |
+    Нули первого произведения — −8 и 2. Между ними множители разных знаков, снаружи — одного.
+
+    Нестрогий знак включает нули: x ∈ [−8; 2].
+
+    Второе произведение отрицательно между нулями: x ∈ (−1; 7). При x ∈ (−1; 2] участки перекрываются.
+
+    I: [−8; 2]. II: (−1; 7). В объединении [−8; 7) левая точка закрашена, правая пустая.
+
+    Ответ: Б. x ∈ [−8; 7).
+
+    Проверка: при x = −8 первое произведение равно нулю. При x = 7 первое равно 15 · 5 = 75, второе равно нулю. Левая граница подходит, правая не подходит.
+  html: |
+    <p>Нули первого произведения — <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math> и <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>. Между ними множители разных знаков, снаружи — одного.</p>
+    <p>Нестрогий знак включает нули: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-8;2]</annotation></semantics></math>.</p>
+    <p>Второе произведение отрицательно между нулями: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-1;7)</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mn>2</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x\in(-1;2]</annotation></semantics></math> участки перекрываются.</p>
+    <p><img src="images/inequality-unions-01-solution.png" alt="I: [−8; 2]. II: (−1; 7). В объединении [−8; 7) левая точка закрашена, правая пустая."></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo separator="true">;</mo><mn>7</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x \in  [-8; 7)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=-8</annotation></semantics></math> первое произведение равно нулю. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math> первое равно <math><semantics><mrow><mn>15</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>75</mn></mrow><annotation encoding="application/x-tex">15\cdot5=75</annotation></semantics></math>, второе равно нулю. Левая граница подходит, правая не подходит.</p>
+  images:
+  - file: images/inequality-unions-01-solution.png
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-unions:theory
+  hint:
+    text: Найди нули каждого произведения и укажи, где у множителей разные знаки.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: quadratic-union
+  number: 208

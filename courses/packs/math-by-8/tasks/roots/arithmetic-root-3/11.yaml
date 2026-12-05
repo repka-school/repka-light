@@ -1,0 +1,96 @@
+status: active
+question:
+  text: |
+    Декоративный куб облицевали со всех сторон одинаковыми квадратными плитками мозаики. Площадь одной плитки 4 см², всего ушло 6534 плитки. Плитки легли без промежутков и не налегают друг на друга. Найди длину ребра куба.
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        4356 см
+    - id: 2
+      text: >-
+        66 см
+      correct: true
+    - id: 3
+      text: >-
+        132 см
+    - id: 4
+      text: >-
+        2178 см
+    - id: 5
+      text: >-
+        33 см
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: polyhedron-surfaces
+learning:
+  hint:
+    text: >-
+      По числу плиток и площади одной плитки найди площадь всей поверхности куба. Из скольких равных квадратов она состоит?
+explanation:
+  text: |
+    Плитки покрывают поверхность куба без промежутков и не налегают, поэтому площадь поверхности равна площади всех плиток:
+
+    S = 6534 · 4 = 26 136
+
+    Поверхность куба — 6 равных квадратных граней. Площадь одной грани — 26 136 : 6 = 4356 см².
+
+    Пусть a см — ребро куба. Грань — квадрат со стороной a, поэтому a² = 4356.
+
+    Длина не бывает отрицательной, поэтому ребро — арифметический корень: a = √4356.
+
+    Оценим корень:
+
+    60² = 3600 < 4356 < 4900 = 70²
+
+    Квадрат оканчивается цифрой 6, только если число оканчивается цифрой 4 или 6. Между 60 и 70 это 64 или 66. Какое из них, решит 65:
+
+    65² = 65 · 65 = 65 · (60 + 5) =
+
+    = 3900 + 325 = 4225
+
+    4225 < 4356, поэтому корень больше 65: остаётся 66. Проверим 66:
+
+    66² = 66 · 66 = 66 · (60 + 6) =
+
+    = 66 · 60 + 66 · 6 =
+
+    = 3960 + 396 = 4356
+
+    Так как 66 ≥ 0 и 66² = 4356, то a = 66.
+
+    Ответ: Б. 66 см.
+
+    Проверка: площадь поверхности 6 · 4356 = 26 136 см², плиток 26 136 : 4 = 6534.
+  html: |
+    <p>Плитки покрывают поверхность куба без промежутков и не налегают, поэтому площадь поверхности равна площади всех плиток:</p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><mn>6534</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>26</mn><mspace width="0.1667em"></mspace><mn>136</mn></mrow><annotation encoding="application/x-tex">S=6534\cdot4=26\,136</annotation></semantics></math></p>
+    <p>Поверхность куба — 6 равных квадратных граней. Площадь одной грани — <math><semantics><mrow><mn>26</mn><mspace width="0.1667em"></mspace><mn>136</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>6</mn><mo>=</mo><mn>4356</mn></mrow><annotation encoding="application/x-tex">26\,136:6=4356</annotation></semantics></math> см².</p>
+    <p>Пусть <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> см — ребро куба. Грань — квадрат со стороной <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, поэтому <math><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><mn>4356</mn></mrow><annotation encoding="application/x-tex">a^2=4356</annotation></semantics></math>.</p>
+    <p>Длина не бывает отрицательной, поэтому ребро — арифметический корень: <math><semantics><mrow><mi>a</mi><mo>=</mo><msqrt><mn>4356</mn></msqrt></mrow><annotation encoding="application/x-tex">a=\sqrt{4356}</annotation></semantics></math>.</p>
+    <p>Оценим корень:</p>
+    <p><math><semantics><mrow><msup><mn>60</mn><mn>2</mn></msup><mo>=</mo><mn>3600</mn><mo>&lt;</mo><mn>4356</mn><mo>&lt;</mo><mn>4900</mn><mo>=</mo><msup><mn>70</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">60^2=3600&lt;4356&lt;4900=70^2</annotation></semantics></math></p>
+    <p>Квадрат оканчивается цифрой 6, только если число оканчивается цифрой 4 или 6. Между 60 и 70 это 64 или 66. Какое из них, решит 65:</p>
+    <p><math><semantics><mrow><msup><mn>65</mn><mn>2</mn></msup><mo>=</mo><mn>65</mn><mo>⋅</mo><mn>65</mn><mo>=</mo><mn>65</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>60</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">65^2=65\cdot65=65\cdot(60+5)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3900</mn><mo>+</mo><mn>325</mn><mo>=</mo><mn>4225</mn></mrow><annotation encoding="application/x-tex">=3900+325=4225</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4225</mn><mo>&lt;</mo><mn>4356</mn></mrow><annotation encoding="application/x-tex">4225&lt;4356</annotation></semantics></math>, поэтому корень больше 65: остаётся 66. Проверим 66:</p>
+    <p><math><semantics><mrow><msup><mn>66</mn><mn>2</mn></msup><mo>=</mo><mn>66</mn><mo>⋅</mo><mn>66</mn><mo>=</mo><mn>66</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>60</mn><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">66^2=66\cdot66=66\cdot(60+6)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>66</mn><mo>⋅</mo><mn>60</mn><mo>+</mo><mn>66</mn><mo>⋅</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=66\cdot60+66\cdot6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3960</mn><mo>+</mo><mn>396</mn><mo>=</mo><mn>4356</mn></mrow><annotation encoding="application/x-tex">=3960+396=4356</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>66</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">66\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>66</mn><mn>2</mn></msup><mo>=</mo><mn>4356</mn></mrow><annotation encoding="application/x-tex">66^2=4356</annotation></semantics></math>, то <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">a=66</annotation></semantics></math>.</p>
+    <p>Ответ: Б. 66 см.</p>
+    <p>Проверка: площадь поверхности <math><semantics><mrow><mn>6</mn><mo>⋅</mo><mn>4356</mn><mo>=</mo><mn>26</mn><mspace width="0.1667em"></mspace><mn>136</mn></mrow><annotation encoding="application/x-tex">6\cdot4356=26\,136</annotation></semantics></math> см², плиток <math><semantics><mrow><mn>26</mn><mspace width="0.1667em"></mspace><mn>136</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>4</mn><mo>=</mo><mn>6534</mn></mrow><annotation encoding="application/x-tex">26\,136:4=6534</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 54
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'area-to-side-word'

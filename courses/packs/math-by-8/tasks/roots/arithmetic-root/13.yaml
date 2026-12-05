@@ -1,0 +1,97 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √0,3481.
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mn>0,3481</mn></msqrt><annotation encoding="application/x-tex">\sqrt{0{,}3481}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,51
+    - id: 2
+      text: >-
+        5,9
+    - id: 3
+      text: >-
+        0,69
+    - id: 4
+      text: >-
+        0,0059
+    - id: 5
+      text: >-
+        0,59
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+  - subject: math
+    concept: estimation-rounding
+learning:
+  hint:
+    text: >-
+      Запиши десятичную дробь обыкновенной и найди корень из её числителя прикидкой.
+explanation:
+  text: |
+    Запишем десятичную дробь обыкновенной:
+
+    0,3481 = 3481/(10 000)
+
+    Знаменатель — квадрат числа 100. Найдём корень из числителя и прикинем его десяток:
+
+    50² = 2500, 60² = 3600
+
+    2500 < 3481 < 3600, поэтому корень из 3481 между 50 и 60.
+
+    Число 3481 оканчивается на 1. Квадрат оканчивается на 1, если число оканчивается на 1 или на 9, поэтому корень — 51 или 59.
+
+    55² = (50 + 5)² =
+
+    = 2500 + 500 + 25 = 3025
+
+    3025 < 3481, поэтому корень больше 55, это 59.
+
+    59² = (60 − 1)² =
+
+    = 3600 − 120 + 1 = 3481
+
+    Значит, корень из числителя — 59, из знаменателя — 100, и подходит 59/100 = 0,59. Проверим:
+
+    0,59² = (59/100)² =
+
+    = 3481/(10 000) = 0,3481
+
+    Так как 0,59 ≥ 0 и 0,59² = 0,3481, по определению √0,3481 = 0,59.
+
+    Ответ: Д. 0,59.
+  html: |
+    <p>Запишем десятичную дробь обыкновенной:</p>
+    <p><math><semantics><mrow><mn>0,3481</mn><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3481</mn><mrow><mn>10</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">0{,}3481=\dfrac{3481}{10\,000}</annotation></semantics></math></p>
+    <p>Знаменатель — квадрат числа 100. Найдём корень из числителя и прикинем его десяток:</p>
+    <p><math><semantics><mrow><msup><mn>50</mn><mn>2</mn></msup><mo>=</mo><mn>2500</mn></mrow><annotation encoding="application/x-tex">50^2=2500</annotation></semantics></math>, <math><semantics><mrow><msup><mn>60</mn><mn>2</mn></msup><mo>=</mo><mn>3600</mn></mrow><annotation encoding="application/x-tex">60^2=3600</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2500</mn><mo>&lt;</mo><mn>3481</mn><mo>&lt;</mo><mn>3600</mn></mrow><annotation encoding="application/x-tex">2500&lt;3481&lt;3600</annotation></semantics></math>, поэтому корень из 3481 между 50 и 60.</p>
+    <p>Число 3481 оканчивается на 1. Квадрат оканчивается на 1, если число оканчивается на 1 или на 9, поэтому корень — 51 или 59.</p>
+    <p><math><semantics><mrow><msup><mn>55</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>50</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">55^2=(50+5)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2500</mn><mo>+</mo><mn>500</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>3025</mn></mrow><annotation encoding="application/x-tex">=2500+500+25=3025</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3025</mn><mo>&lt;</mo><mn>3481</mn></mrow><annotation encoding="application/x-tex">3025&lt;3481</annotation></semantics></math>, поэтому корень больше 55, это 59.</p>
+    <p><math><semantics><mrow><msup><mn>59</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>60</mn><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">59^2=(60-1)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3600</mn><mo>−</mo><mn>120</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3481</mn></mrow><annotation encoding="application/x-tex">=3600-120+1=3481</annotation></semantics></math></p>
+    <p>Значит, корень из числителя — 59, из знаменателя — 100, и подходит <math><semantics><mrow><mfrac><mn>59</mn><mn>100</mn></mfrac><mo>=</mo><mn>0,59</mn></mrow><annotation encoding="application/x-tex">\frac{59}{100}=0{,}59</annotation></semantics></math>. Проверим:</p>
+    <p><math><semantics><mrow><msup><mn>0,59</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>59</mn><mn>100</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">0{,}59^2=\left(\dfrac{59}{100}\right)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3481</mn><mrow><mn>10</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow></mfrac></mstyle><mo>=</mo><mn>0,3481</mn></mrow><annotation encoding="application/x-tex">=\dfrac{3481}{10\,000}=0{,}3481</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>0,59</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}59\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>0,59</mn><mn>2</mn></msup><mo>=</mo><mn>0,3481</mn></mrow><annotation encoding="application/x-tex">0{,}59^2=0{,}3481</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mn>0,3481</mn></msqrt><mo>=</mo><mn>0,59</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}3481}=0{,}59</annotation></semantics></math>.</p>
+    <p>Ответ: Д. 0,59.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 28
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'extract-root-large'

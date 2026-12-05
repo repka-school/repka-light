@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Реши уравнение (x + 7)(x + 4) = 11x + 10.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">(x+7)(x+4)=11x+10</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −7; x = −4
+    - id: 2
+      text: >-
+        x = 2; x = 9
+    - id: 3
+      text: >-
+        корней нет
+      correct: true
+    - id: 4
+      text: >-
+        x = −3√2; x = 3√2
+    - id: 5
+      text: >-
+        x = −√38; x = √38
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory
+  hint:
+    text: >-
+      Умножь каждое слагаемое первой скобки на каждое слагаемое второй.
+explanation:
+  text: |
+    x² + 4x + 7x + 28 = 11x + 10
+
+    x² + 11x + 28 = 11x + 10
+
+    x² = 10 − 28
+
+    x² = −18
+
+    Квадрат любого числа неотрицателен, поэтому равенство x² = −18 не выполняется ни при каком x.
+
+    Ответ: В. корней нет.
+  html: |
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>28</mn><mo>=</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x^2+4x+7x+28=11x+10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>28</mn><mo>=</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x^2+11x+28=11x+10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn><mo>−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">x^2=10-28</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">x^2=-18</annotation></semantics></math></p>
+    <p>Квадрат любого числа неотрицателен, поэтому равенство <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">x^2=-18</annotation></semantics></math> не выполняется ни при каком <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+    <p>Ответ: В. корней нет.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 18
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'expand-products-collect'

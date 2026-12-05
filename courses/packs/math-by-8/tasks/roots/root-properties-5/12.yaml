@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Упрости выражение √(25m² + 10mn + n²), если n < −5m.
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><mrow><mn>25</mn><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>m</mi><mi>n</mi><mo>+</mo><msup><mi>n</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{25m^2+10mn+n^2}</annotation></semantics></math>, если <math><semantics><mrow><mi>n</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">n&lt;-5m</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        5m + n
+    - id: 2
+      text: >-
+        −5m − n
+      correct: true
+    - id: 3
+      text: >-
+        5m − n
+    - id: 4
+      text: >-
+        n − 5m
+    - id: 5
+      text: >-
+        −25m − n
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Сверни трёхчлен под корнем в квадрат двучлена, а знак этого двучлена узнай, перенеся одно слагаемое в условии.
+explanation:
+  text: |
+    Трёхчлен под корнем — квадрат суммы: 25m² и n² — квадраты 5m и n, а 10mn — их удвоенное произведение.
+
+    25m² + 10mn + n² =
+
+    = (5m)² + 2 · 5m · n + n² =
+
+    = (5m + n)²
+
+    √(25m² + 10mn + n²) = √((5m + n)²) =
+
+    = |5m + n|
+
+    Прибавим 5m к обеим частям условия n < −5m: 5m + n < 0. Значит, двучлен отрицателен:
+
+    |5m + n| = −(5m + n) = −5m − n
+
+    Ответ: Б. −5m − n.
+
+    Проверка: при m = 1 и n = −6 условие верно, так как −6 < −5. Данное выражение равно √(25 · 1² + 10 · 1 · (−6) + (−6)²) = √(25 − 60 + 36) = √1 = 1, а ответ −5m − n равен −5 · 1 − (−6) = −5 + 6 = 1.
+  html: |
+    <p>Трёхчлен под корнем — квадрат суммы: <math><semantics><mrow><mn>25</mn><msup><mi>m</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">25m^2</annotation></semantics></math> и <math><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding="application/x-tex">n^2</annotation></semantics></math> — квадраты <math><semantics><mrow><mn>5</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">5m</annotation></semantics></math> и <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>, а <math><semantics><mrow><mn>10</mn><mi>m</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">10mn</annotation></semantics></math> — их удвоенное произведение.</p>
+    <p><math><semantics><mrow><mn>25</mn><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>m</mi><mi>n</mi><mo>+</mo><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">25m^2+10mn+n^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>5</mn><mi>m</mi><mo>⋅</mo><mi>n</mi><mo>+</mo><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(5m)^2+2\cdot5m\cdot n+n^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>m</mi><mo>+</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(5m+n)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>25</mn><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>m</mi><mi>n</mi><mo>+</mo><msup><mi>n</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>m</mi><mo>+</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{25m^2+10mn+n^2}=\sqrt{(5m+n)^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>|</mi><mn>5</mn><mi>m</mi><mo>+</mo><mi>n</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">=|5m+n|</annotation></semantics></math></p>
+    <p>Прибавим <math><semantics><mrow><mn>5</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">5m</annotation></semantics></math> к обеим частям условия <math><semantics><mrow><mi>n</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">n&lt;-5m</annotation></semantics></math>: <math><semantics><mrow><mn>5</mn><mi>m</mi><mo>+</mo><mi>n</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5m+n&lt;0</annotation></semantics></math>. Значит, двучлен отрицателен:</p>
+    <p><math><semantics><mrow><mi>|</mi><mn>5</mn><mi>m</mi><mo>+</mo><mi>n</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>m</mi><mo>+</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>m</mi><mo>−</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">|5m+n|=-(5m+n)=-5m-n</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>m</mi><mo>−</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">-5m-n</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m=1</annotation></semantics></math> и <math><semantics><mrow><mi>n</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">n=-6</annotation></semantics></math> условие верно, так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-6&lt;-5</annotation></semantics></math>. Данное выражение равно <math><semantics><mrow><msqrt><mrow><mn>25</mn><mo>⋅</mo><msup><mn>1</mn><mn>2</mn></msup><mo>+</mo><mn>10</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>25</mn><mo>−</mo><mn>60</mn><mo>+</mo><mn>36</mn></mrow></msqrt><mo>=</mo><msqrt><mn>1</mn></msqrt><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{25\cdot1^2+10\cdot1\cdot(-6)+(-6)^2}=\sqrt{25-60+36}=\sqrt{1}=1</annotation></semantics></math>, а ответ <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>m</mi><mo>−</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">-5m-n</annotation></semantics></math> равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>⋅</mo><mn>1</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-5\cdot1-(-6)=-5+6=1</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 121
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-trinomial-sq'

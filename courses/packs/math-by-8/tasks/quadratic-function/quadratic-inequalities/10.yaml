@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    При каких x значения функции y = −x² + 22x − 85 положительны?
+  html: |
+    <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значения функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>22</mn><mi>x</mi><mo>−</mo><mn>85</mn></mrow><annotation encoding="application/x-tex">y=-x^2+22x-85</annotation></semantics></math> положительны?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [5; 17]
+  - id: 2
+    text: x ∈ (−∞; 5) ∪ (17; +∞)
+  - id: 3
+    text: x ∈ (−17; −5)
+  - id: 4
+    text: x ∈ (−∞; 5] ∪ [17; +∞)
+  - id: 5
+    text: x ∈ (5; 17)
+    correct: true
+explanation:
+  text: |
+    Положительным значениям функции соответствует неравенство −x² + 22x − 85 > 0. Найдём нули:
+
+    −x² + 22x − 85 = 0
+
+    x² − 22x + 85 = 0
+
+    D = (−22)² − 4 · 1 · 85 =
+
+    = 484 − 340 = 144 = 12²
+
+    x₁ = (22 − 12)/2 = 10/2 = 5
+
+    x₂ = (22 + 12)/2 = 34/2 = 17
+
+    В исходной формуле коэффициент при x² равен −1, поэтому ветви направлены вниз. График выше оси только между нулями.
+
+    Между пустыми точками 5 и 17 стоят плюс и штриховка. На внешних промежутках стоят минусы.
+
+    5 < x < 17
+
+    Ответ: Д. x ∈ (5; 17).
+
+    Проверка: при x = 11 значение функции равно −(11²) + 22 · 11 − 85 =
+
+    = −121 + 242 − 85 = 121 − 85 = 36 > 0.
+  html: |
+    <p>Положительным значениям функции соответствует неравенство <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>22</mn><mi>x</mi><mo>−</mo><mn>85</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-x^2+22x-85&gt;0</annotation></semantics></math>. Найдём нули:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>22</mn><mi>x</mi><mo>−</mo><mn>85</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-x^2+22x-85=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>22</mn><mi>x</mi><mo>+</mo><mn>85</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-22x+85=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>85</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-22)^2-4\cdot1\cdot85=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>484</mn><mo>−</mo><mn>340</mn><mo>=</mo><mn>144</mn><mo>=</mo><msup><mn>12</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=484-340=144=12^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>22</mn><mo>−</mo><mn>12</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{22-12}{2}=\dfrac{10}{2}=5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>22</mn><mo>+</mo><mn>12</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>34</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{22+12}{2}=\dfrac{34}{2}=17</annotation></semantics></math></p>
+    <p>В исходной формуле коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>, поэтому ветви направлены вниз. График выше оси только между нулями.</p>
+    <p><img src="images/quadratic-inequalities-10-solution.png" alt="Между пустыми точками 5 и 17 стоят плюс и штриховка. На внешних промежутках стоят минусы."></p>
+    <p><math><semantics><mrow><mn>5</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">5&lt;x&lt;17</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo separator="true">;</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(5;17)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=11</annotation></semantics></math> значение функции равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>11</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>22</mn><mo>⋅</mo><mn>11</mn><mo>−</mo><mn>85</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">-(11^2)+22\cdot11-85=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>121</mn><mo>+</mo><mn>242</mn><mo>−</mo><mn>85</mn><mo>=</mo><mn>121</mn><mo>−</mo><mn>85</mn><mo>=</mo><mn>36</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=-121+242-85=121-85=36&gt;0</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-inequalities-10-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:root-formula:theory
+  - math-by-8:quadratic-function:quadratic-inequalities:theory-roots
+  hint:
+    text: Приравняй выражение для значения функции к нулю.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: quadratic-inequalities
+    type: formula-sign
+  number: 147

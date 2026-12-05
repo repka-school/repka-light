@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Разложи на множители 37 + √37.
+  html: |
+    <p>Разложи на множители <math><semantics><mrow><mn>37</mn><mo>+</mo><msqrt><mn>37</mn></msqrt></mrow><annotation encoding="application/x-tex">37+\sqrt{37}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √37(37 + 1)
+    - id: 2
+      text: >-
+        37(√37 + 1)
+    - id: 3
+      text: >-
+        √37(√37 + 1)
+      correct: true
+    - id: 4
+      text: >-
+        √37(√37 − 1)
+    - id: 5
+      text: >-
+        √37(√37 + √37)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: factoring
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-3:theory
+  hint:
+    text: >-
+      Запиши целое число как произведение двух одинаковых корней.
+explanation:
+  text: |
+    Представим число 37 как квадрат корня:
+
+    37 = (√37)² = √37 · √37
+
+    37 + √37 =
+
+    = √37 · √37 + √37 · 1 =
+
+    = √37(√37 + 1)
+
+    Ответ: В. √37(√37 + 1).
+  html: |
+    <p>Представим число <math><semantics><mn>37</mn><annotation encoding="application/x-tex">37</annotation></semantics></math> как квадрат корня:</p>
+    <p><math><semantics><mrow><mn>37</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>37</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msqrt><mn>37</mn></msqrt><mo>⋅</mo><msqrt><mn>37</mn></msqrt></mrow><annotation encoding="application/x-tex">37=(\sqrt{37})^2=\sqrt{37}\cdot\sqrt{37}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>37</mn><mo>+</mo><msqrt><mn>37</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">37+\sqrt{37}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>37</mn></msqrt><mo>⋅</mo><msqrt><mn>37</mn></msqrt><mo>+</mo><msqrt><mn>37</mn></msqrt><mo>⋅</mo><mn>1</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{37}\cdot\sqrt{37}+\sqrt{37}\cdot1=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>37</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>37</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=\sqrt{37}(\sqrt{37}+1)</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><msqrt><mn>37</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>37</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{37}(\sqrt{37}+1)</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 181
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-3'
+    type: 'factor-root-expression'

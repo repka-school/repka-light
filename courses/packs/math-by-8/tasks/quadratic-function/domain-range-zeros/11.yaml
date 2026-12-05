@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    При каких значениях m нули функции y = x² + (m − 8)x + 15 − 3m имеют разные знаки?
+  html: |
+    <p>При каких значениях <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> нули функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>15</mn><mo>−</mo><mn>3</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">y=x^2+(m-8)x+15-3m</annotation></semantics></math> имеют разные знаки?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      m ∈ (−∞; 5)
+  - id: 2
+    text: >-
+      m ∈ (5; +∞)
+    correct: true
+  - id: 3
+    text: >-
+      m ∈ [5; +∞)
+  - id: 4
+    text: >-
+      m ∈ (−∞; 8)
+  - id: 5
+    text: >-
+      m ∈ (−5; +∞)
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory-zeros
+  - math-by-8:quadratic-equations:vieta:theory-signs
+  hint:
+    text: |
+      Какое выражение по теореме Виета равно произведению нулей этой функции?
+explanation:
+  text: |
+    Произведение корней разных знаков отрицательно. По теореме Виета для данного трёхчлена это произведение равно 15 − 3m.
+
+    15 − 3m < 0
+
+    −3m < −15
+
+    m > 5
+
+    При m > 5 из квадрата (m − 8)² вычитается отрицательное число 4(15 − 3m), поэтому D = (m − 8)² − 4(15 − 3m) > 0. Значит, оба корня существуют, а из-за отрицательного произведения их знаки различны.
+
+    При m = 5 свободный член равен нулю, и один корень тоже равен нулю. Граница в ответ не входит.
+
+    На рисунке показан пример при m = 7: y = x² − x − 6 = (x + 2)(x − 3).
+
+    График при m = 7. Отмечены два пересечения с осью абсцисс: у отметок −2 и 3.
+
+    Ответ: Б. m ∈ (5; +∞).
+  html: |
+    <p>Произведение корней разных знаков отрицательно. По теореме Виета для данного трёхчлена это произведение равно <math><semantics><mrow><mn>15</mn><mo>−</mo><mn>3</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">15-3m</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>15</mn><mo>−</mo><mn>3</mn><mi>m</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">15-3m&lt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>m</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-3m&lt;-15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>m</mi><mo>&gt;</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">m&gt;5</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>m</mi><mo>&gt;</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">m&gt;5</annotation></semantics></math> из квадрата <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(m-8)^2</annotation></semantics></math> вычитается отрицательное число <math><semantics><mrow><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>15</mn><mo>−</mo><mn>3</mn><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">4(15-3m)</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>15</mn><mo>−</mo><mn>3</mn><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=(m-8)^2-4(15-3m)&gt;0</annotation></semantics></math>. Значит, оба корня существуют, а из-за отрицательного произведения их знаки различны.</p>
+    <p>При <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">m=5</annotation></semantics></math> свободный член равен нулю, и один корень тоже равен нулю. Граница в ответ не входит.</p>
+    <p>На рисунке показан пример при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">m=7</annotation></semantics></math>: <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=x^2-x-6=(x+2)(x-3)</annotation></semantics></math>.</p>
+    <p><img src="images/domain-range-zeros-11-solution.png" alt="График при m = 7. Отмечены два пересечения с осью абсцисс: у отметок −2 и 3."></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>m</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">m\in(5;+\infty)</annotation></semantics></math>.</p>
+  images:
+  - file: images/domain-range-zeros-11-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования
+    Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: parameter-opposite-roots
+  number: 95

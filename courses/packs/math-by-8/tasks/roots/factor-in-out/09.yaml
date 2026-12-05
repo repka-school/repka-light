@@ -1,0 +1,91 @@
+status: active
+question:
+  text: |
+    Вынеси множитель за знак корня: √(0,52p⁵q²), если p ≥ 0, q < 0.
+  html: |
+    <p>Вынеси множитель за знак корня: <math><semantics><msqrt><mrow><mn>0,52</mn><msup><mi>p</mi><mn>5</mn></msup><msup><mi>q</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{0{,}52p^5q^2}</annotation></semantics></math>, если <math><semantics><mrow><mi>p</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p\ge0</annotation></semantics></math>, <math><semantics><mrow><mi>q</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −0,2p⁴q√(13p)
+    - id: 2
+      text: >-
+        −0,02p²q√(13p)
+    - id: 3
+      text: >-
+        0,2p²q√(13p)
+    - id: 4
+      text: >-
+        −0,2p²q√13
+    - id: 5
+      text: >-
+        −0,2p²q√(13p)
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Разбей нечётную степень на чётную и первую. Вынеси каждый множитель-квадрат, а модуль раскрой по условию на знак буквы.
+explanation:
+  text: |
+    Наибольший множитель-квадрат числа 0,52 — это 0,04: 0,52 = 0,04 · 13.
+
+    Нечётную степень разобьём на чётную и первую: p⁵ = p⁴ · p.
+
+    √(0,52p⁵q²) =
+
+    = √(0,04 · p⁴ · q² · 13p) =
+
+    = √0,04 · √(p⁴) · √(q²) · √(13p)
+
+    √0,04 = 0,2, так как 0,2 ≥ 0 и 0,2² = 0,04.
+
+    √(p⁴) = √((p²)²) = |p²| = p²
+
+    p² ≥ 0 при любом p, поэтому модуль не нужен.
+
+    √(q²) = |q| = −q
+
+    Минус взят, так как по условию q < 0.
+
+    √(0,52p⁵q²) = 0,2 · p² · (−q) · √(13p) =
+
+    = −0,2p²q√(13p)
+
+    Ответ: Д. −0,2p²q√(13p).
+
+    Проверка: при p ≥ 0 и q < 0 число −0,2p²q√(13p) неотрицательно, и его квадрат равен подкоренному выражению: (−0,2p²q√(13p))² = 0,04p⁴q² · 13p = 0,52p⁵q².
+  html: |
+    <p>Наибольший множитель-квадрат числа 0,52 — это 0,04: <math><semantics><mrow><mn>0,52</mn><mo>=</mo><mn>0,04</mn><mo>⋅</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">0{,}52=0{,}04\cdot13</annotation></semantics></math>.</p>
+    <p>Нечётную степень разобьём на чётную и первую: <math><semantics><mrow><msup><mi>p</mi><mn>5</mn></msup><mo>=</mo><msup><mi>p</mi><mn>4</mn></msup><mo>⋅</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">p^5=p^4\cdot p</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>0,52</mn><msup><mi>p</mi><mn>5</mn></msup><msup><mi>q</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{0{,}52p^5q^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>0,04</mn><mo>⋅</mo><msup><mi>p</mi><mn>4</mn></msup><mo>⋅</mo><msup><mi>q</mi><mn>2</mn></msup><mo>⋅</mo><mn>13</mn><mi>p</mi></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{0{,}04\cdot p^4\cdot q^2\cdot13p}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>0,04</mn></msqrt><mo>⋅</mo><msqrt><msup><mi>p</mi><mn>4</mn></msup></msqrt><mo>⋅</mo><msqrt><msup><mi>q</mi><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mrow><mn>13</mn><mi>p</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{0{,}04}\cdot\sqrt{p^4}\cdot\sqrt{q^2}\cdot\sqrt{13p}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>0,04</mn></msqrt><mo>=</mo><mn>0,2</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}04}=0{,}2</annotation></semantics></math>, так как <math><semantics><mrow><mn>0,2</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}2\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>0,2</mn><mn>2</mn></msup><mo>=</mo><mn>0,04</mn></mrow><annotation encoding="application/x-tex">0{,}2^2=0{,}04</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><msup><mi>p</mi><mn>4</mn></msup></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>p</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><msup><mi>p</mi><mn>2</mn></msup><mi>|</mi><mo>=</mo><msup><mi>p</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{p^4}=\sqrt{(p^2)^2}=|p^2|=p^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>p</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p^2\ge0</annotation></semantics></math> при любом <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>, поэтому модуль не нужен.</p>
+    <p><math><semantics><mrow><msqrt><msup><mi>q</mi><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mi>q</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">\sqrt{q^2}=|q|=-q</annotation></semantics></math></p>
+    <p>Минус взят, так как по условию <math><semantics><mrow><mi>q</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q&lt;0</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>0,52</mn><msup><mi>p</mi><mn>5</mn></msup><msup><mi>q</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>0,2</mn><mo>⋅</mo><msup><mi>p</mi><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>q</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msqrt><mrow><mn>13</mn><mi>p</mi></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{0{,}52p^5q^2}=0{,}2\cdot p^2\cdot(-q)\cdot\sqrt{13p}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,2</mn><msup><mi>p</mi><mn>2</mn></msup><mi>q</mi><msqrt><mrow><mn>13</mn><mi>p</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">=-0{,}2p^2q\sqrt{13p}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,2</mn><msup><mi>p</mi><mn>2</mn></msup><mi>q</mi><msqrt><mrow><mn>13</mn><mi>p</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">-0{,}2p^2q\sqrt{13p}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>p</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>q</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q&lt;0</annotation></semantics></math> число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,2</mn><msup><mi>p</mi><mn>2</mn></msup><mi>q</mi><msqrt><mrow><mn>13</mn><mi>p</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">-0{,}2p^2q\sqrt{13p}</annotation></semantics></math> неотрицательно, и его квадрат равен подкоренному выражению: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,2</mn><msup><mi>p</mi><mn>2</mn></msup><mi>q</mi><msqrt><mrow><mn>13</mn><mi>p</mi></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0,04</mn><msup><mi>p</mi><mn>4</mn></msup><msup><mi>q</mi><mn>2</mn></msup><mo>⋅</mo><mn>13</mn><mi>p</mi><mo>=</mo><mn>0,52</mn><msup><mi>p</mi><mn>5</mn></msup><msup><mi>q</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-0{,}2p^2q\sqrt{13p})^2=0{,}04p^4q^2\cdot13p=0{,}52p^5q^2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 132
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-sign'

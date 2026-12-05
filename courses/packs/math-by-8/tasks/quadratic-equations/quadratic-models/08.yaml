@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |-
+    Загадали два соседних чётных натуральных числа. Их перемножили, а затем из произведения по очереди вычли оба загаданных числа. Осталось 898. Какие числа загадали?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −30 и −28
+  - id: 2
+    text: >-
+      30 и 31
+  - id: 3
+    text: >-
+      28 и 30
+  - id: 4
+    text: >-
+      −30 и 30
+  - id: 5
+    text: >-
+      30 и 32
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models:theory-neighbors
+  hint:
+    text: Обозначь меньшее число буквой. Вспомни, на сколько отличается от него следующее чётное число.
+explanation:
+  text: |
+    Пусть меньшее число равно x. Следующее чётное число равно x + 2.
+
+    По условию из произведения вычли оба числа и получили 898:
+
+    x(x + 2) − x − (x + 2) = 898
+
+    x² + 2x − x − x − 2 = 898
+
+    x² − 2 = 898
+
+    x² = 900
+
+    x₁ = −30
+
+    x₂ = 30
+
+    Числа натуральные, поэтому x₁ = −30 не подходит. Число 30 чётное, следующее чётное: 30 + 2 = 32.
+
+    Ответ: Д. 30 и 32.
+
+    Проверка: 30 · 32 = 960, 960 − 30 − 32 = 898.
+  html: |
+    <p>Пусть меньшее число равно <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Следующее чётное число равно <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x+2</annotation></semantics></math>.</p>
+    <p>По условию из произведения вычли оба числа и получили 898:</p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>x</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>898</mn></mrow><annotation encoding="application/x-tex">x(x+2)-x-(x+2)=898</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mi>x</mi><mo>−</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>=</mo><mn>898</mn></mrow><annotation encoding="application/x-tex">x^2+2x-x-x-2=898</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>=</mo><mn>898</mn></mrow><annotation encoding="application/x-tex">x^2-2=898</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">x^2=900</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">x_1=-30</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">x_2=30</annotation></semantics></math></p>
+    <p>Числа натуральные, поэтому <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">x_1=-30</annotation></semantics></math> не подходит. Число 30 чётное, следующее чётное: <math><semantics><mrow><mn>30</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">30+2=32</annotation></semantics></math>.</p>
+    <p>Ответ: Д. 30 и 32.</p>
+    <p>Проверка: <math><semantics><mrow><mn>30</mn><mo>⋅</mo><mn>32</mn><mo>=</mo><mn>960</mn></mrow><annotation encoding="application/x-tex">30\cdot32=960</annotation></semantics></math>, <math><semantics><mrow><mn>960</mn><mo>−</mo><mn>30</mn><mo>−</mo><mn>32</mn><mo>=</mo><mn>898</mn></mrow><annotation encoding="application/x-tex">960-30-32=898</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 120
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+    type: neighbor-product-linear

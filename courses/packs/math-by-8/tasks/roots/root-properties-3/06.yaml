@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √((−64) · (−225)).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>64</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>225</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{(-64)\cdot(-225)}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −120
+    - id: 2
+      text: >-
+        960
+    - id: 3
+      text: >-
+        выражение не имеет смысла
+    - id: 4
+      text: >-
+        120
+      correct: true
+    - id: 5
+      text: >-
+        14 400
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Сначала определи знак произведения под корнем. Свойство корня из произведения применяют только к неотрицательным множителям.
+explanation:
+  text: |
+    Оба множителя отрицательны. Произведение двух отрицательных чисел положительно и равно произведению противоположных им чисел:
+
+    (−64) · (−225) = 64 · 225
+
+    Под корнем положительное число, поэтому выражение имеет смысл. Множители 64 и 225 положительны, и к ним применим свойство корня из произведения:
+
+    √((−64) · (−225)) =
+
+    = √(64 · 225) =
+
+    = √64 · √225 = 8 · 15 = 120
+
+    Ответ: Г. 120.
+  html: |
+    <p>Оба множителя отрицательны. Произведение двух отрицательных чисел положительно и равно произведению противоположных им чисел:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>64</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>225</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>64</mn><mo>⋅</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">(-64)\cdot(-225)=64\cdot225</annotation></semantics></math></p>
+    <p>Под корнем положительное число, поэтому выражение имеет смысл. Множители 64 и 225 положительны, и к ним применим свойство корня из произведения:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>64</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>225</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(-64)\cdot(-225)}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>64</mn><mo>⋅</mo><mn>225</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{64\cdot225}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>64</mn></msqrt><mo>⋅</mo><msqrt><mn>225</mn></msqrt><mo>=</mo><mn>8</mn><mo>⋅</mo><mn>15</mn><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">=\sqrt{64}\cdot\sqrt{225}=8\cdot15=120</annotation></semantics></math></p>
+    <p>Ответ: Г. 120.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 88
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'root-negative-factors'

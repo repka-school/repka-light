@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    График функции y = −x² + 2x + c проходит через точку (−3; 2). Найди c.
+  html: |
+    <p>График функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">y=-x^2+2x+c</annotation></semantics></math> проходит через точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;\,2)</annotation></semantics></math>. Найди <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        c = −1
+    - id: 2
+      text: >-
+        c = 5
+    - id: 3
+      text: >-
+        c = −13
+    - id: 4
+      text: >-
+        c = −3
+    - id: 5
+      text: >-
+        c = 17
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: linear-equations
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory
+  hint:
+    text: >-
+      Подставь в формулу координаты точки: абсциссу вместо x, ординату вместо y. Получится уравнение с неизвестным c.
+explanation:
+  text: |
+    Точка (−3; 2) лежит на графике, поэтому при x = −3 значение функции равно 2. Подставим x = −3 и y = 2 в формулу:
+
+    2 = −(−3)² + 2 · (−3) + c
+
+    2 = −9 − 6 + c
+
+    2 = −15 + c
+
+    c = 2 + 15 = 17
+
+    Ответ: Д. c = 17.
+
+    Проверка: при x = −3 значение функции y = −x² + 2x + 17 равно −(−3)² + 2 · (−3) + 17 = −9 − 6 + 17 = 2.
+  html: |
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;\,2)</annotation></semantics></math> лежит на графике, поэтому при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> значение функции равно <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>. Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=2</annotation></semantics></math> в формулу:</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">2=-(-3)^2+2\cdot(-3)+c</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>−</mo><mn>6</mn><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">2=-9-6+c</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">2=-15+c</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>c</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">c=2+15=17</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">c=17</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">y=-x^2+2x+17</annotation></semantics></math> равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>17</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>−</mo><mn>6</mn><mo>+</mo><mn>17</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-(-3)^2+2\cdot(-3)+17=-9-6+17=2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 43
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'coef-by-point'

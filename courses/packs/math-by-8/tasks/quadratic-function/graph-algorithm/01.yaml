@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Найди точку пересечения параболы y = −2x² + 3x − 5 с осью ординат.
+  html: |
+    <p>Найди точку пересечения параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=-2x^2+3x-5</annotation></semantics></math> с осью ординат.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (−5; 0)
+    - id: 2
+      text: >-
+        (0; −5)
+      correct: true
+    - id: 3
+      text: >-
+        (0; 3)
+    - id: 4
+      text: >-
+        (0; −2)
+    - id: 5
+      text: >-
+        (0; 5)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory
+  hint:
+    text: Какая координата у всех точек на оси ординат равна нулю?
+explanation:
+  text: |
+    На оси ординат x = 0. Подставим эту абсциссу в формулу.
+
+    y = −2 · 0² + 3 · 0 − 5 = −5
+
+    Парабола пересекает вертикальную ось в отмеченной точке (0; −5).
+
+    Ответ: Б. (0; −5).
+  html: |
+    <p>На оси ординат <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>. Подставим эту абсциссу в формулу.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>⋅</mo><mn>0</mn><mo>−</mo><mn>5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=-2\cdot0^2+3\cdot0-5=-5</annotation></semantics></math></p>
+    <p><img src="images/graph-algorithm-01-solution.png" alt="Парабола пересекает вертикальную ось в отмеченной точке (0; −5)."></p>
+    <p><strong>Ответ:</strong> Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;-5)</annotation></semantics></math>.</p>
+  images:
+    - file: images/graph-algorithm-01-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 61
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: axes-intersections

@@ -1,0 +1,58 @@
+status: active
+question:
+  text: |
+    Функция задана формулой f(x) = |x|. Упрости выражение f(−t) + f(−31) − f(t).
+  html: |
+    <p>Функция задана формулой <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">f(x)=|x|</annotation></semantics></math>. Упрости выражение <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>31</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(-t)+f(-31)-f(t)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −31
+  - id: 2
+    text: 31 − 2t
+  - id: 3
+    text: '31'
+    correct: true
+  - id: 4
+    text: 31 + 2|t|
+  - id: 5
+    text: 31 − |t|
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: absolute-value
+- subject: math
+  concept: function-properties
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph-2:theory
+  hint:
+    text: |
+      Сравни расстояния от нуля до чисел t и −t. Что это даёт для значений функции?
+    html: |
+      <p>Сравни расстояния от нуля до чисел <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">-t</annotation></semantics></math>. Что это даёт для значений функции?</p>
+explanation:
+  text: |
+    Числа −t и t одинаково удалены от нуля при любом t, поэтому f(−t) = f(t).
+
+    f(−t) + f(−31) − f(t) = f(−31).
+
+    f(−31) = |−31| = 31.
+
+    Ответ: В. 31.
+  html: |
+    <p>Числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">-t</annotation></semantics></math> и <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> одинаково удалены от нуля при любом <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(-t)=f(t)</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>31</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>31</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(-t)+f(-31)-f(t)=f(-31)</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>31</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>|</mi><mo>−</mo><mn>31</mn><mi>|</mi><mo>=</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">f(-31)=|-31|=31</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph-2
+    type: absolute-even-expression
+  number: 91

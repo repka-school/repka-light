@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    У какого квадратного уравнения корни −√19 и √19?
+  html: |
+    <p>У какого квадратного уравнения корни <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{19}</annotation></semantics></math> и <math><semantics><msqrt><mn>19</mn></msqrt><annotation encoding="application/x-tex">\sqrt{19}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        x² + 19 = 0
+    - id: 2
+      text: >-
+        (x − √19)² = 0
+    - id: 3
+      text: >-
+        x² − 19 = 0
+      correct: true
+    - id: 4
+      text: >-
+        x² − √19 = 0
+    - id: 5
+      text: >-
+        x² − 361 = 0
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: factoring
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory
+  hint:
+    text: >-
+      Для каждого корня запиши двучлен, который обращается в ноль при этом значении x.
+    html: |
+      <p>Для каждого корня запиши двучлен, который обращается в ноль при этом значении <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Множитель x + √19 равен нулю при x = −√19, а множитель x − √19 — при x = √19.
+
+    Произведение равно нулю, когда хотя бы один множитель равен нулю, поэтому у уравнения (x + √19)(x − √19) = 0 ровно эти два корня.
+
+    По формуле разности квадратов: x² − (√19)² = 0
+
+    x² − 19 = 0
+
+    Ответ: В. x² − 19 = 0.
+
+    Проверка: (−√19)² − 19 = 19 − 19 = 0 и (√19)² − 19 = 19 − 19 = 0.
+  html: |
+    <p>Множитель <math><semantics><mrow><mi>x</mi><mo>+</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">x+\sqrt{19}</annotation></semantics></math> равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">x=-\sqrt{19}</annotation></semantics></math>, а множитель <math><semantics><mrow><mi>x</mi><mo>−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">x-\sqrt{19}</annotation></semantics></math> — при <math><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">x=\sqrt{19}</annotation></semantics></math>.</p>
+    <p>Произведение равно нулю, когда хотя бы один множитель равен нулю, поэтому у уравнения <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><msqrt><mn>19</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><msqrt><mn>19</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x+\sqrt{19})(x-\sqrt{19})=0</annotation></semantics></math> ровно эти два корня.</p>
+    <p>По формуле разности квадратов: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>19</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-(\sqrt{19})^2=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-19=0</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-19=0</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>19</mn><mo>=</mo><mn>19</mn><mo>−</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(-\sqrt{19})^2-19=19-19=0</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>19</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>19</mn><mo>=</mo><mn>19</mn><mo>−</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(\sqrt{19})^2-19=19-19=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 13
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'write-from-roots'

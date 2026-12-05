@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Реши неравенство (2x − 15)² ≤ 169.
+  html: <p>Реши неравенство <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">(2x-15)^2\le169</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−∞; 14]
+  - id: 2
+    text: x ∈ [2; 28]
+  - id: 3
+    text: x ∈ (1; 14)
+  - id: 4
+    text: x ∈ (−∞; 1] ∪ [14; +∞)
+  - id: 5
+    text: x ∈ [1; 14]
+    correct: true
+explanation:
+  text: |
+    Так как 169 = 13², основание квадрата лежит между −13 и 13 включительно:
+
+    −13 ≤ 2x − 15 ≤ 13
+
+    −13 + 15 ≤ 2x ≤ 13 + 15
+
+    2 ≤ 2x ≤ 28
+
+    1 ≤ x ≤ 14
+
+    На оси x выделен отрезок с закрашенными концами 1 и 14.
+
+    Ответ: Д. x ∈ [1; 14].
+
+    Проверка: при x = 1 левая часть равна (2 · 1 − 15)² = (−13)² = 169. При x = 14 она равна (2 · 14 − 15)² = 13² = 169. Обе границы подходят.
+  html: '<p>Так как <math><semantics><mrow><mn>169</mn><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">169=13^2</annotation></semantics></math>, основание квадрата лежит между <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-13</annotation></semantics></math> и <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math> включительно:</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo>≤</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>≤</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-13\le2x-15\le13</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo>+</mo><mn>15</mn><mo>≤</mo><mn>2</mn><mi>x</mi><mo>≤</mo><mn>13</mn><mo>+</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-13+15\le2x\le13+15</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>2</mn><mo>≤</mo><mn>2</mn><mi>x</mi><mo>≤</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">2\le2x\le28</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>1</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">1\le x\le14</annotation></semantics></math></p>
+
+    <p><img src="images/reducible-inequalities-09-solution.png" alt="На оси x выделен отрезок с закрашенными концами 1 и 14."></p>
+
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>1</mn><mo separator="true">;</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[1;14]</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> левая часть равна <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">(2\cdot1-15)^2=(-13)^2=169</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x=14</annotation></semantics></math> она равна <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>⋅</mo><mn>14</mn><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">(2\cdot14-15)^2=13^2=169</annotation></semantics></math>. Обе границы подходят.</p>'
+  images:
+  - file: images/reducible-inequalities-09-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: linear-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities:theory-domain
+  hint:
+    text: Представь правую часть в виде квадрата и найди обе границы для двучлена.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities
+    type: shifted-square-bound
+  number: 169

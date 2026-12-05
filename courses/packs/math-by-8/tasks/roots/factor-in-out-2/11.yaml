@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Внеси множитель под знак корня: n√(14n).
+  html: |
+    <p>Внеси множитель под знак корня: <math><semantics><mrow><mi>n</mi><msqrt><mrow><mn>14</mn><mi>n</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">n\sqrt{14n}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −√(14n³)
+    - id: 2
+      text: >-
+        √(14n²)
+    - id: 3
+      text: >-
+        √(14n³)
+      correct: true
+    - id: 4
+      text: >-
+        √(196n³)
+    - id: 5
+      text: >-
+        −√(−14n³)
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Знака буквы в условии нет. Подумай, при каких значениях буквы корень имеет смысл: так ты узнаешь знак множителя.
+explanation:
+  text: |
+    Корень имеет смысл, только если 14n ≥ 0, то есть n ≥ 0.
+
+    Множитель n неотрицателен: n = √(n²). Поэтому множитель вносим как есть:
+
+    n√(14n) = √(n²) · √(14n) =
+
+    = √(n² · 14n) =
+
+    = √(14n³)
+
+    Ответ: В. √(14n³).
+
+    Проверка: квадрат выражения (n√(14n))² = n² · 14n = 14n³, а квадрат ответа (√(14n³))² = 14n³. При n ≥ 0 выражение и ответ неотрицательны, и квадраты у них равны, значит, они равны.
+  html: |
+    <p>Корень имеет смысл, только если <math><semantics><mrow><mn>14</mn><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">14n\ge0</annotation></semantics></math>, то есть <math><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n\ge0</annotation></semantics></math>.</p>
+    <p>Множитель <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> неотрицателен: <math><semantics><mrow><mi>n</mi><mo>=</mo><msqrt><msup><mi>n</mi><mn>2</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">n=\sqrt{n^2}</annotation></semantics></math>. Поэтому множитель вносим как есть:</p>
+    <p><math><semantics><mrow><mi>n</mi><msqrt><mrow><mn>14</mn><mi>n</mi></mrow></msqrt><mo>=</mo><msqrt><msup><mi>n</mi><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mrow><mn>14</mn><mi>n</mi></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">n\sqrt{14n}=\sqrt{n^2}\cdot\sqrt{14n}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>⋅</mo><mn>14</mn><mi>n</mi></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{n^2\cdot14n}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>14</mn><msup><mi>n</mi><mn>3</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{14n^3}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><msqrt><mrow><mn>14</mn><msup><mi>n</mi><mn>3</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{14n^3}</annotation></semantics></math>.</p>
+    <p>Проверка: квадрат выражения <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><msqrt><mrow><mn>14</mn><mi>n</mi></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>n</mi><mn>2</mn></msup><mo>⋅</mo><mn>14</mn><mi>n</mi><mo>=</mo><mn>14</mn><msup><mi>n</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">(n\sqrt{14n})^2=n^2\cdot14n=14n^3</annotation></semantics></math>, а квадрат ответа <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mn>14</mn><msup><mi>n</mi><mn>3</mn></msup></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>14</mn><msup><mi>n</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">(\sqrt{14n^3})^2=14n^3</annotation></semantics></math>. При <math><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n\ge0</annotation></semantics></math> выражение и ответ неотрицательны, и квадраты у них равны, значит, они равны.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 147
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'bring-in-domain'

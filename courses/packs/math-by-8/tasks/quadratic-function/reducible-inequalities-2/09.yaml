@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    На покрытие партии круглых значков радиуса r см уходит (0,4r² + 7) мл лака. Мастерская выпускает значки радиусом от 30 до 80 мм включительно. Как записать условие, что на партию хватит 0,017 л лака?
+  html: <p>На покрытие партии круглых значков радиуса <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> см уходит <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,4</mn><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0{,}4r^2+7)</annotation></semantics></math> мл лака. Мастерская выпускает значки радиусом от <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math> до <math><semantics><mn>80</mn><annotation encoding="application/x-tex">80</annotation></semantics></math> мм включительно. Как записать условие, что на партию хватит <math><semantics><mn>0,017</mn><annotation encoding="application/x-tex">0{,}017</annotation></semantics></math>
+    л лака?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: 0,4r² + 7 ≥ 17; 3 ≤ r ≤ 8
+  - id: 2
+    text: 0,4r² + 7 ≤ 17; 3 ≤ r ≤ 8
+    correct: true
+  - id: 3
+    text: 0,4r² + 7 ≤ 0,017; 3 ≤ r ≤ 8
+  - id: 4
+    text: 0,4r² + 7 ≤ 17; 30 ≤ r ≤ 80
+  - id: 5
+    text: 0,4r² + 7 ≤ 17; 3 < r < 8
+explanation:
+  text: |
+    Расход дан в миллилитрах. Переведём запас лака в те же единицы: 0,017 · 1000 = 17 мл. Лака хватит, когда расход не превысит запас:
+
+    0,4r² + 7 ≤ 17
+
+    В формуле радиус измеряется в сантиметрах: 30 мм — это 3 см, а 80 мм — это 8 см. Обе границы допустимы.
+
+    Ответ: Б. 0,4r² + 7 ≤ 17; 3 ≤ r ≤ 8.
+
+    Проверка: значок радиуса 50 мм имеет радиус 5 см. Расход равен 0,4 · 5² + 7 = 0,4 · 25 + 7 = 10 + 7 = 17 мл, то есть весь запас. Для радиуса 30 мм расход меньше: 0,4 · 3² + 7 = 0,4 · 9 + 7 = 3,6 + 7 = 10,6 мл.
+
+    Ошибки в других вариантах.
+
+    А: запас может превышать расход. Например, расход 10,6 мл укладывается в запас 17 мл.
+
+    В: число 0,017 выражает запас в литрах, а слева стоят миллилитры.
+
+    Г: в формулу входят сантиметры. Радиус 30 мм надо подставлять как 3.
+
+    Д: мастерская выпускает значки обоих граничных радиусов.
+  html: |
+    <p>Расход дан в миллилитрах. Переведём запас лака в те же единицы: <math><semantics><mrow><mn>0,017</mn><mo>⋅</mo><mn>1000</mn><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">0{,}017\cdot1000=17</annotation></semantics></math> мл. Лака хватит, когда расход не превысит запас:</p>
+    <p><math><semantics><mrow><mn>0,4</mn><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>≤</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">0{,}4r^2+7\le17</annotation></semantics></math></p>
+    <p>В формуле радиус измеряется в сантиметрах: <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math> мм — это <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> см, а <math><semantics><mn>80</mn><annotation encoding="application/x-tex">80</annotation></semantics></math> мм — это <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math> см. Обе границы допустимы.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>0,4</mn><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>≤</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">0{,}4r^2+7\le17</annotation></semantics></math>; <math><semantics><mrow><mn>3</mn><mo>≤</mo><mi>r</mi><mo>≤</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">3\le r\le8</annotation></semantics></math>.</p>
+    <p>Проверка: значок радиуса <math><semantics><mn>50</mn><annotation encoding="application/x-tex">50</annotation></semantics></math> мм имеет радиус <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> см. Расход равен <math><semantics><mrow><mn>0,4</mn><mo>⋅</mo><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>=</mo><mn>0,4</mn><mo>⋅</mo><mn>25</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>10</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">0{,}4\cdot5^2+7=0{,}4\cdot25+7=10+7=17</annotation></semantics></math> мл, то есть весь запас. Для радиуса <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math> мм расход меньше: <math><semantics><mrow><mn>0,4</mn><mo>⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>=</mo><mn>0,4</mn><mo>⋅</mo><mn>9</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>3,6</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>10,6</mn></mrow><annotation encoding="application/x-tex">0{,}4\cdot3^2+7=0{,}4\cdot9+7=3{,}6+7=10{,}6</annotation></semantics></math> мл.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: запас может превышать расход. Например, расход <math><semantics><mn>10,6</mn><annotation encoding="application/x-tex">10{,}6</annotation></semantics></math> мл укладывается в запас <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math> мл.</p>
+    <p>В: число <math><semantics><mn>0,017</mn><annotation encoding="application/x-tex">0{,}017</annotation></semantics></math> выражает запас в литрах, а слева стоят миллилитры.</p>
+    <p>Г: в формулу входят сантиметры. Радиус <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math> мм надо подставлять как <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+    <p>Д: мастерская выпускает значки обоих граничных радиусов.</p>
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: time-and-measures
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory-model
+  hint:
+    text: |
+      Посмотри, в каких единицах заданы радиус и расход в формуле.
+    html: <p>Посмотри, в каких единицах заданы радиус и расход в формуле.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: model-limit
+  number: 180

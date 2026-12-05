@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Выбери все квадратные неравенства.
+  html: |
+    <p>Выбери все квадратные неравенства.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      6x² − 17 ≤ 0
+    correct: true
+  - id: 2
+    text: >-
+      2x − 12 < 0
+  - id: 3
+    text: >-
+      x³ + 2x² ≥ 0
+  - id: 4
+    text: >-
+      5x² − 4x + 19 > 0
+    correct: true
+  - id: 5
+    text: >-
+      9 − x⁴ ≥ 0
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: polynomials
+learning:
+  theory:
+  - math-by-8:quadratic-function:quadratic-inequalities:theory
+  hint:
+    text: Посмотри на показатели степеней переменной. Какой из них определяет степень многочлена?
+explanation:
+  text: |
+    Справа везде стоит нуль. Найдём наибольшую степень переменной в каждой левой части.
+
+    В варианте А старший член 6x² имеет вторую степень. Линейный член здесь не нужен.
+
+    В варианте Г старший член 5x² тоже имеет вторую степень.
+
+    Ответ: А, Г.
+
+    Ошибки в других вариантах.
+
+    Б: в выражении 2x − 12 переменная входит в первой степени.
+
+    В: у многочлена x³ + 2x² третья степень.
+
+    Д: у многочлена 9 − x⁴ четвёртая степень.
+  html: |
+    <p>Справа везде стоит нуль. Найдём наибольшую степень переменной в каждой левой части.</p>
+    <p>В варианте А старший член <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">6x^2</annotation></semantics></math> имеет вторую степень. Линейный член здесь не нужен.</p>
+    <p>В варианте Г старший член <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">5x^2</annotation></semantics></math> тоже имеет вторую степень.</p>
+    <p><strong>Ответ:</strong> А, Г.</p>
+    <p><strong>Ошибки в других вариантах.</strong></p>
+    <p>Б: в выражении <math><semantics><mrow><mn>2</mn><mi>x</mi><mo>−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">2x-12</annotation></semantics></math> переменная входит в первой степени.</p>
+    <p>В: у многочлена <math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^3+2x^2</annotation></semantics></math> третья степень.</p>
+    <p>Д: у многочлена <math><semantics><mrow><mn>9</mn><mo>−</mo><msup><mi>x</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">9-x^4</annotation></semantics></math> четвёртая степень.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь
+    29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: quadratic-inequalities
+    type: identify-quadratic
+  number: 138

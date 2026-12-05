@@ -1,0 +1,96 @@
+status: active
+question:
+  text: |
+    Найди по сетке все общие точки графика y = |x| и прямой y = (x + 9)/2. Шаг сетки по обеим осям равен 1. Проверь координаты найденных точек подстановкой в обе формулы.
+
+    Сплошные лучи идут из начала координат вверх по диагоналям клеток. Штриховая прямая поднимается слева направо. Она встречает левый луч на три клетки левее оси ординат, а правый — на девять клеток правее неё.
+  html: |
+    <p>Найди по сетке все общие точки графика <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> и прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{x+9}{2}</annotation></semantics></math>. Шаг сетки по обеим осям равен <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>. Проверь координаты найденных точек подстановкой в обе формулы.</p>
+    <p><img src="images/absolute-graph-2-06-question.png" alt="Сплошные лучи идут из начала координат вверх по диагоналям клеток. Штриховая прямая поднимается слева направо. Она встречает левый луч на три клетки левее оси ординат, а правый — на девять клеток правее неё."></p>
+  images:
+  - file: images/absolute-graph-2-06-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (0; 0) и (9; 9)
+  - id: 2
+    text: (−3; −3) и (9; 9)
+  - id: 3
+    text: (−3; 3) и (9; 9)
+    correct: true
+  - id: 4
+    text: (−9; 0) и (0; 4,5)
+  - id: 5
+    text: (−3; 3) и (3; 3)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph-2:theory-graphs
+  hint:
+    text: Проведи взглядом от каждого пересечения к осям. Для проверки выбери формулу модуля по знаку абсциссы.
+explanation:
+  text: |
+    От пересечений опущены перпендикуляры к оси абсцисс. Абсциссы их оснований равны −3 и 9. На левом луче ордината равна 3, на правом равна 9.
+
+    Слева по сетке читаем точку (−3; 3), справа — (9; 9). Проверим оба луча по формулам.
+
+    На левом луче x ≤ 0 и |x| = −x.
+
+    −x = (x + 9)/2
+
+    −2x = x + 9
+
+    −3x = 9
+
+    x = −3, y = |−3| = 3
+
+    Для правого луча x ≥ 0 и |x| = x.
+
+    x = (x + 9)/2
+
+    2x = x + 9
+
+    x = 9, y = |9| = 9
+
+    Обе абсциссы имеют нужный знак. На каждом луче уравнение дало одну точку.
+
+    Ответ: В. (−3; 3) и (9; 9).
+
+    Проверка: (−3 + 9)/2 = 6/2 = 3.
+
+    (9 + 9)/2 = 18/2 = 9.
+  html: |
+    <p><img src="images/absolute-graph-2-06-solution.png" alt="От пересечений опущены перпендикуляры к оси абсцисс. Абсциссы их оснований равны −3 и 9. На левом луче ордината равна 3, на правом равна 9."></p>
+    <p>Слева по сетке читаем точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;3)</annotation></semantics></math>, справа — <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo separator="true">;</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(9;9)</annotation></semantics></math>. Проверим оба луча по формулам.</p>
+    <p>На левом луче <math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\le 0</annotation></semantics></math> и <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">|x|=-x</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-x=\dfrac{x+9}{2}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>x</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-2x=x+9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>x</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-3x=9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mi>y</mi><mo>=</mo><mi>|</mi><mo>−</mo><mn>3</mn><mi>|</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3,\quad y=|-3|=3</annotation></semantics></math></p>
+    <p>Для правого луча <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge 0</annotation></semantics></math> и <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">|x|=x</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\dfrac{x+9}{2}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">2x=x+9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>9</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mi>y</mi><mo>=</mo><mi>|</mi><mn>9</mn><mi>|</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=9,\quad y=|9|=9</annotation></semantics></math></p>
+    <p>Обе абсциссы имеют нужный знак. На каждом луче уравнение дало одну точку.</p>
+    <p>Ответ: В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;3)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo separator="true">;</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(9;9)</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn><mo>+</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\dfrac{-3+9}{2}=\dfrac{6}{2}=3</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>9</mn><mo>+</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>18</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">\dfrac{9+9}{2}=\dfrac{18}{2}=9</annotation></semantics></math>.</p>
+  images:
+  - file: images/absolute-graph-2-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph-2
+    type: absolute-graph-intersections
+  number: 92

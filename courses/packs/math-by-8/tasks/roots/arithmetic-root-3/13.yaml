@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Кинетическая энергия тела массой m, которое движется со скоростью v, равна
+
+    E = mv²/2
+
+    Вырази скорость v через E и m.
+  html: |
+    <p>Кинетическая энергия тела массой <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>, которое движется со скоростью <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>, равна</p>
+    <p><math display="block"><semantics><mrow><mi>E</mi><mo>=</mo><mfrac><mrow><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">E=\frac{mv^2}{2}</annotation></semantics></math></p>
+    <p>Вырази скорость <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> через <math><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math> и <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        v = √(2E) : m
+    - id: 2
+      text: >-
+        v = E/m
+    - id: 3
+      text: >-
+        v = √(2E/m)
+      correct: true
+    - id: 4
+      text: >-
+        v = √(2Em)
+    - id: 5
+      text: >-
+        v = √(E/(2m))
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Сначала добейся, чтобы в одной части равенства остался только квадрат скорости. Скорость не бывает отрицательной.
+explanation:
+  text: |
+    Умножим обе части на 2:
+
+    2E = mv²
+
+    Масса m положительна. Разделим обе части на m:
+
+    v² = 2E/m
+
+    Скорость не бывает отрицательной, поэтому v — арифметический корень из 2E/m:
+
+    v = √(2E/m)
+
+    Ответ: В. v = √(2E/m).
+
+    Проверка: подставим v в формулу. По определению корня (√(2E/m))² = 2E/m, поэтому
+
+    mv²/2 = (m/2) · v² = (m/2) · (2E/m) = E
+  html: |
+    <p>Умножим обе части на 2:</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>E</mi><mo>=</mo><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2E=mv^2</annotation></semantics></math></p>
+    <p>Масса <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> положительна. Разделим обе части на <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>E</mi></mrow><mi>m</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">v^2=\dfrac{2E}{m}</annotation></semantics></math></p>
+    <p>Скорость не бывает отрицательной, поэтому <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> — арифметический корень из <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>E</mi></mrow><mi>m</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{2E}{m}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>v</mi><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>E</mi></mrow><mi>m</mi></mfrac></mstyle></msqrt></mrow><annotation encoding="application/x-tex">v=\sqrt{\dfrac{2E}{m}}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>v</mi><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>E</mi></mrow><mi>m</mi></mfrac></mstyle></msqrt></mrow><annotation encoding="application/x-tex">v=\sqrt{\dfrac{2E}{m}}</annotation></semantics></math>.</p>
+    <p>Проверка: подставим <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> в формулу. По определению корня <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>E</mi></mrow><mi>m</mi></mfrac></mstyle></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>E</mi></mrow><mi>m</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(\sqrt{\dfrac{2E}{m}}\right)^2=\dfrac{2E}{m}</annotation></semantics></math>, поэтому</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>m</mi><mn>2</mn></mfrac></mstyle><mo>⋅</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>m</mi><mn>2</mn></mfrac></mstyle><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>E</mi></mrow><mi>m</mi></mfrac></mstyle><mo>=</mo><mi>E</mi></mrow><annotation encoding="application/x-tex">\dfrac{mv^2}{2}=\dfrac{m}{2}\cdot v^2=\dfrac{m}{2}\cdot\dfrac{2E}{m}=E</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 56
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'express-from-formula'

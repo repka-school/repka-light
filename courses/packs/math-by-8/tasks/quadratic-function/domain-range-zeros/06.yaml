@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Ветви направлены вниз. Парабола пересекает ось x у отметок −8 и −2. Вершина над отметкой −5 находится на уровне 9 вертикальной оси.
+
+    Найди наибольшее значение функции по её графику.
+  html: |
+    <p><img src="images/domain-range-zeros-06-question.png" alt="Ветви направлены вниз. Парабола пересекает ось x у отметок −8 и −2. Вершина над отметкой −5 находится на уровне 9 вертикальной оси."></p>
+    <p>Найди наибольшее значение функции по её графику.</p>
+  images:
+  - file: images/domain-range-zeros-06-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '−5'
+  - id: 2
+    text: '−8'
+  - id: 3
+    text: '9'
+    correct: true
+  - id: 4
+    text: '6'
+  - id: 5
+    text: '−2'
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory
+  hint:
+    text: Прочитай ординату самой высокой точки параболы.
+explanation:
+  text: |
+    С обеих сторон от вершины парабола опускается, поэтому наибольшее значение функция принимает в вершине.
+
+    Горизонтальная линия сетки через вершину проходит через отметку 9 на оси y. Наибольшее значение равно 9.
+
+    Ответ: В. 9.
+  html: |
+    <p>С обеих сторон от вершины парабола опускается, поэтому наибольшее значение функция принимает в вершине.</p>
+    <p>Горизонтальная линия сетки через вершину проходит через отметку <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> на оси <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>. Наибольшее значение равно <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>.</p>
+    <p><strong>Ответ:</strong> В. <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: graph-extreme
+  number: 90

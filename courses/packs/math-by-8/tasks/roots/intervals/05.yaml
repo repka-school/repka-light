@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    На каком графике заштрихован промежуток [−8; 13)?
+
+    На всех графиках отмечены −8 и 13. График 1: между ними штриховка, оба кружка пустые. График 2: от закрашенного −8 штриховка идёт вправо без конца. График 3: штриховка между двумя закрашенными кружками. График 4: штриховка между пустым левым и закрашенным правым кружками. График 5: штриховка между закрашенным левым и пустым правым кружками.
+  html: |
+    <p>На каком графике заштрихован промежуток <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>13</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-8;\,13)</annotation></semantics></math>?</p>
+    <p><img src="images/intervals-05-question.png" alt="На всех графиках отмечены −8 и 13. График 1: между ними штриховка, оба кружка пустые. График 2: от закрашенного −8 штриховка идёт вправо без конца. График 3: штриховка между двумя закрашенными кружками. График 4: штриховка между пустым левым и закрашенным правым кружками. График 5: штриховка между закрашенным левым и пустым правым кружками."></p>
+  images:
+  - file: images/intervals-05-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: График 1
+  - id: 2
+    text: График 2
+  - id: 3
+    text: График 3
+  - id: 4
+    text: График 4
+  - id: 5
+    text: График 5
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Установи, какую отметку требует каждая скобка.
+  theory:
+  - math-by-8:roots:intervals:theory
+explanation:
+  text: |
+    Промежуток ограничен числами −8 и 13. Нужна штриховка только между ними.
+
+    Скобка у −8 квадратная, поэтому левый кружок закрашен. Скобка у 13 круглая, поэтому правый кружок пустой. Так устроен график 5.
+
+    Ответ: Д. График 5.
+  html: |
+    <p>Промежуток ограничен числами <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math> и <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>. Нужна штриховка только между ними.</p>
+    <p>Скобка у <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math> квадратная, поэтому левый кружок закрашен. Скобка у <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math> круглая, поэтому правый кружок пустой. Так устроен график 5.</p>
+    <p>Ответ: Д. График 5.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: intervals
+    type: interval-draw
+  number: 242

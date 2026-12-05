@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Пусть f(x) = x³. Найди значение выражения 2(f(a) − 3f(1)) + 2f(−a) при произвольном a.
+  html: <p>Пусть <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">f(x)=x^3</annotation></semantics></math>. Найди значение выражения <math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>3</mn><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>2</mn><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">2(f(a)-3f(1))+2f(-a)</annotation></semantics></math> при произвольном <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: 4a³ − 6
+    - id: 2
+      text: −3
+    - id: 3
+      text: −6
+      correct: true
+    - id: 4
+      text: −4a³ − 6
+    - id: 5
+      text: '0'
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: function-properties
+  - subject: math
+    concept: algebraic-expressions
+learning:
+  theory:
+    - math-by-8:functions:cube:theory-properties
+  hint:
+    text: Запиши отдельно значения функции при противоположных аргументах. На какие слагаемые действует множитель перед скобками?
+explanation:
+  text: |
+    Подставим значения функции в трёх точках: f(a) = a³, f(1) = 1, f(−a) = −a³.
+
+    2(f(a) − 3f(1)) + 2f(−a) =
+
+    = 2(a³ − 3) + 2(−a³) =
+
+    = 2a³ − 6 − 2a³ = −6
+
+    Ответ: В. −6.
+  html: |-
+    <p>Подставим значения функции в трёх точках: <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">f(a)=a^3</annotation></semantics></math>, <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">f(1)=1</annotation></semantics></math>, <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>a</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">f(-a)=-a^3</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>3</mn><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>2</mn><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">2(f(a)-3f(1))+2f(-a)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>a</mi><mn>3</mn></msup><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>a</mi><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=2(a^3-3)+2(-a^3)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><msup><mi>a</mi><mn>3</mn></msup><mo>−</mo><mn>6</mn><mo>−</mo><mn>2</mn><msup><mi>a</mi><mn>3</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=2a^3-6-2a^3=-6</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 48
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-odd-identity

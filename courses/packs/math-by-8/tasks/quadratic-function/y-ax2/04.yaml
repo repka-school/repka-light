@@ -1,0 +1,81 @@
+status: active
+question:
+  text: |
+    На рисунке — график функции y = x² и прямая y = 9. При каких значениях x значение функции меньше 9?
+
+    Клетчатая координатная плоскость, клетка — единица. Парабола y = x² и горизонтальная штриховая прямая y = 9; парабола пересекает прямую в двух точках.
+  html: |
+    <p>На рисунке — график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math> и прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">y=9</annotation></semantics></math>. При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значение функции меньше 9?</p>
+    <p><img src="images/y-ax2-below-question.png" alt="Клетчатая координатная плоскость, клетка — единица. Парабола y = x² и горизонтальная штриховая прямая y = 9; парабола пересекает прямую в двух точках."></p>
+  images:
+    - file: images/y-ax2-below-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x < 3
+    - id: 2
+      text: >-
+        −9 < x < 9
+    - id: 3
+      text: >-
+        x < −3 или x > 3
+    - id: 4
+      text: >-
+        −3 ≤ x ≤ 3
+    - id: 5
+      text: >-
+        −3 < x < 3
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Значение функции меньше 9 там, где парабола лежит ниже прямой y = 9. Найди, при каких x парабола пересекает эту прямую.
+explanation:
+  text: |
+    Значение функции меньше 9 там, где парабола лежит ниже прямой y = 9.
+
+    Найдём абсциссы точек, в которых парабола пересекает прямую. В них значение функции равно 9:
+
+    x² = 9
+
+    x₁ = −3
+
+    x₂ = 3
+
+    Между этими точками парабола лежит ниже прямой, а левее −3 и правее 3 — выше.
+
+    Та же парабола и прямая y = 9. Дуга параболы между точками (−3; 9) и (3; 9) выделена цветом, концы дуги — пустые кружки, от них штриховые линии опущены к оси x в точки −3 и 3.
+
+    При x = −3 и x = 3 значение функции равно 9, а не меньше 9, поэтому эти значения не подходят.
+
+    Ответ: Д. −3 < x < 3.
+  html: |
+    <p>Значение функции меньше 9 там, где парабола лежит ниже прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">y=9</annotation></semantics></math>.</p>
+    <p>Найдём абсциссы точек, в которых парабола пересекает прямую. В них значение функции равно 9:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x^2=9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_1=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_2=3</annotation></semantics></math></p>
+    <p>Между этими точками парабола лежит ниже прямой, а левее <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> и правее <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> — выше.</p>
+    <p><img src="images/y-ax2-below-solution.png" alt="Та же парабола и прямая y = 9. Дуга параболы между точками (−3; 9) и (3; 9) выделена цветом, концы дуги — пустые кружки, от них штриховые линии опущены к оси x в точки −3 и 3."></p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> значение функции равно 9, а не меньше 9, поэтому эти значения не подходят.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3&lt;x&lt;3</annotation></semantics></math>.</p>
+  images:
+    - file: images/y-ax2-below-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 4
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-read-graph'

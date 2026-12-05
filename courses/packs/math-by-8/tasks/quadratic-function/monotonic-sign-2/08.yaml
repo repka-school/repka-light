@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    При каких значениях x функция y = −2x² + 7x + 4 принимает неотрицательные значения?
+  html: |
+    <p>При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=-2x^2+7x+4</annotation></semantics></math> принимает неотрицательные значения?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−0,5; 4)
+  - id: 2
+    text: >-
+      [−4; 0,5]
+  - id: 3
+    text: >-
+      [−0,5; 4]
+    correct: true
+  - id: 4
+    text: >-
+      (−∞; −0,5] ∪ [4; +∞)
+  - id: 5
+    text: >-
+      (−0,5; 4]
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-equations:root-formula:theory
+  - math-by-8:quadratic-function:monotonic-sign-2:theory-formula
+  hint:
+    text: |
+      Сначала найди нули функции.
+explanation:
+  text: |
+    D = 7² − 4 · (−2) · 4 =
+
+    = 49 + 32 = 81 = 9²
+
+    x₁ = (−7 + 9)/(−4) = 2/(−4) = −0,5
+
+    x₂ = (−7 − 9)/(−4) = −16/(−4) = 4
+
+    Коэффициент при x² отрицателен. Ветви направлены вниз, и между нулями парабола проходит над осью абсцисс. Оба конца подходят: в них y = 0, а требуется y ≥ 0.
+
+    На оси x отмечены −0,5 и 4. Между ними стоит плюс, снаружи — минусы. Выделен отрезок с двумя закрашенными концами.
+
+    Ответ: В. [−0,5; 4].
+  html: |
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>4</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=7^2-4\cdot(-2)\cdot4=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>49</mn><mo>+</mo><mn>32</mn><mo>=</mo><mn>81</mn><mo>=</mo><msup><mn>9</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=49+32=81=9^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>7</mn><mo>+</mo><mn>9</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-7+9}{-4}=\dfrac{2}{-4}=-0{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>7</mn><mo>−</mo><mn>9</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>16</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></mfrac></mstyle><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-7-9}{-4}=\dfrac{-16}{-4}=4</annotation></semantics></math></p>
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> отрицателен. Ветви направлены вниз, и между нулями парабола проходит над осью абсцисс. Оба конца подходят: в них <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>, а требуется <math><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ge0</annotation></semantics></math>.</p>
+    <p><img src="images/monotonic-sign-2-08-solution.png" alt="На оси x отмечены −0,5 и 4. Между ними стоит плюс, снаружи — минусы. Выделен отрезок с двумя закрашенными концами."></p>
+    <p>Ответ: В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo separator="true">;</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-0{,}5;4]</annotation></semantics></math>.</p>
+  images:
+  - file: images/monotonic-sign-2-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: signs-from-formula
+  number: 118

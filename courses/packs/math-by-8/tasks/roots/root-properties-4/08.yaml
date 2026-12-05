@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |
+    Упрости выражение −7,2√(1 25/144 · y²), если y ≤ 0.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7,2</mn><msqrt><mrow><mn>1</mn><mfrac><mn>25</mn><mn>144</mn></mfrac><mo>⋅</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">-7{,}2\sqrt{1\frac{25}{144}\cdot y^2}</annotation></semantics></math>, если <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\le0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −7,8y
+    - id: 2
+      text: >-
+        10,2y
+    - id: 3
+      text: >-
+        8,45y
+    - id: 4
+      text: >-
+        0,65y
+    - id: 5
+      text: >-
+        7,8y
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Обрати смешанное число в неправильную дробь. Модуль, который получится, раскрой по знаку y, а на число перед корнем умножь после этого.
+explanation:
+  text: |
+    Обратим смешанное число в неправильную дробь:
+
+    1 25/144 = (1 · 144 + 25)/144 = 169/144
+
+    Под корнем квадрат одночлена:
+
+    (169/144) · y² = ((13/12)y)²
+
+    √((169/144) · y²) = |(13/12)y| =
+
+    = (13/12) · |y|
+
+    Так как y ≤ 0, то |y| = −y: при y = 0 обе части равны нулю.
+
+    (13/12) · |y| = −(13/12)y
+
+    Умножим на число перед корнем, когда модуль уже снят:
+
+    −7,2 · (−(13/12)y) = ((7,2 · 13)/12)y =
+
+    = 0,6 · 13y = 7,8y
+
+    Ответ: Д. 7,8y.
+
+    Проверка: при y = −12 данное выражение равно −7,2√((169/144) · 144) = −7,2 · 13 = −93,6, а ответ 7,8y равен 7,8 · (−12) = −93,6.
+  html: |
+    <p>Обратим смешанное число в неправильную дробь:</p>
+    <p><math><semantics><mrow><mn>1</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>144</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>⋅</mo><mn>144</mn><mo>+</mo><mn>25</mn></mrow><mn>144</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>169</mn><mn>144</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">1\dfrac{25}{144}=\dfrac{1\cdot144+25}{144}=\dfrac{169}{144}</annotation></semantics></math></p>
+    <p>Под корнем квадрат одночлена:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>169</mn><mn>144</mn></mfrac></mstyle><mo>⋅</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>12</mn></mfrac></mstyle><mi>y</mi><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\dfrac{169}{144}\cdot y^2=\left(\dfrac{13}{12}y\right)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>169</mn><mn>144</mn></mfrac></mstyle><mo>⋅</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="true">|</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>12</mn></mfrac></mstyle><mi>y</mi><mo fence="true" form="postfix" stretchy="true">|</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{169}{144}\cdot y^2}=\left|\dfrac{13}{12}y\right|=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>12</mn></mfrac></mstyle><mo>⋅</mo><mi>|</mi><mi>y</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">=\dfrac{13}{12}\cdot|y|</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\le0</annotation></semantics></math>, то <math><semantics><mrow><mi>|</mi><mi>y</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">|y|=-y</annotation></semantics></math>: при <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math> обе части равны нулю.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>12</mn></mfrac></mstyle><mo>⋅</mo><mi>|</mi><mi>y</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>12</mn></mfrac></mstyle><mi>y</mi></mrow><annotation encoding="application/x-tex">\dfrac{13}{12}\cdot|y|=-\dfrac{13}{12}y</annotation></semantics></math></p>
+    <p>Умножим на число перед корнем, когда модуль уже снят:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7,2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>12</mn></mfrac></mstyle><mi>y</mi><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7,2</mn><mo>⋅</mo><mn>13</mn></mrow><mn>12</mn></mfrac></mstyle><mi>y</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">-7{,}2\cdot\left(-\dfrac{13}{12}y\right)=\dfrac{7{,}2\cdot13}{12}y=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,6</mn><mo>⋅</mo><mn>13</mn><mi>y</mi><mo>=</mo><mn>7,8</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">=0{,}6\cdot13y=7{,}8y</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mn>7,8</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">7{,}8y</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">y=-12</annotation></semantics></math> данное выражение равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7,2</mn><msqrt><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>169</mn><mn>144</mn></mfrac></mstyle><mo>⋅</mo><mn>144</mn></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7,2</mn><mo>⋅</mo><mn>13</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>93,6</mn></mrow><annotation encoding="application/x-tex">-7{,}2\sqrt{\dfrac{169}{144}\cdot144}=-7{,}2\cdot13=-93{,}6</annotation></semantics></math>, а ответ <math><semantics><mrow><mn>7,8</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">7{,}8y</annotation></semantics></math> равен <math><semantics><mrow><mn>7,8</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>93,6</mn></mrow><annotation encoding="application/x-tex">7{,}8\cdot(-12)=-93{,}6</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 105
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sq-letter-sign'

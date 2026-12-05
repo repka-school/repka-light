@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    У квадратичной функции коэффициент при x² равен 1 или −1. Верхняя строка таблицы задаёт аргумент x, нижняя показывает, как меняется значение y.
+
+    x < −6 | x = −6 | x > −6
+    ↗ | 8 | ↘
+
+    Какая формула задаёт эту функцию?
+  html: |
+    <p>У квадратичной функции коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен 1 или <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>. Верхняя строка таблицы задаёт аргумент <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, нижняя показывает, как меняется значение <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>.</p>
+    <table><tr><th><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x &lt; -6</annotation></semantics></math></th><th><math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math></th><th><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x &gt; -6</annotation></semantics></math></th></tr><tr><td>↗</td><td><math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math></td><td>↘</td></tr></table>
+    <p>Какая формула задаёт эту функцию?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: y = (x + 6)² + 8
+  - id: 2
+    text: y = −(x + 6)² + 8
+    correct: true
+  - id: 3
+    text: y = −(x − 6)² + 8
+  - id: 4
+    text: y = −(x + 6)² − 8
+  - id: 5
+    text: y = −(x − 8)² − 6
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  - math-by-8:quadratic-function:shifts:theory-vertex
+  hint:
+    text: Какие координаты вершины даёт средний столбец? Куда направлены ветви параболы с таким ходом значений?
+explanation:
+  text: |
+    При x = −6 функция достигает максимума 8: значения сначала растут, затем убывают. Значит, ветви направлены вниз и коэффициент при квадрате равен −1.
+
+    В вершине квадрат обращается в нуль. При x = −6 нулю равно выражение x + 6. Чтобы в вершине значение равнялось 8, к квадрату со знаком минус прибавим 8.
+
+    Ответ: Б. y = −(x + 6)² + 8.
+  html: |
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> функция достигает максимума 8: значения сначала растут, затем убывают. Значит, ветви направлены вниз и коэффициент при квадрате равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>.</p>
+    <p>В вершине квадрат обращается в нуль. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> нулю равно выражение <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x+6</annotation></semantics></math>. Чтобы в вершине значение равнялось 8, к квадрату со знаком минус прибавим 8.</p>
+    <p><strong>Ответ:</strong> Б. <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y = -(x + 6)^2 + 8</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: variation-match
+  number: 101

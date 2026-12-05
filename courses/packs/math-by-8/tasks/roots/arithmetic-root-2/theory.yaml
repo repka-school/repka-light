@@ -1,0 +1,54 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Найди значение выражения 2√100 − √36 : √4.
+
+    Корень — это число, поэтому сначала найдём значение каждого корня: √100 = 10, √36 = 6, √4 = 2. Затем выполним действия в обычном порядке: деление раньше вычитания.
+
+    2√100 − √36 : √4 =
+
+    = 2 · 10 − 6 : 2 =
+
+    = 20 − 3 = 17
+
+    Чтобы найти значение выражения с корнями, нужно:
+    1) найти значение каждого корня;
+    2) выполнить действия в обычном порядке: сначала умножение и деление, потом сложение и вычитание.
+
+    Число перед корнем — множитель: 2√100 означает 2 · √100. Поэтому на число перед корнем умножаем значение корня, а не подкоренное число: 2√100 = 2 · 10 = 20, а не 2 · 100.
+
+    Подкоренное выражение считаем целиком, как будто оно стоит в скобках: сначала находим его значение, потом извлекаем корень. Например, √(9 + 16) = √25 = 5.
+
+    Обрати внимание: корень из суммы не всегда равен сумме корней. Сумма корней √9 + √16 = 3 + 4 = 7, а корень из суммы √(9 + 16) = 5.
+
+    Чтобы сравнить корень с числом, находим значение корня и сравниваем его с этим числом. Например, √400 = 20 и 20 < 25, поэтому √400 < 25.
+
+    Обрати внимание: подкоренное число с числом вне корня не сравнивают. Хотя 400 > 25, корень √400 меньше 25.
+
+    Два корня сравниваем так же, по их значениям. Например, √0,49 = 0,7 и √(9/16) = 3/4 = 0,75. Так как 0,7 < 0,75, то √0,49 < √(9/16).
+
+    Запомни: в выражении с корнями сначала находим значение каждого корня, а потом считаем и сравниваем.
+  html: |
+    <p>Задача. Найди значение выражения <math><semantics><mrow><mn>2</mn><msqrt><mn>100</mn></msqrt><mo>−</mo><msqrt><mn>36</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>4</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{100}-\sqrt{36}:\sqrt{4}</annotation></semantics></math>.</p>
+    <p>Корень — это число, поэтому сначала найдём значение каждого корня: <math><semantics><mrow><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\sqrt{100}=10</annotation></semantics></math>, <math><semantics><mrow><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\sqrt{36}=6</annotation></semantics></math>, <math><semantics><mrow><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{4}=2</annotation></semantics></math>. Затем выполним действия в обычном порядке: деление раньше вычитания.</p>
+    <p><math><semantics><mrow><mn>2</mn><msqrt><mn>100</mn></msqrt><mo>−</mo><msqrt><mn>36</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>4</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">2\sqrt{100}-\sqrt{36}:\sqrt{4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>10</mn><mo>−</mo><mn>6</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=2\cdot10-6:2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>20</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">=20-3=17</annotation></semantics></math></p>
+    <p>Чтобы найти значение выражения с корнями, нужно:<br>1) найти значение каждого корня;<br>2) выполнить действия в обычном порядке: сначала умножение и деление, потом сложение и вычитание.</p>
+    <p>Число перед корнем — множитель: <math><semantics><mrow><mn>2</mn><msqrt><mn>100</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{100}</annotation></semantics></math> означает <math><semantics><mrow><mn>2</mn><mo>⋅</mo><msqrt><mn>100</mn></msqrt></mrow><annotation encoding="application/x-tex">2\cdot\sqrt{100}</annotation></semantics></math>. Поэтому на число перед корнем умножаем значение корня, а не подкоренное число: <math><semantics><mrow><mn>2</mn><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">2\sqrt{100}=2\cdot10=20</annotation></semantics></math>, а не <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">2\cdot100</annotation></semantics></math>.</p>
+    <p>Подкоренное выражение считаем целиком, как будто оно стоит в скобках: сначала находим его значение, потом извлекаем корень. Например, <math><semantics><mrow><msqrt><mrow><mn>9</mn><mo>+</mo><mn>16</mn></mrow></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sqrt{9+16}=\sqrt{25}=5</annotation></semantics></math>.</p>
+    <p>Обрати внимание: корень из суммы не всегда равен сумме корней. Сумма корней <math><semantics><mrow><msqrt><mn>9</mn></msqrt><mo>+</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{9}+\sqrt{16}=3+4=7</annotation></semantics></math>, а корень из суммы <math><semantics><mrow><msqrt><mrow><mn>9</mn><mo>+</mo><mn>16</mn></mrow></msqrt><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sqrt{9+16}=5</annotation></semantics></math>.</p>
+    <p>Чтобы сравнить корень с числом, находим значение корня и сравниваем его с этим числом. Например, <math><semantics><mrow><msqrt><mn>400</mn></msqrt><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">\sqrt{400}=20</annotation></semantics></math> и <math><semantics><mrow><mn>20</mn><mo>&lt;</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">20&lt;25</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mn>400</mn></msqrt><mo>&lt;</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">\sqrt{400}&lt;25</annotation></semantics></math>.</p>
+    <p>Обрати внимание: подкоренное число с числом вне корня не сравнивают. Хотя <math><semantics><mrow><mn>400</mn><mo>&gt;</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">400&gt;25</annotation></semantics></math>, корень <math><semantics><msqrt><mn>400</mn></msqrt><annotation encoding="application/x-tex">\sqrt{400}</annotation></semantics></math> меньше 25.</p>
+    <p>Два корня сравниваем так же, по их значениям. Например, <math><semantics><mrow><msqrt><mn>0,49</mn></msqrt><mo>=</mo><mn>0,7</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}49}=0{,}7</annotation></semantics></math> и <math><semantics><mrow><msqrt><mfrac><mn>9</mn><mn>16</mn></mfrac></msqrt><mo>=</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mo>=</mo><mn>0,75</mn></mrow><annotation encoding="application/x-tex">\sqrt{\frac{9}{16}}=\frac{3}{4}=0{,}75</annotation></semantics></math>. Так как <math><semantics><mrow><mn>0,7</mn><mo>&lt;</mo><mn>0,75</mn></mrow><annotation encoding="application/x-tex">0{,}7&lt;0{,}75</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mn>0,49</mn></msqrt><mo>&lt;</mo><msqrt><mfrac><mn>9</mn><mn>16</mn></mfrac></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{0{,}49}&lt;\sqrt{\frac{9}{16}}</annotation></semantics></math>.</p>
+    <p>Запомни: в выражении с корнями сначала находим значение каждого корня, а потом считаем и сравниваем.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-2'
+learning:
+  title: Порядок действий в выражении с корнями
+  subject: math

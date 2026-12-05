@@ -1,0 +1,53 @@
+status: active
+question:
+  text: |
+    Найди значение функции y = √x при x = 6889.
+  html: |
+    <p>Найди значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6889</mn></mrow><annotation encoding="application/x-tex">x=6889</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: '80'
+    - id: 2
+      text: '83'
+      correct: true
+    - id: 3
+      text: −83
+    - id: 4
+      text: '89'
+    - id: 5
+      text: 3444,5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: Между какими круглыми десятками лежит корень? Какими цифрами может оканчиваться целый корень, если его квадрат оканчивается на 9?
+explanation:
+  text: |
+    80² = 6400, а 90² = 8100. Между 80 и 90 только у 83 и 87 квадрат оканчивается на 9.
+
+    83² = (80 + 3)² = 6400 + 480 + 9 = 6889.
+
+    Число 83 положительно, значит, √6889 = 83.
+
+    Ответ: Б. 83.
+  html: |
+    <p><math><semantics><mrow><msup><mn>80</mn><mn>2</mn></msup><mo>=</mo><mn>6400</mn></mrow><annotation encoding="application/x-tex">80^2=6400</annotation></semantics></math>, а <math><semantics><mrow><msup><mn>90</mn><mn>2</mn></msup><mo>=</mo><mn>8100</mn></mrow><annotation encoding="application/x-tex">90^2=8100</annotation></semantics></math>. Между <math><semantics><mn>80</mn><annotation encoding="application/x-tex">80</annotation></semantics></math> и <math><semantics><mn>90</mn><annotation encoding="application/x-tex">90</annotation></semantics></math> только у <math><semantics><mn>83</mn><annotation encoding="application/x-tex">83</annotation></semantics></math> и <math><semantics><mn>87</mn><annotation encoding="application/x-tex">87</annotation></semantics></math> квадрат оканчивается на <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>83</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>80</mn><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>6400</mn><mo>+</mo><mn>480</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>6889</mn></mrow><annotation encoding="application/x-tex">83^2=(80+3)^2=6400+480+9=6889</annotation></semantics></math>.</p>
+    <p>Число <math><semantics><mn>83</mn><annotation encoding="application/x-tex">83</annotation></semantics></math> положительно, значит, <math><semantics><mrow><msqrt><mn>6889</mn></msqrt><mo>=</mo><mn>83</mn></mrow><annotation encoding="application/x-tex">\sqrt{6889}=83</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mn>83</mn><annotation encoding="application/x-tex">83</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-value
+  number: 50

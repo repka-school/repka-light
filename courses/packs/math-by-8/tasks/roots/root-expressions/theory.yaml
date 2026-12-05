@@ -1,0 +1,73 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Упростим выражение 3√19 + 5√19.
+
+    У обоих слагаемых есть общий множитель √19. Вынесем его за скобки по распределительному закону, как в 3x + 5x = (3 + 5)x = 8x:
+
+    3√19 + 5√19 = (3 + 5)√19 =
+
+    = 8√19
+
+    Определение. Подобные корни — слагаемые, у которых под знаком корня стоит одно и то же число. Число перед корнем называют коэффициентом. Например, 3√19 и −√19 — подобные корни, а 3√19 и 3√29 — нет.
+
+    Подобные корни складываем и вычитаем, как подобные слагаемые: складываем их коэффициенты, а корень оставляем тем же. Корень без числа перед ним имеет коэффициент 1, так как √19 = 1 · √19:
+
+    6√19 − √19 = (6 − 1)√19 = 5√19
+
+    Если в выражении корни из разных чисел, подобные собираем по группам, и каждая группа даёт своё слагаемое:
+
+    4√19 + 2√23 − 3√19 + √23 =
+
+    = (4 − 3)√19 + (2 + 1)√23 =
+
+    = √19 + 3√23
+
+    Дальше упрощать нечего: √19 и 3√23 не подобны.
+
+    Корни из разных чисел иногда становятся подобными после вынесения множителя за знак корня:
+
+    √56 + √126 = √(4 · 14) + √(9 · 14) =
+
+    = 2√14 + 3√14 = 5√14
+
+    Чтобы сложить или вычесть корни, нужно:
+    1) вынести множитель за знак каждого корня до конца;
+    2) собрать подобные корни в группы;
+    3) в каждой группе сложить коэффициенты, а корень оставить.
+
+    Обрати внимание: складываются только коэффициенты, подкоренные числа не складываются. Сумма корней не всегда равна корню из суммы: √9 + √16 = 3 + 4 = 7, а √(9 + 16) = √25 = 5. Поэтому 3√19 + 5√19 равно 8√19, а не 8√38.
+
+    Умножение подобных корней устроено иначе: корень умножается на корень, и √19 · √19 = 19. Поэтому 3√19 · 5√19 = 15 · 19 = 285, а сумма тех же выражений равна 8√19.
+
+    Запомни: a√c + b√c = (a + b)√c.
+  html: |
+    <p>Задача. Упростим выражение <math><semantics><mrow><mn>3</mn><msqrt><mn>19</mn></msqrt><mo>+</mo><mn>5</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{19}+5\sqrt{19}</annotation></semantics></math>.</p>
+    <p>У обоих слагаемых есть общий множитель <math><semantics><msqrt><mn>19</mn></msqrt><annotation encoding="application/x-tex">\sqrt{19}</annotation></semantics></math>. Вынесем его за скобки по распределительному закону, как в <math><semantics><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>x</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>=</mo><mn>8</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">3x+5x=(3+5)x=8x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>3</mn><msqrt><mn>19</mn></msqrt><mo>+</mo><mn>5</mn><msqrt><mn>19</mn></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>19</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">3\sqrt{19}+5\sqrt{19}=(3+5)\sqrt{19}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>8</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">=8\sqrt{19}</annotation></semantics></math></p>
+    <p>Определение. Подобные корни — слагаемые, у которых под знаком корня стоит одно и то же число. Число перед корнем называют коэффициентом. Например, <math><semantics><mrow><mn>3</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{19}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{19}</annotation></semantics></math> — подобные корни, а <math><semantics><mrow><mn>3</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{19}</annotation></semantics></math> и <math><semantics><mrow><mn>3</mn><msqrt><mn>29</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{29}</annotation></semantics></math> — нет.</p>
+    <p>Подобные корни складываем и вычитаем, как подобные слагаемые: складываем их коэффициенты, а корень оставляем тем же. Корень без числа перед ним имеет коэффициент 1, так как <math><semantics><mrow><msqrt><mn>19</mn></msqrt><mo>=</mo><mn>1</mn><mo>⋅</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{19}=1\cdot\sqrt{19}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>6</mn><msqrt><mn>19</mn></msqrt><mo>−</mo><msqrt><mn>19</mn></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>19</mn></msqrt><mo>=</mo><mn>5</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">6\sqrt{19}-\sqrt{19}=(6-1)\sqrt{19}=5\sqrt{19}</annotation></semantics></math></p>
+    <p>Если в выражении корни из разных чисел, подобные собираем по группам, и каждая группа даёт своё слагаемое:</p>
+    <p><math><semantics><mrow><mn>4</mn><msqrt><mn>19</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>23</mn></msqrt><mo>−</mo><mn>3</mn><msqrt><mn>19</mn></msqrt><mo>+</mo><msqrt><mn>23</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">4\sqrt{19}+2\sqrt{23}-3\sqrt{19}+\sqrt{23}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>19</mn></msqrt><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>23</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=(4-3)\sqrt{19}+(2+1)\sqrt{23}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>19</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>23</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{19}+3\sqrt{23}</annotation></semantics></math></p>
+    <p>Дальше упрощать нечего: <math><semantics><msqrt><mn>19</mn></msqrt><annotation encoding="application/x-tex">\sqrt{19}</annotation></semantics></math> и <math><semantics><mrow><mn>3</mn><msqrt><mn>23</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{23}</annotation></semantics></math> не подобны.</p>
+    <p>Корни из разных чисел иногда становятся подобными после вынесения множителя за знак корня:</p>
+    <p><math><semantics><mrow><msqrt><mn>56</mn></msqrt><mo>+</mo><msqrt><mn>126</mn></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>14</mn></mrow></msqrt><mo>+</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>14</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{56}+\sqrt{126}=\sqrt{4\cdot14}+\sqrt{9\cdot14}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><msqrt><mn>14</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>14</mn></msqrt><mo>=</mo><mn>5</mn><msqrt><mn>14</mn></msqrt></mrow><annotation encoding="application/x-tex">=2\sqrt{14}+3\sqrt{14}=5\sqrt{14}</annotation></semantics></math></p>
+    <p>Чтобы сложить или вычесть корни, нужно:<br>1) вынести множитель за знак каждого корня до конца;<br>2) собрать подобные корни в группы;<br>3) в каждой группе сложить коэффициенты, а корень оставить.</p>
+    <p>Обрати внимание: складываются только коэффициенты, подкоренные числа не складываются. Сумма корней не всегда равна корню из суммы: <math><semantics><mrow><msqrt><mn>9</mn></msqrt><mo>+</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{9}+\sqrt{16}=3+4=7</annotation></semantics></math>, а <math><semantics><mrow><msqrt><mrow><mn>9</mn><mo>+</mo><mn>16</mn></mrow></msqrt><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sqrt{9+16}=\sqrt{25}=5</annotation></semantics></math>. Поэтому <math><semantics><mrow><mn>3</mn><msqrt><mn>19</mn></msqrt><mo>+</mo><mn>5</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{19}+5\sqrt{19}</annotation></semantics></math> равно <math><semantics><mrow><mn>8</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">8\sqrt{19}</annotation></semantics></math>, а не <math><semantics><mrow><mn>8</mn><msqrt><mn>38</mn></msqrt></mrow><annotation encoding="application/x-tex">8\sqrt{38}</annotation></semantics></math>.</p>
+    <p>Умножение подобных корней устроено иначе: корень умножается на корень, и <math><semantics><mrow><msqrt><mn>19</mn></msqrt><mo>⋅</mo><msqrt><mn>19</mn></msqrt><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">\sqrt{19}\cdot\sqrt{19}=19</annotation></semantics></math>. Поэтому <math><semantics><mrow><mn>3</mn><msqrt><mn>19</mn></msqrt><mo>⋅</mo><mn>5</mn><msqrt><mn>19</mn></msqrt><mo>=</mo><mn>15</mn><mo>⋅</mo><mn>19</mn><mo>=</mo><mn>285</mn></mrow><annotation encoding="application/x-tex">3\sqrt{19}\cdot5\sqrt{19}=15\cdot19=285</annotation></semantics></math>, а сумма тех же выражений равна <math><semantics><mrow><mn>8</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">8\sqrt{19}</annotation></semantics></math>.</p>
+    <p>Запомни: <math><semantics><mrow><mi>a</mi><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>+</mo><mi>b</mi><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">a\sqrt{c}+b\sqrt{c}=(a+b)\sqrt{c}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+learning:
+  title: Подобные корни
+  subject: math

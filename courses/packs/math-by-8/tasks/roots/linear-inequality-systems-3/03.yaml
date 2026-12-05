@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    При каких x обе функции y = 5x − 19 и y = 34 − 4x принимают положительные значения?
+  html: |
+    <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> обе функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">y=5x-19</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>34</mn><mo>−</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y=34-4x</annotation></semantics></math> принимают положительные значения?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [3,8; 8,5]
+  - id: 2
+    text: >-
+      (3,8; +∞)
+  - id: 3
+    text: >-
+      (−∞; 8,5)
+  - id: 4
+    text: >-
+      (8,5; +∞)
+  - id: 5
+    text: >-
+      (3,8; 8,5)
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+- subject: math
+  concept: linear-function
+learning:
+  hint:
+    text: Сравни значение каждой функции с нулём. Какой знак означает положительное значение?
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    Каждое значение должно быть строго больше нуля.
+
+    5x − 19 > 0 и 34 − 4x > 0
+
+    5x > 19
+
+    x > 19/5 = 3,8
+
+    Из второго неравенства 34 > 4x.
+
+    x < 34/4 = 8,5
+
+    От пустой точки 3,8 заштрихован луч вправо, от пустой точки 8,5 — влево. Между границами штриховка двойная.
+
+    В общей части обоих лучей x больше 3,8 и меньше 8,5.
+
+    Ответ: Д. (3,8; 8,5).
+  html: |
+    <p>Каждое значение должно быть строго больше нуля.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>19</mn><mo>&gt;</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>34</mn><mo>−</mo><mn>4</mn><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}5x-19&gt;0\\34-4x&gt;0\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>&gt;</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">5x&gt;19</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>19</mn><mn>5</mn></mfrac></mstyle><mo>=</mo><mn>3,8</mn></mrow><annotation encoding="application/x-tex">x&gt;\dfrac{19}{5}=3{,}8</annotation></semantics></math></p>
+    <p>Из второго неравенства <math><semantics><mrow><mn>34</mn><mo>&gt;</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">34&gt;4x</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>34</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>8,5</mn></mrow><annotation encoding="application/x-tex">x&lt;\dfrac{34}{4}=8{,}5</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-3-03-solution.png" alt="От пустой точки 3,8 заштрихован луч вправо, от пустой точки 8,5 — влево. Между границами штриховка двойная."></p>
+    <p>В общей части обоих лучей <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> больше <math><semantics><mn>3,8</mn><annotation encoding="application/x-tex">3{,}8</annotation></semantics></math> и меньше <math><semantics><mn>8,5</mn><annotation encoding="application/x-tex">8{,}5</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3,8</mn><mo separator="true">;</mo><mn>8,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3{,}8;8{,}5)</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-3-03-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: conditions-to-system
+  number: 298

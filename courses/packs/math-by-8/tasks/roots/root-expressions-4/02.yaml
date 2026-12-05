@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Вычисли √((8 − √73)²) + √((13 − √73)²).
+  html: |
+    <p>Вычисли <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>−</mo><msqrt><mn>73</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>+</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>13</mn><mo>−</mo><msqrt><mn>73</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{(8-\sqrt{73})^2}+\sqrt{(13-\sqrt{73})^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        21
+    - id: 2
+      text: >-
+        −5
+    - id: 3
+      text: >-
+        2√73 − 21
+    - id: 4
+      text: >-
+        5
+      correct: true
+    - id: 5
+      text: >-
+        21 − 2√73
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: absolute-value
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-4:theory
+  hint:
+    text: >-
+      Между какими целыми числами из условия лежит корень? Определи знак каждой разности.
+explanation:
+  text: |
+    8² = 64, 13² = 169
+
+    Так как 64 < 73 < 169, то 8 < √73 < 13. Первая разность отрицательна, вторая положительна.
+
+    √((8 − √73)²) = |8 − √73| =
+
+    = √73 − 8
+
+    √((13 − √73)²) = |13 − √73| =
+
+    = 13 − √73
+
+    (√73 − 8) + (13 − √73) = 13 − 8 = 5
+
+    Ответ: Г. 5.
+  html: |
+    <p><math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn><mo separator="true">,</mo><mspace width="1em"></mspace><msup><mn>13</mn><mn>2</mn></msup><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">8^2=64,\quad 13^2=169</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>64</mn><mo>&lt;</mo><mn>73</mn><mo>&lt;</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">64&lt;73&lt;169</annotation></semantics></math>, то <math><semantics><mrow><mn>8</mn><mo>&lt;</mo><msqrt><mn>73</mn></msqrt><mo>&lt;</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">8&lt;\sqrt{73}&lt;13</annotation></semantics></math>. Первая разность отрицательна, вторая положительна.</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>−</mo><msqrt><mn>73</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>8</mn><mo>−</mo><msqrt><mn>73</mn></msqrt><mi>|</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(8-\sqrt{73})^2}=|8-\sqrt{73}|=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>73</mn></msqrt><mo>−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">=\sqrt{73}-8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>13</mn><mo>−</mo><msqrt><mn>73</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>13</mn><mo>−</mo><msqrt><mn>73</mn></msqrt><mi>|</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(13-\sqrt{73})^2}=|13-\sqrt{73}|=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>13</mn><mo>−</mo><msqrt><mn>73</mn></msqrt></mrow><annotation encoding="application/x-tex">=13-\sqrt{73}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>73</mn></msqrt><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>13</mn><mo>−</mo><msqrt><mn>73</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>13</mn><mo>−</mo><mn>8</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">(\sqrt{73}-8)+(13-\sqrt{73})=13-8=5</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 195
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-4'
+    type: 'abs-root-binomial'

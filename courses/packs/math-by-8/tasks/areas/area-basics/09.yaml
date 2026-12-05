@@ -1,0 +1,110 @@
+status: active
+question:
+  text: |
+    На рисунке прямоугольник ABCD и треугольник ADE с общей стороной AD. Сторона BC проходит через середины K и L сторон AE и DE, а EH — перпендикуляр к BC. Треугольник ADE и прямоугольник ABCD равновелики. Какое обоснование верно?
+
+    Прямоугольник ABCD, сторона AD внизу. Над ним вершина E треугольника ADE. Стороны AE и DE пересекают BC в точках K и L; равные отрезки AK и KE отмечены одним штрихом, DL и LE — двумя. Из E к BC проведён отрезок EH со значком прямого угла у H.
+  html: |
+    <p>На рисунке прямоугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> и треугольник <math><semantics><mrow><mi>A</mi><mi>D</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ADE</annotation></semantics></math> с общей стороной <math><semantics><mrow><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AD</annotation></semantics></math>. Сторона <math><semantics><mrow><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">BC</annotation></semantics></math> проходит через середины <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> и <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> сторон <math><semantics><mrow><mi>A</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">AE</annotation></semantics></math> и <math><semantics><mrow><mi>D</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">DE</annotation></semantics></math>, а <math><semantics><mrow><mi>E</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EH</annotation></semantics></math> — перпендикуляр к <math><semantics><mrow><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">BC</annotation></semantics></math>. Треугольник <math><semantics><mrow><mi>A</mi><mi>D</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ADE</annotation></semantics></math> и прямоугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> равновелики. Какое обоснование верно?</p>
+    <p><img src="images/area-basics-09-question.png" alt="Прямоугольник ABCD, сторона AD внизу. Над ним вершина E треугольника ADE. Стороны AE и DE пересекают BC в точках K и L; равные отрезки AK и KE отмечены одним штрихом, DL и LE — двумя. Из E к BC проведён отрезок EH со значком прямого угла у H."></p>
+  images:
+    - file: images/area-basics-09-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        △ABK = △EHK и △DCL = △EHL по гипотенузе и острому углу
+      correct: true
+    - id: 2
+      text: >-
+        △ABK = △DCL и △EHK = △EHL по гипотенузе и острому углу
+    - id: 3
+      text: >-
+        △ABK = △EHK и △DCL = △EHL, так как площади ADE и ABCD равны
+    - id: 4
+      text: >-
+        Треугольник ADE равен прямоугольнику ABCD: их можно наложить
+    - id: 5
+      text: >-
+        Площади ADE и ABCD равны, так как равны их периметры
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: equal-area-figures
+  - subject: math
+    concept: triangle-congruence
+learning:
+  hint:
+    text: >-
+      Найди часть, которая входит в обе фигуры, и сравни треугольники, которые остаются от каждой фигуры.
+  theory:
+    - math-by-8:areas:area-basics:theory-equal-area
+explanation:
+  text: |
+    Трапеция AKLD входит в обе фигуры. Треугольник ADE состоит из неё и треугольников EHK и EHL, прямоугольник ABCD — из неё и треугольников ABK и DCL.
+
+    Сравним треугольники ABK и EHK. Они прямоугольные: ∠ABK = 90° как угол прямоугольника, ∠EHK = 90°, так как EH ⊥ BC.
+
+    Их гипотенузы равны, так как K — середина AE:
+
+    AK = KE
+
+    Острые углы AKB и EKH равны как вертикальные. Значит, △ABK = △EHK по гипотенузе и острому углу.
+
+    Так же сравним треугольники DCL и EHL: ∠DCL = ∠EHL = 90°, DL = LE, так как L — середина DE, а углы DLC и ELH вертикальные. Значит, △DCL = △EHL по гипотенузе и острому углу.
+
+    Тот же рисунок. Треугольники ABK и EHK закрашены и подписаны цифрой 1, треугольники DCL и EHL закрашены и подписаны цифрой 2; трапеция AKLD не закрашена.
+
+    Фигуры разбиты на попарно равные части: общую трапецию и две пары равных треугольников. Равные фигуры имеют равные площади, а площадь фигуры равна сумме площадей её частей, поэтому треугольник ADE и прямоугольник ABCD равновелики.
+
+    Ответ: А. △ABK = △EHK и △DCL = △EHL по гипотенузе и острому углу.
+
+    Ошибки в других вариантах.
+
+    Б: треугольники ABK и DCL оба входят в прямоугольник, а EHK и EHL — оба в треугольник. Такие пары не связывают части двух разных фигур. К тому же △ABK = △DCL только тогда, когда E лежит над серединой AD.
+
+    В: это обоснование опирается на то, что нужно доказать, — на равенство площадей фигур. Кроме того, из равенства площадей треугольников не следует, что треугольники равны.
+
+    Г: треугольник не может быть равен прямоугольнику: равновеликие фигуры не обязательно равны, и наложением их не совместить.
+
+    Д: равные периметры не означают равных площадей. Возьмём полоску из 5 клеток и прямоугольник из 2 рядов по 4 клетки. Обойдём границу полоски по сторонам клеток:
+
+    5 + 1 + 5 + 1 = 12
+
+    Обойдём границу прямоугольника:
+
+    4 + 2 + 4 + 2 = 12
+
+    Периметры равны, по 12 сторон клетки, а площади у фигур 5 и 8 клеток.
+  html: |
+    <p>Трапеция <math><semantics><mrow><mi>A</mi><mi>K</mi><mi>L</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AKLD</annotation></semantics></math> входит в обе фигуры. Треугольник <math><semantics><mrow><mi>A</mi><mi>D</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ADE</annotation></semantics></math> состоит из неё и треугольников <math><semantics><mrow><mi>E</mi><mi>H</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">EHK</annotation></semantics></math> и <math><semantics><mrow><mi>E</mi><mi>H</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">EHL</annotation></semantics></math>, прямоугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> — из неё и треугольников <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">ABK</annotation></semantics></math> и <math><semantics><mrow><mi>D</mi><mi>C</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">DCL</annotation></semantics></math>.</p>
+    <p>Сравним треугольники <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">ABK</annotation></semantics></math> и <math><semantics><mrow><mi>E</mi><mi>H</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">EHK</annotation></semantics></math>. Они прямоугольные: <math><semantics><mrow><mi>∠</mi><mi>A</mi><mi>B</mi><mi>K</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle ABK=90^\circ</annotation></semantics></math> как угол прямоугольника, <math><semantics><mrow><mi>∠</mi><mi>E</mi><mi>H</mi><mi>K</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle EHK=90^\circ</annotation></semantics></math>, так как <math><semantics><mrow><mi>E</mi><mi>H</mi><mo>⟂</mo><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">EH\perp BC</annotation></semantics></math>.</p>
+    <p>Их гипотенузы равны, так как <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> — середина <math><semantics><mrow><mi>A</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">AE</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>A</mi><mi>K</mi><mo>=</mo><mi>K</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">AK=KE</annotation></semantics></math></p>
+    <p>Острые углы <math><semantics><mrow><mi>A</mi><mi>K</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AKB</annotation></semantics></math> и <math><semantics><mrow><mi>E</mi><mi>K</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EKH</annotation></semantics></math> равны как вертикальные. Значит, <math><semantics><mrow><mi>△</mi><mi>A</mi><mi>B</mi><mi>K</mi><mo>=</mo><mi>△</mi><mi>E</mi><mi>H</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">\triangle ABK=\triangle EHK</annotation></semantics></math> по гипотенузе и острому углу.</p>
+    <p>Так же сравним треугольники <math><semantics><mrow><mi>D</mi><mi>C</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">DCL</annotation></semantics></math> и <math><semantics><mrow><mi>E</mi><mi>H</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">EHL</annotation></semantics></math>: <math><semantics><mrow><mi>∠</mi><mi>D</mi><mi>C</mi><mi>L</mi><mo>=</mo><mi>∠</mi><mi>E</mi><mi>H</mi><mi>L</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle DCL=\angle EHL=90^\circ</annotation></semantics></math>, <math><semantics><mrow><mi>D</mi><mi>L</mi><mo>=</mo><mi>L</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">DL=LE</annotation></semantics></math>, так как <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> — середина <math><semantics><mrow><mi>D</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">DE</annotation></semantics></math>, а углы <math><semantics><mrow><mi>D</mi><mi>L</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">DLC</annotation></semantics></math> и <math><semantics><mrow><mi>E</mi><mi>L</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">ELH</annotation></semantics></math> вертикальные. Значит, <math><semantics><mrow><mi>△</mi><mi>D</mi><mi>C</mi><mi>L</mi><mo>=</mo><mi>△</mi><mi>E</mi><mi>H</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">\triangle DCL=\triangle EHL</annotation></semantics></math> по гипотенузе и острому углу.</p>
+    <p><img src="images/area-basics-09-solution.png" alt="Тот же рисунок. Треугольники ABK и EHK закрашены и подписаны цифрой 1, треугольники DCL и EHL закрашены и подписаны цифрой 2; трапеция AKLD не закрашена."></p>
+    <p>Фигуры разбиты на попарно равные части: общую трапецию и две пары равных треугольников. Равные фигуры имеют равные площади, а площадь фигуры равна сумме площадей её частей, поэтому треугольник <math><semantics><mrow><mi>A</mi><mi>D</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ADE</annotation></semantics></math> и прямоугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> равновелики.</p>
+    <p>Ответ: А. <math><semantics><mrow><mi>△</mi><mi>A</mi><mi>B</mi><mi>K</mi><mo>=</mo><mi>△</mi><mi>E</mi><mi>H</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">\triangle ABK=\triangle EHK</annotation></semantics></math> и <math><semantics><mrow><mi>△</mi><mi>D</mi><mi>C</mi><mi>L</mi><mo>=</mo><mi>△</mi><mi>E</mi><mi>H</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">\triangle DCL=\triangle EHL</annotation></semantics></math> по гипотенузе и острому углу.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: треугольники <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">ABK</annotation></semantics></math> и <math><semantics><mrow><mi>D</mi><mi>C</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">DCL</annotation></semantics></math> оба входят в прямоугольник, а <math><semantics><mrow><mi>E</mi><mi>H</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">EHK</annotation></semantics></math> и <math><semantics><mrow><mi>E</mi><mi>H</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">EHL</annotation></semantics></math> — оба в треугольник. Такие пары не связывают части двух разных фигур. К тому же <math><semantics><mrow><mi>△</mi><mi>A</mi><mi>B</mi><mi>K</mi><mo>=</mo><mi>△</mi><mi>D</mi><mi>C</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">\triangle ABK=\triangle DCL</annotation></semantics></math> только тогда, когда <math><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math> лежит над серединой <math><semantics><mrow><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AD</annotation></semantics></math>.</p>
+    <p>В: это обоснование опирается на то, что нужно доказать, — на равенство площадей фигур. Кроме того, из равенства площадей треугольников не следует, что треугольники равны.</p>
+    <p>Г: треугольник не может быть равен прямоугольнику: равновеликие фигуры не обязательно равны, и наложением их не совместить.</p>
+    <p>Д: равные периметры не означают равных площадей. Возьмём полоску из 5 клеток и прямоугольник из 2 рядов по 4 клетки. Обойдём границу полоски по сторонам клеток:</p>
+    <p><math><semantics><mrow><mn>5</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">5+1+5+1=12</annotation></semantics></math></p>
+    <p>Обойдём границу прямоугольника:</p>
+    <p><math><semantics><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">4+2+4+2=12</annotation></semantics></math></p>
+    <p>Периметры равны, по 12 сторон клетки, а площади у фигур 5 и 8 клеток.</p>
+  images:
+    - file: images/area-basics-09-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Площади многоугольников'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Площади многоугольников».'
+  number: 9
+  extra:
+    topic: 'areas'
+    lesson: 'area-basics'
+    type: 'equal-area-explain'

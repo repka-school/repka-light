@@ -1,0 +1,92 @@
+status: active
+question:
+  text: |
+    Реши неравенство (2x − 7)(2x + 7) > 3x² − 6x − 9.
+  html: <p>Реши неравенство <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">(2x-7)(2x+7)&gt;3x^2-6x-9</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−10; 4)
+  - id: 2
+    text: x ∈ (−∞; −4) ∪ (10; +∞)
+  - id: 3
+    text: x ∈ (−∞; −10] ∪ [4; +∞)
+  - id: 4
+    text: x ∈ (−∞; −10) ∪ (4; +∞)
+    correct: true
+  - id: 5
+    text: x ∈ (4; +∞)
+explanation:
+  text: |
+    Применим формулу разности квадратов:
+
+    (2x)² − 7² > 3x² − 6x − 9
+
+    4x² − 49 − 3x² + 6x + 9 > 0
+
+    x² + 6x − 40 > 0
+
+    Найдём нули по обратной теореме Виета:
+
+    −10 + 4 = −6, (−10) · 4 = −40
+
+    x₁ = −10
+
+    x₂ = 4
+
+    Старший коэффициент положителен, поэтому трёхчлен положителен на внешних лучах. Корни исключаем.
+
+    Пустые точки −10 и 4 разделяют ось на три части. Выделены внешние лучи со знаком плюс, над средним интервалом минус.
+
+    Ответ: Г. x ∈ (−∞; −10) ∪ (4; +∞).
+
+    Проверка: при x = 4 слева (8 − 7)(8 + 7) = 15, справа 48 − 24 − 9 = 15. При x = −10 слева (−27)(−13) = 351, справа 300 + 60 − 9 = 351.
+  html: '<p>Применим формулу разности квадратов:</p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mn>7</mn><mn>2</mn></msup><mo>&gt;</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">(2x)^2-7^2&gt;3x^2-6x-9</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>49</mn><mo>−</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-49-3x^2+6x+9&gt;0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>40</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+6x-40&gt;0</annotation></semantics></math></p>
+
+    <p>Найдём нули по обратной теореме Виета:</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo>+</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-10+4=-6</annotation></semantics></math>, <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">(-10)\cdot4=-40</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x_1=-10</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_2=4</annotation></semantics></math></p>
+
+    <p>Старший коэффициент положителен, поэтому трёхчлен положителен на внешних лучах. Корни исключаем.</p>
+
+    <p><img src="images/reducible-inequalities-2-02-solution.png" alt="Пустые точки −10 и 4 разделяют ось на три части. Выделены внешние лучи со знаком плюс, над средним интервалом минус."></p>
+
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;-10)\cup(4;+\infty)</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> слева <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">(8-7)(8+7)=15</annotation></semantics></math>, справа <math><semantics><mrow><mn>48</mn><mo>−</mo><mn>24</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">48-24-9=15</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x=-10</annotation></semantics></math> слева <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>351</mn></mrow><annotation encoding="application/x-tex">(-27)(-13)=351</annotation></semantics></math>, справа <math><semantics><mrow><mn>300</mn><mo>+</mo><mn>60</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>351</mn></mrow><annotation encoding="application/x-tex">300+60-9=351</annotation></semantics></math>.</p>'
+  images:
+  - file: images/reducible-inequalities-2-02-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: algebraic-expressions
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory
+  hint:
+    text: Заметь, чем отличаются множители в левой части.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: square-identities
+  number: 173

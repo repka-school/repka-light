@@ -6,6 +6,7 @@ import { Button } from "@/ui/components/ui/button";
 import { Eyebrow, Page } from "@/components/Chrome";
 import { SampleCards } from "@/components/SampleCards";
 import { pageTitle } from "@/content/head";
+import { subjectsOf } from "@/content/catalog";
 import { reach, start } from "@/content/landing";
 import { loadIndex, useLoaded } from "@/content/load";
 import { useSaved } from "@/store/store";
@@ -25,6 +26,7 @@ export function LandingScreen() {
   const courses = index.data?.courses;
   const next = courses ? start(courses, saved) : null;
   const total = courses ? reach(courses) : null;
+  const subjects = courses ? subjectsOf(courses) : [];
   const to = next && next.kind !== "choose" ? `/course/${encodeURIComponent(next.course.slug)}` : "/courses";
   return (
     <Page focusKey="landing" title={pageTitle()}>
@@ -51,6 +53,17 @@ export function LandingScreen() {
           </div>
           <p className="landing-note">{t.landingNote}</p>
           {total && <p className="landing-reach">{t.landingReach(total.courses, total.tasks, total.lessons, total.grades)}</p>}
+          {/* Each subject leads to the course list narrowed to it; left out while there is one. */}
+          {subjects.length > 1 && (
+            <nav className="landing-subjects" aria-label={t.landingSubjects}>
+              <span aria-hidden="true">{t.landingSubjects}:</span>
+              {subjects.map((subject) => (
+                <Link key={subject} to={`/courses?subject=${encodeURIComponent(subject)}`}>
+                  {t.subject(subject)}
+                </Link>
+              ))}
+            </nav>
+          )}
         </div>
         <SampleCards />
       </section>

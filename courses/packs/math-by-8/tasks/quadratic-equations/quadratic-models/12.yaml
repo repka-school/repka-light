@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |-
+    Из фишек одного набора выложили сплошной квадрат. В каждом ряду лежит одна одиннадцатая всех фишек набора. Ещё 28 фишек остались в коробке. Сколько всего фишек могло быть в наборе?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      16 или 49
+  - id: 2
+    text: >-
+      4 или 7
+  - id: 3
+    text: >-
+      32 или 35
+  - id: 4
+    text: >-
+      44 или 77
+    correct: true
+  - id: 5
+    text: >-
+      72 или 105
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models:theory
+  hint:
+    text: Выбери за неизвестное число фишек в одном ряду квадрата. Вырази через него количество фишек во всём наборе.
+explanation:
+  text: |
+    Пусть в одном ряду квадрата n фишек. Ряд — одна одиннадцатая набора, поэтому в наборе 11n фишек.
+
+    В квадрате n рядов по n фишек, всего n². Вместе с 28 фишками из коробки они составляют весь набор:
+
+    n² + 28 = 11n
+
+    n² − 11n + 28 = 0
+
+    Подберём корни по обратной теореме Виета:
+
+    n₁ + n₂ = 11, n₁n₂ = 28
+
+    4 + 7 = 11, 4 · 7 = 28
+
+    n₁ = 4
+
+    n₂ = 7
+
+    Оба корня натуральные, поэтому подходят оба. Фишек в наборе:
+
+    11 · 4 = 44
+
+    11 · 7 = 77
+
+    Ответ: Г. 44 или 77 фишек.
+
+    Проверка: 44 : 11 = 4, 4² + 28 = 16 + 28 = 44; 77 : 11 = 7, 7² + 28 = 49 + 28 = 77.
+  html: |
+    <p>Пусть в одном ряду квадрата <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> фишек. Ряд — одна одиннадцатая набора, поэтому в наборе <math><semantics><mrow><mn>11</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">11n</annotation></semantics></math> фишек.</p>
+    <p>В квадрате <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> рядов по <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> фишек, всего <math><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding="application/x-tex">n^2</annotation></semantics></math>. Вместе с 28 фишками из коробки они составляют весь набор:</p>
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>28</mn><mo>=</mo><mn>11</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">n^2+28=11n</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mi>n</mi><mo>+</mo><mn>28</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n^2-11n+28=0</annotation></semantics></math></p>
+    <p>Подберём корни по обратной теореме Виета:</p>
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>1</mn></msub><mo>+</mo><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mn>11</mn><mo separator="true">,</mo><mtext> </mtext><msub><mi>n</mi><mn>1</mn></msub><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">n_1+n_2=11,\ n_1n_2=28</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>11</mn><mo separator="true">,</mo><mtext> </mtext><mn>4</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">4+7=11,\ 4\cdot7=28</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>1</mn></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n_1=4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">n_2=7</annotation></semantics></math></p>
+    <p>Оба корня натуральные, поэтому подходят оба. Фишек в наборе:</p>
+    <p><math><semantics><mrow><mn>11</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">11\cdot4=44</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>11</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">11\cdot7=77</annotation></semantics></math></p>
+    <p>Ответ: Г. 44 или 77 фишек.</p>
+    <p>Проверка: <math><semantics><mrow><mn>44</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>11</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">44:11=4</annotation></semantics></math>, <math><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>+</mo><mn>28</mn><mo>=</mo><mn>16</mn><mo>+</mo><mn>28</mn><mo>=</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">4^2+28=16+28=44</annotation></semantics></math>; <math><semantics><mrow><mn>77</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>11</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">77:11=7</annotation></semantics></math>, <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>+</mo><mn>28</mn><mo>=</mo><mn>49</mn><mo>+</mo><mn>28</mn><mo>=</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">7^2+28=49+28=77</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 124
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+    type: partition-fraction-squared

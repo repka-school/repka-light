@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Во сколько раз число √3 меньше числа √147?
+  html: |
+    <p>Во сколько раз число <math><semantics><msqrt><mn>3</mn></msqrt><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math> меньше числа <math><semantics><msqrt><mn>147</mn></msqrt><annotation encoding="application/x-tex">\sqrt{147}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        в 49 раз
+    - id: 2
+      text: >-
+        в 1/7 раза
+    - id: 3
+      text: >-
+        в 7 раз
+      correct: true
+    - id: 4
+      text: >-
+        в 12 раз
+    - id: 5
+      text: >-
+        в 6 раз
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Чтобы узнать, во сколько раз одно число меньше другого, раздели большее число на меньшее.
+explanation:
+  text: |
+    Чтобы узнать, во сколько раз одно число меньше другого, разделим большее число на меньшее. Подкоренные числа положительны, поэтому частное корней равно корню из частного.
+
+    (√147)/√3 = √(147/3) =
+
+    = √49 = 7
+
+    Значит, √3 меньше √147 в 7 раз.
+
+    Ответ: В. в 7 раз.
+  html: |
+    <p>Чтобы узнать, во сколько раз одно число меньше другого, разделим большее число на меньшее. Подкоренные числа положительны, поэтому частное корней равно корню из частного.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>147</mn></msqrt><msqrt><mn>3</mn></msqrt></mfrac></mstyle><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>147</mn><mn>3</mn></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{147}}{\sqrt{3}}=\sqrt{\dfrac{147}{3}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">=\sqrt{49}=7</annotation></semantics></math></p>
+    <p>Значит, <math><semantics><msqrt><mn>3</mn></msqrt><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math> меньше <math><semantics><msqrt><mn>147</mn></msqrt><annotation encoding="application/x-tex">\sqrt{147}</annotation></semantics></math> в 7 раз.</p>
+    <p>Ответ: В. в 7 раз.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 76
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'roots-quotient-merge'

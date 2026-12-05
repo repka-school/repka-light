@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    При каких значениях x функция y = 11/x принимает отрицательные значения?
+  html: |
+    <p>При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>11</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{11}{x}</annotation></semantics></math> принимает отрицательные значения?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x > 0
+    - id: 2
+      text: >-
+        x ≤ 0
+    - id: 3
+      text: >-
+        x < 0
+      correct: true
+    - id: 4
+      text: >-
+        x ≠ 0
+    - id: 5
+      text: >-
+        ни при каких x
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory
+  hint:
+    text: >-
+      Числитель дроби положителен. Подумай, от чего тогда зависит знак всей дроби.
+explanation:
+  text: |
+    Коэффициент k = 11 положителен. Поэтому знак дроби 11/x совпадает со знаком x.
+
+    При x > 0 дробь положительна, при x < 0 — отрицательна. При x = 0 функция не определена.
+
+    Значит, функция принимает отрицательные значения при x < 0: там лежит ветвь гиперболы в III четверти.
+
+    Ответ: В. x < 0.
+  html: |
+    <p>Коэффициент <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">k=11</annotation></semantics></math> положителен. Поэтому знак дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>11</mn><mi>x</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{11}{x}</annotation></semantics></math> совпадает со знаком <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> дробь положительна, при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> — отрицательна. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> функция не определена.</p>
+    <p>Значит, функция принимает отрицательные значения при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>: там лежит ветвь гиперболы в III четверти.</p>
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 17
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'sign-intervals'

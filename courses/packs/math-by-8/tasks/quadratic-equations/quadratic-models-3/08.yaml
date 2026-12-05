@@ -1,0 +1,109 @@
+status: active
+question:
+  text: |-
+    Файл размером 625 МБ сжали в два этапа до 418 МБ. На каждом этапе уменьшение считали в процентах от размера файла перед этим этапом. На втором этапе процент уменьшения был вдвое больше, чем на первом. На сколько процентов уменьшили размер файла на первом этапе?
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        12 %
+      correct: true
+    - id: 2
+      text: >-
+        138 %
+    - id: 3
+      text: >-
+        24 %
+    - id: 4
+      text: >-
+        33,12 %
+    - id: 5
+      text: >-
+        88 %
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: percent-ratio
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:quadratic-models-3:theory-percent
+  hint:
+    text: >-
+      Обозначь через p процент уменьшения на первом этапе и запиши, какая доля файла останется после каждого сжатия.
+    html: |-
+      <p>Обозначь через <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> процент уменьшения на первом этапе и запиши, какая доля файла останется после каждого сжатия.</p>
+explanation:
+  text: |
+    Пусть на первом этапе размер уменьшили на p %, тогда на втором — на 2p %.
+
+    Этап | Доля остатка | Осталось, МБ
+    первый | (100 − p)/100 | 625 · ((100 − p)/100)
+    второй | (100 − 2p)/100 | 418
+
+    Второй этап оставил свою долю от размера после первого этапа:
+
+    625(100 − p)(100 − 2p)/10000 = 418
+
+    Сократим дробь на 625: (100 − p)(100 − 2p)/16 = 418
+
+    Умножим обе части на 16:
+
+    (100 − p)(100 − 2p) = 6688
+
+    10000 − 200p − 100p + 2p² = 6688
+
+    2p² − 300p + 3312 = 0
+
+    Разделим обе части на 2: p² − 150p + 1656 = 0
+
+    Подберём корни по теореме, обратной теореме Виета:
+
+    12 + 138 = 150
+
+    12 · 138 = 1656
+
+    p₁ = 12
+
+    p₂ = 138
+
+    Второй этап оставил часть файла, поэтому 2p < 100 и p₂ не подходит.
+
+    Ответ: А. 12 %.
+
+    Проверка: 625 МБ → 550 МБ (−12 %) → 418 МБ (−24 %): 625 · 0,88 = 550, 550 · 0,76 = 418.
+  html: |-
+    <p>Пусть на первом этапе размер уменьшили на <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> %, тогда на втором — на <math><semantics><mrow><mn>2</mn><mi>p</mi></mrow><annotation encoding="application/x-tex">2p</annotation></semantics></math> %.</p>
+    <table>
+    <tr><th>Этап</th><th>Доля остатка</th><th>Осталось, МБ</th></tr>
+    <tr><td>первый</td><td><math><semantics><mfrac><mrow><mn>100</mn><mo>−</mo><mi>p</mi></mrow><mn>100</mn></mfrac><annotation encoding="application/x-tex">\frac{100-p}{100}</annotation></semantics></math></td><td><math><semantics><mrow><mn>625</mn><mo>⋅</mo><mfrac><mrow><mn>100</mn><mo>−</mo><mi>p</mi></mrow><mn>100</mn></mfrac></mrow><annotation encoding="application/x-tex">625\cdot\frac{100-p}{100}</annotation></semantics></math></td></tr>
+    <tr><td>второй</td><td><math><semantics><mfrac><mrow><mn>100</mn><mo>−</mo><mn>2</mn><mi>p</mi></mrow><mn>100</mn></mfrac><annotation encoding="application/x-tex">\frac{100-2p}{100}</annotation></semantics></math></td><td>418</td></tr>
+    </table>
+    <p>Второй этап оставил свою долю от размера после первого этапа:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>625</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>100</mn><mo>−</mo><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>100</mn><mo>−</mo><mn>2</mn><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>10000</mn></mfrac></mstyle><mo>=</mo><mn>418</mn></mrow><annotation encoding="application/x-tex">\dfrac{625(100-p)(100-2p)}{10000}=418</annotation></semantics></math></p>
+    <p>Сократим дробь на 625: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>100</mn><mo>−</mo><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>100</mn><mo>−</mo><mn>2</mn><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>16</mn></mfrac></mstyle><mo>=</mo><mn>418</mn></mrow><annotation encoding="application/x-tex">\dfrac{(100-p)(100-2p)}{16}=418</annotation></semantics></math></p>
+    <p>Умножим обе части на 16:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>100</mn><mo>−</mo><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>100</mn><mo>−</mo><mn>2</mn><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>6688</mn></mrow><annotation encoding="application/x-tex">(100-p)(100-2p)=6688</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>10000</mn><mo>−</mo><mn>200</mn><mi>p</mi><mo>−</mo><mn>100</mn><mi>p</mi><mo>+</mo><mn>2</mn><msup><mi>p</mi><mn>2</mn></msup><mo>=</mo><mn>6688</mn></mrow><annotation encoding="application/x-tex">10000-200p-100p+2p^2=6688</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mn>300</mn><mi>p</mi><mo>+</mo><mn>3312</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2p^2-300p+3312=0</annotation></semantics></math></p>
+    <p>Разделим обе части на 2: <math><semantics><mrow><msup><mi>p</mi><mn>2</mn></msup><mo>−</mo><mn>150</mn><mi>p</mi><mo>+</mo><mn>1656</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p^2-150p+1656=0</annotation></semantics></math></p>
+    <p>Подберём корни по теореме, обратной теореме Виета:</p>
+    <p><math><semantics><mrow><mn>12</mn><mo>+</mo><mn>138</mn><mo>=</mo><mn>150</mn></mrow><annotation encoding="application/x-tex">12+138=150</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>138</mn><mo>=</mo><mn>1656</mn></mrow><annotation encoding="application/x-tex">12\cdot138=1656</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">p_1=12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><mn>138</mn></mrow><annotation encoding="application/x-tex">p_2=138</annotation></semantics></math></p>
+    <p>Второй этап оставил часть файла, поэтому <math><semantics><mrow><mn>2</mn><mi>p</mi><mo>&lt;</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">2p&lt;100</annotation></semantics></math> и <math><semantics><msub><mi>p</mi><mn>2</mn></msub><annotation encoding="application/x-tex">p_2</annotation></semantics></math> не подходит.</p>
+    <p>Ответ: А. 12 %.</p>
+    <p>Проверка: 625 МБ → 550 МБ (−12 %) → 418 МБ (−24 %): <math><semantics><mrow><mn>625</mn><mo>⋅</mo><mn>0,88</mn><mo>=</mo><mn>550</mn></mrow><annotation encoding="application/x-tex">625\cdot0{,}88=550</annotation></semantics></math>, <math><semantics><mrow><mn>550</mn><mo>⋅</mo><mn>0,76</mn><mo>=</mo><mn>418</mn></mrow><annotation encoding="application/x-tex">550\cdot0{,}76=418</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 146
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-3
+    type: linked-percent-rates

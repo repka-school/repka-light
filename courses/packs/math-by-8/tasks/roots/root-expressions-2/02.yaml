@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Найди значение выражения (4√5 + 3√7)(3√7 − 4√5).
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(4\sqrt{5}+3\sqrt{7})(3\sqrt{7}-4\sqrt{5})</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        17
+    - id: 2
+      text: >-
+        −17
+      correct: true
+    - id: 3
+      text: >-
+        −59
+    - id: 4
+      text: >-
+        143
+    - id: 5
+      text: >-
+        23
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-2:theory
+  hint:
+    text: >-
+      Переставь слагаемые в сумме так, чтобы обе скобки начинались одинаково.
+explanation:
+  text: |
+    Переставим слагаемые в первой скобке. Тогда применим формулу (a + b)(a − b) = a² − b²:
+
+    (4√5 + 3√7)(3√7 − 4√5) =
+
+    = (3√7 + 4√5)(3√7 − 4√5) =
+
+    = (3√7)² − (4√5)² =
+
+    = 3² · 7 − 4² · 5 =
+
+    = 9 · 7 − 16 · 5 = 63 − 80 = −17
+
+    Ответ: Б. −17.
+  html: |
+    <p>Переставим слагаемые в первой скобке. Тогда применим формулу <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(a+b)(a-b)=a^2-b^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(4\sqrt{5}+3\sqrt{7})(3\sqrt{7}-4\sqrt{5})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=(3\sqrt{7}+4\sqrt{5})(3\sqrt{7}-4\sqrt{5})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(3\sqrt{7})^2-(4\sqrt{5})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>⋅</mo><mn>7</mn><mo>−</mo><msup><mn>4</mn><mn>2</mn></msup><mo>⋅</mo><mn>5</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=3^2\cdot7-4^2\cdot5=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>7</mn><mo>−</mo><mn>16</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>63</mn><mo>−</mo><mn>80</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">=9\cdot7-16\cdot5=63-80=-17</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">-17</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 171
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+    type: 'conjugate-product'

@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |
+    Площадь светового пятна фонарика на стене вычисляют по формуле S = 0,07d². Здесь S — площадь пятна (в м²), d — расстояние от фонарика до стены (в м). Во сколько раз увеличится площадь пятна, если расстояние до стены увеличить в 2,3 раза?
+  html: |
+    <p>Площадь светового пятна фонарика на стене вычисляют по формуле <math><semantics><mrow><mi>S</mi><mo>=</mo><mn>0,07</mn><msup><mi>d</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">S=0{,}07d^2</annotation></semantics></math>. Здесь <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> — площадь пятна (в м²), <math><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> — расстояние от фонарика до стены (в м). Во сколько раз увеличится площадь пятна, если расстояние до стены увеличить в 2,3 раза?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        В 2,3 раза
+    - id: 2
+      text: >-
+        В 4,6 раза
+    - id: 3
+      text: >-
+        В 5,29 раза
+      correct: true
+    - id: 4
+      text: >-
+        В 4,29 раза
+    - id: 5
+      text: >-
+        В 4,09 раза
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: word-problems
+learning:
+  hint:
+    text: >-
+      Обозначь прежнее расстояние буквой, запиши площадь при прежнем и при новом расстоянии и раздели одну площадь на другую.
+explanation:
+  text: |
+    Пусть прежнее расстояние до стены d м. Тогда прежняя площадь пятна:
+
+    S₁ = 0,07d²
+
+    Новое расстояние в 2,3 раза больше, то есть 2,3d м. Новая площадь:
+
+    S₂ = 0,07 · (2,3d)² =
+
+    = 0,07 · 2,3² · d²
+
+    2,3² = 2,3 · 2,3 = 5,29
+
+    S₂ = 0,07 · 5,29d²
+
+    Разделим новую площадь на прежнюю, множители 0,07 и d² сокращаются:
+
+    S₂/S₁ = (0,07 · 5,29d²)/(0,07d²) = 5,29
+
+    Коэффициент 0,07 в ответ не вошёл: в квадрат возводится только расстояние, поэтому площадь растёт в 2,3² раза при любом коэффициенте.
+
+    Ответ: В. В 5,29 раза.
+
+    Проверка: при d = 10 площадь S = 0,07 · 100 = 7 м², при d = 2,3 · 10 = 23 площадь S = 0,07 · 529 = 37,03 м², и 7 · 5,29 = 37,03.
+  html: |
+    <p>Пусть прежнее расстояние до стены <math><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> м. Тогда прежняя площадь пятна:</p>
+    <p><math><semantics><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>=</mo><mn>0,07</mn><msup><mi>d</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">S_1=0{,}07d^2</annotation></semantics></math></p>
+    <p>Новое расстояние в 2,3 раза больше, то есть <math><semantics><mrow><mn>2,3</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">2{,}3d</annotation></semantics></math> м. Новая площадь:</p>
+    <p><math><semantics><mrow><msub><mi>S</mi><mn>2</mn></msub><mo>=</mo><mn>0,07</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,3</mn><mi>d</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">S_2=0{,}07\cdot(2{,}3d)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,07</mn><mo>⋅</mo><msup><mn>2,3</mn><mn>2</mn></msup><mo>⋅</mo><msup><mi>d</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=0{,}07\cdot2{,}3^2\cdot d^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>2,3</mn><mn>2</mn></msup><mo>=</mo><mn>2,3</mn><mo>⋅</mo><mn>2,3</mn><mo>=</mo><mn>5,29</mn></mrow><annotation encoding="application/x-tex">2{,}3^2=2{,}3\cdot2{,}3=5{,}29</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>S</mi><mn>2</mn></msub><mo>=</mo><mn>0,07</mn><mo>⋅</mo><mn>5,29</mn><msup><mi>d</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">S_2=0{,}07\cdot5{,}29d^2</annotation></semantics></math></p>
+    <p>Разделим новую площадь на прежнюю, множители <math><semantics><mn>0,07</mn><annotation encoding="application/x-tex">0{,}07</annotation></semantics></math> и <math><semantics><msup><mi>d</mi><mn>2</mn></msup><annotation encoding="application/x-tex">d^2</annotation></semantics></math> сокращаются:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msub><mi>S</mi><mn>2</mn></msub><msub><mi>S</mi><mn>1</mn></msub></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>0,07</mn><mo>⋅</mo><mn>5,29</mn><msup><mi>d</mi><mn>2</mn></msup></mrow><mrow><mn>0,07</mn><msup><mi>d</mi><mn>2</mn></msup></mrow></mfrac></mstyle><mo>=</mo><mn>5,29</mn></mrow><annotation encoding="application/x-tex">\dfrac{S_2}{S_1}=\dfrac{0{,}07\cdot5{,}29d^2}{0{,}07d^2}=5{,}29</annotation></semantics></math></p>
+    <p>Коэффициент <math><semantics><mn>0,07</mn><annotation encoding="application/x-tex">0{,}07</annotation></semantics></math> в ответ не вошёл: в квадрат возводится только расстояние, поэтому площадь растёт в <math><semantics><msup><mn>2,3</mn><mn>2</mn></msup><annotation encoding="application/x-tex">2{,}3^2</annotation></semantics></math> раза при любом коэффициенте.</p>
+    <p>Ответ: В. В 5,29 раза.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>d</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">d=10</annotation></semantics></math> площадь <math><semantics><mrow><mi>S</mi><mo>=</mo><mn>0,07</mn><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">S=0{,}07\cdot100=7</annotation></semantics></math> м², при <math><semantics><mrow><mi>d</mi><mo>=</mo><mn>2,3</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">d=2{,}3\cdot10=23</annotation></semantics></math> площадь <math><semantics><mrow><mi>S</mi><mo>=</mo><mn>0,07</mn><mo>⋅</mo><mn>529</mn><mo>=</mo><mn>37,03</mn></mrow><annotation encoding="application/x-tex">S=0{,}07\cdot529=37{,}03</annotation></semantics></math> м², и <math><semantics><mrow><mn>7</mn><mo>⋅</mo><mn>5,29</mn><mo>=</mo><mn>37,03</mn></mrow><annotation encoding="application/x-tex">7\cdot5{,}29=37{,}03</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 15
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-scale'

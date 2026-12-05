@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Найди значение функции y = −0,3x² при x = −4.
+  html: |
+    <p>Найди значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-0{,}3x^2</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −4,8
+      correct: true
+    - id: 2
+      text: >-
+        4,8
+    - id: 3
+      text: >-
+        1,44
+    - id: 4
+      text: >-
+        2,4
+    - id: 5
+      text: >-
+        −0,48
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Вспомни порядок действий: в записи ax² в квадрат возводится только x, а потом результат умножается на a.
+explanation:
+  text: |
+    Подставим значение аргумента. По порядку действий сначала возведём −4 в квадрат, затем умножим на коэффициент:
+
+    y = −0,3 · (−4)² =
+
+    = −0,3 · 16 = −4,8
+
+    Квадрат (−4)² положителен, поэтому знак значения функции совпадает со знаком коэффициента −0,3.
+
+    Ответ: А. −4,8.
+  html: |
+    <p>Подставим значение аргумента. По порядку действий сначала возведём <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math> в квадрат, затем умножим на коэффициент:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">y=-0{,}3\cdot(-4)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn><mo>⋅</mo><mn>16</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4,8</mn></mrow><annotation encoding="application/x-tex">=-0{,}3\cdot16=-4{,}8</annotation></semantics></math></p>
+    <p>Квадрат <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(-4)^2</annotation></semantics></math> положителен, поэтому знак значения функции совпадает со знаком коэффициента <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,3</mn></mrow><annotation encoding="application/x-tex">-0{,}3</annotation></semantics></math>.</p>
+    <p>Ответ: А. −4,8.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 8
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-value'

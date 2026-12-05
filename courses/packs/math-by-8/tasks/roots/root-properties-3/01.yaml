@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(52 · 117).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mn>52</mn><mo>⋅</mo><mn>117</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{52\cdot117}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        72
+    - id: 2
+      text: >-
+        13
+    - id: 3
+      text: >-
+        78
+      correct: true
+    - id: 4
+      text: >-
+        1014
+    - id: 5
+      text: >-
+        468
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: primes-factorization
+learning:
+  hint:
+    text: >-
+      Не перемножай числа под корнем. Разложи каждое из них на множители и найди среди множителей одинаковые.
+explanation:
+  text: |
+    Ни 52, ни 117 не квадрат. Разложим каждое число на множители и поищем одинаковые: 52 = 13 · 4 и 117 = 13 · 9.
+
+    √(52 · 117) =
+
+    = √(13 · 4 · 13 · 9) =
+
+    Соберём одинаковые множители в пару:
+
+    = √(13 · 13 · 4 · 9) =
+
+    Все множители положительны, поэтому корень из произведения равен произведению корней:
+
+    = √(13 · 13) · √4 · √9 =
+
+    Корень из пары одинаковых множителей найдём по определению: √(13 · 13) = 13, так как 13 ≥ 0 и 13² = 13 · 13.
+
+    = 13 · 2 · 3 = 78
+
+    Ответ: В. 78.
+  html: |
+    <p>Ни 52, ни 117 не квадрат. Разложим каждое число на множители и поищем одинаковые: <math><semantics><mrow><mn>52</mn><mo>=</mo><mn>13</mn><mo>⋅</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">52=13\cdot4</annotation></semantics></math> и <math><semantics><mrow><mn>117</mn><mo>=</mo><mn>13</mn><mo>⋅</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">117=13\cdot9</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>52</mn><mo>⋅</mo><mn>117</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{52\cdot117}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>13</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>13</mn><mo>⋅</mo><mn>9</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{13\cdot4\cdot13\cdot9}=</annotation></semantics></math></p>
+    <p>Соберём одинаковые множители в пару:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>13</mn><mo>⋅</mo><mn>13</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>9</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{13\cdot13\cdot4\cdot9}=</annotation></semantics></math></p>
+    <p>Все множители положительны, поэтому корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>13</mn><mo>⋅</mo><mn>13</mn></mrow></msqrt><mo>⋅</mo><msqrt><mn>4</mn></msqrt><mo>⋅</mo><msqrt><mn>9</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{13\cdot13}\cdot\sqrt{4}\cdot\sqrt{9}=</annotation></semantics></math></p>
+    <p>Корень из пары одинаковых множителей найдём по определению: <math><semantics><mrow><msqrt><mrow><mn>13</mn><mo>⋅</mo><mn>13</mn></mrow></msqrt><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\sqrt{13\cdot13}=13</annotation></semantics></math>, так как <math><semantics><mrow><mn>13</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">13\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>13</mn><mn>2</mn></msup><mo>=</mo><mn>13</mn><mo>⋅</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">13^2=13\cdot13</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo>=</mo><mn>13</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>78</mn></mrow><annotation encoding="application/x-tex">=13\cdot2\cdot3=78</annotation></semantics></math></p>
+    <p>Ответ: В. 78.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 83
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'root-product-regroup'

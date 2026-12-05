@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |-
+    Числа u и v — корни уравнения x² − 11x + 19 = 0. Чему равна сумма их квадратов?
+  html: |
+    <p>Числа <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> — корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-11x+19=0</annotation></semantics></math>. Чему равна сумма их квадратов?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      83
+    correct: true
+  - id: 2
+    text: >-
+      121
+  - id: 3
+    text: >-
+      45
+  - id: 4
+    text: >-
+      102
+  - id: 5
+    text: >-
+      38
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: vieta-theorem
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta-2:theory
+  hint:
+    text: |-
+      Раскрой скобки в квадрате суммы двух чисел.
+explanation:
+  text: |
+    Выделим квадрат суммы: u² + v² = (u + v)² − 2uv
+
+    a = 1, b = −11, c = 19
+
+    D = (−11)² − 4 · 1 · 19 = 121 − 76 = 45
+
+    Так как D > 0, уравнение имеет два корня. По теореме Виета:
+
+    u + v = −b/a = −(−11) = 11
+
+    uv = c/a = 19
+
+    (u + v)² − 2uv = 11² − 2 · 19 =
+
+    = 121 − 38 = 83
+
+    Ответ: А. 83.
+
+    Проверка: каждый корень удовлетворяет уравнению, поэтому u² = 11u − 19 и v² = 11v − 19; u² + v² = 11(u + v) − 38 = 11 · 11 − 38 = 83.
+  html: |
+    <p>Выделим квадрат суммы: <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">u^2+v^2=(u+v)^2-2uv</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">a=1,\ b=-11,\ c=19</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>19</mn><mo>=</mo><mn>121</mn><mo>−</mo><mn>76</mn><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">D=(-11)^2-4\cdot1\cdot19=121-76=45</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня. По теореме Виета:</p>
+    <p><math><semantics><mrow><mi>u</mi><mo>+</mo><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">u+v=-\dfrac{b}{a}=-(-11)=11</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>u</mi><mi>v</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>c</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">uv=\dfrac{c}{a}=19</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>u</mi><mi>v</mi><mo>=</mo><msup><mn>11</mn><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>19</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">(u+v)^2-2uv=11^2-2\cdot19=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>121</mn><mo>−</mo><mn>38</mn><mo>=</mo><mn>83</mn></mrow><annotation encoding="application/x-tex">=121-38=83</annotation></semantics></math></p>
+    <p>Ответ: А. 83.</p>
+    <p>Проверка: каждый корень удовлетворяет уравнению, поэтому <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>=</mo><mn>11</mn><mi>u</mi><mo>−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">u^2=11u-19</annotation></semantics></math> и <math><semantics><mrow><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><mn>11</mn><mi>v</mi><mo>−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">v^2=11v-19</annotation></semantics></math>; <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><mn>11</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>38</mn><mo>=</mo><mn>11</mn><mo>⋅</mo><mn>11</mn><mo>−</mo><mn>38</mn><mo>=</mo><mn>83</mn></mrow><annotation encoding="application/x-tex">u^2+v^2=11(u+v)-38=11\cdot11-38=83</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 74
+  extra:
+    topic: quadratic-equations
+    lesson: vieta-2
+    type: symmetric-identities

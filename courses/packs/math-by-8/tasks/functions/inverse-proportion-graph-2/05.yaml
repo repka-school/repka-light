@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Значения функции y = 21/x при x = 1,9 и при x = 2,6 обозначим y(1,9) и y(2,6). Какое утверждение о них верно?
+  html: |
+    <p>Значения функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>21</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{21}{x}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1,9</mn></mrow><annotation encoding="application/x-tex">x=1{,}9</annotation></semantics></math> и при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2,6</mn></mrow><annotation encoding="application/x-tex">x=2{,}6</annotation></semantics></math> обозначим <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(1{,}9)</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(2{,}6)</annotation></semantics></math>. Какое утверждение о них верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y(1,9) < y(2,6), так как 1,9 < 2,6
+    - id: 2
+      text: >-
+        y(1,9) < y(2,6), так как k > 0
+    - id: 3
+      text: >-
+        y(1,9) > y(2,6), так как при x > 0 значения отрицательны
+    - id: 4
+      text: >-
+        y(1,9) > y(2,6), так как при x > 0 функция убывает
+      correct: true
+    - id: 5
+      text: >-
+        y(1,9) > y(2,6), так как функция убывает на всей области определения
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory
+  hint:
+    text: >-
+      Значения вычислять не нужно. Определи по знаку коэффициента, возрастает функция при положительных значениях аргумента или убывает.
+explanation:
+  text: |
+    Коэффициент k = 21 положителен, поэтому при x > 0 функция убывает: большему аргументу соответствует меньшее значение.
+
+    Оба аргумента положительны, и
+
+    1,9 < 2,6
+
+    Значит, значения стоят в обратном порядке:
+
+    y(1,9) > y(2,6)
+
+    Ответ: Г. y(1,9) > y(2,6), так как при x > 0 функция убывает.
+
+    Ошибки в других вариантах.
+
+    А: знак сравнения аргументов перенесли на значения. Так можно, только когда функция возрастает, а эта при x > 0 убывает.
+
+    Б: при k > 0 возрастает прямая пропорциональность y = kx, а функция y = 21/x убывает на промежутке x > 0.
+
+    В: числитель 21 и оба знаменателя положительны. Значит, оба значения функции положительны.
+
+    Д: вывод верный, а причина ложная. На всей области определения функция не убывает: при x = −1 её значение −21, а при x = 1 значение 21.
+  html: |
+    <p>Коэффициент <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">k=21</annotation></semantics></math> положителен, поэтому при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> функция убывает: большему аргументу соответствует меньшее значение.</p>
+    <p>Оба аргумента положительны, и</p>
+    <p><math><semantics><mrow><mn>1,9</mn><mo>&lt;</mo><mn>2,6</mn></mrow><annotation encoding="application/x-tex">1{,}9&lt;2{,}6</annotation></semantics></math></p>
+    <p>Значит, значения стоят в обратном порядке:</p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(1{,}9)&gt;y(2{,}6)</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(1{,}9)&gt;y(2{,}6)</annotation></semantics></math>, так как при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> функция убывает.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: знак сравнения аргументов перенесли на значения. Так можно, только когда функция возрастает, а эта при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> убывает.</p>
+    <p>Б: при <math><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&gt;0</annotation></semantics></math> возрастает прямая пропорциональность <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>k</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">y=kx</annotation></semantics></math>, а функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>21</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{21}{x}</annotation></semantics></math> убывает на промежутке <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>.</p>
+    <p>В: числитель <math><semantics><mn>21</mn><annotation encoding="application/x-tex">21</annotation></semantics></math> и оба знаменателя положительны. Значит, оба значения функции положительны.</p>
+    <p>Д: вывод верный, а причина ложная. На всей области определения функция не убывает: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> её значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">-21</annotation></semantics></math>, а при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> значение <math><semantics><mn>21</mn><annotation encoding="application/x-tex">21</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 21
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'compare-values'

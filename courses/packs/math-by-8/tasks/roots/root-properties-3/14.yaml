@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    √(22 9/16 · √(34² − 30²))
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><msqrt><mrow><mn>22</mn><mfrac><mn>9</mn><mn>16</mn></mfrac><mo>⋅</mo><msqrt><mrow><msup><mn>34</mn><mn>2</mn></msup><mo>−</mo><msup><mn>30</mn><mn>2</mn></msup></mrow></msqrt></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{22\frac{9}{16}\cdot\sqrt{34^2-30^2}}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        9,5
+    - id: 2
+      text: >-
+        361
+    - id: 3
+      text: >-
+        19
+      correct: true
+    - id: 4
+      text: >-
+        90,25
+    - id: 5
+      text: >-
+        76
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Начни с внутреннего корня: разность квадратов под ним разложи на множители.
+explanation:
+  text: |
+    Начнём с внутреннего корня. Разность квадратов разложим на множители:
+
+    34² − 30² = (34 − 30)(34 + 30) =
+
+    = 4 · 64
+
+    Оба множителя — квадраты, поэтому корень из произведения равен произведению корней:
+
+    √(34² − 30²) = √(4 · 64) =
+
+    = √4 · √64 = 2 · 8 = 16
+
+    Смешанное число запишем неправильной дробью:
+
+    22 9/16 = (22 · 16 + 9)/16 =
+
+    = (352 + 9)/16 = 361/16
+
+    Подставим значение внутреннего корня во внешний; дробь умножаем на её знаменатель:
+
+    √(22 9/16 · √(34² − 30²)) =
+
+    = √((361/16) · 16) = √361 = 19
+
+    √361 = 19, так как 19 ≥ 0 и 19² = 361.
+
+    Ответ: В. 19.
+  html: |
+    <p>Начнём с внутреннего корня. Разность квадратов разложим на множители:</p>
+    <p><math><semantics><mrow><msup><mn>34</mn><mn>2</mn></msup><mo>−</mo><msup><mn>30</mn><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>34</mn><mo>−</mo><mn>30</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>34</mn><mo>+</mo><mn>30</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">34^2-30^2=(34-30)(34+30)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">=4\cdot64</annotation></semantics></math></p>
+    <p>Оба множителя — квадраты, поэтому корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><msqrt><mrow><msup><mn>34</mn><mn>2</mn></msup><mo>−</mo><msup><mn>30</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>64</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{34^2-30^2}=\sqrt{4\cdot64}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>⋅</mo><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>8</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">=\sqrt{4}\cdot\sqrt{64}=2\cdot8=16</annotation></semantics></math></p>
+    <p>Смешанное число запишем неправильной дробью:</p>
+    <p><math><semantics><mrow><mn>22</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>22</mn><mo>⋅</mo><mn>16</mn><mo>+</mo><mn>9</mn></mrow><mn>16</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">22\dfrac{9}{16}=\dfrac{22\cdot16+9}{16}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>352</mn><mo>+</mo><mn>9</mn></mrow><mn>16</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>361</mn><mn>16</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{352+9}{16}=\dfrac{361}{16}</annotation></semantics></math></p>
+    <p>Подставим значение внутреннего корня во внешний; дробь умножаем на её знаменатель:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>22</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle><mo>⋅</mo><msqrt><mrow><msup><mn>34</mn><mn>2</mn></msup><mo>−</mo><msup><mn>30</mn><mn>2</mn></msup></mrow></msqrt></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{22\dfrac{9}{16}\cdot\sqrt{34^2-30^2}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>361</mn><mn>16</mn></mfrac></mstyle><mo>⋅</mo><mn>16</mn></mrow></msqrt><mo>=</mo><msqrt><mn>361</mn></msqrt><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">=\sqrt{\dfrac{361}{16}\cdot16}=\sqrt{361}=19</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>361</mn></msqrt><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">\sqrt{361}=19</annotation></semantics></math>, так как <math><semantics><mrow><mn>19</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">19\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>19</mn><mn>2</mn></msup><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">19^2=361</annotation></semantics></math>.</p>
+    <p>Ответ: В. 19.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 96
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'nested-diff-squares'

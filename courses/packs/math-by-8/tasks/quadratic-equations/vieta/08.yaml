@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Какие знаки имеют корни уравнения −3x² − 23x − 14 = 0?
+  html: |
+    <p>Какие знаки имеют корни уравнения <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>23</mn><mi>x</mi><mo>−</mo><mn>14</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-3x^2-23x-14=0</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      Оба корня положительны
+  - id: 2
+    text: >-
+      Оба корня отрицательны
+    correct: true
+  - id: 3
+    text: >-
+      Корни разных знаков
+  - id: 4
+    text: >-
+      Один из корней нулевой
+  - id: 5
+    text: >-
+      У уравнения нет корней
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta:theory-signs
+  hint:
+    text: >-
+      Проверь, как знак старшего коэффициента влияет на знак произведения корней.
+explanation:
+  text: |
+    a = −3, b = −23, c = −14
+
+    D = (−23)² − 4 · (−3) · (−14) =
+
+    = 529 − 168 = 361
+
+    Так как D > 0, уравнение имеет два различных корня. По теореме Виета:
+
+    x₁x₂ = c/a = −14/(−3) = 14/3
+
+    Произведение положительно, поэтому знаки корней одинаковы.
+
+    x₁ + x₂ = −b/a = 23/(−3) = −23/3
+
+    Сумма отрицательна, а два положительных числа такой суммы дать не могут. Значит, оба корня отрицательны.
+
+    Ответ: Б. Оба корня отрицательны.
+
+    Проверка: по формуле корней x₁ = (23 − √361)/(−6) = (23 − 19)/(−6) = −2/3, x₂ = (23 + 19)/(−6) = −7.
+  html: |
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">a=-3,\ b=-23,\ c=-14</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-23)^2-4\cdot(-3)\cdot(-14)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>529</mn><mo>−</mo><mn>168</mn><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">=529-168=361</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два различных корня. По теореме Виета:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>c</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>14</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>14</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1x_2=\dfrac{c}{a}=\dfrac{-14}{-3}=\dfrac{14}{3}</annotation></semantics></math></p>
+    <p>Произведение положительно, поэтому знаки корней одинаковы.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>23</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>23</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1+x_2=-\dfrac{b}{a}=\dfrac{23}{-3}=-\dfrac{23}{3}</annotation></semantics></math></p>
+    <p>Сумма отрицательна, а два положительных числа такой суммы дать не могут. Значит, оба корня отрицательны.</p>
+    <p>Ответ: Б. Оба корня отрицательны.</p>
+    <p>Проверка: по формуле корней <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>23</mn><mo>−</mo><msqrt><mn>361</mn></msqrt></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>23</mn><mo>−</mo><mn>19</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1=\dfrac{23-\sqrt{361}}{-6}=\dfrac{23-19}{-6}=-\dfrac{2}{3}</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>23</mn><mo>+</mo><mn>19</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{23+19}{-6}=-7</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 69
+  extra:
+    topic: quadratic-equations
+    lesson: vieta
+    type: root-signs

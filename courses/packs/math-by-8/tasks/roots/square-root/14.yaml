@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    Определи, сколько корней у уравнения x² = 4m² − 12m + 9 при каждом значении m.
+  html: |
+    <p>Определи, сколько корней у уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>m</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x^2=4m^2-12m+9</annotation></semantics></math> при каждом значении <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        при m = −1,5 — один; при остальных — два
+    - id: 2
+      text: >-
+        при m = 1,5 — один; при остальных — два
+      correct: true
+    - id: 3
+      text: >-
+        два при любом m
+    - id: 4
+      text: >-
+        при m = 1,5 — ни одного; при остальных — два
+    - id: 5
+      text: >-
+        при m = 3 — один; при остальных — два
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  hint:
+    text: >-
+      Присмотрись к правой части: её можно свернуть по формуле сокращённого умножения.
+explanation:
+  text: |
+    Правая часть — квадрат разности, так как 4m² = (2m)², 9 = 3² и 12m = 2 · 2m · 3:
+
+    4m² − 12m + 9 = (2m − 3)²
+
+    Квадрат числа не бывает отрицательным, поэтому (2m − 3)² ≥ 0, и случая «нет корней» здесь нет.
+
+    Правая часть равна нулю, когда
+
+    2m − 3 = 0
+
+    2m = 3
+
+    m = 1,5
+
+    При m = 1,5 уравнение x² = 0 имеет один корень.
+
+    При m ≠ 1,5 правая часть положительна, и у уравнения два корня: 2m − 3 и 3 − 2m.
+
+    Ответ: Б. При m = 1,5 — один; при остальных — два.
+
+    Проверка: при m = 1,5 правая часть 4 · 1,5² − 12 · 1,5 + 9 = 9 − 18 + 9 = 0; при m = 0 уравнение x² = 9 имеет два корня, −3 и 3.
+  html: |
+    <p>Правая часть — квадрат разности, так как <math><semantics><mrow><mn>4</mn><msup><mi>m</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4m^2=(2m)^2</annotation></semantics></math>, <math><semantics><mrow><mn>9</mn><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">9=3^2</annotation></semantics></math> и <math><semantics><mrow><mn>12</mn><mi>m</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><mi>m</mi><mo>⋅</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">12m=2\cdot2m\cdot3</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>m</mi><mo>+</mo><mn>9</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>m</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4m^2-12m+9=(2m-3)^2</annotation></semantics></math></p>
+    <p>Квадрат числа не бывает отрицательным, поэтому <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>m</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(2m-3)^2\ge0</annotation></semantics></math>, и случая «нет корней» здесь нет.</p>
+    <p>Правая часть равна нулю, когда</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>m</mi><mo>−</mo><mn>3</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2m-3=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>m</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">2m=3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>m</mi><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">m=1{,}5</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">m=1{,}5</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2=0</annotation></semantics></math> имеет один корень.</p>
+    <p>При <math><semantics><mrow><mi>m</mi><mo>≠</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">m\ne1{,}5</annotation></semantics></math> правая часть положительна, и у уравнения два корня: <math><semantics><mrow><mn>2</mn><mi>m</mi><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">2m-3</annotation></semantics></math> и <math><semantics><mrow><mn>3</mn><mo>−</mo><mn>2</mn><mi>m</mi></mrow><annotation encoding="application/x-tex">3-2m</annotation></semantics></math>.</p>
+    <p>Ответ: Б. При <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">m=1{,}5</annotation></semantics></math> — один; при остальных — два.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">m=1{,}5</annotation></semantics></math> правая часть <math><semantics><mrow><mn>4</mn><mo>⋅</mo><msup><mn>1,5</mn><mn>2</mn></msup><mo>−</mo><mn>12</mn><mo>⋅</mo><mn>1,5</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>9</mn><mo>−</mo><mn>18</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4\cdot1{,}5^2-12\cdot1{,}5+9=9-18+9=0</annotation></semantics></math>; при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x^2=9</annotation></semantics></math> имеет два корня, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> и 3.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 14
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'x2-square-rhs'

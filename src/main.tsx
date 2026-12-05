@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter, Route, Routes, useLocation, useNavigationType } from "react-router";
 import { Announcer } from "@/ui/components/Announcer";
 import { IllustrationDialogProvider } from "@/ui/components/IllustrationDialog";
-import { Page } from "@/components/Chrome";
+import { KEEP_SCROLL, Page } from "@/components/Chrome";
 import { Loading, NotFound } from "@/components/LoadState";
 import { SecondaryScreen } from "@/components/SecondaryScreen";
 import { LandingScreen } from "@/screens/LandingScreen";
@@ -23,11 +23,12 @@ const ProgramsScreen = lazy(() => import("@/screens/ProgramsScreen"));
 const HomesteadScreen = lazy(() => import("@/screens/HomesteadScreen"));
 
 function NavigationScroll() {
-  const { key, hash } = useLocation();
+  const { key, hash, state } = useLocation();
   const navigation = useNavigationType();
+  const keep = (state as Partial<typeof KEEP_SCROLL> | null)?.keepScroll === true;
   useLayoutEffect(() => {
-    if (navigation !== "POP" && !hash) window.scrollTo(0, 0);
-  }, [key, hash, navigation]);
+    if (navigation !== "POP" && !hash && !keep) window.scrollTo(0, 0);
+  }, [key, hash, navigation, keep]);
   return null;
 }
 

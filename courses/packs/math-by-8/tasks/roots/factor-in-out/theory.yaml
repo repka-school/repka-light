@@ -1,0 +1,86 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Запишем √600 так, чтобы под корнем стояло меньшее число.
+
+    Разложим 600 на множители так, чтобы один из них был квадратом: 600 = 100 · 6, и 100 = 10². Применим свойство корня из произведения:
+
+    √600 = √(100 · 6) =
+
+    = √100 · √6 = 10√6
+
+    Такое преобразование называют вынесением множителя за знак корня: число 10 стоит теперь перед корнем.
+
+    Определение. Вынести множитель за знак корня — значит разложить подкоренное число на множитель-квадрат и остаток и записать корень из квадрата перед корнем из остатка.
+
+    Множитель-квадрат берём наибольший. Вот что бывает с меньшим. Вынесем множитель из √360, взяв квадрат 4: 360 = 4 · 90.
+
+    √360 = √(4 · 90) = 2√90
+
+    Но 90 = 9 · 10, и под корнем снова есть квадрат. Множитель вынесен до конца, когда у числа под корнем не осталось множителя-квадрата, кроме 1. Наибольший множитель-квадрат даёт такую запись сразу: 360 = 36 · 10, и √360 = 6√10.
+
+    Чтобы вынести множитель за знак корня, нужно:
+    1) разложить подкоренное число на наибольший множитель-квадрат и остаток;
+    2) записать корень из произведения произведением корней;
+    3) извлечь корень из квадрата;
+    4) записать произведение: число перед корнем из остатка.
+
+    Если перед корнем уже стоит коэффициент, вынесенное число умножаем на него:
+
+    2√48 = 2√(16 · 3) =
+
+    = 2 · 4√3 = 8√3
+
+    Буква выносится так же, если она стоит в квадрате. Корень из квадрата равен модулю, поэтому из квадрата буквы выносится её модуль:
+
+    √(12c²) = √(4c² · 3) =
+
+    = √((2c)²) · √3 = |2c|√3 =
+
+    = 2|c|√3
+
+    Знак c неизвестен, поэтому модуль остаётся.
+
+    Из четвёртой степени буквы модуль не нужен: c⁴ = (c²)², а c² ≥ 0 при любом c.
+
+    √(10c⁴) = √((c²)²) · √10 =
+
+    = |c²|√10 = c²√10
+
+    Обрати внимание: за знак корня выносим корень из множителя-квадрата, а не сам квадрат. √(121 · 2) = 11√2, а не 121√2.
+
+    Запомни: √(a²b) = |a|√b при b ≥ 0.
+  html: |
+    <p>Задача. Запишем <math><semantics><msqrt><mn>600</mn></msqrt><annotation encoding="application/x-tex">\sqrt{600}</annotation></semantics></math> так, чтобы под корнем стояло меньшее число.</p>
+    <p>Разложим 600 на множители так, чтобы один из них был квадратом: <math><semantics><mrow><mn>600</mn><mo>=</mo><mn>100</mn><mo>⋅</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">600=100\cdot6</annotation></semantics></math>, и <math><semantics><mrow><mn>100</mn><mo>=</mo><msup><mn>10</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">100=10^2</annotation></semantics></math>. Применим свойство корня из произведения:</p>
+    <p><math><semantics><mrow><msqrt><mn>600</mn></msqrt><mo>=</mo><msqrt><mrow><mn>100</mn><mo>⋅</mo><mn>6</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{600}=\sqrt{100\cdot6}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>100</mn></msqrt><mo>⋅</mo><msqrt><mn>6</mn></msqrt><mo>=</mo><mn>10</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{100}\cdot\sqrt{6}=10\sqrt{6}</annotation></semantics></math></p>
+    <p>Такое преобразование называют вынесением множителя за знак корня: число 10 стоит теперь перед корнем.</p>
+    <p>Определение. Вынести множитель за знак корня — значит разложить подкоренное число на множитель-квадрат и остаток и записать корень из квадрата перед корнем из остатка.</p>
+    <p>Множитель-квадрат берём наибольший. Вот что бывает с меньшим. Вынесем множитель из <math><semantics><msqrt><mn>360</mn></msqrt><annotation encoding="application/x-tex">\sqrt{360}</annotation></semantics></math>, взяв квадрат 4: <math><semantics><mrow><mn>360</mn><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>90</mn></mrow><annotation encoding="application/x-tex">360=4\cdot90</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mn>360</mn></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>90</mn></mrow></msqrt><mo>=</mo><mn>2</mn><msqrt><mn>90</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{360}=\sqrt{4\cdot90}=2\sqrt{90}</annotation></semantics></math></p>
+    <p>Но <math><semantics><mrow><mn>90</mn><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">90=9\cdot10</annotation></semantics></math>, и под корнем снова есть квадрат. Множитель вынесен до конца, когда у числа под корнем не осталось множителя-квадрата, кроме 1. Наибольший множитель-квадрат даёт такую запись сразу: <math><semantics><mrow><mn>360</mn><mo>=</mo><mn>36</mn><mo>⋅</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">360=36\cdot10</annotation></semantics></math>, и <math><semantics><mrow><msqrt><mn>360</mn></msqrt><mo>=</mo><mn>6</mn><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{360}=6\sqrt{10}</annotation></semantics></math>.</p>
+    <p>Чтобы вынести множитель за знак корня, нужно:<br>1) разложить подкоренное число на наибольший множитель-квадрат и остаток;<br>2) записать корень из произведения произведением корней;<br>3) извлечь корень из квадрата;<br>4) записать произведение: число перед корнем из остатка.</p>
+    <p>Если перед корнем уже стоит коэффициент, вынесенное число умножаем на него:</p>
+    <p><math><semantics><mrow><mn>2</mn><msqrt><mn>48</mn></msqrt><mo>=</mo><mn>2</mn><msqrt><mrow><mn>16</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">2\sqrt{48}=2\sqrt{16\cdot3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>4</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><mn>8</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">=2\cdot4\sqrt{3}=8\sqrt{3}</annotation></semantics></math></p>
+    <p>Буква выносится так же, если она стоит в квадрате. Корень из квадрата равен модулю, поэтому из квадрата буквы выносится её модуль:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>12</mn><msup><mi>c</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><msup><mi>c</mi><mn>2</mn></msup><mo>⋅</mo><mn>3</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{12c^2}=\sqrt{4c^2\cdot3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>c</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo><mi>|</mi><mn>2</mn><mi>c</mi><mi>|</mi><msqrt><mn>3</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{(2c)^2}\cdot\sqrt{3}=|2c|\sqrt{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mi>|</mi><mi>c</mi><mi>|</mi><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">=2|c|\sqrt{3}</annotation></semantics></math></p>
+    <p>Знак <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> неизвестен, поэтому модуль остаётся.</p>
+    <p>Из четвёртой степени буквы модуль не нужен: <math><semantics><mrow><msup><mi>c</mi><mn>4</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>c</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">c^4=(c^2)^2</annotation></semantics></math>, а <math><semantics><mrow><msup><mi>c</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c^2\ge0</annotation></semantics></math> при любом <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>10</mn><msup><mi>c</mi><mn>4</mn></msup></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>c</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mn>10</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{10c^4}=\sqrt{(c^2)^2}\cdot\sqrt{10}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>|</mi><msup><mi>c</mi><mn>2</mn></msup><mi>|</mi><msqrt><mn>10</mn></msqrt><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">=|c^2|\sqrt{10}=c^2\sqrt{10}</annotation></semantics></math></p>
+    <p>Обрати внимание: за знак корня выносим корень из множителя-квадрата, а не сам квадрат. <math><semantics><mrow><msqrt><mrow><mn>121</mn><mo>⋅</mo><mn>2</mn></mrow></msqrt><mo>=</mo><mn>11</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{121\cdot2}=11\sqrt{2}</annotation></semantics></math>, а не <math><semantics><mrow><mn>121</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">121\sqrt{2}</annotation></semantics></math>.</p>
+    <p>Запомни: <math><semantics><mrow><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi></mrow></msqrt><mo>=</mo><mi>|</mi><mi>a</mi><mi>|</mi><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a^2b}=|a|\sqrt{b}</annotation></semantics></math> при <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+learning:
+  title: Вынесение множителя за знак корня
+  subject: math

@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Точка с абсциссой −1,6 лежит на графике функции y = x². Найди расстояние от неё до другой точки графика с той же ординатой.
+  html: |
+    <p>Точка с абсциссой <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">-1{,}6</annotation></semantics></math> лежит на графике функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math>. Найди расстояние от неё до другой точки графика с той же ординатой.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        2,56
+    - id: 2
+      text: >-
+        3,2
+      correct: true
+    - id: 3
+      text: >-
+        1,6
+    - id: 4
+      text: >-
+        5,12
+    - id: 5
+      text: >-
+        4,16
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: symmetry
+learning:
+  hint:
+    text: >-
+      Найди ординату данной точки. Затем вспомни, какая прямая — ось симметрии параболы y = x², и где стоит симметричная точка.
+explanation:
+  text: |
+    Найдём ординату данной точки:
+
+    y = (−1,6)² = 1,6 · 1,6 = 2,56
+
+    Противоположным значениям аргумента отвечает одно значение функции, поэтому точка (1,6; 2,56) тоже лежит на графике. Она симметрична данной точке относительно оси Oy.
+
+    Других точек графика с ординатой 2,56 нет, так как x² = 2,56 только при x = −1,6 и x = 1,6.
+
+    Обе точки лежат на одной горизонтальной прямой, поэтому расстояние между ними равно разности абсцисс:
+
+    1,6 − (−1,6) = 1,6 + 1,6 = 3,2
+
+    Клетчатая координатная плоскость, клетка — единица, парабола y = x². На ней отмечены точки (−1,6; 2,56) и (1,6; 2,56), их соединяет горизонтальный штриховой отрезок с подписью 3,2.
+
+    Ответ: Б. 3,2.
+  html: |
+    <p>Найдём ординату данной точки:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>1,6</mn><mo>⋅</mo><mn>1,6</mn><mo>=</mo><mn>2,56</mn></mrow><annotation encoding="application/x-tex">y=(-1{,}6)^2=1{,}6\cdot1{,}6=2{,}56</annotation></semantics></math></p>
+    <p>Противоположным значениям аргумента отвечает одно значение функции, поэтому точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,6</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>2,56</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1{,}6;\,2{,}56)</annotation></semantics></math> тоже лежит на графике. Она симметрична данной точке относительно оси <math><semantics><mrow><mi>O</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Oy</annotation></semantics></math>.</p>
+    <p>Других точек графика с ординатой 2,56 нет, так как <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>2,56</mn></mrow><annotation encoding="application/x-tex">x^2=2{,}56</annotation></semantics></math> только при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">x=-1{,}6</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">x=1{,}6</annotation></semantics></math>.</p>
+    <p>Обе точки лежат на одной горизонтальной прямой, поэтому расстояние между ними равно разности абсцисс:</p>
+    <p><math><semantics><mrow><mn>1,6</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1,6</mn><mo>+</mo><mn>1,6</mn><mo>=</mo><mn>3,2</mn></mrow><annotation encoding="application/x-tex">1{,}6-(-1{,}6)=1{,}6+1{,}6=3{,}2</annotation></semantics></math></p>
+    <p><img src="images/y-ax2-symmetric-solution.png" alt="Клетчатая координатная плоскость, клетка — единица, парабола y = x². На ней отмечены точки (−1,6; 2,56) и (1,6; 2,56), их соединяет горизонтальный штриховой отрезок с подписью 3,2."></p>
+    <p>Ответ: Б. 3,2.</p>
+  images:
+    - file: images/y-ax2-symmetric-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 5
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-symmetry'

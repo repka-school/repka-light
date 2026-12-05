@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Прямая x = −2,5 — ось симметрии параболы. Точка M симметрична точке P(0; 3,5) относительно этой прямой. Найди координаты точки M.
+
+    Парабола с ветвями вверх. Пунктирная ось симметрии проходит левее вертикальной оси. Точка P на вертикальной оси, точка M на левой ветви на той же высоте.
+  html: |
+    <p>Прямая <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x=-2{,}5</annotation></semantics></math> — ось симметрии параболы. Точка <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> симметрична точке <math><semantics><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(0;3{,}5)</annotation></semantics></math> относительно этой прямой. Найди координаты точки <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>.</p>
+    <p><img src="images/graph-algorithm-04-question.png" alt="Парабола с ветвями вверх. Пунктирная ось симметрии проходит левее вертикальной оси. Точка P на вертикальной оси, точка M на левой ветви на той же высоте."></p>
+  images:
+    - file: images/graph-algorithm-04-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (−2,5; 3,5)
+    - id: 2
+      text: >-
+        (5; 3,5)
+    - id: 3
+      text: >-
+        (−5; −3,5)
+    - id: 4
+      text: >-
+        (3,5; −5)
+    - id: 5
+      text: >-
+        (−5; 3,5)
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory
+  hint:
+    text: Сколько единиц по горизонтали от известной точки до оси симметрии? Отложи столько же с другой стороны оси.
+explanation:
+  text: |
+    Точка P лежит справа от оси симметрии. Расстояние по горизонтали до оси равно 0 − (−2,5) = 2,5.
+
+    От оси отложим такое же расстояние влево.
+
+    x_M = −2,5 − 2,5 = −5
+
+    При отражении относительно вертикальной прямой высота сохраняется, поэтому y_M = 3,5.
+
+    На той же параболе точки M и P соединены горизонтальным пунктиром. Ось симметрии делит этот отрезок на две части по 2,5.
+
+    Ответ: Д. (−5; 3,5).
+  html: |
+    <p>Точка <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> лежит справа от оси симметрии. Расстояние по горизонтали до оси равно <math><semantics><mrow><mn>0</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">0-(-2{,}5)=2{,}5</annotation></semantics></math>.</p>
+    <p>От оси отложим такое же расстояние влево.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mi>M</mi></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo>−</mo><mn>2,5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x_M=-2{,}5-2{,}5=-5</annotation></semantics></math></p>
+    <p>При отражении относительно вертикальной прямой высота сохраняется, поэтому <math><semantics><mrow><msub><mi>y</mi><mi>M</mi></msub><mo>=</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">y_M=3{,}5</annotation></semantics></math>.</p>
+    <p><img src="images/graph-algorithm-04-solution.png" alt="На той же параболе точки M и P соединены горизонтальным пунктиром. Ось симметрии делит этот отрезок на две части по 2,5."></p>
+    <p><strong>Ответ:</strong> Д. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo separator="true">;</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-5;3{,}5)</annotation></semantics></math>.</p>
+  images:
+    - file: images/graph-algorithm-04-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 64
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: marked-points

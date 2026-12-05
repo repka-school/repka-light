@@ -1,0 +1,53 @@
+status: active
+question:
+  text: |
+    Выбери все числа, которые не входят в область определения функции y = √x.
+  html: |
+    <p>Выбери все числа, которые не входят в область определения функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: −7/12
+      correct: true
+    - id: 2
+      text: '0'
+    - id: 3
+      text: 0,021
+    - id: 4
+      text: −0,008
+      correct: true
+    - id: 5
+      text: 7/12
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-properties
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: Какие числа можно ставить под знак арифметического квадратного корня?
+explanation:
+  text: |
+    Корень определён при x ≥ 0. Числа −7/12 и −0,008 отрицательны, поэтому для них значения функции нет.
+
+    Нуль входит в область определения: √0 = 0. Числа 0,021 и 7/12 положительны и тоже входят в неё.
+
+    Ответ: А, Г. −7/12; −0,008.
+  html: |
+    <p>Корень определён при <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math>. Числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>12</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac7{12}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,008</mn></mrow><annotation encoding="application/x-tex">-0{,}008</annotation></semantics></math> отрицательны, поэтому для них значения функции нет.</p>
+    <p>Нуль входит в область определения: <math><semantics><mrow><msqrt><mn>0</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt0=0</annotation></semantics></math>. Числа <math><semantics><mn>0,021</mn><annotation encoding="application/x-tex">0{,}021</annotation></semantics></math> и <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>12</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac7{12}</annotation></semantics></math> положительны и тоже входят в неё.</p>
+    <p>Ответ: А, Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>12</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac7{12}</annotation></semantics></math>; <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,008</mn></mrow><annotation encoding="application/x-tex">-0{,}008</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-domain
+  number: 52

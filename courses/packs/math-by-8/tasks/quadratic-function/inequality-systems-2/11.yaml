@@ -1,0 +1,99 @@
+status: active
+question:
+  text: |
+    На табло столько же рядов светодиодов, сколько столбцов. Четыре столбца белые, остальные цветные. Нужен хотя бы один цветной столбец. Всего на табло может быть не больше 324 светодиодов, а цветных — не больше 192. Какое наибольшее число рядов можно сделать?
+  html: |-
+    <p>На табло столько же рядов светодиодов, сколько столбцов. Четыре столбца белые, остальные цветные. Нужен хотя бы один цветной столбец. Всего на табло может быть не больше <math><semantics><mn>324</mn><annotation encoding="application/x-tex">324</annotation></semantics></math> светодиодов, а цветных — не больше <math><semantics><mn>192</mn><annotation encoding="application/x-tex">192</annotation></semantics></math>. Какое наибольшее число рядов можно сделать?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 18 рядов
+  - id: 2
+    text: 12 рядов
+  - id: 3
+    text: 16 рядов
+    correct: true
+  - id: 4
+    text: 17 рядов
+  - id: 5
+    text: 14 рядов
+explanation:
+  text: |
+    Пусть n — число рядов. Тогда столбцов тоже n, из них цветных n − 4. Поэтому n — натуральное число, большее 4.
+
+    Светодиоды | В ряду | Всего
+    Все | n | n²
+    Цветные | n − 4 | n(n − 4)
+
+    Из двух ограничений на число светодиодов следует система:
+
+    n² ≤ 324 и n(n − 4) ≤ 192.
+
+    Первая строка при n > 0 даёт n ≤ 18. Во второй выделим полный квадрат:
+
+    n² − 4n ≤ 192
+
+    n² − 4n + 4 ≤ 192 + 4
+
+    (n − 2)² ≤ 196.
+
+    Так как n > 4, число n − 2 положительно:
+
+    n − 2 ≤ 14
+
+    n ≤ 16.
+
+    Общая часть: 5 ≤ n ≤ 16.
+
+    Ответ: В. 16 рядов.
+
+    Проверка: при 16 рядах всего 16² = 256 светодиодов, а цветных 16 · 12 = 192. При 17 рядах цветных пришлось бы установить 17 · 13 = 221.
+  html: '<p>Пусть <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — число рядов. Тогда столбцов тоже <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>, из них цветных <math><semantics><mrow><mi>n</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n-4</annotation></semantics></math>. Поэтому <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — натуральное число, большее <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>.</p>
+
+    <table><tr><th>Светодиоды</th><th>В ряду</th><th>Всего</th></tr><tr><td>Все</td><td><math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math></td><td><math><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding="application/x-tex">n^2</annotation></semantics></math></td></tr><tr><td>Цветные</td><td><math><semantics><mrow><mi>n</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n-4</annotation></semantics></math></td><td><math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">n(n-4)</annotation></semantics></math></td></tr></table>
+
+    <p>Из двух ограничений на число светодиодов следует система:</p>
+
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>≤</mo><mn>324</mn><mo separator="true">,</mo></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>192</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}n^2\le324,\\n(n-4)\le192\end{cases}</annotation></semantics></math>.</p>
+
+    <p>Первая строка при <math><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n&gt;0</annotation></semantics></math> даёт <math><semantics><mrow><mi>n</mi><mo>≤</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">n\le18</annotation></semantics></math>. Во второй выделим полный квадрат:</p>
+
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>n</mi><mo>≤</mo><mn>192</mn></mrow><annotation encoding="application/x-tex">n^2-4n\le192</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>n</mi><mo>+</mo><mn>4</mn><mo>≤</mo><mn>192</mn><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n^2-4n+4\le192+4</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">(n-2)^2\le196</annotation></semantics></math>.</p>
+
+    <p>Так как <math><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n&gt;4</annotation></semantics></math>, число <math><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n-2</annotation></semantics></math> положительно:</p>
+
+    <p><math><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn><mo>≤</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">n-2\le14</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>n</mi><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">n\le16</annotation></semantics></math>.</p>
+
+    <p>Общая часть: <math><semantics><mrow><mn>5</mn><mo>≤</mo><mi>n</mi><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">5\le n\le16</annotation></semantics></math>.</p>
+
+    <p>Ответ: В. <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> рядов.</p>
+
+    <p>Проверка: при <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> рядах всего <math><semantics><mrow><msup><mn>16</mn><mn>2</mn></msup><mo>=</mo><mn>256</mn></mrow><annotation encoding="application/x-tex">16^2=256</annotation></semantics></math> светодиодов, а цветных <math><semantics><mrow><mn>16</mn><mo>⋅</mo><mn>12</mn><mo>=</mo><mn>192</mn></mrow><annotation encoding="application/x-tex">16\cdot12=192</annotation></semantics></math>. При <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math> рядах цветных пришлось бы установить <math><semantics><mrow><mn>17</mn><mo>⋅</mo><mn>13</mn><mo>=</mo><mn>221</mn></mrow><annotation encoding="application/x-tex">17\cdot13=221</annotation></semantics></math>.</p>'
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems-2:theory-model
+  hint:
+    text: Вырази общее число светодиодов и число цветных через количество рядов. Какой предел для числа рядов даёт каждое ограничение?
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2
+    type: integer-product-maximum
+  number: 207

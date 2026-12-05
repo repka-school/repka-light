@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    На рисунке выпуклый пятиугольник ABCDE, у него отмечены четыре угла. Найди ∠E.
+
+    Выпуклый пятиугольник ABCDE. У вершины A значок прямого угла. Углы при вершинах B, C и D отмечены дугами с подписями 117°, 125° и 128°. Угол при вершине E отмечен дугой без числа.
+  html: |
+    <p>На рисунке выпуклый пятиугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ABCDE</annotation></semantics></math>, у него отмечены четыре угла. Найди <math><semantics><mrow><mi>∠</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\angle E</annotation></semantics></math>.</p>
+    <p><img src="images/polygons-08-question.png" alt="Выпуклый пятиугольник ABCDE. У вершины A значок прямого угла. Углы при вершинах B, C и D отмечены дугами с подписями 117°, 125° и 128°. Угол при вершине E отмечен дугой без числа."></p>
+  images:
+    - file: images/polygons-08-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        80°
+      correct: true
+    - id: 2
+      text: >-
+        90°
+    - id: 3
+      text: >-
+        108°
+    - id: 4
+      text: >-
+        170°
+    - id: 5
+      text: >-
+        260°
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+learning:
+  hint:
+    text: >-
+      Найди сумму углов пятиугольника и вычти из неё все известные углы. Посмотри, что означает значок при вершине A на рисунке.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory
+explanation:
+  text: |
+    Сумма углов выпуклого пятиугольника:
+
+    180° · (5 − 2) = 180° · 3 = 540°
+
+    Квадратик у вершины A отмечает прямой угол, поэтому ∠A = 90°.
+
+    Сложим четыре известных угла:
+
+    90° + 117° + 125° + 128° =
+
+    = 207° + 253° = 460°
+
+    Угол E дополняет известные углы до суммы углов пятиугольника:
+
+    ∠E = 540° − 460° = 80°
+
+    Ответ: А. 80°.
+  html: |
+    <p>Сумма углов выпуклого пятиугольника:</p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mn>3</mn><mo>=</mo><msup><mn>540</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(5-2)=180^\circ\cdot3=540^\circ</annotation></semantics></math></p>
+    <p>Квадратик у вершины <math><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> отмечает прямой угол, поэтому <math><semantics><mrow><mi>∠</mi><mi>A</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle A=90^\circ</annotation></semantics></math>.</p>
+    <p>Сложим четыре известных угла:</p>
+    <p><math><semantics><mrow><msup><mn>90</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>117</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>125</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>128</mn><mo>∘</mo></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">90^\circ+117^\circ+125^\circ+128^\circ=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>207</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>253</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>460</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">=207^\circ+253^\circ=460^\circ</annotation></semantics></math></p>
+    <p>Угол <math><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math> дополняет известные углы до суммы углов пятиугольника:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>E</mi><mo>=</mo><msup><mn>540</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>460</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>80</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle E=540^\circ-460^\circ=80^\circ</annotation></semantics></math></p>
+    <p>Ответ: А. 80°.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 8
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'missing-angle'

@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Можно ли разложить 2x² + 4x + 9 на два линейных множителя?
+  html: |
+    <p>Можно ли разложить <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">2x^2+4x+9</annotation></semantics></math> на два линейных множителя?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      Можно, D = −56
+  - id: 2
+    text: >-
+      Можно, D = 88
+  - id: 3
+    text: >-
+      Нельзя, D = −20
+  - id: 4
+    text: >-
+      Нельзя, D = −2
+  - id: 5
+    text: >-
+      Нельзя, D = −56
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: factoring
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:trinomial-factoring:theory
+  hint:
+    text: |-
+      Сопоставь знак дискриминанта с числом нулей трёхчлена.
+explanation:
+  text: |
+    D = 4² − 4 · 2 · 9 =
+
+    = 16 − 72 = −56
+
+    Так как D < 0, у трёхчлена нет нулей.
+
+    Если бы в разложении был линейный множитель, то при его нуле весь трёхчлен обращался бы в нуль. Поэтому линейных множителей нет.
+
+    Ответ: Д. Нельзя, D = −56.
+
+    Проверка: 2x² + 4x + 9 = 2(x + 1)² + 7, а это выражение при любом x не меньше 7.
+
+    Ошибки в других вариантах.
+
+    А: дискриминант вычислен верно, но при D < 0 линейного множителя нет.
+
+    Б: 16 + 72 = 88 — числа сложили, а в формуле дискриминанта второе число вычитают.
+
+    В: 16 − 4 · 9 = −20 — пропущен старший коэффициент 2.
+
+    Г: 16 − 2 · 9 = −2 — в произведении 4ac пропущена четвёрка.
+  html: |
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>9</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=4^2-4\cdot2\cdot9=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>16</mn><mo>−</mo><mn>72</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>56</mn></mrow><annotation encoding="application/x-tex">=16-72=-56</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>, у трёхчлена нет нулей.</p>
+    <p>Если бы в разложении был линейный множитель, то при его нуле весь трёхчлен обращался бы в нуль. Поэтому линейных множителей нет.</p>
+    <p>Ответ: Д. Нельзя, <math><semantics><mrow><mi>D</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>56</mn></mrow><annotation encoding="application/x-tex">D=-56</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>=</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">2x^2+4x+9=2(x+1)^2+7</annotation></semantics></math>, а это выражение при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> не меньше 7.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: дискриминант вычислен верно, но при <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math> линейного множителя нет.</p>
+    <p>Б: <math><semantics><mrow><mn>16</mn><mo>+</mo><mn>72</mn><mo>=</mo><mn>88</mn></mrow><annotation encoding="application/x-tex">16+72=88</annotation></semantics></math> — числа сложили, а в формуле дискриминанта второе число вычитают.</p>
+    <p>В: <math><semantics><mrow><mn>16</mn><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">16-4\cdot9=-20</annotation></semantics></math> — пропущен старший коэффициент 2.</p>
+    <p>Г: <math><semantics><mrow><mn>16</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">16-2\cdot9=-2</annotation></semantics></math> — в произведении <math><semantics><mrow><mn>4</mn><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">4ac</annotation></semantics></math> пропущена четвёрка.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 150
+  extra:
+    topic: quadratic-equations
+    lesson: trinomial-factoring
+    type: real-factor-test

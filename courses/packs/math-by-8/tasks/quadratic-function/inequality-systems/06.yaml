@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств:
+
+    (x + 5)(x − 7) ≤ 0 и 4x − 9 > 3
+  html: '<p>Реши систему неравенств:</p>
+
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>4</mn><mi>x</mi><mo>−</mo><mn>9</mn><mo>&gt;</mo><mn>3</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}(x+5)(x-7)\le0\\4x-9&gt;3\end{cases}</annotation></semantics></math></p>'
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [−5; 3)
+  - id: 2
+    text: x ∈ [3; 7]
+  - id: 3
+    text: x ∈ (3; 7]
+    correct: true
+  - id: 4
+    text: x ∈ (3; +∞)
+  - id: 5
+    text: x ∈ [−5; +∞)
+explanation:
+  text: |
+    Между нулями −5 и 7 множители разных знаков. Нули тоже подходят:
+
+    x ∈ [−5; 7]
+
+    Прибавим 9 во второй строке:
+
+    4x > 3 + 9
+
+    4x > 12
+
+    x > 3
+
+    x ∈ (3; +∞)
+
+    Сверху отрезок от −5 до 7 с закрашенными концами. Посередине правый луч от пустой точки 3. Снизу двойная штриховка от пустой точки 3 до закрашенной точки 7.
+
+    Двойная штриховка показывает пересечение:
+
+    x ∈ (3; 7]
+
+    Ответ: В. x ∈ (3; 7].
+
+    Проверка: при x = 3 произведение 8 · (−4) = −32, но 4 · 3 − 9 = 3. При x = 7 получаем 12 · 0 = 0 и 4 · 7 − 9 = 19 > 3.
+  html: '<p>Между нулями <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> и <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> множители разных знаков. Нули тоже подходят:</p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo separator="true">;</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-5;7]</annotation></semantics></math></p>
+
+    <p>Прибавим <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> во второй строке:</p>
+
+    <p><math display="block"><semantics><mrow><mn>4</mn><mi>x</mi><mo>&gt;</mo><mn>3</mn><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">4x&gt;3+9</annotation></semantics></math></p>
+
+    <p><math display="block"><semantics><mrow><mn>4</mn><mi>x</mi><mo>&gt;</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">4x&gt;12</annotation></semantics></math></p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x&gt;3</annotation></semantics></math></p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(3;+\infty)</annotation></semantics></math></p>
+
+    <p><img src="images/inequality-systems-06-solution.png" alt="Сверху отрезок от −5 до 7 с закрашенными концами. Посередине правый луч от пустой точки 3. Снизу двойная штриховка от пустой точки 3 до закрашенной точки 7."></p>
+
+    <p>Двойная штриховка показывает пересечение:</p>
+
+    <p><math display="block"><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mn>7</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x\in(3;7]</annotation></semantics></math></p>
+
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mn>7</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x\in(3;7]</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> произведение <math><semantics><mrow><mn>8</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">8\cdot(-4)=-32</annotation></semantics></math>, но <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">4\cdot3-9=3</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math> получаем <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">12\cdot0=0</annotation></semantics></math> и <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>7</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>19</mn><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">4\cdot7-9=19&gt;3</annotation></semantics></math>.</p>'
+  images:
+  - file: images/inequality-systems-06-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: linear-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems:theory
+  hint:
+    text: Найди отрезок, на котором произведение в первой строке неположительно.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems
+    type: mixed-intersection
+  number: 191

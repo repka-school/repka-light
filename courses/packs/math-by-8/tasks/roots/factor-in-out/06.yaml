@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Вынеси множитель за знак корня: √(80p²).
+  html: |
+    <p>Вынеси множитель за знак корня: <math><semantics><msqrt><mrow><mn>80</mn><msup><mi>p</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{80p^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        4p√5
+    - id: 2
+      text: >-
+        4|p|√5
+      correct: true
+    - id: 3
+      text: >-
+        16|p|√5
+    - id: 4
+      text: >-
+        4|p|√20
+    - id: 5
+      text: >-
+        4p²√5
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Найди наибольший множитель-квадрат числа и вспомни, чему равен корень из квадрата буквы.
+explanation:
+  text: |
+    Выделим квадрат: 80 = 16 · 5, и 16p² = (4p)².
+
+    √(80p²) = √(16p² · 5) =
+
+    = √((4p)²) · √5 = |4p|√5 =
+
+    = 4|p|√5
+
+    Знак p неизвестен, поэтому модуль у p остаётся.
+
+    Ответ: Б. 4|p|√5.
+
+    Проверка: при p = −1 выражение √(80 · (−1)²) = √80, а ответ 4 · |−1| · √5 = 4√5 = √(16 · 5) = √80.
+  html: |
+    <p>Выделим квадрат: <math><semantics><mrow><mn>80</mn><mo>=</mo><mn>16</mn><mo>⋅</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">80=16\cdot5</annotation></semantics></math>, и <math><semantics><mrow><mn>16</mn><msup><mi>p</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">16p^2=(4p)^2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>80</mn><msup><mi>p</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>16</mn><msup><mi>p</mi><mn>2</mn></msup><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{80p^2}=\sqrt{16p^2\cdot5}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mi>p</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mn>5</mn></msqrt><mo>=</mo><mi>|</mi><mn>4</mn><mi>p</mi><mi>|</mi><msqrt><mn>5</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{(4p)^2}\cdot\sqrt{5}=|4p|\sqrt{5}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mi>|</mi><mi>p</mi><mi>|</mi><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">=4|p|\sqrt{5}</annotation></semantics></math></p>
+    <p>Знак <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> неизвестен, поэтому модуль у <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> остаётся.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>4</mn><mi>|</mi><mi>p</mi><mi>|</mi><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">4|p|\sqrt{5}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p=-1</annotation></semantics></math> выражение <math><semantics><mrow><msqrt><mrow><mn>80</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>80</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{80\cdot(-1)^2}=\sqrt{80}</annotation></semantics></math>, а ответ <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mi>|</mi><mo>−</mo><mn>1</mn><mi>|</mi><mo>⋅</mo><msqrt><mn>5</mn></msqrt><mo>=</mo><mn>4</mn><msqrt><mn>5</mn></msqrt><mo>=</mo><msqrt><mrow><mn>16</mn><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>=</mo><msqrt><mn>80</mn></msqrt></mrow><annotation encoding="application/x-tex">4\cdot|-1|\cdot\sqrt{5}=4\sqrt{5}=\sqrt{16\cdot5}=\sqrt{80}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 129
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-letters'

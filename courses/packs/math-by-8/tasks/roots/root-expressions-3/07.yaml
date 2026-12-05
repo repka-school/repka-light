@@ -1,0 +1,108 @@
+status: active
+question:
+  text: |
+    Упрости выражение (6(√7 − 1 + √5 − √2))/(6 + √35 − √14 + √5 − √2).
+  html: |
+    <p>Упрости выражение <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo>+</mo><msqrt><mn>5</mn></msqrt><mo>−</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>6</mn><mo>+</mo><msqrt><mn>35</mn></msqrt><mo>−</mo><msqrt><mn>14</mn></msqrt><mo>+</mo><msqrt><mn>5</mn></msqrt><mo>−</mo><msqrt><mn>2</mn></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{6(\sqrt7-1+\sqrt5-\sqrt2)}{6+\sqrt{35}-\sqrt{14}+\sqrt5-\sqrt2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √7 + 1
+    - id: 2
+      text: >-
+        √7 − 6
+    - id: 3
+      text: >-
+        1 − √7
+    - id: 4
+      text: >-
+        3(√7 − 1)/4
+    - id: 5
+      text: >-
+        √7 − 1
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: factoring
+  - subject: math
+    concept: rational-fractions
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-3:theory
+  hint:
+    text: >-
+      Найди в знаменателе пару положительных слагаемых с общим корнем. Поищи такую же скобку у пары отрицательных слагаемых.
+explanation:
+  text: |
+    Обозначим t = √7 + 1. Соберём в знаменателе слагаемые с общим множителем √5:
+
+    √35 + √5 = √5(√7 + 1) = √5 · t
+
+    Оба слагаемых с множителем √2 входят в знаменатель со знаком минус:
+
+    −√14 − √2 = −√2(√7 + 1) = −√2 · t
+
+    Запишем 6 как разность квадратов:
+
+    6 = 7 − 1 = (√7 − 1)(√7 + 1) =
+
+    = (√7 − 1)t
+
+    Теперь вынесем общий множитель из всего знаменателя:
+
+    6 + √35 − √14 + √5 − √2 =
+
+    = (√7 − 1)t + √5 · t − √2 · t =
+
+    = (√7 − 1 + √5 − √2)t
+
+    Сумма в скобках положительна: √7 > 1 и √5 > √2. В числителе эту сумму умножили на 6, а в знаменателе — на t. Сократим дробь на эту сумму:
+
+    6/t = 6/(√7 + 1)
+
+    Умножим числитель и знаменатель на √7 − 1 > 0:
+
+    6/(√7 + 1) =
+
+    = (6(√7 − 1))/((√7 + 1)(√7 − 1)) =
+
+    = (6(√7 − 1))/(7 − 1) =
+
+    = (6(√7 − 1))/6 = √7 − 1
+
+    Ответ: Д. √7 − 1.
+  html: |
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=\sqrt7+1</annotation></semantics></math>. Соберём в знаменателе слагаемые с общим множителем <math><semantics><msqrt><mn>5</mn></msqrt><annotation encoding="application/x-tex">\sqrt5</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msqrt><mn>35</mn></msqrt><mo>+</mo><msqrt><mn>5</mn></msqrt><mo>=</mo><msqrt><mn>5</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mn>5</mn></msqrt><mspace width="0.1667em"></mspace><mi>t</mi></mrow><annotation encoding="application/x-tex">\sqrt{35}+\sqrt5=\sqrt5(\sqrt7+1)=\sqrt5\,t</annotation></semantics></math></p>
+    <p>Оба слагаемых с множителем <math><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt2</annotation></semantics></math> входят в знаменатель со знаком минус:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>14</mn></msqrt><mo>−</mo><msqrt><mn>2</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>2</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>2</mn></msqrt><mspace width="0.1667em"></mspace><mi>t</mi></mrow><annotation encoding="application/x-tex">-\sqrt{14}-\sqrt2=-\sqrt2(\sqrt7+1)=-\sqrt2\,t</annotation></semantics></math></p>
+    <p>Запишем <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> как разность квадратов:</p>
+    <p><math><semantics><mrow><mn>6</mn><mo>=</mo><mn>7</mn><mo>−</mo><mn>1</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">6=7-1=(\sqrt7-1)(\sqrt7+1)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">=(\sqrt7-1)t</annotation></semantics></math></p>
+    <p>Теперь вынесем общий множитель из всего знаменателя:</p>
+    <p><math><semantics><mrow><mn>6</mn><mo>+</mo><msqrt><mn>35</mn></msqrt><mo>−</mo><msqrt><mn>14</mn></msqrt><mo>+</mo><msqrt><mn>5</mn></msqrt><mo>−</mo><msqrt><mn>2</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">6+\sqrt{35}-\sqrt{14}+\sqrt5-\sqrt2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>t</mi><mo>+</mo><msqrt><mn>5</mn></msqrt><mspace width="0.1667em"></mspace><mi>t</mi><mo>−</mo><msqrt><mn>2</mn></msqrt><mspace width="0.1667em"></mspace><mi>t</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">=(\sqrt7-1)t+\sqrt5\,t-\sqrt2\,t=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo>+</mo><msqrt><mn>5</mn></msqrt><mo>−</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">=(\sqrt7-1+\sqrt5-\sqrt2)t</annotation></semantics></math></p>
+    <p>Сумма в скобках положительна: <math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt7&gt;1</annotation></semantics></math> и <math><semantics><mrow><msqrt><mn>5</mn></msqrt><mo>&gt;</mo><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt5&gt;\sqrt2</annotation></semantics></math>. В числителе эту сумму умножили на <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>, а в знаменателе — на <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>. Сократим дробь на эту сумму:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mi>t</mi></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mrow><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>1</mn></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac6t=\dfrac6{\sqrt7+1}</annotation></semantics></math></p>
+    <p>Умножим числитель и знаменатель на <math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt7-1&gt;0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mrow><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>1</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac6{\sqrt7+1}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{6(\sqrt7-1)}{(\sqrt7+1)(\sqrt7-1)}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>7</mn><mo>−</mo><mn>1</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{6(\sqrt7-1)}{7-1}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">=\dfrac{6(\sqrt7-1)}6=\sqrt7-1</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt7-1</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 187
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-3'
+    type: 'reduce-hidden-factor'

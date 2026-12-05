@@ -1,0 +1,53 @@
+kind: theory
+status: active
+question:
+  text: |
+    Квадратный узор целиком заполняют одинаковыми крестиками. На него хотят потратить больше 484, но не больше 625 крестиков. Сколько крестиков может быть в каждом ряду?
+
+    Пусть в ряду x крестиков. Рядов тоже x, так что всего в вышивке x² крестиков. Величина x принимает только натуральные значения.
+
+    Две границы для общего числа крестиков дают систему:
+
+    x² > 484 и x² ≤ 625.
+
+    Так как x > 0, сравним его с положительными корнями из границ:
+
+    x > √484 = 22 и x ≤ √625 = 25.
+
+    В промежутке (22; 25] целых чисел три. Значит, ряд может состоять из 23, 24 или 25 крестиков.
+
+    На первой оси выделен промежуток от 22 до 25 с пустым левым и закрашенным правым концом. На второй оси в том же масштабе отмечены три отдельные точки: 23, 24 и 25.
+
+    Выбери неизвестную. Вырази через неё величину, на которую наложены ограничения. Если таких величин несколько, вырази каждую. Запиши каждое ограничение отдельной строкой системы. Из общих решений оставь те, которые имеют смысл в задаче.
+
+    Обрати внимание: длина может быть дробной, а количество предметов — только целым. Например, число 23,5 принадлежит выделенному промежутку, но столько крестиков в ряду быть не может.
+  html: '<p>Квадратный узор целиком заполняют одинаковыми крестиками. На него хотят потратить больше <math><semantics><mn>484</mn><annotation encoding="application/x-tex">484</annotation></semantics></math>, но не больше <math><semantics><mn>625</mn><annotation encoding="application/x-tex">625</annotation></semantics></math> крестиков. Сколько крестиков может быть в каждом ряду?</p>
+
+    <p>Пусть в ряду <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> крестиков. Рядов тоже <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, так что всего в вышивке <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> крестиков. Величина <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> принимает только натуральные значения.</p>
+
+    <p>Две границы для общего числа крестиков дают систему:</p>
+
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>484</mn><mo separator="true">,</mo></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>625</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x^2&gt;484,\\x^2\le625\end{cases}</annotation></semantics></math>.</p>
+
+    <p>Так как <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>, сравним его с положительными корнями из границ:</p>
+
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><msqrt><mn>484</mn></msqrt><mo>=</mo><mn>22</mn><mo separator="true">,</mo></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><msqrt><mn>625</mn></msqrt><mo>=</mo><mn>25</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x&gt;\sqrt{484}=22,\\x\le\sqrt{625}=25\end{cases}</annotation></semantics></math>.</p>
+
+    <p>В промежутке <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>22</mn><mo separator="true">;</mo><mn>25</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(22;25]</annotation></semantics></math> целых чисел три. Значит, ряд может состоять из <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math>, <math><semantics><mn>24</mn><annotation encoding="application/x-tex">24</annotation></semantics></math> или <math><semantics><mn>25</mn><annotation encoding="application/x-tex">25</annotation></semantics></math> крестиков.</p>
+
+    <p><img src="images/inequality-systems-2-theory-model-question.png" alt="На первой оси выделен промежуток от 22 до 25 с пустым левым и закрашенным правым концом. На второй оси в том же масштабе отмечены три отдельные точки: 23, 24 и 25."></p>
+
+    <p>Выбери неизвестную. Вырази через неё величину, на которую наложены ограничения. Если таких величин несколько, вырази каждую. Запиши каждое ограничение отдельной строкой системы. Из общих решений оставь те, которые имеют смысл в задаче.</p>
+
+    <p>Обрати внимание: длина может быть дробной, а количество предметов — только целым. Например, число <math><semantics><mn>23,5</mn><annotation encoding="application/x-tex">23{,}5</annotation></semantics></math> принадлежит выделенному промежутку, но столько крестиков в ряду быть не может.</p>'
+  images:
+  - file: images/inequality-systems-2-theory-model-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2
+learning:
+  title: Какие решения имеют смысл в задаче
+  subject: math

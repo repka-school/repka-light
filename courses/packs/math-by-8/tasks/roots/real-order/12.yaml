@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Известно, что 3,14159 < π < 3,14160. Сравни π и 377/120 по первому различающемуся разряду.
+  html: <p>Известно, что <math><semantics><mrow><mn>3,14159</mn><mo>&lt;</mo><mi>π</mi><mo>&lt;</mo><mn>3,14160</mn></mrow><annotation encoding="application/x-tex">3{,}14159&lt;\pi&lt;3{,}14160</annotation></semantics></math>. Сравни <math><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math> и <math><semantics><mfrac><mn>377</mn><mn>120</mn></mfrac><annotation encoding="application/x-tex">\frac{377}{120}</annotation></semantics></math> по первому различающемуся разряду.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: π > 377/120, по тысячным
+  - id: 2
+    text: π < 377/120, по десятитысячным
+    correct: true
+  - id: 3
+    text: π < 377/120, по тысячным
+  - id: 4
+    text: π > 377/120, по десятитысячным
+  - id: 5
+    text: π < 377/120, по стотысячным
+explanation:
+  text: |
+    Разделим числитель дроби на знаменатель. После целой части 3 остаётся 17.
+
+    170 = 120 · 1 + 50
+
+    500 = 120 · 4 + 20
+
+    200 = 120 · 1 + 80
+
+    800 = 120 · 6 + 80
+
+    Остаток 80 повторяется, поэтому 377/120 = 3,141(6).
+
+    3,1415 < 3,14159 < π < 3,14160 = 3,1416
+
+    Между 3,1415 и 3,1416 все числа начинаются с 3,1415. До тысячных цифры π и дроби совпадают, а в десятитысячных у π стоит 5, у дроби — 6.
+
+    Ответ: Б. π < 377/120, по десятитысячным.
+  html: '<p>Разделим числитель дроби на знаменатель. После целой части <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> остаётся <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><mn>170</mn><mo>=</mo><mn>120</mn><mo>⋅</mo><mn>1</mn><mo>+</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">170=120\cdot1+50</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>500</mn><mo>=</mo><mn>120</mn><mo>⋅</mo><mn>4</mn><mo>+</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">500=120\cdot4+20</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>200</mn><mo>=</mo><mn>120</mn><mo>⋅</mo><mn>1</mn><mo>+</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">200=120\cdot1+80</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>800</mn><mo>=</mo><mn>120</mn><mo>⋅</mo><mn>6</mn><mo>+</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">800=120\cdot6+80</annotation></semantics></math></p>
+
+    <p>Остаток <math><semantics><mn>80</mn><annotation encoding="application/x-tex">80</annotation></semantics></math> повторяется, поэтому <math><semantics><mrow><mfrac><mn>377</mn><mn>120</mn></mfrac><mo>=</mo><mn>3,141</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\frac{377}{120}=3{,}141(6)</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><mn>3,1415</mn><mo>&lt;</mo><mn>3,14159</mn><mo>&lt;</mo><mi>π</mi><mo>&lt;</mo><mn>3,14160</mn><mo>=</mo><mn>3,1416</mn></mrow><annotation encoding="application/x-tex">3{,}1415&lt;3{,}14159&lt;\pi&lt;3{,}14160=3{,}1416</annotation></semantics></math></p>
+
+    <p>Между <math><semantics><mn>3,1415</mn><annotation encoding="application/x-tex">3{,}1415</annotation></semantics></math> и <math><semantics><mn>3,1416</mn><annotation encoding="application/x-tex">3{,}1416</annotation></semantics></math> все числа начинаются с <math><semantics><mn>3,1415</mn><annotation encoding="application/x-tex">3{,}1415</annotation></semantics></math>. До тысячных цифры <math><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math> и дроби совпадают, а в десятитысячных у <math><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math> стоит <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>, у дроби — <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+
+    <p>Ответ: Б. <math><semantics><mrow><mi>π</mi><mo>&lt;</mo><mfrac><mn>377</mn><mn>120</mn></mfrac></mrow><annotation encoding="application/x-tex">\pi&lt;\frac{377}{120}</annotation></semantics></math>, по десятитысячным.</p>'
+difficulty: medium
+points: 2
+classification:
+- subject: math
+  concept: real-numbers
+- subject: math
+  concept: fractions-decimals
+learning:
+  theory:
+  - math-by-8:roots:irrational-numbers:theory
+  - math-by-8:roots:real-order:theory-decimals
+  hint:
+    text: Начни с деления числителя на знаменатель и выписывай цифры частного.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: real-order
+    type: compare-by-decimals
+  number: 234

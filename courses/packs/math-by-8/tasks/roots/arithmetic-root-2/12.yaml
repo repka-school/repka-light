@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √((35/9)² − (28/9)²).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>35</mn><mn>9</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>28</mn><mn>9</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{\left(\frac{35}{9}\right)^2-\left(\frac{28}{9}\right)^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7/9
+    - id: 2
+      text: >-
+        49/9
+    - id: 3
+      text: >-
+        7
+    - id: 4
+      text: >-
+        7/3
+      correct: true
+    - id: 5
+      text: >-
+        7/27
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Под корнем разность квадратов дробей с одинаковым знаменателем: разложи её на множители по формуле.
+explanation:
+  text: |
+    Под корнем разность квадратов. Разложим её на множители:
+
+    (35/9)² − (28/9)² =
+
+    = (35/9 − 28/9)(35/9 + 28/9) =
+
+    = (7/9) · (63/9) = 441/81
+
+    Сократим дробь на 9:
+
+    441/81 = 49/9
+
+    Подберём числа, квадраты которых равны числителю и знаменателю: 7² = 49 и 3² = 9.
+
+    Так как 7/3 ≥ 0 и (7/3)² = 49/9, по определению √((35/9)² − (28/9)²) = √(49/9) = 7/3.
+
+    Ответ: Г. 7/3.
+  html: |
+    <p>Под корнем разность квадратов. Разложим её на множители:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>35</mn><mn>9</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>28</mn><mn>9</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">\left(\dfrac{35}{9}\right)^2-\left(\dfrac{28}{9}\right)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>35</mn><mn>9</mn></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>28</mn><mn>9</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>35</mn><mn>9</mn></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>28</mn><mn>9</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=\left(\dfrac{35}{9}-\dfrac{28}{9}\right)\left(\dfrac{35}{9}+\dfrac{28}{9}\right)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>9</mn></mfrac></mstyle><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>63</mn><mn>9</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>441</mn><mn>81</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{7}{9}\cdot\dfrac{63}{9}=\dfrac{441}{81}</annotation></semantics></math></p>
+    <p>Сократим дробь на 9:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>441</mn><mn>81</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>49</mn><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{441}{81}=\dfrac{49}{9}</annotation></semantics></math></p>
+    <p>Подберём числа, квадраты которых равны числителю и знаменателю: <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">7^2=49</annotation></semantics></math> и <math><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">3^2=9</annotation></semantics></math>.</p>
+    <p>Так как <math><semantics><mrow><mfrac><mn>7</mn><mn>3</mn></mfrac><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{7}{3}\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>7</mn><mn>3</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>49</mn><mn>9</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{7}{3}\right)^2=\frac{49}{9}</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>35</mn><mn>9</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>28</mn><mn>9</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mfrac><mn>49</mn><mn>9</mn></mfrac></msqrt><mo>=</mo><mfrac><mn>7</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{\left(\frac{35}{9}\right)^2-\left(\frac{28}{9}\right)^2}=\sqrt{\frac{49}{9}}=\frac{7}{3}</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mfrac><mn>7</mn><mn>3</mn></mfrac><annotation encoding="application/x-tex">\frac{7}{3}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 42
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-2'
+    type: 'root-via-identities'

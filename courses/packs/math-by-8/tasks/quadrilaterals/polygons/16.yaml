@@ -1,0 +1,81 @@
+status: active
+question:
+  text: |
+    Четырёхугольник ABCD на рисунке невыпуклый: его вершина D вдавлена внутрь. Найди угол ADC, который лежит снаружи четырёхугольника (на рисунке он отмечен цветной дугой).
+
+    Невыпуклый четырёхугольник ABCD, внутренность фигуры закрашена: вершина D лежит внутри треугольника ABC. Углы отмечены дугами с числами: угол A — 34°, угол B — 72°, угол C — 41°. Угол ADC снаружи четырёхугольника, под вершиной D, отмечен цветной дугой без числа.
+  html: |
+    <p>Четырёхугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> на рисунке невыпуклый: его вершина <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> вдавлена внутрь. Найди угол <math><semantics><mrow><mi>A</mi><mi>D</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">ADC</annotation></semantics></math>, который лежит снаружи четырёхугольника (на рисунке он отмечен цветной дугой).</p>
+    <p><img src="images/polygons-16-question.png" alt="Невыпуклый четырёхугольник ABCD, внутренность фигуры закрашена: вершина D лежит внутри треугольника ABC. Углы отмечены дугами с числами: угол A — 34°, угол B — 72°, угол C — 41°. Угол ADC снаружи четырёхугольника, под вершиной D, отмечен цветной дугой без числа."></p>
+  images:
+    - file: images/polygons-16-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        213°
+    - id: 2
+      text: >-
+        33°
+    - id: 3
+      text: >-
+        75°
+    - id: 4
+      text: >-
+        147°
+      correct: true
+    - id: 5
+      text: >-
+        106°
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+learning:
+  hint:
+    text: >-
+      Найди сначала угол четырёхугольника при вершине D — тот, что лежит внутри фигуры. Как с ним связан угол, отмеченный снаружи?
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory-quadrilateral
+explanation:
+  text: |
+    Угол четырёхугольника при вдавленной вершине D лежит внутри фигуры и больше развёрнутого. Обозначим его α. Сумма углов четырёхугольника и здесь равна 360°, поэтому сначала найдём α.
+
+    ∠A + ∠B + ∠C = 34° + 72° + 41° =
+
+    = 106° + 41° = 147°
+
+    α = 360° − 147° = 213°
+
+    Угол α и угол ADC снаружи вместе составляют полный угол 360° вокруг точки D:
+
+    ∠ADC = 360° − α =
+
+    = 360° − 213° = 147°
+
+    Тот же четырёхугольник, внутренность закрашена. У вершины D дуга угла внутри фигуры с числом 213° и цветная дуга угла ADC снаружи с числом 147°.
+
+    Ответ: Г. 147°.
+  html: |
+    <p>Угол четырёхугольника при вдавленной вершине <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> лежит внутри фигуры и больше развёрнутого. Обозначим его <math><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>. Сумма углов четырёхугольника и здесь равна <math><semantics><msup><mn>360</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">360^\circ</annotation></semantics></math>, поэтому сначала найдём <math><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>A</mi><mo>+</mo><mi>∠</mi><mi>B</mi><mo>+</mo><mi>∠</mi><mi>C</mi><mo>=</mo><msup><mn>34</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>72</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>41</mn><mo>∘</mo></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">\angle A+\angle B+\angle C=34^\circ+72^\circ+41^\circ=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>106</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>41</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>147</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">=106^\circ+41^\circ=147^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>α</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>147</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>213</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\alpha=360^\circ-147^\circ=213^\circ</annotation></semantics></math></p>
+    <p>Угол <math><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> и угол <math><semantics><mrow><mi>A</mi><mi>D</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">ADC</annotation></semantics></math> снаружи вместе составляют полный угол <math><semantics><msup><mn>360</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">360^\circ</annotation></semantics></math> вокруг точки <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>A</mi><mi>D</mi><mi>C</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo>−</mo><mi>α</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\angle ADC=360^\circ-\alpha=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>213</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>147</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">=360^\circ-213^\circ=147^\circ</annotation></semantics></math></p>
+    <p><img src="images/polygons-16-solution.png" alt="Тот же четырёхугольник, внутренность закрашена. У вершины D дуга угла внутри фигуры с числом 213° и цветная дуга угла ADC снаружи с числом 147°."></p>
+    <p>Ответ: Г. 147°.</p>
+  images:
+    - file: images/polygons-16-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 16
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'concave-angle'

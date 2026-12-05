@@ -3,6 +3,7 @@ description: Тренируй вычитание в пределах 10, 20 и 1
 cover:
   picture: minus
 tags:
+  topic: [math]
   grade: [1, 2]
 modules:
   - slug: within-20

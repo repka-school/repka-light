@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Выбери все формулы, которые задают ту же функцию, что и y = x² − 18x + 65.
+  html: |
+    <p>Выбери все формулы, которые задают ту же функцию, что и <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>+</mo><mn>65</mn></mrow><annotation encoding="application/x-tex">y=x^2-18x+65</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: y = 2(x − 5)(x − 13)
+  - id: 2
+    text: y = (x − 5)(x − 13)
+    correct: true
+  - id: 3
+    text: y = (x − 9)² + 16
+  - id: 4
+    text: y = (x + 5)(x + 13)
+  - id: 5
+    text: y = (x − 9)² − 16
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: polynomials
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:quadratic-function:forms:theory
+  hint:
+    text: Приведи записи к общей форме. У одной и той же функции совпадут все три коэффициента.
+explanation:
+  text: |
+    В записи Б раскроем скобки:
+
+    (x − 5)(x − 13) = x² − 13x − 5x + 65 =
+
+    = x² − 18x + 65.
+
+    В записи Д раскроем квадрат:
+
+    (x − 9)² − 16 = x² − 18x + 81 − 16 =
+
+    = x² − 18x + 65.
+
+    Ответ: Б, Д.
+
+    Ошибки в других вариантах.
+
+    А: нули совпадают, но множитель 2 удваивает все значения. Например, при x = 0 получим 2 · 65 = 130 вместо 65.
+
+    В: после раскрытия квадрата свободный член равен 81 + 16 = 97.
+
+    Г: при раскрытии скобок слагаемые 5x и 13x дают 18x. В исходной записи коэффициент при x отрицателен.
+  html: |
+    <p>В записи Б раскроем скобки:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mi>x</mi><mo>−</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>65</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">(x-5)(x-13)=x^2-13x-5x+65=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>+</mo><mn>65</mn></mrow><annotation encoding="application/x-tex">=x^2-18x+65</annotation></semantics></math>.</p>
+    <p>В записи Д раскроем квадрат:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>16</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>+</mo><mn>81</mn><mo>−</mo><mn>16</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">(x-9)^2-16=x^2-18x+81-16=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>+</mo><mn>65</mn></mrow><annotation encoding="application/x-tex">=x^2-18x+65</annotation></semantics></math>.</p>
+    <p><strong>Ответ:</strong> Б, Д.</p>
+    <p><strong>Ошибки в других вариантах.</strong></p>
+    <p>А: нули совпадают, но множитель <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> удваивает все значения. Например, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> получим <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>65</mn><mo>=</mo><mn>130</mn></mrow><annotation encoding="application/x-tex">2\cdot65=130</annotation></semantics></math> вместо <math><semantics><mn>65</mn><annotation encoding="application/x-tex">65</annotation></semantics></math>.</p>
+    <p>В: после раскрытия квадрата свободный член равен <math><semantics><mrow><mn>81</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>97</mn></mrow><annotation encoding="application/x-tex">81+16=97</annotation></semantics></math>.</p>
+    <p>Г: при раскрытии скобок слагаемые <math><semantics><mrow><mn>5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">5x</annotation></semantics></math> и <math><semantics><mrow><mn>13</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">13x</annotation></semantics></math> дают <math><semantics><mrow><mn>18</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">18x</annotation></semantics></math>. В исходной записи коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> отрицателен.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: forms
+    type: same-function-forms
+  number: 127

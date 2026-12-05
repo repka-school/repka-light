@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Гипербола y = k/x и прямая y = kx + b проходят через точку (−2,5; 6). Найди k + b.
+  html: |
+    <p>Гипербола <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{k}{x}</annotation></semantics></math> и прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>k</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">y=kx+b</annotation></semantics></math> проходят через точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo separator="true">;</mo><mtext> </mtext><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2{,}5;\ 6)</annotation></semantics></math>. Найди <math><semantics><mrow><mi>k</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">k+b</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        28,5
+    - id: 2
+      text: >-
+        −2,4
+    - id: 3
+      text: >-
+        58,5
+    - id: 4
+      text: >-
+        −31,5
+    - id: 5
+      text: >-
+        −46,5
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: linear-function
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory-line
+  hint:
+    text: >-
+      Начни с гиперболы. Как связан её коэффициент с координатами точки графика?
+explanation:
+  text: |
+    Точка лежит на гиперболе, поэтому k равно произведению её координат.
+
+    k = (−2,5) · 6 = −15
+
+    Угловой коэффициент прямой тоже равен −15. Подставим координаты точки в уравнение прямой.
+
+    6 = (−15) · (−2,5) + b
+
+    6 = 37,5 + b
+
+    b = 6 − 37,5 = −31,5
+
+    k + b = −15 + (−31,5) = −46,5
+
+    Ответ: Д. −46,5.
+
+    Проверка: при x = −2,5 гипербола даёт −15/(−2,5) = 6, а прямая — (−15) · (−2,5) − 31,5 = 37,5 − 31,5 = 6.
+  html: |
+    <p>Точка лежит на гиперболе, поэтому <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> равно произведению её координат.</p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>6</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">k=(-2{,}5)\cdot6=-15</annotation></semantics></math></p>
+    <p>Угловой коэффициент прямой тоже равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-15</annotation></semantics></math>. Подставим координаты точки в уравнение прямой.</p>
+    <p><math><semantics><mrow><mn>6</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">6=(-15)\cdot(-2{,}5)+b</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>6</mn><mo>=</mo><mn>37,5</mn><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">6=37{,}5+b</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>b</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>37,5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>31,5</mn></mrow><annotation encoding="application/x-tex">b=6-37{,}5=-31{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>k</mi><mo>+</mo><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>31,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>46,5</mn></mrow><annotation encoding="application/x-tex">k+b=-15+(-31{,}5)=-46{,}5</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>46,5</mn></mrow><annotation encoding="application/x-tex">-46{,}5</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x=-2{,}5</annotation></semantics></math> гипербола даёт <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>15</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2,5</mn></mrow></mfrac></mstyle><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\dfrac{-15}{-2{,}5}=6</annotation></semantics></math>, а прямая — <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>31,5</mn><mo>=</mo><mn>37,5</mn><mo>−</mo><mn>31,5</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">(-15)\cdot(-2{,}5)-31{,}5=37{,}5-31{,}5=6</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 32
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'k-and-b'

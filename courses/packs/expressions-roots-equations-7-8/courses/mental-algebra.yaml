@@ -3,6 +3,7 @@ description: Упрощай выражения с x, извлекай квадр
 cover:
   picture: scales
 tags:
+  topic: [math]
   grade: [7, 8]
 modules:
   - slug: expressions

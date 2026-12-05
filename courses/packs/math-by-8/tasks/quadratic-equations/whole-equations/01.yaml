@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |-
+    Выбери все уравнения, в которых обе части являются многочленами.
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      6/(x² + 5) = x + 2
+  - id: 2
+    text: >-
+      (3x² + x)/2 = x − 6
+    correct: true
+  - id: 3
+    text: >-
+      (2x − 3)(x + 5) = x² − 4
+    correct: true
+  - id: 4
+    text: >-
+      x² + 3x = √(x + 8)
+  - id: 5
+    text: >-
+      11 = (x − 4)² − 2x
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: polynomials
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory
+  hint:
+    text: |-
+      Рассмотри каждую часть равенства отдельно. Многочлен можно почленно разделить на ненулевое число.
+explanation:
+  text: |
+    В варианте Б каждое слагаемое числителя можно разделить на 2: (3x² + x)/2 = (3/2)x² + (1/2)x, а это многочлен. Справа тоже стоит многочлен x − 6.
+
+    В варианте В после раскрытия скобок (2x − 3)(x + 5) = 2x² + 7x − 15. Выражение x² − 4 справа тоже является многочленом.
+
+    В варианте Д число 11 является многочленом из одного слагаемого. Правая часть после раскрытия скобок равна x² − 10x + 16.
+
+    Ответ: Б, В, Д. В каждом из этих уравнений обе части являются многочленами.
+
+    Ошибки в других вариантах.
+
+    А: в дроби 6/(x² + 5) переменная стоит в знаменателе. Знаменатель всегда положителен, но число 6 не делится на многочлен x² + 5 без остатка, поэтому левая часть — не многочлен.
+
+    Г: правая часть √(x + 8) определена лишь при x ≥ −8, а многочлен определён при любом x.
+  html: |
+    <p>В варианте Б каждое слагаемое числителя можно разделить на 2: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>x</mi></mrow><annotation encoding="application/x-tex">\dfrac{3x^2+x}{2}=\dfrac{3}{2}x^2+\dfrac{1}{2}x</annotation></semantics></math>, а это многочлен. Справа тоже стоит многочлен <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x-6</annotation></semantics></math>.</p>
+    <p>В варианте В после раскрытия скобок <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">(2x-3)(x+5)=2x^2+7x-15</annotation></semantics></math>. Выражение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x^2-4</annotation></semantics></math> справа тоже является многочленом.</p>
+    <p>В варианте Д число 11 является многочленом из одного слагаемого. Правая часть после раскрытия скобок равна <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x^2-10x+16</annotation></semantics></math>.</p>
+    <p>Ответ: Б, В, Д. В каждом из этих уравнений обе части являются многочленами.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: в дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{6}{x^2+5}</annotation></semantics></math> переменная стоит в знаменателе. Знаменатель всегда положителен, но число 6 не делится на многочлен <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x^2+5</annotation></semantics></math> без остатка, поэтому левая часть — не многочлен.</p>
+    <p>Г: правая часть <math><semantics><msqrt><mrow><mi>x</mi><mo>+</mo><mn>8</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{x+8}</annotation></semantics></math> определена лишь при <math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x\ge-8</annotation></semantics></math>, а многочлен определён при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 99
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: recognize-polynomial-equation

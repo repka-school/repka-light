@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    В каждом ряду прямоугольного светового табло 59 одинаковых квадратных ячеек. В каждой ячейке один светодиод. Слева под эмблему выделили квадрат во всю высоту табло. Остальные 688 ячеек отведены для текста. Контроллер табло поддерживает не больше 24 рядов. Сколько светодиодов отведено под эмблему?
+
+    Прямоугольное табло, 59 ячеек в ряду. Слева во всю высоту квадрат под эмблему, справа текст — 688 ячеек.
+  html: |-
+    <p>В каждом ряду прямоугольного светового табло 59 одинаковых квадратных ячеек. В каждой ячейке один светодиод. Слева под эмблему выделили квадрат во всю высоту табло. Остальные 688 ячеек отведены для текста. Контроллер табло поддерживает не больше 24 рядов. Сколько светодиодов отведено под эмблему?</p>
+    <p><img src="images/quadratic-models-2-scoreboard-question.png" alt="Прямоугольное табло, 59 ячеек в ряду. Слева во всю высоту квадрат под эмблему, справа текст — 688 ячеек."></p>
+  images:
+  - file: images/quadratic-models-2-scoreboard-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      1849
+  - id: 2
+    text: >-
+      256
+    correct: true
+  - id: 3
+    text: >-
+      688
+  - id: 4
+    text: >-
+      944
+  - id: 5
+    text: >-
+      16
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory-parts
+  hint:
+    text: |-
+      Обозначь число рядов буквой. Сколько ячеек в каждом ряду останется для текста после квадрата эмблемы?
+explanation:
+  text: |
+    Пусть в табло x рядов. Эмблема занимает всю высоту, то есть x ячеек. Она квадратная, поэтому и в ширину занимает x ячеек. Для текста в каждом ряду остаётся 59 − x ячеек.
+
+    Высота табло x рядов; квадрат эмблемы шириной x, текст шириной 59 − x ячеек.
+
+    По условию для текста отведено 688 ячеек: x(59 − x) = 688
+
+    59x − x² = 688
+
+    x² − 59x + 688 = 0
+
+    D = (−59)² − 4 · 1 · 688 =
+
+    = 3481 − 2752 = 729 = 27²
+
+    x₁ = (59 − 27)/2 = 16
+
+    x₂ = (59 + 27)/2 = 43
+
+    Рядов не больше 24, поэтому x₂ не подходит. Эмблема — квадрат 16 на 16 ячеек: 16 · 16 = 256 светодиодов.
+
+    Ответ: Б. 256 светодиодов.
+
+    Проверка: на табло 59 · 16 = 944 ячейки, на текст остаётся 944 − 256 = 688.
+  html: |-
+    <p>Пусть в табло <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> рядов. Эмблема занимает всю высоту, то есть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> ячеек. Она квадратная, поэтому и в ширину занимает <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> ячеек. Для текста в каждом ряду остаётся <math><semantics><mrow><mn>59</mn><mo>−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">59-x</annotation></semantics></math> ячеек.</p>
+    <p><img src="images/quadratic-models-2-scoreboard-solution.png" alt="Высота табло x рядов; квадрат эмблемы шириной x, текст шириной 59 − x ячеек."></p>
+    <p>По условию для текста отведено 688 ячеек: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>59</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>688</mn></mrow><annotation encoding="application/x-tex">x(59-x)=688</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>59</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>688</mn></mrow><annotation encoding="application/x-tex">59x-x^2=688</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>59</mn><mi>x</mi><mo>+</mo><mn>688</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-59x+688=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>59</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>688</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-59)^2-4\cdot1\cdot688=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3481</mn><mo>−</mo><mn>2752</mn><mo>=</mo><mn>729</mn><mo>=</mo><msup><mn>27</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=3481-2752=729=27^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>59</mn><mo>−</mo><mn>27</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{59-27}{2}=16</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>59</mn><mo>+</mo><mn>27</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{59+27}{2}=43</annotation></semantics></math></p>
+    <p>Рядов не больше 24, поэтому <math><semantics><msub><mi>x</mi><mn>2</mn></msub><annotation encoding="application/x-tex">x_2</annotation></semantics></math> не подходит. Эмблема — квадрат 16 на 16 ячеек: <math><semantics><mrow><mn>16</mn><mo>⋅</mo><mn>16</mn><mo>=</mo><mn>256</mn></mrow><annotation encoding="application/x-tex">16\cdot16=256</annotation></semantics></math> светодиодов.</p>
+    <p>Ответ: Б. 256 светодиодов.</p>
+    <p>Проверка: на табло <math><semantics><mrow><mn>59</mn><mo>⋅</mo><mn>16</mn><mo>=</mo><mn>944</mn></mrow><annotation encoding="application/x-tex">59\cdot16=944</annotation></semantics></math> ячейки, на текст остаётся <math><semantics><mrow><mn>944</mn><mo>−</mo><mn>256</mn><mo>=</mo><mn>688</mn></mrow><annotation encoding="application/x-tex">944-256=688</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-models-2-scoreboard-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: cut-square-bound
+  number: 138

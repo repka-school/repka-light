@@ -1,0 +1,58 @@
+status: active
+question:
+  text: |
+    Для пропуска нужен шнур длиной не меньше 76 см и не больше 84 см. Запиши двойное неравенство для длины l в сантиметрах.
+  html: |
+    <p>Для пропуска нужен шнур длиной не меньше <math><semantics><mn>76</mn><annotation encoding="application/x-tex">76</annotation></semantics></math> см и не больше <math><semantics><mn>84</mn><annotation encoding="application/x-tex">84</annotation></semantics></math> см. Запиши двойное неравенство для длины <math><semantics><mi>l</mi><annotation encoding="application/x-tex">l</annotation></semantics></math> в сантиметрах.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      76 < l ≤ 84
+  - id: 2
+    text: >-
+      76 ≤ l < 84
+  - id: 3
+    text: >-
+      76 < l < 84
+  - id: 4
+    text: >-
+      84 ≤ l ≤ 76
+  - id: 5
+    text: >-
+      76 ≤ l ≤ 84
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Проверь, годится ли шнур ровно на нижней границе и ровно на верхней.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory-cases
+explanation:
+  text: |
+    Шнур длиной 76 см подходит, как и более длинный шнур, пока его длина не превышает 84 см.
+
+    Поэтому у нижней границы пишем 76 ≤ l, у верхней — l ≤ 84.
+
+    Ответ: Д. 76 ≤ l ≤ 84.
+
+    Проверка: при l = 84 обе части записи верны: 76 ≤ 84 и 84 ≤ 84.
+  html: |
+    <p>Шнур длиной <math><semantics><mn>76</mn><annotation encoding="application/x-tex">76</annotation></semantics></math> см подходит, как и более длинный шнур, пока его длина не превышает <math><semantics><mn>84</mn><annotation encoding="application/x-tex">84</annotation></semantics></math> см.</p>
+    <p>Поэтому у нижней границы пишем <math><semantics><mrow><mn>76</mn><mo>≤</mo><mi>l</mi></mrow><annotation encoding="application/x-tex">76\le l</annotation></semantics></math>, у верхней — <math><semantics><mrow><mi>l</mi><mo>≤</mo><mn>84</mn></mrow><annotation encoding="application/x-tex">l\le84</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mn>76</mn><mo>≤</mo><mi>l</mi><mo>≤</mo><mn>84</mn></mrow><annotation encoding="application/x-tex">76\le l\le84</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>l</mi><mo>=</mo><mn>84</mn></mrow><annotation encoding="application/x-tex">l=84</annotation></semantics></math> обе части записи верны: <math><semantics><mrow><mn>76</mn><mo>≤</mo><mn>84</mn></mrow><annotation encoding="application/x-tex">76\le84</annotation></semantics></math> и <math><semantics><mrow><mn>84</mn><mo>≤</mo><mn>84</mn></mrow><annotation encoding="application/x-tex">84\le84</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: word-two-bounds
+  number: 277

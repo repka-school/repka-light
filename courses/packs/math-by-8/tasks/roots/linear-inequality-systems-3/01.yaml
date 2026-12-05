@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    При каких x имеет смысл сумма √(x + 11) + √(26 − 4x)?
+  html: |
+    <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> имеет смысл сумма <math><semantics><mrow><msqrt><mrow><mi>x</mi><mo>+</mo><mn>11</mn></mrow></msqrt><mo>+</mo><msqrt><mrow><mn>26</mn><mo>−</mo><mn>4</mn><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{x+11}+\sqrt{26-4x}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−11; 6,5)
+  - id: 2
+    text: >-
+      [−11; +∞)
+  - id: 3
+    text: >-
+      [−11; 6,5]
+    correct: true
+  - id: 4
+    text: >-
+      [6,5; +∞)
+  - id: 5
+    text: >-
+      (−∞; +∞)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Запиши для каждого подкоренного выражения условие, при котором существует квадратный корень.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    Оба подкоренных выражения должны быть неотрицательны.
+
+    x + 11 ≥ 0 и 26 − 4x ≥ 0
+
+    Из первого неравенства x ≥ −11.
+
+    Во втором неравенстве прибавим 4x к обеим частям: 26 ≥ 4x.
+
+    x ≤ 26/4 = 6,5
+
+    От закрашенной точки −11 штриховка идёт вправо, от закрашенной точки 6,5 — влево. Между точками штриховка двойная.
+
+    Общая часть двух лучей — отрезок [−11; 6,5].
+
+    Ответ: В. [−11; 6,5].
+  html: |
+    <p>Оба подкоренных выражения должны быть неотрицательны.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>+</mo><mn>11</mn><mo>≥</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>26</mn><mo>−</mo><mn>4</mn><mi>x</mi><mo>≥</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x+11\ge0\\26-4x\ge0\end{cases}</annotation></semantics></math></p>
+    <p>Из первого неравенства <math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x\ge-11</annotation></semantics></math>.</p>
+    <p>Во втором неравенстве прибавим <math><semantics><mrow><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">4x</annotation></semantics></math> к обеим частям: <math><semantics><mrow><mn>26</mn><mo>≥</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">26\ge4x</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>26</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">x\le\dfrac{26}{4}=6{,}5</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-3-01-solution.png" alt="От закрашенной точки −11 штриховка идёт вправо, от закрашенной точки 6,5 — влево. Между точками штриховка двойная."></p>
+    <p>Общая часть двух лучей — отрезок <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo separator="true">;</mo><mn>6,5</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-11;6{,}5]</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo separator="true">;</mo><mn>6,5</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-11;6{,}5]</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-3-01-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: root-domain-system
+  number: 296

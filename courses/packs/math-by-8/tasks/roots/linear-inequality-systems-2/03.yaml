@@ -1,0 +1,114 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств.
+
+    6x + 7 ≥ 2x − 3 и 8x − 9 < 5x + 12
+  html: '<p>Реши систему неравенств.</p>
+
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>6</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>≥</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>8</mn><mi>x</mi><mo>−</mo><mn>9</mn><mo>&lt;</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>12</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}6x+7\ge2x-3\\8x-9&lt;5x+12\end{cases}</annotation></semantics></math></p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−2,5; 7)
+  - id: 2
+    text: '[−2,5; 1)'
+  - id: 3
+    text: '[1; 7)'
+  - id: 4
+    text: '[−2,5; 7]'
+  - id: 5
+    text: '[−2,5; 7)'
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Собери слагаемые с переменной в одной части каждого неравенства.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    Соберём слагаемые с x слева, а числа справа.
+
+    6x − 2x ≥ −3 − 7
+
+    4x ≥ −10
+
+    x ≥ −2,5
+
+    Во втором неравенстве:
+
+    8x − 5x < 12 + 9
+
+    3x < 21
+
+    x < 7
+
+    От закрашенной точки −2,5 штриховка идёт вправо, от пустого кружка 7 — влево.
+
+    В общей части штриховок есть левая граница −2,5. Правую границу 7 исключает строгое неравенство.
+
+    Ответ: Д. [−2,5; 7).
+
+    Проверка: подставим x = −2,5 в каждое неравенство.
+
+    6 · (−2,5) + 7 ≥ 2 · (−2,5) − 3
+
+    −8 ≥ −8
+
+    8 · (−2,5) − 9 < 5 · (−2,5) + 12
+
+    −29 < −0,5
+  html: '<p>Соберём слагаемые с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> слева, а числа справа.</p>
+
+    <p><math><semantics><mrow><mn>6</mn><mi>x</mi><mo>−</mo><mn>2</mn><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">6x-2x\ge-3-7</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>4</mn><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">4x\ge-10</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x\ge-2{,}5</annotation></semantics></math></p>
+
+    <p>Во втором неравенстве:</p>
+
+    <p><math><semantics><mrow><mn>8</mn><mi>x</mi><mo>−</mo><mn>5</mn><mi>x</mi><mo>&lt;</mo><mn>12</mn><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">8x-5x&lt;12+9</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">3x&lt;21</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x&lt;7</annotation></semantics></math></p>
+
+    <p><img src="images/linear-inequality-systems-2-03-solution.png" alt="От закрашенной точки −2,5 штриховка идёт вправо,
+    от пустого кружка 7 — влево."></p>
+
+    <p>В общей части штриховок есть левая граница <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">-2{,}5</annotation></semantics></math>. Правую границу <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> исключает строгое неравенство.</p>
+
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>7</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-2{,}5;\,7)</annotation></semantics></math>.</p>
+
+    <p>Проверка: подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x=-2{,}5</annotation></semantics></math> в каждое неравенство.</p>
+
+    <p><math><semantics><mrow><mn>6</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>7</mn><mo>≥</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">6\cdot(-2{,}5)+7\ge2\cdot(-2{,}5)-3</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8\ge-8</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>8</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>9</mn><mo>&lt;</mo><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">8\cdot(-2{,}5)-9&lt;5\cdot(-2{,}5)+12</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>29</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">-29&lt;-0{,}5</annotation></semantics></math></p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-2-03-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-linear
+  number: 283

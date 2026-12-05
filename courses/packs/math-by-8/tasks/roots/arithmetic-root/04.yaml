@@ -1,0 +1,81 @@
+status: active
+question:
+  text: |
+    Какая проверка доказывает равенство √324 = 18?
+  html: |
+    <p>Какая проверка доказывает равенство <math><semantics><mrow><msqrt><mn>324</mn></msqrt><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">\sqrt{324}=18</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        18² = 324
+    - id: 2
+      text: >-
+        324 ≥ 0 и 18² = 324
+    - id: 3
+      text: >-
+        18 ≥ 0
+    - id: 4
+      text: >-
+        18 ≥ 0 и 18² = 324
+      correct: true
+    - id: 5
+      text: >-
+        (−18)² = 324 и 18² = 324
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Вспомни определение: каким двум условиям должно удовлетворять число, чтобы быть арифметическим корнем?
+explanation:
+  text: |
+    По определению √a = b, если b ≥ 0 и b² = a. Значит, нужно проверить и знак числа 18, и его квадрат.
+
+    Знак: 18 ≥ 0.
+
+    Квадрат:
+
+    18² = 18 · 18 =
+
+    = 18 · 10 + 18 · 8 =
+
+    = 180 + 144 = 324
+
+    Ответ: Г. 18 ≥ 0 и 18² = 324.
+
+    Ошибки в других вариантах.
+
+    А: проверен только квадрат. Такую же проверку проходит и число −18, ведь (−18)² = 324, а оно не арифметический корень.
+
+    Б: проверен знак подкоренного числа 324, а не знак корня 18. Для −18 эта проверка тоже прошла бы.
+
+    В: проверен только знак. Такую же проверку проходит и число 20, хотя 20² = 400.
+
+    Д: показано, что −18 и 18 — квадратные корни из 324, но не сказано, какой из них неотрицательный.
+  html: |
+    <p>По определению <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">\sqrt{a}=b</annotation></semantics></math>, если <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>. Значит, нужно проверить и знак числа 18, и его квадрат.</p>
+    <p>Знак: <math><semantics><mrow><mn>18</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">18\ge0</annotation></semantics></math>.</p>
+    <p>Квадрат:</p>
+    <p><math><semantics><mrow><msup><mn>18</mn><mn>2</mn></msup><mo>=</mo><mn>18</mn><mo>⋅</mo><mn>18</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">18^2=18\cdot18=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>18</mn><mo>⋅</mo><mn>10</mn><mo>+</mo><mn>18</mn><mo>⋅</mo><mn>8</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=18\cdot10+18\cdot8=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>180</mn><mo>+</mo><mn>144</mn><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">=180+144=324</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mn>18</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">18\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>18</mn><mn>2</mn></msup><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">18^2=324</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: проверен только квадрат. Такую же проверку проходит и число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-18</annotation></semantics></math>, ведь <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">(-18)^2=324</annotation></semantics></math>, а оно не арифметический корень.</p>
+    <p>Б: проверен знак подкоренного числа 324, а не знак корня 18. Для <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-18</annotation></semantics></math> эта проверка тоже прошла бы.</p>
+    <p>В: проверен только знак. Такую же проверку проходит и число 20, хотя <math><semantics><mrow><msup><mn>20</mn><mn>2</mn></msup><mo>=</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">20^2=400</annotation></semantics></math>.</p>
+    <p>Д: показано, что <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">-18</annotation></semantics></math> и 18 — квадратные корни из 324, но не сказано, какой из них неотрицательный.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 19
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'root-by-definition'

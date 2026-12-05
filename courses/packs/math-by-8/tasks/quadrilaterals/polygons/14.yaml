@@ -1,0 +1,95 @@
+status: active
+question:
+  text: |
+    Периметр четырёхугольника ABCD равен 3,3 м. Стороны AB и BC равны. Отношение AB : CD равно 3 : 5. Сторона AD составляет 80 % стороны CD. Сколько сантиметров составляет сторона AD?
+
+    Четырёхугольник ABCD; на сторонах AB и BC по одному штриху: эти стороны равны. Длины не подписаны.
+  html: |
+    <p>Периметр четырёхугольника <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> равен 3,3 м. Стороны <math><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> и <math><semantics><mrow><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">BC</annotation></semantics></math> равны. Отношение <math><semantics><mrow><mi>A</mi><mi>B</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AB:CD</annotation></semantics></math> равно <math><semantics><mrow><mn>3</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">3:5</annotation></semantics></math>. Сторона <math><semantics><mrow><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AD</annotation></semantics></math> составляет 80 % стороны <math><semantics><mrow><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">CD</annotation></semantics></math>. Сколько сантиметров составляет сторона <math><semantics><mrow><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AD</annotation></semantics></math>?</p>
+    <p><img src="images/polygons-14-question.png" alt="Четырёхугольник ABCD; на сторонах AB и BC по одному штриху: эти стороны равны. Длины не подписаны."></p>
+  images:
+    - file: images/polygons-14-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        66 см
+    - id: 2
+      text: >-
+        110 см
+    - id: 3
+      text: >-
+        0,88 см
+    - id: 4
+      text: >-
+        264 см
+    - id: 5
+      text: >-
+        88 см
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: area-perimeter
+  - subject: math
+    concept: percent-ratio
+  - subject: math
+    concept: linear-equations
+learning:
+  hint:
+    text: >-
+      Переведи периметр в сантиметры и вырази все стороны через одну часть отношения.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory
+explanation:
+  text: |
+    Ответ нужен в сантиметрах, поэтому переведём периметр: 3,3 м = 330 см.
+
+    Пусть одна часть отношения AB : CD равна x см. Тогда AB = 3x и CD = 5x, а BC = AB = 3x.
+
+    Сторона AD составляет 80 % стороны CD, то есть 0,8 от неё:
+
+    AD = 0,8 · 5x = 4x
+
+    Периметр — сумма всех сторон, и он равен 330 см:
+
+    3x + 3x + 5x + 4x = 330
+
+    15x = 330
+
+    x = 330 : 15 = 22
+
+    AD = 4x = 4 · 22 = 88
+
+    Ответ: Д. 88 см.
+
+    Проверка: AB = BC = 3 · 22 = 66, CD = 5 · 22 = 110.
+
+    66 + 66 + 110 + 88 = 132 + 198 = 330
+
+    0,8 · 110 = 88
+  html: |
+    <p>Ответ нужен в сантиметрах, поэтому переведём периметр: 3,3 м = 330 см.</p>
+    <p>Пусть одна часть отношения <math><semantics><mrow><mi>A</mi><mi>B</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AB:CD</annotation></semantics></math> равна <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см. Тогда <math><semantics><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">AB=3x</annotation></semantics></math> и <math><semantics><mrow><mi>C</mi><mi>D</mi><mo>=</mo><mn>5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">CD=5x</annotation></semantics></math>, а <math><semantics><mrow><mi>B</mi><mi>C</mi><mo>=</mo><mi>A</mi><mi>B</mi><mo>=</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">BC=AB=3x</annotation></semantics></math>.</p>
+    <p>Сторона <math><semantics><mrow><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AD</annotation></semantics></math> составляет 80 % стороны <math><semantics><mrow><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">CD</annotation></semantics></math>, то есть <math><semantics><mn>0,8</mn><annotation encoding="application/x-tex">0{,}8</annotation></semantics></math> от неё:</p>
+    <p><math><semantics><mrow><mi>A</mi><mi>D</mi><mo>=</mo><mn>0,8</mn><mo>⋅</mo><mn>5</mn><mi>x</mi><mo>=</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">AD=0{,}8\cdot5x=4x</annotation></semantics></math></p>
+    <p>Периметр — сумма всех сторон, и он равен 330 см:</p>
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>330</mn></mrow><annotation encoding="application/x-tex">3x+3x+5x+4x=330</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>15</mn><mi>x</mi><mo>=</mo><mn>330</mn></mrow><annotation encoding="application/x-tex">15x=330</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>330</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>15</mn><mo>=</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">x=330:15=22</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>A</mi><mi>D</mi><mo>=</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>22</mn><mo>=</mo><mn>88</mn></mrow><annotation encoding="application/x-tex">AD=4x=4\cdot22=88</annotation></semantics></math></p>
+    <p>Ответ: Д. 88 см.</p>
+    <p>Проверка: <math><semantics><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>C</mi><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>22</mn><mo>=</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">AB=BC=3\cdot22=66</annotation></semantics></math>, <math><semantics><mrow><mi>C</mi><mi>D</mi><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>22</mn><mo>=</mo><mn>110</mn></mrow><annotation encoding="application/x-tex">CD=5\cdot22=110</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>66</mn><mo>+</mo><mn>66</mn><mo>+</mo><mn>110</mn><mo>+</mo><mn>88</mn><mo>=</mo><mn>132</mn><mo>+</mo><mn>198</mn><mo>=</mo><mn>330</mn></mrow><annotation encoding="application/x-tex">66+66+110+88=132+198=330</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>0,8</mn><mo>⋅</mo><mn>110</mn><mo>=</mo><mn>88</mn></mrow><annotation encoding="application/x-tex">0{,}8\cdot110=88</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 14
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'sides-from-perimeter'

@@ -1,0 +1,87 @@
+status: active
+question:
+  text: |
+    На одной сетке сплошная парабола K направлена ветвями вниз и пересекает горизонтальную ось при −3 и 1. Штриховая парабола L направлена ветвями вверх и пересекает ту же ось при −4 и 2. На вертикальной оси K лежит выше начала координат, а L ниже.
+
+    Какое утверждение о параболах K и L верно?
+  html: |
+    <p><img src="images/graph-algorithm-13-question.png" alt="На одной сетке сплошная парабола K направлена ветвями вниз и пересекает горизонтальную ось при −3 и 1. Штриховая парабола L направлена ветвями вверх и пересекает ту же ось при −4 и 2. На вертикальной оси K лежит выше начала координат, а L ниже."></p>
+    <p>Какое утверждение о параболах <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> и <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> верно?</p>
+  images:
+  - file: images/graph-algorithm-13-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      Ординаты вершин совпадают
+  - id: 2
+    text: >-
+      Оси симметрии совпадают
+    correct: true
+  - id: 3
+    text: >-
+      Нули функций совпадают
+  - id: 4
+    text: >-
+      Ветви направлены в одну сторону
+  - id: 5
+    text: >-
+      Параболы пересекают ось ординат в одной и той же точке
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory-read
+  hint:
+    text: |
+      Найди середину отрезка между нулями каждой функции.
+    html: |
+      <p>Найди середину отрезка между нулями каждой функции.</p>
+explanation:
+  text: |
+    У каждой параболы точки пересечения с осью абсцисс симметричны. Ось параболы проходит через середину отрезка между ними.
+
+    У K абсцисса середины равна (−3 + 1)/2 = −2/2 = −1.
+
+    У L абсцисса середины равна (−4 + 2)/2 = −2/2 = −1.
+
+    Значит, обе параболы симметричны относительно прямой x = −1.
+
+    Ответ: Б. Оси симметрии совпадают.
+
+    Ошибки в других вариантах.
+
+    А: вершина K выше оси абсцисс, а вершина L ниже.
+
+    В: нули функции с графиком K равны −3 и 1, с графиком L — −4 и 2.
+
+    Г: ветви K направлены вниз, а ветви L вверх.
+
+    Д: на оси ординат у парабол две разные точки: у K выше начала координат, у L ниже.
+  html: |
+    <p>У каждой параболы точки пересечения с осью абсцисс симметричны. Ось параболы проходит через середину отрезка между ними.</p>
+    <p>У <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> абсцисса середины равна <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\dfrac{-3+1}{2}=\dfrac{-2}{2}=-1</annotation></semantics></math>.</p>
+    <p>У <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> абсцисса середины равна <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn><mo>+</mo><mn>2</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\dfrac{-4+2}{2}=\dfrac{-2}{2}=-1</annotation></semantics></math>.</p>
+    <p>Значит, обе параболы симметричны относительно прямой <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math>.</p>
+    <p>Ответ: Б. Оси симметрии совпадают.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: вершина <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> выше оси абсцисс, а вершина <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> ниже.</p>
+    <p>В: нули функции с графиком <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> равны <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> и <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, с графиком <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> — <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math> и <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
+    <p>Г: ветви <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> направлены вниз, а ветви <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> вверх.</p>
+    <p>Д: на оси ординат у парабол две разные точки: у <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> выше начала координат, у <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> ниже.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: shared-property
+  number: 73

@@ -1,0 +1,119 @@
+status: active
+question:
+  text: |
+    Точки K, L, M, N лежат на сторонах AB, BC, CD, DA прямоугольника ABCD, причём KM ∥ AD и LN ∥ AB; O — точка пересечения KM и LN. Отрезки KM и LN делят ABCD на четыре малых прямоугольника. Площадь четырёхугольника KLMN равна половине площади ABCD. Какое обоснование верно?
+
+    Прямоугольник ABCD, сторона AD внизу. Точка K на AB, L на BC, M на CD, N на DA. Четырёхугольник KLMN закрашен. Отрезки KM и LN проведены штрихом и пересекаются в точке O, которая лежит левее и ниже центра прямоугольника.
+  html: |
+    <p>Точки <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>, <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>, <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>, <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> лежат на сторонах <math><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math>, <math><semantics><mrow><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">BC</annotation></semantics></math>, <math><semantics><mrow><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">CD</annotation></semantics></math>, <math><semantics><mrow><mi>D</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">DA</annotation></semantics></math> прямоугольника <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math>, причём <math><semantics><mrow><mi>K</mi><mi>M</mi><mo>∥</mo><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">KM\parallel AD</annotation></semantics></math> и <math><semantics><mrow><mi>L</mi><mi>N</mi><mo>∥</mo><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">LN\parallel AB</annotation></semantics></math>; <math><semantics><mi>O</mi><annotation encoding="application/x-tex">O</annotation></semantics></math> — точка пересечения <math><semantics><mrow><mi>K</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">KM</annotation></semantics></math> и <math><semantics><mrow><mi>L</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">LN</annotation></semantics></math>. Отрезки <math><semantics><mrow><mi>K</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">KM</annotation></semantics></math> и <math><semantics><mrow><mi>L</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">LN</annotation></semantics></math> делят <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> на четыре малых прямоугольника. Площадь четырёхугольника <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> равна половине площади <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math>. Какое обоснование верно?</p>
+    <p><img src="images/area-basics-10-question.png" alt="Прямоугольник ABCD, сторона AD внизу. Точка K на AB, L на BC, M на CD, N на DA. Четырёхугольник KLMN закрашен. Отрезки KM и LN проведены штрихом и пересекаются в точке O, которая лежит левее и ниже центра прямоугольника."></p>
+  images:
+    - file: images/area-basics-10-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        O — центр ABCD, поэтому четыре малых прямоугольника равны
+    - id: 2
+      text: >-
+        Угловые треугольники AKN, KBL, LCM, MDN равны между собой
+    - id: 3
+      text: >-
+        △AKN = △ONK, так как площади этих треугольников равны
+    - id: 4
+      text: >-
+        Периметр KLMN равен половине периметра ABCD
+    - id: 5
+      text: >-
+        Каждая сторона KLMN делит свой малый прямоугольник пополам
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: equal-area-figures
+  - subject: math
+    concept: quadrilaterals-polygons
+learning:
+  hint:
+    text: >-
+      Посмотри, на какие прямоугольники отрезки KM и LN делят ABCD и чем для каждого из них служит сторона KLMN.
+  theory:
+    - math-by-8:areas:area-basics:theory-equal-area
+explanation:
+  text: |
+    Малые прямоугольники — это AKON, KBLO, OLCM, NOMD. Они прямоугольники потому, что у каждого противоположные стороны параллельны, так как KM ∥ AD и LN ∥ AB, а один угол — прямой угол ABCD.
+
+    Отрезок NK — сторона четырёхугольника KLMN и диагональ прямоугольника AKON. Диагональ делит прямоугольник на два равных треугольника: △AKN = △ONK. Значит, их площади равны.
+
+    Так же стороны KL, LM, MN делят пополам прямоугольники KBLO, OLCM, NOMD.
+
+    Тот же рисунок. В каждом из прямоугольников AKON, KBLO, OLCM, NOMD обе половины подписаны одной цифрой: треугольники AKN и ONK — 1, KBL и OKL — 2, LCM и OLM — 3, MDN и OMN — 4.
+
+    В каждом прямоугольнике одна половина лежит внутри KLMN, а равная ей — снаружи. Обозначим S площадь KLMN: она равна сумме площадей четырёх внутренних треугольников, а четыре наружных треугольника вместе имеют ту же площадь S. Площадь ABCD — сумма площадей всех восьми треугольников:
+
+    S_(ABCD) = S + S = 2S
+
+    Значит, площадь KLMN равна половине площади ABCD.
+
+    Ответ: Д. Каждая сторона KLMN делит свой малый прямоугольник пополам.
+
+    Ошибки в других вариантах.
+
+    А: условие не говорит, что O — центр, и на рисунке O лежит не в центре. Доказательство с диагоналями от положения O не зависит.
+
+    Б: угловые треугольники не обязаны быть равными: на рисунке катет LC длиннее катета BL. Для доказательства их равенство и не нужно.
+
+    В: равенство площадей треугольников не даёт равенства треугольников. Здесь наоборот: треугольники равны, потому что NK — диагональ прямоугольника AKON, и поэтому равны их площади.
+
+    Г: это утверждение неверно, да и о площадях периметр ничего не говорит. В треугольнике KBL гипотенуза KL длиннее каждого катета:
+
+    KL > KB и KL > BL
+
+    Сложим эти два неравенства:
+
+    2KL > KB + BL
+
+    Так же 2LM > LC + CM, 2MN > MD + DN и 2NK > NA + AK. Сложим четыре неравенства:
+
+    2KL + 2LM + 2MN + 2NK > KB + BL + LC + CM + MD + DN + NA + AK
+
+    Слева удвоенный периметр KLMN, справа — отрезки, из которых состоят все четыре стороны ABCD, то есть её периметр:
+
+    2P_(KLMN) > P_(ABCD)
+
+    Значит, периметр KLMN больше половины периметра ABCD.
+  html: |
+    <p>Малые прямоугольники — это <math><semantics><mrow><mi>A</mi><mi>K</mi><mi>O</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">AKON</annotation></semantics></math>, <math><semantics><mrow><mi>K</mi><mi>B</mi><mi>L</mi><mi>O</mi></mrow><annotation encoding="application/x-tex">KBLO</annotation></semantics></math>, <math><semantics><mrow><mi>O</mi><mi>L</mi><mi>C</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">OLCM</annotation></semantics></math>, <math><semantics><mrow><mi>N</mi><mi>O</mi><mi>M</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">NOMD</annotation></semantics></math>. Они прямоугольники потому, что у каждого противоположные стороны параллельны, так как <math><semantics><mrow><mi>K</mi><mi>M</mi><mo>∥</mo><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">KM\parallel AD</annotation></semantics></math> и <math><semantics><mrow><mi>L</mi><mi>N</mi><mo>∥</mo><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">LN\parallel AB</annotation></semantics></math>, а один угол — прямой угол <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math>.</p>
+    <p>Отрезок <math><semantics><mrow><mi>N</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">NK</annotation></semantics></math> — сторона четырёхугольника <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> и диагональ прямоугольника <math><semantics><mrow><mi>A</mi><mi>K</mi><mi>O</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">AKON</annotation></semantics></math>. Диагональ делит прямоугольник на два равных треугольника: <math><semantics><mrow><mi>△</mi><mi>A</mi><mi>K</mi><mi>N</mi><mo>=</mo><mi>△</mi><mi>O</mi><mi>N</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">\triangle AKN=\triangle ONK</annotation></semantics></math>. Значит, их площади равны.</p>
+    <p>Так же стороны <math><semantics><mrow><mi>K</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KL</annotation></semantics></math>, <math><semantics><mrow><mi>L</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">LM</annotation></semantics></math>, <math><semantics><mrow><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">MN</annotation></semantics></math> делят пополам прямоугольники <math><semantics><mrow><mi>K</mi><mi>B</mi><mi>L</mi><mi>O</mi></mrow><annotation encoding="application/x-tex">KBLO</annotation></semantics></math>, <math><semantics><mrow><mi>O</mi><mi>L</mi><mi>C</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">OLCM</annotation></semantics></math>, <math><semantics><mrow><mi>N</mi><mi>O</mi><mi>M</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">NOMD</annotation></semantics></math>.</p>
+    <p><img src="images/area-basics-10-solution.png" alt="Тот же рисунок. В каждом из прямоугольников AKON, KBLO, OLCM, NOMD обе половины подписаны одной цифрой: треугольники AKN и ONK — 1, KBL и OKL — 2, LCM и OLM — 3, MDN и OMN — 4."></p>
+    <p>В каждом прямоугольнике одна половина лежит внутри <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math>, а равная ей — снаружи. Обозначим <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> площадь <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math>: она равна сумме площадей четырёх внутренних треугольников, а четыре наружных треугольника вместе имеют ту же площадь <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>. Площадь <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> — сумма площадей всех восьми треугольников:</p>
+    <p><math><semantics><mrow><msub><mi>S</mi><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow></msub><mo>=</mo><mi>S</mi><mo>+</mo><mi>S</mi><mo>=</mo><mn>2</mn><mi>S</mi></mrow><annotation encoding="application/x-tex">S_{ABCD}=S+S=2S</annotation></semantics></math></p>
+    <p>Значит, площадь <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> равна половине площади <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math>.</p>
+    <p>Ответ: Д. Каждая сторона <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> делит свой малый прямоугольник пополам.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: условие не говорит, что <math><semantics><mi>O</mi><annotation encoding="application/x-tex">O</annotation></semantics></math> — центр, и на рисунке <math><semantics><mi>O</mi><annotation encoding="application/x-tex">O</annotation></semantics></math> лежит не в центре. Доказательство с диагоналями от положения <math><semantics><mi>O</mi><annotation encoding="application/x-tex">O</annotation></semantics></math> не зависит.</p>
+    <p>Б: угловые треугольники не обязаны быть равными: на рисунке катет <math><semantics><mrow><mi>L</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">LC</annotation></semantics></math> длиннее катета <math><semantics><mrow><mi>B</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">BL</annotation></semantics></math>. Для доказательства их равенство и не нужно.</p>
+    <p>В: равенство площадей треугольников не даёт равенства треугольников. Здесь наоборот: треугольники равны, потому что <math><semantics><mrow><mi>N</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">NK</annotation></semantics></math> — диагональ прямоугольника <math><semantics><mrow><mi>A</mi><mi>K</mi><mi>O</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">AKON</annotation></semantics></math>, и поэтому равны их площади.</p>
+    <p>Г: это утверждение неверно, да и о площадях периметр ничего не говорит. В треугольнике <math><semantics><mrow><mi>K</mi><mi>B</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KBL</annotation></semantics></math> гипотенуза <math><semantics><mrow><mi>K</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KL</annotation></semantics></math> длиннее каждого катета:</p>
+    <p><math><semantics><mrow><mi>K</mi><mi>L</mi><mo>&gt;</mo><mi>K</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">KL&gt;KB</annotation></semantics></math> и <math><semantics><mrow><mi>K</mi><mi>L</mi><mo>&gt;</mo><mi>B</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">KL&gt;BL</annotation></semantics></math></p>
+    <p>Сложим эти два неравенства:</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>K</mi><mi>L</mi><mo>&gt;</mo><mi>K</mi><mi>B</mi><mo>+</mo><mi>B</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">2KL&gt;KB+BL</annotation></semantics></math></p>
+    <p>Так же <math><semantics><mrow><mn>2</mn><mi>L</mi><mi>M</mi><mo>&gt;</mo><mi>L</mi><mi>C</mi><mo>+</mo><mi>C</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">2LM&gt;LC+CM</annotation></semantics></math>, <math><semantics><mrow><mn>2</mn><mi>M</mi><mi>N</mi><mo>&gt;</mo><mi>M</mi><mi>D</mi><mo>+</mo><mi>D</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">2MN&gt;MD+DN</annotation></semantics></math> и <math><semantics><mrow><mn>2</mn><mi>N</mi><mi>K</mi><mo>&gt;</mo><mi>N</mi><mi>A</mi><mo>+</mo><mi>A</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">2NK&gt;NA+AK</annotation></semantics></math>. Сложим четыре неравенства:</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>K</mi><mi>L</mi><mo>+</mo><mn>2</mn><mi>L</mi><mi>M</mi><mo>+</mo><mn>2</mn><mi>M</mi><mi>N</mi><mo>+</mo><mn>2</mn><mi>N</mi><mi>K</mi><mo>&gt;</mo><mi>K</mi><mi>B</mi><mo>+</mo><mi>B</mi><mi>L</mi><mo>+</mo><mi>L</mi><mi>C</mi><mo>+</mo><mi>C</mi><mi>M</mi><mo>+</mo><mi>M</mi><mi>D</mi><mo>+</mo><mi>D</mi><mi>N</mi><mo>+</mo><mi>N</mi><mi>A</mi><mo>+</mo><mi>A</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">2KL+2LM+2MN+2NK&gt;KB+BL+LC+CM+MD+DN+NA+AK</annotation></semantics></math></p>
+    <p>Слева удвоенный периметр <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math>, справа — отрезки, из которых состоят все четыре стороны <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math>, то есть её периметр:</p>
+    <p><math><semantics><mrow><mn>2</mn><msub><mi>P</mi><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow></msub><mo>&gt;</mo><msub><mi>P</mi><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow></msub></mrow><annotation encoding="application/x-tex">2P_{KLMN}&gt;P_{ABCD}</annotation></semantics></math></p>
+    <p>Значит, периметр <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> больше половины периметра <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math>.</p>
+  images:
+    - file: images/area-basics-10-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Площади многоугольников'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Площади многоугольников».'
+  number: 10
+  extra:
+    topic: 'areas'
+    lesson: 'area-basics'
+    type: 'prove-half-area'

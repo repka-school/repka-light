@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    У квадратичной функции нули −4 и 10, старший коэффициент равен −2. Какой промежуток образуют значения этой функции?
+  html: |
+    <p>У квадратичной функции нули <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math> и <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>, старший коэффициент равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>. Какой промежуток образуют значения этой функции?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (−∞; 3]
+    - id: 2
+      text: >-
+        [98; +∞)
+    - id: 3
+      text: >-
+        (−∞; 49]
+    - id: 4
+      text: >-
+        (−∞; 98]
+      correct: true
+    - id: 5
+      text: >-
+        (−∞; 98)
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:quadratic-function:forms:theory-zeros
+    - math-by-8:quadratic-function:domain-range-zeros:theory
+  hint:
+    text: >-
+      Восстанови формулу функции по двум нулям. Какая точка графика задаёт границу множества значений?
+explanation:
+  text: |
+    Запишем функцию в виде произведения:
+
+    y = −2(x + 4)(x − 10)
+
+    Абсцисса вершины — полусумма нулей:
+
+    x = (−4 + 10)/2 = 6/2 = 3
+
+    Подставим её в формулу:
+
+    y = −2 · (3 + 4) · (3 − 10) =
+
+    = −2 · 7 · (−7) = 98
+
+    Старший коэффициент отрицателен, ветви направлены вниз. На высоте 98 лежит вершина, а любую горизонтальную прямую ниже неё пересекают ветви. Значит, функция принимает все значения y ≤ 98.
+
+    Ветви параболы опускаются по обе стороны от вершины. Штриховая вертикаль через середину между −4 и 10 проходит через вершину, горизонтальный пунктир указывает её высоту 98.
+
+    Ответ: Г. (−∞; 98].
+  html: |
+    <p>Запишем функцию в виде произведения:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=-2(x+4)(x-10)</annotation></semantics></math></p>
+    <p>Абсцисса вершины — полусумма нулей:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn><mo>+</mo><mn>10</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=\dfrac{-4+10}{2}=\dfrac{6}{2}=3</annotation></semantics></math></p>
+    <p>Подставим её в формулу:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">y=-2\cdot(3+4)\cdot(3-10)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>98</mn></mrow><annotation encoding="application/x-tex">=-2\cdot7\cdot(-7)=98</annotation></semantics></math></p>
+    <p>Старший коэффициент отрицателен, ветви направлены вниз. На высоте <math><semantics><mn>98</mn><annotation encoding="application/x-tex">98</annotation></semantics></math> лежит вершина, а любую горизонтальную прямую ниже неё пересекают ветви. Значит, функция принимает все значения <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>98</mn></mrow><annotation encoding="application/x-tex">y\le98</annotation></semantics></math>.</p>
+    <img src="images/forms-09-solution.png" alt="Ветви параболы опускаются по обе стороны от вершины. Штриховая вертикаль через середину между −4 и 10 проходит через вершину, горизонтальный пунктир указывает её высоту 98.">
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>98</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;98]</annotation></semantics></math>.</p>
+  images:
+    - file: images/forms-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 131
+  extra:
+    topic: quadratic-function
+    lesson: forms
+    type: zeros-to-properties

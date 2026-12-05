@@ -1,0 +1,98 @@
+status: active
+question:
+  text: |
+    Два различных нуля функции y = −x² + (q − 8)x − 5 отметили на оси абсцисс. Отметки лежат по разные стороны от прямой x = −3 на одинаковом расстоянии от неё. Найди q и проверь, что при этом значении оба нуля существуют.
+  html: |
+    <p>Два различных нуля функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>q</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=-x^2+(q-8)x-5</annotation></semantics></math> отметили на оси абсцисс. Отметки лежат по разные стороны от прямой <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> на одинаковом расстоянии от неё. Найди <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> и проверь, что при этом значении оба нуля существуют.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −14
+  - id: 2
+    text: >-
+      14
+  - id: 3
+    text: >-
+      2
+    correct: true
+  - id: 4
+    text: >-
+      5
+  - id: 5
+    text: >-
+      −6
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-function:general-form-2:theory
+  - math-by-8:quadratic-function:graph-algorithm-2:theory-signs
+  - math-by-8:quadratic-equations:vieta-converse:theory
+  hint:
+    text: |
+      Вертикальная прямая делит отрезок между отметками нулей пополам. Какую координату вершины параболы можно по ней узнать?
+    html: |
+      <p>Вертикальная прямая делит отрезок между отметками нулей пополам. Какую координату вершины параболы можно по ней узнать?</p>
+explanation:
+  text: |
+    Прямая x = −3 делит отрезок между отметками нулей пополам. Через его середину проходит вертикальная ось симметрии параболы, поэтому абсцисса вершины равна −3.
+
+    −(q − 8)/(2 · (−1)) = −3
+
+    (q − 8)/2 = −3
+
+    q − 8 = −6
+
+    q = 2
+
+    Проверим, есть ли у функции два различных нуля при q = 2.
+
+    y = −x² + (2 − 8)x − 5
+
+    y = −x² − 6x − 5
+
+    При y = 0 уравнение принимает вид x² + 6x + 5 = 0. По теореме, обратной теореме Виета, подберём два числа с суммой −6 и произведением 5.
+
+    −5 + (−1) = −6
+
+    (−5) · (−1) = 5
+
+    У функции два различных нуля: x₁ = −5 и x₂ = −1. На оси абсцисс отметка −5 лежит на две единицы левее прямой x = −3, а отметка −1 — на две единицы правее.
+
+    Парабола пересекает ось абсцисс в точках (−5; 0) и (−1; 0). Вертикальная штриховая прямая x = −3 проходит через вершину и середину отрезка между этими точками.
+
+    Ответ: В. 2.
+  html: |
+    <p>Прямая <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> делит отрезок между отметками нулей пополам. Через его середину проходит вертикальная ось симметрии параболы, поэтому абсцисса вершины равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mrow><mi>q</mi><mo>−</mo><mn>8</mn></mrow><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-\frac{q-8}{2\cdot(-1)}=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mfrac><mrow><mi>q</mi><mo>−</mo><mn>8</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\frac{q-8}{2}=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>q</mi><mo>−</mo><mn>8</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">q-8=-6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>q</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">q=2</annotation></semantics></math></p>
+    <p>Проверим, есть ли у функции два различных нуля при <math><semantics><mrow><mi>q</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">q=2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=-x^2+(2-8)x-5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=-x^2-6x-5</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math> уравнение принимает вид <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+6x+5=0</annotation></semantics></math>. По теореме, обратной теореме Виета, подберём два числа с суммой <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math> и произведением <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-5+(-1)=-6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">(-5)\cdot(-1)=5</annotation></semantics></math></p>
+    <p>У функции два различных нуля: <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x_1=-5</annotation></semantics></math> и <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_2=-1</annotation></semantics></math>. На оси абсцисс отметка <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> лежит на две единицы левее прямой <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math>, а отметка <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> — на две единицы правее.</p>
+    <p><img src="images/graph-algorithm-2-11-solution.png" alt="Парабола пересекает ось абсцисс в точках (−5; 0) и (−1; 0). Вертикальная штриховая прямая x = −3 проходит через вершину и середину отрезка между этими точками."></p>
+    <p>Ответ: В. <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
+  images:
+  - file: images/graph-algorithm-2-11-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+    type: param-axis-conditions
+  number: 84

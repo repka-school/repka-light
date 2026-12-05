@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    На площадке размечают треугольную трассу для робота. Два равных прямых участка вместе имеют длину 74 м. За один круг робот должен проезжать не менее 125 м. Какой длины может быть третий участок?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (0; 74) м
+  - id: 2
+    text: >-
+      [51; 74) м
+    correct: true
+  - id: 3
+    text: >-
+      [51; 74] м
+  - id: 4
+    text: >-
+      (51; 74) м
+  - id: 5
+    text: >-
+      [51; 148) м
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+- subject: math
+  concept: triangle-inequality
+learning:
+  hint:
+    text: Вырази длину полного круга через длину третьего участка.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory-word
+explanation:
+  text: |
+    Пусть x м — длина третьего участка. Полный круг имеет длину 74 + x м.
+
+    Круг должен быть не короче 125 м. Третий участок должен быть короче суммы двух других сторон треугольника: 74 + x ≥ 125 и x < 74
+
+    x ≥ 125 − 74 = 51
+
+    Двойная штриховка от 51 до 74. Точка 51 закрашена, точка 74 пустая.
+
+    Значит, длина третьего участка может быть любой из полуинтервала [51; 74) м.
+
+    Ответ: Б. [51; 74) м.
+
+    Проверка: возьмём третий участок длиной 60 м. Две другие стороны равны по 74 : 2 = 37 м, и 37 + 37 = 74 > 60. За круг робот проедет 74 + 60 = 134 м, то есть больше 125 м.
+  html: |
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> м — длина третьего участка. Полный круг имеет длину <math><semantics><mrow><mn>74</mn><mo>+</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">74+x</annotation></semantics></math> м.</p>
+    <p>Круг должен быть не короче 125 м. Третий участок должен быть короче суммы двух других сторон треугольника: <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>74</mn><mo>+</mo><mi>x</mi><mo>≥</mo><mn>125</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&lt;</mo><mn>74</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}74+x\ge125\\x&lt;74\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>125</mn><mo>−</mo><mn>74</mn><mo>=</mo><mn>51</mn></mrow><annotation encoding="application/x-tex">x\ge125-74=51</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-3-10-solution.png" alt="Двойная штриховка от 51 до 74. Точка 51 закрашена, точка 74 пустая."></p>
+    <p>Значит, длина третьего участка может быть любой из полуинтервала <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>51</mn><mo separator="true">;</mo><mn>74</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[51;74)</annotation></semantics></math> м.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>51</mn><mo separator="true">;</mo><mn>74</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[51;74)</annotation></semantics></math> м.</p>
+    <p>Проверка: возьмём третий участок длиной 60 м. Две другие стороны равны по <math><semantics><mrow><mn>74</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">74:2=37</annotation></semantics></math> м, и <math><semantics><mrow><mn>37</mn><mo>+</mo><mn>37</mn><mo>=</mo><mn>74</mn><mo>&gt;</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">37+37=74&gt;60</annotation></semantics></math>. За круг робот проедет <math><semantics><mrow><mn>74</mn><mo>+</mo><mn>60</mn><mo>=</mo><mn>134</mn></mrow><annotation encoding="application/x-tex">74+60=134</annotation></semantics></math> м, то есть больше 125 м.</p>
+  images:
+  - file: images/linear-inequality-systems-3-10-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: word-geometry-system
+  number: 305

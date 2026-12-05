@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    Где на координатной плоскости находится вершина параболы y = 2x² + 12x + 25?
+  html: |
+    <p>Где на координатной плоскости находится вершина параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">y=2x^2+12x+25</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        В первой четверти
+    - id: 2
+      text: >-
+        В четвёртой четверти
+    - id: 3
+      text: >-
+        На оси ординат
+    - id: 4
+      text: >-
+        Во второй четверти
+      correct: true
+    - id: 5
+      text: >-
+        В третьей четверти
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory
+  hint:
+    text: >-
+      Найди абсциссу вершины, затем определи знак её ординаты.
+explanation:
+  text: |
+    a = 2, b = 12
+
+    x₀ = −b/(2a) = −12/(2 · 2) = −3
+
+    y₀ = 2 · (−3)² + 12 · (−3) + 25 =
+
+    = 18 − 36 + 25 = 7
+
+    Точка (−3; 7) находится левее оси ординат и выше оси абсцисс. Это вторая четверть.
+
+    Ответ: Г. Во второй четверти.
+
+    Проверка: 2(x + 3)² + 7 = 2x² + 12x + 18 + 7 = 2x² + 12x + 25. В этой записи видны обе координаты вершины.
+  html: |
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mi>b</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">a=2,\quad b=12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12</mn><mrow><mn>2</mn><mo>⋅</mo><mn>2</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_0=-\dfrac{b}{2a}=-\dfrac{12}{2\cdot2}=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub><mo>=</mo><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>12</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>25</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y_0=2\cdot(-3)^2+12\cdot(-3)+25=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>18</mn><mo>−</mo><mn>36</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">=18-36+25=7</annotation></semantics></math></p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;\,7)</annotation></semantics></math> находится левее оси ординат и выше оси абсцисс. Это вторая четверть.</p>
+    <p>Ответ: Г. Во второй четверти.</p>
+    <p>Проверка: <math><semantics><mrow><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">2(x+3)^2+7=2x^2+12x+18+7=2x^2+12x+25</annotation></semantics></math>. В этой записи видны обе координаты вершины.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: vertex-quadrant
+  number: 50

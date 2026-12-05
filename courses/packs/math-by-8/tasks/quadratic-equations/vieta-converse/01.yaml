@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |-
+    Для уравнения x² − 9x − 112 = 0 предложили корни −7 и 16. Что показывает проверка этой пары по обратной теореме Виета?
+  html: |
+    <p>Для уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi>x</mi><mo>−</mo><mn>112</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-9x-112=0</annotation></semantics></math> предложили корни −7 и 16. Что показывает проверка этой пары по обратной теореме Виета?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      Пара не подходит, совпало только произведение.
+  - id: 2
+    text: >-
+      Пара не подходит, совпала только сумма.
+  - id: 3
+    text: >-
+      Пара не подходит, оба условия нарушены.
+  - id: 4
+    text: >-
+      Пара подходит, оба условия выполнены.
+    correct: true
+  - id: 5
+    text: >-
+      Пара подходит, достаточно совпадения суммы.
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta-converse:theory
+  hint:
+    text: |-
+      Сначала сравни сумму чисел с коэффициентом при x, взятым с противоположным знаком.
+    html: |
+      <p>Сначала сравни сумму чисел с коэффициентом при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, взятым с противоположным знаком.</p>
+explanation:
+  text: |
+    По обратной теореме Виета пара даёт корни, если выполнены оба равенства:
+
+    x₁ + x₂ = −p = −(−9) = 9
+
+    x₁x₂ = q = −112
+
+    −7 + 16 = 9
+
+    (−7) · 16 = −112
+
+    Оба равенства выполнены, поэтому −7 и 16 — корни уравнения.
+
+    Ответ: Г. Пара подходит, оба условия выполнены.
+
+    Ошибки в других вариантах.
+
+    А: сумму 9 сравниваем с числом −p = 9, а не с p = −9; она совпадает.
+
+    Б: произведение чисел разных знаков отрицательно и совпадает со свободным членом −112.
+
+    В: и сумма 9, и произведение −112 совпадают с нужными значениями.
+
+    Д: например, у чисел 1 и 8 тоже сумма 9, но произведение 8. Одной суммы недостаточно.
+  html: |
+    <p>По обратной теореме Виета пара даёт корни, если выполнены оба равенства:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x_1+x_2=-p=-(-9)=9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mi>q</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>112</mn></mrow><annotation encoding="application/x-tex">x_1x_2=q=-112</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-7+16=9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>16</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>112</mn></mrow><annotation encoding="application/x-tex">(-7)\cdot16=-112</annotation></semantics></math></p>
+    <p>Оба равенства выполнены, поэтому −7 и 16 — корни уравнения.</p>
+    <p>Ответ: Г. Пара подходит, оба условия выполнены.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: сумму 9 сравниваем с числом <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>p</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-p=9</annotation></semantics></math>, а не с <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">p=-9</annotation></semantics></math>; она совпадает.</p>
+    <p>Б: произведение чисел разных знаков отрицательно и совпадает со свободным членом −112.</p>
+    <p>В: и сумма 9, и произведение −112 совпадают с нужными значениями.</p>
+    <p>Д: например, у чисел 1 и 8 тоже сумма 9, но произведение 8. Одной суммы недостаточно.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 82
+  extra:
+    topic: quadratic-equations
+    lesson: vieta-converse
+    type: verify-pair

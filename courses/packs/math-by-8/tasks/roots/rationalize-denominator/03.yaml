@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Избавься от иррациональности в знаменателе дроби (6√5)/√2.
+  html: |
+    <p>Избавься от иррациональности в знаменателе дроби <math><semantics><mfrac><mrow><mn>6</mn><msqrt><mn>5</mn></msqrt></mrow><msqrt><mn>2</mn></msqrt></mfrac><annotation encoding="application/x-tex">\frac{6\sqrt{5}}{\sqrt{2}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3√10
+      correct: true
+    - id: 2
+      text: >-
+        3√5
+    - id: 3
+      text: >-
+        30
+    - id: 4
+      text: >-
+        √15
+    - id: 5
+      text: >-
+        1,5√10
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Умножь числитель и знаменатель на корень из знаменателя; в числителе корни перемножь по свойству произведения корней.
+explanation:
+  text: |
+    Умножим числитель и знаменатель на √2:
+
+    (6√5)/√2 = (6√5 · √2)/(√2 · √2) =
+
+    = (6√(5 · 2))/2 = (6√10)/2 = 3√10
+
+    Ответ: А. 3√10.
+
+    Проверка: 3√10 · √2 = 3√20 =
+
+    = 3√(4 · 5) = 3 · 2√5 = 6√5, значит, 6√5 : √2 = 3√10.
+  html: |
+    <p>Умножим числитель и знаменатель на <math><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><msqrt><mn>5</mn></msqrt></mrow><msqrt><mn>2</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><msqrt><mn>5</mn></msqrt><mo>⋅</mo><msqrt><mn>2</mn></msqrt></mrow><mrow><msqrt><mn>2</mn></msqrt><mo>⋅</mo><msqrt><mn>2</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{6\sqrt{5}}{\sqrt{2}}=\dfrac{6\sqrt{5}\cdot\sqrt{2}}{\sqrt{2}\cdot\sqrt{2}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><msqrt><mrow><mn>5</mn><mo>⋅</mo><mn>2</mn></mrow></msqrt></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><msqrt><mn>10</mn></msqrt></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>3</mn><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">=\dfrac{6\sqrt{5\cdot2}}{2}=\dfrac{6\sqrt{10}}{2}=3\sqrt{10}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mn>3</mn><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{10}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>3</mn><msqrt><mn>10</mn></msqrt><mo>⋅</mo><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>20</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">3\sqrt{10}\cdot\sqrt{2}=3\sqrt{20}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><msqrt><mn>5</mn></msqrt><mo>=</mo><mn>6</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">=3\sqrt{4\cdot5}=3\cdot2\sqrt{5}=6\sqrt{5}</annotation></semantics></math>, значит, <math><semantics><mrow><mn>6</mn><msqrt><mn>5</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">6\sqrt{5}:\sqrt{2}=3\sqrt{10}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 151
+  extra:
+    topic: 'roots'
+    lesson: 'rationalize-denominator'
+    type: 'rationalize-monomial'

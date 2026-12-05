@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    График какой из функций — самая узкая парабола с ветвями вниз?
+  html: |
+    <p>График какой из функций — самая узкая парабола с ветвями вниз?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = 2x²
+    - id: 2
+      text: >-
+        y = −(1/4)x²
+    - id: 3
+      text: >-
+        y = −(7/2)x²
+    - id: 4
+      text: >-
+        y = −5x²
+      correct: true
+    - id: 5
+      text: >-
+        y = (1/4)x²
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Сначала оставь функции, у которых ветви параболы направлены вниз. Затем вспомни, как модуль коэффициента a связан с шириной параболы.
+explanation:
+  text: |
+    Ветви параболы y = ax² направлены вниз, когда a < 0. Отрицательный коэффициент у трёх функций: y = −(1/4)x², y = −(7/2)x² и y = −5x².
+
+    Чем больше модуль a, тем парабола уже. Сравним модули коэффициентов, записав дроби десятичными:
+
+    1/4 = 0,25
+
+    7/2 = 3,5
+
+    0,25 < 3,5 < 5
+
+    Наибольший модуль, 5, у коэффициента функции y = −5x², поэтому её график — самая узкая из этих парабол.
+
+    Ответ: Г. y = −5x².
+  html: |
+    <p>Ветви параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=ax^2</annotation></semantics></math> направлены вниз, когда <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math>. Отрицательный коэффициент у трёх функций: <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-\frac{1}{4}x^2</annotation></semantics></math>, <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>7</mn><mn>2</mn></mfrac><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-\frac{7}{2}x^2</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-5x^2</annotation></semantics></math>.</p>
+    <p>Чем больше модуль <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, тем парабола уже. Сравним модули коэффициентов, записав дроби десятичными:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>0,25</mn></mrow><annotation encoding="application/x-tex">\dfrac{1}{4}=0{,}25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">\dfrac{7}{2}=3{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>0,25</mn><mo>&lt;</mo><mn>3,5</mn><mo>&lt;</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">0{,}25&lt;3{,}5&lt;5</annotation></semantics></math></p>
+    <p>Наибольший модуль, 5, у коэффициента функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-5x^2</annotation></semantics></math>, поэтому её график — самая узкая из этих парабол.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-5x^2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 6
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'family-ax2'

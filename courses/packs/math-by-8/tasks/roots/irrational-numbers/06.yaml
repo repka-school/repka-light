@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Между какими соседними десятыми лежит √6?
+  html: |
+    <p>Между какими соседними десятыми лежит <math><semantics><msqrt><mn>6</mn></msqrt><annotation encoding="application/x-tex">\sqrt{6}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 2,3 и 2,4
+  - id: 2
+    text: 3,0 и 3,1
+  - id: 3
+    text: 2,5 и 2,6
+  - id: 4
+    text: 2,4 и 2,5
+    correct: true
+  - id: 5
+    text: 2,0 и 2,1
+explanation:
+  text: |
+    Найдём целую часть корня: 2² < 6 < 3².
+
+    Среди десятых между 2 и 3 проверим квадраты чисел около середины промежутка.
+
+    2,5² = 6,25
+
+    2,4² = 5,76
+
+    5,76 < 6 < 6,25
+
+    2,4 < √6 < 2,5
+
+    Ответ: Г. 2,4 и 2,5.
+  html: |
+    <p>Найдём целую часть корня: <math><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>&lt;</mo><mn>6</mn><mo>&lt;</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^2&lt;6&lt;3^2</annotation></semantics></math>.</p>
+    <p>Среди десятых между <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> и <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> проверим квадраты чисел около середины промежутка.</p>
+    <p><math><semantics><mrow><msup><mn>2,5</mn><mn>2</mn></msup><mo>=</mo><mn>6,25</mn></mrow><annotation encoding="application/x-tex">2{,}5^2=6{,}25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>2,4</mn><mn>2</mn></msup><mo>=</mo><mn>5,76</mn></mrow><annotation encoding="application/x-tex">2{,}4^2=5{,}76</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>5,76</mn><mo>&lt;</mo><mn>6</mn><mo>&lt;</mo><mn>6,25</mn></mrow><annotation encoding="application/x-tex">5{,}76&lt;6&lt;6{,}25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2,4</mn><mo>&lt;</mo><msqrt><mn>6</mn></msqrt><mo>&lt;</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">2{,}4&lt;\sqrt{6}&lt;2{,}5</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mn>2,4</mn><annotation encoding="application/x-tex">2{,}4</annotation></semantics></math> и <math><semantics><mn>2,5</mn><annotation encoding="application/x-tex">2{,}5</annotation></semantics></math>.</p>
+difficulty: medium
+points: 2
+classification:
+- subject: math
+  concept: square-roots
+- subject: math
+  concept: real-numbers
+learning:
+  theory:
+  - math-by-8:roots:irrational-numbers:theory-proof
+  hint:
+    text: Начни с соседних целых чисел, квадраты которых лежат по разные стороны от подкоренного числа.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: irrational-numbers
+    type: root-decimal-bracket
+  number: 210

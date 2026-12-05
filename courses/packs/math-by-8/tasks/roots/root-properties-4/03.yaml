@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Упрости выражение √(49y²).
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><mrow><mn>49</mn><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{49y^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7|y|
+      correct: true
+    - id: 2
+      text: >-
+        49|y|
+    - id: 3
+      text: >-
+        7y
+    - id: 4
+      text: >-
+        7y²
+    - id: 5
+      text: >-
+        ±7y
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Запиши подкоренное выражение квадратом одночлена и вспомни, чему равен корень из квадрата.
+explanation:
+  text: |
+    Запишем подкоренное выражение квадратом одночлена: 49y² = (7y)².
+
+    Корень из квадрата равен модулю основания:
+
+    √(49y²) = √((7y)²) = |7y| =
+
+    = 7|y|
+
+    Множитель 7 положителен и выходит из-под модуля. Знак y неизвестен, поэтому модуль у y остаётся.
+
+    Ответ: А. 7|y|.
+  html: |
+    <p>Запишем подкоренное выражение квадратом одночлена: <math><semantics><mrow><mn>49</mn><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">49y^2=(7y)^2</annotation></semantics></math>.</p>
+    <p>Корень из квадрата равен модулю основания:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>49</mn><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mn>7</mn><mi>y</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{49y^2}=\sqrt{(7y)^2}=\lvert 7y\rvert=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>7</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>y</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">=7\lvert y\rvert</annotation></semantics></math></p>
+    <p>Множитель <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> положителен и выходит из-под модуля. Знак <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> неизвестен, поэтому модуль у <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> остаётся.</p>
+    <p>Ответ: А. <math><semantics><mrow><mn>7</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>y</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">7\lvert y\rvert</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 100
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sq-to-abs'

@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Найди все квадратные корни из числа 529.
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        23
+    - id: 2
+      text: >-
+        −23; 23
+      correct: true
+    - id: 3
+      text: >-
+        −27; 27
+    - id: 4
+      text: >-
+        −264,5; 264,5
+    - id: 5
+      text: >-
+        −2,3; 2,3
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Сначала найди, между квадратами каких круглых чисел лежит данное число. Потом вспомни, сколько квадратных корней у положительного числа.
+explanation:
+  text: |
+    Так как 529 > 0, у числа 529 два квадратных корня, и они противоположны.
+
+    Оценим положительный корень:
+
+    20² = 400 < 529 < 900 = 30²
+
+    Квадрат оканчивается цифрой 9, только если число оканчивается цифрой 3 или 7. Между 20 и 30 это 23 и 27.
+
+    27² = 27 · 20 + 27 · 7 =
+
+    = 540 + 189 = 729
+
+    Так как 729 ≠ 529, число 27 не подходит.
+
+    23² = 23 · 20 + 23 · 3 =
+
+    = 460 + 69 = 529
+
+    Значит, положительный корень — 23.
+
+    Квадраты противоположных чисел равны, поэтому второй корень — −23.
+
+    Ответ: Б. −23; 23.
+
+    Проверка: (−23) · (−23) = 23 · 23 = 529.
+  html: |
+    <p>Так как <math><semantics><mrow><mn>529</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">529&gt;0</annotation></semantics></math>, у числа 529 два квадратных корня, и они противоположны.</p>
+    <p>Оценим положительный корень:</p>
+    <p><math><semantics><mrow><msup><mn>20</mn><mn>2</mn></msup><mo>=</mo><mn>400</mn><mo>&lt;</mo><mn>529</mn><mo>&lt;</mo><mn>900</mn><mo>=</mo><msup><mn>30</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">20^2=400&lt;529&lt;900=30^2</annotation></semantics></math></p>
+    <p>Квадрат оканчивается цифрой 9, только если число оканчивается цифрой 3 или 7. Между 20 и 30 это 23 и 27.</p>
+    <p><math><semantics><mrow><msup><mn>27</mn><mn>2</mn></msup><mo>=</mo><mn>27</mn><mo>⋅</mo><mn>20</mn><mo>+</mo><mn>27</mn><mo>⋅</mo><mn>7</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">27^2=27\cdot20+27\cdot7=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>540</mn><mo>+</mo><mn>189</mn><mo>=</mo><mn>729</mn></mrow><annotation encoding="application/x-tex">=540+189=729</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>729</mn><mo>≠</mo><mn>529</mn></mrow><annotation encoding="application/x-tex">729\ne529</annotation></semantics></math>, число 27 не подходит.</p>
+    <p><math><semantics><mrow><msup><mn>23</mn><mn>2</mn></msup><mo>=</mo><mn>23</mn><mo>⋅</mo><mn>20</mn><mo>+</mo><mn>23</mn><mo>⋅</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">23^2=23\cdot20+23\cdot3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>460</mn><mo>+</mo><mn>69</mn><mo>=</mo><mn>529</mn></mrow><annotation encoding="application/x-tex">=460+69=529</annotation></semantics></math></p>
+    <p>Значит, положительный корень — 23.</p>
+    <p>Квадраты противоположных чисел равны, поэтому второй корень — <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">-23</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">-23</annotation></semantics></math>; 23.</p>
+    <p>Проверка: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>23</mn><mo>⋅</mo><mn>23</mn><mo>=</mo><mn>529</mn></mrow><annotation encoding="application/x-tex">(-23)\cdot(-23)=23\cdot23=529</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 2
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'both-roots'

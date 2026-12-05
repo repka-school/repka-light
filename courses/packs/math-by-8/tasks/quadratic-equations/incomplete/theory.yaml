@@ -1,0 +1,43 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Задуманное число умножили на 5. Из произведения вычли 14, а результат умножили на задуманное число. Получилось 96. Как записать эти действия уравнением без скобок?
+
+    Обозначим задуманное число через x. После вычитания получается 5x − 14. Умножение на задуманное число даёт уравнение (5x − 14)x = 96. Раскроем скобки. Получится 5x² − 14x = 96. Вычтем 96 из обеих частей и запишем равенство в виде 5x² − 14x − 96 = 0.
+
+    Определение. Квадратное уравнение — уравнение вида ax² + bx + c = 0, где x — неизвестное, a, b и c — числа, причём a ≠ 0. Число a называют старшим коэффициентом, b — коэффициентом при x, а c — свободным членом.
+
+    В уравнении 5x² − 14x − 96 = 0 старший коэффициент a = 5. Множитель при x даёт b = −14. Свободный член тоже берём вместе со знаком и получаем c = −96.
+
+    Как прочитать коэффициенты, если члены стоят в другом порядке?
+
+    1) Найди член с x² и прочитай его коэффициент вместе со знаком.
+
+    2) Найди член с x и свободный член. Если члена с x нет, то b = 0. Если свободного члена нет, то c = 0.
+
+    Например, в уравнении −x − 32x² = 0 член с x² записан вторым. Его коэффициент a = −32. В первом слагаемом −x означает −1 · x, поэтому b = −1. Свободный член пропущен, значит, c = 0.
+
+    Запомни: квадратное уравнение называют неполным, если b = 0, c = 0 или оба этих коэффициента равны нулю. Если все три коэффициента отличны от нуля, уравнение полное.
+
+    Обрати внимание: если a = 0, квадратный член исчезает и уравнение перестаёт быть квадратным.
+  html: |
+    <p>Задача. Задуманное число умножили на 5. Из произведения вычли 14, а результат умножили на задуманное число. Получилось 96. Как записать эти действия уравнением без скобок?</p>
+    <p>Обозначим задуманное число через <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. После вычитания получается <math><semantics><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">5x-14</annotation></semantics></math>. Умножение на задуманное число даёт уравнение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>=</mo><mn>96</mn></mrow><annotation encoding="application/x-tex">(5x-14)x=96</annotation></semantics></math>. Раскроем скобки. Получится <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>14</mn><mi>x</mi><mo>=</mo><mn>96</mn></mrow><annotation encoding="application/x-tex">5x^2-14x=96</annotation></semantics></math>. Вычтем 96 из обеих частей и запишем равенство в виде <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>14</mn><mi>x</mi><mo>−</mo><mn>96</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5x^2-14x-96=0</annotation></semantics></math>.</p>
+    <p>Определение. Квадратное уравнение — уравнение вида <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math>, где <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> — неизвестное, <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> и <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> — числа, причём <math><semantics><mrow><mi>a</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ne0</annotation></semantics></math>. Число <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> называют старшим коэффициентом, <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> — коэффициентом при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, а <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> — свободным членом.</p>
+    <p>В уравнении <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>14</mn><mi>x</mi><mo>−</mo><mn>96</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5x^2-14x-96=0</annotation></semantics></math> старший коэффициент <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">a=5</annotation></semantics></math>. Множитель при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> даёт <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">b=-14</annotation></semantics></math>. Свободный член тоже берём вместе со знаком и получаем <math><semantics><mrow><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>96</mn></mrow><annotation encoding="application/x-tex">c=-96</annotation></semantics></math>.</p>
+    <p>Как прочитать коэффициенты, если члены стоят в другом порядке?</p>
+    <p>1) Найди член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> и прочитай его коэффициент вместе со знаком.</p>
+    <p>2) Найди член с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и свободный член. Если члена с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> нет, то <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>. Если свободного члена нет, то <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math>.</p>
+    <p>Например, в уравнении <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>−</mo><mn>32</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-x-32x^2=0</annotation></semantics></math> член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> записан вторым. Его коэффициент <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">a=-32</annotation></semantics></math>. В первом слагаемом <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">-x</annotation></semantics></math> означает <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>⋅</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">-1\cdot x</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b=-1</annotation></semantics></math>. Свободный член пропущен, значит, <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math>.</p>
+    <p>Запомни: квадратное уравнение называют неполным, если <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>, <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math> или оба этих коэффициента равны нулю. Если все три коэффициента отличны от нуля, уравнение полное.</p>
+    <p>Обрати внимание: если <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>, квадратный член исчезает и уравнение перестаёт быть квадратным.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+learning:
+  title: Как прочитать коэффициенты квадратного уравнения
+  subject: math

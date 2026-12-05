@@ -1,0 +1,76 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Найдём сумму 78/(√83 − √57) + 78/(√83 + √57).
+
+    1. Найдём общий знаменатель. Знаменатели различаются только знаком между корнями. Такие выражения называются сопряжёнными. Их произведение — разность квадратов:
+
+    (√83 − √57)(√83 + √57) =
+
+    = 83 − 57 = 26
+
+    2. У каждой дроби умножим числитель и знаменатель на знаменатель другой дроби.
+
+    78/(√83 − √57) = (78(√83 + √57))/26 =
+
+    = 3(√83 + √57)
+
+    78/(√83 + √57) = (78(√83 − √57))/26 =
+
+    = 3(√83 − √57)
+
+    3. Сложим дроби. У слагаемых с √57 противоположные знаки:
+
+    3(√83 + √57) + 3(√83 − √57) =
+
+    = 3(√83 + √83) = 6√83
+
+    Теперь сложим две дроби, у которых в знаменателях стоят суммы соседних корней. У каждой дроби умножим числитель и знаменатель на сопряжённое выражение:
+
+    1/(√87 + √86) = (√87 − √86)/(87 − 86) =
+
+    = √87 − √86
+
+    1/(√88 + √87) = (√88 − √87)/(88 − 87) =
+
+    = √88 − √87
+
+    Обрати внимание: в первой разности √87 стоит со знаком плюс, а во второй — со знаком минус. В сумме останутся только крайние корни:
+
+    (√87 − √86) + (√88 − √87) =
+
+    = √88 − √86
+
+    Запомни: сначала убери корни из знаменателей, затем приведи подобные слагаемые.
+  html: |
+    <p>Задача. Найдём сумму <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>78</mn><mrow><msqrt><mn>83</mn></msqrt><mo>−</mo><msqrt><mn>57</mn></msqrt></mrow></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>78</mn><mrow><msqrt><mn>83</mn></msqrt><mo>+</mo><msqrt><mn>57</mn></msqrt></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{78}{\sqrt{83}-\sqrt{57}}+\dfrac{78}{\sqrt{83}+\sqrt{57}}</annotation></semantics></math>.</p>
+    <p>1. Найдём общий знаменатель. Знаменатели различаются только знаком между корнями. Такие выражения называются сопряжёнными. Их произведение — разность квадратов:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>83</mn></msqrt><mo>−</mo><msqrt><mn>57</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>83</mn></msqrt><mo>+</mo><msqrt><mn>57</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{83}-\sqrt{57})(\sqrt{83}+\sqrt{57})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>83</mn><mo>−</mo><mn>57</mn><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">=83-57=26</annotation></semantics></math></p>
+    <p>2. У каждой дроби умножим числитель и знаменатель на знаменатель другой дроби.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>78</mn><mrow><msqrt><mn>83</mn></msqrt><mo>−</mo><msqrt><mn>57</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>78</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>83</mn></msqrt><mo>+</mo><msqrt><mn>57</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>26</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{78}{\sqrt{83}-\sqrt{57}}=\dfrac{78(\sqrt{83}+\sqrt{57})}{26}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>83</mn></msqrt><mo>+</mo><msqrt><mn>57</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=3(\sqrt{83}+\sqrt{57})</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>78</mn><mrow><msqrt><mn>83</mn></msqrt><mo>+</mo><msqrt><mn>57</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>78</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>83</mn></msqrt><mo>−</mo><msqrt><mn>57</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>26</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{78}{\sqrt{83}+\sqrt{57}}=\dfrac{78(\sqrt{83}-\sqrt{57})}{26}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>83</mn></msqrt><mo>−</mo><msqrt><mn>57</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=3(\sqrt{83}-\sqrt{57})</annotation></semantics></math></p>
+    <p>3. Сложим дроби. У слагаемых с <math><semantics><msqrt><mn>57</mn></msqrt><annotation encoding="application/x-tex">\sqrt{57}</annotation></semantics></math> противоположные знаки:</p>
+    <p><math><semantics><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>83</mn></msqrt><mo>+</mo><msqrt><mn>57</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>83</mn></msqrt><mo>−</mo><msqrt><mn>57</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">3(\sqrt{83}+\sqrt{57})+3(\sqrt{83}-\sqrt{57})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>83</mn></msqrt><mo>+</mo><msqrt><mn>83</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>6</mn><msqrt><mn>83</mn></msqrt></mrow><annotation encoding="application/x-tex">=3(\sqrt{83}+\sqrt{83})=6\sqrt{83}</annotation></semantics></math></p>
+    <p>Теперь сложим две дроби, у которых в знаменателях стоят суммы соседних корней. У каждой дроби умножим числитель и знаменатель на сопряжённое выражение:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mrow><msqrt><mn>87</mn></msqrt><mo>+</mo><msqrt><mn>86</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>87</mn></msqrt><mo>−</mo><msqrt><mn>86</mn></msqrt></mrow><mrow><mn>87</mn><mo>−</mo><mn>86</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{1}{\sqrt{87}+\sqrt{86}}=\dfrac{\sqrt{87}-\sqrt{86}}{87-86}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>87</mn></msqrt><mo>−</mo><msqrt><mn>86</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{87}-\sqrt{86}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mrow><msqrt><mn>88</mn></msqrt><mo>+</mo><msqrt><mn>87</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>88</mn></msqrt><mo>−</mo><msqrt><mn>87</mn></msqrt></mrow><mrow><mn>88</mn><mo>−</mo><mn>87</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{1}{\sqrt{88}+\sqrt{87}}=\dfrac{\sqrt{88}-\sqrt{87}}{88-87}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>88</mn></msqrt><mo>−</mo><msqrt><mn>87</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{88}-\sqrt{87}</annotation></semantics></math></p>
+    <p>Обрати внимание: в первой разности <math><semantics><msqrt><mn>87</mn></msqrt><annotation encoding="application/x-tex">\sqrt{87}</annotation></semantics></math> стоит со знаком плюс, а во второй — со знаком минус. В сумме останутся только крайние корни:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>87</mn></msqrt><mo>−</mo><msqrt><mn>86</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>88</mn></msqrt><mo>−</mo><msqrt><mn>87</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{87}-\sqrt{86})+(\sqrt{88}-\sqrt{87})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>88</mn></msqrt><mo>−</mo><msqrt><mn>86</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{88}-\sqrt{86}</annotation></semantics></math></p>
+    <p>Запомни: сначала убери корни из знаменателей, затем приведи подобные слагаемые.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: root-expressions-3
+learning:
+  title: Сумма дробей с корнями в знаменателях
+  subject: math

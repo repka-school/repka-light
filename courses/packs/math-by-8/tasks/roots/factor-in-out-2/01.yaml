@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Внеси множитель под знак корня: 4√11.
+  html: |
+    <p>Внеси множитель под знак корня: <math><semantics><mrow><mn>4</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">4\sqrt{11}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √44
+    - id: 2
+      text: >-
+        √88
+    - id: 3
+      text: >-
+        √176
+      correct: true
+    - id: 4
+      text: >-
+        √27
+    - id: 5
+      text: >-
+        √1936
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Запиши число перед корнем корнем из его квадрата и перемножь корни.
+explanation:
+  text: |
+    Множитель неотрицателен, поэтому запишем его корнем: 4 = √16, так как 4 ≥ 0 и 4² = 16.
+
+    4√11 = √16 · √11 =
+
+    = √(16 · 11) = √176
+
+    Ответ: В. √176.
+  html: |
+    <p>Множитель неотрицателен, поэтому запишем его корнем: <math><semantics><mrow><mn>4</mn><mo>=</mo><msqrt><mn>16</mn></msqrt></mrow><annotation encoding="application/x-tex">4=\sqrt{16}</annotation></semantics></math>, так как <math><semantics><mrow><mn>4</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4^2=16</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>4</mn><msqrt><mn>11</mn></msqrt><mo>=</mo><msqrt><mn>16</mn></msqrt><mo>⋅</mo><msqrt><mn>11</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">4\sqrt{11}=\sqrt{16}\cdot\sqrt{11}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>16</mn><mo>⋅</mo><mn>11</mn></mrow></msqrt><mo>=</mo><msqrt><mn>176</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{16\cdot11}=\sqrt{176}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><msqrt><mn>176</mn></msqrt><annotation encoding="application/x-tex">\sqrt{176}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 137
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'bring-in-number'

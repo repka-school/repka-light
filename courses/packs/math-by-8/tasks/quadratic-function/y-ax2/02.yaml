@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Какая из точек лежит на графике функции y = x²?
+  html: |
+    <p>Какая из точек лежит на графике функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        (0,7; 1,4)
+    - id: 2
+      text: >-
+        (−0,7; −0,49)
+    - id: 3
+      text: >-
+        (0,49; −0,7)
+    - id: 4
+      text: >-
+        (−0,7; 0,49)
+      correct: true
+    - id: 5
+      text: >-
+        (0,7; 4,9)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Точка лежит на графике, если квадрат её абсциссы равен её ординате. Вспомни ещё, каким по знаку бывает значение функции y = x².
+explanation:
+  text: |
+    Точка лежит на графике функции y = x², если квадрат её абсциссы равен её ординате.
+
+    Квадрат любого числа неотрицателен, поэтому у точек графика ордината не меньше нуля. Точки (−0,7; −0,49) и (0,49; −0,7) на графике не лежат.
+
+    Проверим остальные точки. У точек (0,7; 1,4) и (0,7; 4,9) абсцисса 0,7:
+
+    0,7² = 0,7 · 0,7 = 0,49
+
+    Ордината 1,4 и ордината 4,9 не равны 0,49, поэтому эти точки на графике не лежат.
+
+    У точки (−0,7; 0,49) абсцисса −0,7:
+
+    (−0,7)² = (−0,7) · (−0,7) = 0,49
+
+    Квадрат абсциссы равен ординате, поэтому точка лежит на графике.
+
+    Ответ: Г. (−0,7; 0,49).
+  html: |
+    <p>Точка лежит на графике функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math>, если квадрат её абсциссы равен её ординате.</p>
+    <p>Квадрат любого числа неотрицателен, поэтому у точек графика ордината не меньше нуля. Точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,7</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>0,49</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-0{,}7;\,-0{,}49)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,49</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>0,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0{,}49;\,-0{,}7)</annotation></semantics></math> на графике не лежат.</p>
+    <p>Проверим остальные точки. У точек <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,7</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>1,4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0{,}7;\,1{,}4)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,7</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>4,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0{,}7;\,4{,}9)</annotation></semantics></math> абсцисса <math><semantics><mn>0,7</mn><annotation encoding="application/x-tex">0{,}7</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mn>0,7</mn><mn>2</mn></msup><mo>=</mo><mn>0,7</mn><mo>⋅</mo><mn>0,7</mn><mo>=</mo><mn>0,49</mn></mrow><annotation encoding="application/x-tex">0{,}7^2=0{,}7\cdot0{,}7=0{,}49</annotation></semantics></math></p>
+    <p>Ордината <math><semantics><mn>1,4</mn><annotation encoding="application/x-tex">1{,}4</annotation></semantics></math> и ордината <math><semantics><mn>4,9</mn><annotation encoding="application/x-tex">4{,}9</annotation></semantics></math> не равны <math><semantics><mn>0,49</mn><annotation encoding="application/x-tex">0{,}49</annotation></semantics></math>, поэтому эти точки на графике не лежат.</p>
+    <p>У точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,7</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0,49</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-0{,}7;\,0{,}49)</annotation></semantics></math> абсцисса <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,7</mn></mrow><annotation encoding="application/x-tex">-0{,}7</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0,49</mn></mrow><annotation encoding="application/x-tex">(-0{,}7)^2=(-0{,}7)\cdot(-0{,}7)=0{,}49</annotation></semantics></math></p>
+    <p>Квадрат абсциссы равен ординате, поэтому точка лежит на графике.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,7</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0,49</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-0{,}7;\,0{,}49)</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 2
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-point'

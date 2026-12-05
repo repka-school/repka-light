@@ -30,11 +30,14 @@ const recording = fields<Pronunciation>({
   license: string, licenseUrl: string, changes: optional(string),
 });
 export const isCourse = fields<Course>({ ...courseFields, modules: list(module), source: optional(source), audioCredits: optional(list(recording)), audioVoice: optional(fields({ attribution: string, source: string, license: string, licenseUrl: string })) });
-const courseSummary = fields<CourseSummary>({ ...courseFields, lessons: number, questions: stringList, drills: optional(stringList) });
+const courseSummary = fields<CourseSummary>({ ...courseFields, subject: optional(string), group: optional(string), lessons: number, questions: stringList, drills: optional(stringList) });
 
 const programFields = { slug: string, title: string, description: string, grades: stringList };
-const programSummary = fields<ProgramSummary>({ ...programFields, topics: number });
-const topic = fields<ProgramTopic>({ slug: string, title: string, section: optional(string), covers: stringList });
+const programSummary = fields<ProgramSummary>({ ...programFields, topics: number, topicLessons: optional(list(number)) });
+const topic = fields<ProgramTopic>({
+  slug: string, title: string, section: optional(string), covers: stringList,
+  course: optional(fields({ slug: string, lessons: number, firstLesson: string, firstLessonTitle: string })),
+});
 const section = fields<ProgramSection>({ slug: string, title: string, picture: optional(string) });
 export const isProgram = fields<Program>({ ...programFields, sections: list(section), topics: list(topic) });
 export const isIndex = fields<CourseIndex>({ courses: list(courseSummary), programs: list(programSummary) });

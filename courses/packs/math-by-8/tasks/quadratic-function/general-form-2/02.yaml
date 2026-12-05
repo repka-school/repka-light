@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    Найди координаты вершины параболы y = −x² + 8x − 5.
+  html: |
+    <p>Найди координаты вершины параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=-x^2+8x-5</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (−4; 11)
+    - id: 2
+      text: >-
+        (4; 11)
+      correct: true
+    - id: 3
+      text: >-
+        (4; −5)
+    - id: 4
+      text: >-
+        (11; 4)
+    - id: 5
+      text: >-
+        (4; 43)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory
+  hint:
+    text: >-
+      Начни с абсциссы вершины. Учти знак старшего коэффициента.
+explanation:
+  text: |
+    a = −1, b = 8
+
+    x₀ = −b/(2a) = −8/(2 · (−1)) = 4
+
+    y₀ = −(4²) + 8 · 4 − 5 =
+
+    = −16 + 32 − 5 = 11
+
+    Ответ: Б. (4; 11).
+
+    Проверка: −(x − 4)² + 11 = −x² + 8x − 16 + 11 = −x² + 8x − 5.
+  html: |
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mi>b</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">a=-1,\quad b=8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>8</mn></mrow><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_0=-\dfrac{b}{2a}=\dfrac{-8}{2\cdot(-1)}=4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>4</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>8</mn><mo>⋅</mo><mn>4</mn><mo>−</mo><mn>5</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y_0=-(4^2)+8\cdot4-5=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn><mo>+</mo><mn>32</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">=-16+32-5=11</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(4;\,11)</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>11</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>16</mn><mo>+</mo><mn>11</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-(x-4)^2+11=-x^2+8x-16+11=-x^2+8x-5</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: vertex-general
+  number: 47

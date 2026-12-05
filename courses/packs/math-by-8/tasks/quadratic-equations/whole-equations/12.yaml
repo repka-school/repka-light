@@ -1,0 +1,91 @@
+status: active
+question:
+  text: |-
+    Реши уравнение 4x² − 5|x| = 26.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">4x^2-5\lvert x\rvert=26</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x = −2; x = 13/4
+  - id: 2
+    text: >-
+      x = −13/4; x = 13/4
+    correct: true
+  - id: 3
+    text: >-
+      x = −13/4; x = −2; x = 2; x = 13/4
+  - id: 4
+    text: >-
+      x = 13/4
+  - id: 5
+    text: >-
+      x = −52; x = 52
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: reducible-to-quadratic
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory-modulus
+  hint:
+    text: |-
+      Сравни квадрат числа с квадратом его модуля.
+explanation:
+  text: |
+    Так как x² = |x|², обозначим t = |x|:
+
+    4t² − 5t − 26 = 0
+
+    D = (−5)² − 4 · 4 · (−26) =
+
+    = 25 + 416 = 441
+
+    Так как D > 0, уравнение имеет два корня:
+
+    t₁ = (5 − 21)/8 = −2
+
+    t₂ = (5 + 21)/8 = 13/4
+
+    Модуль неотрицателен, поэтому t₁ = −2 не подходит.
+
+    Вернёмся к x:
+
+    |x| = 13/4
+
+    x₁ = −13/4
+
+    x₂ = 13/4
+
+    Ответ: Б. x = −13/4; x = 13/4.
+
+    Проверка: при x = 13/4 имеем 4 · (169/16) − 5 · (13/4) = 169/4 − 65/4 = 104/4 = 26.
+  html: |
+    <p>Так как <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^2=\lvert x\rvert^2</annotation></semantics></math>, обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">t=\lvert x\rvert</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>t</mi><mo>−</mo><mn>26</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4t^2-5t-26=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>26</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-5)^2-4\cdot4\cdot(-26)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>25</mn><mo>+</mo><mn>416</mn><mo>=</mo><mn>441</mn></mrow><annotation encoding="application/x-tex">=25+416=441</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mo>−</mo><mn>21</mn></mrow><mn>8</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t_1=\dfrac{5-21}{8}=-2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><mo>+</mo><mn>21</mn></mrow><mn>8</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">t_2=\dfrac{5+21}{8}=\dfrac{13}{4}</annotation></semantics></math></p>
+    <p>Модуль неотрицателен, поэтому <math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t_1=-2</annotation></semantics></math> не подходит.</p>
+    <p>Вернёмся к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\lvert x\rvert=\dfrac{13}{4}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1=-\dfrac{13}{4}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>13</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_2=\dfrac{13}{4}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>13</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{13}{4}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>13</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{13}{4}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>13</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{13}{4}</annotation></semantics></math> имеем <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mfrac><mn>169</mn><mn>16</mn></mfrac><mo>−</mo><mn>5</mn><mo>⋅</mo><mfrac><mn>13</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>169</mn><mn>4</mn></mfrac><mo>−</mo><mfrac><mn>65</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>104</mn><mn>4</mn></mfrac><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">4\cdot\frac{169}{16}-5\cdot\frac{13}{4}=\frac{169}{4}-\frac{65}{4}=\frac{104}{4}=26</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 110
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: absolute-value-substitution

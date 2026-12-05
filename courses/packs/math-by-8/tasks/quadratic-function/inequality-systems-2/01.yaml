@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Реши двойное неравенство −2 < x² + 4x − 7 ≤ 14.
+  html: |
+    <p>Реши двойное неравенство <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>7</mn><mo>≤</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-2&lt;x^2+4x-7\le14</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ [−7; 3]
+  - id: 2
+    text: x ∈ (−7; −5] ∪ [1; 3)
+  - id: 3
+    text: x ∈ [−7; −5) ∪ (1; 3]
+    correct: true
+  - id: 4
+    text: x ∈ [−7; −5] ∪ [1; 3]
+  - id: 5
+    text: x ∈ (−∞; −7] ∪ [3; +∞)
+points: 2
+difficulty: medium
+explanation:
+  text: |
+    Выделим полный квадрат и сравним его с каждой границей.
+
+    x² + 4x − 7 = (x + 2)² − 11
+
+    −2 < (x + 2)² − 11 ≤ 14
+
+    9 < (x + 2)² ≤ 25
+
+    (x + 2)² > 9 и (x + 2)² ≤ 25
+
+    Первая строка требует x + 2 < −3 или x + 2 > 3. Вторая допускает −5 ≤ x + 2 ≤ 5.
+
+    Вычтем 2 из каждой границы и отметим общую часть.
+
+    I: открытые лучи левее −5 и правее 1. II: отрезок от −7 до 3. Общие участки идут от −7 до −5 и от 1 до 3. Точки −5 и 1 не включены.
+
+    Ответ: В. x ∈ [−7; −5) ∪ (1; 3].
+
+    Проверка: при x = −7 и x = 3 среднее выражение равно 25 − 11 = 14. При x = −5 и x = 1 оно равно 9 − 11 = −2, а нижняя граница строгая.
+  html: |
+    <p>Выделим полный квадрат и сравним его с каждой границей.</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>7</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x^2+4x-7=(x+2)^2-11</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>&lt;</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>11</mn><mo>≤</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-2&lt;(x+2)^2-11\le14</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>9</mn><mo>&lt;</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">9&lt;(x+2)^2\le25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>9</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>25</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}(x+2)^2&gt;9\\(x+2)^2\le25\end{cases}</annotation></semantics></math></p>
+    <p>Первая строка требует <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x+2&lt;-3</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x+2&gt;3</annotation></semantics></math>. Вторая допускает <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>≤</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5\le x+2\le5</annotation></semantics></math>.</p>
+    <p>Вычтем 2 из каждой границы и отметим общую часть.</p>
+    <p><img src="images/inequality-systems-2-01-solution.png" alt="I: открытые лучи левее −5 и правее 1. II: отрезок от −7 до 3. Общие участки идут от −7 до −5 и от 1 до 3. Точки −5 и 1 не включены."></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo form="postfix" stretchy="false">)</mo><mo>∪</mo><mo form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mn>3</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x\in [-7;-5)\cup(1;3]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=-7</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> среднее выражение равно <math><semantics><mrow><mn>25</mn><mo>−</mo><mn>11</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">25-11=14</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> оно равно <math><semantics><mrow><mn>9</mn><mo>−</mo><mn>11</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">9-11=-2</annotation></semantics></math>, а нижняя граница строгая.</p>
+  images:
+  - file: images/inequality-systems-2-01-solution.png
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems-2:theory
+  hint:
+    text: Выдели полный квадрат в среднем выражении.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2
+    type: double-to-system
+  number: 197

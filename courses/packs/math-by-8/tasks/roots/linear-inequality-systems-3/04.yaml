@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    При каких x выражение 4x + 17 больше 6x − 14, а выражение 3x + 30 неотрицательно?
+  html: |
+    <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> выражение <math><semantics><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">4x+17</annotation></semantics></math> больше <math><semantics><mrow><mn>6</mn><mi>x</mi><mo>−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">6x-14</annotation></semantics></math>, а выражение <math><semantics><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">3x+30</annotation></semantics></math> неотрицательно?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [−10; 15,5)
+    correct: true
+  - id: 2
+    text: >-
+      (−10; 15,5)
+  - id: 3
+    text: >-
+      [−10; 15,5]
+  - id: 4
+    text: >-
+      (15,5; +∞)
+  - id: 5
+    text: >-
+      (−∞; 15,5)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Запиши отдельно сравнение двух выражений и условие неотрицательности третьего.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    В первом условии сравним два выражения, во втором — выражение с нулём.
+
+    4x + 17 > 6x − 14 и 3x + 30 ≥ 0
+
+    17 + 14 > 6x − 4x
+
+    31 > 2x
+
+    x < 31/2 = 15,5
+
+    Из второго неравенства 3x ≥ −30.
+
+    x ≥ −30/3 = −10
+
+    Закрашенная точка −10 начинает штриховку вправо, пустая точка 15,5 — влево. Общая часть заштрихована дважды.
+
+    Левый конец −10 входит в общую часть лучей. Число 15,5 не входит в ответ, поскольку x < 15,5.
+
+    Ответ: А. [−10; 15,5).
+  html: |
+    <p>В первом условии сравним два выражения, во втором — выражение с нулём.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>17</mn><mo>&gt;</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>14</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>30</mn><mo>≥</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}4x+17&gt;6x-14\\3x+30\ge0\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>17</mn><mo>+</mo><mn>14</mn><mo>&gt;</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">17+14&gt;6x-4x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>31</mn><mo>&gt;</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">31&gt;2x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>31</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>15,5</mn></mrow><annotation encoding="application/x-tex">x&lt;\dfrac{31}{2}=15{,}5</annotation></semantics></math></p>
+    <p>Из второго неравенства <math><semantics><mrow><mn>3</mn><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">3x\ge-30</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>30</mn></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x\ge\dfrac{-30}{3}=-10</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-3-04-solution.png" alt="Закрашенная точка −10 начинает штриховку вправо, пустая точка 15,5 — влево. Общая часть заштрихована дважды."></p>
+    <p>Левый конец <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math> входит в общую часть лучей. Число <math><semantics><mn>15,5</mn><annotation encoding="application/x-tex">15{,}5</annotation></semantics></math> не входит в ответ, поскольку <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>15,5</mn></mrow><annotation encoding="application/x-tex">x&lt;15{,}5</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo separator="true">;</mo><mn>15,5</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-10;15{,}5)</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-3-04-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: conditions-to-system
+  number: 299

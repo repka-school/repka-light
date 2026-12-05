@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Найди значение функции y = −36/x при x = −0,9.
+  html: |
+    <p>Найди значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>36</mn><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=-\frac{36}{x}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,9</mn></mrow><annotation encoding="application/x-tex">x=-0{,}9</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        40
+      correct: true
+    - id: 2
+      text: >-
+        −40
+    - id: 3
+      text: >-
+        4
+    - id: 4
+      text: >-
+        32,4
+    - id: 5
+      text: >-
+        0,025
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Подставь аргумент, взяв его в скобки. Сначала определи знак результата: в формуле минус стоит перед дробью, и аргумент тоже отрицательный.
+explanation:
+  text: |
+    Подставим значение аргумента в формулу:
+
+    y = −36/(−0,9) =
+
+    Чтобы разделить на десятичную дробь, умножим делимое и делитель на 10:
+
+    = −360/(−9) = 360/9 = 40
+
+    Частное двух отрицательных чисел положительно.
+
+    Ответ: А. 40.
+  html: |
+    <p>Подставим значение аргумента в формулу:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>36</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>0,9</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">y=-\dfrac{36}{-0{,}9}=</annotation></semantics></math></p>
+    <p>Чтобы разделить на десятичную дробь, умножим делимое и делитель на 10:</p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>360</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>9</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>360</mn><mn>9</mn></mfrac></mstyle><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">=\dfrac{-360}{-9}=\dfrac{360}{9}=40</annotation></semantics></math></p>
+    <p>Частное двух отрицательных чисел положительно.</p>
+    <p>Ответ: А. 40.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 4
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'value-at-point'

@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Две квадратные клумбы со сторонами a м и b м заменили одной квадратной клумбой. Её площадь равна сумме площадей двух прежних клумб. Вырази сторону новой клумбы через a и b.
+
+    Квадрат со стороной a, знак плюс, квадрат со стороной b, знак равенства и квадрат больше обоих, его сторона отмечена вопросительным знаком.
+  html: |
+    <p>Две квадратные клумбы со сторонами <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> м и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> м заменили одной квадратной клумбой. Её площадь равна сумме площадей двух прежних клумб. Вырази сторону новой клумбы через <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.</p>
+    <p><img src="images/root-properties-beds-question.png" alt="Квадрат со стороной a, знак плюс, квадрат со стороной b, знак равенства и квадрат больше обоих, его сторона отмечена вопросительным знаком."></p>
+  images:
+    - file: images/root-properties-beds-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        a + b
+    - id: 2
+      text: >-
+        √(a² + b²)
+      correct: true
+    - id: 3
+      text: >-
+        (a + b)/2
+    - id: 4
+      text: >-
+        a² + b²
+    - id: 5
+      text: >-
+        √(a + b)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: area-perimeter
+learning:
+  hint:
+    text: >-
+      Сначала запиши площадь новой клумбы через стороны прежних. Сторона квадрата — неотрицательное число, квадрат которого равен его площади.
+explanation:
+  text: |
+    Обозначим сторону новой клумбы x м. Площади прежних клумб равны a² м² и b² м², а площадь новой — их сумме:
+
+    x² = a² + b²
+
+    Сторона — неотрицательное число, квадрат которого равен a² + b². По определению арифметического квадратного корня:
+
+    x = √(a² + b²)
+
+    Ответ: Б. √(a² + b²).
+  html: |
+    <p>Обозначим сторону новой клумбы <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> м. Площади прежних клумб равны <math><semantics><msup><mi>a</mi><mn>2</mn></msup><annotation encoding="application/x-tex">a^2</annotation></semantics></math> м² и <math><semantics><msup><mi>b</mi><mn>2</mn></msup><annotation encoding="application/x-tex">b^2</annotation></semantics></math> м², а площадь новой — их сумме:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^2=a^2+b^2</annotation></semantics></math></p>
+    <p>Сторона — неотрицательное число, квадрат которого равен <math><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^2+b^2</annotation></semantics></math>. По определению арифметического квадратного корня:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">x=\sqrt{a^2+b^2}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{a^2+b^2}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 57
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'side-as-root'

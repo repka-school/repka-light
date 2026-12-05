@@ -1,0 +1,97 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Найдём значение выражения √37(√148 − 2).
+
+    По распределительному закону умножим √37 на каждое слагаемое в скобках:
+
+    √37(√148 − 2) = √37 · √148 − 2√37
+
+    Разложим 148 на множители: 148 = 37 · 4. Соберём под корнем множители 37 · 37 и 4:
+
+    √37 · √148 = √(37 · 37 · 4) =
+
+    = √(37 · 37) · √4 = 37 · 2 = 74
+
+    √37(√148 − 2) = 74 − 2√37
+
+    Корень умножаем на каждое слагаемое в скобках: при a ≥ 0, b ≥ 0, c ≥ 0
+
+    √a(√b + √c) = √(ab) + √(ac)
+
+    Сумму корней делим на корень так же почленно: каждое слагаемое делим на этот корень. Частное корней равно корню из частного.
+
+    (√164 + 4√41) : √41 =
+
+    = √(164 : 41) + 4√41 : √41 =
+
+    = √4 + 4 = 2 + 4 = 6
+
+    Квадрат корня равен подкоренному числу: √43 · √43 = 43. Поэтому после раскрытия скобок корень может исчезнуть:
+
+    √43(√43 + 5) − 5√43 =
+
+    = 43 + 5√43 − 5√43 = 43
+
+    Корни 5√43 и −5√43 подобны и вместе дают 0. Будь коэффициенты разными, корень бы остался.
+
+    Так же считают стороны и площадь фигуры. Одна сторона прямоугольника равна √26 см, а другая на 3 см длиннее, то есть (√26 + 3) см.
+
+    P = 2(√26 + √26 + 3) =
+
+    = 2(2√26 + 3) = 4√26 + 6
+
+    S = √26(√26 + 3) =
+
+    = √26 · √26 + 3√26 = 26 + 3√26
+
+    Периметр равен (4√26 + 6) см, площадь — (26 + 3√26) см².
+
+    Если сторона квадрата — число плюс корень с коэффициентом, площадь находят по формуле квадрата суммы (a + b)² = a² + 2ab + b². Квадрат корня с коэффициентом: (3√2)² = 9 · 2 = 18.
+
+    (4 + 3√2)² = 4² + 2 · 4 · 3√2 + (3√2)² =
+
+    = 16 + 24√2 + 18 = 34 + 24√2
+
+    Обрати внимание: корень умножают на каждое слагаемое, а не только на первое. Запись √37(√148 − 2) = 74 − 2 неверна: второе слагаемое тоже умножается на √37.
+
+    Запомни: корень умножают на каждое слагаемое в скобках, а сумму корней делят на корень почленно.
+  html: |
+    <p>Задача. Найдём значение выражения <math><semantics><mrow><msqrt><mn>37</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>148</mn></msqrt><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{37}(\sqrt{148}-2)</annotation></semantics></math>.</p>
+    <p>По распределительному закону умножим <math><semantics><msqrt><mn>37</mn></msqrt><annotation encoding="application/x-tex">\sqrt{37}</annotation></semantics></math> на каждое слагаемое в скобках:</p>
+    <p><math><semantics><mrow><msqrt><mn>37</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>148</mn></msqrt><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mn>37</mn></msqrt><mo>⋅</mo><msqrt><mn>148</mn></msqrt><mo>−</mo><mn>2</mn><msqrt><mn>37</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{37}(\sqrt{148}-2)=\sqrt{37}\cdot\sqrt{148}-2\sqrt{37}</annotation></semantics></math></p>
+    <p>Разложим 148 на множители: <math><semantics><mrow><mn>148</mn><mo>=</mo><mn>37</mn><mo>⋅</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">148=37\cdot4</annotation></semantics></math>. Соберём под корнем множители <math><semantics><mrow><mn>37</mn><mo>⋅</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">37\cdot37</annotation></semantics></math> и 4:</p>
+    <p><math><semantics><mrow><msqrt><mn>37</mn></msqrt><mo>⋅</mo><msqrt><mn>148</mn></msqrt><mo>=</mo><msqrt><mrow><mn>37</mn><mo>⋅</mo><mn>37</mn><mo>⋅</mo><mn>4</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{37}\cdot\sqrt{148}=\sqrt{37\cdot37\cdot4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>37</mn><mo>⋅</mo><mn>37</mn></mrow></msqrt><mo>⋅</mo><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>37</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>74</mn></mrow><annotation encoding="application/x-tex">=\sqrt{37\cdot37}\cdot\sqrt{4}=37\cdot2=74</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>37</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>148</mn></msqrt><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>74</mn><mo>−</mo><mn>2</mn><msqrt><mn>37</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{37}(\sqrt{148}-2)=74-2\sqrt{37}</annotation></semantics></math></p>
+    <p>Корень умножаем на каждое слагаемое в скобках: при <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math>, <math><semantics><mrow><mi>c</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c\ge0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mi>b</mi></msqrt><mo>+</mo><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mrow><mi>a</mi><mi>b</mi></mrow></msqrt><mo>+</mo><msqrt><mrow><mi>a</mi><mi>c</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a}(\sqrt{b}+\sqrt{c})=\sqrt{ab}+\sqrt{ac}</annotation></semantics></math></p>
+    <p>Сумму корней делим на корень так же почленно: каждое слагаемое делим на этот корень. Частное корней равно корню из частного.</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>164</mn></msqrt><mo>+</mo><mn>4</mn><msqrt><mn>41</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>41</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{164}+4\sqrt{41}):\sqrt{41}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>164</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>41</mn></mrow></msqrt><mo>+</mo><mn>4</mn><msqrt><mn>41</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>41</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{164:41}+4\sqrt{41}:\sqrt{41}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>+</mo><mn>4</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=\sqrt{4}+4=2+4=6</annotation></semantics></math></p>
+    <p>Квадрат корня равен подкоренному числу: <math><semantics><mrow><msqrt><mn>43</mn></msqrt><mo>⋅</mo><msqrt><mn>43</mn></msqrt><mo>=</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">\sqrt{43}\cdot\sqrt{43}=43</annotation></semantics></math>. Поэтому после раскрытия скобок корень может исчезнуть:</p>
+    <p><math><semantics><mrow><msqrt><mn>43</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>43</mn></msqrt><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>5</mn><msqrt><mn>43</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{43}(\sqrt{43}+5)-5\sqrt{43}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>43</mn><mo>+</mo><mn>5</mn><msqrt><mn>43</mn></msqrt><mo>−</mo><mn>5</mn><msqrt><mn>43</mn></msqrt><mo>=</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">=43+5\sqrt{43}-5\sqrt{43}=43</annotation></semantics></math></p>
+    <p>Корни <math><semantics><mrow><mn>5</mn><msqrt><mn>43</mn></msqrt></mrow><annotation encoding="application/x-tex">5\sqrt{43}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><msqrt><mn>43</mn></msqrt></mrow><annotation encoding="application/x-tex">-5\sqrt{43}</annotation></semantics></math> подобны и вместе дают 0. Будь коэффициенты разными, корень бы остался.</p>
+    <p>Так же считают стороны и площадь фигуры. Одна сторона прямоугольника равна <math><semantics><msqrt><mn>26</mn></msqrt><annotation encoding="application/x-tex">\sqrt{26}</annotation></semantics></math> см, а другая на 3 см длиннее, то есть <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>26</mn></msqrt><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(\sqrt{26}+3)</annotation></semantics></math> см.</p>
+    <p><math><semantics><mrow><mi>P</mi><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>26</mn></msqrt><mo>+</mo><msqrt><mn>26</mn></msqrt><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">P=2(\sqrt{26}+\sqrt{26}+3)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msqrt><mn>26</mn></msqrt><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>4</mn><msqrt><mn>26</mn></msqrt><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=2(2\sqrt{26}+3)=4\sqrt{26}+6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><msqrt><mn>26</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>26</mn></msqrt><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">S=\sqrt{26}(\sqrt{26}+3)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>26</mn></msqrt><mo>⋅</mo><msqrt><mn>26</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>26</mn></msqrt><mo>=</mo><mn>26</mn><mo>+</mo><mn>3</mn><msqrt><mn>26</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{26}\cdot\sqrt{26}+3\sqrt{26}=26+3\sqrt{26}</annotation></semantics></math></p>
+    <p>Периметр равен <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><msqrt><mn>26</mn></msqrt><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(4\sqrt{26}+6)</annotation></semantics></math> см, площадь — <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>26</mn><mo>+</mo><mn>3</mn><msqrt><mn>26</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(26+3\sqrt{26})</annotation></semantics></math> см².</p>
+    <p>Если сторона квадрата — число плюс корень с коэффициентом, площадь находят по формуле квадрата суммы <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(a+b)^2=a^2+2ab+b^2</annotation></semantics></math>. Квадрат корня с коэффициентом: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">(3\sqrt{2})^2=9\cdot2=18</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><mn>3</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><msqrt><mn>2</mn></msqrt><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(4+3\sqrt{2})^2=4^2+2\cdot4\cdot3\sqrt{2}+(3\sqrt{2})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>16</mn><mo>+</mo><mn>24</mn><msqrt><mn>2</mn></msqrt><mo>+</mo><mn>18</mn><mo>=</mo><mn>34</mn><mo>+</mo><mn>24</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">=16+24\sqrt{2}+18=34+24\sqrt{2}</annotation></semantics></math></p>
+    <p>Обрати внимание: корень умножают на каждое слагаемое, а не только на первое. Запись <math><semantics><mrow><msqrt><mn>37</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>148</mn></msqrt><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>74</mn><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{37}(\sqrt{148}-2)=74-2</annotation></semantics></math> неверна: второе слагаемое тоже умножается на <math><semantics><msqrt><mn>37</mn></msqrt><annotation encoding="application/x-tex">\sqrt{37}</annotation></semantics></math>.</p>
+    <p>Запомни: корень умножают на каждое слагаемое в скобках, а сумму корней делят на корень почленно.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+learning:
+  title: Корень и скобки
+  subject: math

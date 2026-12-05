@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Упрости выражение (3√40 + 8) − (√160 − 3).
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>40</mn></msqrt><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>160</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(3\sqrt{40}+8)-(\sqrt{160}-3)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        5 + 2√10
+    - id: 2
+      text: >-
+        11 − 10√10
+    - id: 3
+      text: >-
+        11 + 2√10
+      correct: true
+    - id: 4
+      text: >-
+        13√10
+    - id: 5
+      text: >-
+        5 + 10√10
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory
+  hint:
+    text: >-
+      Раскрой скобки: минус перед скобкой меняет знак каждого слагаемого в ней.
+explanation:
+  text: |
+    Раскроем скобки: минус перед второй скобкой меняет знак каждого слагаемого в ней. Затем вынесем множитель за знак корня: 40 = 4 · 10, 160 = 16 · 10.
+
+    (3√40 + 8) − (√160 − 3) =
+
+    = 3√40 + 8 − √160 + 3 =
+
+    = 3√(4 · 10) + 8 − √(16 · 10) + 3 =
+
+    = 3 · 2√10 + 8 − 4√10 + 3 =
+
+    = 8 + 3 + 6√10 − 4√10 =
+
+    = 11 + 2√10
+
+    Число 11 и слагаемое 2√10 не подобны, поэтому сумма остаётся суммой.
+
+    Ответ: В. 11 + 2√10.
+  html: |
+    <p>Раскроем скобки: минус перед второй скобкой меняет знак каждого слагаемого в ней. Затем вынесем множитель за знак корня: <math><semantics><mrow><mn>40</mn><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">40=4\cdot10</annotation></semantics></math>, <math><semantics><mrow><mn>160</mn><mo>=</mo><mn>16</mn><mo>⋅</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">160=16\cdot10</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>40</mn></msqrt><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>160</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(3\sqrt{40}+8)-(\sqrt{160}-3)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><msqrt><mn>40</mn></msqrt><mo>+</mo><mn>8</mn><mo>−</mo><msqrt><mn>160</mn></msqrt><mo>+</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=3\sqrt{40}+8-\sqrt{160}+3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>10</mn></mrow></msqrt><mo>+</mo><mn>8</mn><mo>−</mo><msqrt><mrow><mn>16</mn><mo>⋅</mo><mn>10</mn></mrow></msqrt><mo>+</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=3\sqrt{4\cdot10}+8-\sqrt{16\cdot10}+3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><msqrt><mn>10</mn></msqrt><mo>+</mo><mn>8</mn><mo>−</mo><mn>4</mn><msqrt><mn>10</mn></msqrt><mo>+</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=3\cdot2\sqrt{10}+8-4\sqrt{10}+3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>8</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>6</mn><msqrt><mn>10</mn></msqrt><mo>−</mo><mn>4</mn><msqrt><mn>10</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=8+3+6\sqrt{10}-4\sqrt{10}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>11</mn><mo>+</mo><mn>2</mn><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">=11+2\sqrt{10}</annotation></semantics></math></p>
+    <p>Число 11 и слагаемое <math><semantics><mrow><mn>2</mn><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{10}</annotation></semantics></math> не подобны, поэтому сумма остаётся суммой.</p>
+    <p>Ответ: В. <math><semantics><mrow><mn>11</mn><mo>+</mo><mn>2</mn><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">11+2\sqrt{10}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 162
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'simplify-sum-factor-out'

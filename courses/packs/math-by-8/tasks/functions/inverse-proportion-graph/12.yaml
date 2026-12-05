@@ -1,0 +1,59 @@
+status: active
+question:
+  text: |
+    Точка (−6; 7) лежит на гиперболе y = k/x. Найди k.
+  html: |
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mtext> </mtext><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-6;\ 7)</annotation></semantics></math> лежит на гиперболе <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{k}{x}</annotation></semantics></math>. Найди <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        42
+    - id: 2
+      text: >-
+        −7/6
+    - id: 3
+      text: >-
+        1
+    - id: 4
+      text: >-
+        −6/7
+    - id: 5
+      text: >-
+        −42
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Вспомни, чему равно произведение координат любой точки графика этой функции.
+explanation:
+  text: |
+    Точка лежит на гиперболе, поэтому k равно произведению её координат:
+
+    k = xy = −6 · 7 = −42
+
+    Ответ: Д. k = −42.
+
+    Проверка: y = −42/(−6) = 7, это ордината точки.
+  html: |
+    <p>Точка лежит на гиперболе, поэтому <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> равно произведению её координат:</p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mi>x</mi><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">k=xy=-6\cdot7=-42</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">k=-42</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>42</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></mfrac></mstyle><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">y=\dfrac{-42}{-6}=7</annotation></semantics></math>, это ордината точки.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 12
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'k-from-point'

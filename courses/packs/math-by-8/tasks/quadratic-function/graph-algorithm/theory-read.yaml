@@ -1,0 +1,61 @@
+kind: theory
+status: active
+question:
+  text: |
+    Какая формула задаёт параболу на рисунке? Рассмотрим её вершину V и точку P на правой ветви.
+
+    На единичной сетке показана парабола с ветвями вверх. Её вершина V находится на четыре клетки левее начала координат и на одну клетку ниже. От точки P на правой ветви проведены пунктиры к отметке −1 на горизонтальной оси и к отметке 2 на вертикальной.
+
+    От точки P спустимся до горизонтальной оси и прочитаем абсциссу x = −1. По горизонтали дойдём от P до вертикальной оси и прочитаем ординату y = 2. Значит, при аргументе −1 значение функции равно 2.
+
+    Так же прочитаем координаты вершины V(−4; −1). Вершина задаёт сдвиг параболы, поэтому её формула имеет вид y = a(x + 4)² − 1.
+
+    Координаты точки P(−1; 2) связывает та же формула:
+
+    2 = a(−1 + 4)² − 1
+
+    2 = 9a − 1
+
+    9a = 2 + 1 = 3
+
+    a = 3/9 = 1/3
+
+    Искомая формула y = (1/3)(x + 4)² − 1. Коэффициент положителен, и на рисунке ветви направлены вверх. В вершине функция принимает наименьшее значение −1, а выше неё ветви проходят через каждый уровень y > −1.
+
+    Чтобы восстановить формулу по вершине и ещё одной точке:
+
+    1) Прочитай координаты вершины (h; k) и запиши y = a(x − h)² + k.
+
+    2) Подставь координаты другой точки и найди a.
+
+    Обрати внимание: в формуле при абсциссе вершины −4 в скобках нужно написать x + 4, чтобы квадрат в вершине равнялся нулю.
+
+    Запомни: вершина задаёт сдвиг, а любая другая точка параболы позволяет найти коэффициент при квадрате.
+  html: |
+    <p>Какая формула задаёт параболу на рисунке? Рассмотрим её вершину <math><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> и точку <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> на правой ветви.</p>
+    <p><img src="images/graph-algorithm-theory-read-question.png" alt="На единичной сетке показана парабола с ветвями вверх. Её вершина V находится на четыре клетки левее начала координат и на одну клетку ниже. От точки P на правой ветви проведены пунктиры к отметке −1 на горизонтальной оси и к отметке 2 на вертикальной."></p>
+    <p>От точки <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> спустимся до горизонтальной оси и прочитаем абсциссу <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math>. По горизонтали дойдём от <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> до вертикальной оси и прочитаем ординату <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=2</annotation></semantics></math>. Значит, при аргументе <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> значение функции равно <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
+    <p>Так же прочитаем координаты вершины <math><semantics><mrow><mi>V</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">V(-4;-1)</annotation></semantics></math>. Вершина задаёт сдвиг параболы, поэтому её формула имеет вид <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=a(x+4)^2-1</annotation></semantics></math>.</p>
+    <p>Координаты точки <math><semantics><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(-1;2)</annotation></semantics></math> связывает та же формула:</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2=a(-1+4)^2-1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mo>=</mo><mn>9</mn><mi>a</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2=9a-1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>9</mn><mi>a</mi><mo>=</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">9a=2+1=3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>9</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">a=\dfrac{3}{9}=\dfrac{1}{3}</annotation></semantics></math></p>
+    <p>Искомая формула <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=\dfrac{1}{3}(x+4)^2-1</annotation></semantics></math>. Коэффициент положителен, и на рисунке ветви направлены вверх. В вершине функция принимает наименьшее значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>, а выше неё ветви проходят через каждый уровень <math><semantics><mrow><mi>y</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y&gt;-1</annotation></semantics></math>.</p>
+    <p>Чтобы восстановить формулу по вершине и ещё одной точке:</p>
+    <p>1) Прочитай координаты вершины <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>h</mi><mo separator="true">;</mo><mi>k</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(h;k)</annotation></semantics></math> и запиши <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>h</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">y=a(x-h)^2+k</annotation></semantics></math>.</p>
+    <p>2) Подставь координаты другой точки и найди <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p>Обрати внимание: в формуле при абсциссе вершины <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math> в скобках нужно написать <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x+4</annotation></semantics></math>, чтобы квадрат в вершине равнялся нулю.</p>
+    <p>Запомни: вершина задаёт сдвиг, а любая другая точка параболы позволяет найти коэффициент при квадрате.</p>
+  images:
+  - file: images/graph-algorithm-theory-read-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+learning:
+  title: От графика к формуле
+  subject: math

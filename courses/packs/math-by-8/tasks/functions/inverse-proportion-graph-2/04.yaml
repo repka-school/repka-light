@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Выбери все верные утверждения о функции y = 7/x.
+  html: |
+    <p>Выбери все верные утверждения о функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{7}{x}</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Убывает при x < 0
+      correct: true
+    - id: 2
+      text: >-
+        Возрастает при x < 0
+    - id: 3
+      text: >-
+        Убывает на всей области определения
+    - id: 4
+      text: >-
+        Убывает при x > 0
+      correct: true
+    - id: 5
+      text: >-
+        Любое значение функции при x > 0 больше любого её значения при x < 0
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory
+  hint:
+    html: |
+      <p>Определи по знаку коэффициента, возрастает функция или убывает на каждом из промежутков <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>. Потом возьми два значения аргумента разных знаков и сравни значения функции.</p>
+    text: >-
+      Определи по знаку коэффициента, возрастает функция или убывает на каждом из промежутков x < 0 и x > 0. Потом возьми два значения аргумента разных знаков и сравни значения функции.
+explanation:
+  text: |
+    Коэффициент k = 7 положителен. Поэтому функция убывает на каждом из промежутков x < 0 и x > 0.
+
+    Значит, утверждения «убывает при x < 0» и «убывает при x > 0» верны, а «возрастает при x < 0» неверно.
+
+    Проверим, убывает ли функция на всей области определения. Возьмём аргументы разных знаков, x = −1 и x = 1:
+
+    y = 7/(−1) = −7
+
+    y = 7/1 = 7
+
+    Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Гипербола y = 7/x, ветви в I и III четвертях. Цветом отмечены и подписаны точка (−1; −7) на ветви в III четверти и точка (1; 7) на ветви в I четверти.
+
+    Аргумент увеличился с −1 до 1, и значение увеличилось с −7 до 7. Точки лежат на разных ветвях, и на всей области определения функция не убывает: это утверждение неверно.
+
+    При x > 0 значения функции положительны, при x < 0 — отрицательны. Любое положительное число больше любого отрицательного, поэтому утверждение Д верно.
+
+    Ответ: А, Г, Д. Функция убывает на каждом из двух промежутков. Любое её значение при x > 0 больше любого её значения при x < 0.
+  html: |
+    <p>Коэффициент <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">k=7</annotation></semantics></math> положителен. Поэтому функция убывает на каждом из промежутков <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>.</p>
+    <p>Значит, утверждения «убывает при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>» и «убывает при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>» верны, а «возрастает при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>» неверно.</p>
+    <p>Проверим, убывает ли функция на всей области определения. Возьмём аргументы разных знаков, <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">y=\dfrac{7}{-1}=-7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>1</mn></mfrac></mstyle><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">y=\dfrac{7}{1}=7</annotation></semantics></math></p>
+    <p><img src="images/inverse-proportion-graph-2-04-solution.png" alt="Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Гипербола y = 7/x, ветви в I и III четвертях. Цветом отмечены и подписаны точка (−1; −7) на ветви в III четверти и точка (1; 7) на ветви в I четверти."></p>
+    <p>Аргумент увеличился с <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> до <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, и значение увеличилось с <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math> до <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>. Точки лежат на разных ветвях, и на всей области определения функция не убывает: это утверждение неверно.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> значения функции положительны, при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> — отрицательны. Любое положительное число больше любого отрицательного, поэтому утверждение Д верно.</p>
+    <p>Ответ: А, Г, Д. Функция убывает на каждом из двух промежутков. Любое её значение при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> больше любого её значения при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>.</p>
+  images:
+    - file: images/inverse-proportion-graph-2-04-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 20
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'monotonicity'

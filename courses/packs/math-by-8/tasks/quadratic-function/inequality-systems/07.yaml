@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Даны функции f(x) = (x + 5)(x − 2) и g(x) = (8 − x)(x + 1). При каких x значения обеих функций положительны?
+  html: <p>Даны функции <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x)=(x+5)(x-2)</annotation></semantics></math> и <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">g(x)=(8-x)(x+1)</annotation></semantics></math>. При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значения обеих функций положительны?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−1; 8)
+  - id: 2
+    text: x ∈ [2; 8]
+  - id: 3
+    text: x ∈ (−1; 2)
+  - id: 4
+    text: x ∈ (−∞; −5) ∪ (2; +∞)
+  - id: 5
+    text: x ∈ (2; 8)
+    correct: true
+explanation:
+  text: |
+    Найдём, где обе параболы выше оси Ox.
+
+    Ветви первой параболы направлены вверх. График выше оси слева от −5 и справа от 2:
+
+    f(x) > 0 при x ∈ (−∞; −5) ∪ (2; +∞).
+
+    У второй параболы ветви направлены вниз. Она выше оси между нулями −1 и 8:
+
+    g(x) > 0 при x ∈ (−1; 8).
+
+    На трёх осях отмечены решения: I — (−∞; −5) и (2; +∞), II — (−1; 8), двойная штриховка — (2; 8). Все концы пустые.
+
+    Двойная штриховка показывает, что x ∈ (2; 8).
+
+    Ответ: Д. x ∈ (2; 8).
+
+    Проверка: при x = 3 имеем f(3) = 8 · 1 = 8 и g(3) = 5 · 4 = 20. На границах f(2) = 7 · 0 = 0 и g(8) = 0 · 9 = 0.
+  html: '<p>Найдём, где обе параболы выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>.</p>
+
+    <p>Ветви первой параболы направлены вверх. График выше оси слева от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> и справа от <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>:</p>
+
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)&gt;0</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;-5)\cup(2;+\infty)</annotation></semantics></math>.</p>
+
+    <p>У второй параболы ветви направлены вниз. Она выше оси между нулями <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> и <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>:</p>
+
+    <p><math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">g(x)&gt;0</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-1;8)</annotation></semantics></math>.</p>
+
+    <p><img src="images/inequality-systems-07-solution.png" alt="На трёх осях отмечены решения: I — (−∞; −5) и (2; +∞), II — (−1; 8), двойная штриховка — (2; 8). Все концы пустые."></p>
+
+    <p>Двойная штриховка показывает, что <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(2;8)</annotation></semantics></math>.</p>
+
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(2;8)</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> имеем <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>8</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">f(3)=8\cdot1=8</annotation></semantics></math> и <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">g(3)=5\cdot4=20</annotation></semantics></math>. На границах <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(2)=7\cdot0=0</annotation></semantics></math> и <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">g(8)=0\cdot9=0</annotation></semantics></math>.</p>'
+  images:
+  - file: images/inequality-systems-07-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems:theory-signs
+  hint:
+    text: Отметь, где каждая парабола лежит выше оси абсцисс.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems
+    type: joint-function-signs
+  number: 192

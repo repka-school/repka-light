@@ -1,0 +1,45 @@
+kind: theory
+status: active
+question:
+  text: |
+    На полку длиной 93 см ставят вплотную коробки шириной 7 см. Ряд должен занять больше 87 см. Сколько коробок можно поставить?
+
+    Если взять 13 коробок, они займут 13 · 7 = 91 см. Ряд поместится на полке и будет достаточно длинным. Как узнать, есть ли другие ответы?
+
+    Каждое ограничение на одну и ту же величину даёт неравенство. Когда ограничения действуют одновременно, эти неравенства образуют систему.
+
+    Чтобы решить такую задачу:
+
+    1) Выбери неизвестную величину. Обозначим число коробок буквой x. Длина ряда равна 7x см.
+
+    2) Запиши каждое ограничение. Ряд должен быть длиннее 87 см и помещаться на полке: 7x > 87 и 7x ≤ 93
+
+    3) Найди общие решения. Длина ряда растёт с числом коробок. При 12 коробках она ещё мала: 12 · 7 = 84 см. При 14 уже велика: 14 · 7 = 98 см.
+
+    4) Учти смысл неизвестной. Между 12 и 14 только одно целое число. Подходят только 13 коробок.
+
+    Обрати внимание: если неизвестна длина стороны, её значения должны быть положительными. В задаче о треугольнике есть ещё одно ограничение: сумма любых двух сторон больше третьей. Например, при основании b и равных боковых сторонах a нужно 2a > b.
+
+    Запомни: ответ текстовой задачи составляют те решения системы, которые подходят по смыслу.
+  html: |
+    <p>На полку длиной 93 см ставят вплотную коробки шириной 7 см. Ряд должен занять больше 87 см. Сколько коробок можно поставить?</p>
+    <p>Если взять 13 коробок, они займут <math><semantics><mrow><mn>13</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>91</mn></mrow><annotation encoding="application/x-tex">13\cdot7=91</annotation></semantics></math> см. Ряд поместится на полке и будет достаточно длинным. Как узнать, есть ли другие ответы?</p>
+    <p>Каждое ограничение на одну и ту же величину даёт неравенство. Когда ограничения действуют одновременно, эти неравенства образуют систему.</p>
+    <p>Чтобы решить такую задачу:</p>
+    <p>1) Выбери неизвестную величину. Обозначим число коробок буквой <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Длина ряда равна <math><semantics><mrow><mn>7</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">7x</annotation></semantics></math> см.</p>
+    <p>2) Запиши каждое ограничение. Ряд должен быть длиннее 87 см и помещаться на полке: <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>7</mn><mi>x</mi><mo>&gt;</mo><mn>87</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>7</mn><mi>x</mi><mo>≤</mo><mn>93</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}7x&gt;87\\7x\le93\end{cases}</annotation></semantics></math></p>
+    <p>3) Найди общие решения. Длина ряда растёт с числом коробок. При 12 коробках она ещё мала: <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>84</mn></mrow><annotation encoding="application/x-tex">12\cdot7=84</annotation></semantics></math> см. При 14 уже велика: <math><semantics><mrow><mn>14</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>98</mn></mrow><annotation encoding="application/x-tex">14\cdot7=98</annotation></semantics></math> см.</p>
+    <p>4) Учти смысл неизвестной. Между 12 и 14 только одно целое число. Подходят только 13 коробок.</p>
+    <p>Обрати внимание: если неизвестна длина стороны, её значения должны быть положительными. В задаче о треугольнике есть ещё одно ограничение: сумма любых двух сторон больше третьей. Например, при основании <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> и равных боковых сторонах <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> нужно <math><semantics><mrow><mn>2</mn><mi>a</mi><mo>&gt;</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">2a&gt;b</annotation></semantics></math>.</p>
+    <p>Запомни: ответ текстовой задачи составляют те решения системы, которые подходят по смыслу.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+learning:
+  subject: math
+  title: Задача, которая приводит к системе
+  prerequisites:
+  - math-by-8:roots:linear-inequality-systems-3:theory

@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    При каком значении аргумента функция y = 15/x принимает значение −2 1/4?
+  html: |
+    <p>При каком значении аргумента функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>15</mn><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{15}{x}</annotation></semantics></math> принимает значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">-2\frac{1}{4}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −20
+    - id: 2
+      text: >-
+        6 2/3
+    - id: 3
+      text: >-
+        −6 2/3
+      correct: true
+    - id: 4
+      text: >-
+        −33 3/4
+    - id: 5
+      text: >-
+        −3/20
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Подставь данное значение вместо y и найди x как неизвестный делитель. Смешанное число сначала запиши неправильной дробью.
+explanation:
+  text: |
+    Подставим значение функции вместо y:
+
+    15/x = −2 1/4
+
+    Неизвестный делитель равен делимому, делённому на частное:
+
+    x = 15 : (−2 1/4) =
+
+    Запишем смешанное число неправильной дробью:
+
+    = 15 : (−9/4) =
+
+    = 15 · (−4/9) = −60/9 =
+
+    = −20/3 = −6 2/3
+
+    Ответ: В. −6 2/3.
+
+    Проверка: 15 : (−20/3) = −(15 · 3)/20 =
+
+    = −45/20 = −9/4 = −2 1/4
+  html: |
+    <p>Подставим значение функции вместо <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>15</mn><mi>x</mi></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{15}{x}=-2\dfrac{1}{4}</annotation></semantics></math></p>
+    <p>Неизвестный делитель равен делимому, делённому на частное:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>15</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">x=15:\left(-2\dfrac{1}{4}\right)=</annotation></semantics></math></p>
+    <p>Запишем смешанное число неправильной дробью:</p>
+    <p><math><semantics><mrow><mo>=</mo><mn>15</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>4</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=15:\left(-\dfrac{9}{4}\right)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>15</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>9</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>60</mn><mn>9</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=15\cdot\left(-\dfrac{4}{9}\right)=-\dfrac{60}{9}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=-\dfrac{20}{3}=-6\dfrac{2}{3}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">-6\frac{2}{3}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>15</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mn>3</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><mo>⋅</mo><mn>3</mn></mrow><mn>20</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">15:\left(-\dfrac{20}{3}\right)=-\dfrac{15\cdot3}{20}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>45</mn><mn>20</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=-\dfrac{45}{20}=-\dfrac{9}{4}=-2\dfrac{1}{4}</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 6
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'argument-for-value'

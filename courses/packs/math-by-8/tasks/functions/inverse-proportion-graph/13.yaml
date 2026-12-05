@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Функция y = k/x при x = 0,8 принимает значение −1,5. Найди её значение при x = −1,6.
+  html: |
+    <p>Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{k}{x}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0,8</mn></mrow><annotation encoding="application/x-tex">x=0{,}8</annotation></semantics></math> принимает значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">-1{,}5</annotation></semantics></math>. Найди её значение при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">x=-1{,}6</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,75
+      correct: true
+    - id: 2
+      text: >-
+        3
+    - id: 3
+      text: >-
+        −1,2
+    - id: 4
+      text: >-
+        −0,75
+    - id: 5
+      text: >-
+        1,92
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Сначала найди коэффициент функции по известной паре значений аргумента и функции.
+explanation:
+  text: |
+    Точка (0,8; −1,5) лежит на графике, поэтому k равно произведению её координат:
+
+    k = 0,8 · (−1,5) = −1,2
+
+    Функция задана формулой y = −1,2/x. Подставим x = −1,6:
+
+    y = −1,2/(−1,6) = 1,2/1,6 =
+
+    = 12/16 = 3/4 = 0,75
+
+    Ответ: А. 0,75.
+
+    Проверка: −1,6 · 0,75 = −1,2, произведение координат то же, что у данной точки.
+  html: |
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,8</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>1,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0{,}8;\ -1{,}5)</annotation></semantics></math> лежит на графике, поэтому <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> равно произведению её координат:</p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mn>0,8</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,2</mn></mrow><annotation encoding="application/x-tex">k=0{,}8\cdot(-1{,}5)=-1{,}2</annotation></semantics></math></p>
+    <p>Функция задана формулой <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1,2</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{1{,}2}{x}</annotation></semantics></math>. Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">x=-1{,}6</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1,2</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1,6</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1,2</mn><mn>1,6</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">y=-\dfrac{1{,}2}{-1{,}6}=\dfrac{1{,}2}{1{,}6}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12</mn><mn>16</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>0,75</mn></mrow><annotation encoding="application/x-tex">=\dfrac{12}{16}=\dfrac{3}{4}=0{,}75</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mn>0,75</mn><annotation encoding="application/x-tex">0{,}75</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn><mo>⋅</mo><mn>0,75</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,2</mn></mrow><annotation encoding="application/x-tex">-1{,}6\cdot0{,}75=-1{,}2</annotation></semantics></math>, произведение координат то же, что у данной точки.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 13
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'k-from-point'

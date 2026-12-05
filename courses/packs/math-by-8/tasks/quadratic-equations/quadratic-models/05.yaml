@@ -1,0 +1,98 @@
+status: active
+question:
+  text: |
+    На координатной прямой две отметки лежат левее нуля. Между ними 11 единиц. Квадраты координат этих отметок дают в сумме 325. Какие числа отмечены?
+
+    Координатная прямая с отмеченным нулём. Левее нуля две отметки, расстояние между ними 11.
+  html: |
+    <p>На координатной прямой две отметки лежат левее нуля. Между ними 11 единиц. Квадраты координат этих отметок дают в сумме 325. Какие числа отмечены?</p>
+    <p><img src="images/quadratic-models-number-line-question.png" alt="Координатная прямая с отмеченным нулём. Левее нуля две отметки, расстояние между ними 11."></p>
+  images:
+  - file: images/quadratic-models-number-line-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      6 и 17
+  - id: 2
+    text: >-
+      −17 и 6
+  - id: 3
+    text: >-
+      −28 и −17
+  - id: 4
+    text: >-
+      −17 и −6
+    correct: true
+  - id: 5
+    text: >-
+      −11 и −6
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models:theory
+  hint:
+    text: |-
+      Если левая отметка имеет координату x, какое выражение задаёт координату правой?
+explanation:
+  text: |
+    Пусть координата левой отметки равна x. Тогда координата правой x + 11.
+
+    Та же прямая: левая отметка подписана x, правая — x + 11, между ними 11.
+
+    По условию сумма квадратов координат равна 325:
+
+    x² + (x + 11)² = 325
+
+    x² + x² + 22x + 121 = 325
+
+    2x² + 22x − 204 = 0
+
+    Разделим обе части на 2: x² + 11x − 102 = 0
+
+    D = 11² − 4 · 1 · (−102) =
+
+    = 121 + 408 = 529 = 23²
+
+    x₁ = (−11 − 23)/2 = −17
+
+    x₂ = (−11 + 23)/2 = 6
+
+    Отметки лежат левее нуля, поэтому x₂ = 6 не подходит. Правая отметка: −17 + 11 = −6, она тоже левее нуля.
+
+    Ответ: Г. −17 и −6.
+
+    Проверка: −6 − (−17) = 11, (−17)² + (−6)² = 289 + 36 = 325.
+  html: |
+    <p>Пусть координата левой отметки равна <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Тогда координата правой <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x+11</annotation></semantics></math>.</p>
+    <p><img src="images/quadratic-models-number-line-solution.png" alt="Та же прямая: левая отметка подписана x, правая — x + 11, между ними 11."></p>
+    <p>По условию сумма квадратов координат равна 325:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>325</mn></mrow><annotation encoding="application/x-tex">x^2+(x+11)^2=325</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>22</mn><mi>x</mi><mo>+</mo><mn>121</mn><mo>=</mo><mn>325</mn></mrow><annotation encoding="application/x-tex">x^2+x^2+22x+121=325</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>22</mn><mi>x</mi><mo>−</mo><mn>204</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2+22x-204=0</annotation></semantics></math></p>
+    <p>Разделим обе части на 2: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>11</mn><mi>x</mi><mo>−</mo><mn>102</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+11x-102=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>11</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>102</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=11^2-4\cdot1\cdot(-102)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>121</mn><mo>+</mo><mn>408</mn><mo>=</mo><mn>529</mn><mo>=</mo><msup><mn>23</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=121+408=529=23^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>11</mn><mo>−</mo><mn>23</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-11-23}{2}=-17</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>11</mn><mo>+</mo><mn>23</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-11+23}{2}=6</annotation></semantics></math></p>
+    <p>Отметки лежат левее нуля, поэтому <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_2=6</annotation></semantics></math> не подходит. Правая отметка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo>+</mo><mn>11</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-17+11=-6</annotation></semantics></math>, она тоже левее нуля.</p>
+    <p>Ответ: Г. −17 и −6.</p>
+    <p>Проверка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">-6-(-17)=11</annotation></semantics></math>, <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>289</mn><mo>+</mo><mn>36</mn><mo>=</mo><mn>325</mn></mrow><annotation encoding="application/x-tex">(-17)^2+(-6)^2=289+36=325</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-models-number-line-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 117
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+    type: linear-relation-square-sum

@@ -1,0 +1,61 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Внесём множитель под знак корня в выражении m√17.
+
+    Если m ≥ 0, то m — корень из своего квадрата: m = √(m²). Поэтому множитель вносим как есть:
+
+    m√17 = √(m²) · √17 = √(17m²)
+
+    Если m < 0, то m не равно √(m²): корень не бывает отрицательным. Зато число −m положительно, и m = −(−m). Минус оставляем перед корнем, а под корень вносим противоположное число −m:
+
+    m√17 = −(−m)√17 =
+
+    = −√((−m)² · 17) = −√(17m²)
+
+    Здесь (−m)² = m²: квадраты противоположных чисел равны.
+
+    Значит, формулы b√a = √(b²a) при b ≥ 0 и b√a = −√(b²a) при b < 0 верны и тогда, когда множитель b — буква или выражение с буквой. Какую из них брать, решает знак множителя.
+
+    Множитель-двучлен. Знак двучлена берём из условия. Внесём множитель под знак корня в выражении (c + 4)√19, если c < −4. Из c < −4 следует c + 4 < 0, поэтому минус остаётся перед корнем:
+
+    (c + 4)√19 = −√((c + 4)² · 19) =
+
+    = −√(19(c + 4)²)
+
+    Иногда знак множителя можно узнать из самого выражения: под корнем должно стоять неотрицательное число. В выражении w√(−21w) корень имеет смысл, только если −21w ≥ 0, то есть w ≤ 0. При w = 0 выражение равно нулю, а при w < 0 множитель отрицателен, и минус остаётся перед корнем:
+
+    w√(−21w) = −√(w² · (−21w)) =
+
+    = −√(−21w³)
+
+    Обрати внимание: после внесения знак выражения не меняется. При m < 0 выражение m√17 отрицательно, и −√(17m²) тоже отрицательно. Если у тебя вышло неотрицательное выражение, минус потерян.
+
+    Запомни: если знак множителя неизвестен, проверь, следует ли он из условия на подкоренное выражение. Если знак по-прежнему неизвестен, разбери два случая — как для m√17.
+  html: |
+    <p>Задача. Внесём множитель под знак корня в выражении <math><semantics><mrow><mi>m</mi><msqrt><mn>17</mn></msqrt></mrow><annotation encoding="application/x-tex">m\sqrt{17}</annotation></semantics></math>.</p>
+    <p>Если <math><semantics><mrow><mi>m</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m\ge0</annotation></semantics></math>, то <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> — корень из своего квадрата: <math><semantics><mrow><mi>m</mi><mo>=</mo><msqrt><msup><mi>m</mi><mn>2</mn></msup></msqrt></mrow><annotation encoding="application/x-tex">m=\sqrt{m^2}</annotation></semantics></math>. Поэтому множитель вносим как есть:</p>
+    <p><math><semantics><mrow><mi>m</mi><msqrt><mn>17</mn></msqrt><mo>=</mo><msqrt><msup><mi>m</mi><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mn>17</mn></msqrt><mo>=</mo><msqrt><mrow><mn>17</mn><msup><mi>m</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">m\sqrt{17}=\sqrt{m^2}\cdot\sqrt{17}=\sqrt{17m^2}</annotation></semantics></math></p>
+    <p>Если <math><semantics><mrow><mi>m</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m&lt;0</annotation></semantics></math>, то <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> не равно <math><semantics><msqrt><msup><mi>m</mi><mn>2</mn></msup></msqrt><annotation encoding="application/x-tex">\sqrt{m^2}</annotation></semantics></math>: корень не бывает отрицательным. Зато число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">-m</annotation></semantics></math> положительно, и <math><semantics><mrow><mi>m</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">m=-(-m)</annotation></semantics></math>. Минус оставляем перед корнем, а под корень вносим противоположное число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">-m</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>m</mi><msqrt><mn>17</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>17</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">m\sqrt{17}=-(-m)\sqrt{17}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mn>17</mn></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>17</mn><msup><mi>m</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{(-m)^2\cdot17}=-\sqrt{17m^2}</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>m</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-m)^2=m^2</annotation></semantics></math>: квадраты противоположных чисел равны.</p>
+    <p>Значит, формулы <math><semantics><mrow><mi>b</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mi>a</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">b\sqrt{a}=\sqrt{b^2a}</annotation></semantics></math> при <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mi>a</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">b\sqrt{a}=-\sqrt{b^2a}</annotation></semantics></math> при <math><semantics><mrow><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&lt;0</annotation></semantics></math> верны и тогда, когда множитель <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> — буква или выражение с буквой. Какую из них брать, решает знак множителя.</p>
+    <p>Множитель-двучлен. Знак двучлена берём из условия. Внесём множитель под знак корня в выражении <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">(c+4)\sqrt{19}</annotation></semantics></math>, если <math><semantics><mrow><mi>c</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">c&lt;-4</annotation></semantics></math>. Из <math><semantics><mrow><mi>c</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">c&lt;-4</annotation></semantics></math> следует <math><semantics><mrow><mi>c</mi><mo>+</mo><mn>4</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c+4&lt;0</annotation></semantics></math>, поэтому минус остаётся перед корнем:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>19</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mn>19</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(c+4)\sqrt{19}=-\sqrt{(c+4)^2\cdot19}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>19</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{19(c+4)^2}</annotation></semantics></math></p>
+    <p>Иногда знак множителя можно узнать из самого выражения: под корнем должно стоять неотрицательное число. В выражении <math><semantics><mrow><mi>w</mi><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>21</mn><mi>w</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">w\sqrt{-21w}</annotation></semantics></math> корень имеет смысл, только если <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>21</mn><mi>w</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-21w\ge0</annotation></semantics></math>, то есть <math><semantics><mrow><mi>w</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w\le0</annotation></semantics></math>. При <math><semantics><mrow><mi>w</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w=0</annotation></semantics></math> выражение равно нулю, а при <math><semantics><mrow><mi>w</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w&lt;0</annotation></semantics></math> множитель отрицателен, и минус остаётся перед корнем:</p>
+    <p><math><semantics><mrow><mi>w</mi><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>21</mn><mi>w</mi></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><msup><mi>w</mi><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn><mi>w</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">w\sqrt{-21w}=-\sqrt{w^2\cdot(-21w)}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>21</mn><msup><mi>w</mi><mn>3</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{-21w^3}</annotation></semantics></math></p>
+    <p>Обрати внимание: после внесения знак выражения не меняется. При <math><semantics><mrow><mi>m</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m&lt;0</annotation></semantics></math> выражение <math><semantics><mrow><mi>m</mi><msqrt><mn>17</mn></msqrt></mrow><annotation encoding="application/x-tex">m\sqrt{17}</annotation></semantics></math> отрицательно, и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>17</mn><msup><mi>m</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{17m^2}</annotation></semantics></math> тоже отрицательно. Если у тебя вышло неотрицательное выражение, минус потерян.</p>
+    <p>Запомни: если знак множителя неизвестен, проверь, следует ли он из условия на подкоренное выражение. Если знак по-прежнему неизвестен, разбери два случая — как для <math><semantics><mrow><mi>m</mi><msqrt><mn>17</mn></msqrt></mrow><annotation encoding="application/x-tex">m\sqrt{17}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+learning:
+  title: Буквенный множитель и его знак
+  subject: math

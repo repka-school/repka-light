@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    При каких значениях b верно равенство √(5b²) = −b√5?
+  html: |
+    <p>При каких значениях <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> верно равенство <math><semantics><mrow><msqrt><mrow><mn>5</mn><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>b</mi><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{5b^2}=-b\sqrt{5}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        При любом b
+    - id: 2
+      text: >-
+        При b ≥ 0
+    - id: 3
+      text: >-
+        При b ≤ 0
+      correct: true
+    - id: 4
+      text: >-
+        Только при b = 0
+    - id: 5
+      text: >-
+        Ни при каком b
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Вынеси множитель за знак корня в левой части и сравни то, что получилось, с правой частью.
+explanation:
+  text: |
+    Вынесем множитель за знак корня в левой части. Из квадрата буквы выносится её модуль:
+
+    √(5b²) = √(b²) · √5 = |b|√5
+
+    Разделим обе части равенства |b|√5 = −b√5 на положительное число √5:
+
+    |b| = −b
+
+    Модуль числа равен противоположному числу, когда число неположительно, поэтому |b| = −b при b ≤ 0.
+
+    Ответ: В. При b ≤ 0.
+
+    Ошибки в других вариантах.
+
+    А: равенство верно не при любом b. При b = 1 левая часть равна √(5 · 1²) = √5, а правая равна −1 · √5 = −√5.
+
+    Б: при положительном b левая часть положительна, а правая отрицательна. Условие b ≥ 0 подошло бы к другому равенству: √(5b²) = b√5.
+
+    Г: число 0 подходит, но не только оно. При b = −1 левая часть равна √(5 · (−1)²) = √5, и правая равна −(−1) · √5 = √5.
+
+    Д: равенство верно, например, при b = 0: левая часть равна √(5 · 0²) = 0, и правая равна −0 · √5 = 0.
+  html: |
+    <p>Вынесем множитель за знак корня в левой части. Из квадрата буквы выносится её модуль:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>5</mn><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><msup><mi>b</mi><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mn>5</mn></msqrt><mo>=</mo><mi>|</mi><mi>b</mi><mi>|</mi><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{5b^2}=\sqrt{b^2}\cdot\sqrt{5}=|b|\sqrt{5}</annotation></semantics></math></p>
+    <p>Разделим обе части равенства <math><semantics><mrow><mi>|</mi><mi>b</mi><mi>|</mi><msqrt><mn>5</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>b</mi><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">|b|\sqrt{5}=-b\sqrt{5}</annotation></semantics></math> на положительное число <math><semantics><msqrt><mn>5</mn></msqrt><annotation encoding="application/x-tex">\sqrt{5}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>|</mi><mi>b</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">|b|=-b</annotation></semantics></math></p>
+    <p>Модуль числа равен противоположному числу, когда число неположительно, поэтому <math><semantics><mrow><mi>|</mi><mi>b</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">|b|=-b</annotation></semantics></math> при <math><semantics><mrow><mi>b</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\le0</annotation></semantics></math>.</p>
+    <p>Ответ: В. При <math><semantics><mrow><mi>b</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\le0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: равенство верно не при любом <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>. При <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b=1</annotation></semantics></math> левая часть равна <math><semantics><mrow><msqrt><mrow><mn>5</mn><mo>⋅</mo><msup><mn>1</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{5\cdot1^2}=\sqrt{5}</annotation></semantics></math>, а правая равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>⋅</mo><msqrt><mn>5</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">-1\cdot\sqrt{5}=-\sqrt{5}</annotation></semantics></math>.</p>
+    <p>Б: при положительном <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> левая часть положительна, а правая отрицательна. Условие <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> подошло бы к другому равенству: <math><semantics><mrow><msqrt><mrow><mn>5</mn><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mi>b</mi><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{5b^2}=b\sqrt{5}</annotation></semantics></math>.</p>
+    <p>Г: число 0 подходит, но не только оно. При <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b=-1</annotation></semantics></math> левая часть равна <math><semantics><mrow><msqrt><mrow><mn>5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{5\cdot(-1)^2}=\sqrt{5}</annotation></semantics></math>, и правая равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msqrt><mn>5</mn></msqrt><mo>=</mo><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">-(-1)\cdot\sqrt{5}=\sqrt{5}</annotation></semantics></math>.</p>
+    <p>Д: равенство верно, например, при <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>: левая часть равна <math><semantics><mrow><msqrt><mrow><mn>5</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{5\cdot0^2}=0</annotation></semantics></math>, и правая равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0</mn><mo>⋅</mo><msqrt><mn>5</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-0\cdot\sqrt{5}=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 136
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'when-equality-holds'

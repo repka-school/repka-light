@@ -1,0 +1,110 @@
+status: active
+question:
+  text: |
+    Существует ли выпуклый многоугольник, все углы которого равны 72°?
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Да, у него 3 стороны
+    - id: 2
+      text: >-
+        Да, у него 4 стороны
+    - id: 3
+      text: >-
+        Да, у него 5 сторон
+    - id: 4
+      text: >-
+        Да, у него 10 сторон
+    - id: 5
+      text: >-
+        Нет, такого многоугольника не существует
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+  - subject: math
+    concept: linear-equations
+learning:
+  hint:
+    text: >-
+      Запиши сумму углов многоугольника двумя способами — по формуле и как сумму n равных углов — и приравняй их. Многоугольник существует, только если из этого равенства получится натуральное n.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory
+explanation:
+  text: |
+    Обозначим число сторон буквой n и запишем сумму углов многоугольника двумя способами.
+
+    По формуле суммы углов выпуклого n-угольника она равна 180° · (n − 2).
+
+    У многоугольника n углов, каждый равен 72°, поэтому их сумма равна 72° · n.
+
+    Приравняем два выражения:
+
+    180° · (n − 2) = 72° · n
+
+    180° · n − 360° = 72° · n
+
+    180° · n − 72° · n = 360°
+
+    108° · n = 360°
+
+    Разделим обе части на 108°:
+
+    n = 360° : 108° = 360/108
+
+    Числитель и знаменатель делятся на 36:
+
+    n = (36 · 10)/(36 · 3)
+
+    n = 10/3
+
+    n = 3 1/3
+
+    Число сторон многоугольника — натуральное число, а 3 1/3 лежит между 3 и 4. Значит, выпуклого многоугольника, у которого все углы равны 72°, не существует.
+
+    Ответ: Д. Нет, такого многоугольника не существует.
+
+    Ошибки в других вариантах.
+
+    А: число 3 1/3 округлили вниз. Но у треугольника сумма углов равна 180°, а три угла по 72° дают 72° · 3 = 216°.
+
+    Б: число 3 1/3 округлили вверх. Но у четырёхугольника сумма углов равна 180° · (4 − 2) = 360°, а четыре угла по 72° дают 72° · 4 = 288°.
+
+    В: 360° разделили на 72°, как будто сумма углов любого многоугольника равна 360°. Но у пятиугольника сумма углов равна 180° · (5 − 2) = 540°, а пять углов по 72° дают 72° · 5 = 360°.
+
+    Г: из дроби 10/3 взяли только числитель. Но у десятиугольника сумма углов равна 180° · (10 − 2) = 1440°, а десять углов по 72° дают 72° · 10 = 720°.
+  html: |
+    <p>Обозначим число сторон буквой <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> и запишем сумму углов многоугольника двумя способами.</p>
+    <p>По формуле суммы углов выпуклого <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольника она равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)</annotation></semantics></math>.</p>
+    <p>У многоугольника <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> углов, каждый равен 72°, поэтому их сумма равна <math><semantics><mrow><msup><mn>72</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">72^\circ\cdot n</annotation></semantics></math>.</p>
+    <p>Приравняем два выражения:</p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>72</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)=72^\circ\cdot n</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi><mo>−</mo><msup><mn>360</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>72</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">180^\circ\cdot n-360^\circ=72^\circ\cdot n</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi><mo>−</mo><msup><mn>72</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot n-72^\circ\cdot n=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>108</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">108^\circ\cdot n=360^\circ</annotation></semantics></math></p>
+    <p>Разделим обе части на 108°:</p>
+    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msup><mn>108</mn><mo>∘</mo></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>360</mn><mn>108</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">n=360^\circ:108^\circ=\dfrac{360}{108}</annotation></semantics></math></p>
+    <p>Числитель и знаменатель делятся на 36:</p>
+    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>36</mn><mo>⋅</mo><mn>10</mn></mrow><mrow><mn>36</mn><mo>⋅</mo><mn>3</mn></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">n=\dfrac{36\cdot10}{36\cdot3}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">n=\dfrac{10}{3}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">n=3\dfrac{1}{3}</annotation></semantics></math></p>
+    <p>Число сторон многоугольника — натуральное число, а <math><semantics><mrow><mn>3</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">3\dfrac{1}{3}</annotation></semantics></math> лежит между 3 и 4. Значит, выпуклого многоугольника, у которого все углы равны 72°, не существует.</p>
+    <p>Ответ: Д. Нет, такого многоугольника не существует.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: число <math><semantics><mrow><mn>3</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">3\dfrac{1}{3}</annotation></semantics></math> округлили вниз. Но у треугольника сумма углов равна 180°, а три угла по 72° дают <math><semantics><mrow><msup><mn>72</mn><mo>∘</mo></msup><mo>⋅</mo><mn>3</mn><mo>=</mo><msup><mn>216</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">72^\circ\cdot3=216^\circ</annotation></semantics></math>.</p>
+    <p>Б: число <math><semantics><mrow><mn>3</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">3\dfrac{1}{3}</annotation></semantics></math> округлили вверх. Но у четырёхугольника сумма углов равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(4-2)=360^\circ</annotation></semantics></math>, а четыре угла по 72° дают <math><semantics><mrow><msup><mn>72</mn><mo>∘</mo></msup><mo>⋅</mo><mn>4</mn><mo>=</mo><msup><mn>288</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">72^\circ\cdot4=288^\circ</annotation></semantics></math>.</p>
+    <p>В: 360° разделили на 72°, как будто сумма углов любого многоугольника равна 360°. Но у пятиугольника сумма углов равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>540</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(5-2)=540^\circ</annotation></semantics></math>, а пять углов по 72° дают <math><semantics><mrow><msup><mn>72</mn><mo>∘</mo></msup><mo>⋅</mo><mn>5</mn><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">72^\circ\cdot5=360^\circ</annotation></semantics></math>.</p>
+    <p>Г: из дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>3</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{10}{3}</annotation></semantics></math> взяли только числитель. Но у десятиугольника сумма углов равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>1440</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(10-2)=1440^\circ</annotation></semantics></math>, а десять углов по 72° дают <math><semantics><mrow><msup><mn>72</mn><mo>∘</mo></msup><mo>⋅</mo><mn>10</mn><mo>=</mo><msup><mn>720</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">72^\circ\cdot10=720^\circ</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 7
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'equiangular-sides'

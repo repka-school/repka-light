@@ -1,0 +1,73 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Построим график функции y = x² по точкам.
+
+    Найдём значения функции при нескольких значениях x. Противоположные числа имеют один и тот же квадрат, поэтому в каждой строке таблицы два значения аргумента:
+
+    x | −x | y = x²
+    0,5 | −0,5 | 0,25
+    1 | −1 | 1
+    1,5 | −1,5 | 2,25
+    2 | −2 | 4
+
+    При x = 0 значение функции y = 0.
+
+    Отметим эти точки на координатной плоскости и соединим их плавной линией.
+
+    Клетчатая координатная плоскость, клетка — единица. Отмечены точки (0; 0), (−0,5; 0,25), (0,5; 0,25), (−1; 1), (1; 1), (−1,5; 2,25), (1,5; 2,25), (−2; 4), (2; 4). Через них проходит плавная кривая y = x², её ветви уходят вверх.
+
+    Определение. График функции y = x² называется параболой.
+
+    Точка (0; 0) — вершина параболы. Ветви параболы направлены вверх.
+
+    Противоположным значениям аргумента отвечает одно значение функции: (−x)² = x². Поэтому точки (x; x²) и (−x; x²) симметричны относительно оси Oy, а ось Oy — ось симметрии параболы.
+
+    Квадрат любого числа неотрицателен, поэтому y ≥ 0 и парабола лежит не ниже оси Ox. Наименьшее значение функции равно 0, функция принимает его при x = 0.
+
+    Чтобы проверить, лежит ли точка на графике, подставим её абсциссу в формулу и сравним результат с ординатой. Точка (−2,2; 4,84) лежит на параболе:
+
+    (−2,2)² = 4,84
+
+    Точка (0,9; 1,8) на параболе не лежит:
+
+    0,9² = 0,81 ≠ 1,8
+
+    Обрати внимание: при x = −11 значение функции y = (−11)² = 121. Запись −11² означает −121: в ней в квадрат возводится только 11. Отрицательный аргумент подставляем в скобках.
+
+    Запомни: график функции y = x² — парабола с вершиной (0; 0), ветвями вверх и осью симметрии Oy.
+  html: |
+    <p>Задача. Построим график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math> по точкам.</p>
+    <p>Найдём значения функции при нескольких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Противоположные числа имеют один и тот же квадрат, поэтому в каждой строке таблицы два значения аргумента:</p>
+    <table>
+    <tr><th><math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th><th><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">-x</annotation></semantics></math></th><th><math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math></th></tr>
+    <tr><td><math><semantics><mn>0,5</mn><annotation encoding="application/x-tex">0{,}5</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">-0{,}5</annotation></semantics></math></td><td><math><semantics><mn>0,25</mn><annotation encoding="application/x-tex">0{,}25</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math></td><td><math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mn>1,5</mn><annotation encoding="application/x-tex">1{,}5</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">-1{,}5</annotation></semantics></math></td><td><math><semantics><mn>2,25</mn><annotation encoding="application/x-tex">2{,}25</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math></td><td><math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math></td></tr>
+    </table>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>.</p>
+    <p>Отметим эти точки на координатной плоскости и соединим их плавной линией.</p>
+    <p><img src="images/y-ax2-parabola-question.png" alt="Клетчатая координатная плоскость, клетка — единица. Отмечены точки (0; 0), (−0,5; 0,25), (0,5; 0,25), (−1; 1), (1; 1), (−1,5; 2,25), (1,5; 2,25), (−2; 4), (2; 4). Через них проходит плавная кривая y = x², её ветви уходят вверх."></p>
+    <p>Определение. График функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math> называется параболой.</p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,0)</annotation></semantics></math> — вершина параболы. Ветви параболы направлены вверх.</p>
+    <p>Противоположным значениям аргумента отвечает одно значение функции: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-x)^2=x^2</annotation></semantics></math>. Поэтому точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><msup><mi>x</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x;\,x^2)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><msup><mi>x</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-x;\,x^2)</annotation></semantics></math> симметричны относительно оси <math><semantics><mrow><mi>O</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Oy</annotation></semantics></math>, а ось <math><semantics><mrow><mi>O</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Oy</annotation></semantics></math> — ось симметрии параболы.</p>
+    <p>Квадрат любого числа неотрицателен, поэтому <math><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ge0</annotation></semantics></math> и парабола лежит не ниже оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>. Наименьшее значение функции равно 0, функция принимает его при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>.</p>
+    <p>Чтобы проверить, лежит ли точка на графике, подставим её абсциссу в формулу и сравним результат с ординатой. Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>4,84</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2{,}2;\,4{,}84)</annotation></semantics></math> лежит на параболе:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4,84</mn></mrow><annotation encoding="application/x-tex">(-2{,}2)^2=4{,}84</annotation></semantics></math></p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,9</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>1,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0{,}9;\,1{,}8)</annotation></semantics></math> на параболе не лежит:</p>
+    <p><math><semantics><mrow><msup><mn>0,9</mn><mn>2</mn></msup><mo>=</mo><mn>0,81</mn><mo>≠</mo><mn>1,8</mn></mrow><annotation encoding="application/x-tex">0{,}9^2=0{,}81\ne1{,}8</annotation></semantics></math></p>
+    <p>Обрати внимание: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=-11</annotation></semantics></math> значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">y=(-11)^2=121</annotation></semantics></math>. Запись <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mn>11</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-11^2</annotation></semantics></math> означает <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">-121</annotation></semantics></math>: в ней в квадрат возводится только 11. Отрицательный аргумент подставляем в скобках.</p>
+    <p>Запомни: график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math> — парабола с вершиной <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,0)</annotation></semantics></math>, ветвями вверх и осью симметрии <math><semantics><mrow><mi>O</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Oy</annotation></semantics></math>.</p>
+  images:
+    - file: images/y-ax2-parabola-question.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+learning:
+  title: Функция y = x² и парабола
+  subject: math

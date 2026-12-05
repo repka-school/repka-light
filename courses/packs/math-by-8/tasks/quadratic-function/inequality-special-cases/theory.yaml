@@ -1,0 +1,50 @@
+kind: theory
+status: active
+question:
+  text: |
+    Может ли значение функции f(x) = x² − 2x + 4 стать отрицательным?
+
+    Запишем f(x) = (x − 1)² + 3. Наименьшее значение квадрата равно нулю, поэтому наименьшее значение функции равно 3. Весь график лежит выше оси Ox.
+
+    Сплошная парабола f лежит выше горизонтальной оси, ветви идут вверх. Штриховая парабола g лежит ниже оси, ветви идут вниз.
+
+    Пусть g(x) = −f(x). При одном и том же x значения f(x) и g(x) — противоположные числа. Поэтому g(x) < 0 на всей числовой прямой, а неравенство g(x) ≥ 0 не имеет решений.
+
+    Определение. Квадратный трёхчлен сохраняет постоянный знак, если его значения при всех x положительны или при всех x отрицательны.
+
+    Как проверить знак трёхчлена ax² + bx + c, если он задан в общей форме?
+
+    1) Вычисли дискриминант. К следующим двум шагам переходи, только если D < 0: тогда у трёхчлена нет нулей и график целиком по одну сторону оси Ox.
+
+    2) Определи направление ветвей. При a > 0 они идут вверх, и вся парабола выше оси. При a < 0 они идут вниз, и вся парабола ниже оси.
+
+    3) Сравни знак значений с тем, который требует неравенство.
+
+    Проверим это на верхней параболе. Для f(x) = x² − 2x + 4 дискриминант D = (−2)² − 4 · 1 · 4 = 4 − 16 = −12. Нулей нет, коэффициент при x² положителен, поэтому f(x) > 0 при любом x.
+
+    Обрати внимание: отсутствие корней уравнения f(x) = 0 ещё не определяет ответ на неравенство. В этом примере для f(x) > 0 подходит вся прямая, для f(x) ≤ 0 множество решений пусто.
+
+    Запомни: если у квадратного трёхчлена нет нулей, при любом аргументе его знак совпадает со знаком коэффициента при x².
+  html: |
+    <p>Может ли значение функции <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">f(x)=x^2-2x+4</annotation></semantics></math> стать отрицательным?</p>
+    <p>Запишем <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">f(x)=(x-1)^2+3</annotation></semantics></math>. Наименьшее значение квадрата равно нулю, поэтому наименьшее значение функции равно <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>. Весь график лежит выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>.</p>
+    <p><img src="images/inequality-special-cases-theory-question.png" alt="Сплошная парабола f лежит выше горизонтальной оси, ветви идут вверх. Штриховая парабола g лежит ниже оси, ветви идут вниз."></p>
+    <p>Пусть <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">g(x)=-f(x)</annotation></semantics></math>. При одном и том же <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значения <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x)</annotation></semantics></math> и <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">g(x)</annotation></semantics></math> — противоположные числа. Поэтому <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">g(x)&lt;0</annotation></semantics></math> на всей числовой прямой, а неравенство <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">g(x)\ge 0</annotation></semantics></math> не имеет решений.</p>
+    <p><strong>Определение.</strong> Квадратный трёхчлен сохраняет <strong>постоянный знак</strong>, если его значения при всех <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> положительны или при всех <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> отрицательны.</p>
+    <p>Как проверить знак трёхчлена <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">ax^2+bx+c</annotation></semantics></math>, если он задан в общей форме?</p>
+    <ol><li>Вычисли дискриминант. К следующим двум шагам переходи, только если <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>: тогда у трёхчлена нет нулей и график целиком по одну сторону оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>.</li><li>Определи направление ветвей. При <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> они идут вверх, и вся парабола выше оси. При <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math> они идут вниз, и вся парабола ниже оси.</li><li>Сравни знак значений с тем, который требует неравенство.</li></ol>
+    <p>Проверим это на верхней параболе. Для <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">f(x)=x^2-2x+4</annotation></semantics></math> дискриминант <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>4</mn><mo>−</mo><mn>16</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">D=(-2)^2-4\cdot1\cdot4=4-16=-12</annotation></semantics></math>. Нулей нет, коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> положителен, поэтому <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)&gt;0</annotation></semantics></math> при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+    <p><strong>Обрати внимание:</strong> отсутствие корней уравнения <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)=0</annotation></semantics></math> ещё не определяет ответ на неравенство. В этом примере для <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)&gt;0</annotation></semantics></math> подходит вся прямая, для <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)\le 0</annotation></semantics></math> множество решений пусто.</p>
+    <p><strong>Запомни:</strong> если у квадратного трёхчлена нет нулей, при любом аргументе его знак совпадает со знаком коэффициента при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>.</p>
+  images:
+  - file: images/inequality-special-cases-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-special-cases
+learning:
+  title: Если график не пересекает ось
+  subject: math

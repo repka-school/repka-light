@@ -1,0 +1,49 @@
+kind: theory
+status: active
+question:
+  text: |
+    Когда функция y = (x − 8)² − 1 принимает отрицательные значения? Её нули найдём из условия (x − 8)² = 1. Квадрат равен единице, когда x − 8 = −1 или x − 8 = 1. Нули функции — 7 и 9.
+
+    Ветви направлены вверх, потому что коэффициент при квадрате положителен. Между нулями график лежит ниже оси абсцисс: y < 0 при 7 < x < 9.
+
+    Ветви направлены вверх. Между нулями 7 и 9 парабола опускается под ось абсцисс. Вершина имеет координаты (8; −1).
+
+    Чтобы определить знак функции y = ax² + bx + c, где a ≠ 0, действуй по порядку.
+
+    1) Найди нули. В произведении приравняй каждый множитель к нулю. Для трёхчлена вычисли дискриминант D. При D ≥ 0 найди абсциссы пересечения или касания по формуле корней x = (−b ± √D)/(2a). При D = 0 слагаемое с корнем равно нулю, поэтому получается одна абсцисса.
+
+    Дискриминант | График и ось абсцисс
+    D > 0 | Две точки пересечения
+    D = 0 | Одна точка касания
+    D < 0 | Нет общих точек
+
+    2) Посмотри на знак a. Если есть два нуля, слева от меньшего и справа от большего знак функции совпадает со знаком a. Между нулями знак противоположен. Если парабола касается оси, только в вершине значение равно нулю, а по обе стороны от неё знак функции совпадает со знаком a.
+
+    3) Проверь границы. При строгом сравнении нули исключи, при нестрогом включи. Чтобы знак был строгим на всей прямой, нулей быть не должно: тогда при a > 0 значения всюду положительны, при a < 0 — всюду отрицательны.
+
+    В вершинной форме можно сразу проверить высоту вершины. У функции y = (x − 8)² + q наименьшее значение равно q, потому что квадрат неотрицателен и при x = 8 равен нулю. Поэтому все значения положительны ровно при q > 0.
+
+    Обрати внимание: подставь граничное значение q = 0. При x = 8 получишь y = 0, поэтому границу включать нельзя.
+  html: |
+    <p>Когда функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=(x-8)^2-1</annotation></semantics></math> принимает отрицательные значения? Её нули найдём из условия <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(x-8)^2=1</annotation></semantics></math>. Квадрат равен единице, когда <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>8</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x-8=-1</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>8</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x-8=1</annotation></semantics></math>. Нули функции — <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> и <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>.</p>
+    <p>Ветви направлены вверх, потому что коэффициент при квадрате положителен. Между нулями график лежит ниже оси абсцисс: <math><semantics><mrow><mi>y</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&lt;0</annotation></semantics></math> при <math><semantics><mrow><mn>7</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">7&lt;x&lt;9</annotation></semantics></math>.</p>
+    <p><img src="images/monotonic-sign-2-theory-formula-question.png" alt="Ветви направлены вверх. Между нулями 7 и 9 парабола опускается под ось абсцисс. Вершина имеет координаты (8; −1)."></p>
+    <p>Чтобы определить знак функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">y=ax^2+bx+c</annotation></semantics></math>, где <math><semantics><mrow><mi>a</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ne0</annotation></semantics></math>, действуй по порядку.</p>
+    <p>1) Найди нули. В произведении приравняй каждый множитель к нулю. Для трёхчлена вычисли дискриминант <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>. При <math><semantics><mrow><mi>D</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D\ge0</annotation></semantics></math> найди абсциссы пересечения или касания по формуле корней <math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>±</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\dfrac{-b\pm\sqrt{D}}{2a}</annotation></semantics></math>. При <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math> слагаемое с корнем равно нулю, поэтому получается одна абсцисса.</p>
+    <table><tr><th>Дискриминант</th><th>График и ось абсцисс</th></tr><tr><td><math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math></td><td>Две точки пересечения</td></tr><tr><td><math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math></td><td>Одна точка касания</td></tr><tr><td><math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math></td><td>Нет общих точек</td></tr></table>
+    <p>2) Посмотри на знак <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>. Если есть два нуля, слева от меньшего и справа от большего знак функции совпадает со знаком <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>. Между нулями знак противоположен. Если парабола касается оси, только в вершине значение равно нулю, а по обе стороны от неё знак функции совпадает со знаком <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p>3) Проверь границы. При строгом сравнении нули исключи, при нестрогом включи. Чтобы знак был строгим на всей прямой, нулей быть не должно: тогда при <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> значения всюду положительны, при <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math> — всюду отрицательны.</p>
+    <p>В вершинной форме можно сразу проверить высоту вершины. У функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">y=(x-8)^2+q</annotation></semantics></math> наименьшее значение равно <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>, потому что квадрат неотрицателен и при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=8</annotation></semantics></math> равен нулю. Поэтому все значения положительны ровно при <math><semantics><mrow><mi>q</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q&gt;0</annotation></semantics></math>.</p>
+    <p>Обрати внимание: подставь граничное значение <math><semantics><mrow><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q=0</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=8</annotation></semantics></math> получишь <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>, поэтому границу включать нельзя.</p>
+  images:
+  - file: images/monotonic-sign-2-theory-formula-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+learning:
+  title: Как установить знак по формуле
+  subject: math

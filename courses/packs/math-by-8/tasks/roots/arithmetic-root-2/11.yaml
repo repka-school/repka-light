@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(74² − 70²).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><msup><mn>74</mn><mn>2</mn></msup><mo>−</mo><msup><mn>70</mn><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{74^2-70^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        12
+    - id: 2
+      text: >-
+        24
+      correct: true
+    - id: 3
+      text: >-
+        4
+    - id: 4
+      text: >-
+        576
+    - id: 5
+      text: >-
+        48
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Подкоренное выражение — разность квадратов: разложи его на множители по формуле.
+explanation:
+  text: |
+    Под корнем разность квадратов. Разложим её на множители:
+
+    74² − 70² = (74 − 70)(74 + 70) =
+
+    = 4 · 144 = 576
+
+    Найдём √576 по десятку и последней цифре: 20² = 400 и 30² = 900, 400 < 576 < 900, поэтому корень между 20 и 30. Число 576 оканчивается на 6, поэтому корень оканчивается на 4 или на 6: это 24 или 26.
+
+    25² = 625 и 576 < 625, поэтому корень меньше 25, это 24. Проверим:
+
+    24² = (20 + 4)² =
+
+    = 400 + 160 + 16 = 576
+
+    Так как 24 ≥ 0 и 24² = 576, по определению √(74² − 70²) = √576 = 24.
+
+    Ответ: Б. 24.
+  html: |
+    <p>Под корнем разность квадратов. Разложим её на множители:</p>
+    <p><math><semantics><mrow><msup><mn>74</mn><mn>2</mn></msup><mo>−</mo><msup><mn>70</mn><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>74</mn><mo>−</mo><mn>70</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>74</mn><mo>+</mo><mn>70</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">74^2-70^2=(74-70)(74+70)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>144</mn><mo>=</mo><mn>576</mn></mrow><annotation encoding="application/x-tex">=4\cdot144=576</annotation></semantics></math></p>
+    <p>Найдём <math><semantics><msqrt><mn>576</mn></msqrt><annotation encoding="application/x-tex">\sqrt{576}</annotation></semantics></math> по десятку и последней цифре: <math><semantics><mrow><msup><mn>20</mn><mn>2</mn></msup><mo>=</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">20^2=400</annotation></semantics></math> и <math><semantics><mrow><msup><mn>30</mn><mn>2</mn></msup><mo>=</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">30^2=900</annotation></semantics></math>, <math><semantics><mrow><mn>400</mn><mo>&lt;</mo><mn>576</mn><mo>&lt;</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">400&lt;576&lt;900</annotation></semantics></math>, поэтому корень между 20 и 30. Число 576 оканчивается на 6, поэтому корень оканчивается на 4 или на 6: это 24 или 26.</p>
+    <p><math><semantics><mrow><msup><mn>25</mn><mn>2</mn></msup><mo>=</mo><mn>625</mn></mrow><annotation encoding="application/x-tex">25^2=625</annotation></semantics></math> и <math><semantics><mrow><mn>576</mn><mo>&lt;</mo><mn>625</mn></mrow><annotation encoding="application/x-tex">576&lt;625</annotation></semantics></math>, поэтому корень меньше 25, это 24. Проверим:</p>
+    <p><math><semantics><mrow><msup><mn>24</mn><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>20</mn><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">24^2=(20+4)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>400</mn><mo>+</mo><mn>160</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>576</mn></mrow><annotation encoding="application/x-tex">=400+160+16=576</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>24</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">24\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>24</mn><mn>2</mn></msup><mo>=</mo><mn>576</mn></mrow><annotation encoding="application/x-tex">24^2=576</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mrow><msup><mn>74</mn><mn>2</mn></msup><mo>−</mo><msup><mn>70</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>576</mn></msqrt><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">\sqrt{74^2-70^2}=\sqrt{576}=24</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mn>24</mn><annotation encoding="application/x-tex">24</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 41
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-2'
+    type: 'root-via-identities'

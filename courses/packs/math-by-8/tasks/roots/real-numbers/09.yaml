@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    На рисунке отмечены числа −1/2, √3, −3, −√5 и 0,6. У какой точки координата −√5?
+
+    Шкала с целыми делениями от −3 до 2. Точки K, L, M, N и P следуют слева направо: K на −3, L между −3 и −2, M между −1 и 0, N между 0 и 1, P между 1 и 2.
+  html: '<p>На рисунке отмечены числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{1}{2}</annotation></semantics></math>, <math><semantics><msqrt><mn>3</mn></msqrt><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{5}</annotation></semantics></math> и <math><semantics><mn>0,6</mn><annotation encoding="application/x-tex">0{,}6</annotation></semantics></math>. У какой точки координата <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{5}</annotation></semantics></math>?</p>
+
+    <p><img src="images/real-numbers-09-question.png" alt="Шкала с целыми делениями от −3 до 2. Точки K, L, M, N и P следуют слева направо: K на −3, L между −3 и −2, M между −1 и 0, N между 0 и 1, P между 1 и 2."></p>
+
+    '
+  images:
+  - file: images/real-numbers-09-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: K
+  - id: 2
+    text: L
+    correct: true
+  - id: 3
+    text: M
+  - id: 4
+    text: N
+  - id: 5
+    text: P
+explanation:
+  text: |
+    2² < 5 < 3²
+
+    2 < √5 < 3
+
+    При смене знака порядок чисел меняется на обратный: −3 < −√5 < −2. Между этими делениями отмечена только точка L.
+
+    Ответ: Б. L.
+  html: '<p><math><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>&lt;</mo><mn>5</mn><mo>&lt;</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^2&lt;5&lt;3^2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>2</mn><mo>&lt;</mo><msqrt><mn>5</mn></msqrt><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">2&lt;\sqrt{5}&lt;3</annotation></semantics></math></p>
+
+    <p>При смене знака порядок чисел меняется на обратный: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>5</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-3&lt;-\sqrt{5}&lt;-2</annotation></semantics></math>. Между этими делениями отмечена только точка <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>.</p>
+
+    <p>Ответ: Б. <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>.</p>
+
+    '
+difficulty: easy
+points: 1
+classification:
+- subject: math
+  concept: real-numbers
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:roots:real-numbers:theory-line
+  hint:
+    text: Оцени расстояние от нуля до искомой точки и учти знак координаты.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: real-numbers
+    type: plot-points
+  number: 222

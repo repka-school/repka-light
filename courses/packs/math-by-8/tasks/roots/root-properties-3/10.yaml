@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    √(64 · 0,09) + √3 · √75
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><mrow><msqrt><mrow><mn>64</mn><mo>⋅</mo><mn>0,09</mn></mrow></msqrt><mo>+</mo><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>75</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{64\cdot0{,}09}+\sqrt{3}\cdot\sqrt{75}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        15,24
+    - id: 2
+      text: >-
+        23,3
+    - id: 3
+      text: >-
+        227,4
+    - id: 4
+      text: >-
+        17,4
+      correct: true
+    - id: 5
+      text: >-
+        15,72
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Найди каждое слагаемое отдельно: корень из произведения запиши произведением корней, а произведение корней собери под один корень.
+explanation:
+  text: |
+    Каждое слагаемое найдём своим свойством. В первом корень из произведения равен произведению корней:
+
+    √(64 · 0,09) = √64 · √0,09 =
+
+    = 8 · 0,3 = 2,4
+
+    Во втором произведение корней соберём под один корень:
+
+    √3 · √75 = √(3 · 75) =
+
+    = √225 = 15
+
+    2,4 + 15 = 17,4
+
+    Ответ: Г. 17,4.
+  html: |
+    <p>Каждое слагаемое найдём своим свойством. В первом корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>64</mn><mo>⋅</mo><mn>0,09</mn></mrow></msqrt><mo>=</mo><msqrt><mn>64</mn></msqrt><mo>⋅</mo><msqrt><mn>0,09</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{64\cdot0{,}09}=\sqrt{64}\cdot\sqrt{0{,}09}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>8</mn><mo>⋅</mo><mn>0,3</mn><mo>=</mo><mn>2,4</mn></mrow><annotation encoding="application/x-tex">=8\cdot0{,}3=2{,}4</annotation></semantics></math></p>
+    <p>Во втором произведение корней соберём под один корень:</p>
+    <p><math><semantics><mrow><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>75</mn></msqrt><mo>=</mo><msqrt><mrow><mn>3</mn><mo>⋅</mo><mn>75</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{3}\cdot\sqrt{75}=\sqrt{3\cdot75}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>225</mn></msqrt><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">=\sqrt{225}=15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2,4</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>17,4</mn></mrow><annotation encoding="application/x-tex">2{,}4+15=17{,}4</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mn>17,4</mn><annotation encoding="application/x-tex">17{,}4</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 92
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'roots-mixed-sum'

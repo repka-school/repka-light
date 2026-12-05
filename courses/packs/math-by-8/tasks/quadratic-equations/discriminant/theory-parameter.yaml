@@ -1,0 +1,49 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. При каких значениях t уравнение x² + 10x + t = 0 имеет два корня? Для каждого выбранного t получается своё уравнение. Дискриминант равен D = b² − 4ac = 10² − 4t. Для двух корней нужно 100 − 4t > 0. Значит, 4t < 100, то есть t < 25.
+
+    Определение. Параметр — буква, значение которой считают заданным при решении уравнения. В примере t — параметр, а x — неизвестное.
+
+    Как найти все значения параметра, при которых уравнение имеет заданное число корней?
+
+    1) Посмотри на коэффициент при x². Если он может обратиться в ноль, подставь такое значение параметра в исходное уравнение и посчитай корни отдельно.
+
+    2) Когда коэффициент при x² отличен от нуля, найди дискриминант. Для двух корней реши неравенство D > 0, для одного корня — уравнение D = 0, для отсутствия корней — неравенство D < 0.
+
+    3) Собери все подходящие значения параметра из разобранных случаев.
+
+    Например, когда уравнение hx² − 18x + 9 = 0 имеет один корень?
+
+    1) При h = 0 остаётся уравнение −18x + 9 = 0. У него один корень x = 0,5.
+
+    2) При h ≠ 0 дискриминант равен D = b² − 4ac = (−18)² − 4h · 9 = 324 − 36h. Он равен нулю, когда 36h = 324, то есть при h = 9.
+
+    3) Единственный корень получается при каждом из двух значений параметра h = 0 и h = 9.
+
+    Обрати внимание: если пропали оба члена с x, проверь оставшееся равенство чисел. Верное равенство выполняется при любом x, а ложное не выполняется ни при одном x.
+
+    Запомни: знак дискриминанта определяет число корней, пока коэффициент при x² отличен от нуля.
+  html: |
+    <p>Задача. При каких значениях <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>+</mo><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+10x+t=0</annotation></semantics></math> имеет два корня? Для каждого выбранного <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> получается своё уравнение. Дискриминант равен <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">D=b^2-4ac=10^2-4t</annotation></semantics></math>. Для двух корней нужно <math><semantics><mrow><mn>100</mn><mo>−</mo><mn>4</mn><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">100-4t&gt;0</annotation></semantics></math>. Значит, <math><semantics><mrow><mn>4</mn><mi>t</mi><mo>&lt;</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">4t&lt;100</annotation></semantics></math>, то есть <math><semantics><mrow><mi>t</mi><mo>&lt;</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">t&lt;25</annotation></semantics></math>.</p>
+    <p>Определение. Параметр — буква, значение которой считают заданным при решении уравнения. В примере <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> — параметр, а <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> — неизвестное.</p>
+    <p>Как найти все значения параметра, при которых уравнение имеет заданное число корней?</p>
+    <p>1) Посмотри на коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>. Если он может обратиться в ноль, подставь такое значение параметра в исходное уравнение и посчитай корни отдельно.</p>
+    <p>2) Когда коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> отличен от нуля, найди дискриминант. Для двух корней реши неравенство <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, для одного корня — уравнение <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>, для отсутствия корней — неравенство <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>.</p>
+    <p>3) Собери все подходящие значения параметра из разобранных случаев.</p>
+    <p>Например, когда уравнение <math><semantics><mrow><mi>h</mi><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">hx^2-18x+9=0</annotation></semantics></math> имеет один корень?</p>
+    <p>1) При <math><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h=0</annotation></semantics></math> остаётся уравнение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-18x+9=0</annotation></semantics></math>. У него один корень <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">x=0{,}5</annotation></semantics></math>.</p>
+    <p>2) При <math><semantics><mrow><mi>h</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h\ne0</annotation></semantics></math> дискриминант равен <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>h</mi><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>324</mn><mo>−</mo><mn>36</mn><mi>h</mi></mrow><annotation encoding="application/x-tex">D=b^2-4ac=(-18)^2-4h\cdot9=324-36h</annotation></semantics></math>. Он равен нулю, когда <math><semantics><mrow><mn>36</mn><mi>h</mi><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">36h=324</annotation></semantics></math>, то есть при <math><semantics><mrow><mi>h</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">h=9</annotation></semantics></math>.</p>
+    <p>3) Единственный корень получается при каждом из двух значений параметра <math><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h=0</annotation></semantics></math> и <math><semantics><mrow><mi>h</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">h=9</annotation></semantics></math>.</p>
+    <p>Обрати внимание: если пропали оба члена с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, проверь оставшееся равенство чисел. Верное равенство выполняется при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, а ложное не выполняется ни при одном <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+    <p>Запомни: знак дискриминанта определяет число корней, пока коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> отличен от нуля.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: quadratic-equations
+    lesson: discriminant
+learning:
+  title: Когда число корней зависит от параметра
+  subject: math

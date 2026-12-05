@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    Для функции y = ax² + bx + c известно, что a > 0, b < 0, а уравнение ax² + bx + c = 0 не имеет корней. Выбери график функции.
+
+    У графиков 1, 2, 4 и 5 ветви вверх, у графика 3 — вниз. График 1 пересекает горизонтальную ось дважды, график 5 её касается, остальные не имеют с ней общих точек. Вершина графика 2 слева от вертикальной оси, остальные вершины справа.
+  html: |
+    <p>Для функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">y=ax^2+bx+c</annotation></semantics></math> известно, что <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&lt;0</annotation></semantics></math>, а уравнение <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math> не имеет корней. Выбери график функции.</p>
+    <p><img src="images/graph-algorithm-2-09-question.png" alt="У графиков 1, 2, 4 и 5 ветви вверх, у графика 3 — вниз. График 1 пересекает горизонтальную ось дважды, график 5 её касается, остальные не имеют с ней общих точек. Вершина графика 2 слева от вертикальной оси, остальные вершины справа."></p>
+  images:
+  - file: images/graph-algorithm-2-09-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      График 1
+  - id: 2
+    text: >-
+      График 2
+  - id: 3
+    text: >-
+      График 3
+  - id: 4
+    text: >-
+      График 4
+    correct: true
+  - id: 5
+    text: >-
+      График 5
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+  - math-by-8:quadratic-function:graph-algorithm-2:theory-signs
+  hint:
+    text: |
+      Сколько общих точек с осью абсцисс у графика функции, которая не имеет нулей?
+    html: |
+      <p>Сколько общих точек с осью абсцисс у графика функции, которая не имеет нулей?</p>
+explanation:
+  text: |
+    Уравнение не имеет корней, поэтому парабола не имеет общих точек с горизонтальной осью. Этому условию отвечают графики 2, 3 и 4.
+
+    При a > 0 ветви идут вверх. Остаются 2 и 4.
+
+    Числитель −b и знаменатель 2a положительны, поэтому x₀ = −b/(2a) > 0. Вершина должна быть справа от вертикальной оси. Это график 4.
+
+    Ответ: Г. График 4.
+  html: |
+    <p>Уравнение не имеет корней, поэтому парабола не имеет общих точек с горизонтальной осью. Этому условию отвечают графики <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> и <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math> ветви идут вверх. Остаются <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> и <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>.</p>
+    <p>Числитель <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">-b</annotation></semantics></math> и знаменатель <math><semantics><mrow><mn>2</mn><mi>a</mi></mrow><annotation encoding="application/x-tex">2a</annotation></semantics></math> положительны, поэтому <math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x_0=-\frac{b}{2a}&gt;0</annotation></semantics></math>. Вершина должна быть справа от вертикальной оси. Это график <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>.</p>
+    <p>Ответ: Г. График <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+    type: sketch-from-signs
+  number: 82

@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Может ли функция y = x² − 10x + 31 принимать значения меньше 6? Выбери ответ с верным обоснованием.
+  html: |-
+    <p>Может ли функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">y=x^2-10x+31</annotation></semantics></math> принимать значения меньше <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>? Выбери ответ с верным обоснованием.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Да, наименьшее значение равно −6
+  - id: 2
+    text: Нет, наибольшее значение равно 6
+  - id: 3
+    text: Нет, наименьшее значение равно 6
+    correct: true
+  - id: 4
+    text: Да, вершина лежит на уровне 6
+  - id: 5
+    text: Нет, при x = 0 значение больше 6
+explanation:
+  text: |
+    Выделим квадрат двучлена:
+
+    y = x² − 10x + 25 − 25 + 31
+
+    y = (x − 5)² + 6
+
+    Квадрат неотрицателен, значит, y ≥ 6. Равенство достигается при x = 5: это абсцисса вершины.
+
+    Парабола с ветвями вверх касается горизонтальной штриховой прямой на высоте 6 в точке с абсциссой 5.
+
+    Ответ: В. Нет, наименьшее значение равно 6.
+
+    Проверка: в вершине 5² − 10 · 5 + 31 = 25 − 50 + 31 = 6. Ветви направлены вверх, поскольку коэффициент при x² положителен.
+
+    Ошибки в других вариантах.
+
+    А: в вершине значение равно 6, а не −6.
+
+    Б: ветви направлены вверх, поэтому наибольшего значения у функции нет.
+
+    Г: в вершине значение равно порогу. Для строгого неравенства этого недостаточно.
+
+    Д: при x = 0 значение действительно равно 31, но один неподходящий аргумент ничего не говорит об остальных.
+  html: '<p>Выделим квадрат двучлена:</p>
+
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>25</mn><mo>−</mo><mn>25</mn><mo>+</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">y=x^2-10x+25-25+31</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=(x-5)^2+6</annotation></semantics></math></p>
+
+    <p>Квадрат неотрицателен, значит, <math><semantics><mrow><mi>y</mi><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y\ge6</annotation></semantics></math>. Равенство достигается при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math>: это абсцисса вершины.</p>
+
+    <p><img src="images/reducible-inequalities-11-solution.png" alt="Парабола с ветвями вверх касается горизонтальной штриховой прямой на высоте
+    6 в точке с абсциссой 5."></p>
+
+    <p>Ответ: В. Нет, наименьшее значение равно <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+
+    <p>Проверка: в вершине <math><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><mn>10</mn><mo>⋅</mo><mn>5</mn><mo>+</mo><mn>31</mn><mo>=</mo><mn>25</mn><mo>−</mo><mn>50</mn><mo>+</mo><mn>31</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">5^2-10\cdot5+31=25-50+31=6</annotation></semantics></math>. Ветви направлены вверх, поскольку коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> положителен.</p>
+
+    <p>Ошибки в других вариантах.</p>
+
+    <p>А: в вершине значение равно <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>, а не <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math>.</p>
+
+    <p>Б: ветви направлены вверх, поэтому наибольшего значения у функции нет.</p>
+
+    <p>Г: в вершине значение равно порогу. Для строгого неравенства этого недостаточно.</p>
+
+    <p>Д: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> значение действительно равно <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>, но один неподходящий аргумент ничего не говорит об остальных.</p>'
+  images:
+  - file: images/reducible-inequalities-11-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:general-form-2:theory
+  - math-by-8:quadratic-function:general-form-2:theory-extremum
+  hint:
+    text: Выдели квадрат двучлена в формуле функции.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities
+    type: threshold-exists
+  number: 171

@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Найди объединение промежутков [−2; 7] и (7; 15].
+  html: |
+    <p>Найди объединение промежутков <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>7</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-2;\,7]</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>7</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>15</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(7;\,15]</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−2; 15]'
+    correct: true
+  - id: 2
+    text: '[−2; 7) ∪ (7; 15]'
+  - id: 3
+    text: '[−2; 15)'
+  - id: 4
+    text: '[−2; 7]'
+  - id: 5
+    text: (−2; 15]
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Проверь по скобкам, входит ли точка стыка хотя бы в один промежуток.
+  theory:
+  - math-by-8:roots:interval-operations:theory-union
+explanation:
+  text: |
+    Число 7 входит в первый промежуток, поэтому на стыке пропуска нет.
+
+    Сверху отрезок от −2 до 7. Снизу штриховка от пустого кружка 7 до закрашенной точки 15. На нижней прямой отрезок от −2 до 15.
+
+    Штриховка заполняет отрезок от −2 до 15. Оба крайних кружка закрашены.
+
+    Ответ: А. [−2; 15].
+  html: |
+    <p>Число <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> входит в первый промежуток, поэтому на стыке пропуска нет.</p>
+    <p><img src="images/interval-operations-10-solution.png" alt="Сверху отрезок от −2 до 7. Снизу штриховка от пустого кружка 7 до закрашенной точки 15. На нижней прямой отрезок от −2 до 15."></p>
+    <p>Штриховка заполняет отрезок от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> до <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>. Оба крайних кружка закрашены.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>15</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-2;\,15]</annotation></semantics></math>.</p>
+  images:
+  - file: images/interval-operations-10-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: interval-union
+  number: 262

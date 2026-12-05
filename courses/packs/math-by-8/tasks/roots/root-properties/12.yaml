@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Какое утверждение о свойствах корня верно?
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √(xy) = √x · √y при любых x и y.
+    - id: 2
+      text: >-
+        √(xy) = √x · √y только при x > 0 и y > 0.
+    - id: 3
+      text: >-
+        √(x/y) = √x : √y при x ≥ 0 и y ≥ 0.
+    - id: 4
+      text: >-
+        √(x/y) = √x : √y при x ≥ 0 и y > 0.
+      correct: true
+    - id: 5
+      text: >-
+        √(x/y) = √x : √y при любом x и любом y ≠ 0.
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Подставь в равенство отрицательные числа или нуль и проверь, имеют ли смысл обе его части.
+explanation:
+  text: |
+    Корень из частного равен частному корней, когда делимое неотрицательно, а делитель положителен: тогда оба корня имеют смысл и на √y можно делить, так как √y > 0.
+
+    Ответ: Г. √(x/y) = √x : √y при x ≥ 0 и y > 0.
+
+    Ошибки в других вариантах.
+
+    А: при x = −4 и y = −9 левая часть равна √36 = 6, а √(−4) и √(−9) не имеют смысла: произведение двух отрицательных чисел положительно, но корней из множителей нет.
+
+    Б: равенство верно и при нуле. При x = 0 и y = 9 обе части равны нулю: √(0 · 9) = 0 и √0 · √9 = 0 · 3 = 0. Поэтому слово «только» неверно.
+
+    В: при y = 0 частное x/y не имеет смысла, а √y = 0, и на него делить нельзя.
+
+    Д: при x = −16 и y = −4 левая часть равна √4 = 2, а √(−16) и √(−4) не имеют смысла.
+  html: |
+    <p>Корень из частного равен частному корней, когда делимое неотрицательно, а делитель положителен: тогда оба корня имеют смысл и на <math><semantics><msqrt><mi>y</mi></msqrt><annotation encoding="application/x-tex">\sqrt{y}</annotation></semantics></math> можно делить, так как <math><semantics><mrow><msqrt><mi>y</mi></msqrt><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{y}&gt;0</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><msqrt><mfrac><mi>x</mi><mi>y</mi></mfrac></msqrt><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mi>y</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{\frac{x}{y}}=\sqrt{x}:\sqrt{y}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&gt;0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">y=-9</annotation></semantics></math> левая часть равна <math><semantics><mrow><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\sqrt{36}=6</annotation></semantics></math>, а <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-4}</annotation></semantics></math> и <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>9</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-9}</annotation></semantics></math> не имеют смысла: произведение двух отрицательных чисел положительно, но корней из множителей нет.</p>
+    <p>Б: равенство верно и при нуле. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">y=9</annotation></semantics></math> обе части равны нулю: <math><semantics><mrow><msqrt><mrow><mn>0</mn><mo>⋅</mo><mn>9</mn></mrow></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{0\cdot9}=0</annotation></semantics></math> и <math><semantics><mrow><msqrt><mn>0</mn></msqrt><mo>⋅</mo><msqrt><mn>9</mn></msqrt><mo>=</mo><mn>0</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{0}\cdot\sqrt{9}=0\cdot3=0</annotation></semantics></math>. Поэтому слово «только» неверно.</p>
+    <p>В: при <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math> частное <math><semantics><mfrac><mi>x</mi><mi>y</mi></mfrac><annotation encoding="application/x-tex">\frac{x}{y}</annotation></semantics></math> не имеет смысла, а <math><semantics><mrow><msqrt><mi>y</mi></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{y}=0</annotation></semantics></math>, и на него делить нельзя.</p>
+    <p>Д: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x=-16</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=-4</annotation></semantics></math> левая часть равна <math><semantics><mrow><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{4}=2</annotation></semantics></math>, а <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>16</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-16}</annotation></semantics></math> и <math><semantics><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{-4}</annotation></semantics></math> не имеют смысла.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 68
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'property-conditions'

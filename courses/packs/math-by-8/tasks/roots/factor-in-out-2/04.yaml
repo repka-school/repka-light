@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Внеси множитель под знак корня: 3√(2x).
+  html: |
+    <p>Внеси множитель под знак корня: <math><semantics><mrow><mn>3</mn><msqrt><mrow><mn>2</mn><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{2x}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √(6x)
+    - id: 2
+      text: >-
+        √(18x²)
+    - id: 3
+      text: >-
+        √(36x)
+    - id: 4
+      text: >-
+        √(11x)
+    - id: 5
+      text: >-
+        √(18x)
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Запиши число перед корнем корнем из его квадрата и умножь этот квадрат на всё подкоренное выражение.
+explanation:
+  text: |
+    Множитель неотрицателен, поэтому запишем его корнем: 3 = √9, так как 3 ≥ 0 и 3² = 9.
+
+    3√(2x) = √9 · √(2x) =
+
+    = √(9 · 2x) = √(18x)
+
+    Ответ: Д. √(18x).
+  html: |
+    <p>Множитель неотрицателен, поэтому запишем его корнем: <math><semantics><mrow><mn>3</mn><mo>=</mo><msqrt><mn>9</mn></msqrt></mrow><annotation encoding="application/x-tex">3=\sqrt{9}</annotation></semantics></math>, так как <math><semantics><mrow><mn>3</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">3^2=9</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>3</mn><msqrt><mrow><mn>2</mn><mi>x</mi></mrow></msqrt><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>⋅</mo><msqrt><mrow><mn>2</mn><mi>x</mi></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">3\sqrt{2x}=\sqrt{9}\cdot\sqrt{2x}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>2</mn><mi>x</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>18</mn><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{9\cdot2x}=\sqrt{18x}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><msqrt><mrow><mn>18</mn><mi>x</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{18x}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 140
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'bring-in-letters'

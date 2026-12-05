@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств:
+
+    7x + 13 < 5x + 35 или 4x − 19 ≤ 3x − 3
+  html: |
+    <p>Реши совокупность неравенств:</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>7</mn><mi>x</mi><mo>+</mo><mn>13</mn><mo>&lt;</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>35</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>4</mn><mi>x</mi><mo>−</mo><mn>19</mn><mo>≤</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l} 7x+13&lt;5x+35 \\ 4x-19\le 3x-3 \end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−∞; 11)
+  - id: 2
+    text: >-
+      (−∞; 16)
+  - id: 3
+    text: >-
+      (−∞; 16]
+    correct: true
+  - id: 4
+    text: >-
+      [11; 16]
+  - id: 5
+    text: >-
+      (−∞; 22]
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: В каждом неравенстве перенеси слагаемое с переменной из правой части в левую.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory
+  - math-by-8:roots:linear-inequality-systems-4:theory
+explanation:
+  text: |
+    7x − 5x < 35 − 13
+
+    2x < 22
+
+    x < 11
+
+    4x − 3x ≤ −3 + 19
+
+    x ≤ 16
+
+    Сверху два левых луча. Конец 11 пустой, конец 16 закрашен. На нижней прямой выделен весь луч от 16 влево, включая 16.
+
+    Первый луч целиком лежит во втором. Объединение доходит до 16 включительно.
+
+    Ответ: В. (−∞; 16].
+
+    Проверка: При x = 16 обе части второго неравенства равны: 4 · 16 − 19 = 64 − 19 = 45, 3 · 16 − 3 = 48 − 3 = 45.
+  html: |
+    <p><math><semantics><mrow><mn>7</mn><mi>x</mi><mo>−</mo><mn>5</mn><mi>x</mi><mo>&lt;</mo><mn>35</mn><mo>−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">7x-5x&lt;35-13</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>&lt;</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">2x&lt;22</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x&lt;11</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mi>x</mi><mo>−</mo><mn>3</mn><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>+</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">4x-3x\le -3+19</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x\le 16</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-4-06-solution.png" alt="Сверху два левых луча. Конец 11 пустой, конец 16 закрашен. На нижней прямой выделен весь луч от 16 влево, включая 16."></p>
+    <p>Первый луч целиком лежит во втором. Объединение доходит до <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> включительно.</p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>16</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty; 16]</annotation></semantics></math>.</p>
+    <p>Проверка: При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x=16</annotation></semantics></math> обе части второго неравенства равны: <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>16</mn><mo>−</mo><mn>19</mn><mo>=</mo><mn>64</mn><mo>−</mo><mn>19</mn><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">4\cdot16-19=64-19=45</annotation></semantics></math>, <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>16</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>48</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">3\cdot16-3=48-3=45</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-4-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+    type: collection-linear
+  number: 312

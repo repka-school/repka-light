@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Волонтёры девять дней собирали деньги на корм для птиц. За первые t дней они собрали 74t рублей и потратили на корм t² + 26t + 37 рублей. Какая формула показывает, сколько денег осталось к концу дня t?
+  html: |
+    <p>Волонтёры девять дней собирали деньги на корм для птиц. За первые <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> дней они собрали <math><semantics><mrow><mn>74</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">74t</annotation></semantics></math> рублей и потратили на корм <math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>26</mn><mi>t</mi><mo>+</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">t^2+26t+37</annotation></semantics></math> рублей. Какая формула показывает, сколько денег осталось к концу дня <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −t² + 48t − 37
+    correct: true
+  - id: 2
+    text: t² + 100t + 37
+  - id: 3
+    text: −t² + 100t + 37
+  - id: 4
+    text: t² − 48t + 37
+  - id: 5
+    text: −t² + 48t + 37
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: word-problems
+- subject: math
+  concept: algebraic-expressions
+learning:
+  theory:
+  - math-by-8:quadratic-function:extremum-models:theory
+  hint:
+    text: Запиши одной разностью, сколько денег собрали и сколько потратили к концу одного и того же дня.
+explanation:
+  text: |
+    Из всех пожертвований за t дней вычтем расходы за те же дни:
+
+    74t − (t² + 26t + 37) =
+
+    = 74t − t² − 26t − 37 =
+
+    = −t² + 48t − 37
+
+    Ответ: А. −t² + 48t − 37.
+
+    Проверка: за 7 дней поступило 74 · 7 = 518 рублей, а потратили 49 + 182 + 37 = 268 рублей. Осталось 518 − 268 = 250 рублей. По формуле −49 + 336 − 37 = 250.
+  html: |
+    <p>Из всех пожертвований за <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> дней вычтем расходы за те же дни:</p>
+    <p><math><semantics><mrow><mn>74</mn><mi>t</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>26</mn><mi>t</mi><mo>+</mo><mn>37</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">74t-(t^2+26t+37)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>74</mn><mi>t</mi><mo>−</mo><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>26</mn><mi>t</mi><mo>−</mo><mn>37</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=74t-t^2-26t-37=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>48</mn><mi>t</mi><mo>−</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">=-t^2+48t-37</annotation></semantics></math></p>
+    <p><strong>Ответ:</strong> А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>48</mn><mi>t</mi><mo>−</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">-t^2+48t-37</annotation></semantics></math>.</p>
+    <p>Проверка: за <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> дней поступило <math><semantics><mrow><mn>74</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>518</mn></mrow><annotation encoding="application/x-tex">74\cdot7=518</annotation></semantics></math> рублей, а потратили <math><semantics><mrow><mn>49</mn><mo>+</mo><mn>182</mn><mo>+</mo><mn>37</mn><mo>=</mo><mn>268</mn></mrow><annotation encoding="application/x-tex">49+182+37=268</annotation></semantics></math> рублей. Осталось <math><semantics><mrow><mn>518</mn><mo>−</mo><mn>268</mn><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">518-268=250</annotation></semantics></math> рублей. По формуле <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>49</mn><mo>+</mo><mn>336</mn><mo>−</mo><mn>37</mn><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">-49+336-37=250</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 133
+  extra:
+    topic: quadratic-function
+    lesson: extremum-models
+    type: model-evaluate

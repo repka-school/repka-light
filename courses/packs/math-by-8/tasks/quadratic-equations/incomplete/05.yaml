@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Выбери все неполные квадратные уравнения.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        −18x² + 7x = 0
+      correct: true
+    - id: 2
+      text: >-
+        6x² − x + 29 = 0
+    - id: 3
+      text: >-
+        21 − 4x² = 0
+      correct: true
+    - id: 4
+      text: >-
+        −11x² = 0
+      correct: true
+    - id: 5
+      text: >-
+        15 − 26x = 0
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory
+  hint:
+    text: >-
+      Сначала найди уравнения с ненулевым коэффициентом при x².
+    html: |
+      <p>Сначала найди уравнения с ненулевым коэффициентом при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    У неполного квадратного уравнения есть член с x², а линейный член bx или свободный член c пропущен. Могут быть пропущены и оба.
+
+    В уравнении −18x² + 7x = 0 пропущен свободный член. Здесь c = 0.
+
+    В уравнении 21 − 4x² = 0 пропущен линейный член. Здесь b = 0.
+
+    В уравнении −11x² = 0 остался только квадратный член. Здесь b = 0 и c = 0.
+
+    Ответ: А, В, Г. −18x² + 7x = 0, 21 − 4x² = 0 и −11x² = 0.
+
+    Ошибки в других вариантах.
+
+    Б: в уравнении 6x² − x + 29 = 0 есть все три члена. Множитель при x равен −1, поэтому это полное квадратное уравнение.
+
+    Д: в уравнении 15 − 26x = 0 нет члена с x². Это линейное уравнение.
+  html: |
+    <p>У неполного квадратного уравнения есть член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, а линейный член <math><semantics><mrow><mi>b</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">bx</annotation></semantics></math> или свободный член <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> пропущен. Могут быть пропущены и оба.</p>
+    <p>В уравнении <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-18x^2+7x=0</annotation></semantics></math> пропущен свободный член. Здесь <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math>.</p>
+    <p>В уравнении <math><semantics><mrow><mn>21</mn><mo>−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">21-4x^2=0</annotation></semantics></math> пропущен линейный член. Здесь <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>.</p>
+    <p>В уравнении <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-11x^2=0</annotation></semantics></math> остался только квадратный член. Здесь <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math> и <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math>.</p>
+    <p>Ответ: А, В, Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-18x^2+7x=0</annotation></semantics></math>, <math><semantics><mrow><mn>21</mn><mo>−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">21-4x^2=0</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-11x^2=0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: в уравнении <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>+</mo><mn>29</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">6x^2-x+29=0</annotation></semantics></math> есть все три члена. Множитель при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>, поэтому это полное квадратное уравнение.</p>
+    <p>Д: в уравнении <math><semantics><mrow><mn>15</mn><mo>−</mo><mn>26</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">15-26x=0</annotation></semantics></math> нет члена с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>. Это линейное уравнение.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 5
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'recognize-incomplete'

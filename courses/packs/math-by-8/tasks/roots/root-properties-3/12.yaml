@@ -1,0 +1,98 @@
+status: active
+question:
+  text: |
+    Расположи числа a, b и c в порядке убывания:
+
+    a = 0,25 · √(10⁴), b = √18 : √0,02, c = 1,2√7 · √28
+  html: |
+    <p>Расположи числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> и <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> в порядке убывания:</p>
+    <p><math display="block"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0,25</mn><mo>⋅</mo><msqrt><msup><mn>10</mn><mn>4</mn></msup></msqrt><mo separator="true">,</mo><mspace width="1em"></mspace><mi>b</mi><mo>=</mo><msqrt><mn>18</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>0,02</mn></msqrt><mo separator="true">,</mo><mspace width="1em"></mspace><mi>c</mi><mo>=</mo><mn>1,2</mn><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msqrt><mn>28</mn></msqrt></mrow><annotation encoding="application/x-tex">a=0{,}25\cdot\sqrt{10^4},\quad b=\sqrt{18}:\sqrt{0{,}02},\quad c=1{,}2\sqrt{7}\cdot\sqrt{28}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        c, a, b
+    - id: 2
+      text: >-
+        a, c, b
+    - id: 3
+      text: >-
+        c, b, a
+    - id: 4
+      text: >-
+        b, c, a
+    - id: 5
+      text: >-
+        b, a, c
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Найди значение каждого числа, а потом сравни значения.
+explanation:
+  text: |
+    Чтобы расположить числа по порядку, найдём их значения.
+
+    √(10⁴) = 10² = 100, так как 100 ≥ 0 и 100² = 10⁴.
+
+    a = 0,25 · 100 = 25
+
+    В b частное корней соберём под один корень:
+
+    b = √18 : √0,02 = √(18 : 0,02)
+
+    Умножим делимое и делитель на 100, частное от этого не изменится:
+
+    18 : 0,02 = 1800 : 2 = 900
+
+    b = √900 = 30
+
+    В c коэффициент оставим отдельно, а корни соберём под один корень:
+
+    c = 1,2√7 · √28 = 1,2 · √(7 · 28) =
+
+    = 1,2 · √(7 · 7 · 4) =
+
+    = 1,2 · √(7 · 7) · √4 =
+
+    По определению √(7 · 7) = 7, так как 7 ≥ 0 и 7² = 7 · 7:
+
+    = 1,2 · 7 · 2 = 1,2 · 14 = 16,8
+
+    30 > 25 > 16,8, значит, b > a > c.
+
+    Ответ: Д. b, a, c.
+  html: |
+    <p>Чтобы расположить числа по порядку, найдём их значения.</p>
+    <p><math><semantics><mrow><msqrt><msup><mn>10</mn><mn>4</mn></msup></msqrt><mo>=</mo><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">\sqrt{10^4}=10^2=100</annotation></semantics></math>, так как <math><semantics><mrow><mn>100</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">100\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>100</mn><mn>2</mn></msup><mo>=</mo><msup><mn>10</mn><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">100^2=10^4</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>0,25</mn><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">a=0{,}25\cdot100=25</annotation></semantics></math></p>
+    <p>В <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> частное корней соберём под один корень:</p>
+    <p><math><semantics><mrow><mi>b</mi><mo>=</mo><msqrt><mn>18</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>0,02</mn></msqrt><mo>=</mo><msqrt><mrow><mn>18</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>0,02</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">b=\sqrt{18}:\sqrt{0{,}02}=\sqrt{18:0{,}02}</annotation></semantics></math></p>
+    <p>Умножим делимое и делитель на 100, частное от этого не изменится:</p>
+    <p><math><semantics><mrow><mn>18</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>0,02</mn><mo>=</mo><mn>1800</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">18:0{,}02=1800:2=900</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>b</mi><mo>=</mo><msqrt><mn>900</mn></msqrt><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">b=\sqrt{900}=30</annotation></semantics></math></p>
+    <p>В <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> коэффициент оставим отдельно, а корни соберём под один корень:</p>
+    <p><math><semantics><mrow><mi>c</mi><mo>=</mo><mn>1,2</mn><msqrt><mn>7</mn></msqrt><mo>⋅</mo><msqrt><mn>28</mn></msqrt><mo>=</mo><mn>1,2</mn><mo>⋅</mo><msqrt><mrow><mn>7</mn><mo>⋅</mo><mn>28</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">c=1{,}2\sqrt{7}\cdot\sqrt{28}=1{,}2\cdot\sqrt{7\cdot28}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1,2</mn><mo>⋅</mo><msqrt><mrow><mn>7</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mn>4</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=1{,}2\cdot\sqrt{7\cdot7\cdot4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1,2</mn><mo>⋅</mo><msqrt><mrow><mn>7</mn><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>⋅</mo><msqrt><mn>4</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=1{,}2\cdot\sqrt{7\cdot7}\cdot\sqrt{4}=</annotation></semantics></math></p>
+    <p>По определению <math><semantics><mrow><msqrt><mrow><mn>7</mn><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">\sqrt{7\cdot7}=7</annotation></semantics></math>, так как <math><semantics><mrow><mn>7</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">7^2=7\cdot7</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1,2</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>1,2</mn><mo>⋅</mo><mn>14</mn><mo>=</mo><mn>16,8</mn></mrow><annotation encoding="application/x-tex">=1{,}2\cdot7\cdot2=1{,}2\cdot14=16{,}8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>30</mn><mo>&gt;</mo><mn>25</mn><mo>&gt;</mo><mn>16,8</mn></mrow><annotation encoding="application/x-tex">30&gt;25&gt;16{,}8</annotation></semantics></math>, значит, <math><semantics><mrow><mi>b</mi><mo>&gt;</mo><mi>a</mi><mo>&gt;</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">b&gt;a&gt;c</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 94
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'order-root-values'

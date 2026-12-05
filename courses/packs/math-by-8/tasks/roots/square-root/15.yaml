@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |
+    При некотором k числа 3k + 2 и k − 18 — два квадратных корня одного и того же положительного числа. Найди это положительное число.
+  html: |
+    <p>При некотором <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> числа <math><semantics><mrow><mn>3</mn><mi>k</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3k+2</annotation></semantics></math> и <math><semantics><mrow><mi>k</mi><mo>−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">k-18</annotation></semantics></math> — два квадратных корня одного и того же положительного числа. Найди это положительное число.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        14
+    - id: 2
+      text: >-
+        −196
+    - id: 3
+      text: >-
+        784
+    - id: 4
+      text: >-
+        196
+      correct: true
+    - id: 5
+      text: >-
+        28
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: linear-equations
+learning:
+  hint:
+    text: >-
+      Вспомни, как связаны между собой два квадратных корня одного положительного числа. Запиши эту связь уравнением относительно k.
+explanation:
+  text: |
+    Два квадратных корня положительного числа противоположны, поэтому их сумма равна нулю:
+
+    (3k + 2) + (k − 18) = 0
+
+    4k − 16 = 0
+
+    4k = 16
+
+    k = 4
+
+    Корни при k = 4:
+
+    3k + 2 = 3 · 4 + 2 = 14
+
+    k − 18 = 4 − 18 = −14
+
+    Искомое число равно квадрату любого из своих корней:
+
+    14² = 14 · 14 = 196
+
+    Ответ: Г. 196.
+
+    Проверка: 14 ≠ −14 и (−14)² = 14² = 196, значит, 14 и −14 — два квадратных корня из 196.
+  html: |
+    <p>Два квадратных корня положительного числа противоположны, поэтому их сумма равна нулю:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>k</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><mo>−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(3k+2)+(k-18)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mi>k</mi><mo>−</mo><mn>16</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4k-16=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mi>k</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4k=16</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">k=4</annotation></semantics></math></p>
+    <p>Корни при <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">k=4</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>3</mn><mi>k</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">3k+2=3\cdot4+2=14</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>k</mi><mo>−</mo><mn>18</mn><mo>=</mo><mn>4</mn><mo>−</mo><mn>18</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">k-18=4-18=-14</annotation></semantics></math></p>
+    <p>Искомое число равно квадрату любого из своих корней:</p>
+    <p><math><semantics><mrow><msup><mn>14</mn><mn>2</mn></msup><mo>=</mo><mn>14</mn><mo>⋅</mo><mn>14</mn><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">14^2=14\cdot14=196</annotation></semantics></math></p>
+    <p>Ответ: Г. 196.</p>
+    <p>Проверка: <math><semantics><mrow><mn>14</mn><mo>≠</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">14\ne-14</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>14</mn><mn>2</mn></msup><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">(-14)^2=14^2=196</annotation></semantics></math>, значит, 14 и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math> — два квадратных корня из 196.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 15
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'roots-as-expressions'

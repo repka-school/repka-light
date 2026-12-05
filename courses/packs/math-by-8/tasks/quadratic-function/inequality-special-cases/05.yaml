@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    Реши неравенство 0 > 6x² + 13.
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><mn>0</mn><mo>&gt;</mo><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">0&gt;6x^2+13</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x ∈ (0; +∞)
+  - id: 2
+    text: >-
+      x = 0
+  - id: 3
+    text: >-
+      Решений нет
+    correct: true
+  - id: 4
+    text: >-
+      x ∈ (−∞; 0)
+  - id: 5
+    text: >-
+      x ∈ (−∞; +∞)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: powers
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-special-cases:theory
+  hint:
+    text: Прочитай сравнение справа налево. Какой знак должно иметь выражение с квадратом?
+explanation:
+  text: |
+    Знак сравнения показывает, что выражение справа должно быть отрицательным. Но x² ≥ 0, а множитель 6 положителен. Поэтому 6x² ≥ 0.
+
+    Прибавим 13 к обеим частям:
+
+    6x² + 13 ≥ 13.
+
+    Парабола с ветвями вверх. Вершина находится на вертикальной оси на отметке 13 выше горизонтальной оси.
+
+    При любом x выражение 6x² + 13 больше нуля. Поэтому исходное неравенство не имеет решений.
+
+    Ответ: В. Решений нет.
+
+    Проверка: при x = 0 правая часть равна 6 · 0² + 13 = 0 + 13 = 13. Даже здесь 0 < 13, а условие требует противоположного знака.
+  html: |
+    <p>Знак сравнения показывает, что выражение справа должно быть отрицательным. Но <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2\ge 0</annotation></semantics></math>, а множитель <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> положителен. Поэтому <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">6x^2\ge 0</annotation></semantics></math>.</p>
+    <p>Прибавим <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math> к обеим частям:</p>
+    <p><math display="block"><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mo>≥</mo><mn>13.</mn></mrow><annotation encoding="application/x-tex">6x^2+13\ge 13.</annotation></semantics></math></p>
+    <p><img src="images/inequality-special-cases-05-solution.png" alt="Парабола с ветвями вверх. Вершина находится на вертикальной оси на отметке 13 выше горизонтальной оси."></p>
+    <p>При любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> выражение <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">6x^2+13</annotation></semantics></math> больше нуля. Поэтому исходное неравенство не имеет решений.</p>
+    <p><strong>Ответ:</strong> В. Решений нет.</p>
+    <p><strong>Проверка:</strong> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> правая часть равна <math><semantics><mrow><mn>6</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>13</mn><mo>=</mo><mn>0</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">6\cdot 0^2+13=0+13=13</annotation></semantics></math>. Даже здесь <math><semantics><mrow><mn>0</mn><mo>&lt;</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">0&lt;13</annotation></semantics></math>, а условие требует противоположного знака.</p>
+  images:
+  - file: images/inequality-special-cases-05-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-special-cases
+    type: no-zeros
+  number: 155

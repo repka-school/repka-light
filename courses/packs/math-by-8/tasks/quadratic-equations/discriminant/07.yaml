@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |
+    При каких значениях параметра q уравнение 4x² − 6x + 9 − 3q = 0 не имеет корней?
+  html: |
+    <p>При каких значениях параметра <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> уравнение <math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>−</mo><mn>3</mn><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-6x+9-3q=0</annotation></semantics></math> не имеет корней?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        q > 9/4
+    - id: 2
+      text: >-
+        q < 9/4
+      correct: true
+    - id: 3
+      text: >-
+        q ≤ 9/4
+    - id: 4
+      text: >-
+        q < −9/4
+    - id: 5
+      text: >-
+        q < 15/4
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: linear-inequalities
+learning:
+  theory:
+    - math-by-8:quadratic-equations:discriminant:theory-parameter
+  hint:
+    text: >-
+      Вспомни, какой знак дискриминанта означает, что корней нет.
+explanation:
+  text: |
+    Коэффициент при x² равен 4 и не зависит от q, поэтому уравнение квадратное при любом q.
+
+    a = 4, b = −6, c = 9 − 3q
+
+    D = b² − 4ac =
+
+    = (−6)² − 4 · 4 · (9 − 3q) =
+
+    = 36 − 144 + 48q =
+
+    = 48q − 108
+
+    Корней нет, когда D < 0:
+
+    48q − 108 < 0
+
+    48q < 108
+
+    Разделим обе части на положительное число 48, знак неравенства сохраняется:
+
+    q < 108/48
+
+    q < 9/4
+
+    Ответ: Б. q < 9/4.
+  html: |
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен 4 и не зависит от <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>, поэтому уравнение квадратное при любом <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>4</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>9</mn><mo>−</mo><mn>3</mn><mi>q</mi></mrow><annotation encoding="application/x-tex">a=4,\ b=-6,\ c=9-3q</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>−</mo><mn>3</mn><mi>q</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=(-6)^2-4\cdot4\cdot(9-3q)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>36</mn><mo>−</mo><mn>144</mn><mo>+</mo><mn>48</mn><mi>q</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">=36-144+48q=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>48</mn><mi>q</mi><mo>−</mo><mn>108</mn></mrow><annotation encoding="application/x-tex">=48q-108</annotation></semantics></math></p>
+    <p>Корней нет, когда <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>48</mn><mi>q</mi><mo>−</mo><mn>108</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">48q-108&lt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>48</mn><mi>q</mi><mo>&lt;</mo><mn>108</mn></mrow><annotation encoding="application/x-tex">48q&lt;108</annotation></semantics></math></p>
+    <p>Разделим обе части на положительное число 48, знак неравенства сохраняется:</p>
+    <p><math><semantics><mrow><mi>q</mi><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>108</mn><mn>48</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">q&lt;\dfrac{108}{48}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>q</mi><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">q&lt;\dfrac{9}{4}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>q</mi><mo>&lt;</mo><mfrac><mn>9</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">q&lt;\frac{9}{4}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 35
+  extra:
+    topic: quadratic-equations
+    lesson: discriminant
+    type: parameter-count-range

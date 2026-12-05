@@ -43,10 +43,12 @@ export default function ProgramsScreen() {
 function ProgramCard({ program }: { program: ProgramSummary }) {
   const to = programPath(program.slug);
   const grades = t.grades(program.grades);
+  const lessons = program.topicLessons?.reduce((sum, n) => sum + n, 0) ?? 0;
+  const action = lessons ? t.openProgram : t.openPlan;
   return (
     <li className="catalog-card" data-program={program.slug}>
       <span className="course-cover">
-        <TopicRing topics={program.topics} />
+        <TopicRing topics={program.topics} topicLessons={program.topicLessons} />
       </span>
       <span className="catalog-card-body">
         <span className="catalog-card-title">
@@ -64,10 +66,10 @@ function ProgramCard({ program }: { program: ProgramSummary }) {
             </span>
           </span>
         )}
-        <span className="program-card-note">{t.programNoLessons}</span>
+        <span className="program-card-note">{lessons ? t.lessonsCount(lessons) : t.programNoLessons}</span>
         <Button asChild variant="outline" className="catalog-card-action secondary">
-          <Link to={to} aria-label={`${t.openPlan}: ${program.title}`}>
-            {t.openPlan}
+          <Link to={to} aria-label={`${action}: ${program.title}`}>
+            {action}
           </Link>
         </Button>
       </span>

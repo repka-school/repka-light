@@ -1,0 +1,63 @@
+kind: theory
+status: active
+question:
+  text: |
+    В мультфильме круг растёт 25 с. Через t секунд его радиус равен t² мм. Как долго радиус будет не меньше 4,41 дм?
+
+    Выразим порог в миллиметрах: 4,41 · 100 = 441. Нужно решить t² ≥ 441 при 0 ≤ t ≤ 25. Радиус достигнет порога через 21 с, так как 21² = 441. От этого момента до конца останется 25 − 21 = 4 с.
+
+    От начала координат до точки (25; 625) идёт дуга параболы. Прямая на уровне 441 мм пересекает её при 21 с. На оси времени выделен отрезок от 21 до 25 с.
+
+    Определение. Допустимые значения переменной — те, которые имеют смысл в условиях задачи. В нашем примере отрицательного времени нет, а после 25 с сцена закончилась.
+
+    Чтобы применить неравенство к модели, 1) приведи величины к единицам формулы, 2) запиши неравенство и реши его, 3) оставь решения из допустимой области. Если нужна длительность, сложи длины оставшихся промежутков.
+
+    Параметр — буква в уравнении, которая обозначает число: при каждом её значении получается своё уравнение.
+
+    Если в квадратном уравнении задано число корней, оно определяет нужный знак дискриминанта. По этому знаку найдём подходящие значения параметра. Например, при каких значениях параметра b у уравнения z² + bz + 121 = 0 два различных корня? Для этого нужно D > 0:
+
+    D = b² − 4 · 1 · 121 = b² − 484
+
+    b² − 484 > 0
+
+    Так как 484 = 22²:
+
+    b² − 22² > 0
+
+    По формуле разности квадратов:
+
+    (b − 22)(b + 22) > 0
+
+    Произведение положительно, когда множители одного знака: при b < −22 или b > 22. При этих b у уравнения два различных корня. При b = −22 и b = 22 дискриминант равен нулю и корень один, а при −22 < b < 22 он отрицателен и корней нет.
+
+    Обрати внимание: число 21 на оси времени — момент достижения порога. Длительность показывает длина выделенного отрезка.
+
+    Запомни: ответ должен учитывать и неравенство, и ограничения самой модели.
+  html: |
+    <p>В мультфильме круг растёт <math><semantics><mn>25</mn><annotation encoding="application/x-tex">25</annotation></semantics></math> с. Через <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> секунд его радиус равен <math><semantics><msup><mi>t</mi><mn>2</mn></msup><annotation encoding="application/x-tex">t^2</annotation></semantics></math> мм. Как долго радиус будет не меньше <math><semantics><mn>4,41</mn><annotation encoding="application/x-tex">4{,}41</annotation></semantics></math> дм?</p>
+    <p>Выразим порог в миллиметрах: <math><semantics><mrow><mn>4,41</mn><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>441</mn></mrow><annotation encoding="application/x-tex">4{,}41\cdot100=441</annotation></semantics></math>. Нужно решить <math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>≥</mo><mn>441</mn></mrow><annotation encoding="application/x-tex">t^2\ge441</annotation></semantics></math> при <math><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>≤</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">0\le t\le25</annotation></semantics></math>. Радиус достигнет порога через <math><semantics><mn>21</mn><annotation encoding="application/x-tex">21</annotation></semantics></math> с, так как <math><semantics><mrow><msup><mn>21</mn><mn>2</mn></msup><mo>=</mo><mn>441</mn></mrow><annotation encoding="application/x-tex">21^2=441</annotation></semantics></math>. От этого момента до конца останется <math><semantics><mrow><mn>25</mn><mo>−</mo><mn>21</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">25-21=4</annotation></semantics></math> с.</p>
+    <p><img src="images/reducible-inequalities-2-theory-model-question.png" alt="От начала координат до точки (25; 625) идёт дуга параболы. Прямая на уровне 441 мм пересекает её при 21 с. На оси времени выделен отрезок от 21 до 25 с."></p>
+    <p>Определение. Допустимые значения переменной — те, которые имеют смысл в условиях задачи. В нашем примере отрицательного времени нет, а после <math><semantics><mn>25</mn><annotation encoding="application/x-tex">25</annotation></semantics></math> с сцена закончилась.</p>
+    <p>Чтобы применить неравенство к модели, 1) приведи величины к единицам формулы, 2) запиши неравенство и реши его, 3) оставь решения из допустимой области. Если нужна длительность, сложи длины оставшихся промежутков.</p>
+    <p>Параметр — буква в уравнении, которая обозначает число: при каждом её значении получается своё уравнение.</p>
+    <p>Если в квадратном уравнении задано число корней, оно определяет нужный знак дискриминанта. По этому знаку найдём подходящие значения параметра. Например, при каких значениях параметра <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> у уравнения <math><semantics><mrow><msup><mi>z</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>z</mi><mo>+</mo><mn>121</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">z^2+bz+121=0</annotation></semantics></math> два различных корня? Для этого нужно <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>121</mn><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>484</mn></mrow><annotation encoding="application/x-tex">D=b^2-4\cdot1\cdot121=b^2-484</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>484</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b^2-484&gt;0</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>484</mn><mo>=</mo><msup><mn>22</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">484=22^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><msup><mn>22</mn><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b^2-22^2&gt;0</annotation></semantics></math></p>
+    <p>По формуле разности квадратов:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>b</mi><mo>−</mo><mn>22</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>b</mi><mo>+</mo><mn>22</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(b-22)(b+22)&gt;0</annotation></semantics></math></p>
+    <p>Произведение положительно, когда множители одного знака: при <math><semantics><mrow><mi>b</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">b&lt;-22</annotation></semantics></math> или <math><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">b&gt;22</annotation></semantics></math>. При этих <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> у уравнения два различных корня. При <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">b=-22</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">b=22</annotation></semantics></math> дискриминант равен нулю и корень один, а при <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>22</mn><mo>&lt;</mo><mi>b</mi><mo>&lt;</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">-22&lt;b&lt;22</annotation></semantics></math> он отрицателен и корней нет.</p>
+    <p>Обрати внимание: число <math><semantics><mn>21</mn><annotation encoding="application/x-tex">21</annotation></semantics></math> на оси времени — момент достижения порога. Длительность показывает длина выделенного отрезка.</p>
+    <p>Запомни: ответ должен учитывать и неравенство, и ограничения самой модели.</p>
+  images:
+  - file: images/reducible-inequalities-2-theory-model-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+learning:
+  title: Какие решения подходят модели
+  subject: math

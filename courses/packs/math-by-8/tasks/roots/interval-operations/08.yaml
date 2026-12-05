@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Найди объединение промежутков (−14; 2] и [−3; 8).
+  html: |
+    <p>Найди объединение промежутков <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>2</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-14;\,2]</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>8</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-3;\,8)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−3; 2]'
+  - id: 2
+    text: '[−14; 8)'
+  - id: 3
+    text: (−14; 8)
+    correct: true
+  - id: 4
+    text: (−14; 2]
+  - id: 5
+    text: (−14; 8]
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Заштрихуй промежутки с разных сторон одной прямой и найди крайние точки штриховки.
+  theory:
+  - math-by-8:roots:interval-operations:theory-union
+explanation:
+  text: |
+    Промежутки перекрываются от −3 до 2. Вместе они покрывают все точки между −14 и 8.
+
+    Сверху заштриховано от −14 до 2 с включённым правым концом, снизу от −3 до 8 с включённым левым. На нижней прямой показан интервал между −14 и 8 с пустыми кружками.
+
+    Ни один из внешних концов не закрашен, поэтому с обеих сторон ставим круглые скобки.
+
+    Ответ: В. (−14; 8).
+  html: |
+    <p>Промежутки перекрываются от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> до <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>. Вместе они покрывают все точки между <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math> и <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>.</p>
+    <p><img src="images/interval-operations-08-solution.png" alt="Сверху заштриховано от −14 до 2 с включённым правым концом, снизу от −3 до 8 с включённым левым. На нижней прямой показан интервал между −14 и 8 с пустыми кружками."></p>
+    <p>Ни один из внешних концов не закрашен, поэтому с обеих сторон ставим круглые скобки.</p>
+    <p>Ответ: В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-14;\,8)</annotation></semantics></math>.</p>
+  images:
+  - file: images/interval-operations-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: interval-union
+  number: 260

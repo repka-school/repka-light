@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    По графику y = √x найди ординату при x = 8 с точностью до десятых.
+
+    Горизонтальные линии проведены через одну десятую. Кривая пересекает уровень 2,8 между 7,5 и 8, ближе к 8. Уровень 2,9 она пересекает между 8 и 8,5, ближе к 8,5.
+  html: |
+    <p>По графику <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> найди ординату при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=8</annotation></semantics></math> с точностью до десятых.</p>
+    <p><img src="images/square-root-function-10-question.png" alt="Горизонтальные линии проведены через одну десятую. Кривая пересекает уровень 2,8 между 7,5 и 8, ближе к 8. Уровень 2,9 она пересекает между 8 и 8,5, ближе к 8,5."></p>
+  images:
+    - file: images/square-root-function-10-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        2,6
+    - id: 2
+      text: >-
+        2,7
+    - id: 3
+      text: >-
+        2,8
+      correct: true
+    - id: 4
+      text: >-
+        2,9
+    - id: 5
+      text: >-
+        3,0
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory-read
+  hint:
+    text: >-
+      От заданной отметки на шкале абсцисс пройди до кривой вверх. Какая линия сетки ближе всего по высоте?
+explanation:
+  text: |
+    Пройдём от отметки 8 вверх до кривой. Она пересекает вертикаль между уровнями 2,8 и 2,9, ниже середины деления.
+
+    Ближайшая десятая — 2,8, поэтому √8 ≈ 2,8.
+
+    Ответ: В. 2,8.
+  html: |
+    <p>Пройдём от отметки <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math> вверх до кривой. Она пересекает вертикаль между уровнями <math><semantics><mn>2,8</mn><annotation encoding="application/x-tex">2{,}8</annotation></semantics></math> и <math><semantics><mn>2,9</mn><annotation encoding="application/x-tex">2{,}9</annotation></semantics></math>, ниже середины деления.</p>
+    <p>Ближайшая десятая — <math><semantics><mn>2,8</mn><annotation encoding="application/x-tex">2{,}8</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mn>8</mn></msqrt><mo>≈</mo><mn>2,8</mn></mrow><annotation encoding="application/x-tex">\sqrt{8}\approx2{,}8</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mn>2,8</mn><annotation encoding="application/x-tex">2{,}8</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 58
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-approx-from-graph

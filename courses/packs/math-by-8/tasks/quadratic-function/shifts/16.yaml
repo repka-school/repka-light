@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Вершина параболы y = a(x − m)² + n — точка (5; −2), и парабола проходит через точку (1; 6). Найди a.
+  html: |
+    <p>Вершина параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math> — точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(5;\ -2)</annotation></semantics></math>, и парабола проходит через точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mtext> </mtext><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;\ 6)</annotation></semantics></math>. Найди <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        2/9
+    - id: 2
+      text: >-
+        3/8
+    - id: 3
+      text: >-
+        2
+    - id: 4
+      text: >-
+        1/2
+      correct: true
+    - id: 5
+      text: >-
+        1/4
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: linear-equations
+learning:
+  hint:
+    text: >-
+      Запиши формулу параболы по её вершине, оставив коэффициент неизвестным. Потом подставь координаты второй точки и реши получившееся уравнение.
+explanation:
+  text: |
+    Вершина — точка (5; −2), поэтому m = 5, n = −2:
+
+    y = a(x − 5)² − 2
+
+    Точка (1; 6) лежит на параболе. Подставим x = 1 и y = 6:
+
+    6 = a(1 − 5)² − 2
+
+    6 = a · (−4)² − 2
+
+    6 = 16a − 2
+
+    16a = 6 + 2 = 8
+
+    a = 8/16 = 1/2
+
+    Ответ: Г. a = 1/2.
+
+    Проверка: (1/2) · (1 − 5)² − 2 = (1/2) · 16 − 2 = 8 − 2 = 6.
+  html: |
+    <p>Вершина — точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(5;\ -2)</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">m=5</annotation></semantics></math>, <math><semantics><mrow><mi>n</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n=-2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=a(x-5)^2-2</annotation></semantics></math></p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mtext> </mtext><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;\ 6)</annotation></semantics></math> лежит на параболе. Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=6</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>6</mn><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">6=a(1-5)^2-2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>6</mn><mo>=</mo><mi>a</mi><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">6=a\cdot(-4)^2-2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>6</mn><mo>=</mo><mn>16</mn><mi>a</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">6=16a-2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>16</mn><mi>a</mi><mo>=</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">16a=6+2=8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>16</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">a=\dfrac{8}{16}=\dfrac{1}{2}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>a</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">a=\dfrac{1}{2}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>⋅</mo><mn>16</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>8</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\dfrac{1}{2}\cdot(1-5)^2-2=\dfrac{1}{2}\cdot16-2=8-2=6</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 31
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'vertex-and-point'

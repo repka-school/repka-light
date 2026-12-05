@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Выбери все верные равенства. Равенство с буквой t должно быть верным при любом значении t.
+  html: |
+    <p>Выбери все верные равенства. Равенство с буквой <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> должно быть верным при любом значении <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √((−1,3)²) = 1,3
+      correct: true
+    - id: 2
+      text: >-
+        √((−14)²) = −14
+    - id: 3
+      text: >-
+        √(t²) = t
+    - id: 4
+      text: >-
+        √(t⁴) = t²
+      correct: true
+    - id: 5
+      text: >-
+        √((−5t)²) = 5|t|
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Корень из квадрата равен модулю основания. Проверь, может ли правая часть равенства оказаться отрицательной.
+explanation:
+  text: |
+    Корень из квадрата равен модулю основания: √(a²) = |a|. Равенство верно, когда его правая часть равна этому модулю.
+
+    Основание −1,3 отрицательно, его модуль равен 1,3:
+
+    √((−1,3)²) = |−1,3| = 1,3
+
+    Запишем t⁴ квадратом: t⁴ = (t²)². Число t² неотрицательно при любом t, поэтому его модуль равен ему самому:
+
+    √(t⁴) = √((t²)²) = |t²| = t²
+
+    Модуль произведения равен произведению модулей, а |−5| = 5:
+
+    √((−5t)²) = |−5t| = 5|t|
+
+    Ответ: А, Г, Д. √((−1,3)²) = 1,3; √(t⁴) = t²; √((−5t)²) = 5|t|.
+
+    Ошибки в других вариантах.
+
+    Б: корень не бывает отрицательным, поэтому он не равен −14. Верно √((−14)²) = |−14| = 14.
+
+    В: √(t²) = |t|, а это не t при отрицательном t. Например, при t = −2 левая часть равна 2, а правая −2.
+  html: |
+    <p>Корень из квадрата равен модулю основания: <math><semantics><mrow><msqrt><msup><mi>a</mi><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{a^2}=\lvert a\rvert</annotation></semantics></math>. Равенство верно, когда его правая часть равна этому модулю.</p>
+    <p>Основание <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">-1{,}3</annotation></semantics></math> отрицательно, его модуль равен <math><semantics><mn>1,3</mn><annotation encoding="application/x-tex">1{,}3</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-1{,}3)^2}=\lvert -1{,}3\rvert=1{,}3</annotation></semantics></math></p>
+    <p>Запишем <math><semantics><msup><mi>t</mi><mn>4</mn></msup><annotation encoding="application/x-tex">t^4</annotation></semantics></math> квадратом: <math><semantics><mrow><msup><mi>t</mi><mn>4</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t^4=(t^2)^2</annotation></semantics></math>. Число <math><semantics><msup><mi>t</mi><mn>2</mn></msup><annotation encoding="application/x-tex">t^2</annotation></semantics></math> неотрицательно при любом <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>, поэтому его модуль равен ему самому:</p>
+    <p><math><semantics><mrow><msqrt><msup><mi>t</mi><mn>4</mn></msup></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><msup><mi>t</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{t^4}=\sqrt{(t^2)^2}=\lvert t^2\rvert=t^2</annotation></semantics></math></p>
+    <p>Модуль произведения равен произведению модулей, а <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\lvert -5\rvert=5</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>t</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><mn>5</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{(-5t)^2}=\lvert -5t\rvert=5\lvert t\rvert</annotation></semantics></math></p>
+    <p>Ответ: А, Г, Д. <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-1{,}3)^2}=1{,}3</annotation></semantics></math>; <math><semantics><mrow><msqrt><msup><mi>t</mi><mn>4</mn></msup></msqrt><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{t^4}=t^2</annotation></semantics></math>; <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mn>5</mn><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{(-5t)^2}=5\lvert t\rvert</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: корень не бывает отрицательным, поэтому он не равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math>. Верно <math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">\sqrt{(-14)^2}=\lvert -14\rvert=14</annotation></semantics></math>.</p>
+    <p>В: <math><semantics><mrow><msqrt><msup><mi>t</mi><mn>2</mn></msup></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt{t^2}=\lvert t\rvert</annotation></semantics></math>, а это не <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> при отрицательном <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>. Например, при <math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=-2</annotation></semantics></math> левая часть равна <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, а правая <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 102
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-4'
+    type: 'root-sq-claims'

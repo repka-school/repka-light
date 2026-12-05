@@ -1,0 +1,59 @@
+status: active
+question:
+  text: |
+    Точка (a; b) лежит на графике y = x³. Какая из точек тоже лежит на этом графике при любом a?
+  html: <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo separator="true">;</mo><mtext> </mtext><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(a;\ b)</annotation></semantics></math> лежит на графике <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math>. Какая из точек тоже лежит на этом графике при любом <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: (a; −b)
+    - id: 2
+      text: (−a; b)
+    - id: 3
+      text: (b; a)
+    - id: 4
+      text: (−a; −b)
+      correct: true
+    - id: 5
+      text: (−b; −a)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: symmetry
+learning:
+  theory:
+    - math-by-8:functions:cube:theory-properties
+  hint:
+    text: Запиши ординату через абсциссу. Как изменится произведение трёх одинаковых множителей при смене знака каждого?
+explanation:
+  text: |
+    Ордината данной точки равна кубу абсциссы: b = a³. Найдём ординату для противоположной абсциссы.
+
+    (−a)³ = −a³ = −b
+
+    Точка (−a; −b) симметрична исходной относительно начала координат.
+
+    Пример для a > 0: на кубической параболе отмечены точки (a; b) в первой четверти и (−a; −b) в третьей. Отрезок между ними проходит через начало координат O.
+
+    Ответ: Г. (−a; −b).
+  html: |-
+    <p>Ордината данной точки равна кубу абсциссы: <math><semantics><mrow><mi>b</mi><mo>=</mo><msup><mi>a</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">b=a^3</annotation></semantics></math>. Найдём ординату для противоположной абсциссы.</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>a</mi><mn>3</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">(-a)^3=-a^3=-b</annotation></semantics></math></p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-a;\ -b)</annotation></semantics></math> симметрична исходной относительно начала координат.</p>
+    <p><img src="images/cube-11-solution.png" alt="Пример для a > 0: на кубической параболе отмечены точки (a; b) в первой четверти и (−a; −b) в третьей. Отрезок между ними проходит через начало координат O."></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-a;\ -b)</annotation></semantics></math>.</p>
+  images:
+    - file: images/cube-11-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 43
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-symmetric-point

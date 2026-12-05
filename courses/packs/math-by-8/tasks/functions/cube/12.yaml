@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Функция задана формулой f(x) = x³. Найди f(−1,67) − f(−5) + f(1,67).
+  html: <p>Функция задана формулой <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">f(x)=x^3</annotation></semantics></math>. Найди <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,67</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,67</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(-1{,}67)-f(-5)+f(1{,}67)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: −125
+    - id: 2
+      text: '125'
+      correct: true
+    - id: 3
+      text: '15'
+    - id: 4
+      text: '0'
+    - id: 5
+      text: −25
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-properties
+  - subject: math
+    concept: powers
+learning:
+  theory:
+    - math-by-8:functions:cube:theory-properties
+  hint:
+    text: Найди в выражении два противоположных аргумента. Как связаны их кубы?
+explanation:
+  text: |
+    Кубы противоположных чисел противоположны, поэтому крайние слагаемые взаимно уничтожаются.
+
+    f(−1,67) + f(1,67) = 0
+
+    Перед средним значением стоит знак минус.
+
+    −f(−5) = −(−5)³
+
+    = −(25 · (−5))
+
+    = −(−125) = 125
+
+    Ответ: Б. 125.
+  html: |-
+    <p>Кубы противоположных чисел противоположны, поэтому крайние слагаемые взаимно уничтожаются.</p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,67</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,67</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(-1{,}67)+f(1{,}67)=0</annotation></semantics></math></p>
+    <p>Перед средним значением стоит знак минус.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">-f(-5)=-(-5)^3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>25</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=-(25\cdot(-5))</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>125</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>125</mn></mrow><annotation encoding="application/x-tex">=-(-125)=125</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mn>125</mn><annotation encoding="application/x-tex">125</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 44
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-odd-sum

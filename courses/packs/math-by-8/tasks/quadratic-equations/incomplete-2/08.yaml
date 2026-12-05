@@ -1,0 +1,97 @@
+status: active
+question:
+  text: |
+    Реши уравнение:
+
+    (x² + 9)(x² − 1) − (x² − 6)² = 155
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>155</mn></mrow><annotation encoding="application/x-tex">(x^2+9)(x^2-1)-(x^2-6)^2=155</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −√10; x = √10
+      correct: true
+    - id: 2
+      text: >-
+        x = −10; x = 10
+    - id: 3
+      text: >-
+        корней нет
+    - id: 4
+      text: >-
+        x = −5; x = 5
+    - id: 5
+      text: >-
+        x = −10√2; x = 10√2
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory
+  hint:
+    text: >-
+      Раскрой квадрат и произведение по отдельности.
+explanation:
+  text: |
+    (x² + 9)(x² − 1) = x⁴ − x² + 9x² − 9 =
+
+    = x⁴ + 8x² − 9
+
+    По формуле квадрата разности: (x² − 6)² = (x²)² − 2 · x² · 6 + 6² =
+
+    = x⁴ − 12x² + 36
+
+    x⁴ + 8x² − 9 − (x⁴ − 12x² + 36) = 155
+
+    Перед скобками минус, поэтому знак каждого слагаемого меняется: x⁴ + 8x² − 9 − x⁴ + 12x² − 36 = 155
+
+    20x² − 45 = 155
+
+    20x² = 155 + 45
+
+    20x² = 200
+
+    x² = 10
+
+    Так как 10 > 0, уравнение имеет два корня:
+
+    x₁ = −√10
+
+    x₂ = √10
+
+    Ответ: А. x = −√10; x = √10.
+
+    Проверка: при x² = 10 левая часть равна (10 + 9)(10 − 1) − (10 − 6)² = 171 − 16 = 155.
+  html: |
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">(x^2+9)(x^2-1)=x^4-x^2+9x^2-9=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">=x^4+8x^2-9</annotation></semantics></math></p>
+    <p>По формуле квадрата разности: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mn>6</mn><mo>+</mo><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(x^2-6)^2=(x^2)^2-2\cdot x^2\cdot6+6^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">=x^4-12x^2+36</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>36</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>155</mn></mrow><annotation encoding="application/x-tex">x^4+8x^2-9-(x^4-12x^2+36)=155</annotation></semantics></math></p>
+    <p>Перед скобками минус, поэтому знак каждого слагаемого меняется: <math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mo>−</mo><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>36</mn><mo>=</mo><mn>155</mn></mrow><annotation encoding="application/x-tex">x^4+8x^2-9-x^4+12x^2-36=155</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>20</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>45</mn><mo>=</mo><mn>155</mn></mrow><annotation encoding="application/x-tex">20x^2-45=155</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>20</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>155</mn><mo>+</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">20x^2=155+45</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>20</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>200</mn></mrow><annotation encoding="application/x-tex">20x^2=200</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x^2=10</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>10</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">10&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{10}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">x_2=\sqrt{10}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">x=-\sqrt{10}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">x=\sqrt{10}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x^2=10</annotation></semantics></math> левая часть равна <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>171</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>155</mn></mrow><annotation encoding="application/x-tex">(10+9)(10-1)-(10-6)^2=171-16=155</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 20
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'cancel-fourth-degree'

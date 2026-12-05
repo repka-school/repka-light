@@ -1,0 +1,87 @@
+status: active
+question:
+  text: |
+    Вычисли √(19 + 10√(18 + 4√14)).
+  html: |
+    <p>Вычисли <math><semantics><msqrt><mrow><mn>19</mn><mo>+</mo><mn>10</mn><msqrt><mrow><mn>18</mn><mo>+</mo><mn>4</mn><msqrt><mn>14</mn></msqrt></mrow></msqrt></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{19+10\sqrt{18+4\sqrt{14}}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        2 + √14
+    - id: 2
+      text: >-
+        5 − √14
+    - id: 3
+      text: >-
+        25 + √14
+    - id: 4
+      text: >-
+        5 + √14
+      correct: true
+    - id: 5
+      text: >-
+        39 + 10√14
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  hint:
+    text: |
+      Как представить 18 + 4√14 в виде квадрата суммы?
+    html: |
+      <p>Как представить <math><semantics><mrow><mn>18</mn><mo>+</mo><mn>4</mn><msqrt><mn>14</mn></msqrt></mrow><annotation encoding="application/x-tex">18+4\sqrt{14}</annotation></semantics></math> в виде квадрата суммы?</p>
+  theory:
+    - math-by-8:roots:root-expressions-4:theory-levels
+explanation:
+  text: |
+    Внутри стоит квадрат суммы:
+
+    18 + 4√14 =
+
+    = 2² + 2 · 2√14 + 14 =
+
+    = (2 + √14)²
+
+    Сумма положительна, поэтому внутренний корень равен 2 + √14. Подставим её под внешний корень:
+
+    √(19 + 10(2 + √14)) =
+
+    = √(19 + 20 + 10√14) =
+
+    = √(39 + 10√14)
+
+    Здесь 39 = 25 + 14, а 10√14 = 2 · 5√14:
+
+    √(39 + 10√14) =
+
+    = √((5 + √14)²) = 5 + √14
+
+    Ответ: Г. 5 + √14.
+  html: |
+    <p>Внутри стоит квадрат суммы:</p>
+    <p><math><semantics><mrow><mn>18</mn><mo>+</mo><mn>4</mn><msqrt><mn>14</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">18+4\sqrt{14}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><msqrt><mn>14</mn></msqrt><mo>+</mo><mn>14</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=2^2+2\cdot2\sqrt{14}+14=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(2+\sqrt{14})^2</annotation></semantics></math></p>
+    <p>Сумма положительна, поэтому внутренний корень равен <math><semantics><mrow><mn>2</mn><mo>+</mo><msqrt><mn>14</mn></msqrt></mrow><annotation encoding="application/x-tex">2+\sqrt{14}</annotation></semantics></math>. Подставим её под внешний корень:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>19</mn><mo>+</mo><mn>10</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{19+10(2+\sqrt{14})}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>19</mn><mo>+</mo><mn>20</mn><mo>+</mo><mn>10</mn><msqrt><mn>14</mn></msqrt></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{19+20+10\sqrt{14}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>39</mn><mo>+</mo><mn>10</mn><msqrt><mn>14</mn></msqrt></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{39+10\sqrt{14}}</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><mn>39</mn><mo>=</mo><mn>25</mn><mo>+</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">39=25+14</annotation></semantics></math>, а <math><semantics><mrow><mn>10</mn><msqrt><mn>14</mn></msqrt><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>5</mn><msqrt><mn>14</mn></msqrt></mrow><annotation encoding="application/x-tex">10\sqrt{14}=2\cdot5\sqrt{14}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>39</mn><mo>+</mo><mn>10</mn><msqrt><mn>14</mn></msqrt></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{39+10\sqrt{14}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>+</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mn>5</mn><mo>+</mo><msqrt><mn>14</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{(5+\sqrt{14})^2}=5+\sqrt{14}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mn>5</mn><mo>+</mo><msqrt><mn>14</mn></msqrt></mrow><annotation encoding="application/x-tex">5+\sqrt{14}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 201
+  extra:
+    topic: roots
+    lesson: root-expressions-4
+    type: nested-multilevel

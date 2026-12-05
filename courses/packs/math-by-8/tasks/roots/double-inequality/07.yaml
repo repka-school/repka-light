@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Реши двойное неравенство −12 ≤ (15 − 3x)/1,5 < 6.
+  html: |
+    <p>Реши двойное неравенство <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><mo>−</mo><mn>3</mn><mi>x</mi></mrow><mn>1,5</mn></mfrac></mstyle><mo>&lt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-12\le\dfrac{15-3x}{1{,}5}&lt;6</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [2; 11)
+  - id: 2
+    text: >-
+      (2; 11]
+    correct: true
+  - id: 3
+    text: >-
+      (3; 9]
+  - id: 4
+    text: >-
+      (−3; 6]
+  - id: 5
+    text: >-
+      (−25; 65]
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Умножь все три части на знаменатель дроби.
+  theory:
+  - math-by-8:roots:double-inequality:theory
+explanation:
+  text: |
+    Умножим все три части на положительное число 1,5.
+
+    −12 · 1,5 ≤ 15 − 3x < 6 · 1,5
+
+    −18 ≤ 15 − 3x < 9
+
+    −18 − 15 ≤ −3x < 9 − 15
+
+    −33 ≤ −3x < −6
+
+    При делении на −3 оба знака меняются.
+
+    11 ≥ x > 2
+
+    2 < x ≤ 11
+
+    Ответ: Б. (2; 11].
+
+    Проверка: при x = 2 дробь равна (15 − 3 · 2)/1,5 = 9/1,5 = 6, а по условию она должна быть меньше 6. При x = 11 дробь равна (15 − 3 · 11)/1,5 = −18/1,5 = −12. Равенство с −12 условие допускает.
+  html: |
+    <p>Умножим все три части на положительное число <math><semantics><mn>1,5</mn><annotation encoding="application/x-tex">1{,}5</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo>⋅</mo><mn>1,5</mn><mo>≤</mo><mn>15</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>6</mn><mo>⋅</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">-12\cdot1{,}5\le15-3x&lt;6\cdot1{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo>≤</mo><mn>15</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-18\le15-3x&lt;9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo>−</mo><mn>15</mn><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>9</mn><mo>−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-18-15\le-3x&lt;9-15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>33</mn><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-33\le-3x&lt;-6</annotation></semantics></math></p>
+    <p>При делении на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> оба знака меняются.</p>
+    <p><math><semantics><mrow><mn>11</mn><mo>≥</mo><mi>x</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">11\ge x&gt;2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mo>&lt;</mo><mi>x</mi><mo>≤</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">2&lt;x\le11</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>11</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(2;\,11]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> дробь равна <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><mo>−</mo><mn>3</mn><mo>⋅</mo><mn>2</mn></mrow><mn>1,5</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>1,5</mn></mfrac></mstyle><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\dfrac{15-3\cdot2}{1{,}5}=\dfrac{9}{1{,}5}=6</annotation></semantics></math>, а по условию она должна быть меньше <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=11</annotation></semantics></math> дробь равна <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><mo>−</mo><mn>3</mn><mo>⋅</mo><mn>11</mn></mrow><mn>1,5</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>18</mn></mrow><mn>1,5</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">\dfrac{15-3\cdot11}{1{,}5}=\dfrac{-18}{1{,}5}=-12</annotation></semantics></math>. Равенство с <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">-12</annotation></semantics></math> условие допускает.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 327
+  extra:
+    topic: roots
+    lesson: double-inequality
+    type: double-fraction

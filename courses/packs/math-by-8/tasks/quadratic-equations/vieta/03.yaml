@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Чему равны сумма S и произведение P корней уравнения 6x² − 11x − 35 = 0?
+  html: |
+    <p>Чему равны сумма <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> и произведение <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> корней уравнения <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mi>x</mi><mo>−</mo><mn>35</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">6x^2-11x-35=0</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      S = −11/6, P = −35/6
+  - id: 2
+    text: >-
+      S = 11, P = −35
+  - id: 3
+    text: >-
+      S = 11/6, P = 35/6
+  - id: 4
+    text: >-
+      S = 11/12, P = −35/12
+  - id: 5
+    text: >-
+      S = 11/6, P = −35/6
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta:theory
+  hint:
+    text: |-
+      Определи, есть ли корни, и раздели каждый член уравнения на старший коэффициент.
+explanation:
+  text: |
+    a = 6, b = −11, c = −35
+
+    D = (−11)² − 4 · 6 · (−35) =
+
+    = 121 + 840 = 961
+
+    Так как D > 0, уравнение имеет два корня. По теореме Виета:
+
+    S = x₁ + x₂ = −b/a = −(−11)/6 = 11/6
+
+    P = x₁x₂ = c/a = −35/6
+
+    Ответ: Д. S = 11/6, P = −35/6.
+
+    Проверка: по формуле корней x₁ = (11 − √961)/12 = (11 − 31)/12 = −5/3, x₂ = (11 + 31)/12 = 7/2; −5/3 + 7/2 = (−10 + 21)/6 = 11/6, −(5/3) · (7/2) = −35/6.
+  html: |
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>6</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">a=6,\ b=-11,\ c=-35</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>35</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-11)^2-4\cdot6\cdot(-35)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>121</mn><mo>+</mo><mn>840</mn><mo>=</mo><mn>961</mn></mrow><annotation encoding="application/x-tex">=121+840=961</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня. По теореме Виета:</p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>11</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">S=x_1+x_2=-\dfrac{b}{a}=\dfrac{-(-11)}{6}=\dfrac{11}{6}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>P</mi><mo>=</mo><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>c</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>35</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">P=x_1x_2=\dfrac{c}{a}=-\dfrac{35}{6}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>S</mi><mo>=</mo><mfrac><mn>11</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">S=\frac{11}{6}</annotation></semantics></math>, <math><semantics><mrow><mi>P</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>35</mn><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">P=-\frac{35}{6}</annotation></semantics></math>.</p>
+    <p>Проверка: по формуле корней <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>11</mn><mo>−</mo><msqrt><mn>961</mn></msqrt></mrow><mn>12</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>11</mn><mo>−</mo><mn>31</mn></mrow><mn>12</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1=\dfrac{11-\sqrt{961}}{12}=\dfrac{11-31}{12}=-\dfrac{5}{3}</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>11</mn><mo>+</mo><mn>31</mn></mrow><mn>12</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_2=\dfrac{11+31}{12}=\dfrac{7}{2}</annotation></semantics></math>; <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>3</mn></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>10</mn><mo>+</mo><mn>21</mn></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>11</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac{5}{3}+\dfrac{7}{2}=\dfrac{-10+21}{6}=\dfrac{11}{6}</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>35</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac{5}{3}\cdot\dfrac{7}{2}=-\dfrac{35}{6}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 64
+  extra:
+    topic: quadratic-equations
+    lesson: vieta
+    type: sum-product

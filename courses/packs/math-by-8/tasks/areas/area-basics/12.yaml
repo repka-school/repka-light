@@ -1,0 +1,150 @@
+status: active
+question:
+  text: |
+    ABCD — квадрат, M, N, P, Q — середины его сторон BC, CD, DA, AB. Отрезки AM, BN, CP, DQ ограничивают четырёхугольник EFGH. Какое утверждение о нём верно?
+
+    Квадрат ABCD, сторона AD внизу. Середины сторон: M на BC, N на CD, P на DA, Q на AB; половины каждой стороны отмечены штрихами. Проведены отрезки AM, BN, CP, DQ. Внутри они ограничивают закрашенный четырёхугольник EFGH: E — пересечение AM и BN, F — BN и CP, G — CP и DQ, H — DQ и AM.
+  html: |
+    <p><math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> — квадрат, <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>, <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>, <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>, <math><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> — середины его сторон <math><semantics><mrow><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">BC</annotation></semantics></math>, <math><semantics><mrow><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">CD</annotation></semantics></math>, <math><semantics><mrow><mi>D</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">DA</annotation></semantics></math>, <math><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math>. Отрезки <math><semantics><mrow><mi>A</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">AM</annotation></semantics></math>, <math><semantics><mrow><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">BN</annotation></semantics></math>, <math><semantics><mrow><mi>C</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">CP</annotation></semantics></math>, <math><semantics><mrow><mi>D</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">DQ</annotation></semantics></math> ограничивают четырёхугольник <math><semantics><mrow><mi>E</mi><mi>F</mi><mi>G</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EFGH</annotation></semantics></math>. Какое утверждение о нём верно?</p>
+    <p><img src="images/area-basics-12-question.png" alt="Квадрат ABCD, сторона AD внизу. Середины сторон: M на BC, N на CD, P на DA, Q на AB; половины каждой стороны отмечены штрихами. Проведены отрезки AM, BN, CP, DQ. Внутри они ограничивают закрашенный четырёхугольник EFGH: E — пересечение AM и BN, F — BN и CP, G — CP и DQ, H — DQ и AM."></p>
+  images:
+    - file: images/area-basics-12-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Параллелограмм, но не прямоугольник: углы не прямые
+    - id: 2
+      text: >-
+        Квадрат: так он выглядит на рисунке
+    - id: 3
+      text: >-
+        Квадрат: углы прямые, соседние стороны равны
+      correct: true
+    - id: 4
+      text: >-
+        Ромб, но не квадрат: стороны равны, углы не прямые
+    - id: 5
+      text: >-
+        Прямоугольник, но не квадрат: соседние стороны не равны
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadrilaterals-polygons
+  - subject: math
+    concept: triangle-congruence
+learning:
+  hint:
+    text: >-
+      Сравни прямоугольные треугольники ABM и BCN и найди с их помощью угол между отрезками AM и BN.
+  theory:
+    - by-school-math:geometry-8:rhombus-square:theory
+explanation:
+  text: |
+    Четырёхугольник AMCP — параллелограмм: AP = MC как половины равных сторон AD и BC, и AP ∥ MC. Поэтому AM ∥ CP.
+
+    Так же QBND — параллелограмм: QB = ND и QB ∥ ND. Поэтому BN ∥ DQ.
+
+    Противоположные стороны EFGH лежат на параллельных прямых, значит, EFGH — параллелограмм.
+
+    Прямоугольные треугольники ABM и BCN равны по двум катетам: AB = BC, BM = CN. Поэтому ∠BAM = ∠CBN.
+
+    В квадрате ABCD показаны треугольники ABM и BCN. Равные катеты BM и CN отмечены штрихами, равные углы BAM и CBN — одинаковыми дугами. Отрезки AM и BN пересекаются в точке E.
+
+    Найдём угол AEB треугольника ABE. Точка E лежит на AM и на BN, поэтому ∠BAE = ∠BAM = ∠CBN и ∠ABE = ∠ABN. Сумма двух других углов треугольника ABE:
+
+    ∠BAE + ∠ABE = ∠CBN + ∠ABN
+
+    Луч BN проходит внутри угла ABC и делит его на углы ABN и NBC:
+
+    ∠CBN + ∠ABN = ∠ABC = 90°
+
+    По сумме углов треугольника ABE:
+
+    ∠AEB = 180° − 90° = 90°
+
+    Угол HEF параллелограмма — это угол AEF, смежный с углом AEB:
+
+    ∠HEF = 180° − 90° = 90°
+
+    Параллелограмм с прямым углом — прямоугольник, значит, EFGH — прямоугольник.
+
+    ∠AEB = 90°, значит, AM ⊥ BN. Так как CP ∥ AM и DQ ∥ BN, то ∠BFC = 90° и ∠DHA = 90°.
+
+    Прямоугольные треугольники ABE и BCF равны по гипотенузе и острому углу: AB = BC, ∠BAE = ∠CBF. Поэтому AE = BF.
+
+    Прямоугольные треугольники DAQ и ABM равны по двум катетам: DA = AB, AQ = BM. Поэтому ∠ADH = ∠BAE.
+
+    Прямоугольные треугольники DAH и ABE равны по гипотенузе и острому углу: DA = AB, ∠ADH = ∠BAE. Поэтому AH = BE.
+
+    Сравним соседние стороны EF и EH. Точка E лежит на BF, а H — на AE:
+
+    EF = BF − BE
+
+    = AE − BE
+
+    = AE − AH
+
+    = EH
+
+    Прямоугольник с равными соседними сторонами — квадрат.
+
+    Тот же рисунок. У всех четырёх вершин EFGH стоят значки прямого угла, стороны EF и EH отмечены двумя штрихами.
+
+    Ответ: В. Квадрат: углы прямые, соседние стороны равны.
+
+    Ошибки в других вариантах.
+
+    А: параллельность противоположных сторон даёт только параллелограмм, а угол HEF прямой, как показано выше.
+
+    Б: по виду рисунка нельзя судить о прямых углах и равных сторонах: рисунок бывает неточным, и оба свойства нужно доказать.
+
+    Г: углы EFGH прямые, поэтому он не ромб с непрямыми углами.
+
+    Д: соседние стороны EF и EH равны, поэтому прямоугольник EFGH — квадрат.
+  html: |
+    <p>Четырёхугольник <math><semantics><mrow><mi>A</mi><mi>M</mi><mi>C</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">AMCP</annotation></semantics></math> — параллелограмм: <math><semantics><mrow><mi>A</mi><mi>P</mi><mo>=</mo><mi>M</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AP=MC</annotation></semantics></math> как половины равных сторон <math><semantics><mrow><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AD</annotation></semantics></math> и <math><semantics><mrow><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">BC</annotation></semantics></math>, и <math><semantics><mrow><mi>A</mi><mi>P</mi><mo>∥</mo><mi>M</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AP\parallel MC</annotation></semantics></math>. Поэтому <math><semantics><mrow><mi>A</mi><mi>M</mi><mo>∥</mo><mi>C</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">AM\parallel CP</annotation></semantics></math>.</p>
+    <p>Так же <math><semantics><mrow><mi>Q</mi><mi>B</mi><mi>N</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">QBND</annotation></semantics></math> — параллелограмм: <math><semantics><mrow><mi>Q</mi><mi>B</mi><mo>=</mo><mi>N</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">QB=ND</annotation></semantics></math> и <math><semantics><mrow><mi>Q</mi><mi>B</mi><mo>∥</mo><mi>N</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">QB\parallel ND</annotation></semantics></math>. Поэтому <math><semantics><mrow><mi>B</mi><mi>N</mi><mo>∥</mo><mi>D</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">BN\parallel DQ</annotation></semantics></math>.</p>
+    <p>Противоположные стороны <math><semantics><mrow><mi>E</mi><mi>F</mi><mi>G</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EFGH</annotation></semantics></math> лежат на параллельных прямых, значит, <math><semantics><mrow><mi>E</mi><mi>F</mi><mi>G</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EFGH</annotation></semantics></math> — параллелограмм.</p>
+    <p>Прямоугольные треугольники <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">ABM</annotation></semantics></math> и <math><semantics><mrow><mi>B</mi><mi>C</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">BCN</annotation></semantics></math> равны по двум катетам: <math><semantics><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AB=BC</annotation></semantics></math>, <math><semantics><mrow><mi>B</mi><mi>M</mi><mo>=</mo><mi>C</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">BM=CN</annotation></semantics></math>. Поэтому <math><semantics><mrow><mi>∠</mi><mi>B</mi><mi>A</mi><mi>M</mi><mo>=</mo><mi>∠</mi><mi>C</mi><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">\angle BAM=\angle CBN</annotation></semantics></math>.</p>
+    <p><img src="images/area-basics-12-triangles-solution.png" alt="В квадрате ABCD показаны треугольники ABM и BCN. Равные катеты BM и CN отмечены штрихами, равные углы BAM и CBN — одинаковыми дугами. Отрезки AM и BN пересекаются в точке E."></p>
+    <p>Найдём угол <math><semantics><mrow><mi>A</mi><mi>E</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AEB</annotation></semantics></math> треугольника <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ABE</annotation></semantics></math>. Точка <math><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math> лежит на <math><semantics><mrow><mi>A</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">AM</annotation></semantics></math> и на <math><semantics><mrow><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">BN</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>∠</mi><mi>B</mi><mi>A</mi><mi>E</mi><mo>=</mo><mi>∠</mi><mi>B</mi><mi>A</mi><mi>M</mi><mo>=</mo><mi>∠</mi><mi>C</mi><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">\angle BAE=\angle BAM=\angle CBN</annotation></semantics></math> и <math><semantics><mrow><mi>∠</mi><mi>A</mi><mi>B</mi><mi>E</mi><mo>=</mo><mi>∠</mi><mi>A</mi><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">\angle ABE=\angle ABN</annotation></semantics></math>. Сумма двух других углов треугольника <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ABE</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>B</mi><mi>A</mi><mi>E</mi><mo>+</mo><mi>∠</mi><mi>A</mi><mi>B</mi><mi>E</mi><mo>=</mo><mi>∠</mi><mi>C</mi><mi>B</mi><mi>N</mi><mo>+</mo><mi>∠</mi><mi>A</mi><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">\angle BAE+\angle ABE=\angle CBN+\angle ABN</annotation></semantics></math></p>
+    <p>Луч <math><semantics><mrow><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">BN</annotation></semantics></math> проходит внутри угла <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">ABC</annotation></semantics></math> и делит его на углы <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">ABN</annotation></semantics></math> и <math><semantics><mrow><mi>N</mi><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">NBC</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>C</mi><mi>B</mi><mi>N</mi><mo>+</mo><mi>∠</mi><mi>A</mi><mi>B</mi><mi>N</mi><mo>=</mo><mi>∠</mi><mi>A</mi><mi>B</mi><mi>C</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle CBN+\angle ABN=\angle ABC=90^\circ</annotation></semantics></math></p>
+    <p>По сумме углов треугольника <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ABE</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>A</mi><mi>E</mi><mi>B</mi><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>90</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle AEB=180^\circ-90^\circ=90^\circ</annotation></semantics></math></p>
+    <p>Угол <math><semantics><mrow><mi>H</mi><mi>E</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">HEF</annotation></semantics></math> параллелограмма — это угол <math><semantics><mrow><mi>A</mi><mi>E</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">AEF</annotation></semantics></math>, смежный с углом <math><semantics><mrow><mi>A</mi><mi>E</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AEB</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>H</mi><mi>E</mi><mi>F</mi><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>90</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle HEF=180^\circ-90^\circ=90^\circ</annotation></semantics></math></p>
+    <p>Параллелограмм с прямым углом — прямоугольник, значит, <math><semantics><mrow><mi>E</mi><mi>F</mi><mi>G</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EFGH</annotation></semantics></math> — прямоугольник.</p>
+    <p><math><semantics><mrow><mi>∠</mi><mi>A</mi><mi>E</mi><mi>B</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle AEB=90^\circ</annotation></semantics></math>, значит, <math><semantics><mrow><mi>A</mi><mi>M</mi><mo>⟂</mo><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">AM\perp BN</annotation></semantics></math>. Так как <math><semantics><mrow><mi>C</mi><mi>P</mi><mo>∥</mo><mi>A</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">CP\parallel AM</annotation></semantics></math> и <math><semantics><mrow><mi>D</mi><mi>Q</mi><mo>∥</mo><mi>B</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">DQ\parallel BN</annotation></semantics></math>, то <math><semantics><mrow><mi>∠</mi><mi>B</mi><mi>F</mi><mi>C</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle BFC=90^\circ</annotation></semantics></math> и <math><semantics><mrow><mi>∠</mi><mi>D</mi><mi>H</mi><mi>A</mi><mo>=</mo><msup><mn>90</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\angle DHA=90^\circ</annotation></semantics></math>.</p>
+    <p>Прямоугольные треугольники <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ABE</annotation></semantics></math> и <math><semantics><mrow><mi>B</mi><mi>C</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">BCF</annotation></semantics></math> равны по гипотенузе и острому углу: <math><semantics><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AB=BC</annotation></semantics></math>, <math><semantics><mrow><mi>∠</mi><mi>B</mi><mi>A</mi><mi>E</mi><mo>=</mo><mi>∠</mi><mi>C</mi><mi>B</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">\angle BAE=\angle CBF</annotation></semantics></math>. Поэтому <math><semantics><mrow><mi>A</mi><mi>E</mi><mo>=</mo><mi>B</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">AE=BF</annotation></semantics></math>.</p>
+    <p>Прямоугольные треугольники <math><semantics><mrow><mi>D</mi><mi>A</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">DAQ</annotation></semantics></math> и <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">ABM</annotation></semantics></math> равны по двум катетам: <math><semantics><mrow><mi>D</mi><mi>A</mi><mo>=</mo><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">DA=AB</annotation></semantics></math>, <math><semantics><mrow><mi>A</mi><mi>Q</mi><mo>=</mo><mi>B</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">AQ=BM</annotation></semantics></math>. Поэтому <math><semantics><mrow><mi>∠</mi><mi>A</mi><mi>D</mi><mi>H</mi><mo>=</mo><mi>∠</mi><mi>B</mi><mi>A</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\angle ADH=\angle BAE</annotation></semantics></math>.</p>
+    <p>Прямоугольные треугольники <math><semantics><mrow><mi>D</mi><mi>A</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">DAH</annotation></semantics></math> и <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">ABE</annotation></semantics></math> равны по гипотенузе и острому углу: <math><semantics><mrow><mi>D</mi><mi>A</mi><mo>=</mo><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">DA=AB</annotation></semantics></math>, <math><semantics><mrow><mi>∠</mi><mi>A</mi><mi>D</mi><mi>H</mi><mo>=</mo><mi>∠</mi><mi>B</mi><mi>A</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\angle ADH=\angle BAE</annotation></semantics></math>. Поэтому <math><semantics><mrow><mi>A</mi><mi>H</mi><mo>=</mo><mi>B</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">AH=BE</annotation></semantics></math>.</p>
+    <p>Сравним соседние стороны <math><semantics><mrow><mi>E</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">EF</annotation></semantics></math> и <math><semantics><mrow><mi>E</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EH</annotation></semantics></math>. Точка <math><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math> лежит на <math><semantics><mrow><mi>B</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">BF</annotation></semantics></math>, а <math><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> — на <math><semantics><mrow><mi>A</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">AE</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>E</mi><mi>F</mi><mo>=</mo><mi>B</mi><mi>F</mi><mo>−</mo><mi>B</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">EF=BF-BE</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>A</mi><mi>E</mi><mo>−</mo><mi>B</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">=AE-BE</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>A</mi><mi>E</mi><mo>−</mo><mi>A</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">=AE-AH</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>E</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">=EH</annotation></semantics></math></p>
+    <p>Прямоугольник с равными соседними сторонами — квадрат.</p>
+    <p><img src="images/area-basics-12-solution.png" alt="Тот же рисунок. У всех четырёх вершин EFGH стоят значки прямого угла, стороны EF и EH отмечены двумя штрихами."></p>
+    <p>Ответ: В. Квадрат: углы прямые, соседние стороны равны.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: параллельность противоположных сторон даёт только параллелограмм, а угол <math><semantics><mrow><mi>H</mi><mi>E</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">HEF</annotation></semantics></math> прямой, как показано выше.</p>
+    <p>Б: по виду рисунка нельзя судить о прямых углах и равных сторонах: рисунок бывает неточным, и оба свойства нужно доказать.</p>
+    <p>Г: углы <math><semantics><mrow><mi>E</mi><mi>F</mi><mi>G</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EFGH</annotation></semantics></math> прямые, поэтому он не ромб с непрямыми углами.</p>
+    <p>Д: соседние стороны <math><semantics><mrow><mi>E</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">EF</annotation></semantics></math> и <math><semantics><mrow><mi>E</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EH</annotation></semantics></math> равны, поэтому прямоугольник <math><semantics><mrow><mi>E</mi><mi>F</mi><mi>G</mi><mi>H</mi></mrow><annotation encoding="application/x-tex">EFGH</annotation></semantics></math> — квадрат.</p>
+  images:
+    - file: images/area-basics-12-triangles-solution.png
+    - file: images/area-basics-12-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Площади многоугольников'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Площади многоугольников».'
+  number: 12
+  extra:
+    topic: 'areas'
+    lesson: 'area-basics'
+    type: 'inner-square-shape'

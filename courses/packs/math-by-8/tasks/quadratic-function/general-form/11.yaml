@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Какое утверждение о значении 6 для функции y = 2x² − 3x + 4 верно?
+  html: |
+    <p>Какое утверждение о значении <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> для функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=2x^2-3x+4</annotation></semantics></math> верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Не принимает, так как D = −23 < 0
+    - id: 2
+      text: >-
+        Принимает, так как D = 25 > 0
+      correct: true
+    - id: 3
+      text: >-
+        Не принимает, так как D = −7 < 0
+    - id: 4
+      text: >-
+        Не принимает, так как D = −71 < 0
+    - id: 5
+      text: >-
+        Принимает: функция принимает любое значение
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory-value
+  hint:
+    text: |-
+      Приравняй правую часть формулы к шести. Как по дискриминанту узнать, есть ли у уравнения корни?
+explanation:
+  text: |
+    Функция принимает значение 6, если у уравнения 2x² − 3x + 4 = 6 есть корни. Перенесём 6 в левую часть:
+
+    2x² − 3x − 2 = 0
+
+    D = (−3)² − 4 · 2 · (−2) =
+
+    = 9 + 16 = 25
+
+    Так как D > 0, у уравнения два корня:
+
+    x₁ = (3 − 5)/4 = −0,5
+
+    x₂ = (3 + 5)/4 = 2
+
+    Значит, функция принимает значение 6.
+
+    Ответ: Б. Принимает, так как D = 25 > 0.
+
+    Проверка: при x = 2 получаем 2 · 2² − 3 · 2 + 4 = 8 − 6 + 4 = 6.
+
+    Ошибки в других вариантах.
+
+    А: D = (−3)² − 4 · 2 · 4 = 9 − 32 = −23 — это дискриминант трёхчлена 2x² − 3x + 4, в котором 6 не перенесли. Он говорит только о значении 0.
+
+    В: D = 9 − 16 = −7 получится, если в дискриминант подставить c = 2 вместо c = −2: потерян знак свободного члена.
+
+    Г: D = −71 получится, если перенести 6 без смены знака: у уравнения 2x² − 3x + 10 = 0 дискриминант 9 − 80 = −71.
+
+    Д: квадратичная функция принимает не любое значение. Например, значение 0 эта функция не принимает: у уравнения 2x² − 3x + 4 = 0 дискриминант −23 < 0.
+  html: |
+    <p>Функция принимает значение <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>, если у уравнения <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">2x^2-3x+4=6</annotation></semantics></math> есть корни. Перенесём <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> в левую часть:</p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-3x-2=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-3)^2-4\cdot2\cdot(-2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">=9+16=25</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, у уравнения два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>−</mo><mn>5</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{3-5}{4}=-0{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>+</mo><mn>5</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{3+5}{4}=2</annotation></semantics></math></p>
+    <p>Значит, функция принимает значение <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+    <p>Ответ: Б. Принимает, так как <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>25</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=25&gt;0</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> получаем <math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mn>2</mn><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>8</mn><mo>−</mo><mn>6</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">2\cdot2^2-3\cdot2+4=8-6+4=6</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>9</mn><mo>−</mo><mn>32</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">D=(-3)^2-4\cdot2\cdot4=9-32=-23</annotation></semantics></math> — это дискриминант трёхчлена <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">2x^2-3x+4</annotation></semantics></math>, в котором <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> не перенесли. Он говорит только о значении <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>.</p>
+    <p>В: <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>9</mn><mo>−</mo><mn>16</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">D=9-16=-7</annotation></semantics></math> получится, если в дискриминант подставить <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">c=2</annotation></semantics></math> вместо <math><semantics><mrow><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">c=-2</annotation></semantics></math>: потерян знак свободного члена.</p>
+    <p>Г: <math><semantics><mrow><mi>D</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>71</mn></mrow><annotation encoding="application/x-tex">D=-71</annotation></semantics></math> получится, если перенести <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> без смены знака: у уравнения <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-3x+10=0</annotation></semantics></math> дискриминант <math><semantics><mrow><mn>9</mn><mo>−</mo><mn>80</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>71</mn></mrow><annotation encoding="application/x-tex">9-80=-71</annotation></semantics></math>.</p>
+    <p>Д: квадратичная функция принимает не любое значение. Например, значение <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> эта функция не принимает: у уравнения <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-3x+4=0</annotation></semantics></math> дискриминант <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-23&lt;0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 42
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'value-exists'

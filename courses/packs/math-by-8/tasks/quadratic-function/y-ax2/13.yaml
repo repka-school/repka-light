@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Функция задана формулой y = 0,4x². Запись y(−2,6) означает её значение при x = −2,6. Расположи y(−2,6), y(√8) и y(2,1) в порядке возрастания.
+  html: |
+    <p>Функция задана формулой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,4</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=0{,}4x^2</annotation></semantics></math>. Запись <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-2{,}6)</annotation></semantics></math> означает её значение при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn></mrow><annotation encoding="application/x-tex">x=-2{,}6</annotation></semantics></math>. Расположи <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-2{,}6)</annotation></semantics></math>, <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>8</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(\sqrt{8})</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(2{,}1)</annotation></semantics></math> в порядке возрастания.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        y(−2,6) < y(2,1) < y(√8)
+    - id: 2
+      text: >-
+        y(√8) < y(2,1) < y(−2,6)
+    - id: 3
+      text: >-
+        y(√8) < y(−2,6) < y(2,1)
+    - id: 4
+      text: >-
+        y(2,1) < y(−2,6) < y(√8)
+      correct: true
+    - id: 5
+      text: >-
+        y(2,1) < y(√8) < y(−2,6)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Значение функции зависит только от квадрата аргумента. Сравни квадраты трёх аргументов и подумай, как на порядок влияет знак коэффициента.
+explanation:
+  text: |
+    Значение 0,4x² зависит только от x², а противоположные числа имеют один и тот же квадрат. Поэтому значения в противоположных точках равны:
+
+    y(−2,6) = y(2,6)
+
+    Так как 0,4 > 0, чем больше x², тем больше значение. Найдём квадраты аргументов:
+
+    (−2,6)² = (−2,6) · (−2,6) = 6,76
+
+    (√8)² = 8
+
+    2,1² = 2,1 · 2,1 = 4,41
+
+    4,41 < 6,76 < 8
+
+    Умножим все части на положительное число 0,4, знаки неравенств сохраняются:
+
+    0,4 · 4,41 < 0,4 · 6,76 < 0,4 · 8
+
+    y(2,1) < y(−2,6) < y(√8)
+
+    Парабола y = 0,4x², на ней точки с абсциссами −2,6, 2,1 и √8. Пунктиры от точек ведут к подписям; снизу вверх: y(2,1), y(−2,6), y(√8). Пунктир от точки −2,6 проходит через пустой кружок — точку правой ветви с абсциссой 2,6: значения в точках −2,6 и 2,6 равны.
+
+    Ответ: Г. y(2,1) < y(−2,6) < y(√8).
+
+    Проверка: y(2,1) = 0,4 · 4,41 = 1,764
+
+    y(−2,6) = 0,4 · 6,76 = 2,704
+
+    y(√8) = 0,4 · 8 = 3,2
+  html: |
+    <p>Значение <math><semantics><mrow><mn>0,4</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">0{,}4x^2</annotation></semantics></math> зависит только от <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, а противоположные числа имеют один и тот же квадрат. Поэтому значения в противоположных точках равны:</p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-2{,}6)=y(2{,}6)</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>0,4</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}4&gt;0</annotation></semantics></math>, чем больше <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, тем больше значение. Найдём квадраты аргументов:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>6,76</mn></mrow><annotation encoding="application/x-tex">(-2{,}6)^2=(-2{,}6)\cdot(-2{,}6)=6{,}76</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>8</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">(\sqrt{8})^2=8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>2,1</mn><mn>2</mn></msup><mo>=</mo><mn>2,1</mn><mo>⋅</mo><mn>2,1</mn><mo>=</mo><mn>4,41</mn></mrow><annotation encoding="application/x-tex">2{,}1^2=2{,}1\cdot2{,}1=4{,}41</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4,41</mn><mo>&lt;</mo><mn>6,76</mn><mo>&lt;</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">4{,}41&lt;6{,}76&lt;8</annotation></semantics></math></p>
+    <p>Умножим все части на положительное число <math><semantics><mn>0,4</mn><annotation encoding="application/x-tex">0{,}4</annotation></semantics></math>, знаки неравенств сохраняются:</p>
+    <p><math><semantics><mrow><mn>0,4</mn><mo>⋅</mo><mn>4,41</mn><mo>&lt;</mo><mn>0,4</mn><mo>⋅</mo><mn>6,76</mn><mo>&lt;</mo><mn>0,4</mn><mo>⋅</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">0{,}4\cdot4{,}41&lt;0{,}4\cdot6{,}76&lt;0{,}4\cdot8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>8</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(2{,}1)&lt;y(-2{,}6)&lt;y(\sqrt{8})</annotation></semantics></math></p>
+    <p><img src="images/y-ax2-compare-solution.png" alt="Парабола y = 0,4x², на ней точки с абсциссами −2,6, 2,1 и √8. Пунктиры от точек ведут к подписям; снизу вверх: y(2,1), y(−2,6), y(√8). Пунктир от точки −2,6 проходит через пустой кружок — точку правой ветви с абсциссой 2,6: значения в точках −2,6 и 2,6 равны."></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>8</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(2{,}1)&lt;y(-2{,}6)&lt;y(\sqrt{8})</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0,4</mn><mo>⋅</mo><mn>4,41</mn><mo>=</mo><mn>1,764</mn></mrow><annotation encoding="application/x-tex">y(2{,}1)=0{,}4\cdot4{,}41=1{,}764</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0,4</mn><mo>⋅</mo><mn>6,76</mn><mo>=</mo><mn>2,704</mn></mrow><annotation encoding="application/x-tex">y(-2{,}6)=0{,}4\cdot6{,}76=2{,}704</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>8</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0,4</mn><mo>⋅</mo><mn>8</mn><mo>=</mo><mn>3,2</mn></mrow><annotation encoding="application/x-tex">y(\sqrt{8})=0{,}4\cdot8=3{,}2</annotation></semantics></math></p>
+  images:
+    - file: images/y-ax2-compare-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 13
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'compare-symmetric-values'

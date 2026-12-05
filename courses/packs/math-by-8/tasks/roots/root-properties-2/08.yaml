@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    (5/6)√72 : ((2/3)√2)
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><mrow><mfrac><mn>5</mn><mn>6</mn></mfrac><msqrt><mn>72</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\frac{5}{6}\sqrt{72}:\left(\frac{2}{3}\sqrt{2}\right)</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        15/2
+      correct: true
+    - id: 2
+      text: >-
+        10/3
+    - id: 3
+      text: >-
+        45
+    - id: 4
+      text: >-
+        24/5
+    - id: 5
+      text: >-
+        5/4
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Раздели отдельно коэффициент на коэффициент и корень на корень.
+explanation:
+  text: |
+    Разделим отдельно коэффициенты и отдельно корни:
+
+    (5/6)√72 : ((2/3)√2) =
+
+    = ((5/6) : (2/3)) · (√72 : √2)
+
+    Чтобы разделить на дробь, умножим на обратную ей дробь:
+
+    (5/6) : (2/3) = (5/6) · (3/2) =
+
+    = 15/12 = 5/4
+
+    √72 : √2 = √(72 : 2) = √36 = 6
+
+    (5/4) · 6 = 30/4 = 15/2
+
+    Ответ: А. 15/2.
+  html: |
+    <p>Разделим отдельно коэффициенты и отдельно корни:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle><msqrt><mn>72</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{5}{6}\sqrt{72}:\left(\dfrac{2}{3}\sqrt{2}\right)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle><mo lspace="0.2222em" rspace="0.2222em">:</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>72</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=\left(\dfrac{5}{6}:\dfrac{2}{3}\right)\cdot(\sqrt{72}:\sqrt{2})</annotation></semantics></math></p>
+    <p>Чтобы разделить на дробь, умножим на обратную ей дробь:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle><mo lspace="0.2222em" rspace="0.2222em">:</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{5}{6}:\dfrac{2}{3}=\dfrac{5}{6}\cdot\dfrac{3}{2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>15</mn><mn>12</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{15}{12}=\dfrac{5}{4}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>72</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>2</mn></msqrt><mo>=</mo><msqrt><mrow><mn>72</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn></mrow></msqrt><mo>=</mo><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\sqrt{72}:\sqrt{2}=\sqrt{72:2}=\sqrt{36}=6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><mn>6</mn><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>30</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>15</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{5}{4}\cdot6=\dfrac{30}{4}=\dfrac{15}{2}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>15</mn><mn>2</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{15}{2}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 78
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'coef-roots-product'

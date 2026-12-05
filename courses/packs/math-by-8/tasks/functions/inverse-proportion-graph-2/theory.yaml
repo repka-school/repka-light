@@ -1,0 +1,82 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Как меняются значения функции y = 12,6/x, когда аргумент растёт?
+
+    Найдём её значения при положительных x:
+
+    x | y
+    1,8 | 7
+    3,6 | 3,5
+    6,3 | 2
+
+    и при отрицательных x:
+
+    x | y
+    −6,3 | −2
+    −3,6 | −3,5
+    −1,8 | −7
+
+    При x > 0 все значения положительны, при x < 0 — отрицательны. И в каждой таблице аргумент растёт, а значение функции уменьшается.
+
+    Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Тёмная кривая y = 12,6/x лежит в I и III четвертях, на ней отмечены точки (1,8; 7), (3,6; 3,5), (6,3; 2), (−6,3; −2), (−3,6; −3,5), (−1,8; −7). Точки (3,6; 3,5) и (−3,6; −3,5) подписаны и соединены серым пунктиром, который проходит через начало координат O. Цветная кривая y = −12,6/x лежит во II и IV четвертях.
+
+    Знаки значений. Если k > 0, то дробь k/x положительна при x > 0 и отрицательна при x < 0: знак дроби совпадает со знаком x. Если k < 0, то наоборот: функция положительна при x < 0 и отрицательна при x > 0.
+
+    Напомним: функция убывает на промежутке, если большему значению аргумента из этого промежутка соответствует меньшее значение функции. Если большему значению аргумента соответствует большее значение функции, функция возрастает.
+
+    Правило. При k > 0 функция y = k/x убывает на каждом из промежутков x < 0 и x > 0. При k < 0 она возрастает на каждом из них.
+
+    Например, у функции y = −12,6/x коэффициент k = −12,6 < 0. При x = 1,8 её значение −7, при x = 6,3 значение −2: аргумент увеличился, и значение увеличилось.
+
+    Обрати внимание: нельзя сказать, что функция y = 12,6/x убывает на всей области определения. При x = −3,6 её значение −3,5, а при x = 3,6 значение 3,5: аргумент больше, и значение больше. Точки (−3,6; −3,5) и (3,6; 3,5) лежат на разных ветвях, поэтому говорят «убывает на каждом из промежутков x < 0 и x > 0».
+
+    Что произойдёт, если заменить аргумент x противоположным числом −x?
+
+    k/(−x) = −k/x
+
+    При противоположных значениях аргумента значения функции тоже противоположны. Например, у y = 12,6/x при x = 1,8 значение 7, а при x = −1,8 значение −7.
+
+    Если точка (a; b) лежит на гиперболе, то и точка (−a; −b) лежит на ней. Такие точки симметричны относительно начала координат, поэтому и ветви гиперболы симметричны относительно начала координат.
+
+    Запомни: точке (x; y) одной ветви соответствует симметричная ей относительно начала координат точка (−x; −y) другой ветви.
+  html: |
+    <p>Задача. Как меняются значения функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12,6</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{12{,}6}{x}</annotation></semantics></math>, когда аргумент растёт?</p>
+    <p>Найдём её значения при положительных <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <table>
+    <tr><th><math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th><th><math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math></th></tr>
+    <tr><td><math><semantics><mn>1,8</mn><annotation encoding="application/x-tex">1{,}8</annotation></semantics></math></td><td><math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mn>3,6</mn><annotation encoding="application/x-tex">3{,}6</annotation></semantics></math></td><td><math><semantics><mn>3,5</mn><annotation encoding="application/x-tex">3{,}5</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mn>6,3</mn><annotation encoding="application/x-tex">6{,}3</annotation></semantics></math></td><td><math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math></td></tr>
+    </table>
+    <p>и при отрицательных <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <table>
+    <tr><th><math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th><th><math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math></th></tr>
+    <tr><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6,3</mn></mrow><annotation encoding="application/x-tex">-6{,}3</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,6</mn></mrow><annotation encoding="application/x-tex">-3{,}6</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">-3{,}5</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn></mrow><annotation encoding="application/x-tex">-1{,}8</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math></td></tr>
+    </table>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> все значения положительны, при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> — отрицательны. И в каждой таблице аргумент растёт, а значение функции уменьшается.</p>
+    <p><img src="images/inverse-proportion-graph-2-theory-question.png" alt="Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Тёмная кривая y = 12,6/x лежит в I и III четвертях, на ней отмечены точки (1,8; 7), (3,6; 3,5), (6,3; 2), (−6,3; −2), (−3,6; −3,5), (−1,8; −7). Точки (3,6; 3,5) и (−3,6; −3,5) подписаны и соединены серым пунктиром, который проходит через начало координат O. Цветная кривая y = −12,6/x лежит во II и IV четвертях."></p>
+    <p>Знаки значений. Если <math><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&gt;0</annotation></semantics></math>, то дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{k}{x}</annotation></semantics></math> положительна при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> и отрицательна при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>: знак дроби совпадает со знаком <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Если <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math>, то наоборот: функция положительна при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> и отрицательна при <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>.</p>
+    <p>Напомним: функция убывает на промежутке, если большему значению аргумента из этого промежутка соответствует меньшее значение функции. Если большему значению аргумента соответствует большее значение функции, функция возрастает.</p>
+    <p>Правило. При <math><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&gt;0</annotation></semantics></math> функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{k}{x}</annotation></semantics></math> убывает на каждом из промежутков <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>. При <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math> она возрастает на каждом из них.</p>
+    <p>Например, у функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12,6</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{12{,}6}{x}</annotation></semantics></math> коэффициент <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12,6</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k=-12{,}6&lt;0</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1,8</mn></mrow><annotation encoding="application/x-tex">x=1{,}8</annotation></semantics></math> её значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math>, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6,3</mn></mrow><annotation encoding="application/x-tex">x=6{,}3</annotation></semantics></math> значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>: аргумент увеличился, и значение увеличилось.</p>
+    <p>Обрати внимание: нельзя сказать, что функция <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12,6</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{12{,}6}{x}</annotation></semantics></math> убывает на всей области определения. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,6</mn></mrow><annotation encoding="application/x-tex">x=-3{,}6</annotation></semantics></math> её значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">-3{,}5</annotation></semantics></math>, а при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3,6</mn></mrow><annotation encoding="application/x-tex">x=3{,}6</annotation></semantics></math> значение <math><semantics><mn>3,5</mn><annotation encoding="application/x-tex">3{,}5</annotation></semantics></math>: аргумент больше, и значение больше. Точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,6</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3{,}6;\,-3{,}5)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3,6</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3{,}6;\,3{,}5)</annotation></semantics></math> лежат на разных ветвях, поэтому говорят «убывает на каждом из промежутков <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math>».</p>
+    <p>Что произойдёт, если заменить аргумент <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> противоположным числом <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">-x</annotation></semantics></math>?</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>x</mi></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{k}{-x}=-\dfrac{k}{x}</annotation></semantics></math></p>
+    <p>При противоположных значениях аргумента значения функции тоже противоположны. Например, у <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12,6</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{12{,}6}{x}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1,8</mn></mrow><annotation encoding="application/x-tex">x=1{,}8</annotation></semantics></math> значение <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>, а при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn></mrow><annotation encoding="application/x-tex">x=-1{,}8</annotation></semantics></math> значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math>.</p>
+    <p>Если точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(a;\,b)</annotation></semantics></math> лежит на гиперболе, то и точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>a</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-a;\,-b)</annotation></semantics></math> лежит на ней. Такие точки симметричны относительно начала координат, поэтому и ветви гиперболы симметричны относительно начала координат.</p>
+    <p>Запомни: точке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x;\,y)</annotation></semantics></math> одной ветви соответствует симметричная ей относительно начала координат точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-x;\,-y)</annotation></semantics></math> другой ветви.</p>
+  images:
+    - file: images/inverse-proportion-graph-2-theory-question.png
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+learning:
+  title: Знаки, возрастание и убывание функции y = k/x
+  subject: math

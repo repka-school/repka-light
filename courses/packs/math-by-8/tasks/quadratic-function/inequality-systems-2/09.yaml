@@ -1,0 +1,102 @@
+status: active
+question:
+  text: |
+    Стержни AC и BD служат диагоналями ромбовидного воздушного змея. Стержень AC на 8 см длиннее стержня BD. Площадь ромба равна половине произведения его диагоналей. Площадь змея должна быть больше 120 см², но не больше 330 см².
+
+    Каркас имеет форму ромба с вершинами A слева, B вверху, C справа и D внизу. Горизонтальный стержень AC и вертикальный BD пересекаются под прямым углом.
+
+    Какой длины может быть стержень BD?
+  html: '<p>Стержни <math><semantics><mrow><mi>A</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AC</annotation></semantics></math> и <math><semantics><mrow><mi>B</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">BD</annotation></semantics></math> служат диагоналями ромбовидного воздушного змея. Стержень <math><semantics><mrow><mi>A</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AC</annotation></semantics></math> на <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math> см длиннее стержня <math><semantics><mrow><mi>B</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">BD</annotation></semantics></math>. Площадь ромба равна половине произведения его диагоналей. Площадь змея должна быть больше <math><semantics><mn>120</mn><annotation encoding="application/x-tex">120</annotation></semantics></math> см², но не больше <math><semantics><mn>330</mn><annotation encoding="application/x-tex">330</annotation></semantics></math> см².</p>
+
+    <p><img src="images/inequality-systems-2-09-question.png" alt="Каркас имеет форму ромба с вершинами A слева, B вверху, C справа и D внизу. Горизонтальный стержень AC и вертикальный BD пересекаются под прямым углом."></p>
+
+    <p>Какой длины может быть стержень <math><semantics><mrow><mi>B</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">BD</annotation></semantics></math>?</p>'
+  images:
+  - file: images/inequality-systems-2-09-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[12; 22] см'
+  - id: 2
+    text: (20; 30] см
+  - id: 3
+    text: (12; 22) см
+  - id: 4
+    text: (12; 30] см
+  - id: 5
+    text: (12; 22] см
+    correct: true
+explanation:
+  text: |
+    Пусть x см — длина BD. Тогда AC имеет длину (x + 8) см. Длина x положительна и может быть дробной.
+
+    Подставим длины стержней в формулу площади:
+
+    120 < x(x + 8)/2 ≤ 330.
+
+    Удвоим обе части каждого неравенства:
+
+    x(x + 8) > 2 · 120 и x(x + 8) ≤ 2 · 330.
+
+    240 < x² + 8x ≤ 660
+
+    240 + 16 < x² + 8x + 16 ≤ 660 + 16
+
+    256 < (x + 4)² ≤ 676.
+
+    Так как x + 4 > 0, берём положительные корни:
+
+    16 < x + 4 ≤ 26
+
+    12 < x ≤ 22.
+
+    Ответ: Д. (12; 22] см.
+
+    Проверка: при длине 12 см площадь равна 12 · 20 : 2 = 120 см². Это значение исключено. При длине 22 см площадь равна 22 · 30 : 2 = 330 см² и допустима.
+  html: '<p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — длина <math><semantics><mrow><mi>B</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">BD</annotation></semantics></math>. Тогда <math><semantics><mrow><mi>A</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AC</annotation></semantics></math> имеет длину <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x+8)</annotation></semantics></math> см. Длина <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> положительна и может быть дробной.</p>
+
+    <p>Подставим длины стержней в формулу площади:</p>
+
+    <p><math><semantics><mrow><mn>120</mn><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>2</mn></mfrac></mstyle><mo>≤</mo><mn>330</mn></mrow><annotation encoding="application/x-tex">120&lt;\dfrac{x(x+8)}{2}\le330</annotation></semantics></math>.</p>
+
+    <p>Удвоим обе части каждого неравенства:</p>
+
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>2</mn><mo>⋅</mo><mn>120</mn><mo separator="true">,</mo></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>2</mn><mo>⋅</mo><mn>330</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x(x+8)&gt;2\cdot120,\\x(x+8)\le2\cdot330\end{cases}</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><mn>240</mn><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>≤</mo><mn>660</mn></mrow><annotation encoding="application/x-tex">240&lt;x^2+8x\le660</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>240</mn><mo>+</mo><mn>16</mn><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>16</mn><mo>≤</mo><mn>660</mn><mo>+</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">240+16&lt;x^2+8x+16\le660+16</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>256</mn><mo>&lt;</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>676</mn></mrow><annotation encoding="application/x-tex">256&lt;(x+4)^2\le676</annotation></semantics></math>.</p>
+
+    <p>Так как <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>4</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x+4&gt;0</annotation></semantics></math>, берём положительные корни:</p>
+
+    <p><math><semantics><mrow><mn>16</mn><mo>&lt;</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>≤</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">16&lt;x+4\le26</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>12</mn><mo>&lt;</mo><mi>x</mi><mo>≤</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">12&lt;x\le22</annotation></semantics></math>.</p>
+
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>12</mn><mo separator="true">;</mo><mn>22</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(12;22]</annotation></semantics></math> см.</p>
+
+    <p>Проверка: при длине <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> см площадь равна <math><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>20</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">12\cdot20:2=120</annotation></semantics></math> см². Это значение исключено. При длине <math><semantics><mn>22</mn><annotation encoding="application/x-tex">22</annotation></semantics></math> см площадь равна <math><semantics><mrow><mn>22</mn><mo>⋅</mo><mn>30</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>330</mn></mrow><annotation encoding="application/x-tex">22\cdot30:2=330</annotation></semantics></math> см² и допустима.</p>'
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems-2:theory-model
+  hint:
+    text: Площадь ромба можно выразить через его диагонали. Возьми длину короткого стержня за неизвестную и вырази через неё длину второго.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2
+    type: length-product-bounds
+  number: 205

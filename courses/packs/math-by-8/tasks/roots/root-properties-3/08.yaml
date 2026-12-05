@@ -1,0 +1,86 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(51² + 68²).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><msup><mn>51</mn><mn>2</mn></msup><mo>+</mo><msup><mn>68</mn><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{51^2+68^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        119
+    - id: 2
+      text: >-
+        5
+    - id: 3
+      text: >-
+        425
+    - id: 4
+      text: >-
+        1445
+    - id: 5
+      text: >-
+        85
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: factoring
+learning:
+  hint:
+    text: >-
+      Числа 51 и 68 делятся на одно и то же число. Запиши каждое как произведение этого числа на меньшее и вынеси общий множитель квадратов за скобки.
+explanation:
+  text: |
+    Для суммы свойства корня нет, поэтому запишем сумму квадратов произведением. Числа 51 и 68 делятся на 17: 51 = 17 · 3 и 68 = 17 · 4.
+
+    51² + 68² =
+
+    = (17 · 3)² + (17 · 4)² =
+
+    = 17² · 3² + 17² · 4² =
+
+    Вынесем общий множитель 17² за скобки:
+
+    = 17² · (3² + 4²) =
+
+    = 17² · (9 + 16) = 17² · 25
+
+    Оба множителя положительны, поэтому корень из произведения равен произведению корней:
+
+    √(51² + 68²) = √(17² · 25) =
+
+    = √(17²) · √25 =
+
+    √(17²) = 17, так как 17 ≥ 0.
+
+    = 17 · 5 = 85
+
+    Ответ: Д. 85.
+  html: |
+    <p>Для суммы свойства корня нет, поэтому запишем сумму квадратов произведением. Числа 51 и 68 делятся на 17: <math><semantics><mrow><mn>51</mn><mo>=</mo><mn>17</mn><mo>⋅</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">51=17\cdot3</annotation></semantics></math> и <math><semantics><mrow><mn>68</mn><mo>=</mo><mn>17</mn><mo>⋅</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">68=17\cdot4</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mn>51</mn><mn>2</mn></msup><mo>+</mo><msup><mn>68</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">51^2+68^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>17</mn><mo>⋅</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>17</mn><mo>⋅</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(17\cdot3)^2+(17\cdot4)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>17</mn><mn>2</mn></msup><mo>⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>17</mn><mn>2</mn></msup><mo>⋅</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=17^2\cdot3^2+17^2\cdot4^2=</annotation></semantics></math></p>
+    <p>Вынесем общий множитель <math><semantics><msup><mn>17</mn><mn>2</mn></msup><annotation encoding="application/x-tex">17^2</annotation></semantics></math> за скобки:</p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>17</mn><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=17^2\cdot(3^2+4^2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>17</mn><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>17</mn><mn>2</mn></msup><mo>⋅</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">=17^2\cdot(9+16)=17^2\cdot25</annotation></semantics></math></p>
+    <p>Оба множителя положительны, поэтому корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><msqrt><mrow><msup><mn>51</mn><mn>2</mn></msup><mo>+</mo><msup><mn>68</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><msup><mn>17</mn><mn>2</mn></msup><mo>⋅</mo><mn>25</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{51^2+68^2}=\sqrt{17^2\cdot25}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><msup><mn>17</mn><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mn>25</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{17^2}\cdot\sqrt{25}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><msup><mn>17</mn><mn>2</mn></msup></msqrt><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">\sqrt{17^2}=17</annotation></semantics></math>, так как <math><semantics><mrow><mn>17</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">17\ge0</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo>=</mo><mn>17</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>85</mn></mrow><annotation encoding="application/x-tex">=17\cdot5=85</annotation></semantics></math></p>
+    <p>Ответ: Д. 85.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 90
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'root-sum-squares-factor'

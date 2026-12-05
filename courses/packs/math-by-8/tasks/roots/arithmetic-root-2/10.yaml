@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(3 1/4 + √(1 + √64)).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mn>3</mn><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>+</mo><msqrt><mrow><mn>1</mn><mo>+</mo><msqrt><mn>64</mn></msqrt></mrow></msqrt></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{3\frac{1}{4}+\sqrt{1+\sqrt{64}}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3 1/2
+    - id: 2
+      text: >-
+        6 1/4
+    - id: 3
+      text: >-
+        3 1/8
+    - id: 4
+      text: >-
+        6 1/2
+    - id: 5
+      text: >-
+        2 1/2
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Считай изнутри наружу: сначала самый внутренний корень, затем корень, в котором он стоит, и только потом внешний.
+explanation:
+  text: |
+    Корни считаем изнутри наружу, начиная с самого внутреннего. Так как 8 ≥ 0 и 8² = 64, по определению √64 = 8.
+
+    Подставим его в средний корень:
+
+    √(1 + √64) = √(1 + 8) =
+
+    = √9 = 3
+
+    Подставим значение среднего корня под внешний:
+
+    √(3 1/4 + √(1 + √64)) = √(3 1/4 + 3) =
+
+    = √(6 1/4)
+
+    Переведём смешанное число в неправильную дробь:
+
+    6 1/4 = (6 · 4 + 1)/4 = 25/4
+
+    (5/2)² = 25/4
+
+    Так как 5/2 ≥ 0 и (5/2)² = 6 1/4, по определению √(6 1/4) = 5/2 = 2 1/2.
+
+    Ответ: Д. 2 1/2.
+  html: |
+    <p>Корни считаем изнутри наружу, начиная с самого внутреннего. Так как <math><semantics><mrow><mn>8</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">8\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">8^2=64</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\sqrt{64}=8</annotation></semantics></math>.</p>
+    <p>Подставим его в средний корень:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>1</mn><mo>+</mo><msqrt><mn>64</mn></msqrt></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>1</mn><mo>+</mo><mn>8</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{1+\sqrt{64}}=\sqrt{1+8}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">=\sqrt{9}=3</annotation></semantics></math></p>
+    <p>Подставим значение среднего корня под внешний:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>3</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo>+</mo><msqrt><mrow><mn>1</mn><mo>+</mo><msqrt><mn>64</mn></msqrt></mrow></msqrt></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>3</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo>+</mo><mn>3</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{3\dfrac{1}{4}+\sqrt{1+\sqrt{64}}}=\sqrt{3\dfrac{1}{4}+3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>6</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{6\dfrac{1}{4}}</annotation></semantics></math></p>
+    <p>Переведём смешанное число в неправильную дробь:</p>
+    <p><math><semantics><mrow><mn>6</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mo>⋅</mo><mn>4</mn><mo>+</mo><mn>1</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">6\dfrac{1}{4}=\dfrac{6\cdot4+1}{4}=\dfrac{25}{4}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(\dfrac{5}{2}\right)^2=\dfrac{25}{4}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mfrac><mn>5</mn><mn>2</mn></mfrac><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{5}{2}\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>5</mn><mn>2</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>6</mn><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{5}{2}\right)^2=6\frac{1}{4}</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mrow><mn>6</mn><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow></msqrt><mo>=</mo><mfrac><mn>5</mn><mn>2</mn></mfrac><mo>=</mo><mn>2</mn><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{6\frac{1}{4}}=\frac{5}{2}=2\frac{1}{2}</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mn>2</mn><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">2\frac{1}{2}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 40
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-2'
+    type: 'nested-roots'

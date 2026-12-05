@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Чему равны коэффициенты a, b и c в уравнении −x² + 23 = 0?
+  html: |
+    <p>Чему равны коэффициенты <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> и <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> в уравнении <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>23</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-x^2+23=0</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        a = −1, b = 0, c = 23
+      correct: true
+    - id: 2
+      text: >-
+        a = 1, b = 0, c = 23
+    - id: 3
+      text: >-
+        a = −1, b = 1, c = 23
+    - id: 4
+      text: >-
+        a = −2, b = 0, c = 23
+    - id: 5
+      text: >-
+        a = −1, b = 23, c = 0
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory
+  hint:
+    text: >-
+      Запиши член −x² как произведение числа на x².
+    html: |
+      <p>Запиши член <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-x^2</annotation></semantics></math> как произведение числа на <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Член −x² — это −1 · x². Члена с x нет, поэтому запишем его как 0 · x:
+
+    −1 · x² + 0 · x + 23 = 0
+
+    a = −1, b = 0, c = 23
+
+    Ответ: А. a = −1, b = 0, c = 23.
+  html: |
+    <p>Член <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-x^2</annotation></semantics></math> — это <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-1\cdot x^2</annotation></semantics></math>. Члена с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> нет, поэтому запишем его как <math><semantics><mrow><mn>0</mn><mo>⋅</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">0\cdot x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>⋅</mo><mi>x</mi><mo>+</mo><mn>23</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-1\cdot x^2+0\cdot x+23=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>0</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">a=-1,\ b=0,\ c=23</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>0</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">a=-1,\ b=0,\ c=23</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 3
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'read-coefficients'

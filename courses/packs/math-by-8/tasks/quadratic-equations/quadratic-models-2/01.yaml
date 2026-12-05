@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |-
+    Площадь прямоугольного задника для кукольного театра равна 312 дм². Длина задника на 11 дм больше ширины. Вдоль каждого длинного края вставят по рейке от угла до угла. Какова общая длина двух реек?
+  html: |-
+    <p>Площадь прямоугольного задника для кукольного театра равна 312 дм². Длина задника на 11 дм больше ширины. Вдоль каждого длинного края вставят по рейке от угла до угла. Какова общая длина двух реек?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      26 дм
+  - id: 2
+    text: >-
+      37 дм
+  - id: 3
+    text: >-
+      48 дм
+    correct: true
+  - id: 4
+    text: >-
+      74 дм
+  - id: 5
+    text: >-
+      24 дм
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory
+  hint:
+    text: |-
+      Вырази длинную сторону через короткую. Когда найдёшь размеры задника, посмотри, вдоль каких сторон идут рейки.
+explanation:
+  text: |
+    Пусть x дм — ширина задника. Тогда его длина равна (x + 11) дм.
+
+    По условию площадь равна 312 дм²: x(x + 11) = 312
+
+    x² + 11x − 312 = 0
+
+    D = 11² − 4 · 1 · (−312) =
+
+    = 121 + 1248 = 1369 = 37²
+
+    x₁ = (−11 − 37)/2 = −24
+
+    x₂ = (−11 + 37)/2 = 13
+
+    Ширина положительна, поэтому x₁ не подходит. Ширина задника 13 дм, длина 13 + 11 = 24 дм.
+
+    Рейки идут вдоль двух длинных краёв, их общая длина 2 · 24 = 48 дм.
+
+    Ответ: В. 48 дм.
+
+    Проверка: 13 · 24 = 312 дм², 24 − 13 = 11 дм.
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> дм — ширина задника. Тогда его длина равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x+11)</annotation></semantics></math> дм.</p>
+    <p>По условию площадь равна 312 дм²: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>312</mn></mrow><annotation encoding="application/x-tex">x(x+11)=312</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>11</mn><mi>x</mi><mo>−</mo><mn>312</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+11x-312=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>11</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>312</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=11^2-4\cdot1\cdot(-312)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>121</mn><mo>+</mo><mn>1248</mn><mo>=</mo><mn>1369</mn><mo>=</mo><msup><mn>37</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=121+1248=1369=37^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>11</mn><mo>−</mo><mn>37</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-11-37}{2}=-24</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>11</mn><mo>+</mo><mn>37</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-11+37}{2}=13</annotation></semantics></math></p>
+    <p>Ширина положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Ширина задника 13 дм, длина <math><semantics><mrow><mn>13</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">13+11=24</annotation></semantics></math> дм.</p>
+    <p>Рейки идут вдоль двух длинных краёв, их общая длина <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>24</mn><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">2\cdot24=48</annotation></semantics></math> дм.</p>
+    <p>Ответ: В. 48 дм.</p>
+    <p>Проверка: <math><semantics><mrow><mn>13</mn><mo>⋅</mo><mn>24</mn><mo>=</mo><mn>312</mn></mrow><annotation encoding="application/x-tex">13\cdot24=312</annotation></semantics></math> дм², <math><semantics><mrow><mn>24</mn><mo>−</mo><mn>13</mn><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">24-13=11</annotation></semantics></math> дм.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 125
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: rectangle-area-difference

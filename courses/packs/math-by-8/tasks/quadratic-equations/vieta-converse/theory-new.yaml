@@ -1,0 +1,43 @@
+kind: theory
+status: active
+question:
+  text: |
+    Как записать уравнение с корнями 1 и 13? При x = 1 обращается в нуль множитель x − 1, а при x = 13 — множитель x − 13. Поэтому подходит уравнение (x − 1)(x − 13) = 0. Раскрыв скобки, получим x² − 14x + 13 = 0.
+
+    В записи (x − u)(x − v) = x² − (u + v)x + uv видна роль каждого числа. Коэффициент при x равен сумме корней с обратным знаком, а свободный член равен их произведению.
+
+    Чтобы составить уравнение с новыми корнями, нужно:
+
+    1) найти сумму S новых корней;
+
+    2) найти их произведение P;
+
+    3) записать уравнение x² − Sx + P = 0.
+
+    Пример. Корни −5 и 8 умножили на −2. Сумма исходных корней равна 3, поэтому сумма новых равна (−2) · 3 = −6.
+
+    Произведение исходных корней равно −40. Каждый из двух корней получил множитель −2, значит, новое произведение равно (−2)² · (−40) = −160. По найденным сумме и произведению запишем x² + 6x − 160 = 0.
+
+    Обрати внимание: если корни взаимно обратны, их произведение уже известно. Оно равно 1.
+
+    Запомни: при умножении обоих корней на k их сумма умножается на k, а произведение — на k².
+  html: |
+    <p>Как записать уравнение с корнями 1 и 13? При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> обращается в нуль множитель <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x-1</annotation></semantics></math>, а при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">x=13</annotation></semantics></math> — множитель <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">x-13</annotation></semantics></math>. Поэтому подходит уравнение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-1)(x-13)=0</annotation></semantics></math>. Раскрыв скобки, получим <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>14</mn><mi>x</mi><mo>+</mo><mn>13</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-14x+13=0</annotation></semantics></math>.</p>
+    <p>В записи <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>u</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">(x-u)(x-v)=x^2-(u+v)x+uv</annotation></semantics></math> видна роль каждого числа. Коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен сумме корней с обратным знаком, а свободный член равен их произведению.</p>
+    <p>Чтобы составить уравнение с новыми корнями, нужно:</p>
+    <p>1) найти сумму <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> новых корней;</p>
+    <p>2) найти их произведение <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>;</p>
+    <p>3) записать уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>S</mi><mi>x</mi><mo>+</mo><mi>P</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-Sx+P=0</annotation></semantics></math>.</p>
+    <p>Пример. Корни −5 и 8 умножили на −2. Сумма исходных корней равна 3, поэтому сумма новых равна <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">(-2)\cdot3=-6</annotation></semantics></math>.</p>
+    <p>Произведение исходных корней равно −40. Каждый из двух корней получил множитель −2, значит, новое произведение равно <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>40</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>160</mn></mrow><annotation encoding="application/x-tex">(-2)^2\cdot(-40)=-160</annotation></semantics></math>. По найденным сумме и произведению запишем <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>160</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+6x-160=0</annotation></semantics></math>.</p>
+    <p>Обрати внимание: если корни взаимно обратны, их произведение уже известно. Оно равно 1.</p>
+    <p>Запомни: при умножении обоих корней на <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> их сумма умножается на <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>, а произведение — на <math><semantics><msup><mi>k</mi><mn>2</mn></msup><annotation encoding="application/x-tex">k^2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'vieta-converse'
+learning:
+  title: Как составить уравнение с новыми корнями
+  subject: math

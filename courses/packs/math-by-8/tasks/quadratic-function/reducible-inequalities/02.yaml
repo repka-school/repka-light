@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Реши неравенство 5x² − 3x + 11 > 3x² − 3x + 33.
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>11</mn><mo>&gt;</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">5x^2-3x+11&gt;3x^2-3x+33</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−√11; √11)
+  - id: 2
+    text: x ∈ (−∞; −11) ∪ (11; +∞)
+  - id: 3
+    text: x ∈ (√11; +∞)
+  - id: 4
+    text: x ∈ (−∞; −√11) ∪ (√11; +∞)
+    correct: true
+  - id: 5
+    text: x ∈ (−∞; −√11] ∪ [√11; +∞)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: algebraic-expressions
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities:theory
+  hint:
+    text: Собери в одной части отдельно квадраты, линейные слагаемые и свободные члены.
+explanation:
+  text: |
+    5x² − 3x + 11 − 3x² + 3x − 33 > 0
+
+    2x² − 22 > 0
+
+    x² > 11
+
+    Границы найдём из равенства x² = 11.
+
+    x₁ = −√11
+
+    x₂ = √11
+
+    На оси отмечены пустые точки −√11 и √11. Заштрихованы два внешних луча со знаками плюс. Между точками стоит минус.
+
+    У параболы y = 2x² − 22 ветви направлены вверх. Она выше оси на внешних промежутках. В точках пересечения строгое неравенство не выполняется.
+
+    Ответ: Г. x ∈ (−∞; −√11) ∪ (√11; +∞).
+
+    Проверка: на обеих границах x² = 11. Слева 5 · 11 − 3x + 11 = 66 − 3x, справа 3 · 11 − 3x + 33 = 66 − 3x.
+  html: |
+    <p><math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>11</mn><mo>−</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>33</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5x^2-3x+11-3x^2+3x-33&gt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>22</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-22&gt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x^2&gt;11</annotation></semantics></math></p>
+    <p>Границы найдём из равенства <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x^2=11</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{11}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">x_2=\sqrt{11}</annotation></semantics></math></p>
+    <p><img src="images/reducible-inequalities-02-solution.png" alt="На оси отмечены пустые точки −√11 и √11. Заштрихованы два внешних луча со знаками плюс. Между точками стоит минус."></p>
+    <p>У параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">y=2x^2-22</annotation></semantics></math> ветви направлены вверх. Она выше оси на внешних промежутках. В точках пересечения строгое неравенство не выполняется.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;-\sqrt{11})\cup(\sqrt{11};+\infty)</annotation></semantics></math>.</p>
+    <p>Проверка: на обеих границах <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x^2=11</annotation></semantics></math>. Слева <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>11</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>11</mn><mo>=</mo><mn>66</mn><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">5\cdot11-3x+11=66-3x</annotation></semantics></math>, справа <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>11</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>33</mn><mo>=</mo><mn>66</mn><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">3\cdot11-3x+33=66-3x</annotation></semantics></math>.</p>
+  images:
+  - file: images/reducible-inequalities-02-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities
+    type: collect-terms
+  number: 162

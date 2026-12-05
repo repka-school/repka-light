@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Найди наибольший промежуток возрастания функции y = 2x² + 10x + 9.
+  html: |
+    <p>Найди наибольший промежуток возрастания функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">y=2x^2+10x+9</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−∞; −2,5]
+  - id: 2
+    text: '[2,5; +∞)'
+  - id: 3
+    text: '[−5; +∞)'
+  - id: 4
+    text: '[−2,5; +∞)'
+    correct: true
+  - id: 5
+    text: '[−10; +∞)'
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:graph-algorithm:theory
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  hint:
+    text: |
+      Найди абсциссу вершины по коэффициентам при x² и x.
+    html: |
+      <p>Найди абсциссу вершины по коэффициентам при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> и <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    x₀ = −10/(2 · 2) = −10/4 = −2,5
+
+    Коэффициент при квадрате положителен, поэтому ветви направлены вверх. Слева от вершины функция убывает, а начиная с x = −2,5 возрастает.
+
+    Верхняя строка показывает рост аргумента слева направо. Под отметкой −2,5 нисходящая стрелка сменяется восходящей. Правая стрелка выделена толщиной.
+
+    Ответ: Г. [−2,5; +∞).
+  html: |
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mrow><mn>2</mn><mo>⋅</mo><mn>2</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x_{0}=-\dfrac{10}{2\cdot2}=-\dfrac{10}{4}=-2{,}5</annotation></semantics></math></p>
+    <p>Коэффициент при квадрате положителен, поэтому ветви направлены вверх. Слева от вершины функция убывает, а начиная с <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x=-2{,}5</annotation></semantics></math> возрастает.</p>
+    <p><img src="images/monotonic-sign-07-solution.png" alt="Верхняя строка показывает рост аргумента слева направо. Под отметкой −2,5 нисходящая стрелка сменяется восходящей. Правая стрелка выделена толщиной."></p>
+    <p><strong>Ответ:</strong> Г. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-2{,}5;+\infty)</annotation></semantics></math>.</p>
+  images:
+  - file: images/monotonic-sign-07-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: formula-monotonicity
+  number: 102

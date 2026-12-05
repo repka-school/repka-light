@@ -1,0 +1,37 @@
+kind: theory
+status: active
+question:
+  text: |
+    Один корень уравнения 5x² + 95x + c = 0 на 3 больше другого. Как узнать c, если пока неизвестны оба корня?
+
+    По теореме Виета для корней уравнения ax² + bx + c = 0 выполняются равенства x₁ + x₂ = −b/a и x₁x₂ = c/a. Здесь известны a и b, поэтому начнём с суммы.
+
+    1) Найди сумму корней. В нашем примере она равна −95 : 5 = −19.
+
+    2) Запиши, что известно о самих корнях. Если меньший корень равен t, то больший равен t + 3. Их сумма даёт уравнение t + (t + 3) = −19. Значит, 2t = −22, откуда t = −11. Больший корень равен −11 + 3 = −8.
+
+    3) Используй произведение корней. Из второго равенства Виета следует c = ax₁x₂. Получаем c = 5 · (−11) · (−8) = 440.
+
+    Что меняется при другом условии? Если один корень уже дан, вычти его из известной суммы. Если корни относятся как 2 : 5, обозначь их 2t и 5t. Тогда их сумма равна 7t.
+
+    Обрати внимание: у неприведённого уравнения произведение корней равно c/a. Чтобы восстановить c, умножь произведение на a.
+
+    Запомни: если известна сумма корней, найди оба корня по дополнительному условию, а по их произведению восстанови свободный член.
+  html: |
+    <p>Один корень уравнения <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>95</mn><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5x^2+95x+c=0</annotation></semantics></math> на 3 больше другого. Как узнать <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>, если пока неизвестны оба корня?</p>
+    <p>По теореме Виета для корней уравнения <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math> выполняются равенства <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mi>b</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">x_1+x_2=-\frac{b}{a}</annotation></semantics></math> и <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mi>c</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">x_1x_2=\frac{c}{a}</annotation></semantics></math>. Здесь известны <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, поэтому начнём с суммы.</p>
+    <p>1) Найди сумму корней. В нашем примере она равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>95</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">-95:5=-19</annotation></semantics></math>.</p>
+    <p>2) Запиши, что известно о самих корнях. Если меньший корень равен <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>, то больший равен <math><semantics><mrow><mi>t</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">t+3</annotation></semantics></math>. Их сумма даёт уравнение <math><semantics><mrow><mi>t</mi><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">t+(t+3)=-19</annotation></semantics></math>. Значит, <math><semantics><mrow><mn>2</mn><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">2t=-22</annotation></semantics></math>, откуда <math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">t=-11</annotation></semantics></math>. Больший корень равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo>+</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-11+3=-8</annotation></semantics></math>.</p>
+    <p>3) Используй произведение корней. Из второго равенства Виета следует <math><semantics><mrow><mi>c</mi><mo>=</mo><mi>a</mi><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">c=ax_1x_2</annotation></semantics></math>. Получаем <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>5</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>440</mn></mrow><annotation encoding="application/x-tex">c=5\cdot(-11)\cdot(-8)=440</annotation></semantics></math>.</p>
+    <p>Что меняется при другом условии? Если один корень уже дан, вычти его из известной суммы. Если корни относятся как <math><semantics><mrow><mn>2</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">2:5</annotation></semantics></math>, обозначь их <math><semantics><mrow><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">2t</annotation></semantics></math> и <math><semantics><mrow><mn>5</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">5t</annotation></semantics></math>. Тогда их сумма равна <math><semantics><mrow><mn>7</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">7t</annotation></semantics></math>.</p>
+    <p>Обрати внимание: у неприведённого уравнения произведение корней равно <math><semantics><mfrac><mi>c</mi><mi>a</mi></mfrac><annotation encoding="application/x-tex">\frac{c}{a}</annotation></semantics></math>. Чтобы восстановить <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>, умножь произведение на <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p>Запомни: если известна сумма корней, найди оба корня по дополнительному условию, а по их произведению восстанови свободный член.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'vieta-2'
+learning:
+  title: Как найти неизвестный корень или коэффициент
+  subject: math

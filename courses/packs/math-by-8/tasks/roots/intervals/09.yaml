@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Выбери все промежутки, которым принадлежит число −2,4.
+  html: |
+    <p>Выбери все промежутки, которым принадлежит число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn></mrow><annotation encoding="application/x-tex">-2{,}4</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: (−∞; −2,4)
+  - id: 2
+    text: '[−2,4; 1)'
+    correct: true
+  - id: 3
+    text: '[−2,3; 4]'
+  - id: 4
+    text: (−2,5; −2,3]
+    correct: true
+  - id: 5
+    text: (−7; −2,4]
+    correct: true
+explanation:
+  text: |
+    А. Открытый луч содержит только числа меньше −2,4. Сам конец в него не входит.
+
+    Б. Число −2,4 совпадает с левым концом. Квадратная скобка включает его.
+
+    В. Левый конец −2,3 больше числа −2,4, поэтому это число лежит вне отрезка.
+
+    Г. Из −2,5 < −2,4 < −2,3 видно, что число лежит внутри полуинтервала.
+
+    Д. Число −2,4 совпадает с правым концом, и квадратная скобка включает его.
+
+    Ответ: Б, Г, Д. [−2,4; 1), (−2,5; −2,3], (−7; −2,4].
+  html: |
+    <p>А. Открытый луч содержит только числа меньше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn></mrow><annotation encoding="application/x-tex">-2{,}4</annotation></semantics></math>. Сам конец в него не входит.</p>
+    <p>Б. Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn></mrow><annotation encoding="application/x-tex">-2{,}4</annotation></semantics></math> совпадает с левым концом. Квадратная скобка включает его.</p>
+    <p>В. Левый конец <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,3</mn></mrow><annotation encoding="application/x-tex">-2{,}3</annotation></semantics></math> больше числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn></mrow><annotation encoding="application/x-tex">-2{,}4</annotation></semantics></math>, поэтому это число лежит вне отрезка.</p>
+    <p>Г. Из <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2,3</mn></mrow><annotation encoding="application/x-tex">-2{,}5&lt;-2{,}4&lt;-2{,}3</annotation></semantics></math> видно, что число лежит внутри полуинтервала.</p>
+    <p>Д. Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn></mrow><annotation encoding="application/x-tex">-2{,}4</annotation></semantics></math> совпадает с правым концом, и квадратная скобка включает его.</p>
+    <p>Ответ: Б, Г, Д. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn><mo separator="true">;</mo><mn>1</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-2{,}4;1)</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2,3</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-2{,}5;-2{,}3]</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2,4</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-7;-2{,}4]</annotation></semantics></math>.</p>
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сравни данное число с концами каждого промежутка. При равенстве посмотри, какая скобка стоит у этого конца.
+  theory:
+  - math-by-8:roots:intervals:theory-numbers
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 246
+  extra:
+    topic: roots
+    lesson: intervals
+    type: number-in-interval

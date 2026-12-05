@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √((−3)¹¹/(−3)⁵).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mfrac><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>11</mn></msup><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>5</mn></msup></mfrac></msqrt><annotation encoding="application/x-tex">\sqrt{\frac{(-3)^{11}}{(-3)^5}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        729
+    - id: 2
+      text: >-
+        −27
+    - id: 3
+      text: >-
+        6561
+    - id: 4
+      text: >-
+        выражение не имеет смысла
+    - id: 5
+      text: >-
+        27
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Сначала упрости частное степеней с одинаковым основанием, которое стоит под корнем.
+explanation:
+  text: |
+    При делении степеней с одинаковым основанием показатели вычитаем:
+
+    (−3)¹¹/(−3)⁵ = (−3)¹¹⁻⁵ = (−3)⁶
+
+    Показатель 6 чётный: (−3)⁶ = ((−3)³)². Корень из квадрата равен модулю:
+
+    √((−3)⁶) = √(((−3)³)²) = |(−3)³| =
+
+    = |−27| = 27
+
+    Ответ: Д. 27.
+  html: |
+    <p>При делении степеней с одинаковым основанием показатели вычитаем:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>11</mn></msup><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>5</mn></msup></mfrac></mstyle><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mn>11</mn><mo>−</mo><mn>5</mn></mrow></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">\dfrac{(-3)^{11}}{(-3)^5}=(-3)^{11-5}=(-3)^6</annotation></semantics></math></p>
+    <p>Показатель 6 чётный: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>6</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-3)^6=\left((-3)^3\right)^2</annotation></semantics></math>. Корень из квадрата равен модулю:</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>6</mn></msup></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mi>|</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(-3)^6}=\sqrt{\left((-3)^3\right)^2}=|(-3)^3|=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mi>|</mi><mo>−</mo><mn>27</mn><mi>|</mi><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">=|-27|=27</annotation></semantics></math></p>
+    <p>Ответ: Д. 27.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 111
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-of-powers'

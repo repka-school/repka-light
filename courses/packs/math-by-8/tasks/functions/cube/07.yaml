@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    При каком значении x функция y = x³ принимает значение 343/512?
+  html: |
+    <p>При каком значении <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math> принимает значение <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>343</mn><mn>512</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{343}{512}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7/8
+      correct: true
+    - id: 2
+      text: >-
+        8/7
+    - id: 3
+      text: >-
+        49/64
+    - id: 4
+      text: >-
+        7/512
+    - id: 5
+      text: >-
+        343/8
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: powers
+  - subject: math
+    concept: rational-numbers
+learning:
+  theory:
+    - math-by-8:functions:cube:theory
+  hint:
+    text: >-
+      Представь числитель в виде произведения трёх равных чисел. Сделай то же со знаменателем.
+explanation:
+  text: |
+    x³ = 343/512
+
+    Представим числитель и знаменатель как кубы.
+
+    343 = 7 · 49 = 7³
+
+    512 = 8 · 64 = 8³
+
+    x³ = 7³/(8³) = (7/8)³
+
+    x = 7/8
+
+    Ответ: А. 7/8.
+
+    Проверка: (7/8) · (7/8) · (7/8) = 343/512.
+  html: |
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>343</mn><mn>512</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x^3=\dfrac{343}{512}</annotation></semantics></math></p>
+    <p>Представим числитель и знаменатель как кубы.</p>
+    <p><math><semantics><mrow><mn>343</mn><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>49</mn><mo>=</mo><msup><mn>7</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">343=7\cdot49=7^3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>512</mn><mo>=</mo><mn>8</mn><mo>⋅</mo><mn>64</mn><mo>=</mo><msup><mn>8</mn><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">512=8\cdot64=8^3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mn>7</mn><mn>3</mn></msup><msup><mn>8</mn><mn>3</mn></msup></mfrac></mstyle><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>8</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">x^3=\dfrac{7^3}{8^3}=\left(\dfrac78\right)^3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>8</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\dfrac78</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>8</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac78</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>8</mn></mfrac></mstyle><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>8</mn></mfrac></mstyle><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7</mn><mn>8</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>343</mn><mn>512</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac78\cdot\dfrac78\cdot\dfrac78=\dfrac{343}{512}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 39
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-argument

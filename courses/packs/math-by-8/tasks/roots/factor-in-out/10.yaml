@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Вынеси множитель за знак корня: √(147x³).
+  html: |
+    <p>Вынеси множитель за знак корня: <math><semantics><msqrt><mrow><mn>147</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{147x^3}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        7x√(3x)
+      correct: true
+    - id: 2
+      text: >-
+        −7x√(3x)
+    - id: 3
+      text: >-
+        7x²√(3x)
+    - id: 4
+      text: >-
+        49x√(3x)
+    - id: 5
+      text: >-
+        7x√3
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Подумай, при каких x корень имеет смысл: это подскажет знак буквы, которую ты вынесешь из-под корня.
+explanation:
+  text: |
+    Корень имеет смысл, только если 147x³ ≥ 0, то есть x³ ≥ 0. Нечётная степень имеет тот же знак, что и основание, поэтому x ≥ 0.
+
+    Наибольший множитель-квадрат числа 147 — это 49: 147 = 49 · 3.
+
+    Нечётную степень разобьём на чётную и первую: x³ = x² · x.
+
+    √(147x³) = √(49 · x² · 3x) =
+
+    = √49 · √(x²) · √(3x) = 7|x|√(3x)
+
+    Так как x ≥ 0, то |x| = x:
+
+    7|x|√(3x) = 7x√(3x)
+
+    Ответ: А. 7x√(3x).
+
+    Проверка: при x ≥ 0 число 7x√(3x) неотрицательно, и его квадрат равен подкоренному выражению: (7x√(3x))² = 49x² · 3x = 147x³.
+  html: |
+    <p>Корень имеет смысл, только если <math><semantics><mrow><mn>147</mn><msup><mi>x</mi><mn>3</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">147x^3\ge0</annotation></semantics></math>, то есть <math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^3\ge0</annotation></semantics></math>. Нечётная степень имеет тот же знак, что и основание, поэтому <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math>.</p>
+    <p>Наибольший множитель-квадрат числа 147 — это 49: <math><semantics><mrow><mn>147</mn><mo>=</mo><mn>49</mn><mo>⋅</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">147=49\cdot3</annotation></semantics></math>.</p>
+    <p>Нечётную степень разобьём на чётную и первую: <math><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">x^3=x^2\cdot x</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>147</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>49</mn><mo>⋅</mo><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mn>3</mn><mi>x</mi></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{147x^3}=\sqrt{49\cdot x^2\cdot3x}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>49</mn></msqrt><mo>⋅</mo><msqrt><msup><mi>x</mi><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><mrow><mn>3</mn><mi>x</mi></mrow></msqrt><mo>=</mo><mn>7</mn><mi>|</mi><mi>x</mi><mi>|</mi><msqrt><mrow><mn>3</mn><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{49}\cdot\sqrt{x^2}\cdot\sqrt{3x}=7|x|\sqrt{3x}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math>, то <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">|x|=x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>7</mn><mi>|</mi><mi>x</mi><mi>|</mi><msqrt><mrow><mn>3</mn><mi>x</mi></mrow></msqrt><mo>=</mo><mn>7</mn><mi>x</mi><msqrt><mrow><mn>3</mn><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">7|x|\sqrt{3x}=7x\sqrt{3x}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mn>7</mn><mi>x</mi><msqrt><mrow><mn>3</mn><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">7x\sqrt{3x}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math> число <math><semantics><mrow><mn>7</mn><mi>x</mi><msqrt><mrow><mn>3</mn><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">7x\sqrt{3x}</annotation></semantics></math> неотрицательно, и его квадрат равен подкоренному выражению: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mi>x</mi><msqrt><mrow><mn>3</mn><mi>x</mi></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>49</mn><msup><mi>x</mi><mn>2</mn></msup><mo>⋅</mo><mn>3</mn><mi>x</mi><mo>=</mo><mn>147</mn><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">(7x\sqrt{3x})^2=49x^2\cdot3x=147x^3</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 133
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-odd-power'

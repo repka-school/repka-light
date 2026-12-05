@@ -1,0 +1,71 @@
+status: active
+question:
+  text: >-
+    Какое из предложенных чисел нельзя получить, возведя рациональное число в квадрат?
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        256
+    - id: 2
+      text: >-
+        0,4489
+    - id: 3
+      text: >-
+        1,69
+    - id: 4
+      text: >-
+        3,24
+    - id: 5
+      text: >-
+        143
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: rational-numbers
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Запиши число в виде несократимой дроби. Проверь, являются ли её числитель и знаменатель квадратами целых чисел.
+  theory:
+    - math-by-8:roots:irrational-numbers:theory
+explanation:
+  text: |
+    Если квадрат несократимой дроби равен целому числу, знаменатель дроби равен единице. Значит, это целое число должно быть квадратом целого числа.
+
+    256 = 16²
+
+    11² = 121 < 143 < 144 = 12²
+
+    Значит, 143 не может быть квадратом рационального числа. Проверим остальные числа:
+
+    0,4489 = 0,67²
+
+    1,69 = 1,3²
+
+    3,24 = 1,8²
+
+    Ответ: Д. 143.
+  html: |
+    <p>Если квадрат несократимой дроби равен целому числу, знаменатель дроби равен единице. Значит, это целое число должно быть квадратом целого числа.</p>
+    <p><math><semantics><mrow><mn>256</mn><mo>=</mo><msup><mn>16</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">256=16^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>11</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn><mo>&lt;</mo><mn>143</mn><mo>&lt;</mo><mn>144</mn><mo>=</mo><msup><mn>12</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">11^2=121&lt;143&lt;144=12^2</annotation></semantics></math></p>
+    <p>Значит, <math><semantics><mn>143</mn><annotation encoding="application/x-tex">143</annotation></semantics></math> не может быть квадратом рационального числа. Проверим остальные числа:</p>
+    <p><math><semantics><mrow><mn>0,4489</mn><mo>=</mo><msup><mn>0,67</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">0{,}4489=0{,}67^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>1,69</mn><mo>=</mo><msup><mn>1,3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1{,}69=1{,}3^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3,24</mn><mo>=</mo><msup><mn>1,8</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3{,}24=1{,}8^2</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mn>143</mn><annotation encoding="application/x-tex">143</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 209
+  extra:
+    topic: 'roots'
+    lesson: 'irrational-numbers'
+    type: 'rational-square-exists'

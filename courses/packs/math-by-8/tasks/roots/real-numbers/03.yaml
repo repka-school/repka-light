@@ -1,0 +1,63 @@
+status: active
+question:
+  text: Выбери все верные записи о том, что число не принадлежит множеству.
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: √289 ∉ N
+  - id: 2
+    text: 0 ∉ N
+    correct: true
+  - id: 3
+    text: −4,8 ∉ Q
+  - id: 4
+    text: √74 ∉ Z
+    correct: true
+  - id: 5
+    text: 32/8 ∉ R
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: real-numbers
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Упрости дробь и вычисли те корни, под которыми стоят полные квадраты.
+  theory:
+  - math-by-8:roots:irrational-numbers:theory
+  - math-by-8:roots:real-numbers:theory
+explanation:
+  text: |
+    Б: счёт натуральных чисел начинается с 1, поэтому 0 ∉ N.
+
+    Г: 8² < 74 < 9², значит, 8 < √74 < 9. Между соседними целыми числами нет другого целого, поэтому √74 ∉ Z.
+
+    Ошибки в других вариантах.
+
+    А: √289 = 17, так как 17² = 289. Число 17 принадлежит N.
+
+    В: −4,8 = −48/10, поэтому число принадлежит Q.
+
+    Д: 32/8 = 4. Натуральное число 4 принадлежит R.
+
+    Ответ: Б, Г. 0 ∉ N, √74 ∉ Z.
+  html: |
+    <p>Б: счёт натуральных чисел начинается с <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, поэтому <math><semantics><mrow><mn>0</mn><mo>∉</mo><mi>N</mi></mrow><annotation encoding="application/x-tex">0\notin N</annotation></semantics></math>.</p>
+    <p>Г: <math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>&lt;</mo><mn>74</mn><mo>&lt;</mo><msup><mn>9</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">8^2&lt;74&lt;9^2</annotation></semantics></math>, значит, <math><semantics><mrow><mn>8</mn><mo>&lt;</mo><msqrt><mn>74</mn></msqrt><mo>&lt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">8&lt;\sqrt{74}&lt;9</annotation></semantics></math>. Между соседними целыми числами нет другого целого, поэтому <math><semantics><mrow><msqrt><mn>74</mn></msqrt><mo>∉</mo><mi>Z</mi></mrow><annotation encoding="application/x-tex">\sqrt{74}\notin Z</annotation></semantics></math>.</p>
+    <p><strong>Ошибки в других вариантах.</strong></p>
+    <p>А: <math><semantics><mrow><msqrt><mn>289</mn></msqrt><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">\sqrt{289}=17</annotation></semantics></math>, так как <math><semantics><mrow><msup><mn>17</mn><mn>2</mn></msup><mo>=</mo><mn>289</mn></mrow><annotation encoding="application/x-tex">17^2=289</annotation></semantics></math>. Число <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math> принадлежит <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>.</p>
+    <p>В: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,8</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>48</mn><mn>10</mn></mfrac></mrow><annotation encoding="application/x-tex">-4{,}8=-\frac{48}{10}</annotation></semantics></math>, поэтому число принадлежит <math><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>.</p>
+    <p>Д: <math><semantics><mrow><mfrac><mn>32</mn><mn>8</mn></mfrac><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\frac{32}{8}=4</annotation></semantics></math>. Натуральное число <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> принадлежит <math><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>.</p>
+    <p>Ответ: Б, Г. <math><semantics><mrow><mn>0</mn><mo>∉</mo><mi>N</mi></mrow><annotation encoding="application/x-tex">0\notin N</annotation></semantics></math>, <math><semantics><mrow><msqrt><mn>74</mn></msqrt><mo>∉</mo><mi>Z</mi></mrow><annotation encoding="application/x-tex">\sqrt{74}\notin Z</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 216
+  extra:
+    topic: roots
+    lesson: real-numbers
+    type: set-membership

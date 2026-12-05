@@ -1,0 +1,56 @@
+status: active
+question:
+  text: |
+    Между какими соседними целыми числами лежит −√54?
+  html: |
+    <p>Между какими соседними целыми числами лежит <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>54</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{54}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 7 и 8
+  - id: 2
+    text: −7 и −6
+  - id: 3
+    text: −9 и −8
+  - id: 4
+    text: −28 и −27
+  - id: 5
+    text: −8 и −7
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory
+  hint:
+    text: Сначала оцени положительный корень. Как при смене знака меняется порядок чисел?
+explanation:
+  text: |
+    Сначала найдём границы положительного корня.
+
+    7² = 49, 8² = 64.
+
+    49 < 54 < 64, поэтому 7 < √54 < 8.
+
+    У противоположных чисел порядок обратный: −8 < −√54 < −7.
+
+    Ответ: Д. −8 и −7.
+  html: |
+    <p>Сначала найдём границы положительного корня.</p>
+    <p><math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mo separator="true">,</mo><mspace width="1em"></mspace><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">7^2=49,\quad 8^2=64</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>49</mn><mo>&lt;</mo><mn>54</mn><mo>&lt;</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">49&lt;54&lt;64</annotation></semantics></math>, поэтому <math><semantics><mrow><mn>7</mn><mo>&lt;</mo><msqrt><mn>54</mn></msqrt><mo>&lt;</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">7&lt;\sqrt{54}&lt;8</annotation></semantics></math>.</p>
+    <p>У противоположных чисел порядок обратный: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>54</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-8&lt;-\sqrt{54}&lt;-7</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: root-between-integers
+  number: 65

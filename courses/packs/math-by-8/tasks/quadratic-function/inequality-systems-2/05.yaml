@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Найди область определения функции f(x) = √(2x² − 3x − 20) + √(13 − 2x).
+  html: |
+    <p>Найди область определения функции <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>20</mn></mrow></msqrt><mo>+</mo><msqrt><mrow><mn>13</mn><mo>−</mo><mn>2</mn><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">f(x)=\sqrt{2x^2-3x-20}+\sqrt{13-2x}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−∞; −2,5) ∪ (4; 6,5]
+  - id: 2
+    text: x ∈ (−∞; −2,5] ∪ [4; 13]
+  - id: 3
+    text: x ∈ (−∞; −2,5] ∪ [4; +∞)
+  - id: 4
+    text: x ∈ (−∞; −2,5] ∪ [4; 6,5]
+    correct: true
+  - id: 5
+    text: x ∈ [4; 6,5]
+points: 2
+difficulty: medium
+explanation:
+  text: |
+    Оба подкоренных выражения должны быть неотрицательны.
+
+    2x² − 3x − 20 ≥ 0 и 13 − 2x ≥ 0
+
+    Найдём нули квадратного трёхчлена.
+
+    D = (−3)² − 4 · 2 · (−20)
+
+    D = 9 + 160 = 169
+
+    x₁ = (3 − 13)/4 = −2,5
+
+    x₂ = (3 + 13)/4 = 4
+
+    Ветви параболы направлены вверх. Подходят оба луча с концами в корнях. Из второй строки следует 2x ≤ 13, то есть x ≤ 6,5.
+
+    I: лучи до −2,5 и от 4 с включёнными концами. II: луч до 6,5 включительно. В пересечении остаются весь левый луч и отрезок от 4 до 6,5.
+
+    Ответ: Г. x ∈ (−∞; −2,5] ∪ [4; 6,5].
+
+    Проверка: при x = −2,5 и x = 4 первый корень равен нулю, а под вторым стоят соответственно 18 и 5. При x = 6,5 под первым корнем стоит 84,5 − 19,5 − 20 = 45, под вторым — нуль.
+  html: |
+    <p>Оба подкоренных выражения должны быть неотрицательны.</p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>20</mn><mo>≥</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>13</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo>≥</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}2x^2-3x-20\ge0\\13-2x\ge0\end{cases}</annotation></semantics></math></p>
+    <p>Найдём нули квадратного трёхчлена.</p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">D=(-3)^2-4\cdot2\cdot(-20)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><mn>9</mn><mo>+</mo><mn>160</mn><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">D=9+160=169</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>−</mo><mn>13</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{3-13}{4}=-2{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>+</mo><mn>13</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{3+13}{4}=4</annotation></semantics></math></p>
+    <p>Ветви параболы направлены вверх. Подходят оба луча с концами в корнях. Из второй строки следует <math><semantics><mrow><mn>2</mn><mi>x</mi><mo>≤</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">2x\le13</annotation></semantics></math>, то есть <math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">x\le6{,}5</annotation></semantics></math>.</p>
+    <p><img src="images/inequality-systems-2-05-solution.png" alt="I: лучи до −2,5 и от 4 с включёнными концами. II: луч до 6,5 включительно. В пересечении остаются весь левый луч и отрезок от 4 до 6,5."></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo form="postfix" stretchy="false">]</mo><mo>∪</mo><mo form="prefix" stretchy="false">[</mo><mn>4</mn><mo separator="true">;</mo><mn>6,5</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x\in (-\infty;-2{,}5]\cup[4;6{,}5]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x=-2{,}5</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> первый корень равен нулю, а под вторым стоят соответственно <math><semantics><mn>18</mn><annotation encoding="application/x-tex">18</annotation></semantics></math> и <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">x=6{,}5</annotation></semantics></math> под первым корнем стоит <math><semantics><mrow><mn>84,5</mn><mo>−</mo><mn>19,5</mn><mo>−</mo><mn>20</mn><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">84{,}5-19{,}5-20=45</annotation></semantics></math>, под вторым — нуль.</p>
+  images:
+  - file: images/inequality-systems-2-05-solution.png
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems-2:theory
+  hint:
+    text: Запиши условие существования каждого квадратного корня.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2
+    type: radical-domain
+  number: 201

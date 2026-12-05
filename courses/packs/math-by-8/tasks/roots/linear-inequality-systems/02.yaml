@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Какой промежуток задаёт неравенство 13/16 ≥ x?
+  html: '<p>Какой промежуток задаёт неравенство <math><semantics><mrow><mfrac><mn>13</mn><mn>16</mn></mfrac><mo>≥</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">\frac{13}{16}\ge x</annotation></semantics></math>?</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[13/16; +∞)'
+  - id: 2
+    text: (−∞; 13/16)
+  - id: 3
+    text: (−∞; 16/13]
+  - id: 4
+    text: (−∞; −13/16]
+  - id: 5
+    text: (−∞; 13/16]
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Прочитай сравнение, начиная с переменной.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory
+explanation:
+  text: |
+    Число слева не меньше переменной, поэтому x ≤ 13/16.
+
+    Отметим дробь закрашенной точкой и проведём штриховку в сторону меньших чисел.
+
+    Слева от закрашенной точки 13/16 идёт штриховка.
+
+    Ответ: Д. (−∞; 13/16].
+  html: '<p>Число слева не меньше переменной, поэтому <math><semantics><mrow><mi>x</mi><mo>≤</mo><mfrac><mn>13</mn><mn>16</mn></mfrac></mrow><annotation encoding="application/x-tex">x\le\frac{13}{16}</annotation></semantics></math>.</p>
+
+    <p>Отметим дробь закрашенной точкой и проведём штриховку в сторону меньших чисел.</p>
+
+    <p><img src="images/linear-inequality-systems-02-solution.png" alt="Слева от закрашенной точки 13/16 идёт штриховка."></p>
+
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mfrac><mn>13</mn><mn>16</mn></mfrac><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,\frac{13}{16}]</annotation></semantics></math>.</p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-02-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132),
+    8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: inequality-to-interval
+  number: 267

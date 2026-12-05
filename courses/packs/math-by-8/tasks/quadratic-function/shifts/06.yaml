@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Найди вершину параболы y = (2/3)(x − 5)² и уравнение её оси симметрии.
+  html: |
+    <p>Найди вершину параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=\frac{2}{3}(x-5)^2</annotation></semantics></math> и уравнение её оси симметрии.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        Вершина (−5; 0), ось x = −5
+    - id: 2
+      text: >-
+        Вершина (5; 2/3), ось x = 5
+    - id: 3
+      text: >-
+        Вершина (5; 0), ось x = 5
+      correct: true
+    - id: 4
+      text: >-
+        Вершина (5; 0), ось x = 0
+    - id: 5
+      text: >-
+        Вершина (0; −5), ось x = 0
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Найди, при каком x выражение в скобке равно нулю: это абсцисса вершины. Ось симметрии проходит через вершину.
+explanation:
+  text: |
+    Функция имеет вид y = a(x − m)², где a = 2/3 и m = 5.
+
+    Её график — парабола y = (2/3)x², сдвинутая вдоль оси Ox на 5 единиц вправо, так как m = 5 > 0.
+
+    Вершина (0; 0) переходит в точку (5; 0):
+
+    (2/3) · (5 − 5)² = (2/3) · 0² = 0
+
+    Ось симметрии сдвигается вместе с параболой: это вертикальная прямая, которая проходит через вершину, x = 5.
+
+    Ответ: В. Вершина (5; 0), ось x = 5.
+  html: |
+    <p>Функция имеет вид <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=a(x-m)^2</annotation></semantics></math>, где <math><semantics><mrow><mi>a</mi><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">a=\frac{2}{3}</annotation></semantics></math> и <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">m=5</annotation></semantics></math>.</p>
+    <p>Её график — парабола <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=\frac{2}{3}x^2</annotation></semantics></math>, сдвинутая вдоль оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> на 5 единиц вправо, так как <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>5</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=5&gt;0</annotation></semantics></math>.</p>
+    <p>Вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,0)</annotation></semantics></math> переходит в точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(5;\,0)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\dfrac{2}{3}\cdot(5-5)^2=\dfrac{2}{3}\cdot0^2=0</annotation></semantics></math></p>
+    <p>Ось симметрии сдвигается вместе с параболой: это вертикальная прямая, которая проходит через вершину, <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math>.</p>
+    <p>Ответ: В. Вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(5;\,0)</annotation></semantics></math>, ось <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 21
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'vertex-form-read'

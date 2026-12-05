@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Дискриминант квадратного уравнения обозначен буквой D. Сколько различных корней у уравнения при D > 0, при D < 0 и при D = 0?
+  html: |
+    <p>Дискриминант квадратного уравнения обозначен буквой <math><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>. Сколько различных корней у уравнения при <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, при <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math> и при <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        D > 0 — ни одного; D < 0 — два; D = 0 — один
+    - id: 2
+      text: >-
+        D > 0 — два; D < 0 — ни одного; D = 0 — два
+    - id: 3
+      text: >-
+        D > 0 — два; D < 0 — два; D = 0 — один
+    - id: 4
+      text: >-
+        D > 0 — два; D < 0 — ни одного; D = 0 — один
+      correct: true
+    - id: 5
+      text: >-
+        D > 0 — один; D < 0 — ни одного; D = 0 — один
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:discriminant:theory
+  hint:
+    text: |
+      Уравнение можно записать в виде (2ax + b)² = D. Сколько значений может принимать 2ax + b в каждом из трёх случаев?
+    html: |
+      <p>Уравнение можно записать в виде <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">(2ax+b)^2=D</annotation></semantics></math>. Сколько значений может принимать <math><semantics><mrow><mn>2</mn><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">2ax+b</annotation></semantics></math> в каждом из трёх случаев?</p>
+explanation:
+  text: |
+    Квадратное уравнение ax² + bx + c = 0 можно записать в виде (2ax + b)² = D. Каждому значению двучлена 2ax + b соответствует один x, так как 2a ≠ 0.
+
+    При D > 0 двучлен 2ax + b равен √D или −√D, поэтому корней два.
+
+    При D < 0 равенство невозможно: квадрат числа не бывает отрицательным. Корней нет.
+
+    При D = 0 двучлен 2ax + b равен только нулю, поэтому корень один.
+
+    Ответ: Г. D > 0 — два; D < 0 — ни одного; D = 0 — один.
+  html: |
+    <p>Квадратное уравнение <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math> можно записать в виде <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">(2ax+b)^2=D</annotation></semantics></math>. Каждому значению двучлена <math><semantics><mrow><mn>2</mn><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">2ax+b</annotation></semantics></math> соответствует один <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, так как <math><semantics><mrow><mn>2</mn><mi>a</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2a\ne0</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math> двучлен <math><semantics><mrow><mn>2</mn><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">2ax+b</annotation></semantics></math> равен <math><semantics><msqrt><mi>D</mi></msqrt><annotation encoding="application/x-tex">\sqrt{D}</annotation></semantics></math> или <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mi>D</mi></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{D}</annotation></semantics></math>, поэтому корней два.</p>
+    <p>При <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math> равенство невозможно: квадрат числа не бывает отрицательным. Корней нет.</p>
+    <p>При <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math> двучлен <math><semantics><mrow><mn>2</mn><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">2ax+b</annotation></semantics></math> равен только нулю, поэтому корень один.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math> — два; <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math> — ни одного; <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math> — один.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 29
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'discriminant'
+    type: 'sign-count'

@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(2⁶ · 7⁴).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><msup><mn>2</mn><mn>6</mn></msup><mo>⋅</mo><msup><mn>7</mn><mn>4</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{2^6\cdot7^4}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        784
+    - id: 2
+      text: >-
+        57
+    - id: 3
+      text: >-
+        392
+      correct: true
+    - id: 4
+      text: >-
+        537 824
+    - id: 5
+      text: >-
+        19 208
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Запиши каждую степень под корнем квадратом степени с тем же основанием.
+explanation:
+  text: |
+    Показатели 6 и 4 чётные, поэтому каждая степень — квадрат степени с вдвое меньшим показателем:
+
+    2⁶ · 7⁴ = (2³)² · (7²)²
+
+    Корень из произведения равен произведению корней:
+
+    √(2⁶ · 7⁴) = √((2³)²) · √((7²)²) =
+
+    = 2³ · 7² = 8 · 49 = 392
+
+    Ответ: В. 392.
+  html: |
+    <p>Показатели 6 и 4 чётные, поэтому каждая степень — квадрат степени с вдвое меньшим показателем:</p>
+    <p><math><semantics><mrow><msup><mn>2</mn><mn>6</mn></msup><mo>⋅</mo><msup><mn>7</mn><mn>4</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>2</mn><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>7</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^6\cdot7^4=(2^3)^2\cdot(7^2)^2</annotation></semantics></math></p>
+    <p>Корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><msqrt><mrow><msup><mn>2</mn><mn>6</mn></msup><mo>⋅</mo><msup><mn>7</mn><mn>4</mn></msup></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>2</mn><mn>3</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>⋅</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>7</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{2^6\cdot7^4}=\sqrt{(2^3)^2}\cdot\sqrt{(7^2)^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><mo>⋅</mo><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo><mn>8</mn><mo>⋅</mo><mn>49</mn><mo>=</mo><mn>392</mn></mrow><annotation encoding="application/x-tex">=2^3\cdot7^2=8\cdot49=392</annotation></semantics></math></p>
+    <p>Ответ: В. 392.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 110
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-of-powers'

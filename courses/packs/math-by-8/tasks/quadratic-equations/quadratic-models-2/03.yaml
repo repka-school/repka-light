@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |-
+    На плане археологической экспедиции указан прямоугольный раскоп площадью 459 м². Для разметки его границы потребовалось ровно 88 м шнура. Каковы размеры раскопа?
+  html: |-
+    <p>На плане археологической экспедиции указан прямоугольный раскоп площадью 459 м². Для разметки его границы потребовалось ровно 88 м шнура. Каковы размеры раскопа?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      17 м × 27 м
+    correct: true
+  - id: 2
+    text: >-
+      22 м × 22 м
+  - id: 3
+    text: >-
+      9 м × 51 м
+  - id: 4
+    text: >-
+      17 м × 71 м
+  - id: 5
+    text: >-
+      34 м × 54 м
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory
+  hint:
+    text: |-
+      Шнур дважды проходит по длине раскопа и дважды по ширине. Чему равна сумма длины и ширины?
+explanation:
+  text: |
+    Пусть x м — одна сторона раскопа. Сумма соседних сторон равна половине периметра: 88 : 2 = 44 м. Поэтому вторая сторона равна (44 − x) м.
+
+    По условию площадь равна 459 м²: x(44 − x) = 459
+
+    44x − x² = 459
+
+    x² − 44x + 459 = 0
+
+    Подберём корни по теореме, обратной теореме Виета: x₁ + x₂ = 44, x₁x₂ = 459. Подходят 17 и 27: 17 + 27 = 44, 17 · 27 = 459.
+
+    x₁ = 17
+
+    x₂ = 27
+
+    Оба корня положительны. Если одна сторона равна 17 м, то другая 44 − 17 = 27 м, и наоборот: размеры раскопа одни и те же.
+
+    Ответ: А. 17 м × 27 м.
+
+    Проверка: 2 · (17 + 27) = 88 м, 17 · 27 = 459 м².
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> м — одна сторона раскопа. Сумма соседних сторон равна половине периметра: <math><semantics><mrow><mn>88</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">88:2=44</annotation></semantics></math> м. Поэтому вторая сторона равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>44</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(44-x)</annotation></semantics></math> м.</p>
+    <p>По условию площадь равна 459 м²: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>44</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>459</mn></mrow><annotation encoding="application/x-tex">x(44-x)=459</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>44</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>459</mn></mrow><annotation encoding="application/x-tex">44x-x^2=459</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>44</mn><mi>x</mi><mo>+</mo><mn>459</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-44x+459=0</annotation></semantics></math></p>
+    <p>Подберём корни по теореме, обратной теореме Виета: <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">x_1+x_2=44</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>459</mn></mrow><annotation encoding="application/x-tex">x_1x_2=459</annotation></semantics></math>. Подходят 17 и 27: <math><semantics><mrow><mn>17</mn><mo>+</mo><mn>27</mn><mo>=</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">17+27=44</annotation></semantics></math>, <math><semantics><mrow><mn>17</mn><mo>⋅</mo><mn>27</mn><mo>=</mo><mn>459</mn></mrow><annotation encoding="application/x-tex">17\cdot27=459</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x_1=17</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">x_2=27</annotation></semantics></math></p>
+    <p>Оба корня положительны. Если одна сторона равна 17 м, то другая <math><semantics><mrow><mn>44</mn><mo>−</mo><mn>17</mn><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">44-17=27</annotation></semantics></math> м, и наоборот: размеры раскопа одни и те же.</p>
+    <p>Ответ: А. 17 м × 27 м.</p>
+    <p>Проверка: <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>17</mn><mo>+</mo><mn>27</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>88</mn></mrow><annotation encoding="application/x-tex">2\cdot(17+27)=88</annotation></semantics></math> м, <math><semantics><mrow><mn>17</mn><mo>⋅</mo><mn>27</mn><mo>=</mo><mn>459</mn></mrow><annotation encoding="application/x-tex">17\cdot27=459</annotation></semantics></math> м².</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 127
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: rectangle-area-perimeter

@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Выбери все числа, принадлежащие промежутку (−4,6; −1,3].
+  html: |
+    <p>Выбери все числа, принадлежащие промежутку <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4,6</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>1,3</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-4{,}6;\,-1{,}3]</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: −4,5
+    correct: true
+  - id: 2
+    text: −4,6
+  - id: 3
+    text: −1,2
+  - id: 4
+    text: −4,7
+  - id: 5
+    text: −1,3
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сначала сравни каждое число с левой границей.
+  theory:
+  - math-by-8:roots:intervals:theory
+explanation:
+  text: |
+    Число должно быть больше −4,6 и меньше либо равно −1,3.
+
+    А: −4,6 < −4,5 < −1,3, поэтому −4,5 подходит.
+
+    Б: −4,6 — левая граница. Круглая скобка её исключает.
+
+    В: −1,2 > −1,3. Это число правее промежутка.
+
+    Г: −4,7 < −4,6. Это число левее промежутка.
+
+    Д: −1,3 — правая граница. Квадратная скобка её включает.
+
+    Ответ: А, Д. −4,5; −1,3.
+  html: |
+    <p>Число должно быть больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,6</mn></mrow><annotation encoding="application/x-tex">-4{,}6</annotation></semantics></math> и меньше либо равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">-1{,}3</annotation></semantics></math>.</p>
+    <p>А: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,6</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">-4{,}6 &lt; -4{,}5 &lt; -1{,}3</annotation></semantics></math>, поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">-4{,}5</annotation></semantics></math> подходит.</p>
+    <p>Б: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,6</mn></mrow><annotation encoding="application/x-tex">-4{,}6</annotation></semantics></math> — левая граница. Круглая скобка её исключает.</p>
+    <p>В: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,2</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">-1{,}2 &gt; -1{,}3</annotation></semantics></math>. Это число правее промежутка.</p>
+    <p>Г: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,7</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4,6</mn></mrow><annotation encoding="application/x-tex">-4{,}7 &lt; -4{,}6</annotation></semantics></math>. Это число левее промежутка.</p>
+    <p>Д: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">-1{,}3</annotation></semantics></math> — правая граница. Квадратная скобка её включает.</p>
+    <p>Ответ: А, Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">-4{,}5</annotation></semantics></math>; <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">-1{,}3</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: intervals
+    type: number-in-interval
+  number: 245

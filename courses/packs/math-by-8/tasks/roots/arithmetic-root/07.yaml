@@ -1,0 +1,59 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(25/144).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mfrac><mn>25</mn><mn>144</mn></mfrac></msqrt><annotation encoding="application/x-tex">\sqrt{\frac{25}{144}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        5/144
+    - id: 2
+      text: >-
+        25/12
+    - id: 3
+      text: >-
+        5/12
+      correct: true
+    - id: 4
+      text: >-
+        25/288
+    - id: 5
+      text: >-
+        −5/12
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Посмотри, квадратами каких чисел являются числитель и знаменатель.
+explanation:
+  text: |
+    Числитель и знаменатель — квадраты: 25 = 5² и 144 = 12². Проверим дробь 5/12. Квадрат дроби равен квадрату числителя, делённому на квадрат знаменателя:
+
+    (5/12)² = 5²/(12²) = 25/144
+
+    Так как 5/12 ≥ 0 и (5/12)² = 25/144, по определению √(25/144) = 5/12.
+
+    Ответ: В. 5/12.
+  html: |
+    <p>Числитель и знаменатель — квадраты: <math><semantics><mrow><mn>25</mn><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">25=5^2</annotation></semantics></math> и <math><semantics><mrow><mn>144</mn><mo>=</mo><msup><mn>12</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">144=12^2</annotation></semantics></math>. Проверим дробь <math><semantics><mfrac><mn>5</mn><mn>12</mn></mfrac><annotation encoding="application/x-tex">\frac{5}{12}</annotation></semantics></math>. Квадрат дроби равен квадрату числителя, делённому на квадрат знаменателя:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mn>5</mn><mn>2</mn></msup><msup><mn>12</mn><mn>2</mn></msup></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>144</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(\dfrac{5}{12}\right)^2=\dfrac{5^2}{12^2}=\dfrac{25}{144}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mfrac><mn>5</mn><mn>12</mn></mfrac><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{5}{12}\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>5</mn><mn>12</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>25</mn><mn>144</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{5}{12}\right)^2=\frac{25}{144}</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mfrac><mn>25</mn><mn>144</mn></mfrac></msqrt><mo>=</mo><mfrac><mn>5</mn><mn>12</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{\frac{25}{144}}=\frac{5}{12}</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mfrac><mn>5</mn><mn>12</mn></mfrac><annotation encoding="application/x-tex">\frac{5}{12}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 22
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'extract-root'

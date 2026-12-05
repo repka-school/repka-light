@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Дана система неравенств
+
+    x > −22 и x ≤ −20
+
+    Какое из предложенных чисел решает систему и записывается конечной десятичной дробью?
+  html: |
+    <p>Дана система неравенств</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x&gt;-22\\x\le-20\end{cases}</annotation></semantics></math></p>
+    <p>Какое из предложенных чисел решает систему и записывается конечной десятичной дробью?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      −22,0
+  - id: 2
+    text: >-
+      −64/3
+  - id: 3
+    text: >-
+      −19
+  - id: 4
+    text: >-
+      −21,35
+    correct: true
+  - id: 5
+    text: >-
+      −22,375
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+- subject: math
+  concept: rational-numbers
+learning:
+  hint:
+    text: Сначала отбери числа, которые лежат в промежутке. Проверь вид десятичной записи у оставшихся.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory
+  - math-by-8:roots:irrational-numbers:theory
+explanation:
+  text: |
+    Подходят числа больше −22 и не больше −20.
+
+    Из предложенных чисел в эти границы попадают −64/3 и −21,35.
+
+    −64/3 = −21,(3)
+
+    У этой дроби цифра 3 повторяется без конца. У числа −21,35 после запятой только две цифры.
+
+    Ответ: Г. −21,35.
+  html: |
+    <p>Подходят числа больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">-22</annotation></semantics></math> и не больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">-20</annotation></semantics></math>.</p>
+    <p>Из предложенных чисел в эти границы попадают <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>64</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac{64}{3}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>21,35</mn></mrow><annotation encoding="application/x-tex">-21{,}35</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>64</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21,</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">-\dfrac{64}{3}=-21{,}(3)</annotation></semantics></math></p>
+    <p>У этой дроби цифра <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> повторяется без конца. У числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>21,35</mn></mrow><annotation encoding="application/x-tex">-21{,}35</annotation></semantics></math> после запятой только две цифры.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>21,35</mn></mrow><annotation encoding="application/x-tex">-21{,}35</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: system-sample-solutions
+  number: 300

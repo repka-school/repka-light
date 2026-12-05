@@ -1,0 +1,97 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Упрости выражение √((4 − √23)²).
+
+    √((4 − √23)²) = |4 − √23|
+
+    Так как 4² = 16 < 23, то 4 < √23. Под знаком модуля стоит отрицательное число:
+
+    |4 − √23| = √23 − 4
+
+    При b ≥ 0 корень из квадрата разности равен её модулю:
+
+    √((a − √b)²) = |a − √b|
+
+    Если a ≥ 0, сравни a² и b, чтобы определить знак разности.
+
+    А как узнать квадрат двучлена, если скобок нет? Возьмём √(15 + 2√54). Найдём два числа с суммой 15 и произведением 54:
+
+    9 + 6 = 15, 9 · 6 = 54
+
+    15 + 2√54 = 9 + 2 · 3√6 + 6 =
+
+    = (3 + √6)²
+
+    Сумма 3 + √6 положительна, поэтому √(15 + 2√54) = 3 + √6.
+
+    Чтобы извлечь корень из выражения вида a ± 2√b:
+
+    1. Подбери два неотрицательных числа с суммой a и произведением b.
+
+    2. Запиши подкоренное выражение как квадрат суммы или разности корней из этих чисел.
+
+    3. Возьми модуль полученного двучлена и раскрой его с учётом знака.
+
+    Пример. Упростим √(16 − √156).
+
+    1. Выделим двойку и подберём числа:
+
+    √156 = √(4 · 39) = 2√39
+
+    13 · 3 = 39, 13 + 3 = 16
+
+    2. Запишем квадрат разности:
+
+    16 − √156 = 13 − 2√13√3 + 3 =
+
+    = (√13 − √3)²
+
+    3. Так как √13 > √3, разность положительна:
+
+    √(16 − √156) = |√13 − √3| =
+
+    = √13 − √3
+
+    Обрати внимание: у противоположных разностей одинаковые квадраты. После извлечения корня оставь неотрицательную разность.
+
+    Запомни: корень из квадрата равен модулю выражения, которое возвели в квадрат.
+  html: |
+    <p>Задача. Упрости выражение <math><semantics><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><annotation encoding="application/x-tex">\sqrt{(4-\sqrt{23})^2}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>4</mn><mo>−</mo><msqrt><mn>23</mn></msqrt><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{(4-\sqrt{23})^2}=|4-\sqrt{23}|</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn><mo>&lt;</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">4^2=16&lt;23</annotation></semantics></math>, то <math><semantics><mrow><mn>4</mn><mo>&lt;</mo><msqrt><mn>23</mn></msqrt></mrow><annotation encoding="application/x-tex">4&lt;\sqrt{23}</annotation></semantics></math>. Под знаком модуля стоит отрицательное число:</p>
+    <p><math><semantics><mrow><mi>|</mi><mn>4</mn><mo>−</mo><msqrt><mn>23</mn></msqrt><mi>|</mi><mo>=</mo><msqrt><mn>23</mn></msqrt><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">|4-\sqrt{23}|=\sqrt{23}-4</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> корень из квадрата разности равен её модулю:</p>
+    <p><math><semantics><mrow><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><msqrt><mi>b</mi></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mi>a</mi><mo>−</mo><msqrt><mi>b</mi></msqrt><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{(a-\sqrt{b})^2}=|a-\sqrt{b}|</annotation></semantics></math></p>
+    <p>Если <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math>, сравни <math><semantics><msup><mi>a</mi><mn>2</mn></msup><annotation encoding="application/x-tex">a^2</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, чтобы определить знак разности.</p>
+    <p>А как узнать квадрат двучлена, если скобок нет? Возьмём <math><semantics><msqrt><mrow><mn>15</mn><mo>+</mo><mn>2</mn><msqrt><mn>54</mn></msqrt></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{15+2\sqrt{54}}</annotation></semantics></math>. Найдём два числа с суммой <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math> и произведением <math><semantics><mn>54</mn><annotation encoding="application/x-tex">54</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>9</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>15</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mn>9</mn><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>54</mn></mrow><annotation encoding="application/x-tex">9+6=15,\quad 9\cdot6=54</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>15</mn><mo>+</mo><mn>2</mn><msqrt><mn>54</mn></msqrt><mo>=</mo><mn>9</mn><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><msqrt><mn>6</mn></msqrt><mo>+</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">15+2\sqrt{54}=9+2\cdot3\sqrt{6}+6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>+</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(3+\sqrt{6})^2</annotation></semantics></math></p>
+    <p>Сумма <math><semantics><mrow><mn>3</mn><mo>+</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">3+\sqrt{6}</annotation></semantics></math> положительна, поэтому <math><semantics><mrow><msqrt><mrow><mn>15</mn><mo>+</mo><mn>2</mn><msqrt><mn>54</mn></msqrt></mrow></msqrt><mo>=</mo><mn>3</mn><mo>+</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{15+2\sqrt{54}}=3+\sqrt{6}</annotation></semantics></math>.</p>
+    <p>Чтобы извлечь корень из выражения вида <math><semantics><mrow><mi>a</mi><mo>±</mo><mn>2</mn><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">a\pm2\sqrt{b}</annotation></semantics></math>:</p>
+    <p>1. Подбери два неотрицательных числа с суммой <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и произведением <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.</p>
+    <p>2. Запиши подкоренное выражение как квадрат суммы или разности корней из этих чисел.</p>
+    <p>3. Возьми модуль полученного двучлена и раскрой его с учётом знака.</p>
+    <p>Пример. Упростим <math><semantics><msqrt><mrow><mn>16</mn><mo>−</mo><msqrt><mn>156</mn></msqrt></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{16-\sqrt{156}}</annotation></semantics></math>.</p>
+    <p>1. Выделим двойку и подберём числа:</p>
+    <p><math><semantics><mrow><msqrt><mn>156</mn></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>39</mn></mrow></msqrt><mo>=</mo><mn>2</mn><msqrt><mn>39</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{156}=\sqrt{4\cdot39}=2\sqrt{39}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>13</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>39</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mn>13</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">13\cdot3=39,\quad 13+3=16</annotation></semantics></math></p>
+    <p>2. Запишем квадрат разности:</p>
+    <p><math><semantics><mrow><mn>16</mn><mo>−</mo><msqrt><mn>156</mn></msqrt><mo>=</mo><mn>13</mn><mo>−</mo><mn>2</mn><msqrt><mn>13</mn></msqrt><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">16-\sqrt{156}=13-2\sqrt{13}\sqrt{3}+3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>13</mn></msqrt><mo>−</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(\sqrt{13}-\sqrt{3})^2</annotation></semantics></math></p>
+    <p>3. Так как <math><semantics><mrow><msqrt><mn>13</mn></msqrt><mo>&gt;</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{13}&gt;\sqrt{3}</annotation></semantics></math>, разность положительна:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>16</mn><mo>−</mo><msqrt><mn>156</mn></msqrt></mrow></msqrt><mo>=</mo><mi>|</mi><msqrt><mn>13</mn></msqrt><mo>−</mo><msqrt><mn>3</mn></msqrt><mi>|</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{16-\sqrt{156}}=|\sqrt{13}-\sqrt{3}|=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>13</mn></msqrt><mo>−</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{13}-\sqrt{3}</annotation></semantics></math></p>
+    <p>Обрати внимание: у противоположных разностей одинаковые квадраты. После извлечения корня оставь неотрицательную разность.</p>
+    <p>Запомни: корень из квадрата равен модулю выражения, которое возвели в квадрат.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-4'
+learning:
+  title: Корень из квадрата двучлена с корнем
+  subject: math

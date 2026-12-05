@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Шаг сетки по обеим осям — единица. Ветви параболы идут вниз. Она пересекает горизонтальную ось в двух точках справа от начала координат, в одной и в пяти клетках от него. Вершина на две клетки выше горизонтальной оси.
+
+    При каких значениях x функция на рисунке принимает неположительные значения?
+  html: |
+    <p><img src="images/monotonic-sign-2-03-question.png" alt="Шаг сетки по обеим осям — единица. Ветви параболы идут вниз. Она пересекает горизонтальную ось в двух точках справа от начала координат, в одной и в пяти клетках от него. Вершина на две клетки выше горизонтальной оси."></p>
+    <p>При каких значениях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> функция на рисунке принимает неположительные значения?</p>
+  images:
+  - file: images/monotonic-sign-2-03-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[1; 5]'
+  - id: 2
+    text: (−∞; 1] ∪ [5; +∞)
+    correct: true
+  - id: 3
+    text: (−∞; 1) ∪ (5; +∞)
+  - id: 4
+    text: '[5; +∞)'
+  - id: 5
+    text: (−∞; 2]
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign-2:theory
+  hint:
+    text: Неположительная ордината может быть и нулевой. Проследи обе ветви относительно оси абсцисс.
+explanation:
+  text: |
+    График ниже горизонтальной оси левее первого пересечения и правее второго. На этих лучах x < 1 или x > 5.
+
+    Неположительные значения могут равняться нулю. Поэтому добавим абсциссы обеих точек пересечения.
+
+    Ответ: Б. (−∞; 1] ∪ [5; +∞).
+  html: |
+    <p>График ниже горизонтальной оси левее первого пересечения и правее второго. На этих лучах <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x&lt;1</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x&gt;5</annotation></semantics></math>.</p>
+    <p>Неположительные значения могут равняться нулю. Поэтому добавим абсциссы обеих точек пересечения.</p>
+    <p><strong>Ответ:</strong> Б. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>1</mn><mo form="postfix" stretchy="false">]</mo><mo>∪</mo><mo form="prefix" stretchy="false">[</mo><mn>5</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;1]\cup[5;+\infty)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: graph-sign-intervals
+  number: 113

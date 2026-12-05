@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    На единичной сетке вершина V находится на три клетки правее начала координат и на две выше. На левой ветви отмечена точка T: на одну клетку правее начала координат и на четыре ниже.
+
+    На единичной сетке изображена парабола y = a(x − 3)² + 2. Найди коэффициент a.
+  html: |
+    <p><img src="images/graph-algorithm-11-question.png" alt="На единичной сетке вершина V находится на три клетки правее начала координат и на две выше. На левой ветви отмечена точка T: на одну клетку правее начала координат и на четыре ниже."></p>
+    <p>На единичной сетке изображена парабола <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=a(x-3)^2+2</annotation></semantics></math>. Найди коэффициент <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+  images:
+  - file: images/graph-algorithm-11-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −1,5
+    correct: true
+  - id: 2
+    text: >-
+      1,5
+  - id: 3
+    text: >-
+      −1
+  - id: 4
+    text: >-
+      −0,5
+  - id: 5
+    text: >-
+      3
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory-read
+  hint:
+    text: |
+      Прочитай обе координаты точки T.
+    html: |
+      <p>Прочитай обе координаты точки <math><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    По сетке точка T имеет координаты (1; −4). Подставим их в формулу параболы.
+
+    −4 = a(1 − 3)² + 2
+
+    −4 = 4a + 2
+
+    4a = −4 − 2 = −6
+
+    a = −6/4 = −1,5
+
+    Ответ: А. −1,5.
+
+    Проверка: при x = 1 ордината равна −1,5 · 4 + 2 = −6 + 2 = −4, как у точки T.
+  html: |
+    <p>По сетке точка <math><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> имеет координаты <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;-4)</annotation></semantics></math>. Подставим их в формулу параболы.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-4=a(1-3)^2+2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>=</mo><mn>4</mn><mi>a</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-4=4a+2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>−</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">4a=-4-2=-6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">a=\dfrac{-6}{4}=-1{,}5</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">-1{,}5</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> ордината равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn><mo>⋅</mo><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-1{,}5\cdot4+2=-6+2=-4</annotation></semantics></math>, как у точки <math><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: coef-from-graph
+  number: 71

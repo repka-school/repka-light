@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Ветви параболы идут вниз. Верхняя точка на три клетки левее вертикальной оси и на две клетки ниже горизонтальной. Шаг сетки по обеим осям — единица.
+
+    До вершины | Абсцисса вершины | После вершины
+    … | … | …
+
+    По графику выбери строку, которая заполнит таблицу изменения функции.
+  html: |
+    <p><img src="images/monotonic-sign-03-question.png" alt="Ветви параболы идут вниз. Верхняя точка на три клетки левее вертикальной оси и на две клетки ниже горизонтальной. Шаг сетки по обеим осям — единица."></p>
+    <table><tr><th>До вершины</th><th>Абсцисса вершины</th><th>После вершины</th></tr><tr><td>…</td><td>…</td><td>…</td></tr></table>
+    <p>По графику выбери строку, которая заполнит таблицу изменения функции.</p>
+  images:
+  - file: images/monotonic-sign-03-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: ↗ возрастает | −3 | ↘ убывает
+    correct: true
+  - id: 2
+    text: ↗ возрастает | −2 | ↘ убывает
+  - id: 3
+    text: ↗ возрастает | −3 | ↗ возрастает
+  - id: 4
+    text: ↘ убывает | −3 | ↘ убывает
+  - id: 5
+    text: ↘ убывает | −2 | ↗ возрастает
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  hint:
+    text: С какой отметкой горизонтальной оси совпадает абсцисса вершины? Проследи высоту точки сначала на левой ветви, затем на правой, двигаясь слева направо.
+explanation:
+  text: |
+    Вершина на три единицы левее оси ординат. В среднем столбце запишем её абсциссу −3.
+
+    Слева направо по левой ветви точка поднимается к вершине. До вершины функция возрастает. На правой ветви точка опускается, поэтому после вершины функция убывает.
+
+    Ответ: А. ↗ возрастает | −3 | ↘ убывает.
+  html: |
+    <p>Вершина на три единицы левее оси ординат. В среднем столбце запишем её абсциссу <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math>.</p>
+    <p>Слева направо по левой ветви точка поднимается к вершине. До вершины функция возрастает. На правой ветви точка опускается, поэтому после вершины функция убывает.</p>
+    <p><strong>Ответ:</strong> А. ↗ возрастает | <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> | ↘ убывает.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: graph-to-table
+  number: 98

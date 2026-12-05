@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Найди наибольшее целое решение неравенства x(x − 11) + 18 < 3x − 15.
+  html: <p>Найди наибольшее целое решение неравенства <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>18</mn><mo>&lt;</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x(x-11)+18&lt;3x-15</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '11'
+  - id: 2
+    text: '10'
+    correct: true
+  - id: 3
+    text: '4'
+  - id: 4
+    text: '8'
+  - id: 5
+    text: '12'
+explanation:
+  text: |
+    x² − 11x + 18 − 3x + 15 < 0
+
+    x² − 14x + 33 < 0
+
+    По обратной теореме Виета найдём нули по сумме 14 и произведению 33:
+
+    3 + 11 = 14, 3 · 11 = 33
+
+    x₁ = 3
+
+    x₂ = 11
+
+    Коэффициент при x² равен 1 > 0, поэтому ветви параболы направлены вверх и трёхчлен отрицателен между нулями: x ∈ (3; 11).
+
+    Правая граница в интервал не входит. Ближайшее к ней целое слева равно 11 − 1 = 10.
+
+    На оси интервал от 3 до 11 с пустыми концами. Внутри подписаны целые числа от 4 до 10.
+
+    Ответ: Б. 10.
+
+    Проверка: при x = 10 слева 10 · (10 − 11) + 18 = 10 · (−1) + 18 = −10 + 18 = 8, справа 3 · 10 − 15 = 30 − 15 = 15, и 8 < 15. При x = 11 слева 11 · (11 − 11) + 18 = 0 + 18 = 18, справа 3 · 11 − 15 = 33 − 15 = 18.
+  html: |
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>18</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>15</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-11x+18-3x+15&lt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>14</mn><mi>x</mi><mo>+</mo><mn>33</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-14x+33&lt;0</annotation></semantics></math></p>
+    <p>По обратной теореме Виета найдём нули по сумме <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> и произведению <math><semantics><mn>33</mn><annotation encoding="application/x-tex">33</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>3</mn><mo>+</mo><mn>11</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">3+11=14</annotation></semantics></math>, <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">3\cdot11=33</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_1=3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x_2=11</annotation></semantics></math></p>
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен <math><semantics><mrow><mn>1</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1&gt;0</annotation></semantics></math>, поэтому ветви параболы направлены вверх и трёхчлен отрицателен между нулями: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(3;11)</annotation></semantics></math>.</p>
+    <p>Правая граница в интервал не входит. Ближайшее к ней целое слева равно <math><semantics><mrow><mn>11</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">11-1=10</annotation></semantics></math>.</p>
+    <p><img src="images/reducible-inequalities-2-06-solution.png" alt="На оси интервал от 3 до 11 с пустыми концами. Внутри подписаны целые числа от 4 до 10."></p>
+    <p>Ответ: Б. <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x=10</annotation></semantics></math> слева <math><semantics><mrow><mn>10</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>18</mn><mo>=</mo><mn>10</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>18</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo>+</mo><mn>18</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">10\cdot(10-11)+18=10\cdot(-1)+18=-10+18=8</annotation></semantics></math>, справа <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>10</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>30</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">3\cdot10-15=30-15=15</annotation></semantics></math>, и <math><semantics><mrow><mn>8</mn><mo>&lt;</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">8&lt;15</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=11</annotation></semantics></math> слева <math><semantics><mrow><mn>11</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>18</mn><mo>=</mo><mn>0</mn><mo>+</mo><mn>18</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">11\cdot(11-11)+18=0+18=18</annotation></semantics></math>, справа <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>11</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>33</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">3\cdot11-15=33-15=18</annotation></semantics></math>.</p>
+  images:
+  - file: images/reducible-inequalities-2-06-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: algebraic-expressions
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory
+  hint:
+    text: Найди правую границу и проверь, входит ли она в решение.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: integer-extremes
+  number: 177

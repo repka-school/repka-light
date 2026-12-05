@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    Три угла четырёхугольника равны между собой, а четвёртый угол на 28° меньше каждого из них. Найди четвёртый угол.
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        97°
+    - id: 2
+      text: >-
+        69°
+      correct: true
+    - id: 3
+      text: >-
+        55°
+    - id: 4
+      text: >-
+        24°
+    - id: 5
+      text: >-
+        62°
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+  - subject: math
+    concept: linear-equations
+learning:
+  hint:
+    text: >-
+      Обозначь каждый из трёх равных углов буквой и вырази через неё четвёртый угол.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory-quadrilateral
+explanation:
+  text: |
+    Обозначим каждый из трёх равных углов x. Тогда четвёртый угол равен x − 28°.
+
+    Сумма углов четырёхугольника равна 360°:
+
+    x + x + x + (x − 28°) = 360°
+
+    x + x + x + x − 28° = 360°
+
+    4x − 28° = 360°
+
+    4x = 360° + 28° = 388°
+
+    x = 388° : 4 = 97°
+
+    Четвёртый угол равен x − 28°:
+
+    97° − 28° = 69°
+
+    Ответ: Б. 69°.
+
+    Проверка: 3 · 97° + 69° = 291° + 69° = 360°.
+  html: |
+    <p>Обозначим каждый из трёх равных углов <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Тогда четвёртый угол равен <math><semantics><mrow><mi>x</mi><mo>−</mo><msup><mn>28</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">x-28^\circ</annotation></semantics></math>.</p>
+    <p>Сумма углов четырёхугольника равна <math><semantics><msup><mn>360</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">360^\circ</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>+</mo><mi>x</mi><mo>+</mo><mi>x</mi><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><msup><mn>28</mn><mo>∘</mo></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">x+x+x+(x-28^\circ)=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>+</mo><mi>x</mi><mo>+</mo><mi>x</mi><mo>+</mo><mi>x</mi><mo>−</mo><msup><mn>28</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">x+x+x+x-28^\circ=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mi>x</mi><mo>−</mo><msup><mn>28</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">4x-28^\circ=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mi>x</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>28</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>388</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">4x=360^\circ+28^\circ=388^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mn>388</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>4</mn><mo>=</mo><msup><mn>97</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">x=388^\circ:4=97^\circ</annotation></semantics></math></p>
+    <p>Четвёртый угол равен <math><semantics><mrow><mi>x</mi><mo>−</mo><msup><mn>28</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">x-28^\circ</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mn>97</mn><mo>∘</mo></msup><mo>−</mo><msup><mn>28</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>69</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">97^\circ-28^\circ=69^\circ</annotation></semantics></math></p>
+    <p>Ответ: Б. 69°.</p>
+    <p>Проверка: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><msup><mn>97</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>69</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>291</mn><mo>∘</mo></msup><mo>+</mo><msup><mn>69</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">3\cdot97^\circ+69^\circ=291^\circ+69^\circ=360^\circ</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 13
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'angles-by-relation'

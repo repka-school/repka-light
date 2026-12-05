@@ -504,6 +504,17 @@ describe("a pack", () => {
     expect(index).toEqual({ courses: [{ slug: "demo", title: "Demo", description: "", cover: null, grades: [], lessons: 1, questions: ["demo/a/one"] }], programs: [] });
   });
 
+  it("files a course under the first of its topics, and a pack of several courses as a group under its title", () => {
+    const course = (topic) => `title: Demo\ntags:\n  topic: [${topic}]\n  grade: [2]\ntasks: [a/one]\n`;
+    const index = buildContent({ root: fixture({ course: course("math"), files: { "courses/more.yaml": course("english, math") } }), out: temp() });
+    expect(index.courses.map(({ slug, subject, group }) => ({ slug, subject, group }))).toEqual([
+      { slug: "demo", subject: "math", group: "Demo" },
+      { slug: "more", subject: "english", group: "Demo" },
+    ]);
+    expect(isIndex(index)).toBe(true);
+    expect(() => buildContent({ root: fixture({ course: course("'Math'") }), out: temp() })).toThrow(/the subject Math is not a plain name/);
+  });
+
   it.each([
     ["an answer of a kind the site does not ask", { task: question([[1, "a", true], [2, "b"]], { kind: "text" }) }, /unknown answer kind text/],
     ["a question with one option", { task: question([[1, "a", true]]) }, /1 options/],

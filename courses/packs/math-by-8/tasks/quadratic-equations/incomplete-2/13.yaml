@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    От верхнего края квадратного листа отрезали полосу шириной 4 см. Затем от левого края остатка отрезали полосу шириной 7 см. Осталось 180 см² бумаги. Сторона исходного листа равна x см. Какое уравнение вида x² + bx + c = 0 описывает площадь оставшегося прямоугольника?
+
+    Квадратный лист со стороной x. Сверху штрихом отделена полоса шириной 4 см. Ниже неё, у левого края, штрихом отделена полоса шириной 7 см. В оставшейся части справа внизу написано 180 см².
+  html: |
+    <p>От верхнего края квадратного листа отрезали полосу шириной 4 см. Затем от левого края остатка отрезали полосу шириной 7 см. Осталось 180 см² бумаги. Сторона исходного листа равна <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см. Какое уравнение вида <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+bx+c=0</annotation></semantics></math> описывает площадь оставшегося прямоугольника?</p>
+    <p><img src="images/incomplete-2-strips-question.png" alt="Квадратный лист со стороной x. Сверху штрихом отделена полоса шириной 4 см. Ниже неё, у левого края, штрихом отделена полоса шириной 7 см. В оставшейся части справа внизу написано 180 см²."></p>
+  images:
+  - file: images/incomplete-2-strips-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x² − 11x − 152 = 0
+      correct: true
+    - id: 2
+      text: >-
+        x² − 11x − 180 = 0
+    - id: 3
+      text: >-
+        x² + 3x − 208 = 0
+    - id: 4
+      text: >-
+        x² − 11x + 208 = 0
+    - id: 5
+      text: >-
+        x² − 22x − 68 = 0
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: word-problems
+  - subject: math
+    concept: area-perimeter
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory-model
+  hint:
+    text: >-
+      Определи, какой размер листа изменился при каждом срезе.
+explanation:
+  text: |
+    После первого среза высота листа равна (x − 4) см, после второго ширина равна (x − 7) см.
+
+    Тот же лист: оставшийся прямоугольник площадью 180 см² выделен, его высота подписана x − 4, ширина x − 7.
+
+    Площадь прямоугольника равна произведению его сторон, а по условию осталось 180 см², поэтому (x − 4)(x − 7) = 180
+
+    x² − 7x − 4x + 28 = 180
+
+    x² − 11x + 28 = 180
+
+    x² − 11x + 28 − 180 = 0
+
+    x² − 11x − 152 = 0
+
+    Ответ: А. x² − 11x − 152 = 0.
+  html: |
+    <p>После первого среза высота листа равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x-4)</annotation></semantics></math> см, после второго ширина равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x-7)</annotation></semantics></math> см.</p>
+    <p><img src="images/incomplete-2-strips-solution.png" alt="Тот же лист: оставшийся прямоугольник площадью 180 см² выделен, его высота подписана x − 4, ширина x − 7."></p>
+    <p>Площадь прямоугольника равна произведению его сторон, а по условию осталось 180 см², поэтому <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>180</mn></mrow><annotation encoding="application/x-tex">(x-4)(x-7)=180</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>28</mn><mo>=</mo><mn>180</mn></mrow><annotation encoding="application/x-tex">x^2-7x-4x+28=180</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>28</mn><mo>=</mo><mn>180</mn></mrow><annotation encoding="application/x-tex">x^2-11x+28=180</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>28</mn><mo>−</mo><mn>180</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-11x+28-180=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mi>x</mi><mo>−</mo><mn>152</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-11x-152=0</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>11</mn><mi>x</mi><mo>−</mo><mn>152</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-11x-152=0</annotation></semantics></math>.</p>
+  images:
+  - file: images/incomplete-2-strips-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 25
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'form-area-equation'

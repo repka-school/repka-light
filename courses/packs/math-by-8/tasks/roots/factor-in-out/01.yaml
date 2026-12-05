@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Вынеси множитель за знак корня: √63.
+  html: |
+    <p>Вынеси множитель за знак корня: <math><semantics><msqrt><mn>63</mn></msqrt><annotation encoding="application/x-tex">\sqrt{63}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        9√7
+    - id: 2
+      text: >-
+        3√7
+      correct: true
+    - id: 3
+      text: >-
+        7√3
+    - id: 4
+      text: >-
+        21
+    - id: 5
+      text: >-
+        3√21
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Найди множитель подкоренного числа, который является квадратом натурального числа.
+explanation:
+  text: |
+    Разложим 63 на множитель-квадрат и остаток: 63 = 9 · 7, и 9 = 3².
+
+    √63 = √(9 · 7) =
+
+    = √9 · √7 = 3√7
+
+    У числа 7 нет множителя-квадрата, кроме 1, поэтому множитель вынесен до конца.
+
+    Ответ: Б. 3√7.
+
+    Проверка: (3√7)² = 9 · 7 = 63.
+  html: |
+    <p>Разложим 63 на множитель-квадрат и остаток: <math><semantics><mrow><mn>63</mn><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">63=9\cdot7</annotation></semantics></math>, и <math><semantics><mrow><mn>9</mn><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">9=3^2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mn>63</mn></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{63}=\sqrt{9\cdot7}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>⋅</mo><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{9}\cdot\sqrt{7}=3\sqrt{7}</annotation></semantics></math></p>
+    <p>У числа 7 нет множителя-квадрата, кроме 1, поэтому множитель вынесен до конца.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{7}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">(3\sqrt{7})^2=9\cdot7=63</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 124
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-number'

@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √0,81 : √(9/25).
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><mn>0,81</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mfrac><mn>9</mn><mn>25</mn></mfrac></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{0{,}81}:\sqrt{\frac{9}{25}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,15
+    - id: 2
+      text: >-
+        2,25
+    - id: 3
+      text: >-
+        0,54
+    - id: 4
+      text: >-
+        1,5
+      correct: true
+    - id: 5
+      text: >-
+        7,5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Найди значение каждого корня, а потом раздели первое значение на второе.
+explanation:
+  text: |
+    Сначала найдём значение каждого корня.
+
+    √0,81 = 0,9, так как 0,9 ≥ 0 и 0,9² = 0,81.
+
+    √(9/25) = 3/5, так как 3/5 ≥ 0 и (3/5)² = 9/25.
+
+    √0,81 : √(9/25) = 0,9 : (3/5) =
+
+    = 0,9 : 0,6 =
+
+    = 9 : 6 = 1,5
+
+    Ответ: Г. 1,5.
+  html: |
+    <p>Сначала найдём значение каждого корня.</p>
+    <p><math><semantics><mrow><msqrt><mn>0,81</mn></msqrt><mo>=</mo><mn>0,9</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}81}=0{,}9</annotation></semantics></math>, так как <math><semantics><mrow><mn>0,9</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}9\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>0,9</mn><mn>2</mn></msup><mo>=</mo><mn>0,81</mn></mrow><annotation encoding="application/x-tex">0{,}9^2=0{,}81</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mfrac><mn>9</mn><mn>25</mn></mfrac></msqrt><mo>=</mo><mfrac><mn>3</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{\frac{9}{25}}=\frac{3}{5}</annotation></semantics></math>, так как <math><semantics><mrow><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{3}{5}\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>3</mn><mn>5</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>9</mn><mn>25</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{3}{5}\right)^2=\frac{9}{25}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mn>0,81</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>25</mn></mfrac></mstyle></msqrt><mo>=</mo><mn>0,9</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{0{,}81}:\sqrt{\dfrac{9}{25}}=0{,}9:\dfrac{3}{5}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,9</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>0,6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=0{,}9:0{,}6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>6</mn><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">=9:6=1{,}5</annotation></semantics></math></p>
+    <p>Ответ: Г. 1,5.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 34
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-2'
+    type: 'root-sum-simple'

@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Цена деления — 0,5. Какая из отмеченных точек имеет координату −√33?
+
+    Деления через половину единицы, от −7 до −4,5. Точка M между −7 и −6,5, L на −6, K между −6 и −5,5, N между −5,5 и −5, P между −5 и −4,5.
+  html: '<p>Цена деления — <math><semantics><mn>0,5</mn><annotation encoding="application/x-tex">0{,}5</annotation></semantics></math>. Какая из отмеченных точек имеет координату <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>33</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{33}</annotation></semantics></math>?</p>
+
+    <p><img src="images/real-numbers-07-question.png" alt="Деления через половину единицы, от −7 до −4,5. Точка M между −7 и −6,5, L на −6, K между −6 и −5,5, N между −5,5 и −5, P между −5 и −4,5."></p>
+
+    '
+  images:
+  - file: images/real-numbers-07-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: K
+    correct: true
+  - id: 2
+    text: L
+  - id: 3
+    text: M
+  - id: 4
+    text: N
+  - id: 5
+    text: P
+explanation:
+  text: |
+    Оценим сначала положительный корень.
+
+    5,5² = 30,25
+
+    6² = 36
+
+    30,25 < 33 < 36
+
+    5,5 < √33 < 6
+
+    Отразим этот участок относительно нуля. Тогда −6 < −√33 < −5,5. Между этими делениями отмечена точка K.
+
+    Ответ: А. K.
+  html: '<p>Оценим сначала положительный корень.</p>
+
+    <p><math><semantics><mrow><msup><mn>5,5</mn><mn>2</mn></msup><mo>=</mo><mn>30,25</mn></mrow><annotation encoding="application/x-tex">5{,}5^2=30{,}25</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">6^2=36</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>30,25</mn><mo>&lt;</mo><mn>33</mn><mo>&lt;</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">30{,}25&lt;33&lt;36</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>5,5</mn><mo>&lt;</mo><msqrt><mn>33</mn></msqrt><mo>&lt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">5{,}5&lt;\sqrt{33}&lt;6</annotation></semantics></math></p>
+
+    <p>Отразим этот участок относительно нуля. Тогда <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>33</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5,5</mn></mrow><annotation encoding="application/x-tex">-6&lt;-\sqrt{33}&lt;-5{,}5</annotation></semantics></math>. Между этими делениями отмечена точка <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>.</p>
+
+    <p>Ответ: А. <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>.</p>
+
+    '
+difficulty: easy
+points: 1
+classification:
+- subject: math
+  concept: real-numbers
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:roots:real-numbers:theory-line
+  hint:
+    text: Сначала определи, между какими делениями лежит положительный корень.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: real-numbers
+    type: root-point-on-line
+  number: 220

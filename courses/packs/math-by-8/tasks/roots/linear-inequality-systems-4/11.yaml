@@ -1,0 +1,93 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств при a > 23.
+
+    14x + 39 > 11x + 108 и x ≤ a
+  html: |
+    <p>Реши систему неравенств при <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">a&gt;23</annotation></semantics></math>.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>14</mn><mi>x</mi><mo>+</mo><mn>39</mn><mo>&gt;</mo><mn>11</mn><mi>x</mi><mo>+</mo><mn>108</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><mi>a</mi></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}14x+39&gt;11x+108\\x\le a\end{cases}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [23; a]
+  - id: 2
+    text: >-
+      [a; +∞)
+  - id: 3
+    text: >-
+      [23; a)
+  - id: 4
+    text: >-
+      (23; a]
+    correct: true
+  - id: 5
+    text: >-
+      (23; a)
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Собери слагаемые с неизвестным в левой части первого неравенства. Где начинается его луч?
+  theory:
+  - math-by-8:roots:linear-inequality-systems-4:theory-parameter
+explanation:
+  text: |
+    14x − 11x > 108 − 39
+
+    3x > 69
+
+    x > 69/3 = 23
+
+    По условию a > 23, поэтому конец левого луча x ≤ a правее точки 23.
+
+    Штриховка вправо от пустой точки 23 и влево от закрашенной точки a. Между ними видны штрихи обоих направлений.
+
+    Оба условия выполнены между концами лучей. Число 23 исключаем из-за строгого знака, а a включаем: 23 < a и a ≤ a.
+
+    Ответ: Г. (23; a].
+
+    Проверка: возьмём a = 25. Подставим x = 23 в обе части первого неравенства:
+
+    14 · 23 + 39 = 322 + 39 = 361
+
+    11 · 23 + 108 = 253 + 108 = 361
+
+    Части равны, поэтому 23 не подходит. Проверим правый конец x = 25:
+
+    14 · 25 + 39 = 350 + 39 = 389
+
+    11 · 25 + 108 = 275 + 108 = 383
+
+    Верны оба неравенства: 389 > 383 и 25 ≤ 25.
+  html: |
+    <p><math><semantics><mrow><mn>14</mn><mi>x</mi><mo>−</mo><mn>11</mn><mi>x</mi><mo>&gt;</mo><mn>108</mn><mo>−</mo><mn>39</mn></mrow><annotation encoding="application/x-tex">14x-11x&gt;108-39</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>&gt;</mo><mn>69</mn></mrow><annotation encoding="application/x-tex">3x&gt;69</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>69</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">x&gt;\dfrac{69}{3}=23</annotation></semantics></math></p>
+    <p>По условию <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">a&gt;23</annotation></semantics></math>, поэтому конец левого луча <math><semantics><mrow><mi>x</mi><mo>≤</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x\le a</annotation></semantics></math> правее точки <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math>.</p>
+    <p><img src="images/linear-inequality-systems-4-11-solution.png" alt="Штриховка вправо от пустой точки 23 и влево от закрашенной точки a. Между ними видны штрихи обоих направлений."></p>
+    <p>Оба условия выполнены между концами лучей. Число <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math> исключаем из-за строгого знака, а <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> включаем: <math><semantics><mrow><mn>23</mn><mo>&lt;</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">23&lt;a</annotation></semantics></math> и <math><semantics><mrow><mi>a</mi><mo>≤</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">a\le a</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>23</mn><mo separator="true">;</mo><mi>a</mi><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(23;a]</annotation></semantics></math>.</p>
+    <p>Проверка: возьмём <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">a=25</annotation></semantics></math>. Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>23</mn></mrow><annotation encoding="application/x-tex">x=23</annotation></semantics></math> в обе части первого неравенства:</p>
+    <p><math><semantics><mrow><mn>14</mn><mo>⋅</mo><mn>23</mn><mo>+</mo><mn>39</mn><mo>=</mo><mn>322</mn><mo>+</mo><mn>39</mn><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">14\cdot23+39=322+39=361</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>11</mn><mo>⋅</mo><mn>23</mn><mo>+</mo><mn>108</mn><mo>=</mo><mn>253</mn><mo>+</mo><mn>108</mn><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">11\cdot23+108=253+108=361</annotation></semantics></math></p>
+    <p>Части равны, поэтому <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math> не подходит. Проверим правый конец <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">x=25</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>14</mn><mo>⋅</mo><mn>25</mn><mo>+</mo><mn>39</mn><mo>=</mo><mn>350</mn><mo>+</mo><mn>39</mn><mo>=</mo><mn>389</mn></mrow><annotation encoding="application/x-tex">14\cdot25+39=350+39=389</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>11</mn><mo>⋅</mo><mn>25</mn><mo>+</mo><mn>108</mn><mo>=</mo><mn>275</mn><mo>+</mo><mn>108</mn><mo>=</mo><mn>383</mn></mrow><annotation encoding="application/x-tex">11\cdot25+108=275+108=383</annotation></semantics></math></p>
+    <p>Верны оба неравенства: <math><semantics><mrow><mn>389</mn><mo>&gt;</mo><mn>383</mn></mrow><annotation encoding="application/x-tex">389&gt;383</annotation></semantics></math> и <math><semantics><mrow><mn>25</mn><mo>≤</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">25\le25</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-4-11-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+    type: parameter-solve
+  number: 317

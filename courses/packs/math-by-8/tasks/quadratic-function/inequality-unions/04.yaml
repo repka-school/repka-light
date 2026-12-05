@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Может ли совокупность двух квадратных неравенств иметь ровно одно решение? Выбери ответ с верным обоснованием.
+  html: |
+    <p>Может ли совокупность двух квадратных неравенств иметь ровно одно решение? Выбери ответ с верным обоснованием.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Да. x² ≤ 0 или (x − 9)² ≤ 0.
+  - id: 2
+    text: Нет. У каждой строки бесконечно много решений.
+  - id: 3
+    text: Да. (x − 9)² ≤ 0 или x² + 6 < 0.
+    correct: true
+  - id: 4
+    text: Нет. Объединение всегда больше каждого множества.
+  - id: 5
+    text: Да. (x − 9)² ≥ 0 или x² + 6 < 0.
+points: 2
+difficulty: medium
+explanation:
+  text: |
+    Если у первого неравенства одно решение, а у второго решений нет, то у совокупности одно решение.
+
+    Квадрат не бывает отрицательным, поэтому неравенство (x − 9)² ≤ 0 верно, только когда (x − 9)² = 0: x − 9 = 0, значит, x = 9. Неравенство x² + 6 < 0 невозможно, поскольку x² + 6 ≥ 6.
+
+    Ответ: В. Да. (x − 9)² ≤ 0 или x² + 6 < 0.
+
+    Проверка: при x = 9 первая строка верна: (9 − 9)² = 0. Для любого другого числа этот квадрат положителен, а вторая строка по-прежнему невозможна.
+
+    Ошибки в других вариантах.
+
+    А: первая строка верна только при x = 0, вторая — только при x = 9, поэтому у совокупности два решения, а не одно.
+
+    Б: квадрат равен нулю только при нулевом основании. У неравенства (x − 9)² ≤ 0 одно решение.
+
+    Г: добавление пустого множества сохраняет исходное.
+
+    Д: квадрат неотрицателен при любом x, поэтому подходит вся прямая.
+  html: |
+    <p>Если у первого неравенства одно решение, а у второго решений нет, то у совокупности одно решение.</p>
+    <p>Квадрат не бывает отрицательным, поэтому неравенство <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-9)^2\le0</annotation></semantics></math> верно, только когда <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-9)^2=0</annotation></semantics></math>: <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x-9=0</annotation></semantics></math>, значит, <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=9</annotation></semantics></math>. Неравенство <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+6&lt;0</annotation></semantics></math> невозможно, поскольку <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x^2+6\ge6</annotation></semantics></math>.</p>
+    <p>Ответ: В. Да. <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-9)^2\le0</annotation></semantics></math> или <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+6&lt;0</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=9</annotation></semantics></math> первая строка верна: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(9-9)^2=0</annotation></semantics></math>. Для любого другого числа этот квадрат положителен, а вторая строка по-прежнему невозможна.</p>
+    <p><b>Ошибки в других вариантах.</b></p>
+    <p>А: первая строка верна только при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>, вторая — только при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=9</annotation></semantics></math>, поэтому у совокупности два решения, а не одно.</p>
+    <p>Б: квадрат равен нулю только при нулевом основании. У неравенства <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-9)^2\le0</annotation></semantics></math> одно решение.</p>
+    <p>Г: добавление пустого множества сохраняет исходное.</p>
+    <p>Д: квадрат неотрицателен при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, поэтому подходит вся прямая.</p>
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-unions:theory
+  hint:
+    text: Подумай, когда квадрат двучлена может быть неположительным.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: possible-union
+  number: 211

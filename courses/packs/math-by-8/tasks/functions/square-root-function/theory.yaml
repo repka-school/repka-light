@@ -1,0 +1,46 @@
+kind: theory
+status: active
+question:
+  text: |
+    Как выбрать точки для графика y = √x, чтобы не вычислять корни приближённо? Возьмём, например, ординату 3/4. Её квадрат равен 9/16. Значит, при x = 9/16 значение функции равно 3/4.
+
+    Определение. Функция y = √x каждому неотрицательному аргументу x ставит в соответствие его арифметический квадратный корень. Аргумент — абсцисса точки графика, значение функции — её ордината.
+
+    Например, 2,5² = 6,25, поэтому √6,25 = 2,5.
+
+    Чтобы построить график, нужно: 1) составить таблицу точных значений; 2) отметить точки на координатной плоскости; 3) провести через них плавную кривую.
+
+    x | 0 | 9/16 | 6,25
+    y = √x | 0 | 3/4 | 2,5
+
+    Каждый столбец с числами даёт одну точку. Проведём через них кривую из начала координат вправо. Она поднимается сначала круто, затем всё более полого.
+
+    На осях единичная сетка. Из начала координат вправо поднимается плавная кривая. Отмечены начало координат и точки (9/16; 3/4) и (6,25; 2,5).
+
+    Область определения — все x ≥ 0. Множество значений — все y ≥ 0: каждое такое y получается при x = y².
+
+    Обрати внимание: у точки (12,25; −3,5) квадрат ординаты равен абсциссе. Но √12,25 = 3,5, поэтому эта точка лежит вне графика.
+
+    Запомни: чтобы проверить точку, подставь её абсциссу под знак корня и сравни результат с ординатой.
+  html: |
+    <p>Как выбрать точки для графика <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math>, чтобы не вычислять корни приближённо? Возьмём, например, ординату <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac34</annotation></semantics></math>. Её квадрат равен <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac9{16}</annotation></semantics></math>. Значит, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\dfrac9{16}</annotation></semantics></math> значение функции равно <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac34</annotation></semantics></math>.</p>
+    <p>Определение. Функция <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math> каждому неотрицательному аргументу <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> ставит в соответствие его арифметический квадратный корень. Аргумент — абсцисса точки графика, значение функции — её ордината.</p>
+    <p>Например, <math><semantics><mrow><msup><mn>2,5</mn><mn>2</mn></msup><mo>=</mo><mn>6,25</mn></mrow><annotation encoding="application/x-tex">2{,}5^2=6{,}25</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mn>6,25</mn></msqrt><mo>=</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">\sqrt{6{,}25}=2{,}5</annotation></semantics></math>.</p>
+    <p>Чтобы построить график, нужно: 1) составить таблицу точных значений; 2) отметить точки на координатной плоскости; 3) провести через них плавную кривую.</p>
+    <table><tr><th><math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th><td><math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td><td><math><semantics><mfrac><mn>9</mn><mn>16</mn></mfrac><annotation encoding="application/x-tex">\frac9{16}</annotation></semantics></math></td><td><math><semantics><mn>6,25</mn><annotation encoding="application/x-tex">6{,}25</annotation></semantics></math></td></tr><tr><th><math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math></th><td><math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td><td><math><semantics><mfrac><mn>3</mn><mn>4</mn></mfrac><annotation encoding="application/x-tex">\frac34</annotation></semantics></math></td><td><math><semantics><mn>2,5</mn><annotation encoding="application/x-tex">2{,}5</annotation></semantics></math></td></tr></table>
+    <p>Каждый столбец с числами даёт одну точку. Проведём через них кривую из начала координат вправо. Она поднимается сначала круто, затем всё более полого.</p>
+    <p><img src="images/square-root-function-theory-question.png" alt="На осях единичная сетка. Из начала координат вправо поднимается плавная кривая. Отмечены начало координат и точки (9/16; 3/4) и (6,25; 2,5)."></p>
+    <p>Область определения — все <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge0</annotation></semantics></math>. Множество значений — все <math><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ge0</annotation></semantics></math>: каждое такое <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> получается при <math><semantics><mrow><mi>x</mi><mo>=</mo><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x=y^2</annotation></semantics></math>.</p>
+    <p>Обрати внимание: у точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>12,25</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(12{,}25;-3{,}5)</annotation></semantics></math> квадрат ординаты равен абсциссе. Но <math><semantics><mrow><msqrt><mn>12,25</mn></msqrt><mo>=</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">\sqrt{12{,}25}=3{,}5</annotation></semantics></math>, поэтому эта точка лежит вне графика.</p>
+    <p>Запомни: чтобы проверить точку, подставь её абсциссу под знак корня и сравни результат с ординатой.</p>
+  images:
+    - file: images/square-root-function-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function
+learning:
+  title: Как построить график квадратного корня
+  subject: math

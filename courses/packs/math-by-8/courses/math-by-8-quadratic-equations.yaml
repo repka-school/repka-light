@@ -1,0 +1,269 @@
+title: Квадратные уравнения
+description: Решение квадратных уравнений и задач с их помощью.
+cover:
+  file: images/cover-math-by-8-quadratic-equations.png
+  origin: Сгенерировано OpenAI ImageGen для Repka
+tags:
+  topic:
+  - math
+  grade:
+  - '8'
+modules:
+- slug: quadratic
+  title: Квадратные уравнения
+  lessons:
+  - slug: incomplete
+    title: Как распознать и решить неполное квадратное уравнение
+    tasks:
+    - quadratic-equations/incomplete/theory
+    - quadratic-equations/incomplete/01
+    - quadratic-equations/incomplete/02
+    - quadratic-equations/incomplete/03
+    - quadratic-equations/incomplete/04
+    - quadratic-equations/incomplete/05
+    - quadratic-equations/incomplete/06
+    - quadratic-equations/incomplete/theory-roots
+    - quadratic-equations/incomplete/07
+    - quadratic-equations/incomplete/08
+    - quadratic-equations/incomplete/09
+    - quadratic-equations/incomplete/10
+    - quadratic-equations/incomplete/11
+    - quadratic-equations/incomplete/12
+  - slug: incomplete-2
+    title: Как свести задачу к неполному уравнению
+    tasks:
+    - quadratic-equations/incomplete-2/theory
+    - quadratic-equations/incomplete-2/01
+    - quadratic-equations/incomplete-2/02
+    - quadratic-equations/incomplete-2/03
+    - quadratic-equations/incomplete-2/04
+    - quadratic-equations/incomplete-2/05
+    - quadratic-equations/incomplete-2/06
+    - quadratic-equations/incomplete-2/07
+    - quadratic-equations/incomplete-2/08
+    - quadratic-equations/incomplete-2/theory-model
+    - quadratic-equations/incomplete-2/09
+    - quadratic-equations/incomplete-2/10
+    - quadratic-equations/incomplete-2/11
+    - quadratic-equations/incomplete-2/12
+    - quadratic-equations/incomplete-2/13
+    - quadratic-equations/incomplete-2/theory-parameter
+    - quadratic-equations/incomplete-2/14
+    - quadratic-equations/incomplete-2/15
+    - quadratic-equations/incomplete-2/16
+  - slug: discriminant
+    title: Как по дискриминанту узнать число корней
+    tasks:
+    - quadratic-equations/discriminant/theory
+    - quadratic-equations/discriminant/01
+    - quadratic-equations/discriminant/02
+    - quadratic-equations/discriminant/03
+    - quadratic-equations/discriminant/04
+    - quadratic-equations/discriminant/05
+    - quadratic-equations/discriminant/theory-parameter
+    - quadratic-equations/discriminant/06
+    - quadratic-equations/discriminant/07
+    - quadratic-equations/discriminant/08
+    - quadratic-equations/discriminant/09
+  - slug: root-formula
+    title: Как найти корни по формуле
+    tasks:
+    - quadratic-equations/root-formula/theory
+    - quadratic-equations/root-formula/01
+    - quadratic-equations/root-formula/02
+    - quadratic-equations/root-formula/03
+    - quadratic-equations/root-formula/04
+    - quadratic-equations/root-formula/05
+    - quadratic-equations/root-formula/06
+    - quadratic-equations/root-formula/theory-expressions
+    - quadratic-equations/root-formula/07
+    - quadratic-equations/root-formula/08
+    - quadratic-equations/root-formula/09
+    - quadratic-equations/root-formula/10
+    - quadratic-equations/root-formula/11
+    - quadratic-equations/root-formula/12
+  - slug: root-formula-2
+    title: Формула корней при дробных и буквенных коэффициентах
+    tasks:
+    - quadratic-equations/root-formula-2/theory
+    - quadratic-equations/root-formula-2/01
+    - quadratic-equations/root-formula-2/02
+    - quadratic-equations/root-formula-2/theory-radicals
+    - quadratic-equations/root-formula-2/03
+    - quadratic-equations/root-formula-2/04
+    - quadratic-equations/root-formula-2/theory-pair
+    - quadratic-equations/root-formula-2/05
+    - quadratic-equations/root-formula-2/theory-parameter
+    - quadratic-equations/root-formula-2/06
+    - quadratic-equations/root-formula-2/07
+  - slug: reduced
+    title: Как привести уравнение к единичному старшему коэффициенту
+    tasks:
+    - quadratic-equations/reduced/theory
+    - quadratic-equations/reduced/01
+    - quadratic-equations/reduced/02
+    - quadratic-equations/reduced/03
+    - quadratic-equations/reduced/theory-square
+    - quadratic-equations/reduced/04
+    - quadratic-equations/reduced/05
+  - slug: vieta
+    title: Как связаны корни и коэффициенты уравнения
+    tasks:
+    - quadratic-equations/vieta/theory
+    - quadratic-equations/vieta/01
+    - quadratic-equations/vieta/02
+    - quadratic-equations/vieta/03
+    - quadratic-equations/vieta/04
+    - quadratic-equations/vieta/05
+    - quadratic-equations/vieta/theory-signs
+    - quadratic-equations/vieta/06
+    - quadratic-equations/vieta/07
+    - quadratic-equations/vieta/08
+    - quadratic-equations/vieta/09
+    - quadratic-equations/vieta/10
+  - slug: vieta-2
+    title: Как использовать сумму и произведение корней
+    tasks:
+    - quadratic-equations/vieta-2/theory
+    - quadratic-equations/vieta-2/01
+    - quadratic-equations/vieta-2/02
+    - quadratic-equations/vieta-2/03
+    - quadratic-equations/vieta-2/04
+    - quadratic-equations/vieta-2/05
+    - quadratic-equations/vieta-2/theory-relation
+    - quadratic-equations/vieta-2/06
+    - quadratic-equations/vieta-2/07
+    - quadratic-equations/vieta-2/08
+    - quadratic-equations/vieta-2/09
+    - quadratic-equations/vieta-2/10
+  - slug: vieta-converse
+    title: Как подобрать корни и составить уравнение
+    tasks:
+    - quadratic-equations/vieta-converse/theory
+    - quadratic-equations/vieta-converse/01
+    - quadratic-equations/vieta-converse/02
+    - quadratic-equations/vieta-converse/03
+    - quadratic-equations/vieta-converse/04
+    - quadratic-equations/vieta-converse/05
+    - quadratic-equations/vieta-converse/06
+    - quadratic-equations/vieta-converse/theory-new
+    - quadratic-equations/vieta-converse/07
+    - quadratic-equations/vieta-converse/08
+    - quadratic-equations/vieta-converse/09
+    - quadratic-equations/vieta-converse/10
+    - quadratic-equations/vieta-converse/theory-squares
+    - quadratic-equations/vieta-converse/11
+    - quadratic-equations/vieta-converse/12
+  - slug: biquadratic
+    title: Как решить биквадратное уравнение
+    tasks:
+    - quadratic-equations/biquadratic/theory
+    - quadratic-equations/biquadratic/01
+    - quadratic-equations/biquadratic/02
+    - quadratic-equations/biquadratic/03
+    - quadratic-equations/biquadratic/theory-expand
+    - quadratic-equations/biquadratic/04
+    - quadratic-equations/biquadratic/05
+  - slug: whole-equations
+    title: Как выбрать замену в целом уравнении
+    tasks:
+    - quadratic-equations/whole-equations/theory
+    - quadratic-equations/whole-equations/01
+    - quadratic-equations/whole-equations/02
+    - quadratic-equations/whole-equations/03
+    - quadratic-equations/whole-equations/theory-return
+    - quadratic-equations/whole-equations/04
+    - quadratic-equations/whole-equations/05
+    - quadratic-equations/whole-equations/06
+    - quadratic-equations/whole-equations/07
+    - quadratic-equations/whole-equations/theory-factors
+    - quadratic-equations/whole-equations/08
+    - quadratic-equations/whole-equations/09
+    - quadratic-equations/whole-equations/10
+    - quadratic-equations/whole-equations/11
+    - quadratic-equations/whole-equations/theory-modulus
+    - quadratic-equations/whole-equations/12
+    - quadratic-equations/whole-equations/13
+    - quadratic-equations/whole-equations/14
+  - slug: quadratic-models
+    title: Как найти числа по связи между ними
+    tasks:
+    - quadratic-equations/quadratic-models/theory
+    - quadratic-equations/quadratic-models/01
+    - quadratic-equations/quadratic-models/02
+    - quadratic-equations/quadratic-models/03
+    - quadratic-equations/quadratic-models/04
+    - quadratic-equations/quadratic-models/05
+    - quadratic-equations/quadratic-models/06
+    - quadratic-equations/quadratic-models/07
+    - quadratic-equations/quadratic-models/theory-neighbors
+    - quadratic-equations/quadratic-models/08
+    - quadratic-equations/quadratic-models/09
+    - quadratic-equations/quadratic-models/10
+    - quadratic-equations/quadratic-models/11
+    - quadratic-equations/quadratic-models/12
+  - slug: quadratic-models-2
+    title: Как составить уравнение по размерам фигуры
+    tasks:
+    - quadratic-equations/quadratic-models-2/theory
+    - quadratic-equations/quadratic-models-2/01
+    - quadratic-equations/quadratic-models-2/02
+    - quadratic-equations/quadratic-models-2/03
+    - quadratic-equations/quadratic-models-2/04
+    - quadratic-equations/quadratic-models-2/05
+    - quadratic-equations/quadratic-models-2/06
+    - quadratic-equations/quadratic-models-2/07
+    - quadratic-equations/quadratic-models-2/theory-parts
+    - quadratic-equations/quadratic-models-2/08
+    - quadratic-equations/quadratic-models-2/09
+    - quadratic-equations/quadratic-models-2/10
+    - quadratic-equations/quadratic-models-2/11
+    - quadratic-equations/quadratic-models-2/12
+    - quadratic-equations/quadratic-models-2/13
+    - quadratic-equations/quadratic-models-2/14
+  - slug: quadratic-models-3
+    title: Как посчитать пары и восстановить процент
+    tasks:
+    - quadratic-equations/quadratic-models-3/theory
+    - quadratic-equations/quadratic-models-3/01
+    - quadratic-equations/quadratic-models-3/02
+    - quadratic-equations/quadratic-models-3/03
+    - quadratic-equations/quadratic-models-3/04
+    - quadratic-equations/quadratic-models-3/theory-percent
+    - quadratic-equations/quadratic-models-3/05
+    - quadratic-equations/quadratic-models-3/06
+    - quadratic-equations/quadratic-models-3/07
+    - quadratic-equations/quadratic-models-3/08
+    - quadratic-equations/quadratic-models-3/09
+- slug: factor
+  title: Разложение на множители
+  lessons:
+  - slug: trinomial-factoring
+    title: Как разложить квадратный трёхчлен по его корням
+    tasks:
+    - quadratic-equations/trinomial-factoring/theory
+    - quadratic-equations/trinomial-factoring/01
+    - quadratic-equations/trinomial-factoring/02
+    - quadratic-equations/trinomial-factoring/03
+    - quadratic-equations/trinomial-factoring/04
+    - quadratic-equations/trinomial-factoring/05
+    - quadratic-equations/trinomial-factoring/06
+    - quadratic-equations/trinomial-factoring/theory-factors
+    - quadratic-equations/trinomial-factoring/07
+    - quadratic-equations/trinomial-factoring/08
+    - quadratic-equations/trinomial-factoring/09
+    - quadratic-equations/trinomial-factoring/10
+    - quadratic-equations/trinomial-factoring/11
+    - quadratic-equations/trinomial-factoring/12
+  - slug: trinomial-factoring-2
+    title: Как найти множители в более сложном выражении
+    tasks:
+    - quadratic-equations/trinomial-factoring-2/theory
+    - quadratic-equations/trinomial-factoring-2/01
+    - quadratic-equations/trinomial-factoring-2/02
+    - quadratic-equations/trinomial-factoring-2/03
+    - quadratic-equations/trinomial-factoring-2/04
+    - quadratic-equations/trinomial-factoring-2/theory-identity
+    - quadratic-equations/trinomial-factoring-2/05
+    - quadratic-equations/trinomial-factoring-2/06
+    - quadratic-equations/trinomial-factoring-2/07

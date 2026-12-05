@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Для какой из предложенных абсцисс расстояние от точки графика y = −40/x до оси Ox больше 1000?
+  html: |
+    <p>Для какой из предложенных абсцисс расстояние от точки графика <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>40</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{40}{x}</annotation></semantics></math> до оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> больше 1000?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        x = 0,04
+    - id: 2
+      text: >-
+        x = −1200
+    - id: 3
+      text: >-
+        x = −0,3
+    - id: 4
+      text: >-
+        x = 0,03
+      correct: true
+    - id: 5
+      text: >-
+        x = 20
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: absolute-value
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory
+    - math-by-8:functions:inverse-proportion-graph-2:theory-line
+  hint:
+    text: >-
+      Расстояние от точки до оси Ox равно модулю её ординаты. Запиши условие на ординату и переведи его в условие на абсциссу.
+explanation:
+  text: |
+    Расстояние от точки до оси Ox равно модулю её ординаты. Значит, нужна точка графика, у которой |y| > 1000.
+
+    |y| = |−40|/(|x|) = 40/(|x|)
+
+    40/(|x|) > 1000
+
+    Умножим обе части на положительное число |x|: 40 > 1000|x|
+
+    |x| < 40/1000 = 0,04
+
+    Значит, точка графика лежит от оси Ox дальше, чем на 1000, когда −0,04 < x < 0,04 и x ≠ 0. Из предложенных абсцисс подходит только x = 0,03.
+
+    Ответ: Г. x = 0,03.
+
+    Проверка: y = −40/0,03 = −4000/3 = −1333 1/3, и 1333 1/3 > 1000.
+  html: |
+    <p>Расстояние от точки до оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> равно модулю её ординаты. Значит, нужна точка графика, у которой <math><semantics><mrow><mi>|</mi><mi>y</mi><mi>|</mi><mo>&gt;</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">|y|&gt;1000</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>|</mi><mi>y</mi><mi>|</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>|</mi><mo>−</mo><mn>40</mn><mi>|</mi></mrow><mrow><mi>|</mi><mi>x</mi><mi>|</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>40</mn><mrow><mi>|</mi><mi>x</mi><mi>|</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">|y|=\dfrac{|-40|}{|x|}=\dfrac{40}{|x|}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>40</mn><mrow><mi>|</mi><mi>x</mi><mi>|</mi></mrow></mfrac></mstyle><mo>&gt;</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">\dfrac{40}{|x|}&gt;1000</annotation></semantics></math></p>
+    <p>Умножим обе части на положительное число <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">|x|</annotation></semantics></math>: <math><semantics><mrow><mn>40</mn><mo>&gt;</mo><mn>1000</mn><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">40&gt;1000|x|</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>40</mn><mn>1000</mn></mfrac></mstyle><mo>=</mo><mn>0,04</mn></mrow><annotation encoding="application/x-tex">|x|&lt;\dfrac{40}{1000}=0{,}04</annotation></semantics></math></p>
+    <p>Значит, точка графика лежит от оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> дальше, чем на 1000, когда <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,04</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>0,04</mn></mrow><annotation encoding="application/x-tex">-0{,}04&lt;x&lt;0{,}04</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne0</annotation></semantics></math>. Из предложенных абсцисс подходит только <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0,03</mn></mrow><annotation encoding="application/x-tex">x=0{,}03</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0,03</mn></mrow><annotation encoding="application/x-tex">x=0{,}03</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>40</mn><mn>0,03</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4000</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1333</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{40}{0{,}03}=-\dfrac{4000}{3}=-1333\dfrac{1}{3}</annotation></semantics></math>, и <math><semantics><mrow><mn>1333</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mo>&gt;</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">1333\dfrac{1}{3}&gt;1000</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 30
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'points-near-axes'

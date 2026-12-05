@@ -1,0 +1,65 @@
+status: active
+question:
+  text: 'Каким неравенством описана заштрихованная часть оси?
+
+
+    На оси x закрашена точка 26. Штрихи идут от неё вправо.
+
+    '
+  html: '<p>Каким неравенством описана заштрихованная часть оси?</p>
+
+    <p><img src="images/linear-inequality-systems-04-question.png" alt="На оси x закрашена точка 26. Штрихи идут от неё вправо."></p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-04-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: x ≥ 26
+    correct: true
+  - id: 2
+    text: x > 26
+  - id: 3
+    text: x ≤ 26
+  - id: 4
+    text: x < 26
+  - id: 5
+    text: x ≥ −26
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Посмотри, куда идут штрихи и как отмечена граница.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory
+explanation:
+  text: |
+    Штриховка справа от 26 охватывает большие числа.
+
+    Закрашенная точка добавляет к ним само 26, поэтому знак допускает равенство.
+
+    Ответ: А. x ≥ 26.
+  html: '<p>Штриховка справа от <math><semantics><mn>26</mn><annotation encoding="application/x-tex">26</annotation></semantics></math> охватывает
+    большие числа.</p>
+
+    <p>Закрашенная точка добавляет к ним само <math><semantics><mn>26</mn><annotation encoding="application/x-tex">26</annotation></semantics></math>,
+    поэтому знак допускает равенство.</p>
+
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">x\ge26</annotation></semantics></math>.</p>
+
+    '
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132),
+    8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: interval-picture-to-inequality
+  number: 269

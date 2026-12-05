@@ -1,0 +1,95 @@
+status: active
+question:
+  text: |
+    Реши уравнение 3(x − 5)² = 12x − 15.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>12</mn><mi>x</mi><mo>−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">3(x-5)^2=12x-15</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −7 − √19; x = −7 + √19
+    - id: 2
+      text: >-
+        x = 7 − √19; x = 7 + √19
+      correct: true
+    - id: 3
+      text: >-
+        x = 7 − √29; x = 7 + √29
+    - id: 4
+      text: >-
+        корней нет
+    - id: 5
+      text: >-
+        x = 7 − 2√19; x = 7 + 2√19
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:root-formula:theory-expressions
+    - math-by-8:quadratic-equations:root-formula:theory
+  hint:
+    text: >-
+      Раскрой квадрат разности, пока оставив множитель перед скобками.
+explanation:
+  text: |
+    3(x² − 10x + 25) = 12x − 15
+
+    3x² − 30x + 75 = 12x − 15
+
+    3x² − 42x + 90 = 0
+
+    Разделим обе части на 3: x² − 14x + 30 = 0
+
+    a = 1, b = −14, c = 30
+
+    D = b² − 4ac = (−14)² − 4 · 1 · 30 =
+
+    = 196 − 120 = 76
+
+    √D = √(4 · 19) = 2√19
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (−b − √D)/(2a) = (14 − 2√19)/2 =
+
+    = 7 − √19
+
+    x₂ = (−b + √D)/(2a) = (14 + 2√19)/2 =
+
+    = 7 + √19
+
+    Ответ: Б. x = 7 − √19; x = 7 + √19.
+
+    Проверка: при x = 7 + √19 левая часть 3(2 + √19)² = 3(4 + 4√19 + 19) = 69 + 12√19, правая 12(7 + √19) − 15 = 84 + 12√19 − 15 = 69 + 12√19.
+  html: |
+    <p><math><semantics><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>12</mn><mi>x</mi><mo>−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">3(x^2-10x+25)=12x-15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>30</mn><mi>x</mi><mo>+</mo><mn>75</mn><mo>=</mo><mn>12</mn><mi>x</mi><mo>−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">3x^2-30x+75=12x-15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>42</mn><mi>x</mi><mo>+</mo><mn>90</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x^2-42x+90=0</annotation></semantics></math></p>
+    <p>Разделим обе части на 3: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>14</mn><mi>x</mi><mo>+</mo><mn>30</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-14x+30=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">a=1,\ b=-14,\ c=30</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>30</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=(-14)^2-4\cdot1\cdot30=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>196</mn><mo>−</mo><mn>120</mn><mo>=</mo><mn>76</mn></mrow><annotation encoding="application/x-tex">=196-120=76</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mi>D</mi></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>19</mn></mrow></msqrt><mo>=</mo><mn>2</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{D}=\sqrt{4\cdot19}=2\sqrt{19}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>14</mn><mo>−</mo><mn>2</mn><msqrt><mn>19</mn></msqrt></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{14-2\sqrt{19}}{2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>7</mn><mo>−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">=7-\sqrt{19}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>14</mn><mo>+</mo><mn>2</mn><msqrt><mn>19</mn></msqrt></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{14+2\sqrt{19}}{2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>7</mn><mo>+</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">=7+\sqrt{19}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn><mo>−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">x=7-\sqrt{19}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn><mo>+</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">x=7+\sqrt{19}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn><mo>+</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">x=7+\sqrt{19}</annotation></semantics></math> левая часть <math><semantics><mrow><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>+</mo><msqrt><mn>19</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><mn>4</mn><msqrt><mn>19</mn></msqrt><mo>+</mo><mn>19</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>69</mn><mo>+</mo><mn>12</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">3(2+\sqrt{19})^2=3(4+4\sqrt{19}+19)=69+12\sqrt{19}</annotation></semantics></math>, правая <math><semantics><mrow><mn>12</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo>+</mo><msqrt><mn>19</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>15</mn><mo>=</mo><mn>84</mn><mo>+</mo><mn>12</mn><msqrt><mn>19</mn></msqrt><mo>−</mo><mn>15</mn><mo>=</mo><mn>69</mn><mo>+</mo><mn>12</mn><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">12(7+\sqrt{19})-15=84+12\sqrt{19}-15=69+12\sqrt{19}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 48
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'root-formula'
+    type: 'expand-squares'

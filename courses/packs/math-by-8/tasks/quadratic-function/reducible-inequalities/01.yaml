@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Реши неравенство x² − 4x + 7 ≤ 3x + 15.
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>≤</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x^2-4x+7\le3x+15</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−1; 8)
+  - id: 2
+    text: x ∈ [−1; 8]
+    correct: true
+  - id: 3
+    text: x ∈ (−∞; −1] ∪ [8; +∞)
+  - id: 4
+    text: x ∈ [−8; 1]
+  - id: 5
+    text: x ∈ [0; 7]
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: algebraic-expressions
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities:theory
+  hint:
+    text: Вычти всю правую часть из обеих частей неравенства.
+explanation:
+  text: |
+    x² − 4x + 7 − (3x + 15) ≤ 0
+
+    x² − 4x + 7 − 3x − 15 ≤ 0
+
+    x² − 7x − 8 ≤ 0
+
+    Найдём нули по обратной теореме Виета. Ищем два числа с суммой 7 и произведением −8.
+
+    −1 + 8 = 7
+
+    (−1) · 8 = −8
+
+    x₁ = −1
+
+    x₂ = 8
+
+    На оси закрашены точки −1 и 8, заштрихован отрезок между ними. Над ним стоит минус, над внешними промежутками — плюсы.
+
+    Коэффициент при x² положителен, поэтому между нулями парабола ниже оси. Равенство на концах разрешено.
+
+    Ответ: Б. x ∈ [−1; 8].
+
+    Проверка: при x = −1 слева (−1)² − 4 · (−1) + 7 = 1 + 4 + 7 = 12, справа 3 · (−1) + 15 = −3 + 15 = 12. При x = 8 слева 64 − 32 + 7 = 39, справа 24 + 15 = 39.
+  html: |
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-4x+7-(3x+15)\le0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>7</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-4x+7-3x-15\le0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>8</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-7x-8\le0</annotation></semantics></math></p>
+    <p>Найдём нули по обратной теореме Виета. Ищем два числа с суммой <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> и произведением <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-1+8=7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>8</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">(-1)\cdot8=-8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_1=-1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x_2=8</annotation></semantics></math></p>
+    <p><img src="images/reducible-inequalities-01-solution.png" alt="На оси закрашены точки −1 и 8, заштрихован отрезок между ними. Над ним стоит минус, над внешними промежутками — плюсы."></p>
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> положителен, поэтому между нулями парабола ниже оси. Равенство на концах разрешено.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-1;8]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> слева <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>7</mn><mo>=</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">(-1)^2-4\cdot(-1)+7=1+4+7=12</annotation></semantics></math>, справа <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>15</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">3\cdot(-1)+15=-3+15=12</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=8</annotation></semantics></math> слева <math><semantics><mrow><mn>64</mn><mo>−</mo><mn>32</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>39</mn></mrow><annotation encoding="application/x-tex">64-32+7=39</annotation></semantics></math>, справа <math><semantics><mrow><mn>24</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>39</mn></mrow><annotation encoding="application/x-tex">24+15=39</annotation></semantics></math>.</p>
+  images:
+  - file: images/reducible-inequalities-01-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities
+    type: collect-terms
+  number: 161

@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    При каких x значение многочлена x² − 3x − 10 равно 8?
+  html: |
+    <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значение многочлена <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x^2-3x-10</annotation></semantics></math> равно 8?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −3; x = 6
+      correct: true
+    - id: 2
+      text: >-
+        x = −2; x = 5
+    - id: 3
+      text: >-
+        x = −6; x = 3
+    - id: 4
+      text: >-
+        x = −6; x = 12
+    - id: 5
+      text: >-
+        x = −39; x = 42
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: polynomials
+learning:
+  theory:
+    - math-by-8:quadratic-equations:root-formula:theory-expressions
+    - math-by-8:quadratic-equations:root-formula:theory
+  hint:
+    text: >-
+      Запиши равенство, поставив заданное значение в правую часть.
+explanation:
+  text: |
+    По условию x² − 3x − 10 = 8
+
+    x² − 3x − 18 = 0
+
+    a = 1, b = −3, c = −18
+
+    D = b² − 4ac = (−3)² − 4 · 1 · (−18) =
+
+    = 9 + 72 = 81
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (−b − √D)/(2a) = (3 − 9)/2 = −3
+
+    x₂ = (−b + √D)/(2a) = (3 + 9)/2 = 6
+
+    Ответ: А. x = −3; x = 6.
+
+    Проверка: (−3)² − 3 · (−3) − 10 = 9 + 9 − 10 = 8; 6² − 3 · 6 − 10 = 36 − 18 − 10 = 8.
+  html: |
+    <p>По условию <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>10</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x^2-3x-10=8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>18</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-3x-18=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">a=1,\ b=-3,\ c=-18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=(-3)^2-4\cdot1\cdot(-18)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>+</mo><mn>72</mn><mo>=</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">=9+72=81</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>−</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{3-9}{2}=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>+</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{3+9}{2}=6</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=6</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>10</mn><mo>=</mo><mn>9</mn><mo>+</mo><mn>9</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">(-3)^2-3\cdot(-3)-10=9+9-10=8</annotation></semantics></math>; <math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>⋅</mo><mn>6</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>36</mn><mo>−</mo><mn>18</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">6^2-3\cdot6-10=36-18-10=8</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 44
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'root-formula'
+    type: 'equate-values'

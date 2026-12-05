@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Редактор звука собирает заставку из двух сигналов: сначала выбирает вступление, затем концовку. Концовок в наборе на 6 больше, чем вступлений. Каждое вступление можно сочетать с любой концовкой. Сколько как минимум нужно вступлений, чтобы получить хотя бы 260 разных заставок?
+  html: '<p>Редактор звука собирает заставку из двух сигналов: сначала выбирает вступление, затем концовку. Концовок в наборе на <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> больше, чем вступлений. Каждое вступление можно сочетать с любой концовкой. Сколько
+    как минимум нужно вступлений, чтобы получить хотя бы <math><semantics><mn>260</mn><annotation encoding="application/x-tex">260</annotation></semantics></math> разных заставок?</p>'
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '13'
+  - id: 2
+    text: '17'
+  - id: 3
+    text: '20'
+  - id: 4
+    text: '8'
+  - id: 5
+    text: '14'
+    correct: true
+explanation:
+  text: |
+    Пусть n — число вступлений. На каждое приходится n + 6 концовок. Число пар должно быть не меньше 260:
+
+    n(n + 6) ≥ 260
+
+    n² + 6n ≥ 260
+
+    Чтобы получить квадрат суммы, прибавим к обеим частям 3²:
+
+    n² + 6n + 9 ≥ 269
+
+    (n + 3)² ≥ 269
+
+    Число n + 3 положительно. Поскольку 16² = 256 < 269 < 289 = 17², наименьшее подходящее целое значение n + 3 равно 17. Тогда n = 17 − 3 = 14.
+
+    Ответ: Д. 14 вступлений.
+
+    Проверка: из 14 вступлений и 20 концовок можно составить 14 · 20 = 280 заставок. Если вступлений 13, концовок 19 и получится лишь 13 · 19 = 247 заставок. При меньшем числе вступлений пар ещё меньше.
+  html: '<p>Пусть <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — число вступлений. На каждое приходится <math><semantics><mrow><mi>n</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">n+6</annotation></semantics></math> концовок. Число пар должно быть не меньше <math><semantics><mn>260</mn><annotation encoding="application/x-tex">260</annotation></semantics></math>:</p>
+
+    <p><math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>260</mn></mrow><annotation encoding="application/x-tex">n(n+6)\ge260</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>n</mi><mo>≥</mo><mn>260</mn></mrow><annotation encoding="application/x-tex">n^2+6n\ge260</annotation></semantics></math></p>
+
+    <p>Чтобы получить квадрат суммы, прибавим к обеим частям <math><semantics><msup><mn>3</mn><mn>2</mn></msup><annotation encoding="application/x-tex">3^2</annotation></semantics></math>:</p>
+
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>n</mi><mo>+</mo><mn>9</mn><mo>≥</mo><mn>269</mn></mrow><annotation encoding="application/x-tex">n^2+6n+9\ge269</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><mn>269</mn></mrow><annotation encoding="application/x-tex">(n+3)^2\ge269</annotation></semantics></math></p>
+
+    <p>Число <math><semantics><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">n+3</annotation></semantics></math> положительно. Поскольку <math><semantics><mrow><msup><mn>16</mn><mn>2</mn></msup><mo>=</mo><mn>256</mn><mo>&lt;</mo><mn>269</mn><mo>&lt;</mo><mn>289</mn><mo>=</mo><msup><mn>17</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">16^2=256&lt;269&lt;289=17^2</annotation></semantics></math>, наименьшее подходящее целое значение <math><semantics><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">n+3</annotation></semantics></math> равно <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math>. Тогда <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>17</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">n=17-3=14</annotation></semantics></math>.</p>
+
+    <p>Ответ: Д. <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> вступлений.</p>
+
+    <p>Проверка: из <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> вступлений и <math><semantics><mn>20</mn><annotation encoding="application/x-tex">20</annotation></semantics></math> концовок можно составить <math><semantics><mrow><mn>14</mn><mo>⋅</mo><mn>20</mn><mo>=</mo><mn>280</mn></mrow><annotation encoding="application/x-tex">14\cdot20=280</annotation></semantics></math> заставок. Если вступлений <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>, концовок <math><semantics><mn>19</mn><annotation encoding="application/x-tex">19</annotation></semantics></math> и получится лишь <math><semantics><mrow><mn>13</mn><mo>⋅</mo><mn>19</mn><mo>=</mo><mn>247</mn></mrow><annotation encoding="application/x-tex">13\cdot19=247</annotation></semantics></math> заставок. При меньшем числе вступлений пар ещё меньше.</p>'
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: counting
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory-model
+  hint:
+    text: |
+      Вырази число концовок через число вступлений.
+    html: <p>Вырази число концовок через число вступлений.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: product-model
+  number: 181

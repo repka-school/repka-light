@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Какую фигуру на координатной плоскости образуют все точки (x; y), у которых xy = 32?
+  html: |
+    <p>Какую фигуру на координатной плоскости образуют все точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo separator="true">;</mo><mtext> </mtext><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x;\ y)</annotation></semantics></math>, у которых <math><semantics><mrow><mi>x</mi><mi>y</mi><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">xy=32</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Прямую y = 32x
+    - id: 2
+      text: >-
+        Гиперболу y = 32/x
+      correct: true
+    - id: 3
+      text: >-
+        Ветвь гиперболы y = 32/x в I четверти
+    - id: 4
+      text: >-
+        Гиперболу y = 32/x и ось Oy
+    - id: 5
+      text: >-
+        Несколько точек с целыми координатами
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory-line
+  hint:
+    text: >-
+      Может ли у такой точки абсцисса быть равна нулю? Если нет, вырази y через x.
+explanation:
+  text: |
+    Если x = 0, то xy = 0, а 0 ≠ 32. Поэтому у точек множества x ≠ 0, и на оси Oy их нет.
+
+    Так как x ≠ 0, разделим обе части равенства xy = 32 на x:
+
+    y = 32/x
+
+    Значит, каждая точка множества лежит на графике функции y = 32/x. И наоборот: у каждой точки этого графика x ≠ 0 и xy = 32.
+
+    Координаты при этом не обязаны быть целыми или положительными: подходят и точка (0,5; 64), и точка (−4; −8). Поэтому в множество входят обе ветви гиперболы целиком.
+
+    Ответ: Б. Гиперболу y = 32/x.
+
+    Проверка: 0,5 · 64 = 32 и (−4) · (−8) = 32.
+  html: |
+    <p>Если <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>, то <math><semantics><mrow><mi>x</mi><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">xy=0</annotation></semantics></math>, а <math><semantics><mrow><mn>0</mn><mo>≠</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">0\ne32</annotation></semantics></math>. Поэтому у точек множества <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne0</annotation></semantics></math>, и на оси <math><semantics><mrow><mi>O</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Oy</annotation></semantics></math> их нет.</p>
+    <p>Так как <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne0</annotation></semantics></math>, разделим обе части равенства <math><semantics><mrow><mi>x</mi><mi>y</mi><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">xy=32</annotation></semantics></math> на <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>32</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{32}{x}</annotation></semantics></math></p>
+    <p>Значит, каждая точка множества лежит на графике функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>32</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{32}{x}</annotation></semantics></math>. И наоборот: у каждой точки этого графика <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne0</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mi>y</mi><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">xy=32</annotation></semantics></math>.</p>
+    <p>Координаты при этом не обязаны быть целыми или положительными: подходят и точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,5</mn><mo separator="true">;</mo><mtext> </mtext><mn>64</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0{,}5;\ 64)</annotation></semantics></math>, и точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-4;\ -8)</annotation></semantics></math>. Поэтому в множество входят обе ветви гиперболы целиком.</p>
+    <p>Ответ: Б. Гиперболу <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>32</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{32}{x}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>0,5</mn><mo>⋅</mo><mn>64</mn><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">0{,}5\cdot64=32</annotation></semantics></math> и <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">(-4)\cdot(-8)=32</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 31
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'product-locus'

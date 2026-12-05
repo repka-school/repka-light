@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Известно, что √6241 = 79. Найди значение выражения √62,41.
+  html: |
+    <p>Известно, что <math><semantics><mrow><msqrt><mn>6241</mn></msqrt><mo>=</mo><mn>79</mn></mrow><annotation encoding="application/x-tex">\sqrt{6241}=79</annotation></semantics></math>. Найди значение выражения <math><semantics><msqrt><mn>62,41</mn></msqrt><annotation encoding="application/x-tex">\sqrt{62{,}41}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,79
+    - id: 2
+      text: >-
+        7,9
+      correct: true
+    - id: 3
+      text: >-
+        790
+    - id: 4
+      text: >-
+        79
+    - id: 5
+      text: >-
+        31,205
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Сравни 62,41 с 6241: во сколько раз оно меньше? Во сколько раз нужно уменьшить число, чтобы его квадрат уменьшился во столько же раз?
+explanation:
+  text: |
+    Подкоренное число меньше 6241 в 100 раз:
+
+    62,41 = 6241 : 100
+
+    Если число разделить на 10, его квадрат уменьшится в 10² = 100 раз. Поэтому возьмём 79 : 10 = 7,9:
+
+    7,9² = 79² : 100 =
+
+    = 6241 : 100 = 62,41
+
+    Так как 7,9 ≥ 0 и 7,9² = 62,41, по определению √62,41 = 7,9.
+
+    Ответ: Б. 7,9.
+  html: |
+    <p>Подкоренное число меньше 6241 в 100 раз:</p>
+    <p><math><semantics><mrow><mn>62,41</mn><mo>=</mo><mn>6241</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">62{,}41=6241:100</annotation></semantics></math></p>
+    <p>Если число разделить на 10, его квадрат уменьшится в <math><semantics><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">10^2=100</annotation></semantics></math> раз. Поэтому возьмём <math><semantics><mrow><mn>79</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>10</mn><mo>=</mo><mn>7,9</mn></mrow><annotation encoding="application/x-tex">79:10=7{,}9</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mn>7,9</mn><mn>2</mn></msup><mo>=</mo><msup><mn>79</mn><mn>2</mn></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>100</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">7{,}9^2=79^2:100=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>6241</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>100</mn><mo>=</mo><mn>62,41</mn></mrow><annotation encoding="application/x-tex">=6241:100=62{,}41</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>7,9</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7{,}9\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>7,9</mn><mn>2</mn></msup><mo>=</mo><mn>62,41</mn></mrow><annotation encoding="application/x-tex">7{,}9^2=62{,}41</annotation></semantics></math>, по определению <math><semantics><mrow><msqrt><mn>62,41</mn></msqrt><mo>=</mo><mn>7,9</mn></mrow><annotation encoding="application/x-tex">\sqrt{62{,}41}=7{,}9</annotation></semantics></math>.</p>
+    <p>Ответ: Б. 7,9.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 30
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'root-scale-100'

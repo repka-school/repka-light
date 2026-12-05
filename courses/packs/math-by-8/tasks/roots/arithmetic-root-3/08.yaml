@@ -1,0 +1,84 @@
+status: active
+question:
+  text: |
+    Каток во дворе имеет форму квадрата площадью 1225 м². Сколько метров бортика нужно, чтобы огородить каток по всему краю?
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        35 м
+    - id: 2
+      text: >-
+        306,25 м
+    - id: 3
+      text: >-
+        140 м
+      correct: true
+    - id: 4
+      text: >-
+        70 м
+    - id: 5
+      text: >-
+        4900 м
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: area-perimeter
+learning:
+  hint:
+    text: >-
+      Бортик идёт вдоль всех сторон катка. Найди сначала сторону квадрата: какое неотрицательное число в квадрате даёт площадь?
+explanation:
+  text: |
+    Пусть a м — сторона катка. Площадь квадрата равна квадрату его стороны: a² = 1225.
+
+    Длина не бывает отрицательной, поэтому сторона — арифметический корень: a = √1225.
+
+    Оценим корень:
+
+    30² = 900 < 1225 < 1600 = 40²
+
+    Квадрат оканчивается цифрой 5, только если число оканчивается цифрой 5. Между 30 и 40 это 35.
+
+    35² = 35 · 35 = 35 · (30 + 5) =
+
+    = 35 · 30 + 35 · 5 =
+
+    = 1050 + 175 = 1225
+
+    Так как 35 ≥ 0 и 35² = 1225, то a = 35.
+
+    Бортик идёт вдоль четырёх сторон, поэтому его длина — периметр квадрата:
+
+    P = 4 · 35 = 140
+
+    Ответ: В. 140 м.
+
+    Проверка: на одну сторону приходится 140 : 4 = 35 м, и площадь 35 · 35 = 1225 м².
+  html: |
+    <p>Пусть <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> м — сторона катка. Площадь квадрата равна квадрату его стороны: <math><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><mn>1225</mn></mrow><annotation encoding="application/x-tex">a^2=1225</annotation></semantics></math>.</p>
+    <p>Длина не бывает отрицательной, поэтому сторона — арифметический корень: <math><semantics><mrow><mi>a</mi><mo>=</mo><msqrt><mn>1225</mn></msqrt></mrow><annotation encoding="application/x-tex">a=\sqrt{1225}</annotation></semantics></math>.</p>
+    <p>Оценим корень:</p>
+    <p><math><semantics><mrow><msup><mn>30</mn><mn>2</mn></msup><mo>=</mo><mn>900</mn><mo>&lt;</mo><mn>1225</mn><mo>&lt;</mo><mn>1600</mn><mo>=</mo><msup><mn>40</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">30^2=900&lt;1225&lt;1600=40^2</annotation></semantics></math></p>
+    <p>Квадрат оканчивается цифрой 5, только если число оканчивается цифрой 5. Между 30 и 40 это 35.</p>
+    <p><math><semantics><mrow><msup><mn>35</mn><mn>2</mn></msup><mo>=</mo><mn>35</mn><mo>⋅</mo><mn>35</mn><mo>=</mo><mn>35</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>30</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">35^2=35\cdot35=35\cdot(30+5)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>35</mn><mo>⋅</mo><mn>30</mn><mo>+</mo><mn>35</mn><mo>⋅</mo><mn>5</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=35\cdot30+35\cdot5=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1050</mn><mo>+</mo><mn>175</mn><mo>=</mo><mn>1225</mn></mrow><annotation encoding="application/x-tex">=1050+175=1225</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>35</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">35\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>35</mn><mn>2</mn></msup><mo>=</mo><mn>1225</mn></mrow><annotation encoding="application/x-tex">35^2=1225</annotation></semantics></math>, то <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">a=35</annotation></semantics></math>.</p>
+    <p>Бортик идёт вдоль четырёх сторон, поэтому его длина — периметр квадрата:</p>
+    <p><math><semantics><mrow><mi>P</mi><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>35</mn><mo>=</mo><mn>140</mn></mrow><annotation encoding="application/x-tex">P=4\cdot35=140</annotation></semantics></math></p>
+    <p>Ответ: В. 140 м.</p>
+    <p>Проверка: на одну сторону приходится <math><semantics><mrow><mn>140</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>4</mn><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">140:4=35</annotation></semantics></math> м, и площадь <math><semantics><mrow><mn>35</mn><mo>⋅</mo><mn>35</mn><mo>=</mo><mn>1225</mn></mrow><annotation encoding="application/x-tex">35\cdot35=1225</annotation></semantics></math> м².</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 51
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'area-to-side-word'

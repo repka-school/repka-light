@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Сколько общих точек у графиков функций y = 6/x и y = −x + 4?
+  html: |
+    <p>Сколько общих точек у графиков функций <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{6}{x}</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=-x+4</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Ни одной
+      correct: true
+    - id: 2
+      text: >-
+        Одна
+    - id: 3
+      text: >-
+        Две
+    - id: 4
+      text: >-
+        Четыре
+    - id: 5
+      text: >-
+        Бесконечно много
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory-line
+  hint:
+    text: >-
+      Приравняй формулы функций и выясни, сколько корней у уравнения, которое получится.
+explanation:
+  text: |
+    Каждой общей точке соответствует один корень уравнения:
+
+    6/x = −x + 4
+
+    Так как x ≠ 0, умножим обе части на x: 6 = −x² + 4x
+
+    x² − 4x + 6 = 0
+
+    D = (−4)² − 4 · 1 · 6 =
+
+    = 16 − 24 = −8
+
+    Так как D < 0, у уравнения нет корней. Значит, общих точек нет.
+
+    Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Тёмная гипербола y = 6/x, ветви в I и III четвертях. Цветная прямая y = −x + 4 проходит через II, I и IV четверти; в I четверти она идёт ниже ветви гиперболы и не касается её, в III четверти прямой нет.
+
+    Ответ: А. Ни одной.
+  html: |
+    <p>Каждой общей точке соответствует один корень уравнения:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mi>x</mi></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\dfrac{6}{x}=-x+4</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne0</annotation></semantics></math>, умножим обе части на <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>: <math><semantics><mrow><mn>6</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">6=-x^2+4x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-4x+6=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-4)^2-4\cdot1\cdot6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>16</mn><mo>−</mo><mn>24</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">=16-24=-8</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>, у уравнения нет корней. Значит, общих точек нет.</p>
+    <p><img src="images/inverse-proportion-graph-2-13-solution.png" alt="Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Тёмная гипербола y = 6/x, ветви в I и III четвертях. Цветная прямая y = −x + 4 проходит через II, I и IV четверти; в I четверти она идёт ниже ветви гиперболы и не касается её, в III четверти прямой нет."></p>
+    <p>Ответ: А. Ни одной.</p>
+  images:
+    - file: images/inverse-proportion-graph-2-13-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 29
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'intersect-line'

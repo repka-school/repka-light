@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Найди объединение лучей (−∞; −9) и (−∞; 4].
+  html: |
+    <p>Найди объединение лучей <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,-9)</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>4</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,4]</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−∞; −9)
+  - id: 2
+    text: '[−9; 4]'
+  - id: 3
+    text: '[4; +∞)'
+  - id: 4
+    text: (−∞; 4)
+  - id: 5
+    text: (−∞; 4]
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Отметь концы лучей и посмотри, в какую сторону идёт каждый луч.
+  theory:
+  - math-by-8:roots:interval-operations:theory-union
+explanation:
+  text: |
+    Все числа первого луча меньше −9. Так как −9 < 4, каждое из них входит и во второй луч.
+
+    Два луча идут влево, у −9 кружок пустой, у 4 закрашенный. На нижней прямой закрашенная точка 4 и штриховка влево.
+
+    Объединение совпадает со вторым лучом и включает его конец 4.
+
+    Ответ: Д. (−∞; 4].
+  html: |
+    <p>Все числа первого луча меньше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math>. Так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-9&lt;4</annotation></semantics></math>, каждое из них входит и во второй луч.</p>
+    <p><img src="images/interval-operations-09-solution.png" alt="Два луча идут влево, у −9 кружок пустой, у 4 закрашенный. На нижней прямой закрашенная точка 4 и штриховка влево."></p>
+    <p>Объединение совпадает со вторым лучом и включает его конец <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>4</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,4]</annotation></semantics></math>.</p>
+  images:
+  - file: images/interval-operations-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: interval-union
+  number: 261

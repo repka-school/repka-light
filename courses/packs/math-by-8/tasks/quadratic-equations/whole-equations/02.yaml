@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |-
+    Реши уравнение (x + 4)² + 5(x + 4) = 14.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">(x+4)^2+5(x+4)=14</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −7; 2
+  - id: 2
+    text: >-
+      −6; 3
+  - id: 3
+    text: >-
+      Корней нет
+  - id: 4
+    text: >-
+      −3; 6
+  - id: 5
+    text: >-
+      −11; −2
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: variable-substitution
+- subject: math
+  concept: reducible-to-quadratic
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory
+  hint:
+    text: |-
+      Двучлен в скобках встречается в уравнении дважды. Обозначь его одной буквой и реши уравнение относительно этой буквы.
+explanation:
+  text: |
+    Обозначим t = x + 4:
+
+    t² + 5t = 14
+
+    t² + 5t − 14 = 0
+
+    D = 5² − 4 · 1 · (−14) =
+
+    = 25 + 56 = 81
+
+    Так как D > 0, уравнение имеет два корня:
+
+    t₁ = (−5 − 9)/2 = −7
+
+    t₂ = (−5 + 9)/2 = 2
+
+    Вернёмся к x: из t = x + 4 следует x = t − 4.
+
+    x₁ = −7 − 4 = −11
+
+    x₂ = 2 − 4 = −2
+
+    Ответ: Д. −11; −2.
+
+    Проверка: после раскрытия скобок в исходном уравнении x² + 8x + 16 + 5x + 20 = 14, то есть x² + 13x + 22 = 0; по теореме Виета −11 + (−2) = −13 и −11 · (−2) = 22, значит, корни те же.
+  html: |
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=x+4</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>t</mi><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">t^2+5t=14</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>t</mi><mo>−</mo><mn>14</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2+5t-14=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=5^2-4\cdot1\cdot(-14)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>25</mn><mo>+</mo><mn>56</mn><mo>=</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">=25+56=81</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn><mo>−</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">t_1=\dfrac{-5-9}{2}=-7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn><mo>+</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t_2=\dfrac{-5+9}{2}=2</annotation></semantics></math></p>
+    <p>Вернёмся к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>: из <math><semantics><mrow><mi>t</mi><mo>=</mo><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=x+4</annotation></semantics></math> следует <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>t</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=t-4</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>−</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x_1=-7-4=-11</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn><mo>−</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x_2=2-4=-2</annotation></semantics></math></p>
+    <p>Ответ: Д. −11; −2.</p>
+    <p>Проверка: после раскрытия скобок в исходном уравнении <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>16</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>20</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x^2+8x+16+5x+20=14</annotation></semantics></math>, то есть <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>22</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+13x+22=0</annotation></semantics></math>; по теореме Виета <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-11+(-2)=-13</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">-11\cdot(-2)=22</annotation></semantics></math>, значит, корни те же.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 100
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: compare-substitution-expansion

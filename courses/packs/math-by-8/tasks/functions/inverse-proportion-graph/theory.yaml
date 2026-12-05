@@ -1,0 +1,88 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Площадь прямоугольника 16 см². Как его ширина y см зависит от длины x см?
+
+    Произведение длины и ширины равно площади: xy = 16. Поэтому y = 16/x.
+
+    При длине 2 см ширина 8 см, при длине 4 см — 4 см, при длине 8 см — 2 см. Длина увеличилась в 2 раза, и ширина уменьшилась в 2 раза.
+
+    Определение. Функция, которую задаёт формула y = k/x, где k ≠ 0, называется обратной пропорциональностью. Число k — коэффициент обратной пропорциональности.
+
+    Например, у функции y = −16/x коэффициент k = −16. При x = 1 её значение y = −16, при x = 4 значение y = −4: аргумент увеличился в 4 раза, а модуль значения уменьшился в 4 раза.
+
+    У любой обратной пропорциональности произведение аргумента и значения функции постоянно. Если модуль аргумента увеличить в несколько раз, модуль значения уменьшится во столько же раз.
+
+    На нуль делить нельзя, поэтому x ≠ 0. У графика нет точки с абсциссой 0, и он не пересекает ось Oy.
+
+    Дробь k/x при k ≠ 0 не равна нулю, поэтому y ≠ 0. График не пересекает ось Ox.
+
+    Построим график функции y = 16/x по точкам. Найдём её значения при положительных x:
+
+    x | y
+    2 | 8
+    4 | 4
+    8 | 2
+
+    и при отрицательных x:
+
+    x | y
+    −2 | −8
+    −4 | −4
+    −8 | −2
+
+    Отметим точки на координатной плоскости. Точки с x > 0 соединим плавной линией, точки с x < 0 — другой: ось Oy линия не пересекает.
+
+    У функции y = −16/x при тех же x значения противоположны: её график проходит через точки (2; −8), (4; −4), (8; −2), (−2; 8), (−4; 4), (−8; 2). Он построен на том же рисунке.
+
+    Клетчатая координатная плоскость, клетка — единица, четверти подписаны I, II, III, IV. Тёмная кривая y = 16/x проходит через отмеченные точки (2; 8), (4; 4), (8; 2) в I четверти и (−2; −8), (−4; −4), (−8; −2) в III четверти. Цветная кривая y = −16/x лежит во II и IV четвертях. Ни одна кривая не пересекает осей.
+
+    Определение. График обратной пропорциональности называется гиперболой. Гипербола состоит из двух частей — ветвей.
+
+    При k > 0 координаты x и y каждой точки графика одного знака, поэтому ветви гиперболы лежат в I и III координатных четвертях. При k < 0 знаки координат разные, и ветви лежат во II и IV четвертях.
+
+    Обрати внимание: ветви гиперболы не соединяют линией через начало координат. Точки с x = 0 на графике нет.
+
+    Запомни: график функции y = k/x — гипербола из двух ветвей, она не пересекает осей координат.
+  html: |
+    <p>Задача. Площадь прямоугольника 16 см². Как его ширина <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> см зависит от длины <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см?</p>
+    <p>Произведение длины и ширины равно площади: <math><semantics><mrow><mi>x</mi><mi>y</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">xy=16</annotation></semantics></math>. Поэтому <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{16}{x}</annotation></semantics></math>.</p>
+    <p>При длине 2 см ширина 8 см, при длине 4 см — 4 см, при длине 8 см — 2 см. Длина увеличилась в 2 раза, и ширина уменьшилась в 2 раза.</p>
+    <p>Определение. Функция, которую задаёт формула <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{k}{x}</annotation></semantics></math>, где <math><semantics><mrow><mi>k</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k\ne0</annotation></semantics></math>, называется обратной пропорциональностью. Число <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> — коэффициент обратной пропорциональности.</p>
+    <p>Например, у функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>16</mn><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=-\frac{16}{x}</annotation></semantics></math> коэффициент <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">k=-16</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> её значение <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">y=-16</annotation></semantics></math>, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> значение <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=-4</annotation></semantics></math>: аргумент увеличился в 4 раза, а модуль значения уменьшился в 4 раза.</p>
+    <p>У любой обратной пропорциональности произведение аргумента и значения функции постоянно. Если модуль аргумента увеличить в несколько раз, модуль значения уменьшится во столько же раз.</p>
+    <p>На нуль делить нельзя, поэтому <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne0</annotation></semantics></math>. У графика нет точки с абсциссой 0, и он не пересекает ось <math><semantics><mrow><mi>O</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Oy</annotation></semantics></math>.</p>
+    <p>Дробь <math><semantics><mfrac><mi>k</mi><mi>x</mi></mfrac><annotation encoding="application/x-tex">\frac{k}{x}</annotation></semantics></math> при <math><semantics><mrow><mi>k</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k\ne0</annotation></semantics></math> не равна нулю, поэтому <math><semantics><mrow><mi>y</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ne0</annotation></semantics></math>. График не пересекает ось <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>.</p>
+    <p>Построим график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>16</mn><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{16}{x}</annotation></semantics></math> по точкам. Найдём её значения при положительных <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <table>
+    <tr><th><math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th><th><math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math></th></tr>
+    <tr><td><math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math></td><td><math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math></td><td><math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math></td><td><math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math></td></tr>
+    </table>
+    <p>и при отрицательных <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <table>
+    <tr><th><math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th><th><math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math></th></tr>
+    <tr><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math></td></tr>
+    <tr><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math></td><td><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math></td></tr>
+    </table>
+    <p>Отметим точки на координатной плоскости. Точки с <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&gt;0</annotation></semantics></math> соединим плавной линией, точки с <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math> — другой: ось <math><semantics><mrow><mi>O</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Oy</annotation></semantics></math> линия не пересекает.</p>
+    <p>У функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>16</mn><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=-\frac{16}{x}</annotation></semantics></math> при тех же <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значения противоположны: её график проходит через точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;\,-8)</annotation></semantics></math>, <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(4;\,-4)</annotation></semantics></math>, <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(8;\,-2)</annotation></semantics></math>, <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;\,8)</annotation></semantics></math>, <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-4;\,4)</annotation></semantics></math>, <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-8;\,2)</annotation></semantics></math>. Он построен на том же рисунке.</p>
+    <p><img src="images/inverse-proportion-graph-theory-question.png" alt="Клетчатая координатная плоскость, клетка — единица, четверти подписаны I, II, III, IV. Тёмная кривая y = 16/x проходит через отмеченные точки (2; 8), (4; 4), (8; 2) в I четверти и (−2; −8), (−4; −4), (−8; −2) в III четверти. Цветная кривая y = −16/x лежит во II и IV четвертях. Ни одна кривая не пересекает осей."></p>
+    <p>Определение. График обратной пропорциональности называется гиперболой. Гипербола состоит из двух частей — ветвей.</p>
+    <p>При <math><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&gt;0</annotation></semantics></math> координаты <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> каждой точки графика одного знака, поэтому ветви гиперболы лежат в I и III координатных четвертях. При <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math> знаки координат разные, и ветви лежат во II и IV четвертях.</p>
+    <p>Обрати внимание: ветви гиперболы не соединяют линией через начало координат. Точки с <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> на графике нет.</p>
+    <p>Запомни: график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mi>k</mi><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{k}{x}</annotation></semantics></math> — гипербола из двух ветвей, она не пересекает осей координат.</p>
+  images:
+    - file: images/inverse-proportion-graph-theory-question.png
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+learning:
+  title: Обратная пропорциональность и её график
+  subject: math

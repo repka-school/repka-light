@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    Упрости выражение √(26 + 2√133).
+  html: |
+    <p>Упрости выражение <math><semantics><msqrt><mrow><mn>26</mn><mo>+</mo><mn>2</mn><msqrt><mn>133</mn></msqrt></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{26+2\sqrt{133}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √19 − √7
+    - id: 2
+      text: >-
+        √20 + √6
+    - id: 3
+      text: >-
+        √19 + 7
+    - id: 4
+      text: >-
+        √19 + 2√7
+    - id: 5
+      text: >-
+        √19 + √7
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-4:theory
+  hint:
+    text: |
+      У каких двух натуральных чисел сумма равна 26, а произведение равно 133?
+    html: |
+      <p>У каких двух натуральных чисел сумма равна <math><semantics><mn>26</mn><annotation encoding="application/x-tex">26</annotation></semantics></math>, а произведение равно <math><semantics><mn>133</mn><annotation encoding="application/x-tex">133</annotation></semantics></math>?</p>
+explanation:
+  text: |
+    Подберём множители числа 133, которые в сумме дают 26:
+
+    133 = 7 · 19, 7 + 19 = 26
+
+    26 + 2√133 = 19 + 2√19√7 + 7 =
+
+    = (√19 + √7)²
+
+    Сумма корней положительна, поэтому
+
+    √(26 + 2√133) = √19 + √7
+
+    Ответ: Д. √19 + √7.
+  html: |
+    <p>Подберём множители числа <math><semantics><mn>133</mn><annotation encoding="application/x-tex">133</annotation></semantics></math>, которые в сумме дают <math><semantics><mn>26</mn><annotation encoding="application/x-tex">26</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>133</mn><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>19</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mn>7</mn><mo>+</mo><mn>19</mn><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">133=7\cdot19,\quad 7+19=26</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>26</mn><mo>+</mo><mn>2</mn><msqrt><mn>133</mn></msqrt><mo>=</mo><mn>19</mn><mo>+</mo><mn>2</mn><msqrt><mn>19</mn></msqrt><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>7</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">26+2\sqrt{133}=19+2\sqrt{19}\sqrt{7}+7=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>19</mn></msqrt><mo>+</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(\sqrt{19}+\sqrt{7})^2</annotation></semantics></math></p>
+    <p>Сумма корней положительна, поэтому</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>26</mn><mo>+</mo><mn>2</mn><msqrt><mn>133</mn></msqrt></mrow></msqrt><mo>=</mo><msqrt><mn>19</mn></msqrt><mo>+</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{26+2\sqrt{133}}=\sqrt{19}+\sqrt{7}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><msqrt><mn>19</mn></msqrt><mo>+</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{19}+\sqrt{7}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 197
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-4'
+    type: 'nested-simplify'

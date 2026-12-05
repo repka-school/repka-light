@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Предположили, что √13 равен несократимой дроби m/n, и получили 13n² = m². Какой вывод из этого равенства противоречит несократимости дроби?
+  html: |
+    <p>Предположили, что <math><semantics><msqrt><mn>13</mn></msqrt><annotation encoding="application/x-tex">\sqrt{13}</annotation></semantics></math> равен несократимой дроби <math><semantics><mfrac><mi>m</mi><mi>n</mi></mfrac><annotation encoding="application/x-tex">\frac{m}{n}</annotation></semantics></math>, и получили <math><semantics><mrow><mn>13</mn><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><msup><mi>m</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">13n^2=m^2</annotation></semantics></math>. Какой вывод из этого равенства противоречит несократимости дроби?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Числитель делится на 13.
+  - id: 2
+    text: Числитель дроби больше её знаменателя.
+  - id: 3
+    text: Числитель и знаменатель делятся на 13.
+    correct: true
+  - id: 4
+    text: Числитель и знаменатель делятся на 2.
+  - id: 5
+    text: Знаменатель обязательно равен 13.
+explanation:
+  text: |
+    Из равенства видно, что m² делится на простое число 13. Значит, хотя бы один из множителей в произведении m · m делится на 13, то есть m кратно 13.
+
+    Запишем m = 13t, где t — целое число.
+
+    13n² = (13t)² = 169t²
+
+    n² = 13t²
+
+    Квадрат знаменателя кратен 13, поэтому и сам знаменатель кратен 13. Дробь можно сократить на общий делитель 13, хотя мы выбрали её несократимой.
+
+    Ответ: В. Числитель и знаменатель делятся на 13.
+
+    Ошибки в других вариантах.
+
+    А: для сокращения дроби делитель должен быть общим для m и n.
+
+    Б: даже когда числитель больше знаменателя, дробь может быть несократимой, как 5/4.
+
+    Г: множитель 13 говорит о делимости на 13. Основания считать оба числа чётными здесь нет.
+
+    Д: из делимости n² на 13 следует, что n делится на 13. Этого мало для равенства n = 13: например, 26² тоже делится на 13.
+  html: |
+    <p>Из равенства видно, что <math><semantics><msup><mi>m</mi><mn>2</mn></msup><annotation encoding="application/x-tex">m^2</annotation></semantics></math> делится на простое число <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>. Значит, хотя бы один из множителей в произведении <math><semantics><mrow><mi>m</mi><mo>⋅</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">m\cdot m</annotation></semantics></math> делится на <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>, то есть <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> кратно <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
+    <p>Запишем <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>13</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">m=13t</annotation></semantics></math>, где <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> — целое число.</p>
+    <p><math><semantics><mrow><mn>13</mn><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>13</mn><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>169</mn><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">13n^2=(13t)^2=169t^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><mn>13</mn><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n^2=13t^2</annotation></semantics></math></p>
+    <p>Квадрат знаменателя кратен <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>, поэтому и сам знаменатель кратен <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>. Дробь можно сократить на общий делитель <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>, хотя мы выбрали её несократимой.</p>
+    <p>Ответ: В. Числитель и знаменатель делятся на <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: для сокращения дроби делитель должен быть общим для <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> и <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.</p>
+    <p>Б: даже когда числитель больше знаменателя, дробь может быть несократимой, как <math><semantics><mfrac><mn>5</mn><mn>4</mn></mfrac><annotation encoding="application/x-tex">\frac{5}{4}</annotation></semantics></math>.</p>
+    <p>Г: множитель <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math> говорит о делимости на <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>. Основания считать оба числа чётными здесь нет.</p>
+    <p>Д: из делимости <math><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding="application/x-tex">n^2</annotation></semantics></math> на <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math> следует, что <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> делится на <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>. Этого мало для равенства <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">n=13</annotation></semantics></math>: например, <math><semantics><msup><mn>26</mn><mn>2</mn></msup><annotation encoding="application/x-tex">26^2</annotation></semantics></math> тоже делится на <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
+difficulty: hard
+points: 3
+classification:
+- subject: math
+  concept: proof-by-contradiction
+- subject: math
+  concept: divisibility
+- subject: math
+  concept: real-numbers
+learning:
+  theory:
+  - math-by-8:roots:irrational-numbers:theory-proof
+  hint:
+    text: Подумай, что для сокращения дроби нужно узнать и о числителе, и о знаменателе.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: irrational-numbers
+    type: irrational-proof
+  number: 213

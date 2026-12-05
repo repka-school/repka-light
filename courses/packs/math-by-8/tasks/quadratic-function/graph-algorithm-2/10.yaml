@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    При каком значении p парабола y = 2x² − 8x + p − 5 касается оси абсцисс?
+  html: |
+    <p>При каком значении <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> парабола <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>+</mo><mi>p</mi><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=2x^2-8x+p-5</annotation></semantics></math> касается оси абсцисс?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      3
+  - id: 2
+    text: >-
+      13
+    correct: true
+  - id: 3
+    text: >-
+      8
+  - id: 4
+    text: >-
+      37
+  - id: 5
+    text: >-
+      −3
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-function:graph-algorithm-2:theory-signs
+  - math-by-8:quadratic-equations:discriminant:theory-parameter
+  hint:
+    text: |
+      Свяжи касание оси абсцисс с числом корней уравнения, которое получится при y = 0.
+    html: |
+      <p>Свяжи касание оси абсцисс с числом корней уравнения, которое получится при <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    При касании уравнение 2x² − 8x + p − 5 = 0 имеет один корень. Значит, его дискриминант равен нулю.
+
+    (−8)² − 4 · 2(p − 5) = 0
+
+    64 − 8(p − 5) = 0
+
+    8(p − 5) = 64
+
+    p − 5 = 8
+
+    p = 13
+
+    Ответ: Б. 13.
+
+    Проверка: подставим найденный параметр в формулу параболы.
+
+    y = 2x² − 8x + 13 − 5
+
+    y = 2x² − 8x + 8
+
+    y = 2(x − 2)²
+
+    Квадрат равен нулю только при x = 2, поэтому точка касания — (2; 0).
+
+    Парабола с ветвями вверх. Её вершина (2; 0) отмечена на оси абсцисс.
+  html: |
+    <p>При касании уравнение <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>+</mo><mi>p</mi><mo>−</mo><mn>5</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-8x+p-5=0</annotation></semantics></math> имеет один корень. Значит, его дискриминант равен нулю.</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(-8)^2-4\cdot2(p-5)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>64</mn><mo>−</mo><mn>8</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">64-8(p-5)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>8</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">8(p-5)=64</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>p</mi><mo>−</mo><mn>5</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">p-5=8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>p</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">p=13</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
+    <p>Проверка: подставим найденный параметр в формулу параболы.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>13</mn><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=2x^2-8x+13-5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y=2x^2-8x+8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=2(x-2)^2</annotation></semantics></math></p>
+    <p>Квадрат равен нулю только при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>, поэтому точка касания — <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;0)</annotation></semantics></math>.</p>
+    <p><img src="images/graph-algorithm-2-10-solution.png" alt="Парабола с ветвями вверх. Её вершина (2; 0) отмечена на оси абсцисс."></p>
+  images:
+  - file: images/graph-algorithm-2-10-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+    type: param-axis-conditions
+  number: 83

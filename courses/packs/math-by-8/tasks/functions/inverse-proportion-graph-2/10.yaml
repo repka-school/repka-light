@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Повар раскладывает 4 кг ягод поровну в n контейнеров, в каждый по y кг. Какое утверждение о зависимости y от n верно?
+  html: |
+    <p>Повар раскладывает 4 кг ягод поровну в <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> контейнеров, в каждый по <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> кг. Какое утверждение о зависимости <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> от <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = 4/n, n — любое число, кроме 0
+    - id: 2
+      text: >-
+        y = 4n, n — натуральное число
+    - id: 3
+      text: >-
+        y = 4/n, n — любое положительное число
+    - id: 4
+      text: >-
+        y = n/4, n — натуральное число
+    - id: 5
+      text: >-
+        y = 4/n, n — натуральное число
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: word-problems
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory-line
+  hint:
+    text: >-
+      Чему равна масса ягод во всех контейнерах вместе? И какими числами считают контейнеры?
+explanation:
+  text: |
+    Масса ягод во всех контейнерах вместе равна 4 кг:
+
+    n · y = 4
+
+    y = 4/n
+
+    Аргумент n — число контейнеров. Контейнеры считают натуральными числами: их может быть один, два, три и так далее, но не полтора и не минус три. Поэтому n — натуральное число, а график зависимости — отдельные точки на ветви гиперболы в I четверти.
+
+    Ответ: Д. y = 4/n, n — натуральное число.
+
+    Проверка: в 5 контейнеров попадёт по 4/5 = 0,8 кг, и 5 · 0,8 = 4 кг.
+
+    Ошибки в других вариантах.
+
+    А: формула верна, но n не может быть отрицательным или дробным: это число контейнеров.
+
+    Б: при y = 4n чем больше контейнеров, тем больше ягод в каждом, а должно быть меньше. Это прямая пропорциональность, а произведение n · y не постоянно.
+
+    В: формула верна, но n не может быть дробным: полтора контейнера не бывает.
+
+    Г: частное перевёрнуто. При n = 2 вышло бы по 2/4 = 0,5 кг, а всего 2 · 0,5 = 1 кг, а не 4 кг.
+  html: |
+    <p>Масса ягод во всех контейнерах вместе равна 4 кг:</p>
+    <p><math><semantics><mrow><mi>n</mi><mo>⋅</mo><mi>y</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n\cdot y=4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mi>n</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{4}{n}</annotation></semantics></math></p>
+    <p>Аргумент <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — число контейнеров. Контейнеры считают натуральными числами: их может быть один, два, три и так далее, но не полтора и не минус три. Поэтому <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — натуральное число, а график зависимости — отдельные точки на ветви гиперболы в I четверти.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>y</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mi>n</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=\dfrac{4}{n}</annotation></semantics></math>, <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — натуральное число.</p>
+    <p>Проверка: в 5 контейнеров попадёт по <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><mo>=</mo><mn>0,8</mn></mrow><annotation encoding="application/x-tex">\dfrac{4}{5}=0{,}8</annotation></semantics></math> кг, и <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>0,8</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">5\cdot0{,}8=4</annotation></semantics></math> кг.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: формула верна, но <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> не может быть отрицательным или дробным: это число контейнеров.</p>
+    <p>Б: при <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>4</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">y=4n</annotation></semantics></math> чем больше контейнеров, тем больше ягод в каждом, а должно быть меньше. Это прямая пропорциональность, а произведение <math><semantics><mrow><mi>n</mi><mo>⋅</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">n\cdot y</annotation></semantics></math> не постоянно.</p>
+    <p>В: формула верна, но <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> не может быть дробным: полтора контейнера не бывает.</p>
+    <p>Г: частное перевёрнуто. При <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n=2</annotation></semantics></math> вышло бы по <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">\dfrac{2}{4}=0{,}5</annotation></semantics></math> кг, а всего <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>0,5</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2\cdot0{,}5=1</annotation></semantics></math> кг, а не 4 кг.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 26
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'model-formula'

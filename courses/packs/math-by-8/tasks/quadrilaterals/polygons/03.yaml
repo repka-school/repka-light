@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Сумма углов выпуклого многоугольника равна 900°. Сколько у него сторон?
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3
+    - id: 2
+      text: >-
+        5
+    - id: 3
+      text: >-
+        6
+    - id: 4
+      text: >-
+        7
+      correct: true
+    - id: 5
+      text: >-
+        8
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+  - subject: math
+    concept: linear-equations
+learning:
+  hint:
+    text: >-
+      Обозначь число сторон буквой n и приравняй сумму углов по формуле к данной сумме.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory
+explanation:
+  text: |
+    Обозначим число сторон буквой n. Сумма углов выпуклого n-угольника равна 180° · (n − 2), а по условию она равна 900°:
+
+    180° · (n − 2) = 900°
+
+    Разделим обе части на 180°:
+
+    n − 2 = 900° : 180° = 5
+
+    n = 5 + 2 = 7
+
+    Ответ: Г. 7.
+
+    Проверка: 180° · (7 − 2) = 180° · 5 = 900°.
+  html: |
+    <p>Обозначим число сторон буквой <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>. Сумма углов выпуклого <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольника равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)</annotation></semantics></math>, а по условию она равна 900°:</p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>900</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)=900^\circ</annotation></semantics></math></p>
+    <p>Разделим обе части на 180°:</p>
+    <p><math><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn><mo>=</mo><msup><mn>900</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">n-2=900^\circ:180^\circ=5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><mn>5</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">n=5+2=7</annotation></semantics></math></p>
+    <p>Ответ: Г. 7.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mn>5</mn><mo>=</mo><msup><mn>900</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(7-2)=180^\circ\cdot5=900^\circ</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 3
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'sides-from-angle-sum'

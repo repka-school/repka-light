@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Раздели 17 на 55 и заключи период частного в скобки.
+  html: |
+    <p>Раздели <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math> на <math><semantics><mn>55</mn><annotation encoding="application/x-tex">55</annotation></semantics></math> и заключи период частного в скобки.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,(309)
+    - id: 2
+      text: >-
+        0,3(9)
+    - id: 3
+      text: >-
+        0,3(09)
+      correct: true
+    - id: 4
+      text: >-
+        0,30(9)
+    - id: 5
+      text: >-
+        0,03(09)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: rational-numbers
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Дели числитель на знаменатель и отмечай остаток после каждой новой цифры.
+  theory:
+    - math-by-8:roots:irrational-numbers:theory
+explanation:
+  text: |
+    Делим 17 на 55. Целая часть равна нулю, остаток равен 17. Чтобы найти каждую следующую цифру после запятой, приписываем к остатку ноль и снова делим на 55.
+
+    170 = 55 · 3 + 5
+
+    50 = 55 · 0 + 50
+
+    500 = 55 · 9 + 5
+
+    Остаток 5 впервые появился после цифры 3, а теперь повторился после цифры 9. Из него вновь выйдут цифры 0 и 9.
+
+    Ответ: В. 0,3(09).
+  html: |
+    <p>Делим <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math> на <math><semantics><mn>55</mn><annotation encoding="application/x-tex">55</annotation></semantics></math>. Целая часть равна нулю, остаток равен <math><semantics><mn>17</mn><annotation encoding="application/x-tex">17</annotation></semantics></math>. Чтобы найти каждую следующую цифру после запятой, приписываем к остатку ноль и снова делим на <math><semantics><mn>55</mn><annotation encoding="application/x-tex">55</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>170</mn><mo>=</mo><mn>55</mn><mo>⋅</mo><mn>3</mn><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">170=55\cdot3+5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>50</mn><mo>=</mo><mn>55</mn><mo>⋅</mo><mn>0</mn><mo>+</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">50=55\cdot0+50</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>500</mn><mo>=</mo><mn>55</mn><mo>⋅</mo><mn>9</mn><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">500=55\cdot9+5</annotation></semantics></math></p>
+    <p>Остаток <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> впервые появился после цифры <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, а теперь повторился после цифры <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>. Из него вновь выйдут цифры <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> и <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mrow><mn>0,3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>09</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">0{,}3(09)</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 207
+  extra:
+    topic: 'roots'
+    lesson: 'irrational-numbers'
+    type: 'periodic-or-not'

@@ -1,0 +1,84 @@
+status: active
+question:
+  text: |
+    Конверт стоит 35 коп. За четыре конверта и три открытки заплатили меньше 5 р. Два конверта и пять таких же открыток стоили больше 5 р. 20 коп. Найди все возможные цены одной открытки в целых копейках.
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      90–119 коп.
+  - id: 2
+    text: >-
+      91–166 коп.
+  - id: 3
+    text: >-
+      91–119 коп.
+    correct: true
+  - id: 4
+    text: >-
+      Таких цен нет
+  - id: 5
+    text: >-
+      105–119 коп.
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Вырази 5 р. и 5 р. 20 коп. в копейках.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory-word
+explanation:
+  text: |
+    Пусть x коп. — цена открытки.
+
+    Пять рублей — это 5 · 100 = 500 коп., а 5 р. 20 коп. — это 500 + 20 = 520 коп.
+
+    Покупка | Конверты, коп. | Открытки, коп.
+    Первая | 4 · 35 = 140 | 3x
+    Вторая | 2 · 35 = 70 | 5x
+
+    Сравним стоимость покупок с указанными суммами: 140 + 3x < 500 и 70 + 5x > 520
+
+    3x < 500 − 140 = 360
+
+    x < 360/3 = 120
+
+    5x > 520 − 70 = 450
+
+    x > 450/5 = 90
+
+    На оси два открытых луча. Двойная штриховка между 90 и 120, обе точки пустые.
+
+    Подходят все целые цены от 91 до 119 коп. включительно.
+
+    Ответ: В. 91–119 коп.
+
+    Проверка: пусть открытка стоит 100 коп. Первая покупка обойдётся в 140 + 3 · 100 = 440 коп., вторая — в 70 + 5 · 100 = 570 коп. Первая сумма меньше 500 коп., а вторая больше 520 коп.
+  html: |
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> коп. — цена открытки.</p>
+    <p>Пять рублей — это <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>500</mn></mrow><annotation encoding="application/x-tex">5\cdot100=500</annotation></semantics></math> коп., а 5 р. 20 коп. — это <math><semantics><mrow><mn>500</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>520</mn></mrow><annotation encoding="application/x-tex">500+20=520</annotation></semantics></math> коп.</p>
+    <table><tr><th>Покупка</th><th>Конверты, коп.</th><th>Открытки, коп.</th></tr><tr><td>Первая</td><td><math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>35</mn><mo>=</mo><mn>140</mn></mrow><annotation encoding="application/x-tex">4\cdot35=140</annotation></semantics></math></td><td><math><semantics><mrow><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">3x</annotation></semantics></math></td></tr><tr><td>Вторая</td><td><math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>35</mn><mo>=</mo><mn>70</mn></mrow><annotation encoding="application/x-tex">2\cdot35=70</annotation></semantics></math></td><td><math><semantics><mrow><mn>5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">5x</annotation></semantics></math></td></tr></table>
+    <p>Сравним стоимость покупок с указанными суммами: <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>140</mn><mo>+</mo><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>500</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>70</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>&gt;</mo><mn>520</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}140+3x&lt;500\\70+5x&gt;520\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>500</mn><mo>−</mo><mn>140</mn><mo>=</mo><mn>360</mn></mrow><annotation encoding="application/x-tex">3x&lt;500-140=360</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>360</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">x&lt;\dfrac{360}{3}=120</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>&gt;</mo><mn>520</mn><mo>−</mo><mn>70</mn><mo>=</mo><mn>450</mn></mrow><annotation encoding="application/x-tex">5x&gt;520-70=450</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>450</mn><mn>5</mn></mfrac></mstyle><mo>=</mo><mn>90</mn></mrow><annotation encoding="application/x-tex">x&gt;\dfrac{450}{5}=90</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-3-08-solution.png" alt="На оси два открытых луча. Двойная штриховка между 90 и 120, обе точки пустые."></p>
+    <p>Подходят все целые цены от 91 до 119 коп. включительно.</p>
+    <p>Ответ: В. 91–119 коп.</p>
+    <p>Проверка: пусть открытка стоит 100 коп. Первая покупка обойдётся в <math><semantics><mrow><mn>140</mn><mo>+</mo><mn>3</mn><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>440</mn></mrow><annotation encoding="application/x-tex">140+3\cdot100=440</annotation></semantics></math> коп., вторая — в <math><semantics><mrow><mn>70</mn><mo>+</mo><mn>5</mn><mo>⋅</mo><mn>100</mn><mo>=</mo><mn>570</mn></mrow><annotation encoding="application/x-tex">70+5\cdot100=570</annotation></semantics></math> коп. Первая сумма меньше 500 коп., а вторая больше 520 коп.</p>
+  images:
+  - file: images/linear-inequality-systems-3-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: word-system-possible
+  number: 303

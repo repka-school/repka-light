@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |-
+    Реши уравнение:
+
+    2(x² + 2x + 3)² − 37(x² + 2x + 3) + 18 = 0
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>37</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>18</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2(x^2+2x+3)^2-37(x^2+2x+3)+18=0</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      1/2; 18
+  - id: 2
+    text: >-
+      −3; 5
+  - id: 3
+    text: >-
+      −5; 3
+    correct: true
+  - id: 4
+    text: >-
+      −4; 4
+  - id: 5
+    text: >-
+      −17; 15
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: variable-substitution
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory-return
+  hint:
+    text: |-
+      Какой трёхчлен повторяется в левой части уравнения?
+explanation:
+  text: |
+    Обозначим t = x² + 2x + 3:
+
+    2t² − 37t + 18 = 0
+
+    D = (−37)² − 4 · 2 · 18 =
+
+    = 1369 − 144 = 1225
+
+    Так как D > 0, уравнение имеет два корня:
+
+    t₁ = (37 − 35)/4 = 1/2
+
+    t₂ = (37 + 35)/4 = 18
+
+    Так как t = (x + 1)² + 2 ≥ 2, значение t₁ = 1/2 не подходит.
+
+    Вернёмся к x:
+
+    x² + 2x + 3 = 18
+
+    x² + 2x − 15 = 0
+
+    По теореме, обратной теореме Виета, x₁ = −5, x₂ = 3, так как −5 + 3 = −2 и −5 · 3 = −15.
+
+    Ответ: В. −5; 3.
+
+    Проверка: при x = 3 имеем x² + 2x + 3 = 18 и 2 · 18² − 37 · 18 + 18 = 648 − 666 + 18 = 0.
+  html: |
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">t=x^2+2x+3</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>37</mn><mi>t</mi><mo>+</mo><mn>18</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2t^2-37t+18=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>37</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>18</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-37)^2-4\cdot2\cdot18=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1369</mn><mo>−</mo><mn>144</mn><mo>=</mo><mn>1225</mn></mrow><annotation encoding="application/x-tex">=1369-144=1225</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>37</mn><mo>−</mo><mn>35</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">t_1=\dfrac{37-35}{4}=\dfrac{1}{2}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>37</mn><mo>+</mo><mn>35</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">t_2=\dfrac{37+35}{4}=18</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=(x+1)^2+2\ge2</annotation></semantics></math>, значение <math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">t_1=\frac{1}{2}</annotation></semantics></math> не подходит.</p>
+    <p>Вернёмся к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">x^2+2x+3=18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+2x-15=0</annotation></semantics></math></p>
+    <p>По теореме, обратной теореме Виета, <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x_1=-5</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_2=3</annotation></semantics></math>, так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-5+3=-2</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-5\cdot3=-15</annotation></semantics></math>.</p>
+    <p>Ответ: В. −5; 3.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> имеем <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">x^2+2x+3=18</annotation></semantics></math> и <math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mn>18</mn><mn>2</mn></msup><mo>−</mo><mn>37</mn><mo>⋅</mo><mn>18</mn><mo>+</mo><mn>18</mn><mo>=</mo><mn>648</mn><mo>−</mo><mn>666</mn><mo>+</mo><mn>18</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2\cdot18^2-37\cdot18+18=648-666+18=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 104
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: repeat-quadratic

@@ -1,0 +1,121 @@
+status: active
+question:
+  text: |-
+    Реши уравнение:
+
+    (x² − 4x + 5)² − 7x² + 28x − 25 = 0
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>28</mn><mi>x</mi><mo>−</mo><mn>25</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x^2-4x+5)^2-7x^2+28x-25=0</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      0; 1; 2; 3; 4; 5
+  - id: 2
+    text: >-
+      −2; −1; 1; 2
+  - id: 3
+    text: >-
+      −4; −3; −1; 0
+  - id: 4
+    text: >-
+      3; 4
+  - id: 5
+    text: >-
+      0; 1; 3; 4
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: variable-substitution
+- subject: math
+  concept: factoring
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory-return
+  hint:
+    text: |-
+      Вынеси общий числовой множитель из двух слагаемых с x вне скобок. Сравни получившийся двучлен с выражением под квадратом.
+explanation:
+  text: |
+    Вынесем −7 из слагаемых с x и выделим выражение в скобках:
+
+    −7x² + 28x − 25 = −7(x² − 4x) − 25 =
+
+    = −7(x² − 4x + 5) + 35 − 25 =
+
+    = −7(x² − 4x + 5) + 10
+
+    Обозначим t = x² − 4x + 5:
+
+    t² − 7t + 10 = 0
+
+    D = (−7)² − 4 · 1 · 10 =
+
+    = 49 − 40 = 9
+
+    Так как D > 0, уравнение имеет два корня:
+
+    t₁ = (7 − 3)/2 = 2
+
+    t₂ = (7 + 3)/2 = 5
+
+    Вернёмся к x. При t = 2:
+
+    x² − 4x + 5 = 2
+
+    x² − 4x + 3 = 0
+
+    По теореме, обратной теореме Виета, x₁ = 1, x₂ = 3, так как 1 + 3 = 4 и 1 · 3 = 3.
+
+    При t = 5:
+
+    x² − 4x + 5 = 5
+
+    x² − 4x = 0
+
+    x(x − 4) = 0
+
+    x₃ = 0
+
+    x₄ = 4
+
+    Ответ: Д. 0; 1; 3; 4.
+
+    Проверка: при x = 4 имеем x² − 4x + 5 = 5 и 5² − 7 · 16 + 28 · 4 − 25 = 25 − 112 + 112 − 25 = 0.
+  html: |
+    <p>Вынесем <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math> из слагаемых с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и выделим выражение в скобках:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>28</mn><mi>x</mi><mo>−</mo><mn>25</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>25</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">-7x^2+28x-25=-7(x^2-4x)-25=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>35</mn><mo>−</mo><mn>25</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-7(x^2-4x+5)+35-25=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">=-7(x^2-4x+5)+10</annotation></semantics></math></p>
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t=x^2-4x+5</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>t</mi><mo>+</mo><mn>10</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2-7t+10=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>10</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-7)^2-4\cdot1\cdot10=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>49</mn><mo>−</mo><mn>40</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">=49-40=9</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn><mo>−</mo><mn>3</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t_1=\dfrac{7-3}{2}=2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn><mo>+</mo><mn>3</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t_2=\dfrac{7+3}{2}=5</annotation></semantics></math></p>
+    <p>Вернёмся к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x^2-4x+5=2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-4x+3=0</annotation></semantics></math></p>
+    <p>По теореме, обратной теореме Виета, <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_1=1</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_2=3</annotation></semantics></math>, так как <math><semantics><mrow><mn>1</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">1+3=4</annotation></semantics></math> и <math><semantics><mrow><mn>1</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">1\cdot3=3</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t=5</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x^2-4x+5=5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-4x=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(x-4)=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>3</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x_3=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>4</mn></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_4=4</annotation></semantics></math></p>
+    <p>Ответ: Д. 0; 1; 3; 4.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> имеем <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x^2-4x+5=5</annotation></semantics></math> и <math><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><mn>7</mn><mo>⋅</mo><mn>16</mn><mo>+</mo><mn>28</mn><mo>⋅</mo><mn>4</mn><mo>−</mo><mn>25</mn><mo>=</mo><mn>25</mn><mo>−</mo><mn>112</mn><mo>+</mo><mn>112</mn><mo>−</mo><mn>25</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5^2-7\cdot16+28\cdot4-25=25-112+112-25=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 105
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: regroup-to-substitute

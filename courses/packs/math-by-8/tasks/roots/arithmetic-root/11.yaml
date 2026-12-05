@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Выбери все верные равенства.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √1,44 = 1,2
+      correct: true
+    - id: 2
+      text: >-
+        √0,0049 = 0,7
+    - id: 3
+      text: >-
+        √640 000 = 800
+      correct: true
+    - id: 4
+      text: >-
+        √(9 1/16) = 3 1/4
+    - id: 5
+      text: >-
+        √0,0225 = 0,15
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: |
+      Проверь каждое равенство √a = b по определению: неотрицательна ли правая часть и равен ли её квадрат подкоренному числу.
+    html: |
+      <p>Проверь каждое равенство <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">\sqrt{a}=b</annotation></semantics></math> по определению: неотрицательна ли правая часть и равен ли её квадрат подкоренному числу.</p>
+explanation:
+  text: |
+    Равенство √a = b верно, если b ≥ 0 и b² = a. Правые части всех пяти равенств неотрицательны, поэтому сравним их квадраты с подкоренными числами.
+
+    1,2² = 1,44, поэтому √1,44 = 1,2 верно.
+
+    800² = 640 000, поэтому √(640 000) = 800 верно.
+
+    0,15² = 0,0225, поэтому √0,0225 = 0,15 верно.
+
+    Ответ: А, В, Д. √1,44 = 1,2, √(640 000) = 800 и √0,0225 = 0,15.
+
+    Ошибки в других вариантах.
+
+    Б: 0,7² = 0,49, а не 0,0049. Под корнем четыре знака после запятой, значит, в корне их два: √0,0049 = 0,07, так как 0,07² = 0,0049.
+
+    Г: корень извлекли из целой части и из дроби по отдельности. Проверим квадрат: (3 1/4)² = (13/4)² = 169/16 = 10 9/16, а не 9 1/16.
+  html: |
+    <p>Равенство <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">\sqrt{a}=b</annotation></semantics></math> верно, если <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>. Правые части всех пяти равенств неотрицательны, поэтому сравним их квадраты с подкоренными числами.</p>
+    <p><math><semantics><mrow><msup><mn>1,2</mn><mn>2</mn></msup><mo>=</mo><mn>1,44</mn></mrow><annotation encoding="application/x-tex">1{,}2^2=1{,}44</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mn>1,44</mn></msqrt><mo>=</mo><mn>1,2</mn></mrow><annotation encoding="application/x-tex">\sqrt{1{,}44}=1{,}2</annotation></semantics></math> верно.</p>
+    <p><math><semantics><mrow><msup><mn>800</mn><mn>2</mn></msup><mo>=</mo><mn>640</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">800^2=640\,000</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mrow><mn>640</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow></msqrt><mo>=</mo><mn>800</mn></mrow><annotation encoding="application/x-tex">\sqrt{640\,000}=800</annotation></semantics></math> верно.</p>
+    <p><math><semantics><mrow><msup><mn>0,15</mn><mn>2</mn></msup><mo>=</mo><mn>0,0225</mn></mrow><annotation encoding="application/x-tex">0{,}15^2=0{,}0225</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mn>0,0225</mn></msqrt><mo>=</mo><mn>0,15</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}0225}=0{,}15</annotation></semantics></math> верно.</p>
+    <p>Ответ: А, В, Д. <math><semantics><mrow><msqrt><mn>1,44</mn></msqrt><mo>=</mo><mn>1,2</mn></mrow><annotation encoding="application/x-tex">\sqrt{1{,}44}=1{,}2</annotation></semantics></math>, <math><semantics><mrow><msqrt><mrow><mn>640</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow></msqrt><mo>=</mo><mn>800</mn></mrow><annotation encoding="application/x-tex">\sqrt{640\,000}=800</annotation></semantics></math> и <math><semantics><mrow><msqrt><mn>0,0225</mn></msqrt><mo>=</mo><mn>0,15</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}0225}=0{,}15</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: <math><semantics><mrow><msup><mn>0,7</mn><mn>2</mn></msup><mo>=</mo><mn>0,49</mn></mrow><annotation encoding="application/x-tex">0{,}7^2=0{,}49</annotation></semantics></math>, а не 0,0049. Под корнем четыре знака после запятой, значит, в корне их два: <math><semantics><mrow><msqrt><mn>0,0049</mn></msqrt><mo>=</mo><mn>0,07</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}0049}=0{,}07</annotation></semantics></math>, так как <math><semantics><mrow><msup><mn>0,07</mn><mn>2</mn></msup><mo>=</mo><mn>0,0049</mn></mrow><annotation encoding="application/x-tex">0{,}07^2=0{,}0049</annotation></semantics></math>.</p>
+    <p>Г: корень извлекли из целой части и из дроби по отдельности. Проверим квадрат: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mn>3</mn><mfrac><mn>1</mn><mn>4</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>13</mn><mn>4</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>169</mn><mn>16</mn></mfrac><mo>=</mo><mn>10</mn><mfrac><mn>9</mn><mn>16</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(3\frac{1}{4}\right)^2=\left(\frac{13}{4}\right)^2=\frac{169}{16}=10\frac{9}{16}</annotation></semantics></math>, а не <math><semantics><mrow><mn>9</mn><mfrac><mn>1</mn><mn>16</mn></mfrac></mrow><annotation encoding="application/x-tex">9\frac{1}{16}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 26
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'root-equalities-choose'

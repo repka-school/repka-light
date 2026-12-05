@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Реши двойное неравенство −14 ≤ (8x + 6)/3 ≤ 10.
+  html: |
+    <p>Реши двойное неравенство <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow><mn>3</mn></mfrac></mstyle><mo>≤</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-14\le\dfrac{8x+6}{3}\le10</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [−6; 3]
+    correct: true
+  - id: 2
+    text: >-
+      [−4,5; 4,5]
+  - id: 3
+    text: >-
+      [−48; 24]
+  - id: 4
+    text: >-
+      [−2; 1]
+  - id: 5
+    text: >-
+      (−6; 3)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: На какое число удобно умножить все три части?
+  theory:
+  - math-by-8:roots:double-inequality:theory
+explanation:
+  text: |
+    Умножим все три части на 3.
+
+    −14 · 3 ≤ 8x + 6 ≤ 10 · 3
+
+    −42 ≤ 8x + 6 ≤ 30
+
+    −42 − 6 ≤ 8x ≤ 30 − 6
+
+    −48 ≤ 8x ≤ 24
+
+    −48/8 ≤ x ≤ 24/8
+
+    −6 ≤ x ≤ 3
+
+    Ответ: А. [−6; 3].
+
+    Проверка: при x = −6 дробь равна (8 · (−6) + 6)/3 = −42/3 = −14. При x = 3 дробь равна (8 · 3 + 6)/3 = 30/3 = 10. Обе границы входят.
+  html: |
+    <p>Умножим все три части на <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo>⋅</mo><mn>3</mn><mo>≤</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>≤</mo><mn>10</mn><mo>⋅</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-14\cdot3\le8x+6\le10\cdot3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>42</mn><mo>≤</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>≤</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">-42\le8x+6\le30</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>42</mn><mo>−</mo><mn>6</mn><mo>≤</mo><mn>8</mn><mi>x</mi><mo>≤</mo><mn>30</mn><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-42-6\le8x\le30-6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>48</mn><mo>≤</mo><mn>8</mn><mi>x</mi><mo>≤</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">-48\le8x\le24</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>48</mn></mrow><mn>8</mn></mfrac></mstyle><mo>≤</mo><mi>x</mi><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>24</mn><mn>8</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{-48}{8}\le x\le\dfrac{24}{8}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-6\le x\le3</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-6;3]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math> дробь равна <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>8</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>6</mn></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>42</mn></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">\dfrac{8\cdot(-6)+6}{3}=\dfrac{-42}{3}=-14</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> дробь равна <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>8</mn><mo>⋅</mo><mn>3</mn><mo>+</mo><mn>6</mn></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>30</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\dfrac{8\cdot3+6}{3}=\dfrac{30}{3}=10</annotation></semantics></math>. Обе границы входят.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: double-inequality
+    type: double-fraction
+  number: 326

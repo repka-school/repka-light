@@ -1,0 +1,116 @@
+status: active
+question:
+  text: |
+    В течение 14 с синтезатор воспроизводит сигнал. Через t секунд индикатор показывает громкость V = 49 − (t − 7)² в процентах. Сколько всего секунд громкость была в рабочей полосе, выделенной на шкале?
+
+    Шкала громкости от 0 до 100 %. Рабочая полоса выделена между отметками 24 % и 45 %, обе отметки включены.
+  html: '<p>В течение <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> с синтезатор воспроизводит сигнал. Через <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> секунд индикатор показывает громкость <math><semantics><mrow><mi>V</mi><mo>=</mo><mn>49</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">V=49-(t-7)^2</annotation></semantics></math> в процентах. Сколько всего секунд громкость была в рабочей полосе, выделенной на шкале?</p>
+
+    <p><img src="images/reducible-inequalities-2-12-question.png" alt="Шкала громкости от 0 до 100 %. Рабочая полоса выделена между отметками 24 % и 45 %, обе отметки включены."></p>'
+  images:
+  - file: images/reducible-inequalities-2-12-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 6 с
+    correct: true
+  - id: 2
+    text: 3 с
+  - id: 3
+    text: 4 с
+  - id: 4
+    text: 10 с
+  - id: 5
+    text: 14 с
+explanation:
+  text: |
+    По шкале в рабочую полосу входят значения от 24 до 45 процентов. Громкость в полосе, когда
+
+    24 ≤ 49 − (t − 7)² ≤ 45
+
+    Найдём моменты, когда индикатор показывает границы полосы. Нижняя граница:
+
+    49 − (t − 7)² = 24
+
+    (t − 7)² = 25
+
+    t − 7 = −5 или t − 7 = 5
+
+    t₁ = 7 − 5 = 2
+
+    t₂ = 7 + 5 = 12
+
+    Верхняя граница:
+
+    49 − (t − 7)² = 45
+
+    (t − 7)² = 4
+
+    t − 7 = −2 или t − 7 = 2
+
+    t₃ = 7 − 2 = 5
+
+    t₄ = 7 + 2 = 9
+
+    Вершина параболы V = 49 − (t − 7)² приходится на t = 7. Ветви направлены вниз: до седьмой секунды громкость растёт, а затем убывает.
+
+    На подъёме громкость остаётся в рабочей полосе от 2 до 5 с, на спуске — от 9 до 12 с. Между этими промежутками громкость выше верхней границы.
+
+    На шкале времени от 0 до 14 секунд заштрихованы два отрезка: от 2 до 5 и от 9 до 12 секунд. Концы обоих отрезков включены.
+
+    Сложим длительности двух промежутков.
+
+    (5 − 2) + (12 − 9) = 3 + 3 = 6
+
+    Ответ: А. 6 с.
+
+    Проверка: при t = 2 громкость равна 49 − (2 − 7)² = 49 − (−5)² = 49 − 25 = 24 процента, при t = 9 — 49 − (9 − 7)² = 49 − 2² = 49 − 4 = 45 процентов. Между промежутками, при t = 7, она равна 49 процентам и выше полосы.
+  html: |
+    <p>По шкале в рабочую полосу входят значения от <math><semantics><mn>24</mn><annotation encoding="application/x-tex">24</annotation></semantics></math> до <math><semantics><mn>45</mn><annotation encoding="application/x-tex">45</annotation></semantics></math> процентов. Громкость в полосе, когда</p>
+    <p><math><semantics><mrow><mn>24</mn><mo>≤</mo><mn>49</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">24\le49-(t-7)^2\le45</annotation></semantics></math></p>
+    <p>Найдём моменты, когда индикатор показывает границы полосы. Нижняя граница:</p>
+    <p><math><semantics><mrow><mn>49</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">49-(t-7)^2=24</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">(t-7)^2=25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>t</mi><mo>−</mo><mn>7</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mspace width="1em"></mspace><mtext>или</mtext><mspace width="1em"></mspace><mi>t</mi><mo>−</mo><mn>7</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t-7=-5\quad\text{или}\quad t-7=5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mn>7</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t_1=7-5=2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mn>7</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">t_2=7+5=12</annotation></semantics></math></p>
+    <p>Верхняя граница:</p>
+    <p><math><semantics><mrow><mn>49</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">49-(t-7)^2=45</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(t-7)^2=4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>t</mi><mo>−</mo><mn>7</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mspace width="1em"></mspace><mtext>или</mtext><mspace width="1em"></mspace><mi>t</mi><mo>−</mo><mn>7</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t-7=-2\quad\text{или}\quad t-7=2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>3</mn></msub><mo>=</mo><mn>7</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">t_3=7-2=5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>4</mn></msub><mo>=</mo><mn>7</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">t_4=7+2=9</annotation></semantics></math></p>
+    <p>Вершина параболы <math><semantics><mrow><mi>V</mi><mo>=</mo><mn>49</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">V=49-(t-7)^2</annotation></semantics></math> приходится на <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">t=7</annotation></semantics></math>. Ветви направлены вниз: до седьмой секунды громкость растёт, а затем убывает.</p>
+    <p>На подъёме громкость остаётся в рабочей полосе от <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> до <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> с, на спуске — от <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> до <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> с. Между этими промежутками громкость выше верхней границы.</p>
+    <p><img src="images/reducible-inequalities-2-12-solution.png" alt="На шкале времени от 0 до 14 секунд заштрихованы два отрезка: от 2 до 5 и от 9 до 12 секунд. Концы обоих отрезков включены."></p>
+    <p>Сложим длительности двух промежутков.</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>12</mn><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">(5-2)+(12-9)=3+3=6</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> с.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=2</annotation></semantics></math> громкость равна <math><semantics><mrow><mn>49</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>49</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>49</mn><mo>−</mo><mn>25</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">49-(2-7)^2=49-(-5)^2=49-25=24</annotation></semantics></math> процента, при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">t=9</annotation></semantics></math> — <math><semantics><mrow><mn>49</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>49</mn><mo>−</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">49-(9-7)^2=49-2^2=49-4=45</annotation></semantics></math> процентов. Между промежутками, при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">t=7</annotation></semantics></math>, она равна <math><semantics><mn>49</mn><annotation encoding="application/x-tex">49</annotation></semantics></math> процентам и выше полосы.</p>
+  images:
+  - file: images/reducible-inequalities-2-12-solution.png
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory-model
+  - math-by-8:quadratic-function:general-form-2:theory-extremum
+  hint:
+    text: |
+      Приравняй выражение для громкости к нижней отметке рабочей полосы.
+    html: <p>Приравняй выражение для громкости к нижней отметке рабочей полосы.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: model-duration
+  number: 183

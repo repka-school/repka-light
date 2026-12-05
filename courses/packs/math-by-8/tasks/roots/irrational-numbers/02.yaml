@@ -1,0 +1,66 @@
+status: active
+question:
+  text: >-
+    Выбери все рациональные числа.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        0,(58)
+      correct: true
+    - id: 2
+      text: >-
+        −√62
+    - id: 3
+      text: >-
+        √0,23
+    - id: 4
+      text: >-
+        √(49/144)
+      correct: true
+    - id: 5
+      text: >-
+        √(19/25)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: rational-numbers
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Вспомни, что означают скобки в десятичной записи. Для корня из несократимой дроби проверь, являются ли её числитель и знаменатель квадратами целых чисел.
+  theory:
+    - math-by-8:roots:irrational-numbers:theory
+explanation:
+  text: |
+    А: 0,(58) — бесконечная периодическая дробь. Такие числа рациональны.
+
+    Б: 7² < 62 < 8², поэтому 62 не квадрат целого числа. Корень √62 иррационален, и противоположное ему число −√62 тоже иррационально.
+
+    В: √0,23 = √(23/100) = (√23)/10. Так как 4² < 23 < 5², числитель иррационален. Деление на 10 сохраняет иррациональность: иначе умножение частного на 10 дало бы рациональный числитель.
+
+    Г: √(49/144) = (√49)/√144 = 7/12. Это обыкновенная дробь.
+
+    Д: √(19/25) = (√19)/5. Так как 4² < 19 < 5², корень в числителе иррационален. Деление на 5 этого не меняет.
+
+    Ответ: А, Г. 0,(58) и √(49/144).
+  html: |
+    <p>А: <math><semantics><mrow><mn>0,</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>58</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">0{,}(58)</annotation></semantics></math> — бесконечная периодическая дробь. Такие числа рациональны.</p>
+    <p>Б: <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>&lt;</mo><mn>62</mn><mo>&lt;</mo><msup><mn>8</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">7^2&lt;62&lt;8^2</annotation></semantics></math>, поэтому <math><semantics><mn>62</mn><annotation encoding="application/x-tex">62</annotation></semantics></math> не квадрат целого числа. Корень <math><semantics><msqrt><mn>62</mn></msqrt><annotation encoding="application/x-tex">\sqrt{62}</annotation></semantics></math> иррационален, и противоположное ему число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>62</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{62}</annotation></semantics></math> тоже иррационально.</p>
+    <p>В: <math><semantics><mrow><msqrt><mn>0,23</mn></msqrt><mo>=</mo><msqrt><mfrac><mn>23</mn><mn>100</mn></mfrac></msqrt><mo>=</mo><mfrac><msqrt><mn>23</mn></msqrt><mn>10</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{0{,}23}=\sqrt{\frac{23}{100}}=\frac{\sqrt{23}}{10}</annotation></semantics></math>. Так как <math><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>&lt;</mo><mn>23</mn><mo>&lt;</mo><msup><mn>5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4^2&lt;23&lt;5^2</annotation></semantics></math>, числитель иррационален. Деление на <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> сохраняет иррациональность: иначе умножение частного на <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> дало бы рациональный числитель.</p>
+    <p>Г: <math><semantics><mrow><msqrt><mfrac><mn>49</mn><mn>144</mn></mfrac></msqrt><mo>=</mo><mfrac><msqrt><mn>49</mn></msqrt><msqrt><mn>144</mn></msqrt></mfrac><mo>=</mo><mfrac><mn>7</mn><mn>12</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{\frac{49}{144}}=\frac{\sqrt{49}}{\sqrt{144}}=\frac{7}{12}</annotation></semantics></math>. Это обыкновенная дробь.</p>
+    <p>Д: <math><semantics><mrow><msqrt><mfrac><mn>19</mn><mn>25</mn></mfrac></msqrt><mo>=</mo><mfrac><msqrt><mn>19</mn></msqrt><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{\frac{19}{25}}=\frac{\sqrt{19}}{5}</annotation></semantics></math>. Так как <math><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>&lt;</mo><mn>19</mn><mo>&lt;</mo><msup><mn>5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4^2&lt;19&lt;5^2</annotation></semantics></math>, корень в числителе иррационален. Деление на <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> этого не меняет.</p>
+    <p>Ответ: А, Г. <math><semantics><mrow><mn>0,</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>58</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">0{,}(58)</annotation></semantics></math> и <math><semantics><msqrt><mfrac><mn>49</mn><mn>144</mn></mfrac></msqrt><annotation encoding="application/x-tex">\sqrt{\frac{49}{144}}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 206
+  extra:
+    topic: 'roots'
+    lesson: 'irrational-numbers'
+    type: 'number-kind'

@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    Наибольший промежуток возрастания функции y = −3x² + (2k − 4)x + 11 — луч (−∞; −4]. Найди k.
+  html: |
+    <p>Наибольший промежуток возрастания функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>k</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">y=-3x^2+(2k-4)x+11</annotation></semantics></math> — луч <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;-4]</annotation></semantics></math>. Найди <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −14
+  - id: 2
+    text: >-
+      −10
+    correct: true
+  - id: 3
+    text: >-
+      −4
+  - id: 4
+    text: >-
+      14
+  - id: 5
+    text: >-
+      −20
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  - math-by-8:quadratic-function:general-form-2:theory
+  hint:
+    text: |
+      Чему равна абсцисса вершины? Какие выражения подставишь вместо a и b в формулу для неё?
+    html: |
+      <p>Чему равна абсцисса вершины? Какие выражения подставишь вместо <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> в формулу для неё?</p>
+explanation:
+  text: |
+    Ветви направлены вниз, так как −3 < 0. Функция возрастает до вершины, поэтому её абсцисса равна правому концу наибольшего луча, то есть −4.
+
+    −(2k − 4)/(2 · (−3)) = −4
+
+    (2k − 4)/6 = −4
+
+    2k − 4 = −24
+
+    2k = −20
+
+    k = −10
+
+    Ответ: Б. −10.
+
+    Проверка: при k = −10 линейный коэффициент b = 2 · (−10) − 4 = −24, поэтому −b = 24. При a = −3 левая ветвь возрастает. Проверим абсциссу вершины:
+
+    x₀ = 24/(−6) = −4.
+  html: |
+    <p>Ветви направлены вниз, так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-3&lt;0</annotation></semantics></math>. Функция возрастает до вершины, поэтому её абсцисса равна правому концу наибольшего луча, то есть <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>k</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\dfrac{-(2k-4)}{2\cdot(-3)}=-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>k</mi><mo>−</mo><mn>4</mn></mrow><mn>6</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\dfrac{2k-4}{6}=-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>k</mi><mo>−</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">2k-4=-24</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">2k=-20</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">k=-10</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">k=-10</annotation></semantics></math> линейный коэффициент <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">b=2\cdot(-10)-4=-24</annotation></semantics></math>, поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>b</mi><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">-b=24</annotation></semantics></math>. При <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">a=-3</annotation></semantics></math> левая ветвь возрастает. Проверим абсциссу вершины:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>24</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_0=\dfrac{24}{-6}=-4</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: parameter-vertex
+  number: 110

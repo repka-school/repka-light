@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |
+    Реши уравнение 2x² + 12x = 6x + 20.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>=</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">2x^2+12x=6x+20</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x = −2; x = 5
+  - id: 2
+    text: >-
+      x = −10; x = 1
+  - id: 3
+    text: >-
+      x = −5; x = 2
+    correct: true
+  - id: 4
+    text: >-
+      x = −10; x = 4
+  - id: 5
+    text: >-
+      корней нет
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:root-formula:theory
+  hint:
+    text: |-
+      Вычти правую часть из обеих частей равенства. Собери члены с x, прежде чем читать коэффициенты.
+    html: |
+      <p>Вычти правую часть из обеих частей равенства. Собери члены с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, прежде чем читать коэффициенты.</p>
+explanation:
+  text: |
+    2x² + 12x − 6x − 20 = 0
+
+    2x² + 6x − 20 = 0
+
+    a = 2, b = 6, c = −20
+
+    D = b² − 4ac = 6² − 4 · 2 · (−20) =
+
+    = 36 + 160 = 196
+
+    √D = √196 = 14
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (−b − √D)/(2a) = (−6 − 14)/4 =
+
+    = −20/4 = −5
+
+    x₂ = (−b + √D)/(2a) = (−6 + 14)/4 =
+
+    = 8/4 = 2
+
+    Ответ: В. x = −5; x = 2.
+
+    Проверка: при x = −5 левая часть 2 · (−5)² + 12 · (−5) = 50 − 60 = −10, правая 6 · (−5) + 20 = −30 + 20 = −10.
+  html: |
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>−</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>20</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2+12x-6x-20=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>20</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2+6x-20=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>6</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">a=2,\ b=6,\ c=-20</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mn>6</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=6^2-4\cdot2\cdot(-20)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>36</mn><mo>+</mo><mn>160</mn><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">=36+160=196</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mi>D</mi></msqrt><mo>=</mo><msqrt><mn>196</mn></msqrt><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">\sqrt{D}=\sqrt{196}=14</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mo>−</mo><mn>14</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{-6-14}{4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>20</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">=-\dfrac{20}{4}=-5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn><mo>+</mo><mn>14</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{-6+14}{4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>8</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">=\dfrac{8}{4}=2</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math> левая часть <math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>12</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>50</mn><mo>−</mo><mn>60</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">2\cdot(-5)^2+12\cdot(-5)=50-60=-10</annotation></semantics></math>, правая <math><semantics><mrow><mn>6</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>20</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn><mo>+</mo><mn>20</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">6\cdot(-5)+20=-30+20=-10</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 42
+  extra:
+    topic: quadratic-equations
+    lesson: root-formula
+    type: collect-equation

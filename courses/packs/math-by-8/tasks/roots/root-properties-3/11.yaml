@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    √245 : √5 − √(121/25) − √((−2) · (−32))
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><mrow><msqrt><mn>245</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>5</mn></msqrt><mo>−</mo><msqrt><mfrac><mn>121</mn><mn>25</mn></mfrac></msqrt><mo>−</mo><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>32</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{245}:\sqrt{5}-\sqrt{\frac{121}{25}}-\sqrt{(-2)\cdot(-32)}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −3,2
+      correct: true
+    - id: 2
+      text: >-
+        12,8
+    - id: 3
+      text: >-
+        −1,44
+    - id: 4
+      text: >-
+        38,8
+    - id: 5
+      text: >-
+        −5,84
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Найди каждый из трёх корней своим свойством; под последним корнем сначала определи знак произведения.
+explanation:
+  text: |
+    Каждый корень найдём отдельно. Частное корней соберём под один корень:
+
+    √245 : √5 = √(245 : 5) =
+
+    = √49 = 7
+
+    Корень из частного равен частному корней:
+
+    √(121/25) = (√121)/√25 =
+
+    = 11/5 = 2,2
+
+    Произведение двух отрицательных чисел положительно и равно произведению противоположных им чисел:
+
+    √((−2) · (−32)) = √(2 · 32) =
+
+    = √64 = 8
+
+    7 − 2,2 − 8 = 4,8 − 8 = −3,2
+
+    Ответ: А. −3,2.
+  html: |
+    <p>Каждый корень найдём отдельно. Частное корней соберём под один корень:</p>
+    <p><math><semantics><mrow><msqrt><mn>245</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>5</mn></msqrt><mo>=</mo><msqrt><mrow><mn>245</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>5</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{245}:\sqrt{5}=\sqrt{245:5}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">=\sqrt{49}=7</annotation></semantics></math></p>
+    <p>Корень из частного равен частному корней:</p>
+    <p><math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>121</mn><mn>25</mn></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>121</mn></msqrt><msqrt><mn>25</mn></msqrt></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{121}{25}}=\dfrac{\sqrt{121}}{\sqrt{25}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>11</mn><mn>5</mn></mfrac></mstyle><mo>=</mo><mn>2,2</mn></mrow><annotation encoding="application/x-tex">=\dfrac{11}{5}=2{,}2</annotation></semantics></math></p>
+    <p>Произведение двух отрицательных чисел положительно и равно произведению противоположных им чисел:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>32</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>2</mn><mo>⋅</mo><mn>32</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{(-2)\cdot(-32)}=\sqrt{2\cdot32}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">=\sqrt{64}=8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>7</mn><mo>−</mo><mn>2,2</mn><mo>−</mo><mn>8</mn><mo>=</mo><mn>4,8</mn><mo>−</mo><mn>8</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,2</mn></mrow><annotation encoding="application/x-tex">7-2{,}2-8=4{,}8-8=-3{,}2</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,2</mn></mrow><annotation encoding="application/x-tex">-3{,}2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 93
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'roots-mixed-sum'

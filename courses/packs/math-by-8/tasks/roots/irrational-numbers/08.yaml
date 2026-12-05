@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Предположили, что √11 равен несократимой дроби m/n. Из m² = 11n² вывели, что числитель кратен 11, и записали m = 11k. Какой следующий шаг доказывает, что дробь можно сократить?
+  html: |
+    <p>Предположили, что <math><semantics><msqrt><mn>11</mn></msqrt><annotation encoding="application/x-tex">\sqrt{11}</annotation></semantics></math> равен несократимой дроби <math><semantics><mfrac><mi>m</mi><mi>n</mi></mfrac><annotation encoding="application/x-tex">\frac{m}{n}</annotation></semantics></math>. Из <math><semantics><mrow><msup><mi>m</mi><mn>2</mn></msup><mo>=</mo><mn>11</mn><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">m^2=11n^2</annotation></semantics></math> вывели, что числитель кратен <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>, и записали <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>11</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">m=11k</annotation></semantics></math>. Какой следующий шаг доказывает, что дробь можно сократить?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: n² = k², поэтому n равно k.
+  - id: 2
+    text: n² = 11k², поэтому n делится на 11.
+    correct: true
+  - id: 3
+    text: n² = 11k², поэтому n равно 11k.
+  - id: 4
+    text: n² = 11k², поэтому n обязательно чётно.
+  - id: 5
+    text: m = 11k, поэтому дробь сокращается на 11.
+explanation:
+  text: |
+    Подставим 11k вместо m: 11n² = (11k)² = 121k².
+
+    Разделим обе части на 11: n² = 11k².
+
+    Из этого равенства видно, что 11 делит произведение n · n. Число 11 простое, значит, оно делит хотя бы один из множителей. Оба множителя равны n.
+
+    Теперь мы знаем, что числитель и знаменатель делятся на 11. Дробь можно сократить.
+
+    Ответ: Б. n² = 11k², поэтому n делится на 11.
+
+    Ошибки в других вариантах.
+
+    А: при делении обеих частей на 11 в правой части остаётся множитель 121 : 11 = 11.
+
+    В: проверим равенство квадратов. Квадрат 11k равен 121k², а для n² получено 11k².
+
+    Г: множитель 11 говорит о делимости на 11. Он не даёт основания считать число чётным.
+
+    Д: делимость одного числителя ещё не позволяет сократить дробь. Например, 11/3 несократима.
+  html: |
+    <p>Подставим <math><semantics><mrow><mn>11</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">11k</annotation></semantics></math> вместо <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>: <math><semantics><mrow><mn>11</mn><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mi>k</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>121</mn><msup><mi>k</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">11n^2=(11k)^2=121k^2</annotation></semantics></math>.</p>
+    <p>Разделим обе части на <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>: <math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><mn>11</mn><msup><mi>k</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n^2=11k^2</annotation></semantics></math>.</p>
+    <p>Из этого равенства видно, что <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> делит произведение <math><semantics><mrow><mi>n</mi><mo>⋅</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">n\cdot n</annotation></semantics></math>. Число <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> простое, значит, оно делит хотя бы один из множителей. Оба множителя равны <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.</p>
+    <p>Теперь мы знаем, что числитель и знаменатель делятся на <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>. Дробь можно сократить.</p>
+    <p>Ответ: Б. <math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><mn>11</mn><msup><mi>k</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n^2=11k^2</annotation></semantics></math>, поэтому <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> делится на <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: при делении обеих частей на <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> в правой части остаётся множитель <math><semantics><mrow><mn>121</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>11</mn><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">121:11=11</annotation></semantics></math>.</p>
+    <p>В: проверим равенство квадратов. Квадрат <math><semantics><mrow><mn>11</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">11k</annotation></semantics></math> равен <math><semantics><mrow><mn>121</mn><msup><mi>k</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">121k^2</annotation></semantics></math>, а для <math><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding="application/x-tex">n^2</annotation></semantics></math> получено <math><semantics><mrow><mn>11</mn><msup><mi>k</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">11k^2</annotation></semantics></math>.</p>
+    <p>Г: множитель <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> говорит о делимости на <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>. Он не даёт основания считать число чётным.</p>
+    <p>Д: делимость одного числителя ещё не позволяет сократить дробь. Например, <math><semantics><mfrac><mn>11</mn><mn>3</mn></mfrac><annotation encoding="application/x-tex">\frac{11}{3}</annotation></semantics></math> несократима.</p>
+difficulty: hard
+points: 3
+classification:
+- subject: math
+  concept: proof-by-contradiction
+- subject: math
+  concept: divisibility
+- subject: math
+  concept: real-numbers
+learning:
+  theory:
+  - math-by-8:roots:irrational-numbers:theory-proof
+  hint:
+    text: Проверь в каждом шаге и равенство после подстановки, и вывод о делимости.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: irrational-numbers
+    type: irrational-proof
+  number: 212

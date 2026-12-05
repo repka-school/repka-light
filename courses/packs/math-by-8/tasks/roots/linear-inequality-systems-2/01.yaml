@@ -1,0 +1,98 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств.
+
+    −7x < 35 и 4x ≤ 36
+  html: '<p>Реши систему неравенств.</p>
+
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mi>x</mi><mo>&lt;</mo><mn>35</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>4</mn><mi>x</mi><mo>≤</mo><mn>36</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}-7x&lt;35\\4x\le36\end{cases}</annotation></semantics></math></p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−∞; −5)
+  - id: 2
+    text: '[−5; 9]'
+  - id: 3
+    text: (−5; +∞)
+  - id: 4
+    text: (−5; 9]
+    correct: true
+  - id: 5
+    text: (−5; 9)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Проверь знак каждого коэффициента перед делением.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory
+explanation:
+  text: |
+    В первом неравенстве разделим обе части на −7. Знак меняется, потому что делитель отрицателен.
+
+    x > 35 : (−7)
+
+    x > −5
+
+    Во втором неравенстве делитель 4 положителен.
+
+    x ≤ 36 : 4
+
+    x ≤ 9
+
+    От −5 вправо и от 9 влево идут разные штрихи. Кружок в −5 пустой, в 9 закрашенный.
+
+    Обе штриховки покрывают числа между −5 и 9. Правый конец входит в пересечение.
+
+    Ответ: Г. (−5; 9].
+
+    Проверка: подставим x = 9 в оба неравенства.
+
+    −7 · 9 = −63 < 35
+
+    4 · 9 = 36 ≤ 36
+  html: '<p>В первом неравенстве разделим обе части на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math>. Знак меняется, потому что делитель отрицателен.</p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>35</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x&gt;35:(-7)</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x&gt;-5</annotation></semantics></math></p>
+
+    <p>Во втором неравенстве делитель <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> положителен.</p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>36</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x\le36:4</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x\le9</annotation></semantics></math></p>
+
+    <p><img src="images/linear-inequality-systems-2-01-solution.png" alt="От −5 вправо и от 9 влево идут разные штрихи.
+    Кружок в −5 пустой, в 9 закрашенный."></p>
+
+    <p>Обе штриховки покрывают числа между <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> и <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>. Правый конец входит в пересечение.</p>
+
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>9</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-5;\,9]</annotation></semantics></math>.</p>
+
+    <p>Проверка: подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x=9</annotation></semantics></math> в оба неравенства.</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>63</mn><mo>&lt;</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">-7\cdot9=-63&lt;35</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>36</mn><mo>≤</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">4\cdot9=36\le36</annotation></semantics></math></p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-2-01-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+    type: system-kx
+  number: 281

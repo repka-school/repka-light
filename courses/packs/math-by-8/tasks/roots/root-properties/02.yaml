@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    (−√15)² · (√(4/5))²
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>15</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msqrt><mfrac><mn>4</mn><mn>5</mn></mfrac></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-\sqrt{15})^2\cdot\left(\sqrt{\frac{4}{5}}\right)^2</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −12
+    - id: 2
+      text: >-
+        144
+    - id: 3
+      text: >-
+        48
+    - id: 4
+      text: >-
+        12
+      correct: true
+    - id: 5
+      text: >-
+        2,4
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Квадрат корня из неотрицательного числа равен этому числу. Подумай, что происходит с минусом перед корнем при возведении в квадрат.
+explanation:
+  text: |
+    Квадрат отрицательного числа равен квадрату противоположного ему числа, поэтому минус перед корнем исчезает. Дальше применим тождество (√a)² = a при a ≥ 0:
+
+    (−√15)² = (√15)² = 15
+
+    (√(4/5))² = 4/5
+
+    15 · (4/5) = (15 · 4)/5 = 3 · 4 = 12
+
+    Ответ: Г. 12.
+  html: |
+    <p>Квадрат отрицательного числа равен квадрату противоположного ему числа, поэтому минус перед корнем исчезает. Дальше применим тождество <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">(\sqrt{a})^2=a</annotation></semantics></math> при <math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ge0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>15</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>15</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">(-\sqrt{15})^2=(\sqrt{15})^2=15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(\sqrt{\dfrac{4}{5}}\right)^2=\dfrac{4}{5}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>15</mn><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><mo>⋅</mo><mn>4</mn></mrow><mn>5</mn></mfrac></mstyle><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">15\cdot\dfrac{4}{5}=\dfrac{15\cdot4}{5}=3\cdot4=12</annotation></semantics></math></p>
+    <p>Ответ: Г. 12.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 58
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'square-of-root'

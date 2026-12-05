@@ -1,0 +1,98 @@
+status: active
+question:
+  text: |
+    Избавься от иррациональности в знаменателе дроби (√15)/(3√5 − 2√3).
+  html: |
+    <p>Избавься от иррациональности в знаменателе дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>15</mn></msqrt><mrow><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>−</mo><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\sqrt{15}}{3\sqrt{5}-2\sqrt{3}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (5√3 − 2√5)/11
+    - id: 2
+      text: >-
+        (√15)/33
+    - id: 3
+      text: >-
+        (5√3 + 2√5)/3
+    - id: 4
+      text: >-
+        (5√3 + 2√5)/11
+      correct: true
+    - id: 5
+      text: >-
+        (15√3 + 6√5)/11
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  hint:
+    text: >-
+      Возьми сопряжённое выражение с теми же множителями перед корнями. Квадрат такого слагаемого находи, как в теории: (4√2)² = 4² · 2.
+explanation:
+  text: |
+    Умножим числитель и знаменатель на выражение 3√5 + 2√3, сопряжённое знаменателю. Знаменатель найдём по формуле разности квадратов:
+
+    (3√5 − 2√3)(3√5 + 2√3) =
+
+    = (3√5)² − (2√3)² =
+
+    = 9 · 5 − 4 · 3 = 45 − 12 = 33
+
+    Числитель:
+
+    √15(3√5 + 2√3) =
+
+    = 3√(15 · 5) + 2√(15 · 3) =
+
+    = 3√(25 · 3) + 2√(9 · 5) =
+
+    = 3 · 5√3 + 2 · 3√5 = 15√3 + 6√5
+
+    (√15)/(3√5 − 2√3) = (15√3 + 6√5)/33 =
+
+    = (3(5√3 + 2√5))/(3 · 11) =
+
+    = (5√3 + 2√5)/11
+
+    Ответ: Г. (5√3 + 2√5)/11.
+
+    Проверка: ответ, умноженный на знаменатель, равен числителю:
+
+    ((5√3 + 2√5)(3√5 − 2√3))/11 =
+
+    = (15√15 − 30 + 30 − 4√15)/11 =
+
+    = (11√15)/11 = √15
+  html: |
+    <p>Умножим числитель и знаменатель на выражение <math><semantics><mrow><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{5}+2\sqrt{3}</annotation></semantics></math>, сопряжённое знаменателю. Знаменатель найдём по формуле разности квадратов:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>−</mo><mn>2</mn><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(3\sqrt{5}-2\sqrt{3})(3\sqrt{5}+2\sqrt{3})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(3\sqrt{5})^2-(2\sqrt{3})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>5</mn><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>45</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">=9\cdot5-4\cdot3=45-12=33</annotation></semantics></math></p>
+    <p>Числитель:</p>
+    <p><math><semantics><mrow><msqrt><mn>15</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{15}(3\sqrt{5}+2\sqrt{3})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><msqrt><mrow><mn>15</mn><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>+</mo><mn>2</mn><msqrt><mrow><mn>15</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=3\sqrt{15\cdot5}+2\sqrt{15\cdot3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><msqrt><mrow><mn>25</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt><mo>+</mo><mn>2</mn><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>5</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=3\sqrt{25\cdot3}+2\sqrt{9\cdot5}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>=</mo><mn>15</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>6</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">=3\cdot5\sqrt{3}+2\cdot3\sqrt{5}=15\sqrt{3}+6\sqrt{5}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>15</mn></msqrt><mrow><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>−</mo><mn>2</mn><msqrt><mn>3</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>6</mn><msqrt><mn>5</mn></msqrt></mrow><mn>33</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{15}}{3\sqrt{5}-2\sqrt{3}}=\dfrac{15\sqrt{3}+6\sqrt{5}}{33}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>3</mn><mo>⋅</mo><mn>11</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{3(5\sqrt{3}+2\sqrt{5})}{3\cdot11}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>5</mn></msqrt></mrow><mn>11</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{5\sqrt{3}+2\sqrt{5}}{11}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>5</mn></msqrt></mrow><mn>11</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{5\sqrt{3}+2\sqrt{5}}{11}</annotation></semantics></math>.</p>
+    <p>Проверка: ответ, умноженный на знаменатель, равен числителю:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>−</mo><mn>2</mn><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>11</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{(5\sqrt{3}+2\sqrt{5})(3\sqrt{5}-2\sqrt{3})}{11}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><msqrt><mn>15</mn></msqrt><mo>−</mo><mn>30</mn><mo>+</mo><mn>30</mn><mo>−</mo><mn>4</mn><msqrt><mn>15</mn></msqrt></mrow><mn>11</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{15\sqrt{15}-30+30-4\sqrt{15}}{11}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>11</mn><msqrt><mn>15</mn></msqrt></mrow><mn>11</mn></mfrac></mstyle><mo>=</mo><msqrt><mn>15</mn></msqrt></mrow><annotation encoding="application/x-tex">=\dfrac{11\sqrt{15}}{11}=\sqrt{15}</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 156
+  extra:
+    topic: 'roots'
+    lesson: 'rationalize-denominator'
+    type: 'rationalize-conjugate'

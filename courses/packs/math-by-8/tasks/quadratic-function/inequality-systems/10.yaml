@@ -1,0 +1,70 @@
+status: active
+question:
+  text: 'Найди наибольшее целое решение системы (2x − 45)(x − 31) ≤ 0 и (x − 17)(x − 27) < 0.
+
+    '
+  html: <p>Найди наибольшее целое решение системы <math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>45</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>31</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn><mo separator="true">,</mo></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>27</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}(2x-45)(x-31)\le0,\\(x-17)(x-27)&lt;0\end{cases}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '26'
+    correct: true
+  - id: 2
+    text: '27'
+  - id: 3
+    text: '23'
+  - id: 4
+    text: '31'
+  - id: 5
+    text: '18'
+explanation:
+  text: |
+    Первый множитель равен нулю при x = 45/2 = 22,5, второй — при x = 31.
+
+    Между нулями знаки множителей различны. Обе границы допустимы, поэтому x ∈ [22,5; 31].
+
+    Во второй строке произведение строго отрицательно между нулями: x ∈ (17; 27).
+
+    На трёх осях отмечены решения: I — [22,5; 31], II — (17; 27), двойная штриховка — [22,5; 27). Под общей частью отмечено 26.
+
+    В общей части x ∈ [22,5; 27) последнее целое перед 27 равно 26.
+
+    Ответ: А. 26.
+
+    Проверка: при x = 26 произведения равны (52 − 45)(26 − 31) = 7 · (−5) = −35 и (26 − 17)(26 − 27) = 9 · (−1) = −9. Следующее целое 27 обращает второе произведение в нуль.
+  html: '<p>Первый множитель равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>45</mn><mn>2</mn></mfrac><mo>=</mo><mn>22,5</mn></mrow><annotation encoding="application/x-tex">x=\frac{45}{2}=22{,}5</annotation></semantics></math>, второй — при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">x=31</annotation></semantics></math>.</p>
+
+    <p>Между нулями знаки множителей различны. Обе границы допустимы, поэтому <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>22,5</mn><mo separator="true">;</mo><mn>31</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[22{,}5;31]</annotation></semantics></math>.</p>
+
+    <p>Во второй строке произведение строго отрицательно между нулями: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>17</mn><mo separator="true">;</mo><mn>27</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(17;27)</annotation></semantics></math>.</p>
+
+    <p><img src="images/inequality-systems-10-solution.png" alt="На трёх осях отмечены решения: I — [22,5; 31], II — (17; 27), двойная штриховка — [22,5; 27). Под общей частью отмечено 26."></p>
+
+    <p>В общей части <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mn>22,5</mn><mo separator="true">;</mo><mn>27</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in[22{,}5;27)</annotation></semantics></math> последнее целое перед <math><semantics><mn>27</mn><annotation encoding="application/x-tex">27</annotation></semantics></math> равно <math><semantics><mn>26</mn><annotation encoding="application/x-tex">26</annotation></semantics></math>.</p>
+
+    <p>Ответ: А. <math><semantics><mn>26</mn><annotation encoding="application/x-tex">26</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">x=26</annotation></semantics></math> произведения равны <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>52</mn><mo>−</mo><mn>45</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>26</mn><mo>−</mo><mn>31</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>7</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">(52-45)(26-31)=7\cdot(-5)=-35</annotation></semantics></math> и <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>26</mn><mo>−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>26</mn><mo>−</mo><mn>27</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>9</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">(26-17)(26-27)=9\cdot(-1)=-9</annotation></semantics></math>. Следующее целое <math><semantics><mn>27</mn><annotation encoding="application/x-tex">27</annotation></semantics></math> обращает второе произведение в нуль.</p>'
+  images:
+  - file: images/inequality-systems-10-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems:theory
+  - math-by-8:quadratic-function:inequality-systems:theory-signs
+  hint:
+    text: Найди общий промежуток и проверь, входит ли в него правый конец.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems
+    type: integer-extrema
+  number: 195

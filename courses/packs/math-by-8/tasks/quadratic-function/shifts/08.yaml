@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Точка (2; 8) лежит на графике функции y = 0,5(x + 2)². Найди другую точку этого графика с той же ординатой.
+  html: |
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;\,8)</annotation></semantics></math> лежит на графике функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=0{,}5(x+2)^2</annotation></semantics></math>. Найди другую точку этого графика с той же ординатой.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        (−2; 8)
+    - id: 2
+      text: >-
+        (2; −8)
+    - id: 3
+      text: >-
+        (6; 8)
+    - id: 4
+      text: >-
+        (−6; 8)
+      correct: true
+    - id: 5
+      text: >-
+        (−4; 8)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: symmetry
+learning:
+  hint:
+    text: >-
+      Найди ось симметрии параболы. Точки графика с одной ординатой лежат по разные стороны от неё на равных расстояниях.
+explanation:
+  text: |
+    Запишем формулу в виде y = a(x − m)²:
+
+    x + 2 = x − (−2)
+
+    Значит, m = −2, и ось симметрии параболы — прямая x = −2.
+
+    Точки графика с одной ординатой симметричны относительно оси: они лежат на одной горизонтальной прямой по разные стороны от оси и на равных расстояниях от неё.
+
+    Расстояние от точки (2; 8) до оси:
+
+    2 − (−2) = 2 + 2 = 4
+
+    Отложим 4 единицы от оси в другую сторону, влево:
+
+    −2 − 4 = −6
+
+    Парабола y = 0,5(x + 2)² на клетчатой плоскости. Штриховой линией проведена ось симметрии x = −2. Отмечены точки (2; 8) и (−6; 8), их соединяет горизонтальный отрезок, обе его половины подписаны числом 4.
+
+    Ответ: Г. (−6; 8).
+
+    Проверка: 0,5 · (−6 + 2)² = 0,5 · (−4)² =
+
+    = 0,5 · 16 = 8
+  html: |
+    <p>Запишем формулу в виде <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=a(x-m)^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mo>=</mo><mi>x</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x+2=x-(-2)</annotation></semantics></math></p>
+    <p>Значит, <math><semantics><mrow><mi>m</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">m=-2</annotation></semantics></math>, и ось симметрии параболы — прямая <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math>.</p>
+    <p>Точки графика с одной ординатой симметричны относительно оси: они лежат на одной горизонтальной прямой по разные стороны от оси и на равных расстояниях от неё.</p>
+    <p>Расстояние от точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;\,8)</annotation></semantics></math> до оси:</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">2-(-2)=2+2=4</annotation></semantics></math></p>
+    <p>Отложим 4 единицы от оси в другую сторону, влево:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>−</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-2-4=-6</annotation></semantics></math></p>
+    <p><img src="images/shifts-08-solution.png" alt="Парабола y = 0,5(x + 2)² на клетчатой плоскости. Штриховой линией проведена ось симметрии x = −2. Отмечены точки (2; 8) и (−6; 8), их соединяет горизонтальный отрезок, обе его половины подписаны числом 4."></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-6;\,8)</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>0,5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0,5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">0{,}5\cdot(-6+2)^2=0{,}5\cdot(-4)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,5</mn><mo>⋅</mo><mn>16</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">=0{,}5\cdot16=8</annotation></semantics></math></p>
+  images:
+    - file: images/shifts-08-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 23
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'shift-symmetric-point'

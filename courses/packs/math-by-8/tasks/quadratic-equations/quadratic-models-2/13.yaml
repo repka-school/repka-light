@@ -1,0 +1,102 @@
+status: active
+question:
+  text: |
+    У прямоугольного коврика площадь 1240 см², а длина на 9 см больше ширины. Размеры трёх полок в миллиметрах:
+
+    Полка | Размеры, мм
+    первая | 410 × 305
+    вторая | 320 × 405
+    третья | 400 × 310
+
+    На каких полках коврик поместится целиком, если его стороны параллельны краям полки?
+  html: |-
+    <p>У прямоугольного коврика площадь 1240 см², а длина на 9 см больше ширины. Размеры трёх полок в миллиметрах:</p>
+    <table><tr><th>Полка</th><th>Размеры, мм</th></tr><tr><td>первая</td><td><math><semantics><mrow><mn>410</mn><mo>×</mo><mn>305</mn></mrow><annotation encoding="application/x-tex">410\times305</annotation></semantics></math></td></tr><tr><td>вторая</td><td><math><semantics><mrow><mn>320</mn><mo>×</mo><mn>405</mn></mrow><annotation encoding="application/x-tex">320\times405</annotation></semantics></math></td></tr><tr><td>третья</td><td><math><semantics><mrow><mn>400</mn><mo>×</mo><mn>310</mn></mrow><annotation encoding="application/x-tex">400\times310</annotation></semantics></math></td></tr></table>
+    <p>На каких полках коврик поместится целиком, если его стороны параллельны краям полки?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      Первая и третья
+  - id: 2
+    text: >-
+      Только третья
+  - id: 3
+    text: >-
+      Все три полки
+  - id: 4
+    text: >-
+      Только вторая
+  - id: 5
+    text: >-
+      Вторая и третья
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory
+  hint:
+    text: |-
+      Вырази длину коврика через ширину. Перед сравнением с полками переведи размеры в одни единицы.
+explanation:
+  text: |
+    Пусть x см — ширина коврика. Тогда его длина равна (x + 9) см.
+
+    По условию площадь равна 1240 см²: x(x + 9) = 1240
+
+    x² + 9x − 1240 = 0
+
+    D = 9² − 4 · 1 · (−1240) =
+
+    = 81 + 4960 = 5041 = 71²
+
+    x₁ = (−9 − 71)/2 = −40
+
+    x₂ = (−9 + 71)/2 = 31
+
+    Ширина положительна, поэтому x₁ не подходит. Коврик 31 см на 31 + 9 = 40 см, то есть 310 мм на 400 мм.
+
+    Стороны коврика параллельны краям полки, поэтому сравним 400 мм с длинной стороной полки, а 310 мм — с короткой:
+
+    Первая: 305 < 310, не помещается.
+
+    Вторая: 405 > 400, 320 > 310, помещается.
+
+    Третья: 400 = 400, 310 = 310, помещается вплотную.
+
+    Ответ: Д. Вторая и третья.
+
+    Проверка: 31 · 40 = 1240 см², 40 − 31 = 9 см.
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — ширина коврика. Тогда его длина равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x+9)</annotation></semantics></math> см.</p>
+    <p>По условию площадь равна 1240 см²: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1240</mn></mrow><annotation encoding="application/x-tex">x(x+9)=1240</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><mi>x</mi><mo>−</mo><mn>1240</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+9x-1240=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>9</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1240</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=9^2-4\cdot1\cdot(-1240)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>81</mn><mo>+</mo><mn>4960</mn><mo>=</mo><mn>5041</mn><mo>=</mo><msup><mn>71</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=81+4960=5041=71^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>9</mn><mo>−</mo><mn>71</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-9-71}{2}=-40</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>9</mn><mo>+</mo><mn>71</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-9+71}{2}=31</annotation></semantics></math></p>
+    <p>Ширина положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Коврик 31 см на <math><semantics><mrow><mn>31</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">31+9=40</annotation></semantics></math> см, то есть 310 мм на 400 мм.</p>
+    <p>Стороны коврика параллельны краям полки, поэтому сравним 400 мм с длинной стороной полки, а 310 мм — с короткой:</p>
+    <p>Первая: <math><semantics><mrow><mn>305</mn><mo>&lt;</mo><mn>310</mn></mrow><annotation encoding="application/x-tex">305&lt;310</annotation></semantics></math>, не помещается.</p>
+    <p>Вторая: <math><semantics><mrow><mn>405</mn><mo>&gt;</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">405&gt;400</annotation></semantics></math>, <math><semantics><mrow><mn>320</mn><mo>&gt;</mo><mn>310</mn></mrow><annotation encoding="application/x-tex">320&gt;310</annotation></semantics></math>, помещается.</p>
+    <p>Третья: <math><semantics><mrow><mn>400</mn><mo>=</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">400=400</annotation></semantics></math>, <math><semantics><mrow><mn>310</mn><mo>=</mo><mn>310</mn></mrow><annotation encoding="application/x-tex">310=310</annotation></semantics></math>, помещается вплотную.</p>
+    <p>Ответ: Д. Вторая и третья.</p>
+    <p>Проверка: <math><semantics><mrow><mn>31</mn><mo>⋅</mo><mn>40</mn><mo>=</mo><mn>1240</mn></mrow><annotation encoding="application/x-tex">31\cdot40=1240</annotation></semantics></math> см², <math><semantics><mrow><mn>40</mn><mo>−</mo><mn>31</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">40-31=9</annotation></semantics></math> см.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: rectangle-fit
+  number: 137

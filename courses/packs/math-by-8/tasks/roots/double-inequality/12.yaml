@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Найди все x, при которых значение функции y = 0,8x − 1,7 принадлежит отрезку [−5,3; 4,7].
+  html: |
+    <p>Найди все <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, при которых значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,8</mn><mi>x</mi><mo>−</mo><mn>1,7</mn></mrow><annotation encoding="application/x-tex">y=0{,}8x-1{,}7</annotation></semantics></math> принадлежит отрезку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>5,3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>4,7</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-5{,}3;\,4{,}7]</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−4,5; 8)
+  - id: 2
+    text: >-
+      [−4,5; 8]
+    correct: true
+  - id: 3
+    text: >-
+      [−3,6; 6,4]
+  - id: 4
+    text: >-
+      [−5,3; 4,7]
+  - id: 5
+    text: >-
+      [−45; 80]
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Запиши ограничения на значение функции одним двойным неравенством.
+  theory:
+  - math-by-8:roots:double-inequality:theory-range
+  - math-by-8:roots:double-inequality:theory
+explanation:
+  text: |
+    Оба конца отрезка входят в него.
+
+    −5,3 ≤ 0,8x − 1,7 ≤ 4,7
+
+    −5,3 + 1,7 ≤ 0,8x ≤ 4,7 + 1,7
+
+    −3,6 ≤ 0,8x ≤ 6,4
+
+    Делим на положительное число 0,8.
+
+    −3,6 : 0,8 ≤ x ≤ 6,4 : 0,8
+
+    −4,5 ≤ x ≤ 8
+
+    На оси x заштрихован отрезок от −4,5 до 8. Обе граничные точки закрашены.
+
+    Ответ: Б. [−4,5; 8].
+
+    Проверка: при x = −4,5 имеем y = 0,8 · (−4,5) − 1,7 = −3,6 − 1,7 = −5,3. При x = 8 имеем y = 0,8 · 8 − 1,7 = 6,4 − 1,7 = 4,7. Оба значения принадлежат заданному отрезку.
+  html: |
+    <p>Оба конца отрезка входят в него.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5,3</mn><mo>≤</mo><mn>0,8</mn><mi>x</mi><mo>−</mo><mn>1,7</mn><mo>≤</mo><mn>4,7</mn></mrow><annotation encoding="application/x-tex">-5{,}3\le0{,}8x-1{,}7\le4{,}7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5,3</mn><mo>+</mo><mn>1,7</mn><mo>≤</mo><mn>0,8</mn><mi>x</mi><mo>≤</mo><mn>4,7</mn><mo>+</mo><mn>1,7</mn></mrow><annotation encoding="application/x-tex">-5{,}3+1{,}7\le0{,}8x\le4{,}7+1{,}7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,6</mn><mo>≤</mo><mn>0,8</mn><mi>x</mi><mo>≤</mo><mn>6,4</mn></mrow><annotation encoding="application/x-tex">-3{,}6\le0{,}8x\le6{,}4</annotation></semantics></math></p>
+    <p>Делим на положительное число <math><semantics><mn>0,8</mn><annotation encoding="application/x-tex">0{,}8</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,6</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>0,8</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>6,4</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>0,8</mn></mrow><annotation encoding="application/x-tex">-3{,}6:0{,}8\le x\le6{,}4:0{,}8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-4{,}5\le x\le8</annotation></semantics></math></p>
+    <p><img src="images/double-inequality-12-solution.png" alt="На оси x заштрихован отрезок от −4,5 до 8. Обе граничные точки закрашены."></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>8</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-4{,}5;\,8]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">x=-4{,}5</annotation></semantics></math> имеем <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,8</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>1,7</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,6</mn><mo>−</mo><mn>1,7</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5,3</mn></mrow><annotation encoding="application/x-tex">y=0{,}8\cdot(-4{,}5)-1{,}7=-3{,}6-1{,}7=-5{,}3</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=8</annotation></semantics></math> имеем <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,8</mn><mo>⋅</mo><mn>8</mn><mo>−</mo><mn>1,7</mn><mo>=</mo><mn>6,4</mn><mo>−</mo><mn>1,7</mn><mo>=</mo><mn>4,7</mn></mrow><annotation encoding="application/x-tex">y=0{,}8\cdot8-1{,}7=6{,}4-1{,}7=4{,}7</annotation></semantics></math>. Оба значения принадлежат заданному отрезку.</p>
+  images:
+  - file: images/double-inequality-12-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 332
+  extra:
+    topic: roots
+    lesson: double-inequality
+    type: value-in-range

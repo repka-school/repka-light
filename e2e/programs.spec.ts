@@ -1,9 +1,5 @@
-// The programs: a list of its own beside the course list, and a page for each
-// program with its topics. A program is a plan, so there is nothing to solve:
-// the tests read the built program files, as the page does, and check that
-// the page shows what they hold.
-import type { Program } from "../src/content/types";
-import { expect, heading, test } from "./support";
+import type { Lesson, Program } from "../src/content/types";
+import { expect, feedback, goToCard, heading, isQuestion, solve, test } from "./support";
 
 test("the switch leads from the courses to the programs, and a program's card to its page", async ({ page, site, baseURL }) => {
   test.skip(site.index.programs.length === 0, "no program is published");
@@ -21,11 +17,36 @@ test("the switch leads from the courses to the programs, and a program's card to
   await expect(page).toHaveURL(`${baseURL}program/${program.slug}`);
   await expect(heading(page)).toHaveText(program.title);
   await expect(heading(page)).toBeFocused();
-  await page.locator("#program-to-courses").click();
-  await expect(page).toHaveURL(`${baseURL}courses`);
-  await page.locator("#switch-programs").click();
+  await page.goBack();
   await page.locator("#switch-courses").click();
   await expect(heading(page)).toHaveText("Все курсы");
+});
+
+test("the grade 8 program opens a playable lesson and lists its topic courses", async ({ page, site, baseURL }) => {
+  const slug = "math-by-8";
+  const courses = site.index.courses.filter((c) => c.slug.startsWith(slug + "-"));
+  const count = courses.reduce((sum, course) => sum + course.lessons, 0);
+  expect(count).toBeGreaterThan(0);
+  await page.goto("programs");
+  const card = page.locator(`[data-program="${slug}"]`);
+  await expect(card.locator(".program-card-note")).toContainText(String(count));
+  await card.locator("a.course-title").click();
+  await expect(page.locator(".course-next-title")).toContainText(String(count));
+  await expect(page.getByText("Уроков пока нет")).toHaveCount(0);
+  for (const course of courses) {
+    const row = page.locator(`[data-topic="${course.slug.slice(slug.length + 1)}"]`);
+    await row.locator("summary").click();
+    await expect(row.getByRole("link")).toHaveAttribute("href", new URL(`course/${course.slug}`, baseURL).pathname);
+  }
+  await page.locator(".course-next a").click();
+  const lesson: Lesson = await (await page.request.get("content/lessons/math-by-8-roots/square-root.json")).json();
+  await expect(page.locator(".lesson-title-line")).toHaveText(lesson.title);
+  const index = lesson.cards.findIndex(isQuestion);
+  const question = lesson.cards[index];
+  if (!isQuestion(question)) throw new Error("the first grade 8 lesson needs a question");
+  await goToCard(page, lesson, index);
+  await solve(page, question, "first");
+  await expect(feedback(page)).toContainText("Верно");
 });
 
 test("a program shows its topics in order, and a topic opens to the points it covers", async ({ page, site }) => {

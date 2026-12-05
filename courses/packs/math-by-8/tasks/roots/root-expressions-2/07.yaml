@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Найди значение выражения (5 + √14)² − 5√56.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>+</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>5</mn><msqrt><mn>56</mn></msqrt></mrow><annotation encoding="application/x-tex">(5+\sqrt{14})^2-5\sqrt{56}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        39 − 10√14
+    - id: 2
+      text: >-
+        19
+    - id: 3
+      text: >-
+        39 + 5√14
+    - id: 4
+      text: >-
+        39
+      correct: true
+    - id: 5
+      text: >-
+        221
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-2:theory-combined
+  hint:
+    text: >-
+      Раскрой квадрат суммы и найди квадратный множитель под вторым корнем.
+explanation:
+  text: |
+    Раскроем квадрат суммы.
+
+    (5 + √14)² = 5² + 2 · 5√14 + 14 =
+
+    = 25 + 10√14 + 14 = 39 + 10√14
+
+    Приведём корни к одному виду.
+
+    √56 = √(4 · 14) = 2√14
+
+    39 + 10√14 − 5 · 2√14 =
+
+    = 39 + 10√14 − 10√14 = 39
+
+    Ответ: Г. 39.
+  html: |
+    <p>Раскроем квадрат суммы.</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>+</mo><msqrt><mn>14</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>5</mn><msqrt><mn>14</mn></msqrt><mo>+</mo><mn>14</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">(5+\sqrt{14})^2=5^2+2\cdot5\sqrt{14}+14=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>25</mn><mo>+</mo><mn>10</mn><msqrt><mn>14</mn></msqrt><mo>+</mo><mn>14</mn><mo>=</mo><mn>39</mn><mo>+</mo><mn>10</mn><msqrt><mn>14</mn></msqrt></mrow><annotation encoding="application/x-tex">=25+10\sqrt{14}+14=39+10\sqrt{14}</annotation></semantics></math></p>
+    <p>Приведём корни к одному виду.</p>
+    <p><math><semantics><mrow><msqrt><mn>56</mn></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>14</mn></mrow></msqrt><mo>=</mo><mn>2</mn><msqrt><mn>14</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{56}=\sqrt{4\cdot14}=2\sqrt{14}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>39</mn><mo>+</mo><mn>10</mn><msqrt><mn>14</mn></msqrt><mo>−</mo><mn>5</mn><mo>⋅</mo><mn>2</mn><msqrt><mn>14</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">39+10\sqrt{14}-5\cdot2\sqrt{14}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>39</mn><mo>+</mo><mn>10</mn><msqrt><mn>14</mn></msqrt><mo>−</mo><mn>10</mn><msqrt><mn>14</mn></msqrt><mo>=</mo><mn>39</mn></mrow><annotation encoding="application/x-tex">=39+10\sqrt{14}-10\sqrt{14}=39</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mn>39</mn><annotation encoding="application/x-tex">39</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 176
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+    type: 'fsu-combined'

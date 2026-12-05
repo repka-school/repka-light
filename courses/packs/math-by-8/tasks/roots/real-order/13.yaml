@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Известно, что 5,2 < √28 < 5,3 и 6,8 < √47 < 6,9. Какие границы для s = 2√28 + 5√47 получатся при почленном сложении оценок слагаемых?
+  html: <p>Известно, что <math><semantics><mrow><mn>5,2</mn><mo>&lt;</mo><msqrt><mn>28</mn></msqrt><mo>&lt;</mo><mn>5,3</mn></mrow><annotation encoding="application/x-tex">5{,}2&lt;\sqrt{28}&lt;5{,}3</annotation></semantics></math> и <math><semantics><mrow><mn>6,8</mn><mo>&lt;</mo><msqrt><mn>47</mn></msqrt><mo>&lt;</mo><mn>6,9</mn></mrow><annotation encoding="application/x-tex">6{,}8&lt;\sqrt{47}&lt;6{,}9</annotation></semantics></math>. Какие границы для <math><semantics><mrow><mi>s</mi><mo>=</mo><mn>2</mn><msqrt><mn>28</mn></msqrt><mo>+</mo><mn>5</mn><msqrt><mn>47</mn></msqrt></mrow><annotation encoding="application/x-tex">s=2\sqrt{28}+5\sqrt{47}</annotation></semantics></math> получатся при почленном сложении оценок слагаемых?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: 39,6 < s < 40,3
+  - id: 2
+    text: 39,2 < s < 39,8
+  - id: 3
+    text: 12,0 < s < 12,2
+  - id: 4
+    text: 24,0 < s < 24,4
+  - id: 5
+    text: 44,4 < s < 45,1
+    correct: true
+explanation:
+  text: |
+    Умножим все части первой оценки на 2, а второй — на 5. При умножении на положительное число порядок сохраняется.
+
+    10,4 < 2√28 < 10,6
+
+    34 < 5√47 < 34,5
+
+    10,4 + 34 < s < 10,6 + 34,5
+
+    44,4 < s < 45,1
+
+    Ответ: Д. 44,4 < s < 45,1.
+  html: '<p>Умножим все части первой оценки на <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, а второй — на <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>. При умножении на положительное число порядок сохраняется.</p>
+
+    <p><math><semantics><mrow><mn>10,4</mn><mo>&lt;</mo><mn>2</mn><msqrt><mn>28</mn></msqrt><mo>&lt;</mo><mn>10,6</mn></mrow><annotation encoding="application/x-tex">10{,}4&lt;2\sqrt{28}&lt;10{,}6</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>34</mn><mo>&lt;</mo><mn>5</mn><msqrt><mn>47</mn></msqrt><mo>&lt;</mo><mn>34,5</mn></mrow><annotation encoding="application/x-tex">34&lt;5\sqrt{47}&lt;34{,}5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>10,4</mn><mo>+</mo><mn>34</mn><mo>&lt;</mo><mi>s</mi><mo>&lt;</mo><mn>10,6</mn><mo>+</mo><mn>34,5</mn></mrow><annotation encoding="application/x-tex">10{,}4+34&lt;s&lt;10{,}6+34{,}5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>44,4</mn><mo>&lt;</mo><mi>s</mi><mo>&lt;</mo><mn>45,1</mn></mrow><annotation encoding="application/x-tex">44{,}4&lt;s&lt;45{,}1</annotation></semantics></math></p>
+
+    <p>Ответ: Д. <math><semantics><mrow><mn>44,4</mn><mo>&lt;</mo><mi>s</mi><mo>&lt;</mo><mn>45,1</mn></mrow><annotation encoding="application/x-tex">44{,}4&lt;s&lt;45{,}1</annotation></semantics></math>.</p>'
+difficulty: medium
+points: 2
+classification:
+- subject: math
+  concept: inequalities
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:roots:real-order:theory-decimals
+  hint:
+    text: Найди сначала границы каждого слагаемого с учётом его коэффициента.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: real-order
+    type: estimate-expression
+  number: 235

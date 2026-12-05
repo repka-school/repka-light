@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Выбери все целые числа, которые лежат строго между −√7 и √2.
+  html: <p>Выбери все целые числа, которые лежат строго между <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{7}</annotation></semantics></math> и <math><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: −3
+  - id: 2
+    text: −2
+    correct: true
+  - id: 3
+    text: −1
+    correct: true
+  - id: 4
+    text: '0'
+    correct: true
+  - id: 5
+    text: '1'
+    correct: true
+explanation:
+  text: |
+    Сравним подкоренные числа с ближайшими полными квадратами.
+
+    2² < 7 < 3², поэтому −3 < −√7 < −2.
+
+    1² < 2 < 2², поэтому 1 < √2 < 2.
+
+    На оси пустыми кружками отмечены −√7 и √2. Между ними выделены целые точки −2, −1, 0 и 1.
+
+    Число −3 левее обеих границ. Числа −2, −1, 0 и 1 лежат внутри.
+
+    Ответ: Б, В, Г, Д. −2; −1; 0; 1.
+  html: '<p>Сравним подкоренные числа с ближайшими полными квадратами.</p>
+
+    <p><math><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>&lt;</mo><mn>7</mn><mo>&lt;</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">2^2&lt;7&lt;3^2</annotation></semantics></math>, поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-3&lt;-\sqrt{7}&lt;-2</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><msup><mn>1</mn><mn>2</mn></msup><mo>&lt;</mo><mn>2</mn><mo>&lt;</mo><msup><mn>2</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1^2&lt;2&lt;2^2</annotation></semantics></math>, поэтому <math><semantics><mrow><mn>1</mn><mo>&lt;</mo><msqrt><mn>2</mn></msqrt><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">1&lt;\sqrt{2}&lt;2</annotation></semantics></math>.</p>
+
+    <p><img src="images/real-order-signed-solution.png" alt="На оси пустыми кружками отмечены −√7 и √2. Между ними выделены целые точки −2, −1, 0 и 1."></p>
+
+    <p>Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> левее обеих границ. Числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>, <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> и <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> лежат внутри.</p>
+
+    <p>Ответ: Б, В, Г, Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>; <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>; <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>; <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>.</p>'
+  images:
+  - file: images/real-order-signed-solution.png
+difficulty: medium
+points: 2
+classification:
+- subject: math
+  concept: square-roots
+- subject: math
+  concept: real-numbers
+learning:
+  theory:
+  - math-by-8:roots:real-order:theory
+  hint:
+    text: |
+      Найди соседние целые для √7 и √2. Где тогда окажется −√7?
+    html: <p>Найди соседние целые для <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7}</annotation></semantics></math> и <math><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math>. Где тогда окажется <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{7}</annotation></semantics></math>?</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: real-order
+    type: integers-between-roots
+  number: 231

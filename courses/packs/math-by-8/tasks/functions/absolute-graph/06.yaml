@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Сколько различных значений x дают ординату y = 0 на графике y = |x|?
+  html: |
+    <p>Сколько различных значений <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> дают ординату <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math> на графике <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Одно
+    correct: true
+  - id: 2
+    text: Ни одного
+  - id: 3
+    text: Два
+  - id: 4
+    text: Три
+  - id: 5
+    text: Бесконечно много
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: absolute-value
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory
+  hint:
+    text: Может ли отметка, отличная от нуля, находиться на нулевом расстоянии от него?
+explanation:
+  text: |
+    Если x ≠ 0, то расстояние от отметки x до нуля положительно. Нужную ординату даёт только x = 0: |0| = 0.
+
+    Оба луча встречают ось абсцисс в своей общей вершине (0; 0). Поэтому аргумент у них здесь один.
+
+    Отмечена общая вершина двух лучей в начале координат. Других точек графика на горизонтальной оси нет.
+
+    Ответ: А. Одно.
+  html: |
+    <p>Если <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne 0</annotation></semantics></math>, то расстояние от отметки <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> до нуля положительно. Нужную ординату даёт только <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>: <math><semantics><mrow><mi>|</mi><mn>0</mn><mi>|</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">|0|=0</annotation></semantics></math>.</p>
+    <p>Оба луча встречают ось абсцисс в своей общей вершине <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;0)</annotation></semantics></math>. Поэтому аргумент у них здесь один.</p>
+    <p><img src="images/absolute-graph-06-solution.png" alt="Отмечена общая вершина двух лучей в начале координат. Других точек графика на горизонтальной оси нет."></p>
+    <p>Ответ: А. Одно.</p>
+  images:
+  - file: images/absolute-graph-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-preimage-count
+  number: 81

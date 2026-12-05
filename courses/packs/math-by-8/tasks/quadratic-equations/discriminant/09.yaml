@@ -1,0 +1,100 @@
+status: active
+question:
+  text: |
+    Дано уравнение
+
+    (m − 7)x² − 3(m − 7)x + 27 = 0
+
+    При каких значениях параметра m оно имеет ровно один корень?
+  html: |
+    <p>Дано уравнение</p>
+    <p><math display="block"><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>27</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(m-7)x^2-3(m-7)x+27=0</annotation></semantics></math></p>
+    <p>При каких значениях параметра <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> оно имеет ровно один корень?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        12
+    - id: 2
+      text: >-
+        19
+      correct: true
+    - id: 3
+      text: >-
+        −5
+    - id: 4
+      text: >-
+        7
+    - id: 5
+      text: >-
+        7; 19
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:discriminant:theory-parameter
+  hint:
+    text: >-
+      Подставь в исходное уравнение значение параметра, при котором исчезает член с x².
+    html: |
+      <p>Подставь в исходное уравнение значение параметра, при котором исчезает член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Коэффициент при x² обращается в нуль при m = 7, поэтому этот случай рассмотрим отдельно.
+
+    При m = 7 исчезают оба члена с x, а свободный член 27 остаётся. Левая часть равна 27 при любом x и не обращается в нуль, поэтому корней нет.
+
+    При m ≠ 7 уравнение квадратное:
+
+    a = m − 7, b = −3(m − 7), c = 27
+
+    D = b² − 4ac =
+
+    = (−3(m − 7))² − 4 · (m − 7) · 27 =
+
+    = 9(m − 7)² − 108(m − 7)
+
+    Вынесем за скобки общий множитель 9(m − 7):
+
+    D = 9(m − 7)(m − 7 − 12) =
+
+    = 9(m − 7)(m − 19)
+
+    Ровно один корень, когда D = 0. При m ≠ 7 множитель 9(m − 7) не равен нулю, поэтому:
+
+    m − 19 = 0
+
+    m = 19
+
+    Ответ: Б. 19.
+
+    Проверка: при m = 19 уравнение 12x² − 36x + 27 = 0 имеет D = (−36)² − 4 · 12 · 27 = 1296 − 1296 = 0.
+  html: |
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> обращается в нуль при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">m=7</annotation></semantics></math>, поэтому этот случай рассмотрим отдельно.</p>
+    <p>При <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">m=7</annotation></semantics></math> исчезают оба члена с <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, а свободный член 27 остаётся. Левая часть равна 27 при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и не обращается в нуль, поэтому корней нет.</p>
+    <p>При <math><semantics><mrow><mi>m</mi><mo>≠</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">m\ne7</annotation></semantics></math> уравнение квадратное:</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">a=m-7,\ b=-3(m-7),\ c=27</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>27</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=(-3(m-7))^2-4\cdot(m-7)\cdot27=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>108</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=9(m-7)^2-108(m-7)</annotation></semantics></math></p>
+    <p>Вынесем за скобки общий множитель <math><semantics><mrow><mn>9</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">9(m-7)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><mn>9</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo>−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=9(m-7)(m-7-12)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>19</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=9(m-7)(m-19)</annotation></semantics></math></p>
+    <p>Ровно один корень, когда <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>. При <math><semantics><mrow><mi>m</mi><mo>≠</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">m\ne7</annotation></semantics></math> множитель <math><semantics><mrow><mn>9</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">9(m-7)</annotation></semantics></math> не равен нулю, поэтому:</p>
+    <p><math><semantics><mrow><mi>m</mi><mo>−</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m-19=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>m</mi><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">m=19</annotation></semantics></math></p>
+    <p>Ответ: Б. 19.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">m=19</annotation></semantics></math> уравнение <math><semantics><mrow><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>36</mn><mi>x</mi><mo>+</mo><mn>27</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">12x^2-36x+27=0</annotation></semantics></math> имеет <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>36</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>12</mn><mo>⋅</mo><mn>27</mn><mo>=</mo><mn>1296</mn><mo>−</mo><mn>1296</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=(-36)^2-4\cdot12\cdot27=1296-1296=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 37
+  extra:
+    topic: quadratic-equations
+    lesson: discriminant
+    type: parameter-single

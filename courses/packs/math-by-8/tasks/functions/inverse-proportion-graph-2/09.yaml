@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Аквариум имеет форму прямоугольного параллелепипеда. В него налили 72 л воды. Площадь дна аквариума S дм², высота слоя воды h см. Какая формула выражает h через S?
+  html: |
+    <p>Аквариум имеет форму прямоугольного параллелепипеда. В него налили 72 л воды. Площадь дна аквариума <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> дм², высота слоя воды <math><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> см. Какая формула выражает <math><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> через <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        h = 72/S
+    - id: 2
+      text: >-
+        h = 720S
+    - id: 3
+      text: >-
+        h = 720/S
+      correct: true
+    - id: 4
+      text: >-
+        h = 720 − S
+    - id: 5
+      text: >-
+        h = S/720
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: word-problems
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory-line
+  hint:
+    text: >-
+      Один литр равен одному кубическому дециметру. Чтобы найти высоту в дециметрах, раздели объём в кубических дециметрах на площадь дна в квадратных дециметрах.
+explanation:
+  text: |
+    Объём слоя воды равен площади дна, умноженной на высоту слоя. Площадь дна дана в квадратных дециметрах. Чтобы получить объём в кубических дециметрах, выразим высоту в дециметрах.
+
+    Объём воды 72 л = 72 дм³. Высота слоя h см равна h/10 дм.
+
+    S · (h/10) = 72
+
+    Умножим обе части на 10: S · h = 720
+
+    h = 720/S
+
+    Ответ: В. h = 720/S.
+
+    Проверка: при площади дна 24 дм² формула даёт h = 720/24 = 30. Слой воды 30 см = 3 дм, его объём 24 · 3 = 72 дм³, то есть 72 л.
+  html: |
+    <p>Объём слоя воды равен площади дна, умноженной на высоту слоя. Площадь дна дана в квадратных дециметрах. Чтобы получить объём в кубических дециметрах, выразим высоту в дециметрах.</p>
+    <p>Объём воды 72 л = 72 дм³. Высота слоя <math><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> см равна <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>h</mi><mn>10</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{h}{10}</annotation></semantics></math> дм.</p>
+    <p><math><semantics><mrow><mi>S</mi><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>h</mi><mn>10</mn></mfrac></mstyle><mo>=</mo><mn>72</mn></mrow><annotation encoding="application/x-tex">S\cdot\dfrac{h}{10}=72</annotation></semantics></math></p>
+    <p>Умножим обе части на 10: <math><semantics><mrow><mi>S</mi><mo>⋅</mo><mi>h</mi><mo>=</mo><mn>720</mn></mrow><annotation encoding="application/x-tex">S\cdot h=720</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>h</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>720</mn><mi>S</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">h=\dfrac{720}{S}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>h</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>720</mn><mi>S</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">h=\dfrac{720}{S}</annotation></semantics></math>.</p>
+    <p>Проверка: при площади дна 24 дм² формула даёт <math><semantics><mrow><mi>h</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>720</mn><mn>24</mn></mfrac></mstyle><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">h=\dfrac{720}{24}=30</annotation></semantics></math>. Слой воды 30 см = 3 дм, его объём <math><semantics><mrow><mn>24</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>72</mn></mrow><annotation encoding="application/x-tex">24\cdot3=72</annotation></semantics></math> дм³, то есть 72 л.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 25
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'model-formula'

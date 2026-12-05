@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Упрости выражение (2√11 − 3)(√11 + 6).
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(2\sqrt{11}-3)(\sqrt{11}+6)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        4 + 15√11
+    - id: 2
+      text: >-
+        40 + 9√11
+    - id: 3
+      text: >-
+        4 + 9√11
+      correct: true
+    - id: 4
+      text: >-
+        4 + 12√11
+    - id: 5
+      text: >-
+        4 + 3√11
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: algebraic-expressions
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-2:theory
+  hint:
+    text: >-
+      Умножь каждый член первой скобки на оба члена второй.
+explanation:
+  text: |
+    Раскроем скобки по распределительному закону:
+
+    (2√11 − 3)(√11 + 6) =
+
+    = 2√11(√11 + 6) − 3(√11 + 6) =
+
+    = 2(√11)² + 12√11 − 3√11 − 3 · 6 =
+
+    = 22 + 12√11 − 3√11 − 18 =
+
+    = (22 − 18) + (12 − 3)√11 = 4 + 9√11
+
+    Ответ: В. 4 + 9√11.
+  html: |
+    <p>Раскроем скобки по распределительному закону:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(2\sqrt{11}-3)(\sqrt{11}+6)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><msqrt><mn>11</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=2\sqrt{11}(\sqrt{11}+6)-3(\sqrt{11}+6)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>12</mn><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>3</mn><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>3</mn><mo>⋅</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=2(\sqrt{11})^2+12\sqrt{11}-3\sqrt{11}-3\cdot6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>22</mn><mo>+</mo><mn>12</mn><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>3</mn><msqrt><mn>11</mn></msqrt><mo>−</mo><mn>18</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=22+12\sqrt{11}-3\sqrt{11}-18=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>22</mn><mo>−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>12</mn><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>11</mn></msqrt><mo>=</mo><mn>4</mn><mo>+</mo><mn>9</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">=(22-18)+(12-3)\sqrt{11}=4+9\sqrt{11}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mn>4</mn><mo>+</mo><mn>9</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">4+9\sqrt{11}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 174
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+    type: 'multiply-binomials'

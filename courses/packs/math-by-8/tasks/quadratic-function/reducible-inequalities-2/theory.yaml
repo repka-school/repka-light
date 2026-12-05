@@ -1,0 +1,81 @@
+kind: theory
+status: active
+question:
+  text: |
+    Какие целые числа подходят для неравенства (x − 14)²/6 < 2/3? Например, при x = 14 слева 0, а справа положительная дробь. Чтобы найти все такие числа, сначала определим границы решения.
+
+    При умножении обеих частей неравенства на положительное число знак сохраняется. Если взять общий знаменатель, дроби сократятся. Для знаменателей 6 и 3 подойдёт число 6.
+
+    Умножим обе части на 6:
+
+    (x − 14)² < 4
+
+    (x − 14)² − 2² < 0
+
+    По формуле разности квадратов:
+
+    (x − 14 − 2)(x − 14 + 2) < 0
+
+    (x − 16)(x − 12) < 0
+
+    Между 12 и 16 множители имеют разные знаки. Вне этого интервала знаки совпадают. На его концах произведение равно нулю.
+
+    На прямой выделен интервал от 12 до 16 с пустыми концами. Внутри отмечены целые числа 13, 14 и 15.
+
+    Целые решения: 13, 14 и 15.
+
+    Чтобы решить неравенство с числовыми знаменателями:
+
+    1) Умножь каждое слагаемое на положительный общий знаменатель.
+
+    2) Примени формулы сокращённого умножения или раскрой скобки. Собери слагаемые в одной части.
+
+    3) Найди нули полученного выражения. Отметь их на прямой и выбери промежутки, где у выражения нужный знак. Если требуются целые числа, отметь их на прямой.
+
+    Обрати внимание: при x = 12 и x = 16 левая часть исходного неравенства равна 4/6 = 2/3. Строгий знак исключает обе границы.
+
+    Запомни: сначала найди все решения неравенства, затем выбери из них целые.
+  html: '<p>Какие целые числа подходят для неравенства <math><semantics><mrow><mfrac><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mn>6</mn></mfrac><mo>&lt;</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{(x-14)^2}{6}&lt;\frac{2}{3}</annotation></semantics></math>? Например, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x=14</annotation></semantics></math> слева <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>, а справа положительная дробь. Чтобы найти все такие числа, сначала определим границы решения.</p>
+
+    <p>При умножении обеих частей неравенства на положительное число знак сохраняется. Если взять общий знаменатель, дроби сократятся. Для знаменателей <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> и <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> подойдёт число <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+
+    <p>Умножим обе части на <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>:</p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(x-14)^2&lt;4</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mn>2</mn><mn>2</mn></msup><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-14)^2-2^2&lt;0</annotation></semantics></math></p>
+
+    <p>По формуле разности квадратов:</p>
+
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>14</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>14</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-14-2)(x-14+2)&lt;0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(x-16)(x-12)&lt;0</annotation></semantics></math></p>
+
+    <p>Между <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> и <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> множители имеют разные знаки. Вне этого интервала знаки совпадают. На его концах произведение равно нулю.</p>
+
+    <p><img src="images/reducible-inequalities-2-theory-question.png" alt="На прямой выделен интервал от 12 до 16 с пустыми концами. Внутри отмечены целые числа 13, 14 и 15."></p>
+
+    <p>Целые решения: <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>, <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> и <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>.</p>
+
+    <p>Чтобы решить неравенство с числовыми знаменателями:</p>
+
+    <p>1) Умножь каждое слагаемое на положительный общий знаменатель.</p>
+
+    <p>2) Примени формулы сокращённого умножения или раскрой скобки. Собери слагаемые в одной части.</p>
+
+    <p>3) Найди нули полученного выражения. Отметь их на прямой и выбери промежутки, где у выражения нужный знак. Если требуются целые числа, отметь их на прямой.</p>
+
+    <p>Обрати внимание: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x=12</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x=16</annotation></semantics></math> левая часть исходного неравенства равна <math><semantics><mrow><mfrac><mn>4</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{4}{6}=\frac{2}{3}</annotation></semantics></math>. Строгий знак исключает обе границы.</p>
+
+    <p>Запомни: сначала найди все решения неравенства, затем выбери из них целые.</p>'
+  images:
+  - file: images/reducible-inequalities-2-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+learning:
+  title: Как упростить обе части сравнения
+  subject: math

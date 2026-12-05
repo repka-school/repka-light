@@ -1,0 +1,86 @@
+status: active
+question:
+  text: |
+    Точки K, L, M, N — середины сторон прямоугольника ABCD. Площадь прямоугольника 72 см². Найди площадь четырёхугольника KLMN.
+
+    Прямоугольник ABCD. Точки K, L, M, N — середины сторон AB, BC, CD, DA: половины сторон AB и CD отмечены одним штрихом, половины сторон BC и DA — двумя. Четырёхугольник KLMN закрашен.
+  html: |
+    <p>Точки <math><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>, <math><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>, <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>, <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> — середины сторон прямоугольника <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math>. Площадь прямоугольника 72 см². Найди площадь четырёхугольника <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math>.</p>
+    <p><img src="images/area-basics-06-question.png" alt="Прямоугольник ABCD. Точки K, L, M, N — середины сторон AB, BC, CD, DA: половины сторон AB и CD отмечены одним штрихом, половины сторон BC и DA — двумя. Четырёхугольник KLMN закрашен."></p>
+  images:
+    - file: images/area-basics-06-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        36 см²
+      correct: true
+    - id: 2
+      text: >-
+        18 см²
+    - id: 3
+      text: >-
+        54 см²
+    - id: 4
+      text: >-
+        9 см²
+    - id: 5
+      text: >-
+        72 см²
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: equal-area-figures
+  - subject: math
+    concept: quadrilaterals-polygons
+learning:
+  hint:
+    text: >-
+      Соедини середины противоположных сторон прямоугольника. Сравни треугольники внутри четырёхугольника с треугольниками в углах прямоугольника.
+  theory:
+    - math-by-8:areas:area-basics:theory
+explanation:
+  text: |
+    Проведём отрезки KM и LN. Они делят прямоугольник ABCD на четыре прямоугольника с одинаковыми сторонами: половиной AB и половиной BC. Такие прямоугольники равны.
+
+    Тот же прямоугольник ABCD с четырёхугольником KLMN. Штриховые отрезки KM и LN делят ABCD на четыре прямоугольника. В каждом из них треугольник внутри KLMN и треугольник в углу ABCD подписаны одной цифрой: 1, 2, 3 и 4.
+
+    Каждая сторона KLMN — диагональ одного из малых прямоугольников. Диагональ делит прямоугольник на два треугольника, равных по трём сторонам: противоположные стороны прямоугольника равны, а диагональ общая.
+
+    В каждом малом прямоугольнике один треугольник лежит внутри KLMN, а равный ему — в углу ABCD. Равные фигуры имеют равные площади. Обозначим S площадь KLMN в см²: она равна сумме площадей четырёх внутренних треугольников, поэтому четыре угловых треугольника вместе тоже имеют площадь S.
+
+    Четырёхугольник KLMN и угловые треугольники вместе составляют прямоугольник ABCD, а площадь фигуры равна сумме площадей её частей:
+
+    S_(ABCD) = S + S = 2S
+
+    Площадь ABCD равна 72 см²:
+
+    2S = 72
+
+    S = 72 : 2 = 36
+
+    Ответ: А. 36 см².
+  html: |
+    <p>Проведём отрезки <math><semantics><mrow><mi>K</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">KM</annotation></semantics></math> и <math><semantics><mrow><mi>L</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">LN</annotation></semantics></math>. Они делят прямоугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> на четыре прямоугольника с одинаковыми сторонами: половиной <math><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> и половиной <math><semantics><mrow><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">BC</annotation></semantics></math>. Такие прямоугольники равны.</p>
+    <p><img src="images/area-basics-06-solution.png" alt="Тот же прямоугольник ABCD с четырёхугольником KLMN. Штриховые отрезки KM и LN делят ABCD на четыре прямоугольника. В каждом из них треугольник внутри KLMN и треугольник в углу ABCD подписаны одной цифрой: 1, 2, 3 и 4."></p>
+    <p>Каждая сторона <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> — диагональ одного из малых прямоугольников. Диагональ делит прямоугольник на два треугольника, равных по трём сторонам: противоположные стороны прямоугольника равны, а диагональ общая.</p>
+    <p>В каждом малом прямоугольнике один треугольник лежит внутри <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math>, а равный ему — в углу <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math>. Равные фигуры имеют равные площади. Обозначим <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> площадь <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> в см²: она равна сумме площадей четырёх внутренних треугольников, поэтому четыре угловых треугольника вместе тоже имеют площадь <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>.</p>
+    <p>Четырёхугольник <math><semantics><mrow><mi>K</mi><mi>L</mi><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">KLMN</annotation></semantics></math> и угловые треугольники вместе составляют прямоугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math>, а площадь фигуры равна сумме площадей её частей:</p>
+    <p><math><semantics><mrow><msub><mi>S</mi><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow></msub><mo>=</mo><mi>S</mi><mo>+</mo><mi>S</mi><mo>=</mo><mn>2</mn><mi>S</mi></mrow><annotation encoding="application/x-tex">S_{ABCD}=S+S=2S</annotation></semantics></math></p>
+    <p>Площадь <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> равна 72 см²:</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>S</mi><mo>=</mo><mn>72</mn></mrow><annotation encoding="application/x-tex">2S=72</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><mn>72</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">S=72:2=36</annotation></semantics></math></p>
+    <p>Ответ: А. 36 см².</p>
+  images:
+    - file: images/area-basics-06-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Площади многоугольников'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Площади многоугольников».'
+  number: 6
+  extra:
+    topic: 'areas'
+    lesson: 'area-basics'
+    type: 'midpoint-quad-area'

@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Найди все значения t, при которых √(t¹⁴) = t⁷.
+  html: |
+    <p>Найди все значения <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>, при которых <math><semantics><mrow><msqrt><msup><mi>t</mi><mn>14</mn></msup></msqrt><mo>=</mo><msup><mi>t</mi><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{t^{14}}=t^7</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        При любом t
+    - id: 2
+      text: >-
+        При t ≤ 0
+    - id: 3
+      text: >-
+        При t ≥ 0
+      correct: true
+    - id: 4
+      text: >-
+        Только при t = 0
+    - id: 5
+      text: >-
+        Ни при каком t
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Запиши подкоренное выражение квадратом степени и вспомни, чему равен корень из квадрата.
+explanation:
+  text: |
+    Запишем подкоренное выражение квадратом степени с вдвое меньшим показателем:
+
+    √(t¹⁴) = √((t⁷)²) = |t⁷|
+
+    Равенство |t⁷| = t⁷ верно, когда t⁷ ≥ 0. Нечётная степень имеет тот же знак, что и основание, поэтому t⁷ ≥ 0 при t ≥ 0 и t⁷ < 0 при t < 0.
+
+    Ответ: В. При t ≥ 0.
+
+    Ошибки в других вариантах.
+
+    А: равенство верно не при любом t. При t = −1 левая часть равна √1 = 1, а правая равна (−1)⁷ = −1. Без условия модуль снимают, только когда половина показателя чётна, а здесь она равна 7.
+
+    Б: при t < 0 левая часть положительна, а правая отрицательна. Условие t ≤ 0 — для равенства √(t¹⁴) = −t⁷.
+
+    Г: число 0 подходит, но не только оно. При t = 2 обе части равны 2⁷ = 128.
+
+    Д: равенство верно, например, при t = 0: обе части равны 0.
+  html: |
+    <p>Запишем подкоренное выражение квадратом степени с вдвое меньшим показателем:</p>
+    <p><math><semantics><mrow><msqrt><msup><mi>t</mi><mn>14</mn></msup></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>7</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><msup><mi>t</mi><mn>7</mn></msup><mi>|</mi></mrow><annotation encoding="application/x-tex">\sqrt{t^{14}}=\sqrt{(t^7)^2}=|t^7|</annotation></semantics></math></p>
+    <p>Равенство <math><semantics><mrow><mi>|</mi><msup><mi>t</mi><mn>7</mn></msup><mi>|</mi><mo>=</mo><msup><mi>t</mi><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">|t^7|=t^7</annotation></semantics></math> верно, когда <math><semantics><mrow><msup><mi>t</mi><mn>7</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^7\ge0</annotation></semantics></math>. Нечётная степень имеет тот же знак, что и основание, поэтому <math><semantics><mrow><msup><mi>t</mi><mn>7</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^7\ge0</annotation></semantics></math> при <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mi>t</mi><mn>7</mn></msup><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^7&lt;0</annotation></semantics></math> при <math><semantics><mrow><mi>t</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t&lt;0</annotation></semantics></math>.</p>
+    <p>Ответ: В. При <math><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: равенство верно не при любом <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=-1</annotation></semantics></math> левая часть равна <math><semantics><mrow><msqrt><mn>1</mn></msqrt><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{1}=1</annotation></semantics></math>, а правая равна <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>7</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(-1)^7=-1</annotation></semantics></math>. Без условия модуль снимают, только когда половина показателя чётна, а здесь она равна 7.</p>
+    <p>Б: при <math><semantics><mrow><mi>t</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t&lt;0</annotation></semantics></math> левая часть положительна, а правая отрицательна. Условие <math><semantics><mrow><mi>t</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\le0</annotation></semantics></math> — для равенства <math><semantics><mrow><msqrt><msup><mi>t</mi><mn>14</mn></msup></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>t</mi><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{t^{14}}=-t^7</annotation></semantics></math>.</p>
+    <p>Г: число 0 подходит, но не только оно. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=2</annotation></semantics></math> обе части равны <math><semantics><mrow><msup><mn>2</mn><mn>7</mn></msup><mo>=</mo><mn>128</mn></mrow><annotation encoding="application/x-tex">2^7=128</annotation></semantics></math>.</p>
+    <p>Д: равенство верно, например, при <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math>: обе части равны 0.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 116
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-abs-condition'

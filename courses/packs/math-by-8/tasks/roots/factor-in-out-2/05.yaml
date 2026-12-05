@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Внеси множитель под знак корня: −2√(3c³).
+  html: |
+    <p>Внеси множитель под знак корня: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mrow><mn>3</mn><msup><mi>c</mi><mn>3</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">-2\sqrt{3c^3}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √(12c³)
+    - id: 2
+      text: >-
+        −√(12c³)
+      correct: true
+    - id: 3
+      text: >-
+        √(−12c³)
+    - id: 4
+      text: >-
+        −√(6c³)
+    - id: 5
+      text: >-
+        −√(4c³)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Множитель отрицательный: оставь минус перед корнем и вноси под корень противоположное число.
+explanation:
+  text: |
+    Множитель отрицателен, поэтому минус оставим перед корнем, а под корень внесём противоположное число 2:
+
+    −2√(3c³) = −(2√(3c³)) =
+
+    = −(√4 · √(3c³)) =
+
+    = −√(4 · 3c³) = −√(12c³)
+
+    Ответ: Б. −√(12c³).
+  html: |
+    <p>Множитель отрицателен, поэтому минус оставим перед корнем, а под корень внесём противоположное число 2:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mrow><mn>3</mn><msup><mi>c</mi><mn>3</mn></msup></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msqrt><mrow><mn>3</mn><msup><mi>c</mi><mn>3</mn></msup></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">-2\sqrt{3c^3}=-(2\sqrt{3c^3})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>4</mn></msqrt><mo>⋅</mo><msqrt><mrow><mn>3</mn><msup><mi>c</mi><mn>3</mn></msup></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(\sqrt{4}\cdot\sqrt{3c^3})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>3</mn><msup><mi>c</mi><mn>3</mn></msup></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>12</mn><msup><mi>c</mi><mn>3</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{4\cdot3c^3}=-\sqrt{12c^3}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>12</mn><msup><mi>c</mi><mn>3</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{12c^3}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 141
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'bring-in-letters'

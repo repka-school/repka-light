@@ -1,0 +1,59 @@
+status: active
+question:
+  text: |
+    Расположи по возрастанию числа 2√7, 5 и 3√3.
+  html: |
+    <p>Расположи по возрастанию числа <math><semantics><mrow><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{7}</annotation></semantics></math>, <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> и <math><semantics><mrow><mn>3</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{3}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 5 < 2√7 < 3√3
+  - id: 2
+    text: 5 < 3√3 < 2√7
+    correct: true
+  - id: 3
+    text: 3√3 < 2√7 < 5
+  - id: 4
+    text: 2√7 < 3√3 < 5
+  - id: 5
+    text: 3√3 < 5 < 2√7
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory
+  hint:
+    text: Запиши все три числа в виде корней. Сравни числа под знаком корня.
+explanation:
+  text: |
+    Представим каждое число как корень.
+
+    2√7 = √(2² · 7) = √28.
+
+    5 = √25.
+
+    3√3 = √(3² · 3) = √27.
+
+    25 < 27 < 28, поэтому 5 < 3√3 < 2√7.
+
+    Ответ: Б. 5 < 3√3 < 2√7.
+  html: |
+    <p>Представим каждое число как корень.</p>
+    <p><math><semantics><mrow><mn>2</mn><msqrt><mn>7</mn></msqrt><mo>=</mo><msqrt><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>⋅</mo><mn>7</mn></mrow></msqrt><mo>=</mo><msqrt><mn>28</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{7}=\sqrt{2^2\cdot7}=\sqrt{28}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>5</mn><mo>=</mo><msqrt><mn>25</mn></msqrt></mrow><annotation encoding="application/x-tex">5=\sqrt{25}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>3</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><msqrt><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>⋅</mo><mn>3</mn></mrow></msqrt><mo>=</mo><msqrt><mn>27</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{3}=\sqrt{3^2\cdot3}=\sqrt{27}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>25</mn><mo>&lt;</mo><mn>27</mn><mo>&lt;</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">25&lt;27&lt;28</annotation></semantics></math>, поэтому <math><semantics><mrow><mn>5</mn><mo>&lt;</mo><mn>3</mn><msqrt><mn>3</mn></msqrt><mo>&lt;</mo><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">5&lt;3\sqrt{3}&lt;2\sqrt{7}</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>5</mn><mo>&lt;</mo><mn>3</mn><msqrt><mn>3</mn></msqrt><mo>&lt;</mo><mn>2</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">5&lt;3\sqrt{3}&lt;2\sqrt{7}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-order-roots
+  number: 67

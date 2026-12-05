@@ -1,0 +1,42 @@
+kind: theory
+status: active
+question:
+  text: |
+    У чисел −3 и 3 разные знаки. Почему точки графика y = |x| при этих абсциссах находятся на одной высоте? Оба числа отстоят от нуля на три единицы.
+
+    Определение. Модуль числа — это расстояние от точки с такой координатой до нуля на числовой прямой. Если x ≥ 0, то |x| = x. Если x < 0, то |x| = −x. Например, |−3| = −(−3) = 3.
+
+    Построим график y = |x|.
+
+    1) Отметим начало координат: |0| = 0.
+
+    2) Справа от нуля действует правило y = x. Отметим точку (3; 3) и проведём из начала координат луч через неё.
+
+    3) Слева от нуля действует правило y = −x. Отметим точку (−3; 3) и проведём из начала координат второй луч через неё.
+
+    Два луча идут вверх от начала координат. На них отмечены точки (−3; 3) и (3; 3). От точек к оси абсцисс проведены вертикальные пунктиры.
+
+    Обрати внимание: слева от нуля выражение −x положительно. Поэтому левый луч тоже идёт от вершины вверх.
+
+    Запомни: график y = |x| состоит из двух лучей с общей вершиной в начале координат.
+  html: |
+    <p>У чисел <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> и <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> разные знаки. Почему точки графика <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> при этих абсциссах находятся на одной высоте? Оба числа отстоят от нуля на три единицы.</p>
+    <p>Определение. Модуль числа — это расстояние от точки с такой координатой до нуля на числовой прямой. Если <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ge 0</annotation></semantics></math>, то <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">|x|=x</annotation></semantics></math>. Если <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x&lt;0</annotation></semantics></math>, то <math><semantics><mrow><mi>|</mi><mi>x</mi><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">|x|=-x</annotation></semantics></math>. Например, <math><semantics><mrow><mi>|</mi><mo>−</mo><mn>3</mn><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">|-3|=-(-3)=3</annotation></semantics></math>.</p>
+    <p>Построим график <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math>.</p>
+    <p>1) Отметим начало координат: <math><semantics><mrow><mi>|</mi><mn>0</mn><mi>|</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">|0|=0</annotation></semantics></math>.</p>
+    <p>2) Справа от нуля действует правило <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">y=x</annotation></semantics></math>. Отметим точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3;3)</annotation></semantics></math> и проведём из начала координат луч через неё.</p>
+    <p>3) Слева от нуля действует правило <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">y=-x</annotation></semantics></math>. Отметим точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;3)</annotation></semantics></math> и проведём из начала координат второй луч через неё.</p>
+    <p><img src="images/absolute-graph-theory-question.png" alt="Два луча идут вверх от начала координат. На них отмечены точки (−3; 3) и (3; 3). От точек к оси абсцисс проведены вертикальные пунктиры."></p>
+    <p>Обрати внимание: слева от нуля выражение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">-x</annotation></semantics></math> положительно. Поэтому левый луч тоже идёт от вершины вверх.</p>
+    <p>Запомни: график <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> состоит из двух лучей с общей вершиной в начале координат.</p>
+  images:
+  - file: images/absolute-graph-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+learning:
+  title: Два луча графика модуля
+  subject: math

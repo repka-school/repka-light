@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    Разложи на множители выражение x⁴ + 7x³ − 30x².
+  html: |-
+    <p>Разложи на множители выражение <math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>7</mn><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>30</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^4+7x^3-30x^2</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x²(x + 3)(x − 10)
+  - id: 2
+    text: >-
+      x²(x − 3)(x + 10)
+    correct: true
+  - id: 3
+    text: >-
+      x(x − 3)(x + 10)
+  - id: 4
+    text: >-
+      x²(x − 5)(x + 6)
+  - id: 5
+    text: >-
+      x²(x + 3)(x + 10)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: factoring
+learning:
+  theory:
+  - math-by-8:quadratic-equations:trinomial-factoring-2:theory
+  hint:
+    text: |-
+      Сравни показатели степени x во всех трёх слагаемых. Какую степень x можно вынести из каждого?
+    html: |
+      <p>Сравни показатели степени <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> во всех трёх слагаемых. Какую степень <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> можно вынести из каждого?</p>
+explanation:
+  text: |
+    Вынесем за скобки общий множитель x²:
+
+    x⁴ + 7x³ − 30x² = x²(x² + 7x − 30)
+
+    Разложим трёхчлен в скобках по формуле:
+
+    ax² + bx + c = a(x − x₁)(x − x₂)
+
+    Найдём корни уравнения x² + 7x − 30 = 0:
+
+    D = 7² − 4 · 1 · (−30) =
+
+    = 49 + 120 = 169
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (−7 − 13)/2 = −10
+
+    x₂ = (−7 + 13)/2 = 3
+
+    x² + 7x − 30 = (x − (−10))(x − 3) =
+
+    = (x + 10)(x − 3)
+
+    x⁴ + 7x³ − 30x² = x²(x − 3)(x + 10)
+
+    Ответ: Б. x²(x − 3)(x + 10).
+
+    Проверка: x²(x − 3)(x + 10) = x²(x² + 10x − 3x − 30) = x⁴ + 7x³ − 30x².
+  html: |
+    <p>Вынесем за скобки общий множитель <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>7</mn><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>30</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>30</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x^4+7x^3-30x^2=x^2(x^2+7x-30)</annotation></semantics></math></p>
+    <p>Разложим трёхчлен в скобках по формуле:</p>
+    <p><math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mi>a</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>2</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">ax^2+bx+c=a(x-x_1)(x-x_2)</annotation></semantics></math></p>
+    <p>Найдём корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>30</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+7x-30=0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>7</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=7^2-4\cdot1\cdot(-30)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>49</mn><mo>+</mo><mn>120</mn><mo>=</mo><mn>169</mn></mrow><annotation encoding="application/x-tex">=49+120=169</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>7</mn><mo>−</mo><mn>13</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-7-13}{2}=-10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>7</mn><mo>+</mo><mn>13</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-7+13}{2}=3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>30</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2+7x-30=(x-(-10))(x-3)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=(x+10)(x-3)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>7</mn><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>30</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x^4+7x^3-30x^2=x^2(x-3)(x+10)</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x^2(x-3)(x+10)</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>30</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>7</mn><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>30</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^2(x-3)(x+10)=x^2(x^2+10x-3x-30)=x^4+7x^3-30x^2</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 160
+  extra:
+    topic: quadratic-equations
+    lesson: trinomial-factoring-2
+    type: monomial-then-quadratic

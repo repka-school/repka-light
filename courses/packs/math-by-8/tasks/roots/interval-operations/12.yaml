@@ -1,0 +1,50 @@
+status: active
+question:
+  text: |
+    Какая из предложенных пар лучей в объединении даёт всю числовую прямую?
+  html: |
+    <p>Какая из предложенных пар лучей в объединении даёт всю числовую прямую?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: (−∞; 18) и (18; +∞)
+  - id: 2
+    text: (−∞; 23) и (18; +∞)
+    correct: true
+  - id: 3
+    text: (−∞; 18] и [23; +∞)
+  - id: 4
+    text: (−∞; 23) и (23; +∞)
+  - id: 5
+    text: (−∞; 18) и [23; +∞)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Отметь оба луча каждой пары и проверь, остались ли на прямой незаштрихованные точки.
+  theory:
+  - math-by-8:roots:interval-operations:theory-union
+explanation:
+  text: |
+    Луч (−∞; 23) включает все числа левее 23.
+
+    Само число 23 и всё, что правее него, лежит в луче (18; +∞), ведь 23 > 18. Значит, эти два луча покрывают всю прямую.
+
+    Ответ: Б. (−∞; 23) и (18; +∞).
+  html: |
+    <p>Луч <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,23)</annotation></semantics></math> включает все числа левее <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math>.</p>
+    <p>Само число <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math> и всё, что правее него, лежит в луче <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>18</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(18;\,+\infty)</annotation></semantics></math>, ведь <math><semantics><mrow><mn>23</mn><mo>&gt;</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">23&gt;18</annotation></semantics></math>. Значит, эти два луча покрывают всю прямую.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,23)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>18</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(18;\,+\infty)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: union-reverse
+  number: 264

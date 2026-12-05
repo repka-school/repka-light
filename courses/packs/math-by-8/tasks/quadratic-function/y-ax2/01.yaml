@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Найди значение функции y = x² при x = −1,3.
+  html: |
+    <p>Найди значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn></mrow><annotation encoding="application/x-tex">x=-1{,}3</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −2,6
+    - id: 2
+      text: >-
+        −1,69
+    - id: 3
+      text: >-
+        1,69
+      correct: true
+    - id: 4
+      text: >-
+        1,09
+    - id: 5
+      text: >-
+        0,169
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: rational-numbers
+learning:
+  hint:
+    text: >-
+      Квадрат числа — произведение двух одинаковых множителей. Вспомни, какой знак у произведения двух отрицательных чисел.
+explanation:
+  text: |
+    Подставим значение аргумента в формулу. Квадрат числа — произведение двух одинаковых множителей:
+
+    y = (−1,3)² = (−1,3) · (−1,3) =
+
+    Произведение двух отрицательных чисел положительно:
+
+    = 1,3 · 1,3 = 1,69
+
+    Ответ: В. 1,69.
+  html: |
+    <p>Подставим значение аргумента в формулу. Квадрат числа — произведение двух одинаковых множителей:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">y=(-1{,}3)^2=(-1{,}3)\cdot(-1{,}3)=</annotation></semantics></math></p>
+    <p>Произведение двух отрицательных чисел положительно:</p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1,3</mn><mo>⋅</mo><mn>1,3</mn><mo>=</mo><mn>1,69</mn></mrow><annotation encoding="application/x-tex">=1{,}3\cdot1{,}3=1{,}69</annotation></semantics></math></p>
+    <p>Ответ: В. 1,69.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 1
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-value'

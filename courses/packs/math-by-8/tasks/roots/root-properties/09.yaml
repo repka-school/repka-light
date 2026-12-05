@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(0,49 · 0,0016 · 900).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mn>0,49</mn><mo>⋅</mo><mn>0,0016</mn><mo>⋅</mo><mn>900</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{0{,}49\cdot0{,}0016\cdot900}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        8,4
+    - id: 2
+      text: >-
+        0,084
+    - id: 3
+      text: >-
+        30,74
+    - id: 4
+      text: >-
+        0,84
+      correct: true
+    - id: 5
+      text: >-
+        0,0336
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Каждый множитель — квадрат: найди корень из каждого множителя отдельно.
+explanation:
+  text: |
+    Все три множителя неотрицательны, поэтому корень из произведения равен произведению корней из множителей.
+
+    √0,0016 = 0,04, так как 0,04 ≥ 0 и 0,04² = 0,0016.
+
+    √(0,49 · 0,0016 · 900) =
+
+    = √0,49 · √0,0016 · √900 =
+
+    = 0,7 · 0,04 · 30 =
+
+    = 0,028 · 30 = 0,84
+
+    Ответ: Г. 0,84.
+  html: |
+    <p>Все три множителя неотрицательны, поэтому корень из произведения равен произведению корней из множителей.</p>
+    <p><math><semantics><mrow><msqrt><mn>0,0016</mn></msqrt><mo>=</mo><mn>0,04</mn></mrow><annotation encoding="application/x-tex">\sqrt{0{,}0016}=0{,}04</annotation></semantics></math>, так как <math><semantics><mrow><mn>0,04</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}04\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>0,04</mn><mn>2</mn></msup><mo>=</mo><mn>0,0016</mn></mrow><annotation encoding="application/x-tex">0{,}04^2=0{,}0016</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>0,49</mn><mo>⋅</mo><mn>0,0016</mn><mo>⋅</mo><mn>900</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{0{,}49\cdot0{,}0016\cdot900}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>0,49</mn></msqrt><mo>⋅</mo><msqrt><mn>0,0016</mn></msqrt><mo>⋅</mo><msqrt><mn>900</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{0{,}49}\cdot\sqrt{0{,}0016}\cdot\sqrt{900}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,7</mn><mo>⋅</mo><mn>0,04</mn><mo>⋅</mo><mn>30</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=0{,}7\cdot0{,}04\cdot30=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,028</mn><mo>⋅</mo><mn>30</mn><mo>=</mo><mn>0,84</mn></mrow><annotation encoding="application/x-tex">=0{,}028\cdot30=0{,}84</annotation></semantics></math></p>
+    <p>Ответ: Г. 0,84.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 65
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'root-of-product'

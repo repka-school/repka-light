@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |-
+    За два года число оцифрованных снимков в архиве выросло в 1,96 раза. Годовой прирост считают от числа снимков в начале каждого года. Какой одинаковый ежегодный прирост в процентах дал бы такой итог?
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        96 %
+    - id: 2
+      text: >-
+        48 %
+    - id: 3
+      text: >-
+        40 %
+      correct: true
+    - id: 4
+      text: >-
+        140 %
+    - id: 5
+      text: >-
+        196 %
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: percent-ratio
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:quadratic-models-3:theory-percent
+  hint:
+    text: >-
+      Обозначь буквой число, на которое каждый год умножается количество снимков при одинаковом приросте.
+explanation:
+  text: |
+    Пусть каждый год число снимков умножалось на k. За два года оно умножилось на k². По условию это 1,96:
+
+    k² = 1,96
+
+    k₁ = −√1,96 = −1,4
+
+    k₂ = √1,96 = 1,4
+
+    Число снимков росло, поэтому k > 1 и k₁ не подходит. Так как 1,4 = 1 + 0,4, каждый год прибавлялось 0,4 числа снимков на его начало, то есть 40 %.
+
+    Ответ: В. 40 %.
+
+    Проверка: 100 снимков → 140 снимков (+40 %) → 196 снимков (+40 %), а 196 : 100 = 1,96.
+  html: |-
+    <p>Пусть каждый год число снимков умножалось на <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>. За два года оно умножилось на <math><semantics><msup><mi>k</mi><mn>2</mn></msup><annotation encoding="application/x-tex">k^2</annotation></semantics></math>. По условию это 1,96:</p>
+    <p><math><semantics><mrow><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><mn>1,96</mn></mrow><annotation encoding="application/x-tex">k^2=1{,}96</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>k</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>1,96</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,4</mn></mrow><annotation encoding="application/x-tex">k_1=-\sqrt{1{,}96}=-1{,}4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>k</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>1,96</mn></msqrt><mo>=</mo><mn>1,4</mn></mrow><annotation encoding="application/x-tex">k_2=\sqrt{1{,}96}=1{,}4</annotation></semantics></math></p>
+    <p>Число снимков росло, поэтому <math><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k&gt;1</annotation></semantics></math> и <math><semantics><msub><mi>k</mi><mn>1</mn></msub><annotation encoding="application/x-tex">k_1</annotation></semantics></math> не подходит. Так как <math><semantics><mrow><mn>1,4</mn><mo>=</mo><mn>1</mn><mo>+</mo><mn>0,4</mn></mrow><annotation encoding="application/x-tex">1{,}4=1+0{,}4</annotation></semantics></math>, каждый год прибавлялось 0,4 числа снимков на его начало, то есть 40 %.</p>
+    <p>Ответ: В. 40 %.</p>
+    <p>Проверка: 100 снимков → 140 снимков (+40 %) → 196 снимков (+40 %), а <math><semantics><mrow><mn>196</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>100</mn><mo>=</mo><mn>1,96</mn></mrow><annotation encoding="application/x-tex">196:100=1{,}96</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 144
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-3
+    type: same-rate-growth

@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    На сколько единиц и в какую сторону нужно сдвинуть график функции y = 5x², чтобы получить график функции y = 5x² − 10?
+  html: |
+    <p>На сколько единиц и в какую сторону нужно сдвинуть график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=5x^2</annotation></semantics></math>, чтобы получить график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">y=5x^2-10</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        На 10 единиц вверх
+    - id: 2
+      text: >-
+        На 10 единиц вправо
+    - id: 3
+      text: >-
+        На 2 единицы вниз
+    - id: 4
+      text: >-
+        На 10 единиц вниз
+      correct: true
+    - id: 5
+      text: >-
+        На 10 единиц влево
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: quadratic-function
+learning:
+  hint:
+    text: >-
+      Сравни значения двух функций при одном и том же x. Какое число прибавляется к каждому значению функции y = 5x²?
+explanation:
+  text: |
+    При одном и том же x значение 5x² − 10 на 10 меньше значения 5x². Значит, каждая точка графика опускается на 10 единиц, а её абсцисса не меняется.
+
+    Запишем формулу в виде y = ax² + n:
+
+    y = 5x² + (−10)
+
+    Здесь n = −10. Так как n < 0, график сдвигается вдоль оси Oy вниз на |n| = 10 единиц.
+
+    Вершина (0; 0) переходит в точку (0; −10):
+
+    5 · 0² − 10 = 0 − 10 = −10
+
+    Ответ: Г. На 10 единиц вниз.
+  html: |
+    <p>При одном и том же <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> значение <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">5x^2-10</annotation></semantics></math> на 10 меньше значения <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">5x^2</annotation></semantics></math>. Значит, каждая точка графика опускается на 10 единиц, а её абсцисса не меняется.</p>
+    <p>Запишем формулу в виде <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=ax^2+n</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=5x^2+(-10)</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><mi>n</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">n=-10</annotation></semantics></math>. Так как <math><semantics><mrow><mi>n</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n&lt;0</annotation></semantics></math>, график сдвигается вдоль оси <math><semantics><mrow><mi>O</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">Oy</annotation></semantics></math> вниз на <math><semantics><mrow><mi>|</mi><mi>n</mi><mi>|</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">|n|=10</annotation></semantics></math> единиц.</p>
+    <p>Вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,0)</annotation></semantics></math> переходит в точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,-10)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>5</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>−</mo><mn>10</mn><mo>=</mo><mn>0</mn><mo>−</mo><mn>10</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">5\cdot0^2-10=0-10=-10</annotation></semantics></math></p>
+    <p>Ответ: Г. На 10 единиц вниз.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 16
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'shift-describe'

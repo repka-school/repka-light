@@ -1,0 +1,89 @@
+status: active
+question:
+  text: |
+    При каком значении k уравнение (k + 2)x² + (3k − 15)x − 63 = 0 имеет два противоположных ненулевых корня?
+  html: |
+    <p>При каком значении <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> уравнение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>k</mi><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>−</mo><mn>63</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(k+2)x^2+(3k-15)x-63=0</annotation></semantics></math> имеет два противоположных ненулевых корня?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        k = −2
+    - id: 2
+      text: >-
+        k = −5
+    - id: 3
+      text: >-
+        k = 3
+    - id: 4
+      text: >-
+        k = 15
+    - id: 5
+      text: >-
+        k = 5
+      correct: true
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory-parameter
+  hint:
+    text: >-
+      Сравни линейные члены, которые получатся при подстановке двух противоположных корней.
+explanation:
+  text: |
+    Обозначим корни через r и −r. При замене r на −r квадратичный и свободный члены не меняются. Чтобы обе суммы равнялись нулю, должны совпасть и линейные члены: (3k − 15)r = −(3k − 15)r. Так как r ≠ 0, это возможно только при нулевом коэффициенте:
+
+    3k − 15 = 0
+
+    3k = 15
+
+    k = 5
+
+    Подставим k = 5 в уравнение: 7x² − 63 = 0
+
+    Коэффициент при x² не равен нулю.
+
+    7x² = 63
+
+    x² = 9
+
+    Так как 9 > 0, уравнение имеет два корня:
+
+    x₁ = −√9 = −3
+
+    x₂ = √9 = 3
+
+    Корни ненулевые и противоположные, поэтому значение k = 5 подходит.
+
+    Ответ: Д. k = 5.
+
+    Проверка: при k = 5 и x = 3 левая часть равна (5 + 2) · 3² + (3 · 5 − 15) · 3 − 63 = 63 + 0 − 63 = 0, при x = −3 — (5 + 2) · (−3)² + (3 · 5 − 15) · (−3) − 63 = 63 + 0 − 63 = 0.
+  html: |
+    <p>Обозначим корни через <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">-r</annotation></semantics></math>. При замене <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">-r</annotation></semantics></math> квадратичный и свободный члены не меняются. Чтобы обе суммы равнялись нулю, должны совпасть и линейные члены: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>k</mi><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>r</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>k</mi><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>r</mi></mrow><annotation encoding="application/x-tex">(3k-15)r=-(3k-15)r</annotation></semantics></math>. Так как <math><semantics><mrow><mi>r</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r\ne0</annotation></semantics></math>, это возможно только при нулевом коэффициенте:</p>
+    <p><math><semantics><mrow><mn>3</mn><mi>k</mi><mo>−</mo><mn>15</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3k-15=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><mi>k</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">3k=15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k=5</annotation></semantics></math></p>
+    <p>Подставим <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k=5</annotation></semantics></math> в уравнение: <math><semantics><mrow><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>63</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7x^2-63=0</annotation></semantics></math></p>
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> не равен нулю.</p>
+    <p><math><semantics><mrow><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">7x^2=63</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x^2=9</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>9</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">9&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>9</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{9}=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_2=\sqrt{9}=3</annotation></semantics></math></p>
+    <p>Корни ненулевые и противоположные, поэтому значение <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k=5</annotation></semantics></math> подходит.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k=5</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k=5</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> левая часть равна <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>⋅</mo><mn>5</mn><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>3</mn><mo>−</mo><mn>63</mn><mo>=</mo><mn>63</mn><mo>+</mo><mn>0</mn><mo>−</mo><mn>63</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(5+2)\cdot3^2+(3\cdot5-15)\cdot3-63=63+0-63=0</annotation></semantics></math>, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> — <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>⋅</mo><mn>5</mn><mo>−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>63</mn><mo>=</mo><mn>63</mn><mo>+</mo><mn>0</mn><mo>−</mo><mn>63</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(5+2)\cdot(-3)^2+(3\cdot5-15)\cdot(-3)-63=63+0-63=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 27
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'opposite-roots-parameter'

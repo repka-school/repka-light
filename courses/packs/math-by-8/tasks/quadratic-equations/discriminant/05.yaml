@@ -1,0 +1,87 @@
+status: active
+question:
+  text: |
+    Выбери все уравнения, в которых левую часть можно записать в виде квадрата двучлена.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        9x² + 12x + 16 = 0
+    - id: 2
+      text: >-
+        16x² − 56x + 49 = 0
+      correct: true
+    - id: 3
+      text: >-
+        25x² + 30x + 9 = 0
+      correct: true
+    - id: 4
+      text: >-
+        36x² − 28x + 64 = 0
+    - id: 5
+      text: >-
+        49x² + 70x − 25 = 0
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:discriminant:theory
+  hint:
+    text: >-
+      Восстанови по крайним членам два слагаемых будущего двучлена и проверь средний член.
+explanation:
+  text: |
+    В квадрате суммы или разности крайние члены — квадраты, а средний член — удвоенное произведение со знаком плюс или минус. Проверим средний член у трёхчленов, где крайние члены — квадраты.
+
+    16x² − 56x + 49 =
+
+    = (4x)² − 2 · 4x · 7 + 7² =
+
+    = (4x − 7)²
+
+    25x² + 30x + 9 =
+
+    = (5x)² + 2 · 5x · 3 + 3² =
+
+    = (5x + 3)²
+
+    Ответ: Б, В.
+
+    Проверка: в обоих уравнениях D = 0: (−56)² − 4 · 16 · 49 = 3136 − 3136 = 0 и 30² − 4 · 25 · 9 = 900 − 900 = 0.
+
+    Ошибки в других вариантах.
+
+    А: (3x + 4)² = 9x² + 24x + 16, а в уравнении средний член 12x.
+
+    Г: (6x − 8)² = 36x² − 96x + 64, а в уравнении средний член −28x.
+
+    Д: при x = 0 левая часть равна −25, а квадрат двучлена не бывает отрицательным.
+  html: |
+    <p>В квадрате суммы или разности крайние члены — квадраты, а средний член — удвоенное произведение со знаком плюс или минус. Проверим средний член у трёхчленов, где крайние члены — квадраты.</p>
+    <p><math><semantics><mrow><mn>16</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>56</mn><mi>x</mi><mo>+</mo><mn>49</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">16x^2-56x+49=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>4</mn><mi>x</mi><mo>⋅</mo><mn>7</mn><mo>+</mo><msup><mn>7</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(4x)^2-2\cdot4x\cdot7+7^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(4x-7)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>25</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>30</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">25x^2+30x+9=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>5</mn><mi>x</mi><mo>⋅</mo><mn>3</mn><mo>+</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(5x)^2+2\cdot5x\cdot3+3^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(5x+3)^2</annotation></semantics></math></p>
+    <p>Ответ: Б, В.</p>
+    <p>Проверка: в обоих уравнениях <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>56</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>16</mn><mo>⋅</mo><mn>49</mn><mo>=</mo><mn>3136</mn><mo>−</mo><mn>3136</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(-56)^2-4\cdot16\cdot49=3136-3136=0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>30</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>25</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>900</mn><mo>−</mo><mn>900</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">30^2-4\cdot25\cdot9=900-900=0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>24</mn><mi>x</mi><mo>+</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">(3x+4)^2=9x^2+24x+16</annotation></semantics></math>, а в уравнении средний член <math><semantics><mrow><mn>12</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">12x</annotation></semantics></math>.</p>
+    <p>Г: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mi>x</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>36</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>96</mn><mi>x</mi><mo>+</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">(6x-8)^2=36x^2-96x+64</annotation></semantics></math>, а в уравнении средний член <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">-28x</annotation></semantics></math>.</p>
+    <p>Д: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> левая часть равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">-25</annotation></semantics></math>, а квадрат двучлена не бывает отрицательным.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 33
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'discriminant'
+    type: 'select-square-left'

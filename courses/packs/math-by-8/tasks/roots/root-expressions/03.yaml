@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Найди произведение выражений −6√3 и 5√3.
+  html: |
+    <p>Найди произведение выражений <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">-6\sqrt{3}</annotation></semantics></math> и <math><semantics><mrow><mn>5</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">5\sqrt{3}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −90
+      correct: true
+    - id: 2
+      text: >-
+        −30√3
+    - id: 3
+      text: >-
+        90
+    - id: 4
+      text: >-
+        −√3
+    - id: 5
+      text: >-
+        −30√6
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: rational-numbers
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory
+  hint:
+    text: >-
+      Перемножь отдельно числа перед корнями и отдельно корни.
+explanation:
+  text: |
+    Сгруппируем числа перед корнями и сами корни:
+
+    −6√3 · 5√3 = (−6) · 5 · √3 · √3 =
+
+    = −30 · 3 = −90
+
+    Здесь √3 · √3 = 3 по определению корня: квадрат числа √3 равен 3. В произведении корня не осталось, а в сумме подобных корней он остаётся: −6√3 + 5√3 = (−6 + 5)√3 = −√3.
+
+    Ответ: А. −90.
+  html: |
+    <p>Сгруппируем числа перед корнями и сами корни:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><msqrt><mn>3</mn></msqrt><mo>⋅</mo><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>5</mn><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">-6\sqrt{3}\cdot5\sqrt{3}=(-6)\cdot5\cdot\sqrt{3}\cdot\sqrt{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>90</mn></mrow><annotation encoding="application/x-tex">=-30\cdot3=-90</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\sqrt{3}\cdot\sqrt{3}=3</annotation></semantics></math> по определению корня: квадрат числа <math><semantics><msqrt><mn>3</mn></msqrt><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math> равен 3. В произведении корня не осталось, а в сумме подобных корней он остаётся: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>3</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">-6\sqrt{3}+5\sqrt{3}=(-6+5)\sqrt{3}=-\sqrt{3}</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>90</mn></mrow><annotation encoding="application/x-tex">-90</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 159
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'four-operations'

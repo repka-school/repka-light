@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Найди значение выражения (3/4)x² при x = √48.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><mfrac><mn>3</mn><mn>4</mn></mfrac><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\frac{3}{4}x^2</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><mn>48</mn></msqrt></mrow><annotation encoding="application/x-tex">x=\sqrt{48}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        27
+    - id: 2
+      text: >-
+        1728
+    - id: 3
+      text: >-
+        144
+    - id: 4
+      text: >-
+        36
+      correct: true
+    - id: 5
+      text: >-
+        72
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      По порядку действий сначала возводят в квадрат значение переменной, а потом умножают на дробь. Чему равен квадрат корня?
+explanation:
+  text: |
+    В квадрат возводится только x, поэтому сначала найдём x²:
+
+    x² = (√48)² = 48
+
+    (3/4)x² = (3/4) · 48 = 3 · 12 = 36
+
+    Ответ: Г. 36.
+  html: |
+    <p>В квадрат возводится только <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, поэтому сначала найдём <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>48</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">x^2=(\sqrt{48})^2=48</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><mn>48</mn><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>12</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">\dfrac{3}{4}x^2=\dfrac{3}{4}\cdot48=3\cdot12=36</annotation></semantics></math></p>
+    <p>Ответ: Г. 36.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 61
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'substitute-root-square'

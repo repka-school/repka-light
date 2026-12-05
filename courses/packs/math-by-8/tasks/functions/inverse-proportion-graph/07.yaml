@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    На рисунке пять графиков функций. Какой из них может быть графиком обратной пропорциональности?
+
+    Пять графиков, каждый со своими осями x и y, без чисел; номер графика в кружке над ним. График 1: прямая, которая проходит через начало координат и поднимается слева направо. График 2: парабола с вершиной в начале координат, ветви вверх. График 3: одна непрерывная кривая, которая идёт из II четверти через начало координат в IV четверть. График 4: две отдельные кривые, одна во II четверти, другая в IV четверти; обе приближаются к осям, но не касаются их. График 5: прямая, которая опускается слева направо и пересекает обе оси выше и правее начала координат.
+  html: |
+    <p>На рисунке пять графиков функций. Какой из них может быть графиком обратной пропорциональности?</p>
+    <p><img src="images/inverse-proportion-graph-07-question.png" alt="Пять графиков, каждый со своими осями x и y, без чисел; номер графика в кружке над ним. График 1: прямая, которая проходит через начало координат и поднимается слева направо. График 2: парабола с вершиной в начале координат, ветви вверх. График 3: одна непрерывная кривая, которая идёт из II четверти через начало координат в IV четверть. График 4: две отдельные кривые, одна во II четверти, другая в IV четверти; обе приближаются к осям, но не касаются их. График 5: прямая, которая опускается слева направо и пересекает обе оси выше и правее начала координат."></p>
+  images:
+    - file: images/inverse-proportion-graph-07-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        График 1
+    - id: 2
+      text: >-
+        График 2
+    - id: 3
+      text: >-
+        График 3
+    - id: 4
+      text: >-
+        График 4
+      correct: true
+    - id: 5
+      text: >-
+        График 5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Вспомни, может ли график обратной пропорциональности пересекать оси координат и из скольких частей он состоит.
+explanation:
+  text: |
+    У функции y = k/x аргумент x ≠ 0 и значение y ≠ 0. Поэтому её график, гипербола, не пересекает осей координат и состоит из двух ветвей.
+
+    Графики 1, 2 и 3 проходят через начало координат, а график 5 пересекает обе оси. Ни один из них не может быть гиперболой.
+
+    График 3 лежит во II и IV четвертях, как гипербола с k < 0, но это одна линия: её части соединены через точку (0; 0), а точки с x = 0 у гиперболы нет.
+
+    График 4 состоит из двух ветвей во II и IV четвертях и не пересекает осей. Так расположена гипербола y = k/x при k < 0.
+
+    Ответ: Г. График 4.
+  html: |
+    <p>У функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mi>k</mi><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{k}{x}</annotation></semantics></math> аргумент <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne0</annotation></semantics></math> и значение <math><semantics><mrow><mi>y</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ne0</annotation></semantics></math>. Поэтому её график, гипербола, не пересекает осей координат и состоит из двух ветвей.</p>
+    <p>Графики 1, 2 и 3 проходят через начало координат, а график 5 пересекает обе оси. Ни один из них не может быть гиперболой.</p>
+    <p>График 3 лежит во II и IV четвертях, как гипербола с <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math>, но это одна линия: её части соединены через точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\,0)</annotation></semantics></math>, а точки с <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> у гиперболы нет.</p>
+    <p>График 4 состоит из двух ветвей во II и IV четвертях и не пересекает осей. Так расположена гипербола <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mi>k</mi><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{k}{x}</annotation></semantics></math> при <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math>.</p>
+    <p>Ответ: Г. График 4.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 7
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'pick-hyperbola-sketch'

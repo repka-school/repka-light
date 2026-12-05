@@ -1,0 +1,81 @@
+status: active
+question:
+  text: |
+    При каких значениях a система неравенств не имеет решений?
+
+    3x ≤ −51 и 2x > a
+  html: |
+    <p>При каких значениях <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> система неравенств не имеет решений?</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>3</mn><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>51</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>2</mn><mi>x</mi><mo>&gt;</mo><mi>a</mi></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}3x\le-51\\2x&gt;a\end{cases}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      a ≥ −34
+    correct: true
+  - id: 2
+    text: >-
+      a > −34
+  - id: 3
+    text: >-
+      a ≤ −34
+  - id: 4
+    text: >-
+      a = −34
+  - id: 5
+    text: >-
+      a ≥ −17
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сравни левый конец одного луча с правым концом другого.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-4:theory-parameter
+explanation:
+  text: |
+    Разделим первое неравенство на 3, а второе — на 2.
+
+    x ≤ −51/3 = −17
+
+    x > a/2
+
+    Если a/2 > −17, лучи разделены промежутком.
+
+    Луч влево оканчивается закрашенной точкой −17. Правее расположен пустой конец a/2 луча, направленного вправо.
+
+    При a/2 = −17 общих точек тоже нет: второй луч не включает свой конец. При a/2 < −17 обоим лучам принадлежит −17.
+
+    Общих решений нет при a/2 ≥ −17.
+
+    a ≥ 2 · (−17) = −34
+
+    Ответ: А. a ≥ −34.
+
+    Проверка: при a = −34 первое неравенство даёт x ≤ −17, а второе — x > −17. Ни одно число им обоим не удовлетворяет.
+  html: |
+    <p>Разделим первое неравенство на <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, а второе — на <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>51</mn></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x\le\dfrac{-51}{3}=-17</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>a</mi><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x&gt;\dfrac{a}{2}</annotation></semantics></math></p>
+    <p>Если <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>a</mi><mn>2</mn></mfrac></mstyle><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">\dfrac{a}{2}&gt;-17</annotation></semantics></math>, лучи разделены промежутком.</p>
+    <p><img src="images/linear-inequality-systems-4-09-solution.png" alt="Луч влево оканчивается закрашенной точкой −17. Правее расположен пустой конец a/2 луча, направленного вправо."></p>
+    <p>При <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>a</mi><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">\dfrac{a}{2}=-17</annotation></semantics></math> общих точек тоже нет: второй луч не включает свой конец. При <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>a</mi><mn>2</mn></mfrac></mstyle><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">\dfrac{a}{2}&lt;-17</annotation></semantics></math> обоим лучам принадлежит <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">-17</annotation></semantics></math>.</p>
+    <p>Общих решений нет при <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>a</mi><mn>2</mn></mfrac></mstyle><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">\dfrac{a}{2}\ge-17</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>≥</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">a\ge2\cdot(-17)=-34</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>a</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">a\ge-34</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">a=-34</annotation></semantics></math> первое неравенство даёт <math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x\le-17</annotation></semantics></math>, а второе — <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x&gt;-17</annotation></semantics></math>. Ни одно число им обоим не удовлетворяет.</p>
+  images:
+  - file: images/linear-inequality-systems-4-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+    type: system-parameter-shape
+  number: 315

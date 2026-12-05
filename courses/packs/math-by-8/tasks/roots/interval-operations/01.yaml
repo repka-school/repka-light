@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Найди пересечение промежутков [−19; −6] и (−13; −2].
+  html: '<p>Найди пересечение промежутков <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-19;\,-6]</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>2</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-13;\,-2]</annotation></semantics></math>.</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−19; −2]'
+  - id: 2
+    text: '[−13; −6]'
+  - id: 3
+    text: (−13; −6]
+    correct: true
+  - id: 4
+    text: (−13; −6)
+  - id: 5
+    text: (−13; −2]
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Отметь на оси, где начинается и заканчивается каждый промежуток.
+  theory:
+  - math-by-8:roots:interval-operations:theory
+explanation:
+  text: |
+    Отметим отрезок над осью, а полуинтервал под ней.
+
+    Верхняя штриховка идёт от −19 до −6, нижняя от −13 до −2. На общем участке левый кружок пустой, правый закрашен.
+
+    Общий участок начинается у −13. Само это число исключено из второго промежутка. Справа участок заканчивается в −6, и это число входит в оба промежутка.
+
+    Ответ: В. (−13; −6].
+  html: '<p>Отметим отрезок над осью, а полуинтервал под ней.</p>
+
+    <p><img src="images/roots-interval-operations-01-solution.png" alt="Верхняя штриховка идёт от −19 до −6, нижняя от −13 до −2. На общем участке левый кружок пустой,
+    правый закрашен."></p>
+
+    <p>Общий участок начинается у <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-13</annotation></semantics></math>. Само это число исключено из второго промежутка. Справа участок заканчивается в <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math>, и это число входит в оба промежутка.</p>
+
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>6</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-13;\,-6]</annotation></semantics></math>.</p>
+
+    '
+  images:
+  - file: images/roots-interval-operations-01-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: interval-intersection
+  number: 253

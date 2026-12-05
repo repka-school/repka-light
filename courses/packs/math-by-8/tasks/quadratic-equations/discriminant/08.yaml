@@ -1,0 +1,103 @@
+status: active
+question:
+  text: |
+    Дано уравнение
+
+    (k + 5)x² + (k + 18)x + 13 = 0
+
+    При каких значениях параметра k оно имеет ровно один корень?
+  html: |
+    <p>Дано уравнение</p>
+    <p><math display="block"><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><mo>+</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>13</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(k+5)x^2+(k+18)x+13=0</annotation></semantics></math></p>
+    <p>При каких значениях параметра <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> оно имеет ровно один корень?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −5; 8
+      correct: true
+    - id: 2
+      text: >-
+        −8; −5
+    - id: 3
+      text: >-
+        8
+    - id: 4
+      text: >-
+        −18; −5
+    - id: 5
+      text: >-
+        5; 8
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:discriminant:theory-parameter
+  hint:
+    text: >-
+      Проверь, при каком значении параметра исчезает член с x².
+    html: |
+      <p>Проверь, при каком значении параметра исчезает член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Коэффициент при x² обращается в нуль при k = −5, поэтому этот случай рассмотрим отдельно.
+
+    При k = −5 уравнение линейное: 13x + 13 = 0
+
+    x = −1
+
+    Корень один, значит, k = −5 подходит.
+
+    При k ≠ −5 уравнение квадратное:
+
+    a = k + 5, b = k + 18, c = 13
+
+    D = b² − 4ac =
+
+    = (k + 18)² − 4 · (k + 5) · 13 =
+
+    = k² + 36k + 324 − 52k − 260 =
+
+    = k² − 16k + 64 = (k − 8)²
+
+    Ровно один корень, когда D = 0:
+
+    (k − 8)² = 0
+
+    k = 8
+
+    При k = 8 коэффициент k + 5 = 13 ≠ 0, поэтому и k = 8 подходит.
+
+    Ответ: А. −5; 8.
+
+    Проверка: при k = 8 уравнение 13x² + 26x + 13 = 0 имеет D = 26² − 4 · 13 · 13 = 676 − 676 = 0.
+  html: |
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> обращается в нуль при <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k=-5</annotation></semantics></math>, поэтому этот случай рассмотрим отдельно.</p>
+    <p>При <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k=-5</annotation></semantics></math> уравнение линейное: <math><semantics><mrow><mn>13</mn><mi>x</mi><mo>+</mo><mn>13</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">13x+13=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math></p>
+    <p>Корень один, значит, <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k=-5</annotation></semantics></math> подходит.</p>
+    <p>При <math><semantics><mrow><mi>k</mi><mo>≠</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k\ne-5</annotation></semantics></math> уравнение квадратное:</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mi>k</mi><mo>+</mo><mn>5</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mi>k</mi><mo>+</mo><mn>18</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">a=k+5,\ b=k+18,\ c=13</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><mo>+</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>13</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=(k+18)^2-4\cdot(k+5)\cdot13=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>k</mi><mn>2</mn></msup><mo>+</mo><mn>36</mn><mi>k</mi><mo>+</mo><mn>324</mn><mo>−</mo><mn>52</mn><mi>k</mi><mo>−</mo><mn>260</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=k^2+36k+324-52k-260=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>k</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>k</mi><mo>+</mo><mn>64</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=k^2-16k+64=(k-8)^2</annotation></semantics></math></p>
+    <p>Ровно один корень, когда <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(k-8)^2=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>k</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">k=8</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">k=8</annotation></semantics></math> коэффициент <math><semantics><mrow><mi>k</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>13</mn><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k+5=13\ne0</annotation></semantics></math>, поэтому и <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">k=8</annotation></semantics></math> подходит.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math>; 8.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">k=8</annotation></semantics></math> уравнение <math><semantics><mrow><mn>13</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>26</mn><mi>x</mi><mo>+</mo><mn>13</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">13x^2+26x+13=0</annotation></semantics></math> имеет <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>26</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>13</mn><mo>⋅</mo><mn>13</mn><mo>=</mo><mn>676</mn><mo>−</mo><mn>676</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=26^2-4\cdot13\cdot13=676-676=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 36
+  extra:
+    topic: quadratic-equations
+    lesson: discriminant
+    type: parameter-single

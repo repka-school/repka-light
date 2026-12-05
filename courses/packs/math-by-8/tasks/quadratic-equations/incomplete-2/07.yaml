@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |
+    Реши уравнение:
+
+    55 − (3x + 4)² = 14 − 24x
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><mn>55</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>14</mn><mo>−</mo><mn>24</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">55-(3x+4)^2=14-24x</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −(√57)/3; x = (√57)/3
+    - id: 2
+      text: >-
+        x = −5/9; x = 5/9
+    - id: 3
+      text: >-
+        x = 5/3
+    - id: 4
+      text: >-
+        x = −5/3; x = 5/3
+      correct: true
+    - id: 5
+      text: >-
+        x = −(5√3)/3; x = (5√3)/3
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory
+  hint:
+    text: >-
+      Сначала раскрой квадрат суммы отдельно от стоящего перед ним минуса.
+explanation:
+  text: |
+    По формуле квадрата суммы: (3x + 4)² = (3x)² + 2 · 3x · 4 + 4² =
+
+    = 9x² + 24x + 16
+
+    Перед скобками минус, поэтому знак каждого слагаемого меняется: 55 − 9x² − 24x − 16 = 14 − 24x
+
+    39 − 9x² = 14
+
+    −9x² = 14 − 39
+
+    −9x² = −25
+
+    x² = 25/9
+
+    Так как 25/9 > 0, уравнение имеет два корня:
+
+    x₁ = −√(25/9) = −5/3
+
+    x₂ = √(25/9) = 5/3
+
+    Ответ: Г. x = −5/3; x = 5/3.
+
+    Проверка: при x = 5/3 слева 55 − (5 + 4)² = 55 − 81 = −26, справа 14 − 24 · (5/3) = 14 − 40 = −26; при x = −5/3 слева 55 − (−5 + 4)² = 55 − 1 = 54, справа 14 + 24 · (5/3) = 14 + 40 = 54.
+  html: |
+    <p>По формуле квадрата суммы: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><mi>x</mi><mo>⋅</mo><mn>4</mn><mo>+</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(3x+4)^2=(3x)^2+2\cdot3x\cdot4+4^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>24</mn><mi>x</mi><mo>+</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">=9x^2+24x+16</annotation></semantics></math></p>
+    <p>Перед скобками минус, поэтому знак каждого слагаемого меняется: <math><semantics><mrow><mn>55</mn><mo>−</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>24</mn><mi>x</mi><mo>−</mo><mn>16</mn><mo>=</mo><mn>14</mn><mo>−</mo><mn>24</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">55-9x^2-24x-16=14-24x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>39</mn><mo>−</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">39-9x^2=14</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>14</mn><mo>−</mo><mn>39</mn></mrow><annotation encoding="application/x-tex">-9x^2=14-39</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">-9x^2=-25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x^2=\dfrac{25}{9}</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mfrac><mn>25</mn><mn>9</mn></mfrac><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{25}{9}&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>9</mn></mfrac></mstyle></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{\dfrac{25}{9}}=-\dfrac{5}{3}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>25</mn><mn>9</mn></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_2=\sqrt{\dfrac{25}{9}}=\dfrac{5}{3}</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>5</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{5}{3}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>5</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{5}{3}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>5</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x=\frac{5}{3}</annotation></semantics></math> слева <math><semantics><mrow><mn>55</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>55</mn><mo>−</mo><mn>81</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">55-(5+4)^2=55-81=-26</annotation></semantics></math>, справа <math><semantics><mrow><mn>14</mn><mo>−</mo><mn>24</mn><mo>⋅</mo><mfrac><mn>5</mn><mn>3</mn></mfrac><mo>=</mo><mn>14</mn><mo>−</mo><mn>40</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">14-24\cdot\frac{5}{3}=14-40=-26</annotation></semantics></math>; при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>5</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{5}{3}</annotation></semantics></math> слева <math><semantics><mrow><mn>55</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>55</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>54</mn></mrow><annotation encoding="application/x-tex">55-(-5+4)^2=55-1=54</annotation></semantics></math>, справа <math><semantics><mrow><mn>14</mn><mo>+</mo><mn>24</mn><mo>⋅</mo><mfrac><mn>5</mn><mn>3</mn></mfrac><mo>=</mo><mn>14</mn><mo>+</mo><mn>40</mn><mo>=</mo><mn>54</mn></mrow><annotation encoding="application/x-tex">14+24\cdot\frac{5}{3}=14+40=54</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 19
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'expand-binomial-square'

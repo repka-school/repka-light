@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Сколько корней у уравнения x² = −36?
+  html: |
+    <p>Сколько корней у уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">x^2=-36</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        один: x = −6
+    - id: 2
+      text: >-
+        два: x = −6; x = 6
+    - id: 3
+      text: >-
+        ни одного корня
+      correct: true
+    - id: 4
+      text: >-
+        один: x = −36
+    - id: 5
+      text: >-
+        один: x = −18
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Корни уравнения x² = a — это квадратные корни из числа a. Посмотри на знак правой части.
+    html: |
+      <p>Корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">x^2=a</annotation></semantics></math> — это квадратные корни из числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>. Посмотри на знак правой части.</p>
+explanation:
+  text: |
+    Корни уравнения x² = −36 — это квадратные корни из числа −36.
+
+    Квадрат любого числа не меньше нуля: квадрат положительного и квадрат отрицательного числа положительны, а 0² = 0.
+
+    Так как −36 < 0, равенство x² = −36 не выполняется ни при каком x.
+
+    Ответ: В. Ни одного корня.
+
+    Проверка: (−6)² = 36 ≠ −36 и 6² = 36 ≠ −36, поэтому ни −6, ни 6 не корень.
+  html: |
+    <p>Корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">x^2=-36</annotation></semantics></math> — это квадратные корни из числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">-36</annotation></semantics></math>.</p>
+    <p>Квадрат любого числа не меньше нуля: квадрат положительного и квадрат отрицательного числа положительны, а <math><semantics><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0^2=0</annotation></semantics></math>.</p>
+    <p>Так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>36</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-36&lt;0</annotation></semantics></math>, равенство <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">x^2=-36</annotation></semantics></math> не выполняется ни при каком <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+    <p>Ответ: В. Ни одного корня.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>36</mn><mo>≠</mo><mo form="prefix" stretchy="false">−</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">(-6)^2=36\ne-36</annotation></semantics></math> и <math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn><mo>≠</mo><mo form="prefix" stretchy="false">−</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">6^2=36\ne-36</annotation></semantics></math>, поэтому ни <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math>, ни 6 не корень.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 9
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'x2-count-roots'

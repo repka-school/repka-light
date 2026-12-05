@@ -1,0 +1,43 @@
+kind: theory
+status: active
+question:
+  text: |
+    Чему равна сумма квадратов двух чисел, если их сумма равна −10, а произведение равно −18? В квадрате суммы (u + v)² = u² + 2uv + v² есть лишнее слагаемое 2uv. Вычтем его и получим u² + v² = (−10)² − 2 · (−18) = 136.
+
+    Чтобы составить уравнение для квадратов корней u и v, нужно:
+
+    1) найти их сумму u² + v² = (u + v)² − 2uv;
+
+    2) найти их произведение u²v² = (uv)²;
+
+    3) по сумме и произведению записать приведённое уравнение.
+
+    В нашем примере сумма квадратов равна 136, а их произведение равно (−18)² = 324. Поэтому квадраты — корни уравнения x² − 136x + 324 = 0.
+
+    Теперь пойдём в обратную сторону. Если известно, что u² + v² = 136 и uv = −18, то (u + v)² = 136 + 2 · (−18) = 100. И 10, и −10 при возведении в квадрат дают 100. Поэтому сумма может быть равна 10 или −10.
+
+    При сумме 10 получим x² − 10x − 18 = 0, а при сумме −10 получим x² + 10x − 18 = 0. Дискриминант у обоих равен 10² − 4 · (−18) = 172. Значит, у каждого из уравнений есть два корня.
+
+    Обрати внимание: если квадрат суммы равен нулю, возможна только одна сумма. Если вычисление дало отрицательный квадрат, такой пары чисел нет.
+
+    Запомни: по квадрату суммы проверь оба возможных знака суммы, а для каждого полученного уравнения проверь, есть ли у него корни.
+  html: |
+    <p>Чему равна сумма квадратов двух чисел, если их сумма равна −10, а произведение равно −18? В квадрате суммы <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>u</mi><mi>v</mi><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(u+v)^2=u^2+2uv+v^2</annotation></semantics></math> есть лишнее слагаемое <math><semantics><mrow><mn>2</mn><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">2uv</annotation></semantics></math>. Вычтем его и получим <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>136</mn></mrow><annotation encoding="application/x-tex">u^2+v^2=(-10)^2-2\cdot(-18)=136</annotation></semantics></math>.</p>
+    <p>Чтобы составить уравнение для квадратов корней <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>, нужно:</p>
+    <p>1) найти их сумму <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">u^2+v^2=(u+v)^2-2uv</annotation></semantics></math>;</p>
+    <p>2) найти их произведение <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">u^2v^2=(uv)^2</annotation></semantics></math>;</p>
+    <p>3) по сумме и произведению записать приведённое уравнение.</p>
+    <p>В нашем примере сумма квадратов равна 136, а их произведение равно <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">(-18)^2=324</annotation></semantics></math>. Поэтому квадраты — корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>136</mn><mi>x</mi><mo>+</mo><mn>324</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-136x+324=0</annotation></semantics></math>.</p>
+    <p>Теперь пойдём в обратную сторону. Если известно, что <math><semantics><mrow><msup><mi>u</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>=</mo><mn>136</mn></mrow><annotation encoding="application/x-tex">u^2+v^2=136</annotation></semantics></math> и <math><semantics><mrow><mi>u</mi><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">uv=-18</annotation></semantics></math>, то <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>136</mn><mo>+</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">(u+v)^2=136+2\cdot(-18)=100</annotation></semantics></math>. И 10, и −10 при возведении в квадрат дают 100. Поэтому сумма может быть равна 10 или −10.</p>
+    <p>При сумме 10 получим <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>−</mo><mn>18</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-10x-18=0</annotation></semantics></math>, а при сумме −10 получим <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>−</mo><mn>18</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+10x-18=0</annotation></semantics></math>. Дискриминант у обоих равен <math><semantics><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>172</mn></mrow><annotation encoding="application/x-tex">10^2-4\cdot(-18)=172</annotation></semantics></math>. Значит, у каждого из уравнений есть два корня.</p>
+    <p>Обрати внимание: если квадрат суммы равен нулю, возможна только одна сумма. Если вычисление дало отрицательный квадрат, такой пары чисел нет.</p>
+    <p>Запомни: по квадрату суммы проверь оба возможных знака суммы, а для каждого полученного уравнения проверь, есть ли у него корни.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'vieta-converse'
+learning:
+  title: Что известно о квадратах корней
+  subject: math

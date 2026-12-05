@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    У какой функции наименьшее значение равно 14?
+  html: |
+    <p>У какой функции наименьшее значение равно <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: y = 3(x + 5)² + 14
+    correct: true
+  - id: 2
+    text: y = −3(x + 5)² + 14
+  - id: 3
+    text: y = 3(x − 14)² + 5
+  - id: 4
+    text: y = 3(x + 5)² − 14
+  - id: 5
+    text: y = 3((x + 5)² + 14)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-properties
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory-extremum
+  hint:
+    text: Сначала проверь, у каких парабол ветви направлены вверх. Для каждой из них найди значение функции, когда квадрат равен нулю.
+explanation:
+  text: |
+    Ветви должны быть направлены вверх. Когда квадрат равен нулю, функция должна принимать значение 14.
+
+    Этим условиям отвечает y = 3(x + 5)² + 14. При любом x слагаемое 3(x + 5)² неотрицательно, а при x = −5 равно нулю.
+
+    Ответ: А. y = 3(x + 5)² + 14.
+
+    Проверка: 3 · (−5 + 5)² + 14 = 14.
+  html: |
+    <p>Ветви должны быть направлены вверх. Когда квадрат равен нулю, функция должна принимать значение <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>.</p>
+    <p>Этим условиям отвечает <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">y=3(x+5)^2+14</annotation></semantics></math>. При любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> слагаемое <math><semantics><mrow><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3(x+5)^2</annotation></semantics></math> неотрицательно, а при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math> равно нулю.</p>
+    <p>Ответ: А. <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">y=3(x+5)^2+14</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>14</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">3\cdot(-5+5)^2+14=14</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 55
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: extremum-example

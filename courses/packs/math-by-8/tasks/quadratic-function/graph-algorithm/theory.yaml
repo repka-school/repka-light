@@ -1,0 +1,66 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Построим параболу y = 1,25(x + 5)(x + 1). Какие точки помогут точно провести обе ветви?
+
+    1. Определим направление ветвей. Коэффициент при x² равен 1,25. Он положительный, поэтому ветви идут вверх.
+
+    2. Найдём вершину и ось симметрии. Раскроем скобки, чтобы найти абсциссу вершины по коэффициентам трёхчлена.
+
+    y = 1,25(x² + 6x + 5) =
+
+    = 1,25x² + 7,5x + 6,25
+
+    x_в = −7,5/(2 · 1,25) = −7,5/2,5 = −3
+
+    y_в = 1,25(−3 + 5)(−3 + 1) =
+
+    = 1,25 · 2 · (−2) = −5
+
+    Отметим вершину (−3; −5). Через неё проходит вертикальная ось симметрии x = −3.
+
+    3. Отметим нули. В записи произведением видны два значения, при которых одна из скобок равна нулю: x = −5 и x = −1. Точки (−5; 0) и (−1; 0) лежат на оси абсцисс.
+
+    4. Добавим две точки на одной высоте. На оси ординат x = 0.
+
+    y = 1,25(0 + 5)(0 + 1) = 1,25 · 5 = 6,25
+
+    Точка (0; 6,25) находится на три клетки правее оси симметрии. Отложим три клетки влево от этой оси на той же высоте. Отметим точку (−6; 6,25).
+
+    5. Проведём параболу. Соединим пять точек плавной кривой и продолжим обе ветви вверх.
+
+    На сетке парабола с ветвями вверх. Вершина (−3; −5) лежит на пунктирной оси x = −3. Отмечены пересечения с горизонтальной осью (−5; 0) и (−1; 0). Горизонтальным пунктиром соединены точки (−6; 6,25) и (0; 6,25).
+
+    Обрати внимание: если точка на оси ординат совпала с вершиной, отражение даст ту же точку. Тогда выбери другое значение x, вычисли y и отрази новую точку.
+
+    Запомни: вершина задаёт положение оси симметрии, а точки параболы на одинаковом расстоянии по разные стороны от этой оси лежат на одной высоте.
+  html: |
+    <p><strong>Задача.</strong> Построим параболу <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>1,25</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=1{,}25(x+5)(x+1)</annotation></semantics></math>. Какие точки помогут точно провести обе ветви?</p>
+    <p><strong>1. Определим направление ветвей.</strong> Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен <math><semantics><mn>1,25</mn><annotation encoding="application/x-tex">1{,}25</annotation></semantics></math>. Он положительный, поэтому ветви идут вверх.</p>
+    <p><strong>2. Найдём вершину и ось симметрии.</strong> Раскроем скобки, чтобы найти абсциссу вершины по коэффициентам трёхчлена.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>1,25</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">y=1{,}25(x^2+6x+5)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1,25</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7,5</mn><mi>x</mi><mo>+</mo><mn>6,25</mn></mrow><annotation encoding="application/x-tex">=1{,}25x^2+7{,}5x+6{,}25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mtext>в</mtext></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7,5</mn><mrow><mn>2</mn><mo>⋅</mo><mn>1,25</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>7,5</mn><mn>2,5</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_{в}=-\dfrac{7{,}5}{2\cdot1{,}25}=-\dfrac{7{,}5}{2{,}5}=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mtext>в</mtext></msub><mo>=</mo><mn>1,25</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">y_{в}=1{,}25(-3+5)(-3+1)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1,25</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">=1{,}25\cdot2\cdot(-2)=-5</annotation></semantics></math></p>
+    <p>Отметим вершину <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;-5)</annotation></semantics></math>. Через неё проходит вертикальная ось симметрии <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math>.</p>
+    <p><strong>3. Отметим нули.</strong> В записи произведением видны два значения, при которых одна из скобок равна нулю: <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math>. Точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-5;0)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-1;0)</annotation></semantics></math> лежат на оси абсцисс.</p>
+    <p><strong>4. Добавим две точки на одной высоте.</strong> На оси ординат <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>1,25</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1,25</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>6,25</mn></mrow><annotation encoding="application/x-tex">y=1{,}25(0+5)(0+1)=1{,}25\cdot5=6{,}25</annotation></semantics></math></p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>6,25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;6{,}25)</annotation></semantics></math> находится на три клетки правее оси симметрии. Отложим три клетки влево от этой оси на той же высоте. Отметим точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>6,25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-6;6{,}25)</annotation></semantics></math>.</p>
+    <p><strong>5. Проведём параболу.</strong> Соединим пять точек плавной кривой и продолжим обе ветви вверх.</p>
+    <p><img src="images/graph-algorithm-theory-question.png" alt="На сетке парабола с ветвями вверх. Вершина (−3; −5) лежит на пунктирной оси x = −3. Отмечены пересечения с горизонтальной осью (−5; 0) и (−1; 0). Горизонтальным пунктиром соединены точки (−6; 6,25) и (0; 6,25)."></p>
+    <p><strong>Обрати внимание:</strong> если точка на оси ординат совпала с вершиной, отражение даст ту же точку. Тогда выбери другое значение <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, вычисли <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> и отрази новую точку.</p>
+    <p><strong>Запомни:</strong> вершина задаёт положение оси симметрии, а точки параболы на одинаковом расстоянии по разные стороны от этой оси лежат на одной высоте.</p>
+  images:
+    - file: images/graph-algorithm-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+learning:
+  title: Какие точки нужны для построения
+  subject: math

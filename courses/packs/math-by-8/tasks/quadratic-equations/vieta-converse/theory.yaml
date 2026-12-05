@@ -1,0 +1,49 @@
+kind: theory
+status: active
+question:
+  text: |-
+    Как проверить догадку о двух корнях сразу? Если ты предполагаешь, что корни равны u и v, составь произведение (x − u)(x − v). Оно равно нулю при x = u или x = v, потому что в каждом случае один из множителей равен нулю.
+
+    Раскроем скобки. Получим (x − u)(x − v) = x² − (u + v)x + uv. Теперь можно сравнить коэффициенты с коэффициентами уравнения x² + px + q = 0.
+
+    Теорема, обратная теореме Виета. Если u + v = −p и uv = q, то u и v — корни уравнения x² + px + q = 0. Действительно, его левая часть равна (x − u)(x − v). Если произведение равно нулю, то x − u = 0 или x − v = 0. Отсюда x = u или x = v.
+
+    Эта же формула помогает составить уравнение по двум корням. В приведённом уравнении коэффициент при x противоположен сумме корней, а свободный член равен их произведению.
+
+    Чтобы подобрать целые корни при целом свободном члене q ≠ 0, действуй по шагам.
+
+    1) Определи, какой должна быть сумма корней.
+
+    2) Поищи среди делителей q два числа, которые при умножении дают q.
+
+    3) Проверь сумму выбранных делителей.
+
+    Пример. Для уравнения x² − 26x + 153 = 0 нужна сумма 26. Произведение 153 положительно, значит, знаки двух чисел одинаковы. Сумма 26 положительна, поэтому оба числа положительны.
+
+    Начнём с пар множителей числа 153. Числа 1 и 153 дают слишком большую сумму, как и 3 и 51. Следующая пара — 9 и 17. Проверим сумму: 9 + 17 = 26. По обратной теореме корни уравнения равны 9; 17.
+
+    Обрати внимание: совпадения одного произведения мало. Например, 3 · 51 = 153, но сумма этих множителей равна 54.
+
+    Запомни: пара даёт корни, если подходят и сумма, и произведение.
+  html: |
+    <p>Как проверить догадку о двух корнях сразу? Если ты предполагаешь, что корни равны <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>, составь произведение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>u</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x-u)(x-v)</annotation></semantics></math>. Оно равно нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">x=u</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">x=v</annotation></semantics></math>, потому что в каждом случае один из множителей равен нулю.</p>
+    <p>Раскроем скобки. Получим <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>u</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">(x-u)(x-v)=x^2-(u+v)x+uv</annotation></semantics></math>. Теперь можно сравнить коэффициенты с коэффициентами уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>x</mi><mo>+</mo><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+px+q=0</annotation></semantics></math>.</p>
+    <p>Теорема, обратная теореме Виета. Если <math><semantics><mrow><mi>u</mi><mo>+</mo><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">u+v=-p</annotation></semantics></math> и <math><semantics><mrow><mi>u</mi><mi>v</mi><mo>=</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">uv=q</annotation></semantics></math>, то <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> — корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>x</mi><mo>+</mo><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+px+q=0</annotation></semantics></math>. Действительно, его левая часть равна <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>u</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x-u)(x-v)</annotation></semantics></math>. Если произведение равно нулю, то <math><semantics><mrow><mi>x</mi><mo>−</mo><mi>u</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x-u=0</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>−</mo><mi>v</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x-v=0</annotation></semantics></math>. Отсюда <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">x=u</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>=</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">x=v</annotation></semantics></math>.</p>
+    <p>Эта же формула помогает составить уравнение по двум корням. В приведённом уравнении коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> противоположен сумме корней, а свободный член равен их произведению.</p>
+    <p>Чтобы подобрать целые корни при целом свободном члене <math><semantics><mrow><mi>q</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">q\ne0</annotation></semantics></math>, действуй по шагам.</p>
+    <p>1) Определи, какой должна быть сумма корней.</p>
+    <p>2) Поищи среди делителей <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> два числа, которые при умножении дают <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>.</p>
+    <p>3) Проверь сумму выбранных делителей.</p>
+    <p>Пример. Для уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>26</mn><mi>x</mi><mo>+</mo><mn>153</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-26x+153=0</annotation></semantics></math> нужна сумма 26. Произведение 153 положительно, значит, знаки двух чисел одинаковы. Сумма 26 положительна, поэтому оба числа положительны.</p>
+    <p>Начнём с пар множителей числа 153. Числа 1 и 153 дают слишком большую сумму, как и 3 и 51. Следующая пара — 9 и 17. Проверим сумму: <math><semantics><mrow><mn>9</mn><mo>+</mo><mn>17</mn><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">9+17=26</annotation></semantics></math>. По обратной теореме корни уравнения равны 9; 17.</p>
+    <p>Обрати внимание: совпадения одного произведения мало. Например, <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>51</mn><mo>=</mo><mn>153</mn></mrow><annotation encoding="application/x-tex">3\cdot51=153</annotation></semantics></math>, но сумма этих множителей равна 54.</p>
+    <p>Запомни: пара даёт корни, если подходят и сумма, и произведение.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: vieta-converse
+learning:
+  title: Когда подобранная пара даёт корни
+  subject: math

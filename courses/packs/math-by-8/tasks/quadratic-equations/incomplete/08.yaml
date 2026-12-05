@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Реши уравнение 3,6x² + 2,7x = 0.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>3,6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2,7</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3{,}6x^2+2{,}7x=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −0,75
+    - id: 2
+      text: >-
+        0; 0,75
+    - id: 3
+      text: >-
+        −0,75; 0
+      correct: true
+    - id: 4
+      text: >-
+        −4/3; 0
+    - id: 5
+      text: >-
+        −0,075; 0
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: factoring
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory-roots
+  hint:
+    text: >-
+      Запиши левую часть как произведение с общим множителем x.
+    html: |
+      <p>Запиши левую часть как произведение с общим множителем <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Вынесем x за скобки: x(3,6x + 2,7) = 0
+
+    Произведение равно нулю, когда хотя бы один множитель равен нулю:
+
+    x = 0 или 3,6x + 2,7 = 0
+
+    x₁ = 0
+
+    3,6x = −2,7
+
+    x₂ = −2,7/3,6 = −27/36 =
+
+    = −3/4 = −0,75
+
+    Ответ: В. −0,75; 0.
+
+    Проверка: 3,6 · (−0,75)² + 2,7 · (−0,75) = 3,6 · 0,5625 − 2,025 = 2,025 − 2,025 = 0; при x = 0 оба слагаемых равны нулю.
+  html: |
+    <p>Вынесем <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> за скобки: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3,6</mn><mi>x</mi><mo>+</mo><mn>2,7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(3{,}6x+2{,}7)=0</annotation></semantics></math></p>
+    <p>Произведение равно нулю, когда хотя бы один множитель равен нулю:</p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>3,6</mn><mi>x</mi><mo>+</mo><mn>2,7</mn><mo>=</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l} x=0 \\ 3{,}6x+2{,}7=0 \end{array}\right.</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x_1=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3,6</mn><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,7</mn></mrow><annotation encoding="application/x-tex">3{,}6x=-2{,}7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2,7</mn><mn>3,6</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>27</mn><mn>36</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_2=-\dfrac{2{,}7}{3{,}6}=-\dfrac{27}{36}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,75</mn></mrow><annotation encoding="application/x-tex">=-\dfrac{3}{4}=-0{,}75</annotation></semantics></math></p>
+    <p>Ответ: В. −0,75; 0.</p>
+    <p>Проверка: <math><semantics><mrow><mn>3,6</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,75</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2,7</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,75</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3,6</mn><mo>⋅</mo><mn>0,5625</mn><mo>−</mo><mn>2,025</mn><mo>=</mo><mn>2,025</mn><mo>−</mo><mn>2,025</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3{,}6\cdot(-0{,}75)^2+2{,}7\cdot(-0{,}75)=3{,}6\cdot0{,}5625-2{,}025=2{,}025-2{,}025=0</annotation></semantics></math>; при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> оба слагаемых равны нулю.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 8
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'solve-zero-constant'

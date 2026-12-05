@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Упрости выражение −2√(49b¹⁰), если b < 0.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mrow><mn>49</mn><msup><mi>b</mi><mn>10</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">-2\sqrt{49b^{10}}</annotation></semantics></math>, если <math><semantics><mrow><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        14b⁵
+      correct: true
+    - id: 2
+      text: >-
+        −14b⁵
+    - id: 3
+      text: >-
+        98b⁵
+    - id: 4
+      text: >-
+        −7b⁵
+    - id: 5
+      text: >-
+        −14b⁸
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: absolute-value
+learning:
+  hint:
+    text: >-
+      Запиши подкоренное выражение квадратом одночлена, а потом узнай по условию знак этого одночлена.
+explanation:
+  text: |
+    Запишем подкоренное выражение квадратом одночлена. Показатель 10 делим пополам:
+
+    49b¹⁰ = (7b⁵)²
+
+    √(49b¹⁰) = √((7b⁵)²) = |7b⁵| = −7b⁵
+
+    Так как b < 0, то b⁵ < 0: нечётная степень отрицательного числа отрицательна. Поэтому 7b⁵ < 0 и |7b⁵| = −7b⁵.
+
+    −2√(49b¹⁰) = −2 · (−7b⁵) = 14b⁵
+
+    Ответ: А. 14b⁵.
+
+    Проверка: при b = −1 данное выражение равно −2√(49 · (−1)¹⁰) = −2√(49 · 1) = −2 · 7 = −14, а ответ 14b⁵ равен 14 · (−1)⁵ = −14.
+  html: |
+    <p>Запишем подкоренное выражение квадратом одночлена. Показатель 10 делим пополам:</p>
+    <p><math><semantics><mrow><mn>49</mn><msup><mi>b</mi><mn>10</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><msup><mi>b</mi><mn>5</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">49b^{10}=(7b^5)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>49</mn><msup><mi>b</mi><mn>10</mn></msup></mrow></msqrt><mo>=</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><msup><mi>b</mi><mn>5</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo><mi>|</mi><mn>7</mn><msup><mi>b</mi><mn>5</mn></msup><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><msup><mi>b</mi><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt{49b^{10}}=\sqrt{(7b^5)^2}=|7b^5|=-7b^5</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&lt;0</annotation></semantics></math>, то <math><semantics><mrow><msup><mi>b</mi><mn>5</mn></msup><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b^5&lt;0</annotation></semantics></math>: нечётная степень отрицательного числа отрицательна. Поэтому <math><semantics><mrow><mn>7</mn><msup><mi>b</mi><mn>5</mn></msup><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">7b^5&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>|</mi><mn>7</mn><msup><mi>b</mi><mn>5</mn></msup><mi>|</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><msup><mi>b</mi><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">|7b^5|=-7b^5</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mrow><mn>49</mn><msup><mi>b</mi><mn>10</mn></msup></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><msup><mi>b</mi><mn>5</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>14</mn><msup><mi>b</mi><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">-2\sqrt{49b^{10}}=-2\cdot(-7b^5)=14b^5</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mn>14</mn><msup><mi>b</mi><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">14b^5</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b=-1</annotation></semantics></math> данное выражение равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mrow><mn>49</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>10</mn></msup></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mrow><mn>49</mn><mo>⋅</mo><mn>1</mn></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-2\sqrt{49\cdot(-1)^{10}}=-2\sqrt{49\cdot1}=-2\cdot7=-14</annotation></semantics></math>, а ответ <math><semantics><mrow><mn>14</mn><msup><mi>b</mi><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">14b^5</annotation></semantics></math> равен <math><semantics><mrow><mn>14</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>5</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">14\cdot(-1)^5=-14</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 115
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-even-power'

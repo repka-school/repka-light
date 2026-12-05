@@ -1,0 +1,58 @@
+kind: theory
+status: active
+question:
+  text: |
+    Как узнать, какой из двух графиков выше при одном и том же аргументе? Например, при x = 0 у функций f(x) = x²/2 и g(x) = (6 − x)/2 значения f(0) = 0 и g(0) = 3. Значит, при этом аргументе прямая выше параболы.
+
+    Определение. Неравенства с одним и тем же множеством решений называют равносильными. Например, неравенства f(x) > g(x) и f(x) − g(x) > 0 равносильны: мы вычли g(x) из обеих частей. При положительной разности выше график f. Если f(x) − g(x) < 0, выше график g. Когда разность равна нулю, у графиков есть общая точка с этой абсциссой.
+
+    Чтобы сравнить значения двух функций:
+
+    1) Вычти из обеих частей правую часть неравенства. Направление знака при вычитании сохраняется.
+
+    2) Приведи подобные слагаемые и найди нули разности.
+
+    3) Выбери промежутки, где у разности нужный знак. При нестрогом сравнении добавь её нули.
+
+    Найдём, где в нашем примере f(x) ≤ g(x). Вычтем правую часть и умножим обе части на 2:
+
+    x²/2 − (6 − x)/2 ≤ 0
+
+    x² − (6 − x) ≤ 0
+
+    x² + x − 6 ≤ 0
+
+    Числа −3 и 2 в сумме дают −1, а в произведении −6. По обратной теореме Виета это нули трёхчлена. Ветви направлены вверх, поэтому он неположителен при x ∈ [−3; 2].
+
+    Сплошная парабола и штриховая прямая пересекаются над отметками −3 и 2. Между этими отметками парабола ниже прямой.
+
+    Обрати внимание: при x = −3 и x = 2 точки графиков совпадают. Для строгого сравнения f(x) < g(x) останется только интервал x ∈ (−3; 2).
+
+    Запомни: чтобы сравнить значения двух выражений, найди знак их разности.
+  html: |
+    <p>Как узнать, какой из двух графиков выше при одном и том же аргументе? Например, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">{x=0}</annotation></semantics></math> у функций <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">f(x)=\dfrac{x^2}{2}</annotation></semantics></math> и <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mo>−</mo><mi>x</mi></mrow><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">g(x)=\dfrac{6-x}{2}</annotation></semantics></math> значения <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(0)=0</annotation></semantics></math> и <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">g(0)=3</annotation></semantics></math>. Значит, при этом аргументе прямая выше параболы.</p>
+    <p>Определение. Неравенства с одним и тем же множеством решений называют равносильными. Например, неравенства <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x)&gt;g(x)</annotation></semantics></math> и <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)-g(x)&gt;0</annotation></semantics></math> равносильны: мы вычли <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">g(x)</annotation></semantics></math> из обеих частей. При положительной разности выше график <math><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>. Если <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)-g(x)&lt;0</annotation></semantics></math>, выше график <math><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>. Когда разность равна нулю, у графиков есть общая точка с этой абсциссой.</p>
+    <p>Чтобы сравнить значения двух функций:</p>
+    <p>1) Вычти из обеих частей правую часть неравенства. Направление знака при вычитании сохраняется.</p>
+    <p>2) Приведи подобные слагаемые и найди нули разности.</p>
+    <p>3) Выбери промежутки, где у разности нужный знак. При нестрогом сравнении добавь её нули.</p>
+    <p>Найдём, где в нашем примере <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x)\le g(x)</annotation></semantics></math>. Вычтем правую часть и умножим обе части на 2:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mo>−</mo><mi>x</mi></mrow><mn>2</mn></mfrac></mstyle><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\dfrac{x^2}{2}-\dfrac{6-x}{2}\le0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-(6-x)\le0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+x-6\le0</annotation></semantics></math></p>
+    <p>Числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> и <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> в сумме дают <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>, а в произведении <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math>. По обратной теореме Виета это нули трёхчлена. Ветви направлены вверх, поэтому он неположителен при <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-3;2]</annotation></semantics></math>.</p>
+    <p><img src="images/reducible-inequalities-theory-question.png" alt="Сплошная парабола и штриховая прямая пересекаются над отметками −3 и 2. Между этими отметками парабола ниже прямой."></p>
+    <p>Обрати внимание: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> точки графиков совпадают. Для строгого сравнения <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(x)&lt;g(x)</annotation></semantics></math> останется только интервал <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-3;2)</annotation></semantics></math>.</p>
+    <p>Запомни: чтобы сравнить значения двух выражений, найди знак их разности.</p>
+  images:
+  - file: images/reducible-inequalities-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities
+learning:
+  title: Собери выражение в одной части
+  subject: math

@@ -1,0 +1,66 @@
+kind: theory
+status: active
+question:
+  text: |
+    Даны два неравенства: x < −38 и x ≥ −29. Подходит ли −40, если требуется выполнить хотя бы одно из них? Да: −40 < −38, поэтому первое неравенство выполнено.
+
+    Определение. Решение совокупности неравенств — значение переменной, при котором верно хотя бы одно из них. Слева от неравенств ставят квадратную скобку.
+
+    x < −38 или x ≥ −29
+
+    Число −33 не удовлетворяет ни одному из этих неравенств. Число −29 удовлетворяет второму, поэтому служит решением совокупности.
+
+    Как решить совокупность?
+
+    1) Решим каждое неравенство отдельно.
+
+    2) Отметим решения на числовой прямой.
+
+    3) Возьмём объединение: все точки, отмеченные хотя бы один раз.
+
+    В нашем примере решения первого неравенства лежат слева от −38, а второго — от −29 вправо, включая −29.
+
+    Сверху отмечены луч влево от −38 с пустым концом и луч вправо от −29 с закрашенным концом. На нижней прямой показаны оба луча с разрывом между ними.
+
+    Объединение состоит из двух лучей: (−∞; −38) ∪ [−29; +∞).
+
+    Если один луч целиком лежит в другом, их объединение — больший луч.
+
+    Например, у совокупности x > −43 или x ≥ −24 решение (−43; +∞): второй луч лежит в первом.
+
+    Если два луча вместе покрывают прямую, решением служит вся прямая.
+
+    Например, у совокупности x ≥ −47 или x < −28 решение (−∞; +∞): лучи перекрываются от −47 до −28.
+
+    Обрати внимание: в системе должны выполняться все неравенства сразу. Два луча на рисунке не пересекаются, поэтому у системы из этих же неравенств не было бы решений.
+
+    Запомни: для совокупности объединяем решения, для системы находим их общую часть.
+  html: |
+    <p>Даны два неравенства: <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">x&lt;-38</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">x\ge-29</annotation></semantics></math>. Подходит ли <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">-40</annotation></semantics></math>, если требуется выполнить хотя бы одно из них? Да: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>40</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">-40&lt;-38</annotation></semantics></math>, поэтому первое неравенство выполнено.</p>
+    <p>Определение. Решение совокупности неравенств — значение переменной, при котором верно хотя бы одно из них. Слева от неравенств ставят квадратную скобку.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>38</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>29</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l} x&lt;-38 \\ x\ge -29 \end{array}\right.</annotation></semantics></math></p>
+    <p>Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">-33</annotation></semantics></math> не удовлетворяет ни одному из этих неравенств. Число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">-29</annotation></semantics></math> удовлетворяет второму, поэтому служит решением совокупности.</p>
+    <p>Как решить совокупность?</p>
+    <p>1) Решим каждое неравенство отдельно.</p>
+    <p>2) Отметим решения на числовой прямой.</p>
+    <p>3) Возьмём объединение: все точки, отмеченные хотя бы один раз.</p>
+    <p>В нашем примере решения первого неравенства лежат слева от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">-38</annotation></semantics></math>, а второго — от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">-29</annotation></semantics></math> вправо, включая <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">-29</annotation></semantics></math>.</p>
+    <p><img src="images/linear-inequality-systems-4-theory-question.png" alt="Сверху отмечены луч влево от −38 с пустым концом и луч вправо от −29 с закрашенным концом. На нижней прямой показаны оба луча с разрывом между ними."></p>
+    <p>Объединение состоит из двух лучей: <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>38</mn><mo form="postfix" stretchy="false">)</mo><mo>∪</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>29</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;-38)\cup[-29;+\infty)</annotation></semantics></math>.</p>
+    <p>Если один луч целиком лежит в другом, их объединение — больший луч.</p>
+    <p>Например, у совокупности <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">x&gt;-43</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">x\ge-24</annotation></semantics></math> решение <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>43</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-43;+\infty)</annotation></semantics></math>: второй луч лежит в первом.</p>
+    <p>Если два луча вместе покрывают прямую, решением служит вся прямая.</p>
+    <p>Например, у совокупности <math><semantics><mrow><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">x\ge-47</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">x&lt;-28</annotation></semantics></math> решение <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;+\infty)</annotation></semantics></math>: лучи перекрываются от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">-47</annotation></semantics></math> до <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">-28</annotation></semantics></math>.</p>
+    <p>Обрати внимание: в системе должны выполняться все неравенства сразу. Два луча на рисунке не пересекаются, поэтому у системы из этих же неравенств не было бы решений.</p>
+    <p>Запомни: для совокупности объединяем решения, для системы находим их общую часть.</p>
+  images:
+  - file: images/linear-inequality-systems-4-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+learning:
+  title: Совокупность неравенств
+  subject: math

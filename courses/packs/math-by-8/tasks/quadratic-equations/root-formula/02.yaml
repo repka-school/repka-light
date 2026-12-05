@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |-
+    Реши уравнение 5 − 4x + x²/2 = 0.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>5</mn><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5-4x+\frac{x^2}{2}=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x = −4 − √6; x = −4 + √6
+  - id: 2
+    text: >-
+      x = (4 − √6)/2; x = (4 + √6)/2
+  - id: 3
+    text: >-
+      x = 4 − √26; x = 4 + √26
+  - id: 4
+    text: >-
+      x = 4 − √11; x = 4 + √11
+  - id: 5
+    text: >-
+      x = 4 − √6; x = 4 + √6
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:root-formula:theory
+  hint:
+    text: |-
+      Найди коэффициент при квадрате по самому члену с x². Порядок слагаемых на коэффициенты не влияет.
+    html: |
+      <p>Найди коэффициент при квадрате по самому члену с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>. Порядок слагаемых на коэффициенты не влияет.</p>
+explanation:
+  text: |
+    Запишем слагаемые по убыванию степеней: (1/2)x² − 4x + 5 = 0
+
+    a = 1/2, b = −4, c = 5
+
+    D = b² − 4ac = (−4)² − 4 · (1/2) · 5 =
+
+    = 16 − 10 = 6
+
+    2a = 2 · (1/2) = 1
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (−b − √D)/(2a) = (4 − √6)/1 =
+
+    = 4 − √6
+
+    x₂ = (−b + √D)/(2a) = (4 + √6)/1 =
+
+    = 4 + √6
+
+    Ответ: Д. x = 4 − √6; x = 4 + √6.
+
+    Проверка: (4 + √6)² = 16 + 8√6 + 6 = 22 + 8√6, поэтому 5 − 4(4 + √6) + (22 + 8√6)/2 = 5 − 16 − 4√6 + 11 + 4√6 = 0.
+  html: |
+    <p>Запишем слагаемые по убыванию степеней: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\dfrac{1}{2}x^2-4x+5=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">a=\dfrac{1}{2},\ b=-4,\ c=5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>⋅</mo><mn>5</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=(-4)^2-4\cdot\dfrac{1}{2}\cdot5=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>16</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=16-10=6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>a</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2a=2\cdot\dfrac{1}{2}=1</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>4</mn><mo>−</mo><msqrt><mn>6</mn></msqrt></mrow><mn>1</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{4-\sqrt{6}}{1}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mo>−</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">=4-\sqrt{6}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>4</mn><mo>+</mo><msqrt><mn>6</mn></msqrt></mrow><mn>1</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{4+\sqrt{6}}{1}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mo>+</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">=4+\sqrt{6}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn><mo>−</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">x=4-\sqrt{6}</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn><mo>+</mo><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">x=4+\sqrt{6}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>16</mn><mo>+</mo><mn>8</mn><msqrt><mn>6</mn></msqrt><mo>+</mo><mn>6</mn><mo>=</mo><mn>22</mn><mo>+</mo><mn>8</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">(4+\sqrt{6})^2=16+8\sqrt{6}+6=22+8\sqrt{6}</annotation></semantics></math>, поэтому <math><semantics><mrow><mn>5</mn><mo>−</mo><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mfrac><mrow><mn>22</mn><mo>+</mo><mn>8</mn><msqrt><mn>6</mn></msqrt></mrow><mn>2</mn></mfrac><mo>=</mo><mn>5</mn><mo>−</mo><mn>16</mn><mo>−</mo><mn>4</mn><msqrt><mn>6</mn></msqrt><mo>+</mo><mn>11</mn><mo>+</mo><mn>4</mn><msqrt><mn>6</mn></msqrt><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5-4(4+\sqrt{6})+\frac{22+8\sqrt{6}}{2}=5-16-4\sqrt{6}+11+4\sqrt{6}=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 39
+  extra:
+    topic: quadratic-equations
+    lesson: root-formula
+    type: apply-formula

@@ -1,0 +1,64 @@
+status: active
+question:
+  text: Выбери все верные записи о принадлежности числа множеству.
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: −28 ∈ Z
+    correct: true
+  - id: 2
+    text: 9/14 ∈ Z
+  - id: 3
+    text: √196 ∈ N
+    correct: true
+  - id: 4
+    text: √58 ∈ Q
+  - id: 5
+    text: −√87 ∈ I
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: real-numbers
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Вычисли те корни, под которыми стоят полные квадраты.
+  theory:
+  - math-by-8:roots:irrational-numbers:theory
+  - math-by-8:roots:real-numbers:theory
+explanation:
+  text: |
+    А: −28 — целое число, поэтому −28 ∈ Z.
+
+    В: √196 = 14, так как 14² = 196. Это натуральное число.
+
+    Д: 9² < 87 < 10², поэтому √87 иррационален. Противоположное ему число тоже иррационально: если бы его можно было записать дробью, то смена знака дала бы дробь для √87.
+
+    Ошибки в других вариантах.
+
+    Б: 0 < 9/14 < 1, а между нулём и единицей нет целых чисел.
+
+    Г: 7² < 58 < 8², поэтому 58 не является полным квадратом, а √58 иррационален.
+
+    Ответ: А, В, Д. −28 ∈ Z, √196 ∈ N, −√87 ∈ I.
+  html: |
+    <p>А: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">-28</annotation></semantics></math> — целое число, поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn><mo>∈</mo><mi>Z</mi></mrow><annotation encoding="application/x-tex">-28\in Z</annotation></semantics></math>.</p>
+    <p>В: <math><semantics><mrow><msqrt><mn>196</mn></msqrt><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">\sqrt{196}=14</annotation></semantics></math>, так как <math><semantics><mrow><msup><mn>14</mn><mn>2</mn></msup><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">14^2=196</annotation></semantics></math>. Это натуральное число.</p>
+    <p>Д: <math><semantics><mrow><msup><mn>9</mn><mn>2</mn></msup><mo>&lt;</mo><mn>87</mn><mo>&lt;</mo><msup><mn>10</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">9^2&lt;87&lt;10^2</annotation></semantics></math>, поэтому <math><semantics><msqrt><mn>87</mn></msqrt><annotation encoding="application/x-tex">\sqrt{87}</annotation></semantics></math> иррационален. Противоположное ему число тоже иррационально: если бы его можно было записать дробью, то смена знака дала бы дробь для <math><semantics><msqrt><mn>87</mn></msqrt><annotation encoding="application/x-tex">\sqrt{87}</annotation></semantics></math>.</p>
+    <p><strong>Ошибки в других вариантах.</strong></p>
+    <p>Б: <math><semantics><mrow><mn>0</mn><mo>&lt;</mo><mfrac><mn>9</mn><mn>14</mn></mfrac><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;\frac{9}{14}&lt;1</annotation></semantics></math>, а между нулём и единицей нет целых чисел.</p>
+    <p>Г: <math><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>&lt;</mo><mn>58</mn><mo>&lt;</mo><msup><mn>8</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">7^2&lt;58&lt;8^2</annotation></semantics></math>, поэтому <math><semantics><mn>58</mn><annotation encoding="application/x-tex">58</annotation></semantics></math> не является полным квадратом, а <math><semantics><msqrt><mn>58</mn></msqrt><annotation encoding="application/x-tex">\sqrt{58}</annotation></semantics></math> иррационален.</p>
+    <p>Ответ: А, В, Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn><mo>∈</mo><mi>Z</mi></mrow><annotation encoding="application/x-tex">-28\in Z</annotation></semantics></math>, <math><semantics><mrow><msqrt><mn>196</mn></msqrt><mo>∈</mo><mi>N</mi></mrow><annotation encoding="application/x-tex">\sqrt{196}\in N</annotation></semantics></math>, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>87</mn></msqrt><mo>∈</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">-\sqrt{87}\in I</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 215
+  extra:
+    topic: roots
+    lesson: real-numbers
+    type: set-membership

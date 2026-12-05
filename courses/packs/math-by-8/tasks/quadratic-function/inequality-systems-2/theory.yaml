@@ -1,0 +1,57 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. При каких x точка параболы y = x² + 5 лежит выше прямой y = 5, но не выше прямой y = 41?
+
+    Запишем условие для ординаты одной цепочкой, а затем разделим его на два неравенства.
+
+    5 < x² + 5 ≤ 41
+
+    x² + 5 > 5 и x² + 5 ≤ 41
+
+    x² > 0 и x² ≤ 36
+
+    Вторая строка допускает все числа от −6 до 6. Первая исключает 0. Дугам в полосе соответствуют два промежутка на оси.
+
+    У параболы вершина на пунктирном уровне 5. Сплошной уровень 41 пересекает обе ветви. На оси выделены участки от −6 до 0 и от 0 до 6. Точки −6 и 6 закрашены, точка 0 не закрашена.
+
+    Ответ: x ∈ [−6; 0) ∪ (0; 6].
+
+    Правило. 1) Сравним среднее выражение с каждой границей отдельно, сохраняя знаки. 2) Решим оба неравенства. 3) Оставим общую часть решений. Граничная точка входит в ответ, только если удовлетворяет обоим неравенствам.
+
+    Тем же способом найдём область определения выражения √(x − 15) + √(17 − x). Оба корня должны существовать при одном и том же x.
+
+    x − 15 ≥ 0 и 17 − x ≥ 0
+
+    x ≥ 15, x ≤ 17
+
+    Сумма определена при x ∈ [15; 17]. На каждом конце один из корней равен нулю, а второй существует.
+
+    Обрати внимание: неотрицательным должно быть каждое подкоренное выражение. Даже если одно из них положительно, второе всё равно нужно проверить.
+  html: |
+    <p>Задача. При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> точка параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=x^2+5</annotation></semantics></math> лежит выше прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y=5</annotation></semantics></math>, но не выше прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>41</mn></mrow><annotation encoding="application/x-tex">y=41</annotation></semantics></math>?</p>
+    <p>Запишем условие для ординаты одной цепочкой, а затем разделим его на два неравенства.</p>
+    <p><math><semantics><mrow><mn>5</mn><mo>&lt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo>≤</mo><mn>41</mn></mrow><annotation encoding="application/x-tex">5&lt;x^2+5\le41</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo>&gt;</mo><mn>5</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo>≤</mo><mn>41</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x^2+5&gt;5\\x^2+5\le41\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>36</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x^2&gt;0\\x^2\le36\end{cases}</annotation></semantics></math></p>
+    <p>Вторая строка допускает все числа от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math> до <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>. Первая исключает <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>. Дугам в полосе соответствуют два промежутка на оси.</p>
+    <p><img src="images/inequality-systems-2-theory-question.png" alt="У параболы вершина на пунктирном уровне 5. Сплошной уровень 41 пересекает обе ветви. На оси выделены участки от −6 до 0 и от 0 до 6. Точки −6 и 6 закрашены, точка 0 не закрашена."></p>
+    <p>Ответ: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo separator="true">;</mo><mn>0</mn><mo form="postfix" stretchy="false">)</mo><mo>∪</mo><mo form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>6</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x\in[-6;0)\cup(0;6]</annotation></semantics></math>.</p>
+    <p><b>Правило.</b> 1) Сравним среднее выражение с каждой границей отдельно, сохраняя знаки. 2) Решим оба неравенства. 3) Оставим общую часть решений. Граничная точка входит в ответ, только если удовлетворяет обоим неравенствам.</p>
+    <p>Тем же способом найдём область определения выражения <math><semantics><mrow><msqrt><mrow><mi>x</mi><mo>−</mo><mn>15</mn></mrow></msqrt><mo>+</mo><msqrt><mrow><mn>17</mn><mo>−</mo><mi>x</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{x-15}+\sqrt{17-x}</annotation></semantics></math>. Оба корня должны существовать при одном и том же <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>−</mo><mn>15</mn><mo>≥</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>17</mn><mo>−</mo><mi>x</mi><mo>≥</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x-15\ge0\\17-x\ge0\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>15</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mi>x</mi><mo>≤</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">x\ge15,\quad x\le17</annotation></semantics></math></p>
+    <p>Сумма определена при <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>15</mn><mo separator="true">;</mo><mn>17</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[15;17]</annotation></semantics></math>. На каждом конце один из корней равен нулю, а второй существует.</p>
+    <p><b>Обрати внимание:</b> неотрицательным должно быть каждое подкоренное выражение. Даже если одно из них положительно, второе всё равно нужно проверить.</p>
+  images:
+  - file: images/inequality-systems-2-theory-question.png
+learning:
+  title: От двойной границы к системе
+  subject: math
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2

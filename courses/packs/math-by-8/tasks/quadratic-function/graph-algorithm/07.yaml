@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    На рисунке сторона клетки равна единице. Найди по графику значение функции при x = −5.
+
+    Клетчатая плоскость с единичными делениями. Над отметкой −5 на горизонтальной оси выделена точка левой ветви. От этой отметки до точки семь клеток вверх; вершина расположена на две клетки ниже горизонтальной оси.
+  html: |
+    <p>На рисунке сторона клетки равна единице. Найди по графику значение функции при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math>.</p>
+    <p><img src="images/graph-algorithm-07-question.png" alt="Клетчатая плоскость с единичными делениями. Над отметкой −5 на горизонтальной оси выделена точка левой ветви. От этой отметки до точки семь клеток вверх; вершина расположена на две клетки ниже горизонтальной оси."></p>
+  images:
+    - file: images/graph-algorithm-07-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −5
+    - id: 2
+      text: >-
+        −7
+    - id: 3
+      text: >-
+        −2
+    - id: 4
+      text: >-
+        7
+      correct: true
+    - id: 5
+      text: >-
+        9
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory-read
+  hint:
+    text: Найди указанную абсциссу на горизонтальной оси. От неё поднимись или опустись до параболы и считай высоту по вертикальной оси.
+explanation:
+  text: |
+    Над отметкой −5 на оси абсцисс найдём точку параболы.
+
+    Она на семь клеток выше горизонтальной оси. Клетка равна единице, поэтому её ордината равна 7.
+
+    Ответ: Г. 7.
+  html: |
+    <p>Над отметкой <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> на оси абсцисс найдём точку параболы.</p>
+    <p>Она на семь клеток выше горизонтальной оси. Клетка равна единице, поэтому её ордината равна <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>.</p>
+    <p><strong>Ответ:</strong> Г. <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 67
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: graph-values

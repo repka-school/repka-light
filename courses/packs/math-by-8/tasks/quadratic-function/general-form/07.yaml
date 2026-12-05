@@ -1,0 +1,100 @@
+status: active
+question:
+  text: |
+    Какая из точек лежит на параболе y = 2x² − x − 6?
+  html: |
+    <p>Какая из точек лежит на параболе <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y=2x^2-x-6</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        (15; −3)
+    - id: 2
+      text: >-
+        (−1; −5)
+    - id: 3
+      text: >-
+        (−3; −21)
+    - id: 4
+      text: >-
+        (−2; 4)
+      correct: true
+    - id: 5
+      text: >-
+        (3; 15)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory
+  hint:
+    text: >-
+      Подставь абсциссу каждой точки в формулу и сравни результат с ординатой точки.
+explanation:
+  text: |
+    Точка лежит на параболе, если значение функции при её абсциссе равно её ординате. Подставим абсциссу каждой точки.
+
+    Точка (15; −3):
+
+    2 · 15² − 15 − 6 = 450 − 15 − 6 = 429
+
+    429 ≠ −3, точка не лежит на параболе.
+
+    Точка (−1; −5):
+
+    2 · (−1)² − (−1) − 6 = 2 + 1 − 6 = −3
+
+    −3 ≠ −5, точка не лежит на параболе.
+
+    Точка (−3; −21):
+
+    2 · (−3)² − (−3) − 6 = 18 + 3 − 6 = 15
+
+    15 ≠ −21, точка не лежит на параболе.
+
+    Точка (−2; 4):
+
+    2 · (−2)² − (−2) − 6 = 8 + 2 − 6 = 4
+
+    Результат равен ординате 4, точка лежит на параболе.
+
+    Точка (3; 15):
+
+    2 · 3² − 3 − 6 = 18 − 3 − 6 = 9
+
+    9 ≠ 15, точка не лежит на параболе.
+
+    Ответ: Г. (−2; 4).
+  html: |
+    <p>Точка лежит на параболе, если значение функции при её абсциссе равно её ординате. Подставим абсциссу каждой точки.</p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>15</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(15;\,-3)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mn>15</mn><mn>2</mn></msup><mo>−</mo><mn>15</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>450</mn><mo>−</mo><mn>15</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>429</mn></mrow><annotation encoding="application/x-tex">2\cdot15^2-15-6=450-15-6=429</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>429</mn><mo>≠</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">429\ne-3</annotation></semantics></math>, точка не лежит на параболе.</p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-1;\,-5)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>6</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo>−</mo><mn>6</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">2\cdot(-1)^2-(-1)-6=2+1-6=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>≠</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-3\ne-5</annotation></semantics></math>, точка не лежит на параболе.</p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>21</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-3;\,-21)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>6</mn><mo>=</mo><mn>18</mn><mo>+</mo><mn>3</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">2\cdot(-3)^2-(-3)-6=18+3-6=15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>15</mn><mo>≠</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">15\ne-21</annotation></semantics></math>, точка не лежит на параболе.</p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;\,4)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>6</mn><mo>=</mo><mn>8</mn><mo>+</mo><mn>2</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">2\cdot(-2)^2-(-2)-6=8+2-6=4</annotation></semantics></math></p>
+    <p>Результат равен ординате 4, точка лежит на параболе.</p>
+    <p>Точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3;\,15)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo>−</mo><mn>3</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>18</mn><mo>−</mo><mn>3</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">2\cdot3^2-3-6=18-3-6=9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>9</mn><mo>≠</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">9\ne15</annotation></semantics></math>, точка не лежит на параболе.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;\,4)</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 38
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'point-on-parabola'

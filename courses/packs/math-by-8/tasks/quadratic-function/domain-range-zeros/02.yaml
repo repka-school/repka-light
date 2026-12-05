@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Ветви направлены вниз. Вершина расположена над отметкой 2 горизонтальной оси на уровне отметки 3 вертикальной оси.
+
+    Какое неравенство задаёт множество значений функции, график которой изображён на рисунке?
+  html: |
+    <p><img src="images/domain-range-zeros-02-question.png" alt="Ветви направлены вниз. Вершина расположена над отметкой 2 горизонтальной оси на уровне отметки 3 вертикальной оси."></p>
+    <p>Какое неравенство задаёт множество значений функции, график которой изображён на рисунке?</p>
+  images:
+  - file: images/domain-range-zeros-02-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: y ≥ 3
+  - id: 2
+    text: y < 3
+  - id: 3
+    text: y ≤ 2
+  - id: 4
+    text: y ≤ −3
+  - id: 5
+    text: y ≤ 3
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory
+  hint:
+    text: Проверь, каких высот достигают ветви и входит ли высота вершины в ответ.
+explanation:
+  text: |
+    Вершина находится на высоте 3, и обе ветви спускаются от неё.
+
+    На любой высоте ниже 3 горизонтальная прямая пересекает параболу. Сама высота 3 тоже достигается, поэтому y ≤ 3.
+
+    Ответ: Д. y ≤ 3.
+  html: |
+    <p>Вершина находится на высоте <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, и обе ветви спускаются от неё.</p>
+    <p>На любой высоте ниже <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> горизонтальная прямая пересекает параболу. Сама высота <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> тоже достигается, поэтому <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y\le 3</annotation></semantics></math>.</p>
+    <p><strong>Ответ:</strong> Д. <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y\le 3</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: graph-range
+  number: 86

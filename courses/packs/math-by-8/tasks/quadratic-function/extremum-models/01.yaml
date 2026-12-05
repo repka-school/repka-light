@@ -1,0 +1,59 @@
+status: active
+question:
+  text: |
+    Насос наполняет бак вместимостью 30 л. В первые 6 мин объём воды в литрах меняется по формуле V(t) = 14 + 3,6t − 0,2t², где t — время в минутах с момента включения насоса. Сколько литров воды будет в баке через 4 мин?
+  html: |
+    <p>Насос наполняет бак вместимостью <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math> л. В первые <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> мин объём воды в литрах меняется по формуле <math><semantics><mrow><mi>V</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>14</mn><mo>+</mo><mn>3,6</mn><mi>t</mi><mo>−</mo><mn>0,2</mn><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">V(t)=14+3{,}6t-0{,}2t^2</annotation></semantics></math>, где <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> — время в минутах с момента включения насоса. Сколько литров воды будет в баке через <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> мин?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 27,6 л
+  - id: 2
+    text: 31,6 л
+  - id: 3
+    text: 25,2 л
+    correct: true
+  - id: 4
+    text: 28,4 л
+  - id: 5
+    text: 11,2 л
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:extremum-models:theory
+  hint:
+    text: Подставь время в формулу объёма и обрати внимание, какую величину нужно возвести в квадрат.
+explanation:
+  text: |
+    Подставим t = 4: это время входит в первые 6 мин.
+
+    V(4) = 14 + 3,6 · 4 − 0,2 · 4² =
+
+    = 14 + 14,4 − 0,2 · 16 =
+
+    = 14 + 14,4 − 3,2 = 25,2
+
+    Ответ: В. 25,2 л.
+
+    Проверка: 14 < 25,2 < 30. Воды стало больше, и она помещается в бак.
+  html: |
+    <p>Подставим <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=4</annotation></semantics></math>: это время входит в первые <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> мин.</p>
+    <p><math><semantics><mrow><mi>V</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>14</mn><mo>+</mo><mn>3,6</mn><mo>⋅</mo><mn>4</mn><mo>−</mo><mn>0,2</mn><mo>⋅</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">V(4)=14+3{,}6\cdot4-0{,}2\cdot4^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>14</mn><mo>+</mo><mn>14,4</mn><mo>−</mo><mn>0,2</mn><mo>⋅</mo><mn>16</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=14+14{,}4-0{,}2\cdot16=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>14</mn><mo>+</mo><mn>14,4</mn><mo>−</mo><mn>3,2</mn><mo>=</mo><mn>25,2</mn></mrow><annotation encoding="application/x-tex">=14+14{,}4-3{,}2=25{,}2</annotation></semantics></math></p>
+    <p><strong>Ответ:</strong> В. <math><semantics><mn>25,2</mn><annotation encoding="application/x-tex">25{,}2</annotation></semantics></math> л.</p>
+    <p>Проверка: <math><semantics><mrow><mn>14</mn><mo>&lt;</mo><mn>25,2</mn><mo>&lt;</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">14&lt;25{,}2&lt;30</annotation></semantics></math>. Воды стало больше, и она помещается в бак.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 132
+  extra:
+    topic: quadratic-function
+    lesson: extremum-models
+    type: model-evaluate

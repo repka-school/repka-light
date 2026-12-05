@@ -1,0 +1,99 @@
+status: active
+question:
+  text: |
+    Найди все x, при которых выполнено хотя бы одно неравенство:
+
+    4x² − 19x − 63 < 0 или 4x + 14 ≤ 5.
+  html: '<p>Найди все <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, при которых выполнено хотя бы одно неравенство:</p>
+
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>19</mn><mi>x</mi><mo>−</mo><mn>63</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-19x-63&lt;0</annotation></semantics></math> или <math><semantics><mrow><mn>4</mn><mi>x</mi><mo>+</mo><mn>14</mn><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">4x+14\le5</annotation></semantics></math>.</p>'
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−∞; 7)
+    correct: true
+  - id: 2
+    text: x ∈ (−2,25; 7)
+  - id: 3
+    text: x ∈ (−∞; 7]
+  - id: 4
+    text: x ∈ (−∞; −2,25) ∪ (−2,25; 7)
+  - id: 5
+    text: x ∈ (−∞; −2,25] ∪ (7; +∞)
+explanation:
+  text: |
+    Найдём нули трёхчлена.
+
+    D = (−19)² − 4 · 4 · (−63) =
+
+    = 361 + 1008 = 1369 = 37²
+
+    x₁ = (19 − 37)/8 = −2,25
+
+    x₂ = (19 + 37)/8 = 7
+
+    Старший коэффициент положителен, поэтому трёхчлен отрицателен между корнями: −2,25 < x < 7.
+
+    Во втором неравенстве вычтем 14 из обеих частей:
+
+    4x ≤ 5 − 14 = −9
+
+    x ≤ −2,25.
+
+    I: интервал с открытыми концами −2,25 и 7. II: левый луч до −2,25 включительно. I ∪ II: левый луч с открытым концом 7.
+
+    Левый луч включает точку −2,25, а интервал даёт все числа от неё до 7, исключая 7.
+
+    Ответ: А. x ∈ (−∞; 7).
+
+    Проверка: при x = −2,25 во втором неравенстве −9 + 14 = 5. При x = 7 трёхчлен равен нулю, а левая часть второго неравенства равна 42, что больше 5.
+  html: '<p>Найдём нули трёхчлена.</p>
+
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>63</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-19)^2-4\cdot4\cdot(-63)=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mn>361</mn><mo>+</mo><mn>1008</mn><mo>=</mo><mn>1369</mn><mo>=</mo><msup><mn>37</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=361+1008=1369=37^2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>19</mn><mo>−</mo><mn>37</mn></mrow><mn>8</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,25</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{19-37}{8}=-2{,}25</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>19</mn><mo>+</mo><mn>37</mn></mrow><mn>8</mn></mfrac></mstyle><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{19+37}{8}=7</annotation></semantics></math></p>
+
+    <p>Старший коэффициент положителен, поэтому трёхчлен отрицателен между корнями: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,25</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-2{,}25&lt;x&lt;7</annotation></semantics></math>.</p>
+
+    <p>Во втором неравенстве вычтем <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> из обеих частей:</p>
+
+    <p><math><semantics><mrow><mn>4</mn><mi>x</mi><mo>≤</mo><mn>5</mn><mo>−</mo><mn>14</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">4x\le5-14=-9</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>2,25</mn></mrow><annotation encoding="application/x-tex">x\le-2{,}25</annotation></semantics></math>.</p>
+
+    <p><img src="images/inequality-unions-08-solution.png" alt="I: интервал с открытыми концами −2,25 и 7. II: левый луч до −2,25 включительно. I ∪ II: левый луч с открытым концом 7."></p>
+
+    <p>Левый луч включает точку <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2,25</mn></mrow><annotation encoding="application/x-tex">-2{,}25</annotation></semantics></math>, а интервал даёт все числа от неё до <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>, исключая <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>.</p>
+
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;7)</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,25</mn></mrow><annotation encoding="application/x-tex">x=-2{,}25</annotation></semantics></math> во втором неравенстве <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>+</mo><mn>14</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-9+14=5</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math> трёхчлен равен нулю, а левая часть второго неравенства равна <math><semantics><mn>42</mn><annotation encoding="application/x-tex">42</annotation></semantics></math>, что больше <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>.</p>'
+  images:
+  - file: images/inequality-unions-08-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: linear-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:quadratic-inequalities:theory-roots
+  - math-by-8:quadratic-function:inequality-unions:theory
+  hint:
+    text: Определи, между какими числами квадратный трёхчлен отрицателен.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: mixed-union
+  number: 215

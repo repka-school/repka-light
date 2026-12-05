@@ -1,0 +1,55 @@
+kind: theory
+status: active
+question:
+  text: |
+    Как найти все корни уравнения x² + 14x = 0? Вынеси x за скобки. Получится x(x + 14) = 0.
+
+    Произведение равно нулю, когда хотя бы один множитель равен нулю. Квадратная скобка слева означает «или»: достаточно, чтобы выполнялось одно из двух равенств. x = 0 или x + 14 = 0
+
+    Первый множитель даёт корень 0, второй даёт корень −14.
+
+    Чтобы решить неполное квадратное уравнение, действуй в два шага.
+
+    1) Посмотри, какие члены остались в уравнении, когда справа стоит ноль.
+
+    2) Выбери способ по оставшимся членам.
+
+    Если остались члены с x² и x, вынеси x за скобки, как в первом примере. Приравняй каждый множитель к нулю.
+
+    Если остались член с x² и свободный член, вырази x². Если справа от x² стоит положительное число, у уравнения два противоположных корня. Если справа отрицательное число, корней нет, ведь квадрат числа неотрицателен.
+
+    Если остался только член с x², раздели обе части на его коэффициент. Получится x² = 0. Только ноль имеет квадрат, равный нулю.
+
+    Например, реши уравнение 5x² − 80 = 0.
+
+    1) В нём остались член с x² и свободный член.
+
+    2) Вырази квадрат. Из 5x² = 80 получишь x² = 16. Квадрат каждого из чисел −4 и 4 равен 16, значит, корни уравнения x = −4; x = 4.
+
+    Обрати внимание: если сразу разделить x(x + 14) = 0 на x, потеряется корень x = 0. Ведь делить на x можно только при x ≠ 0.
+
+    Запомни: вид неполного квадратного уравнения подсказывает первый шаг — вынести x за скобки или выразить x².
+  html: |
+    <p>Как найти все корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>14</mn><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+14x=0</annotation></semantics></math>? Вынеси <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> за скобки. Получится <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(x+14)=0</annotation></semantics></math>.</p>
+    <p>Произведение равно нулю, когда хотя бы один множитель равен нулю. Квадратная скобка слева означает «или»: достаточно, чтобы выполнялось одно из двух равенств. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>+</mo><mn>14</mn><mo>=</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l} x=0 \\ x+14=0 \end{array}\right.</annotation></semantics></math></p>
+    <p>Первый множитель даёт корень 0, второй даёт корень −14.</p>
+    <p>Чтобы решить неполное квадратное уравнение, действуй в два шага.</p>
+    <p>1) Посмотри, какие члены остались в уравнении, когда справа стоит ноль.</p>
+    <p>2) Выбери способ по оставшимся членам.</p>
+    <p>Если остались члены с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> и <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, вынеси <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> за скобки, как в первом примере. Приравняй каждый множитель к нулю.</p>
+    <p>Если остались член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> и свободный член, вырази <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>. Если справа от <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> стоит положительное число, у уравнения два противоположных корня. Если справа отрицательное число, корней нет, ведь квадрат числа неотрицателен.</p>
+    <p>Если остался только член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, раздели обе части на его коэффициент. Получится <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2=0</annotation></semantics></math>. Только ноль имеет квадрат, равный нулю.</p>
+    <p>Например, реши уравнение <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>80</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">5x^2-80=0</annotation></semantics></math>.</p>
+    <p>1) В нём остались член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> и свободный член.</p>
+    <p>2) Вырази квадрат. Из <math><semantics><mrow><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">5x^2=80</annotation></semantics></math> получишь <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x^2=16</annotation></semantics></math>. Квадрат каждого из чисел −4 и 4 равен 16, значит, корни уравнения <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math>.</p>
+    <p>Обрати внимание: если сразу разделить <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(x+14)=0</annotation></semantics></math> на <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, потеряется корень <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>. Ведь делить на <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> можно только при <math><semantics><mrow><mi>x</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x\ne0</annotation></semantics></math>.</p>
+    <p>Запомни: вид неполного квадратного уравнения подсказывает первый шаг — вынести <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> за скобки или выразить <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+learning:
+  title: Какой член пропущен и как найти корни
+  subject: math

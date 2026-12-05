@@ -1,0 +1,57 @@
+kind: theory
+status: active
+question:
+  text: |
+    При каких x можно вычислить √(25 − (x + 14)²)? Квадратный корень существует, когда под корнем ноль или положительное число, поэтому 25 − (x + 14)² ≥ 0.
+
+    Значит, (x + 14)² ≤ 25. Квадраты чисел −5 и 5 равны 25. Между этими числами квадрат меньше 25, а за границами — больше.
+
+    −5 ≤ x + 14 ≤ 5
+
+    −19 ≤ x ≤ −9
+
+    На оси x выделен отрезок от −19 до −9. Оба конца закрашены.
+
+    Определение. Область определения функции — множество всех значений аргумента, при которых её формула имеет смысл. В нашем примере это x ∈ [−19; −9].
+
+    Чтобы найти область определения корня, 1) запиши условие для подкоренного выражения, 2) реши неравенство, 3) проверь его границы в исходной формуле.
+
+    Например, на левой границе подкоренное выражение равно 25 − (−19 + 14)² = 25 − (−5)² = 0. На правой границе оно тоже равно нулю. Обе точки подходят.
+
+    Обрати внимание: если требуется (x + 14)² > 25, подходят числа, для которых x + 14 < −5 или x + 14 > 5. На оси это два луча за концами выделенного отрезка, без самих концов.
+
+    Запомни: подкоренное выражение должно быть неотрицательным, а при сравнении квадрата с положительным числом нужно учитывать оба знака основания.
+  html: '<p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> можно вычислить <math><semantics><msqrt><mrow><mn>25</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{25-(x+14)^2}</annotation></semantics></math>? Квадратный корень существует, когда под корнем ноль или положительное число, поэтому
+    <math><semantics><mrow><mn>25</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">25-(x+14)^2\ge0</annotation></semantics></math>.</p>
+
+    <p>Значит, <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">(x+14)^2\le25</annotation></semantics></math>. Квадраты чисел <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> и <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> равны <math><semantics><mn>25</mn><annotation encoding="application/x-tex">25</annotation></semantics></math>. Между этими числами квадрат меньше <math><semantics><mn>25</mn><annotation encoding="application/x-tex">25</annotation></semantics></math>, а за границами — больше.</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>≤</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5\le x+14\le5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-19\le x\le-9</annotation></semantics></math></p>
+
+    <p><img src="images/reducible-inequalities-theory-domain-question.png" alt="На оси x выделен отрезок от −19 до −9. Оба конца закрашены."></p>
+
+    <p>Определение. Область определения функции — множество всех значений аргумента, при которых её формула имеет смысл. В нашем примере это <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-19;-9]</annotation></semantics></math>.</p>
+
+    <p>Чтобы найти область определения корня, 1) запиши условие для подкоренного выражения, 2) реши неравенство, 3) проверь его границы в исходной
+    формуле.</p>
+
+    <p>Например, на левой границе подкоренное выражение равно <math><semantics><mrow><mn>25</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>25</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">25-(-19+14)^2=25-(-5)^2=0</annotation></semantics></math>. На правой границе оно тоже равно нулю. Обе точки подходят.</p>
+
+    <p>Обрати внимание: если требуется <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">(x+14)^2&gt;25</annotation></semantics></math>, подходят числа, для которых <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>14</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x+14&lt;-5</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>14</mn><mo>&gt;</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x+14&gt;5</annotation></semantics></math>. На оси это два луча за концами выделенного
+    отрезка, без самих концов.</p>
+
+    <p>Запомни: подкоренное выражение должно быть неотрицательным, а при сравнении квадрата с положительным числом нужно учитывать оба знака основания.</p>'
+  images:
+  - file: images/reducible-inequalities-theory-domain-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities
+learning:
+  title: Условия для квадрата и корня
+  subject: math

@@ -1,0 +1,50 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Квадратная плитка имеет площадь 3,61 дм². Найдём длину её стороны.
+
+    Пусть a дм — сторона плитки. Площадь квадрата равна квадрату его стороны: a² = 3,61. У этого уравнения два решения, положительное и отрицательное, но длина не бывает отрицательной, поэтому a — арифметический корень: a = √3,61.
+
+    3,61 = 361/100, 19² = 361 и 10² = 100, поэтому значение корня — 19/10 = 1,9. Так как 1,9 ≥ 0 и 1,9² = 3,61, то a = 1,9.
+
+    Запомни: сторона квадрата равна арифметическому корню из его площади: a = √S.
+
+    Если стороны прямоугольника связаны отношением, его удобно разрезать на равные квадраты. Пусть площадь прямоугольника 1200 см², а ширина составляет 3/4 длины. Разделим длину на 4 равные части: в ширине таких частей 3, и прямоугольник делится на 4 · 3 = 12 равных квадратов. Пусть a см — сторона одного квадрата.
+
+    Прямоугольник разрезан штриховыми линиями на 12 равных квадратов: 4 по длине и 3 по ширине. Сторона одного квадрата a, длина прямоугольника 4a, ширина 3a.
+
+    Площадь одного квадрата — 1200 : 12 = 100 см². Так как 10 ≥ 0 и 10² = 100, то a = √100 = 10. Длина прямоугольника 4 · 10 = 40 см, ширина 3 · 10 = 30 см.
+
+    Если фигура сложена из квадратов, сначала по площади находим сторону каждого квадрата. Периметр считаем, обходя край фигуры: граница, по которой квадраты приложены друг к другу, лежит внутри фигуры и в периметр не входит.
+
+    Так же выражают из формулы букву, которая стоит в квадрате. Площадь круга S = πr². Разделим обе части на π: r² = S/π. Радиус не бывает отрицательным, поэтому r = √(S/π).
+
+    Чтобы выразить из формулы букву, которая стоит в квадрате, нужно:
+    1) добиться, чтобы в одной части равенства остался только её квадрат;
+    2) если буква не бывает отрицательной (длина, радиус, время), записать её как арифметический корень из другой части.
+
+    Обрати внимание: под корень идёт вся другая часть равенства. От квадрата избавляются, извлекая корень, а не деля на 2: r ≠ S/(2π).
+  html: |
+    <p>Задача. Квадратная плитка имеет площадь 3,61 дм². Найдём длину её стороны.</p>
+    <p>Пусть <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> дм — сторона плитки. Площадь квадрата равна квадрату его стороны: <math><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><mn>3,61</mn></mrow><annotation encoding="application/x-tex">a^2=3{,}61</annotation></semantics></math>. У этого уравнения два решения, положительное и отрицательное, но длина не бывает отрицательной, поэтому <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> — арифметический корень: <math><semantics><mrow><mi>a</mi><mo>=</mo><msqrt><mn>3,61</mn></msqrt></mrow><annotation encoding="application/x-tex">a=\sqrt{3{,}61}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>3,61</mn><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>361</mn><mn>100</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">3{,}61=\dfrac{361}{100}</annotation></semantics></math>, <math><semantics><mrow><msup><mn>19</mn><mn>2</mn></msup><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">19^2=361</annotation></semantics></math> и <math><semantics><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">10^2=100</annotation></semantics></math>, поэтому значение корня — <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>19</mn><mn>10</mn></mfrac></mstyle><mo>=</mo><mn>1,9</mn></mrow><annotation encoding="application/x-tex">\dfrac{19}{10}=1{,}9</annotation></semantics></math>. Так как <math><semantics><mrow><mn>1,9</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1{,}9\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>1,9</mn><mn>2</mn></msup><mo>=</mo><mn>3,61</mn></mrow><annotation encoding="application/x-tex">1{,}9^2=3{,}61</annotation></semantics></math>, то <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1,9</mn></mrow><annotation encoding="application/x-tex">a=1{,}9</annotation></semantics></math>.</p>
+    <p>Запомни: сторона квадрата равна арифметическому корню из его площади: <math><semantics><mrow><mi>a</mi><mo>=</mo><msqrt><mi>S</mi></msqrt></mrow><annotation encoding="application/x-tex">a=\sqrt{S}</annotation></semantics></math>.</p>
+    <p>Если стороны прямоугольника связаны отношением, его удобно разрезать на равные квадраты. Пусть площадь прямоугольника 1200 см², а ширина составляет <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{3}{4}</annotation></semantics></math> длины. Разделим длину на 4 равные части: в ширине таких частей 3, и прямоугольник делится на <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">4\cdot3=12</annotation></semantics></math> равных квадратов. Пусть <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> см — сторона одного квадрата.</p>
+    <p><img src="images/arithmetic-root-3-grid-question.png" alt="Прямоугольник разрезан штриховыми линиями на 12 равных квадратов: 4 по длине и 3 по ширине. Сторона одного квадрата a, длина прямоугольника 4a, ширина 3a."></p>
+    <p>Площадь одного квадрата — <math><semantics><mrow><mn>1200</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>12</mn><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">1200:12=100</annotation></semantics></math> см². Так как <math><semantics><mrow><mn>10</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">10\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">10^2=100</annotation></semantics></math>, то <math><semantics><mrow><mi>a</mi><mo>=</mo><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">a=\sqrt{100}=10</annotation></semantics></math>. Длина прямоугольника <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">4\cdot10=40</annotation></semantics></math> см, ширина <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">3\cdot10=30</annotation></semantics></math> см.</p>
+    <p>Если фигура сложена из квадратов, сначала по площади находим сторону каждого квадрата. Периметр считаем, обходя край фигуры: граница, по которой квадраты приложены друг к другу, лежит внутри фигуры и в периметр не входит.</p>
+    <p>Так же выражают из формулы букву, которая стоит в квадрате. Площадь круга <math><semantics><mrow><mi>S</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">S=\pi r^2</annotation></semantics></math>. Разделим обе части на <math><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>: <math><semantics><mrow><msup><mi>r</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>S</mi><mi>π</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">r^2=\dfrac{S}{\pi}</annotation></semantics></math>. Радиус не бывает отрицательным, поэтому <math><semantics><mrow><mi>r</mi><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>S</mi><mi>π</mi></mfrac></mstyle></msqrt></mrow><annotation encoding="application/x-tex">r=\sqrt{\dfrac{S}{\pi}}</annotation></semantics></math>.</p>
+    <p>Чтобы выразить из формулы букву, которая стоит в квадрате, нужно:<br>1) добиться, чтобы в одной части равенства остался только её квадрат;<br>2) если буква не бывает отрицательной (длина, радиус, время), записать её как арифметический корень из другой части.</p>
+    <p>Обрати внимание: под корень идёт вся другая часть равенства. От квадрата избавляются, извлекая корень, а не деля на 2: <math><semantics><mrow><mi>r</mi><mo>≠</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>S</mi><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">r\ne\dfrac{S}{2\pi}</annotation></semantics></math>.</p>
+  images:
+    - file: images/arithmetic-root-3-grid-question.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+learning:
+  title: Корень в задачах на площадь и в формулах
+  subject: math

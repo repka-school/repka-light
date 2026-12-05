@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Какое рассуждение по определению проверяет, верно ли равенство √(3 6/25) = 1 4/5?
+  html: |
+    <p>Какое рассуждение по определению проверяет, верно ли равенство <math><semantics><mrow><msqrt><mrow><mn>3</mn><mfrac><mn>6</mn><mn>25</mn></mfrac></mrow></msqrt><mo>=</mo><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{3\frac{6}{25}}=1\frac{4}{5}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        (1 4/5)² = 1 + 16/25 = 1 16/25, поэтому равенство неверно
+    - id: 2
+      text: >-
+        (1 4/5)² = 3 6/25, поэтому равенство верно
+    - id: 3
+      text: >-
+        3 6/25 ≥ 0, поэтому равенство верно
+    - id: 4
+      text: >-
+        1 4/5 ≥ 0 и (1 4/5)² = 3 6/25, поэтому равенство верно
+      correct: true
+    - id: 5
+      text: >-
+        (3 6/25)² = 6561/625 ≠ 1 4/5, поэтому равенство неверно
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: |
+      Вспомни, какие два условия должно выполнять число b, чтобы было верно √a = b.
+    html: |
+      <p>Вспомни, какие два условия должно выполнять число <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, чтобы было верно <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">\sqrt{a}=b</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    По определению √a = b, если выполнены два условия: b ≥ 0 и b² = a. Проверим оба для b = 1 4/5.
+
+    Первое условие выполнено: 1 4/5 ≥ 0.
+
+    Для второго переведём 1 4/5 в неправильную дробь и возведём её в квадрат:
+
+    1 4/5 = (1 · 5 + 4)/5 = 9/5
+
+    (9/5)² = 81/25 = 3 6/25
+
+    Оба условия выполнены, поэтому равенство верно. Оба условия проверяет только рассуждение Г.
+
+    Ответ: Г. 1 4/5 ≥ 0 и (1 4/5)² = 3 6/25, поэтому равенство верно.
+
+    Ошибки в других вариантах.
+
+    А: смешанное число возвели в квадрат по частям. Но 1 4/5 = 1 + 4/5, и квадрат суммы не равен сумме квадратов: на самом деле (1 4/5)² = 81/25 = 3 6/25.
+
+    Б: проверено только второе условие. Квадрат числа −1 4/5 тоже равен 3 6/25, поэтому одно это условие не отличает арифметический корень от отрицательного: без проверки b ≥ 0 рассуждение не доказывает равенство.
+
+    В: условие 3 6/25 ≥ 0 говорит только о том, что корень из этого числа существует, но не о том, чему он равен.
+
+    Д: в квадрат возвели подкоренное число, а не 1 4/5. По определению проверяют, что квадрат правой части равен подкоренному числу.
+  html: |
+    <p>По определению <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">\sqrt{a}=b</annotation></semantics></math>, если выполнены два условия: <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>. Проверим оба для <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">b=1\frac{4}{5}</annotation></semantics></math>.</p>
+    <p>Первое условие выполнено: <math><semantics><mrow><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1\frac{4}{5}\ge0</annotation></semantics></math>.</p>
+    <p>Для второго переведём <math><semantics><mrow><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">1\frac{4}{5}</annotation></semantics></math> в неправильную дробь и возведём её в квадрат:</p>
+    <p><math><semantics><mrow><mn>1</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>⋅</mo><mn>5</mn><mo>+</mo><mn>4</mn></mrow><mn>5</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>5</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">1\dfrac{4}{5}=\dfrac{1\cdot5+4}{5}=\dfrac{9}{5}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>5</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>81</mn><mn>25</mn></mfrac></mstyle><mo>=</mo><mn>3</mn><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mn>25</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(\dfrac{9}{5}\right)^2=\dfrac{81}{25}=3\dfrac{6}{25}</annotation></semantics></math></p>
+    <p>Оба условия выполнены, поэтому равенство верно. Оба условия проверяет только рассуждение Г.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1\frac{4}{5}\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>3</mn><mfrac><mn>6</mn><mn>25</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(1\frac{4}{5}\right)^2=3\frac{6}{25}</annotation></semantics></math>, поэтому равенство верно.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: смешанное число возвели в квадрат по частям. Но <math><semantics><mrow><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>=</mo><mn>1</mn><mo>+</mo><mfrac><mn>4</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">1\frac{4}{5}=1+\frac{4}{5}</annotation></semantics></math>, и квадрат суммы не равен сумме квадратов: на самом деле <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>81</mn><mn>25</mn></mfrac><mo>=</mo><mn>3</mn><mfrac><mn>6</mn><mn>25</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(1\frac{4}{5}\right)^2=\frac{81}{25}=3\frac{6}{25}</annotation></semantics></math>.</p>
+    <p>Б: проверено только второе условие. Квадрат числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">-1\frac{4}{5}</annotation></semantics></math> тоже равен <math><semantics><mrow><mn>3</mn><mfrac><mn>6</mn><mn>25</mn></mfrac></mrow><annotation encoding="application/x-tex">3\frac{6}{25}</annotation></semantics></math>, поэтому одно это условие не отличает арифметический корень от отрицательного: без проверки <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> рассуждение не доказывает равенство.</p>
+    <p>В: условие <math><semantics><mrow><mn>3</mn><mfrac><mn>6</mn><mn>25</mn></mfrac><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3\frac{6}{25}\ge0</annotation></semantics></math> говорит только о том, что корень из этого числа существует, но не о том, чему он равен.</p>
+    <p>Д: в квадрат возвели подкоренное число, а не <math><semantics><mrow><mn>1</mn><mfrac><mn>4</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">1\frac{4}{5}</annotation></semantics></math>. По определению проверяют, что квадрат правой части равен подкоренному числу.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 25
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root'
+    type: 'root-by-definition'

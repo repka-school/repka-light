@@ -1,0 +1,86 @@
+status: active
+question:
+  text: |
+    Все углы выпуклого многоугольника равны 150°. Сколько у него сторон?
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        6
+    - id: 2
+      text: >-
+        10
+    - id: 3
+      text: >-
+        12
+      correct: true
+    - id: 4
+      text: >-
+        14
+    - id: 5
+      text: >-
+        18
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: polygon-angle-sum
+  - subject: math
+    concept: linear-equations
+learning:
+  hint:
+    text: >-
+      Обозначь число сторон буквой n и запиши сумму углов двумя способами: по формуле и как сумму n равных углов.
+  theory:
+    - math-by-8:quadrilaterals:polygons:theory
+explanation:
+  text: |
+    Обозначим число сторон буквой n и запишем сумму углов многоугольника двумя способами.
+
+    По формуле суммы углов выпуклого n-угольника она равна 180° · (n − 2).
+
+    У многоугольника n углов, каждый равен 150°, поэтому их сумма равна 150° · n.
+
+    Приравняем два выражения:
+
+    180° · (n − 2) = 150° · n
+
+    180° · n − 360° = 150° · n
+
+    180° · n − 150° · n = 360°
+
+    30° · n = 360°
+
+    Разделим обе части на 30°:
+
+    n = 360° : 30° = 12
+
+    Ответ: В. 12.
+
+    Проверка: сумма двенадцати углов по 150° равна 150° · 12 = 1800°;
+
+    по формуле 180° · (12 − 2) = 180° · 10 = 1800°.
+  html: |
+    <p>Обозначим число сторон буквой <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> и запишем сумму углов многоугольника двумя способами.</p>
+    <p>По формуле суммы углов выпуклого <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольника она равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)</annotation></semantics></math>.</p>
+    <p>У многоугольника <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> углов, каждый равен 150°, поэтому их сумма равна <math><semantics><mrow><msup><mn>150</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">150^\circ\cdot n</annotation></semantics></math>.</p>
+    <p>Приравняем два выражения:</p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>150</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)=150^\circ\cdot n</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi><mo>−</mo><msup><mn>360</mn><mo>∘</mo></msup><mo>=</mo><msup><mn>150</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">180^\circ\cdot n-360^\circ=150^\circ\cdot n</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi><mo>−</mo><msup><mn>150</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot n-150^\circ\cdot n=360^\circ</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>30</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">30^\circ\cdot n=360^\circ</annotation></semantics></math></p>
+    <p>Разделим обе части на 30°:</p>
+    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msup><mn>30</mn><mo>∘</mo></msup><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">n=360^\circ:30^\circ=12</annotation></semantics></math></p>
+    <p>Ответ: В. 12.</p>
+    <p>Проверка: сумма двенадцати углов по 150° равна <math><semantics><mrow><msup><mn>150</mn><mo>∘</mo></msup><mo>⋅</mo><mn>12</mn><mo>=</mo><msup><mn>1800</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">150^\circ\cdot12=1800^\circ</annotation></semantics></math>;</p>
+    <p>по формуле <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>12</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mn>10</mn><mo>=</mo><msup><mn>1800</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(12-2)=180^\circ\cdot10=1800^\circ</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Четырёхугольники'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Четырёхугольники».'
+  number: 6
+  extra:
+    topic: 'quadrilaterals'
+    lesson: 'polygons'
+    type: 'equiangular-sides'

@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Найди значение выражения:
+
+    (√14 · √20)/(√35 · √18)
+  html: |
+    <p>Найди значение выражения:</p>
+    <p><math display="block"><semantics><mfrac><mrow><msqrt><mn>14</mn></msqrt><mo>⋅</mo><msqrt><mn>20</mn></msqrt></mrow><mrow><msqrt><mn>35</mn></msqrt><mo>⋅</mo><msqrt><mn>18</mn></msqrt></mrow></mfrac><annotation encoding="application/x-tex">\frac{\sqrt{14}\cdot\sqrt{20}}{\sqrt{35}\cdot\sqrt{18}}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        4/9
+    - id: 2
+      text: >-
+        2/3
+      correct: true
+    - id: 3
+      text: >-
+        3/2
+    - id: 4
+      text: >-
+        2/9
+    - id: 5
+      text: >-
+        4/3
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Собери все корни под один корень и сократи дробь под ним.
+explanation:
+  text: |
+    Соберём корни числителя и знаменателя под один корень:
+
+    (√14 · √20)/(√35 · √18) =
+
+    = √((14 · 20)/(35 · 18)) =
+
+    Сократим 14 и 35 на 7, а 20 и 18 на 2:
+
+    = √((2 · 10)/(5 · 9)) =
+
+    Сократим 10 и 5 на 5:
+
+    = √((2 · 2)/9) = √(4/9) =
+
+    = (√4)/√9 = 2/3
+
+    Ответ: Б. 2/3.
+  html: |
+    <p>Соберём корни числителя и знаменателя под один корень:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>14</mn></msqrt><mo>⋅</mo><msqrt><mn>20</mn></msqrt></mrow><mrow><msqrt><mn>35</mn></msqrt><mo>⋅</mo><msqrt><mn>18</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{14}\cdot\sqrt{20}}{\sqrt{35}\cdot\sqrt{18}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>14</mn><mo>⋅</mo><mn>20</mn></mrow><mrow><mn>35</mn><mo>⋅</mo><mn>18</mn></mrow></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{\dfrac{14\cdot20}{35\cdot18}}=</annotation></semantics></math></p>
+    <p>Сократим 14 и 35 на 7, а 20 и 18 на 2:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mo>⋅</mo><mn>10</mn></mrow><mrow><mn>5</mn><mo>⋅</mo><mn>9</mn></mrow></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{\dfrac{2\cdot10}{5\cdot9}}=</annotation></semantics></math></p>
+    <p>Сократим 10 и 5 на 5:</p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mo>⋅</mo><mn>2</mn></mrow><mn>9</mn></mfrac></mstyle></msqrt><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>9</mn></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{\dfrac{2\cdot2}{9}}=\sqrt{\dfrac{4}{9}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>4</mn></msqrt><msqrt><mn>9</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{\sqrt{4}}{\sqrt{9}}=\dfrac{2}{3}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{2}{3}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 81
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'roots-fraction-simplify'

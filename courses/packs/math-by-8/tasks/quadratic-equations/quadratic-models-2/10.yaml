@@ -1,0 +1,94 @@
+status: active
+question:
+  text: |
+    От квадратного пласта пастилы вдоль одной стороны отрезали полосу шириной 3,5 см. Площадь оставшегося прямоугольника равна 245 см². Какой длины была сторона квадратного пласта?
+
+    Квадрат, от которого вдоль правой стороны отрезана полоса шириной 3,5 см. Площадь оставшегося прямоугольника 245 см².
+  html: |-
+    <p>От квадратного пласта пастилы вдоль одной стороны отрезали полосу шириной 3,5 см. Площадь оставшегося прямоугольника равна 245 см². Какой длины была сторона квадратного пласта?</p>
+    <p><img src="images/quadratic-models-2-strip-question.png" alt="Квадрат, от которого вдоль правой стороны отрезана полоса шириной 3,5 см. Площадь оставшегося прямоугольника 245 см²."></p>
+  images:
+  - file: images/quadratic-models-2-strip-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      14 см
+  - id: 2
+    text: >-
+      21 см
+  - id: 3
+    text: >-
+      10,5 см
+  - id: 4
+    text: >-
+      31,5 см
+  - id: 5
+    text: >-
+      17,5 см
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory-parts
+  hint:
+    text: |-
+      Какая сторона прямоугольника сохранила исходную длину?
+explanation:
+  text: |
+    Пусть x см — сторона квадрата. После среза у прямоугольника одна сторона x см, а другая (x − 3,5) см.
+
+    Оставшийся прямоугольник выделен: его высота x — сторона квадрата, ширина x − 3,5; справа отрезанная полоса 3,5 см.
+
+    По условию площадь равна 245 см²: x(x − 3,5) = 245
+
+    x² − 3,5x − 245 = 0
+
+    Умножим обе части на 2: 2x² − 7x − 490 = 0
+
+    D = (−7)² − 4 · 2 · (−490) =
+
+    = 49 + 3920 = 3969 = 63²
+
+    x₁ = (7 − 63)/4 = −14
+
+    x₂ = (7 + 63)/4 = 17,5
+
+    Сторона квадрата положительна, поэтому x₁ не подходит.
+
+    Ответ: Д. 17,5 см.
+
+    Проверка: остаётся прямоугольник 17,5 см на 17,5 − 3,5 = 14 см, 17,5 · 14 = 245 см².
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — сторона квадрата. После среза у прямоугольника одна сторона <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см, а другая <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x-3{,}5)</annotation></semantics></math> см.</p>
+    <p><img src="images/quadratic-models-2-strip-solution.png" alt="Оставшийся прямоугольник выделен: его высота x — сторона квадрата, ширина x − 3,5; справа отрезанная полоса 3,5 см."></p>
+    <p>По условию площадь равна 245 см²: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>245</mn></mrow><annotation encoding="application/x-tex">x(x-3{,}5)=245</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3,5</mn><mi>x</mi><mo>−</mo><mn>245</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-3{,}5x-245=0</annotation></semantics></math></p>
+    <p>Умножим обе части на 2: <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>490</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-7x-490=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>490</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-7)^2-4\cdot2\cdot(-490)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>49</mn><mo>+</mo><mn>3920</mn><mo>=</mo><mn>3969</mn><mo>=</mo><msup><mn>63</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=49+3920=3969=63^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn><mo>−</mo><mn>63</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{7-63}{4}=-14</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>7</mn><mo>+</mo><mn>63</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>17,5</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{7+63}{4}=17{,}5</annotation></semantics></math></p>
+    <p>Сторона квадрата положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит.</p>
+    <p>Ответ: Д. 17,5 см.</p>
+    <p>Проверка: остаётся прямоугольник 17,5 см на <math><semantics><mrow><mn>17,5</mn><mo>−</mo><mn>3,5</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">17{,}5-3{,}5=14</annotation></semantics></math> см, <math><semantics><mrow><mn>17,5</mn><mo>⋅</mo><mn>14</mn><mo>=</mo><mn>245</mn></mrow><annotation encoding="application/x-tex">17{,}5\cdot14=245</annotation></semantics></math> см².</p>
+  images:
+  - file: images/quadratic-models-2-strip-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: square-cut-strip
+  number: 134

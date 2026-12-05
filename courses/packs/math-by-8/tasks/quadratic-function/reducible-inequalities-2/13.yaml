@@ -1,0 +1,104 @@
+status: active
+question:
+  text: |
+    При каких значениях p уравнение 4x² + (p + 3)x + 9 = 0 имеет два различных корня?
+  html: <p>При каких значениях <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> уравнение <math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2+(p+3)x+9=0</annotation></semantics></math> имеет два различных корня?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−15; 9)
+  - id: 2
+    text: (−∞; −15] ∪ [9; +∞)
+  - id: 3
+    text: (−∞; −9) ∪ (15; +∞)
+  - id: 4
+    text: (−∞; −15) ∪ (9; +∞)
+    correct: true
+  - id: 5
+    text: '[−15; 9]'
+explanation:
+  text: |
+    Старший коэффициент равен 4 при любом p. Для двух различных корней дискриминант должен быть положительным:
+
+    D = (p + 3)² − 4 · 4 · 9 =
+
+    = (p + 3)² − 144
+
+    (p + 3)² − 144 > 0
+
+    Так как 144 = 12²:
+
+    (p + 3)² − 12² > 0
+
+    По формуле разности квадратов:
+
+    (p + 3 − 12)(p + 3 + 12) > 0
+
+    (p − 9)(p + 15) > 0
+
+    Множители обращаются в нуль при p = 9 и p = −15. Произведение положительно, когда множители одного знака: при p < −15 или p > 9.
+
+    На оси p отмечены пустые точки −15 и 9. Выделены лучи слева от −15 и справа от 9. Между ними знак минус, снаружи знаки плюс.
+
+    Ответ: Г. (−∞; −15) ∪ (9; +∞).
+
+    Проверка: возьмём значение из ответа и границу ответа. При p = 10
+
+    D = (10 + 3)² − 144 =
+
+    = 13² − 144 = 169 − 144 = 25
+
+    D > 0, корней два. При p = 9
+
+    D = (9 + 3)² − 144 =
+
+    = 12² − 144 = 144 − 144 = 0
+
+    корень один, поэтому граница в ответ не входит.
+  html: |
+    <p>Старший коэффициент равен <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> при любом <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>. Для двух различных корней дискриминант должен быть положительным:</p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mn>9</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(p+3)^2-4\cdot4\cdot9=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>144</mn></mrow><annotation encoding="application/x-tex">=(p+3)^2-144</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>144</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(p+3)^2-144&gt;0</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>144</mn><mo>=</mo><msup><mn>12</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">144=12^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mn>12</mn><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(p+3)^2-12^2&gt;0</annotation></semantics></math></p>
+    <p>По формуле разности квадратов:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>3</mn><mo>−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>3</mn><mo>+</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(p+3-12)(p+3+12)&gt;0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(p-9)(p+15)&gt;0</annotation></semantics></math></p>
+    <p>Множители обращаются в нуль при <math><semantics><mrow><mi>p</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">p=9</annotation></semantics></math> и <math><semantics><mrow><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">p=-15</annotation></semantics></math>. Произведение положительно, когда множители одного знака: при <math><semantics><mrow><mi>p</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">p&lt;-15</annotation></semantics></math> или <math><semantics><mrow><mi>p</mi><mo>&gt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">p&gt;9</annotation></semantics></math>.</p>
+    <p><img src="images/reducible-inequalities-2-13-solution.png" alt="На оси p отмечены пустые точки −15 и 9. Выделены лучи слева от −15 и справа от 9. Между ними знак минус, снаружи знаки плюс."></p>
+    <p>Ответ: Г. <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(-\infty;-15)\cup(9;+\infty)</annotation></semantics></math>.</p>
+    <p>Проверка: возьмём значение из ответа и границу ответа. При <math><semantics><mrow><mi>p</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">p=10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>10</mn><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>144</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(10+3)^2-144=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>13</mn><mn>2</mn></msup><mo>−</mo><mn>144</mn><mo>=</mo><mn>169</mn><mo>−</mo><mn>144</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">=13^2-144=169-144=25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, корней два. При <math><semantics><mrow><mi>p</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">p=9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>9</mn><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>144</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(9+3)^2-144=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>12</mn><mn>2</mn></msup><mo>−</mo><mn>144</mn><mo>=</mo><mn>144</mn><mo>−</mo><mn>144</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=12^2-144=144-144=0</annotation></semantics></math></p>
+    <p>корень один, поэтому граница в ответ не входит.</p>
+  images:
+  - file: images/reducible-inequalities-2-13-solution.png
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory-model
+  - math-by-8:quadratic-function:quadratic-inequalities:theory
+  hint:
+    text: |
+      Вырази дискриминант исходного уравнения через параметр.
+    html: <p>Вырази дискриминант исходного уравнения через параметр.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: discriminant-parameter
+  number: 184

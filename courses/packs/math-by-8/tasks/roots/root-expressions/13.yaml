@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Квадратную плитку обвели по краю тонкой рамкой. Длина всей рамки (32 + 12√5) см. Найди площадь плитки (в см²).
+  html: |
+    <p>Квадратную плитку обвели по краю тонкой рамкой. Длина всей рамки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>32</mn><mo>+</mo><mn>12</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(32+12\sqrt{5})</annotation></semantics></math> см. Найди площадь плитки (в см²).</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        436 + 192√5
+    - id: 2
+      text: >-
+        109 + 48√5
+      correct: true
+    - id: 3
+      text: >-
+        109
+    - id: 4
+      text: >-
+        784 + 192√5
+    - id: 5
+      text: >-
+        79 + 48√5
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: area-perimeter
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory-brackets
+  hint:
+    text: >-
+      Рамка идёт вдоль всех четырёх равных сторон плитки: найди одну сторону. Площадь квадрата — квадрат его стороны.
+explanation:
+  text: |
+    Рамка идёт вдоль всех четырёх сторон плитки, поэтому её длина — периметр квадрата. У квадрата четыре равные стороны, значит, сторона — четверть периметра:
+
+    a = (32 + 12√5) : 4 = 8 + 3√5
+
+    Площадь найдём по формуле квадрата суммы:
+
+    S = (8 + 3√5)² =
+
+    = 8² + 2 · 8 · 3√5 + (3√5)² =
+
+    = 64 + 48√5 + 9 · 5 =
+
+    = 64 + 48√5 + 45 = 109 + 48√5
+
+    Ответ: Б. (109 + 48√5) см².
+
+    Проверка: длина рамки 4(8 + 3√5) = 32 + 12√5 (см).
+  html: |
+    <p>Рамка идёт вдоль всех четырёх сторон плитки, поэтому её длина — периметр квадрата. У квадрата четыре равные стороны, значит, сторона — четверть периметра:</p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>32</mn><mo>+</mo><mn>12</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>4</mn><mo>=</mo><mn>8</mn><mo>+</mo><mn>3</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">a=(32+12\sqrt{5}):4=8+3\sqrt{5}</annotation></semantics></math></p>
+    <p>Площадь найдём по формуле квадрата суммы:</p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>+</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">S=(8+3\sqrt{5})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>8</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=8^2+2\cdot8\cdot3\sqrt{5}+(3\sqrt{5})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>64</mn><mo>+</mo><mn>48</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>9</mn><mo>⋅</mo><mn>5</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=64+48\sqrt{5}+9\cdot5=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>64</mn><mo>+</mo><mn>48</mn><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>45</mn><mo>=</mo><mn>109</mn><mo>+</mo><mn>48</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">=64+48\sqrt{5}+45=109+48\sqrt{5}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>109</mn><mo>+</mo><mn>48</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(109+48\sqrt{5})</annotation></semantics></math> см².</p>
+    <p>Проверка: длина рамки <math><semantics><mrow><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>+</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>32</mn><mo>+</mo><mn>12</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">4(8+3\sqrt{5})=32+12\sqrt{5}</annotation></semantics></math> (см).</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 169
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'perimeter-area'

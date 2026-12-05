@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Ветви параболы идут вверх от вершины. Вершина лежит на уровне −4 вертикальной оси и над отметкой −1 горизонтальной оси.
+
+    Найди множество значений функции по её графику.
+  html: |
+    <p><img src="images/domain-range-zeros-05-question.png" alt="Ветви параболы идут вверх от вершины. Вершина лежит на уровне −4 вертикальной оси и над отметкой −1 горизонтальной оси."></p>
+    <p>Найди множество значений функции по её графику.</p>
+  images:
+  - file: images/domain-range-zeros-05-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−4; +∞)'
+    correct: true
+  - id: 2
+    text: (−4; +∞)
+  - id: 3
+    text: (−∞; −4]
+  - id: 4
+    text: '[−1; +∞)'
+  - id: 5
+    text: (−∞; +∞)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:domain-range-zeros:theory
+  hint:
+    text: Найди нижнюю точку графика и проверь, какие высоты над ней доступны.
+explanation:
+  text: |
+    В вершине функция принимает значение −4. Все остальные точки параболы выше вершины.
+
+    Ветви продолжаются вверх без границы. Они проходят через каждый уровень выше −4, поэтому множество значений — луч с началом −4, включая его.
+
+    Ответ: А. [−4; +∞).
+  html: |
+    <p>В вершине функция принимает значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math>. Все остальные точки параболы выше вершины.</p>
+    <p>Ветви продолжаются вверх без границы. Они проходят через каждый уровень выше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math>, поэтому множество значений — луч с началом <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math>, включая его.</p>
+    <p><strong>Ответ:</strong> А. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-4;+\infty)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: domain-range-zeros
+    type: graph-range
+  number: 89

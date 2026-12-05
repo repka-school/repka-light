@@ -1,0 +1,89 @@
+status: active
+question:
+  text: |
+    Треугольник и прямоугольник равновелики. Их общая часть закрашена. Почему сумма площадей частей 1, 2 и 3 равна сумме площадей частей 4 и 5?
+
+    Прямоугольник и треугольник наложены друг на друга; нижняя сторона прямоугольника лежит на основании треугольника. Общая часть закрашена. Треугольник выступает из прямоугольника слева (часть 1), сверху (часть 2) и справа (часть 3). Верхние углы прямоугольника выступают из треугольника: левый — часть 4, правый — часть 5.
+  html: |
+    <p>Треугольник и прямоугольник равновелики. Их общая часть закрашена. Почему сумма площадей частей 1, 2 и 3 равна сумме площадей частей 4 и 5?</p>
+    <p><img src="images/area-basics-11-question.png" alt="Прямоугольник и треугольник наложены друг на друга; нижняя сторона прямоугольника лежит на основании треугольника. Общая часть закрашена. Треугольник выступает из прямоугольника слева (часть 1), сверху (часть 2) и справа (часть 3). Верхние углы прямоугольника выступают из треугольника: левый — часть 4, правый — часть 5."></p>
+  images:
+    - file: images/area-basics-11-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Часть 1 равна части 4, а части 2 и 3 вместе — части 5
+    - id: 2
+      text: >-
+        Из равных площадей фигур вычитается площадь общей части
+      correct: true
+    - id: 3
+      text: >-
+        Равновеликие фигуры равны, поэтому равны и их выступы
+    - id: 4
+      text: >-
+        Выступы каждой фигуры по площади равны общей части
+    - id: 5
+      text: >-
+        У фигур равны периметры, поэтому равны и выступы
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: equal-area-figures
+learning:
+  hint:
+    text: >-
+      Запиши площадь каждой фигуры как сумму площадей общей части и её выступов.
+  theory:
+    - math-by-8:areas:area-basics:theory
+    - math-by-8:areas:area-basics:theory-equal-area
+explanation:
+  text: |
+    Обозначим S₀ площадь общей части, а S₁, S₂, S₃, S₄, S₅ — площади частей 1–5. Площадь фигуры равна сумме площадей её частей.
+
+    Площадь треугольника равна S₀ + S₁ + S₂ + S₃, площадь прямоугольника — S₀ + S₄ + S₅.
+
+    Фигуры равновелики, поэтому эти суммы равны:
+
+    S₀ + S₁ + S₂ + S₃ = S₀ + S₄ + S₅
+
+    Вычтем из обеих частей площадь общей части S₀:
+
+    S₁ + S₂ + S₃ = S₄ + S₅
+
+    Ответ: Б. Из равных площадей фигур вычитается площадь общей части.
+
+    Ошибки в других вариантах.
+
+    А: условие ничего не говорит о частях по отдельности, и равенство отдельных частей из него не следует. Равны только суммы площадей выступов.
+
+    В: равновеликие фигуры не обязательно равны: треугольник не равен прямоугольнику. Да и выступы у них разные: у треугольника три части, у прямоугольника две.
+
+    Г: такого равенства условие не даёт: из равновеликости следует только S₁ + S₂ + S₃ = S₄ + S₅. На рисунке общая часть намного больше выступов.
+
+    Д: о периметрах в условии ничего нет, и равные периметры не означают равных площадей.
+  html: |
+    <p>Обозначим <math><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> площадь общей части, а <math><semantics><msub><mi>S</mi><mn>1</mn></msub><annotation encoding="application/x-tex">S_1</annotation></semantics></math>, <math><semantics><msub><mi>S</mi><mn>2</mn></msub><annotation encoding="application/x-tex">S_2</annotation></semantics></math>, <math><semantics><msub><mi>S</mi><mn>3</mn></msub><annotation encoding="application/x-tex">S_3</annotation></semantics></math>, <math><semantics><msub><mi>S</mi><mn>4</mn></msub><annotation encoding="application/x-tex">S_4</annotation></semantics></math>, <math><semantics><msub><mi>S</mi><mn>5</mn></msub><annotation encoding="application/x-tex">S_5</annotation></semantics></math> — площади частей 1–5. Площадь фигуры равна сумме площадей её частей.</p>
+    <p>Площадь треугольника равна <math><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><msub><mi>S</mi><mn>1</mn></msub><mo>+</mo><msub><mi>S</mi><mn>2</mn></msub><mo>+</mo><msub><mi>S</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">S_0+S_1+S_2+S_3</annotation></semantics></math>, площадь прямоугольника — <math><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><msub><mi>S</mi><mn>4</mn></msub><mo>+</mo><msub><mi>S</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">S_0+S_4+S_5</annotation></semantics></math>.</p>
+    <p>Фигуры равновелики, поэтому эти суммы равны:</p>
+    <p><math><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><msub><mi>S</mi><mn>1</mn></msub><mo>+</mo><msub><mi>S</mi><mn>2</mn></msub><mo>+</mo><msub><mi>S</mi><mn>3</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><msub><mi>S</mi><mn>4</mn></msub><mo>+</mo><msub><mi>S</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">S_0+S_1+S_2+S_3=S_0+S_4+S_5</annotation></semantics></math></p>
+    <p>Вычтем из обеих частей площадь общей части <math><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>+</mo><msub><mi>S</mi><mn>2</mn></msub><mo>+</mo><msub><mi>S</mi><mn>3</mn></msub><mo>=</mo><msub><mi>S</mi><mn>4</mn></msub><mo>+</mo><msub><mi>S</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">S_1+S_2+S_3=S_4+S_5</annotation></semantics></math></p>
+    <p>Ответ: Б. Из равных площадей фигур вычитается площадь общей части.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: условие ничего не говорит о частях по отдельности, и равенство отдельных частей из него не следует. Равны только суммы площадей выступов.</p>
+    <p>В: равновеликие фигуры не обязательно равны: треугольник не равен прямоугольнику. Да и выступы у них разные: у треугольника три части, у прямоугольника две.</p>
+    <p>Г: такого равенства условие не даёт: из равновеликости следует только <math><semantics><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>+</mo><msub><mi>S</mi><mn>2</mn></msub><mo>+</mo><msub><mi>S</mi><mn>3</mn></msub><mo>=</mo><msub><mi>S</mi><mn>4</mn></msub><mo>+</mo><msub><mi>S</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">S_1+S_2+S_3=S_4+S_5</annotation></semantics></math>. На рисунке общая часть намного больше выступов.</p>
+    <p>Д: о периметрах в условии ничего нет, и равные периметры не означают равных площадей.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Площади многоугольников'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Площади многоугольников».'
+  number: 11
+  extra:
+    topic: 'areas'
+    lesson: 'area-basics'
+    type: 'equal-area-overlap-proof'

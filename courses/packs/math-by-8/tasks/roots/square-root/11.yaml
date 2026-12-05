@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Реши уравнение x² = 0,0256.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0,0256</mn></mrow><annotation encoding="application/x-tex">x^2=0{,}0256</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −0,16; x = 0,16
+      correct: true
+    - id: 2
+      text: >-
+        x = 0,16
+    - id: 3
+      text: >-
+        x = −1,6; x = 1,6
+    - id: 4
+      text: >-
+        x = −0,016; x = 0,016
+    - id: 5
+      text: >-
+        x = −0,0128; x = 0,0128
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Запиши десятичную дробь обыкновенной дробью и подбери числа, квадраты которых дают её числитель и знаменатель.
+explanation:
+  text: |
+    Так как 0,0256 > 0, у уравнения два корня, и они противоположны.
+
+    Запишем правую часть обыкновенной дробью и заметим, что 16 · 16 = 256:
+
+    0,0256 = 256/(10 000) =
+
+    = (16/100)² = 0,16²
+
+    x₁ = −0,16, x₂ = 0,16
+
+    Ответ: А. x = −0,16; x = 0,16.
+
+    Проверка: (−0,16)² = 0,16 · 0,16 = 0,0256.
+  html: |
+    <p>Так как <math><semantics><mrow><mn>0,0256</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}0256&gt;0</annotation></semantics></math>, у уравнения два корня, и они противоположны.</p>
+    <p>Запишем правую часть обыкновенной дробью и заметим, что <math><semantics><mrow><mn>16</mn><mo>⋅</mo><mn>16</mn><mo>=</mo><mn>256</mn></mrow><annotation encoding="application/x-tex">16\cdot16=256</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>0,0256</mn><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>256</mn><mrow><mn>10</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">0{,}0256=\dfrac{256}{10\,000}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>100</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>0,16</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=\left(\dfrac{16}{100}\right)^2=0{,}16^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,16</mn><mo separator="true">,</mo><mtext> </mtext><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>0,16</mn></mrow><annotation encoding="application/x-tex">x_1=-0{,}16,\ x_2=0{,}16</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,16</mn></mrow><annotation encoding="application/x-tex">x=-0{,}16</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0,16</mn></mrow><annotation encoding="application/x-tex">x=0{,}16</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0,16</mn><mo>⋅</mo><mn>0,16</mn><mo>=</mo><mn>0,0256</mn></mrow><annotation encoding="application/x-tex">(-0{,}16)^2=0{,}16\cdot0{,}16=0{,}0256</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 11
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'x2-solve'

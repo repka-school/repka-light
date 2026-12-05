@@ -87,7 +87,7 @@ courses/bundle.yaml          # packs, programs, sources (textbook citations)
 courses/packs/<pack>/
   pack.yaml                  # id, title
   practice.yaml              # optional: question kinds for XP
-  courses/<course>.yaml      # title, description, cover; modules → lessons → task ids, or tasks, or drill
+  courses/<course>.yaml      # title, description, cover, tags; modules → lessons → task ids, or tasks, or drill
   tasks/<group>/<task>.yaml  # one theory card or question
   images/  figures/  audio/
 courses/programs/<program>.yaml
@@ -103,6 +103,8 @@ The build fails on:
 
 Answers are checked in the browser, so the published files contain them.
 
+- **The course list** files a course under its subject, the first of its `tags.topic` (`math`, `english`), and by the youngest of its `tags.grade`. A course without a topic stands on a shelf «Другое» at the end. The courses of a pack with more than one course are folded under the pack's `title`, so that title is what a visitor reads. A new subject's name goes into `t.subject` in `src/strings.ts`. The layout is in `src/content/catalog.ts`.
+
 - **Questions:** `single`/`multi` options marked `correct`, an optional hint and solution. Formatted answer lines go in `question.html` with bold labels; `answer.picture` is one image showing all the options. Every question image needs `alt` text that a learner could solve from.
 - **Course members:** `other-pack:group:task` uses a question from another listed pack. Draft, voided and retired tasks are skipped.
 - **Drills:** a lesson with `drill` instead of `tasks`. The settings, each lesson's seconds per question and the pool are in `scripts/drill-content.mjs`. A pool has at most 120 facts, sampled the same way on every build. A fact may carry `near`, the likely wrong answers the game picks from, and `trap`, a mistake that is always offered. Otherwise the wrong answers are the answers of nearby facts. A game has ten questions; 10/10 finishes the lesson. A new setting also goes into Repka's Light course schema.
@@ -110,7 +112,7 @@ Answers are checked in the browser, so the published files contain them.
 - **Theory cards:** `kind: theory`, with `question` markup and/or `blocks` (`says`, `steps`, `facts`, `tiles`, `image`, `try`, `tip`). A new drawing has to be added both to `src/ui/pictures/TheoryPicture.tsx` and to `THEORY_PICTURES`. A test checks the two lists match.
 - **Word order:** `answer.kind: order`, with the right sequence of option ids in `order`.
 - **Audio:** `audio/words.json` holds recordings and their credits; `targets.json` and `phrases.json` set the playback after an answer, the example phrases and the speaking cards.
-- **Programs:** ordered topics for a school year, with optional sections and covered points. A program doesn't link to lessons.
+- A program lists the school year's topics in order. A published course named `<program-slug>-<topic-slug>` appears under its topic, with its lesson count. The program links directly to the first available lesson. Topics without a published course show their planned coverage.
 - **Figures:** each module in `figures/` exports `figures`, mapping a name to `{ size, draw(f) }`, drawn with `scripts/figures/figure.mjs`. A figure is at most 640×320. One with text to read is about 480 wide at most. Labels are at least 22px. The PNG is at least 2× the figure size and 1000px wide. Keep objects at least 6 apart and 12 from the edges. Colour is never the only cue. A question's picture never shows the answer. The PNGs are committed, because the type depends on the fonts of the machine that draws them.
 
 Built output is `content/index.json`, `content/courses/<course>.json` (outline)

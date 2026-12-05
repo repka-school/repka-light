@@ -1,0 +1,70 @@
+kind: theory
+status: active
+question:
+  text: |
+    Где вершина параболы y = 0,5x² − x − 1? Выделим полный квадрат. Чтобы в скобках появился квадрат разности, прибавим и вычтем единицу:
+
+    0,5x² − x − 1 = 0,5(x² − 2x) − 1 =
+
+    = 0,5(x² − 2x + 1 − 1) − 1 =
+
+    = 0,5((x − 1)² − 1) − 1 =
+
+    = 0,5(x − 1)² − 1,5
+
+    График y = 0,5x² сдвинули на 1 вправо и на 1,5 вниз. Его вершина теперь в точке (1; −1,5).
+
+    Определение. Ось симметрии параболы — вертикальная прямая через вершину. При отражении относительно этой прямой ветви параболы меняются местами.
+
+    На рисунке ось симметрии — прямая x = 1. Аргументы −1 и 3 удалены от неё на 2, поэтому значения функции при этих аргументах равны.
+
+    На единичной сетке парабола с вершиной (1; −1,5) и штриховая ось x = 1. Точки (−1; 0,5) и (3; 0,5) соединены горизонтальным отрезком. Одинаковые засечки отмечают равные части отрезка.
+
+    Как найти вершину по коэффициентам? В записи y = a(x − m)² + n вершина имеет координаты (m; n). Раскроем скобки:
+
+    a(x − m)² + n = ax² − 2amx + am² + n
+
+    В трёхчлене ax² + bx + c коэффициент при x равен b, значит, b = −2am. Отсюда m = −b/(2a).
+
+    1) Найди абсциссу вершины x₀ = −b/(2a). В нашем примере a = 0,5, b = −1:
+
+    x₀ = −(−1)/(2 · 0,5) = 1
+
+    2) Подставь эту абсциссу в исходную формулу, чтобы найти ординату вершины:
+
+    y₀ = 0,5 · 1² − 1 − 1 = −1,5
+
+    Обрати внимание: в числителе стоит число, противоположное коэффициенту b.
+
+    Запомни: если вершина имеет координаты (x₀; y₀), то уравнение оси симметрии — x = x₀.
+  html: |
+    <p>Где вершина параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=0{,}5x^2-x-1</annotation></semantics></math>? Выделим полный квадрат. Чтобы в скобках появился квадрат разности, прибавим и вычтем единицу:</p>
+    <p><math><semantics><mrow><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo>=</mo><mn>0,5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>1</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">0{,}5x^2-x-1=0{,}5(x^2-2x)-1=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>1</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=0{,}5(x^2-2x+1-1)-1=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>1</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=0{,}5((x-1)^2-1)-1=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">=0{,}5(x-1)^2-1{,}5</annotation></semantics></math></p>
+    <p>График <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=0{,}5x^2</annotation></semantics></math> сдвинули на <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> вправо и на <math><semantics><mn>1,5</mn><annotation encoding="application/x-tex">1{,}5</annotation></semantics></math> вниз. Его вершина теперь в точке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>1,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;\,-1{,}5)</annotation></semantics></math>.</p>
+    <p>Определение. Ось симметрии параболы — вертикальная прямая через вершину. При отражении относительно этой прямой ветви параболы меняются местами.</p>
+    <p>На рисунке ось симметрии — прямая <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>. Аргументы <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> и <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> удалены от неё на <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, поэтому значения функции при этих аргументах равны.</p>
+    <p><img src="images/general-form-2-theory-question.png" alt="На единичной сетке парабола с вершиной (1; −1,5) и штриховая ось x = 1. Точки (−1; 0,5) и (3; 0,5) соединены горизонтальным отрезком. Одинаковые засечки отмечают равные части отрезка."></p>
+    <p>Как найти вершину по коэффициентам? В записи <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math> вершина имеет координаты <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(m;\,n)</annotation></semantics></math>. Раскроем скобки:</p>
+    <p><math><semantics><mrow><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>m</mi><mi>x</mi><mo>+</mo><mi>a</mi><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">a(x-m)^2+n=ax^2-2amx+am^2+n</annotation></semantics></math></p>
+    <p>В трёхчлене <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">ax^2+bx+c</annotation></semantics></math> коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, значит, <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>a</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">b=-2am</annotation></semantics></math>. Отсюда <math><semantics><mrow><mi>m</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">m=-\dfrac{b}{2a}</annotation></semantics></math>.</p>
+    <p>1) Найди абсциссу вершины <math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_0=-\dfrac{b}{2a}</annotation></semantics></math>. В нашем примере <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">a=0{,}5</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b=-1</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>2</mn><mo>⋅</mo><mn>0,5</mn></mrow></mfrac></mstyle><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_0=\dfrac{-(-1)}{2\cdot0{,}5}=1</annotation></semantics></math></p>
+    <p>2) Подставь эту абсциссу в исходную формулу, чтобы найти ординату вершины:</p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub><mo>=</mo><mn>0,5</mn><mo>⋅</mo><msup><mn>1</mn><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo>−</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">y_0=0{,}5\cdot1^2-1-1=-1{,}5</annotation></semantics></math></p>
+    <p>Обрати внимание: в числителе стоит число, противоположное коэффициенту <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.</p>
+    <p>Запомни: если вершина имеет координаты <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>x</mi><mn>0</mn></msub><mo separator="true">;</mo><mspace width="0.1667em"></mspace><msub><mi>y</mi><mn>0</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x_0;\,y_0)</annotation></semantics></math>, то уравнение оси симметрии — <math><semantics><mrow><mi>x</mi><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">x=x_0</annotation></semantics></math>.</p>
+  images:
+    - file: images/general-form-2-theory-question.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+learning:
+  title: Вершина и ось симметрии
+  subject: math

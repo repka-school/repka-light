@@ -1,0 +1,56 @@
+status: active
+question:
+  text: |
+    Между какими соседними натуральными числами лежит √78?
+  html: |
+    <p>Между какими соседними натуральными числами лежит <math><semantics><msqrt><mn>78</mn></msqrt><annotation encoding="application/x-tex">\sqrt{78}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 7 и 8
+  - id: 2
+    text: 39 и 40
+  - id: 3
+    text: 9 и 10
+  - id: 4
+    text: 8 и 9
+    correct: true
+  - id: 5
+    text: 77 и 78
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Найди в таблице квадратов два соседних значения по разные стороны от подкоренного числа.
+  theory:
+  - math-by-8:roots:real-order:theory
+explanation:
+  text: |
+    Найдём ближайшие к 78 полные квадраты снизу и сверху.
+
+    8² = 64, 9² = 81.
+
+    64 < 78 < 81
+
+    8 < √78 < 9
+
+    Ответ: Г. 8 и 9.
+  html: |
+    <p>Найдём ближайшие к <math><semantics><mn>78</mn><annotation encoding="application/x-tex">78</annotation></semantics></math> полные квадраты снизу и сверху.</p>
+    <p><math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">8^2=64</annotation></semantics></math>, <math><semantics><mrow><msup><mn>9</mn><mn>2</mn></msup><mo>=</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">9^2=81</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>64</mn><mo>&lt;</mo><mn>78</mn><mo>&lt;</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">64&lt;78&lt;81</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>8</mn><mo>&lt;</mo><msqrt><mn>78</mn></msqrt><mo>&lt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">8&lt;\sqrt{78}&lt;9</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math> и <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 223
+  extra:
+    topic: roots
+    lesson: real-order
+    type: root-between-integers

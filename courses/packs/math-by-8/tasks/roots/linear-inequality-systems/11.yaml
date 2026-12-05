@@ -1,0 +1,64 @@
+status: active
+question:
+  text: Выбери все системы неравенств, у которых нет решений.
+answer:
+  kind: multi
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      x < √33 и x ≥ √33
+    correct: true
+  - id: 2
+    text: >-
+      x ≤ √33 и x ≥ √33
+  - id: 3
+    text: >-
+      x < √33 и x ≤ √33
+  - id: 4
+    text: >-
+      x > √33 и x < √33
+    correct: true
+  - id: 5
+    text: >-
+      x > √33 и x ≤ √33
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Сравни направления лучей. Если их единственным общим числом может быть конец, проверь его в обоих неравенствах.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory-system
+  - math-by-8:roots:linear-inequality-systems:theory-cases
+explanation:
+  text: |
+    В варианте А единственной общей точкой могла бы быть √33, но первое неравенство её исключает. Решений нет.
+
+    В варианте Б оба неравенства допускают равенство. Число √33 — решение.
+
+    В варианте В оба луча идут влево. Любое число меньше √33 подходит.
+
+    В варианте Г число должно быть и больше, и меньше √33. Такого числа нет.
+
+    В варианте Д первое неравенство требует числа правее √33, а второе допускает только границу и числа левее неё. Решений нет.
+
+    Ответ: А, Г, Д.
+  html: |
+    <p>В варианте А единственной общей точкой могла бы быть <math><semantics><msqrt><mn>33</mn></msqrt><annotation encoding="application/x-tex">\sqrt{33}</annotation></semantics></math>, но первое неравенство её исключает. Решений нет.</p>
+    <p>В варианте Б оба неравенства допускают равенство. Число <math><semantics><msqrt><mn>33</mn></msqrt><annotation encoding="application/x-tex">\sqrt{33}</annotation></semantics></math> — решение.</p>
+    <p>В варианте В оба луча идут влево. Любое число меньше <math><semantics><msqrt><mn>33</mn></msqrt><annotation encoding="application/x-tex">\sqrt{33}</annotation></semantics></math> подходит.</p>
+    <p>В варианте Г число должно быть и больше, и меньше <math><semantics><msqrt><mn>33</mn></msqrt><annotation encoding="application/x-tex">\sqrt{33}</annotation></semantics></math>. Такого числа нет.</p>
+    <p>В варианте Д первое неравенство требует числа правее <math><semantics><msqrt><mn>33</mn></msqrt><annotation encoding="application/x-tex">\sqrt{33}</annotation></semantics></math>, а второе допускает только границу и числа левее неё. Решений нет.</p>
+    <p>Ответ: А, Г, Д.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: system-empty-or-point
+  number: 276

@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Существует ли значение m, при котором уравнение (m + 3)x² + (18 − 2m)x + 48 = 0 имеет два противоположных ненулевых корня?
+  html: |
+    <p>Существует ли значение <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>, при котором уравнение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>18</mn><mo>−</mo><mn>2</mn><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>48</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(m+3)x^2+(18-2m)x+48=0</annotation></semantics></math> имеет два противоположных ненулевых корня?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        Нет, таких m нет
+      correct: true
+    - id: 2
+      text: >-
+        Да, только m = 9
+    - id: 3
+      text: >-
+        Да, только m = −3
+    - id: 4
+      text: >-
+        Да, только m = −9
+    - id: 5
+      text: >-
+        Да, при всех m < −3
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory-parameter
+  hint:
+    text: >-
+      Определи, какой коэффициент должен обратиться в ноль при двух противоположных ненулевых корнях.
+explanation:
+  text: |
+    При подстановке двух противоположных ненулевых корней линейный член меняет знак, а два остальных члена не меняются. Значит, коэффициент при x должен равняться нулю:
+
+    18 − 2m = 0
+
+    2m = 18
+
+    m = 9
+
+    Подставим m = 9 в уравнение: 12x² + 48 = 0
+
+    12x² = −48
+
+    x² = −4
+
+    Квадрат числа не бывает отрицательным, поэтому при m = 9 корней нет. При любом другом m коэффициент при x не равен нулю, и противоположных ненулевых корней нет.
+
+    Ответ: А. Нет, таких m нет.
+  html: |
+    <p>При подстановке двух противоположных ненулевых корней линейный член меняет знак, а два остальных члена не меняются. Значит, коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> должен равняться нулю:</p>
+    <p><math><semantics><mrow><mn>18</mn><mo>−</mo><mn>2</mn><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">18-2m=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>m</mi><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">2m=18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>m</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">m=9</annotation></semantics></math></p>
+    <p>Подставим <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">m=9</annotation></semantics></math> в уравнение: <math><semantics><mrow><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>48</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">12x^2+48=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">12x^2=-48</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x^2=-4</annotation></semantics></math></p>
+    <p>Квадрат числа не бывает отрицательным, поэтому при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">m=9</annotation></semantics></math> корней нет. При любом другом <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> не равен нулю, и противоположных ненулевых корней нет.</p>
+    <p>Ответ: А. Нет, таких <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> нет.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 28
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'opposite-roots-parameter'

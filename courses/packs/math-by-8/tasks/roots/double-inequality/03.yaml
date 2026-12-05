@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Реши двойное неравенство −70 < −7x ≤ 49.
+  html: |
+    <p>Реши двойное неравенство <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>70</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mi>x</mi><mo>≤</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">-70&lt;-7x\le49</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      [7; 10)
+  - id: 2
+    text: >-
+      (−7; 10]
+  - id: 3
+    text: >-
+      (−70; 49]
+  - id: 4
+    text: >-
+      [−7; 10]
+  - id: 5
+    text: >-
+      [−7; 10)
+    correct: true
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Как изменится каждый знак при делении на отрицательное число?
+  theory:
+  - math-by-8:roots:double-inequality:theory
+explanation:
+  text: |
+    Разделим все три части на −7. Оба знака изменятся на противоположные.
+
+    −70/(−7) > x ≥ 49/(−7)
+
+    10 > x ≥ −7
+
+    −7 ≤ x < 10
+
+    Ответ: Д. [−7; 10).
+
+    Проверка: при x = −7 получаем (−7) · (−7) = 49: равенство с 49 разрешено, поэтому −7 подходит. При x = 10 получаем (−7) · 10 = −70: равенство с −70 исключено, поэтому 10 не подходит.
+  html: |
+    <p>Разделим все три части на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math>. Оба знака изменятся на противоположные.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>70</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>7</mn></mrow></mfrac></mstyle><mo>&gt;</mo><mi>x</mi><mo>≥</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>49</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>7</mn></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{-70}{-7}&gt;x\ge\dfrac{49}{-7}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>10</mn><mo>&gt;</mo><mi>x</mi><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">10&gt;x\ge-7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-7\le x&lt;10</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo separator="true">;</mo><mn>10</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-7;10)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=-7</annotation></semantics></math> получаем <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">(-7)\cdot(-7)=49</annotation></semantics></math>: равенство с <math><semantics><mn>49</mn><annotation encoding="application/x-tex">49</annotation></semantics></math> разрешено, поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math> подходит. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x=10</annotation></semantics></math> получаем <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>10</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>70</mn></mrow><annotation encoding="application/x-tex">(-7)\cdot10=-70</annotation></semantics></math>: равенство с <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>70</mn></mrow><annotation encoding="application/x-tex">-70</annotation></semantics></math> исключено, поэтому <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> не подходит.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: double-inequality
+    type: double-linear
+  number: 323

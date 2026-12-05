@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √5(√45 + 3√2) − √90.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msqrt><mn>5</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>45</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><msqrt><mn>90</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{5}(\sqrt{45}+3\sqrt{2})-\sqrt{90}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        15
+      correct: true
+    - id: 2
+      text: >-
+        15 − 6√10
+    - id: 3
+      text: >-
+        5√2
+    - id: 4
+      text: >-
+        15 + 3√2 − 3√10
+    - id: 5
+      text: >-
+        225
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory-brackets
+  hint:
+    text: >-
+      Раскрой скобки: умножь корень перед ними на каждое слагаемое. Затем вынеси множитель из-под корня, который вычитается.
+explanation:
+  text: |
+    Умножим √5 на каждое слагаемое в скобках:
+
+    √5(√45 + 3√2) − √90 =
+
+    = √5 · √45 + 3√5 · √2 − √90
+
+    45 = 5 · 9, 90 = 9 · 10
+
+    √5 · √45 = √(5 · 5 · 9) =
+
+    = √25 · √9 = 5 · 3 = 15
+
+    3√5 · √2 = 3√10
+
+    √90 = √(9 · 10) = 3√10
+
+    15 + 3√10 − 3√10 = 15
+
+    Ответ: А. 15.
+  html: |
+    <p>Умножим <math><semantics><msqrt><mn>5</mn></msqrt><annotation encoding="application/x-tex">\sqrt{5}</annotation></semantics></math> на каждое слагаемое в скобках:</p>
+    <p><math><semantics><mrow><msqrt><mn>5</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>45</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><msqrt><mn>90</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{5}(\sqrt{45}+3\sqrt{2})-\sqrt{90}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>5</mn></msqrt><mo>⋅</mo><msqrt><mn>45</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>⋅</mo><msqrt><mn>2</mn></msqrt><mo>−</mo><msqrt><mn>90</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{5}\cdot\sqrt{45}+3\sqrt{5}\cdot\sqrt{2}-\sqrt{90}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>45</mn><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">45=5\cdot9</annotation></semantics></math>, <math><semantics><mrow><mn>90</mn><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">90=9\cdot10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>5</mn></msqrt><mo>⋅</mo><msqrt><mn>45</mn></msqrt><mo>=</mo><msqrt><mrow><mn>5</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>9</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{5}\cdot\sqrt{45}=\sqrt{5\cdot5\cdot9}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>⋅</mo><msqrt><mn>9</mn></msqrt><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">=\sqrt{25}\cdot\sqrt{9}=5\cdot3=15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><msqrt><mn>5</mn></msqrt><mo>⋅</mo><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{5}\cdot\sqrt{2}=3\sqrt{10}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>90</mn></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>10</mn></mrow></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>10</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{90}=\sqrt{9\cdot10}=3\sqrt{10}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>15</mn><mo>+</mo><mn>3</mn><msqrt><mn>10</mn></msqrt><mo>−</mo><mn>3</mn><msqrt><mn>10</mn></msqrt><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">15+3\sqrt{10}-3\sqrt{10}=15</annotation></semantics></math></p>
+    <p>Ответ: А. 15.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 166
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'value-without-root'

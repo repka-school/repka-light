@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |-
+    Реши уравнения: 1) 9x² + 30x + 25 = 0; 2) 2x² − 10x + 15 = 0.
+  html: |
+    <p>Реши уравнения: 1) <math><semantics><mrow><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>30</mn><mi>x</mi><mo>+</mo><mn>25</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">9x^2+30x+25=0</annotation></semantics></math>; 2) <math><semantics><mrow><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>15</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x^2-10x+15=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      1) x = −5/3; 2) корней нет
+    correct: true
+  - id: 2
+    text: >-
+      1) x = 5/3; 2) корней нет
+  - id: 3
+    text: >-
+      1) корней нет; 2) x = −5/3
+  - id: 4
+    text: >-
+      1) x = −5/3; 2) x = 5/2
+  - id: 5
+    text: >-
+      1) корней нет; 2) корней нет
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:root-formula:theory
+  hint:
+    text: |-
+      Для каждого уравнения определи знак дискриминанта. Когда прибавление и вычитание √D дают один и тот же результат?
+    html: |
+      <p>Для каждого уравнения определи знак дискриминанта. Когда прибавление и вычитание <math><semantics><msqrt><mi>D</mi></msqrt><annotation encoding="application/x-tex">\sqrt{D}</annotation></semantics></math> дают один и тот же результат?</p>
+explanation:
+  text: |
+    Первое уравнение: a = 9, b = 30, c = 25
+
+    D = b² − 4ac = 30² − 4 · 9 · 25 =
+
+    = 900 − 900 = 0
+
+    Так как D = 0, уравнение имеет один корень:
+
+    x = −b/(2a) = −30/18 = −5/3
+
+    Второе уравнение: a = 2, b = −10, c = 15
+
+    D = b² − 4ac = (−10)² − 4 · 2 · 15 =
+
+    = 100 − 120 = −20
+
+    Так как D < 0, второе уравнение корней не имеет.
+
+    Ответ: А. 1) x = −5/3; 2) корней нет.
+
+    Проверка: 9 · (−5/3)² + 30 · (−5/3) + 25 = 25 − 50 + 25 = 0.
+  html: |
+    <p>Первое уравнение: <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>9</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>30</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">a=9,\ b=30,\ c=25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mn>30</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>9</mn><mo>⋅</mo><mn>25</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=30^2-4\cdot9\cdot25=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>900</mn><mo>−</mo><mn>900</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=900-900=0</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=0</annotation></semantics></math>, уравнение имеет один корень:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>30</mn></mrow><mn>18</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\dfrac{-b}{2a}=\dfrac{-30}{18}=-\dfrac{5}{3}</annotation></semantics></math></p>
+    <p>Второе уравнение: <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">a=2,\ b=-10,\ c=15</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>15</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=(-10)^2-4\cdot2\cdot15=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>100</mn><mo>−</mo><mn>120</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">=100-120=-20</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&lt;0</annotation></semantics></math>, второе уравнение корней не имеет.</p>
+    <p>Ответ: А. 1) <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>5</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{5}{3}</annotation></semantics></math>; 2) корней нет.</p>
+    <p>Проверка: <math><semantics><mrow><mn>9</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>5</mn><mn>3</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>30</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>5</mn><mn>3</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mn>25</mn><mo>=</mo><mn>25</mn><mo>−</mo><mn>50</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">9\cdot\left(-\frac{5}{3}\right)^2+30\cdot\left(-\frac{5}{3}\right)+25=25-50+25=0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 40
+  extra:
+    topic: quadratic-equations
+    lesson: root-formula
+    type: apply-formula

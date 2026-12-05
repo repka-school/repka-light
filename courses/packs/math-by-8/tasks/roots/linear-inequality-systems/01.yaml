@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Каким промежутком задаются все решения неравенства x > −14,5?
+  html: '<p>Каким промежутком задаются все решения неравенства <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>14,5</mn></mrow><annotation encoding="application/x-tex">x&gt;-14{,}5</annotation></semantics></math>?</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−14,5; +∞)'
+  - id: 2
+    text: (−14,5; +∞)
+    correct: true
+  - id: 3
+    text: (−∞; −14,5)
+  - id: 4
+    text: (14,5; +∞)
+  - id: 5
+    text: (−∞; 14,5)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Определи направление луча и проверь, входит ли его начало.
+  theory:
+  - math-by-8:roots:linear-inequality-systems:theory
+explanation:
+  text: |
+    Числа больше −14,5 лежат справа от этой точки. Знак строгий, поэтому точку оставим незакрашенной.
+
+    У отметки −14,5 пустой кружок. Штриховка идёт вправо.
+
+    Открытый числовой луч начинается у −14,5 и продолжается до +∞.
+
+    Ответ: Б. (−14,5; +∞).
+  html: '<p>Числа больше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14,5</mn></mrow><annotation encoding="application/x-tex">-14{,}5</annotation></semantics></math> лежат справа от этой точки. Знак строгий, поэтому точку оставим незакрашенной.</p>
+
+    <p><img src="images/linear-inequality-systems-01-solution.png" alt="У отметки −14,5 пустой кружок. Штриховка идёт вправо."></p>
+
+    <p>Открытый числовой луч начинается у <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14,5</mn></mrow><annotation encoding="application/x-tex">-14{,}5</annotation></semantics></math> и продолжается до <math><semantics><mrow><mo form="prefix" stretchy="false">+</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">+\infty</annotation></semantics></math>.</p>
+
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>14,5</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-14{,}5;\,+\infty)</annotation></semantics></math>.</p>
+
+    '
+  images:
+  - file: images/linear-inequality-systems-01-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132),
+    8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems
+    type: inequality-to-interval
+  number: 266

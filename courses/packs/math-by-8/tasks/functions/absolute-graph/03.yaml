@@ -1,0 +1,50 @@
+status: active
+question:
+  text: |
+    На графике y = |x| отметили точку с абсциссой 13. Какова её ордината?
+  html: |
+    <p>На графике <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">y=|x|</annotation></semantics></math> отметили точку с абсциссой <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>. Какова её ордината?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −13
+  - id: 2
+    text: '13'
+    correct: true
+  - id: 3
+    text: '26'
+  - id: 4
+    text: '169'
+  - id: 5
+    text: '0'
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph:theory
+  hint:
+    text: Как далеко от нуля находится точка с данной абсциссой на числовой прямой?
+explanation:
+  text: |
+    Абсцисса положительна. На правом луче ордината равна самой абсциссе.
+
+    y = |13| = 13.
+
+    Ответ: Б. 13.
+  html: |
+    <p>Абсцисса положительна. На правом луче ордината равна самой абсциссе.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mi>|</mi><mn>13</mn><mi>|</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">y=|13|=13</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph
+    type: absolute-value-at
+  number: 78

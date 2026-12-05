@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Чему равны сумма S и произведение P корней уравнения x² + 5x − 66 = 0?
+  html: |
+    <p>Чему равны сумма <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> и произведение <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> корней уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>66</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+5x-66=0</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      S = −5, P = −66
+    correct: true
+  - id: 2
+    text: >-
+      S = 5, P = −66
+  - id: 3
+    text: >-
+      S = −5, P = 66
+  - id: 4
+    text: >-
+      S = −66, P = −5
+  - id: 5
+    text: >-
+      S = −11, P = 6
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta:theory
+  hint:
+    text: |-
+      Проверь, есть ли корни. Затем сравни уравнение с приведённой записью из теоремы Виета.
+explanation:
+  text: |
+    D = 5² − 4 · 1 · (−66) =
+
+    = 25 + 264 = 289
+
+    Так как D > 0, уравнение имеет два корня.
+
+    Уравнение приведённое: p = 5, q = −66. По теореме Виета:
+
+    S = x₁ + x₂ = −p = −5
+
+    P = x₁x₂ = q = −66
+
+    Ответ: А. S = −5, P = −66.
+
+    Проверка: по формуле корней x₁ = (−5 − √289)/2 = (−5 − 17)/2 = −11, x₂ = (−5 + 17)/2 = 6; −11 + 6 = −5, (−11) · 6 = −66.
+  html: |
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>66</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=5^2-4\cdot1\cdot(-66)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>25</mn><mo>+</mo><mn>264</mn><mo>=</mo><mn>289</mn></mrow><annotation encoding="application/x-tex">=25+264=289</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня.</p>
+    <p>Уравнение приведённое: <math><semantics><mrow><mi>p</mi><mo>=</mo><mn>5</mn><mo separator="true">,</mo><mtext> </mtext><mi>q</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">p=5,\ q=-66</annotation></semantics></math>. По теореме Виета:</p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>p</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">S=x_1+x_2=-p=-5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>P</mi><mo>=</mo><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mi>q</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">P=x_1x_2=q=-66</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>S</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">S=-5</annotation></semantics></math>, <math><semantics><mrow><mi>P</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">P=-66</annotation></semantics></math>.</p>
+    <p>Проверка: по формуле корней <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn><mo>−</mo><msqrt><mn>289</mn></msqrt></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn><mo>−</mo><mn>17</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-5-\sqrt{289}}{2}=\dfrac{-5-17}{2}=-11</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn><mo>+</mo><mn>17</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-5+17}{2}=6</annotation></semantics></math>; <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo>+</mo><mn>6</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-11+6=-5</annotation></semantics></math>, <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>6</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>66</mn></mrow><annotation encoding="application/x-tex">(-11)\cdot6=-66</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 63
+  extra:
+    topic: quadratic-equations
+    lesson: vieta
+    type: sum-product

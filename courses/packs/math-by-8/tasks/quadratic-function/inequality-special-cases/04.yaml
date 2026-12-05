@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    Реши неравенство −5x² + 8x − 9 ≥ 0.
+  html: |
+    <p>Реши неравенство <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>9</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-5x^2+8x-9\ge 0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      Решений нет
+    correct: true
+  - id: 2
+    text: >-
+      x ∈ (−∞; +∞)
+  - id: 3
+    text: >-
+      x = 0
+  - id: 4
+    text: >-
+      x ∈ (0; +∞)
+  - id: 5
+    text: >-
+      x = 4/5
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-special-cases:theory
+  hint:
+    text: Сначала вычисли дискриминант трёхчлена.
+explanation:
+  text: |
+    Вычислим дискриминант трёхчлена:
+
+    D = 8² − 4 · (−5) · (−9)
+
+    = 64 − 180
+
+    = −116.
+
+    Дискриминант отрицателен, значит, нулей нет. Коэффициент при x² отрицателен: ветви направлены вниз, вся парабола ниже оси Ox.
+
+    Обе ветви параболы опускаются, вершина ниже оси абсцисс. График пересекает вертикальную ось на отметке −9.
+
+    Неотрицательных значений нет.
+
+    Ответ: А. Решений нет.
+
+    Проверка: при x = 0 левая часть равна −5 · 0² + 8 · 0 − 9 = 0 + 0 − 9 = −9. Её знак совпадает со знаком, прочитанным по графику.
+  html: |
+    <p>Вычислим дискриминант трёхчлена:</p>
+    <p><math display="block"><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>8</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">D=8^2-4\cdot(-5)\cdot(-9)</annotation></semantics></math></p>
+    <p><math display="block"><semantics><mrow><mo>=</mo><mn>64</mn><mo>−</mo><mn>180</mn></mrow><annotation encoding="application/x-tex">=64-180</annotation></semantics></math></p>
+    <p><math display="block"><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>116.</mn></mrow><annotation encoding="application/x-tex">=-116.</annotation></semantics></math></p>
+    <p>Дискриминант отрицателен, значит, нулей нет. Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> отрицателен: ветви направлены вниз, вся парабола ниже оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>.</p>
+    <p><img src="images/inequality-special-cases-04-solution.png" alt="Обе ветви параболы опускаются, вершина ниже оси абсцисс. График пересекает вертикальную ось на отметке −9."></p>
+    <p>Неотрицательных значений нет.</p>
+    <p><strong>Ответ:</strong> А. Решений нет.</p>
+    <p><strong>Проверка:</strong> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> левая часть равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>⋅</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>8</mn><mo>⋅</mo><mn>0</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>0</mn><mo>+</mo><mn>0</mn><mo>−</mo><mn>9</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-5\cdot 0^2+8\cdot 0-9=0+0-9=-9</annotation></semantics></math>. Её знак совпадает со знаком, прочитанным по графику.</p>
+  images:
+  - file: images/inequality-special-cases-04-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-special-cases
+    type: no-zeros
+  number: 154

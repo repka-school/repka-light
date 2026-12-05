@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |
+    Реши уравнение:
+
+    (3x² + 10x)/22 = (5x + 24)/11
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><mfrac><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi></mrow><mn>22</mn></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mi>x</mi><mo>+</mo><mn>24</mn></mrow><mn>11</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3x^2+10x}{22}=\frac{5x+24}{11}</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        x = −16; x = 16
+    - id: 2
+      text: >-
+        x = −4; x = 4
+      correct: true
+    - id: 3
+      text: >-
+        x = 4
+    - id: 4
+      text: >-
+        x = −2√2; x = 2√2
+    - id: 5
+      text: >-
+        корней нет
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete-2:theory
+  hint:
+    text: >-
+      Умножь обе части на общий знаменатель.
+explanation:
+  text: |
+    Умножим обе части на 22: 3x² + 10x = 2(5x + 24)
+
+    3x² + 10x = 10x + 48
+
+    3x² = 48
+
+    x² = 16
+
+    Так как 16 > 0, уравнение имеет два корня:
+
+    x₁ = −√16 = −4
+
+    x₂ = √16 = 4
+
+    Ответ: Б. x = −4; x = 4.
+
+    Проверка: при x = 4 слева (3 · 16 + 10 · 4)/22 = 88/22 = 4, справа (5 · 4 + 24)/11 = 44/11 = 4; при x = −4 слева (3 · 16 − 10 · 4)/22 = 8/22 = 4/11, справа (−5 · 4 + 24)/11 = 4/11.
+  html: |
+    <p>Умножим обе части на 22: <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>24</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">3x^2+10x=2(5x+24)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>=</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">3x^2+10x=10x+48</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">3x^2=48</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x^2=16</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>16</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">16&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_1=-\sqrt{16}=-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_2=\sqrt{16}=4</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> слева <math><semantics><mrow><mfrac><mrow><mn>3</mn><mo>⋅</mo><mn>16</mn><mo>+</mo><mn>10</mn><mo>⋅</mo><mn>4</mn></mrow><mn>22</mn></mfrac><mo>=</mo><mfrac><mn>88</mn><mn>22</mn></mfrac><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\frac{3\cdot16+10\cdot4}{22}=\frac{88}{22}=4</annotation></semantics></math>, справа <math><semantics><mrow><mfrac><mrow><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>+</mo><mn>24</mn></mrow><mn>11</mn></mfrac><mo>=</mo><mfrac><mn>44</mn><mn>11</mn></mfrac><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\frac{5\cdot4+24}{11}=\frac{44}{11}=4</annotation></semantics></math>; при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=-4</annotation></semantics></math> слева <math><semantics><mrow><mfrac><mrow><mn>3</mn><mo>⋅</mo><mn>16</mn><mo>−</mo><mn>10</mn><mo>⋅</mo><mn>4</mn></mrow><mn>22</mn></mfrac><mo>=</mo><mfrac><mn>8</mn><mn>22</mn></mfrac><mo>=</mo><mfrac><mn>4</mn><mn>11</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{3\cdot16-10\cdot4}{22}=\frac{8}{22}=\frac{4}{11}</annotation></semantics></math>, справа <math><semantics><mrow><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>+</mo><mn>24</mn></mrow><mn>11</mn></mfrac><mo>=</mo><mfrac><mn>4</mn><mn>11</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{-5\cdot4+24}{11}=\frac{4}{11}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 17
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete-2'
+    type: 'clear-numeric-denominators'

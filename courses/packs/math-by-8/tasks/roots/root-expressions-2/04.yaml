@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Упрости выражение (3√3 − √10)².
+  html: |
+    <p>Упрости выражение <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>3</mn></msqrt><mo>−</mo><msqrt><mn>10</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(3\sqrt{3}-\sqrt{10})^2</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        37 − 6√30
+      correct: true
+    - id: 2
+      text: >-
+        19 − 6√30
+    - id: 3
+      text: >-
+        37 + 6√30
+    - id: 4
+      text: >-
+        37 − 3√30
+    - id: 5
+      text: >-
+        37 − 6√13
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-2:theory
+  hint:
+    text: >-
+      Запиши формулу квадрата разности.
+explanation:
+  text: |
+    Применим формулу (a − b)² = a² − 2ab + b²:
+
+    (3√3 − √10)² =
+
+    = (3√3)² − 2 · 3√3 · √10 + (√10)² =
+
+    = 9 · 3 − 6√(3 · 10) + 10 =
+
+    = 27 + 10 − 6√30 = 37 − 6√30
+
+    Ответ: А. 37 − 6√30.
+  html: |
+    <p>Применим формулу <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(a-b)^2=a^2-2ab+b^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>3</mn></msqrt><mo>−</mo><msqrt><mn>10</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(3\sqrt{3}-\sqrt{10})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>10</mn></msqrt><mo>+</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>10</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">=(3\sqrt{3})^2-2\cdot3\sqrt{3}\cdot\sqrt{10}+(\sqrt{10})^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>3</mn><mo>−</mo><mn>6</mn><msqrt><mrow><mn>3</mn><mo>⋅</mo><mn>10</mn></mrow></msqrt><mo>+</mo><mn>10</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=9\cdot3-6\sqrt{3\cdot10}+10=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>27</mn><mo>+</mo><mn>10</mn><mo>−</mo><mn>6</mn><msqrt><mn>30</mn></msqrt><mo>=</mo><mn>37</mn><mo>−</mo><mn>6</mn><msqrt><mn>30</mn></msqrt></mrow><annotation encoding="application/x-tex">=27+10-6\sqrt{30}=37-6\sqrt{30}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mn>37</mn><mo>−</mo><mn>6</mn><msqrt><mn>30</mn></msqrt></mrow><annotation encoding="application/x-tex">37-6\sqrt{30}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 173
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+    type: 'binomial-square'

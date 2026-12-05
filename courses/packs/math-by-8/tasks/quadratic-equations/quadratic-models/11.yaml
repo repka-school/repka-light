@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |-
+    У двух соседних натуральных чисел квадрат суммы на 2812 больше суммы квадратов. Какие это числа?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      37 и 38
+    correct: true
+  - id: 2
+    text: >-
+      −38 и −37
+  - id: 3
+    text: >-
+      36 и 37
+  - id: 4
+    text: >-
+      −38 и 37
+  - id: 5
+    text: >-
+      37 и 39
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models:theory-neighbors
+  hint:
+    text: Раскрой квадрат суммы двух чисел и посмотри, что останется после вычитания суммы квадратов.
+explanation:
+  text: |
+    Пусть меньшее число равно x. Тогда большее равно x + 1.
+
+    По условию квадрат суммы чисел минус сумма их квадратов равен 2812:
+
+    (x + (x + 1))² − x² − (x + 1)² = 2812
+
+    Квадрат суммы двух слагаемых без их квадратов — удвоенное произведение слагаемых:
+
+    2x(x + 1) = 2812
+
+    x(x + 1) = 1406
+
+    x² + x − 1406 = 0
+
+    D = 1² − 4 · 1 · (−1406) =
+
+    = 1 + 5624 = 5625 = 75²
+
+    x₁ = (−1 − 75)/2 = −38
+
+    x₂ = (−1 + 75)/2 = 37
+
+    Числа натуральные, поэтому x₁ = −38 не подходит. Большее число: 37 + 1 = 38.
+
+    Ответ: А. 37 и 38.
+
+    Проверка: 37 + 38 = 75, 75² − (37² + 38²) = 5625 − (1369 + 1444) = 2812.
+  html: |
+    <p>Пусть меньшее число равно <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Тогда большее равно <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x+1</annotation></semantics></math>.</p>
+    <p>По условию квадрат суммы чисел минус сумма их квадратов равен 2812:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>2812</mn></mrow><annotation encoding="application/x-tex">(x+(x+1))^2-x^2-(x+1)^2=2812</annotation></semantics></math></p>
+    <p>Квадрат суммы двух слагаемых без их квадратов — удвоенное произведение слагаемых:</p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2812</mn></mrow><annotation encoding="application/x-tex">2x(x+1)=2812</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1406</mn></mrow><annotation encoding="application/x-tex">x(x+1)=1406</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>1406</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+x-1406=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>1</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1406</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=1^2-4\cdot1\cdot(-1406)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>5624</mn><mo>=</mo><mn>5625</mn><mo>=</mo><msup><mn>75</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=1+5624=5625=75^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn><mo>−</mo><mn>75</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-1-75}{2}=-38</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>1</mn><mo>+</mo><mn>75</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-1+75}{2}=37</annotation></semantics></math></p>
+    <p>Числа натуральные, поэтому <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">x_1=-38</annotation></semantics></math> не подходит. Большее число: <math><semantics><mrow><mn>37</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">37+1=38</annotation></semantics></math>.</p>
+    <p>Ответ: А. 37 и 38.</p>
+    <p>Проверка: <math><semantics><mrow><mn>37</mn><mo>+</mo><mn>38</mn><mo>=</mo><mn>75</mn></mrow><annotation encoding="application/x-tex">37+38=75</annotation></semantics></math>, <math><semantics><mrow><msup><mn>75</mn><mn>2</mn></msup><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>37</mn><mn>2</mn></msup><mo>+</mo><msup><mn>38</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>5625</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1369</mn><mo>+</mo><mn>1444</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>2812</mn></mrow><annotation encoding="application/x-tex">75^2-(37^2+38^2)=5625-(1369+1444)=2812</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 123
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+    type: square-sum-difference

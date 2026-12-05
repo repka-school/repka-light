@@ -1,0 +1,54 @@
+kind: theory
+status: active
+question:
+  text: |
+    Как найти все целые решения системы? Разберём на примере: (x + 3)/4 ≥ (x + 19)/6 и (x − 1)² > x² − 63
+
+    1) Если в неравенстве есть дроби, умножим обе части на общий положительный знаменатель. Так исчезнут знаменатели, а знак неравенства сохранится. В первом неравенстве умножим обе части на 12.
+
+    3(x + 3) ≥ 2(x + 19)
+
+    3x + 9 ≥ 2x + 38
+
+    x ≥ 38 − 9 = 29
+
+    2) Раскроем скобки во втором неравенстве. Если слева и справа есть одинаковые слагаемые с x², вычтем их из обеих частей.
+
+    x² − 2x + 1 > x² − 63
+
+    −2x > −63 − 1 = −64
+
+    При делении на −2 знак меняется: x < 32.
+
+    3) Возьмём общую часть лучей: 29 ≤ x < 32. Первое целое число в промежутке — 29, последнее — 31. Между ними есть ещё 30. Все целые решения: 29, 30, 31.
+
+    Как поступить, если на границе стоит корень? Пусть вместо x < 32 дано x < √930. Сравним подкоренное число с квадратами соседних целых: 30² = 900 < 930 < 961 = 31². Значит, 30 < √930 < 31. Теперь наибольшее целое решение — 30.
+
+    Обрати внимание: если правая граница целая, проверь знак. При x < 32 само 32 брать нельзя.
+
+    Запомни: сначала найди общий промежуток, затем выбери целые числа, которые в него входят.
+  html: |
+    <p>Как найти все целые решения системы? Разберём на примере: <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>3</mn></mrow><mn>4</mn></mfrac></mstyle><mo>≥</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>19</mn></mrow><mn>6</mn></mfrac></mstyle></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>63</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}\dfrac{x+3}{4}\ge\dfrac{x+19}{6}\\(x-1)^2&gt;x^2-63\end{cases}</annotation></semantics></math></p>
+    <p>1) Если в неравенстве есть дроби, умножим обе части на общий положительный знаменатель. Так исчезнут знаменатели, а знак неравенства сохранится. В первом неравенстве умножим обе части на <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>19</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">3(x+3)\ge 2(x+19)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>≥</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">3x+9\ge 2x+38</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>38</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">x\ge 38-9=29</annotation></semantics></math></p>
+    <p>2) Раскроем скобки во втором неравенстве. Если слева и справа есть одинаковые слагаемые с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, вычтем их из обеих частей.</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&gt;</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">x^2-2x+1&gt;x^2-63</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>63</mn><mo>−</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">-2x&gt;-63-1=-64</annotation></semantics></math></p>
+    <p>При делении на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> знак меняется: <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">x&lt;32</annotation></semantics></math>.</p>
+    <p>3) Возьмём общую часть лучей: <math><semantics><mrow><mn>29</mn><mo>≤</mo><mi>x</mi><mo>&lt;</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">29\le x&lt;32</annotation></semantics></math>. Первое целое число в промежутке — <math><semantics><mn>29</mn><annotation encoding="application/x-tex">29</annotation></semantics></math>, последнее — <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>. Между ними есть ещё <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math>. Все целые решения: <math><semantics><mn>29</mn><annotation encoding="application/x-tex">29</annotation></semantics></math>, <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math>, <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>.</p>
+    <p>Как поступить, если на границе стоит корень? Пусть вместо <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">x&lt;32</annotation></semantics></math> дано <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><msqrt><mn>930</mn></msqrt></mrow><annotation encoding="application/x-tex">x&lt;\sqrt{930}</annotation></semantics></math>. Сравним подкоренное число с квадратами соседних целых: <math><semantics><mrow><msup><mn>30</mn><mn>2</mn></msup><mo>=</mo><mn>900</mn><mo>&lt;</mo><mn>930</mn><mo>&lt;</mo><mn>961</mn><mo>=</mo><msup><mn>31</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">30^2=900&lt;930&lt;961=31^2</annotation></semantics></math>. Значит, <math><semantics><mrow><mn>30</mn><mo>&lt;</mo><msqrt><mn>930</mn></msqrt><mo>&lt;</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">30&lt;\sqrt{930}&lt;31</annotation></semantics></math>. Теперь наибольшее целое решение — <math><semantics><mn>30</mn><annotation encoding="application/x-tex">30</annotation></semantics></math>.</p>
+    <p>Обрати внимание: если правая граница целая, проверь знак. При <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">x&lt;32</annotation></semantics></math> само <math><semantics><mn>32</mn><annotation encoding="application/x-tex">32</annotation></semantics></math> брать нельзя.</p>
+    <p>Запомни: сначала найди общий промежуток, затем выбери целые числа, которые в него входят.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-2
+learning:
+  subject: math
+  title: Дроби, квадраты и целые решения
+  prerequisites:
+  - math-by-8:roots:linear-inequality-systems-2:theory

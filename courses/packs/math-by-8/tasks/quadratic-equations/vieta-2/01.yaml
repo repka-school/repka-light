@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |-
+    Числа u и v — корни уравнения x² + 4x − 45 = 0. Чему равно 3u − 2uv + 3v?
+  html: |
+    <p>Числа <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> — корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>45</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+4x-45=0</annotation></semantics></math>. Чему равно <math><semantics><mrow><mn>3</mn><mi>u</mi><mo>−</mo><mn>2</mn><mi>u</mi><mi>v</mi><mo>+</mo><mn>3</mn><mi>v</mi></mrow><annotation encoding="application/x-tex">3u-2uv+3v</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      33
+  - id: 2
+    text: >-
+      102
+  - id: 3
+    text: >-
+      78
+    correct: true
+  - id: 4
+    text: >-
+      86
+  - id: 5
+    text: >-
+      90
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta-2:theory
+  hint:
+    text: |-
+      Найди слагаемые, у которых одинаковый числовой множитель.
+explanation:
+  text: |
+    Вынесем множитель 3 за скобки: 3u − 2uv + 3v = 3(u + v) − 2uv
+
+    a = 1, b = 4, c = −45
+
+    D = 4² − 4 · 1 · (−45) = 16 + 180 = 196
+
+    Так как D > 0, уравнение имеет два корня. По теореме Виета:
+
+    u + v = −b/a = −4
+
+    uv = c/a = −45
+
+    3(u + v) − 2uv = 3 · (−4) − 2 · (−45) =
+
+    = −12 + 90 = 78
+
+    Ответ: В. 78.
+
+    Проверка: по формуле корней x₁ = (−4 − 14)/2 = −9, x₂ = (−4 + 14)/2 = 5; 3 · (−9) − 2 · (−9) · 5 + 3 · 5 = −27 + 90 + 15 = 78.
+  html: |
+    <p>Вынесем множитель 3 за скобки: <math><semantics><mrow><mn>3</mn><mi>u</mi><mo>−</mo><mn>2</mn><mi>u</mi><mi>v</mi><mo>+</mo><mn>3</mn><mi>v</mi><mo>=</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>2</mn><mi>u</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">3u-2uv+3v=3(u+v)-2uv</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mn>4</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">a=1,\ b=4,\ c=-45</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>45</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>16</mn><mo>+</mo><mn>180</mn><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">D=4^2-4\cdot1\cdot(-45)=16+180=196</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня. По теореме Виета:</p>
+    <p><math><semantics><mrow><mi>u</mi><mo>+</mo><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">u+v=-\dfrac{b}{a}=-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>u</mi><mi>v</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>c</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">uv=\dfrac{c}{a}=-45</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>2</mn><mi>u</mi><mi>v</mi><mo>=</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>45</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">3(u+v)-2uv=3\cdot(-4)-2\cdot(-45)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>78</mn></mrow><annotation encoding="application/x-tex">=-12+90=78</annotation></semantics></math></p>
+    <p>Ответ: В. 78.</p>
+    <p>Проверка: по формуле корней <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn><mo>−</mo><mn>14</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x_1=\frac{-4-14}{2}=-9</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>4</mn><mo>+</mo><mn>14</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x_2=\frac{-4+14}{2}=5</annotation></semantics></math>; <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>5</mn><mo>+</mo><mn>3</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>78</mn></mrow><annotation encoding="application/x-tex">3\cdot(-9)-2\cdot(-9)\cdot5+3\cdot5=-27+90+15=78</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 72
+  extra:
+    topic: quadratic-equations
+    lesson: vieta-2
+    type: linear-symmetric

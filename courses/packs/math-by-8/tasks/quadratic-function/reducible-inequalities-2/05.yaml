@@ -1,0 +1,86 @@
+status: active
+question:
+  text: |
+    Найди наименьшее целое решение неравенства (3x + 2)(x + 4) ≤ 19x + 36.
+  html: <p>Найди наименьшее целое решение неравенства <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>19</mn><mi>x</mi><mo>+</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">(3x+2)(x+4)\le19x+36</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −3
+  - id: 2
+    text: '4'
+  - id: 3
+    text: −2
+    correct: true
+  - id: 4
+    text: '2'
+  - id: 5
+    text: −7
+explanation:
+  text: |
+    3x² + 12x + 2x + 8 ≤ 19x + 36
+
+    3x² − 5x − 28 ≤ 0
+
+    D = (−5)² − 4 · 3 · (−28) =
+
+    = 25 + 336 = 361 = 19²
+
+    x₁ = (5 − 19)/6 = −14/6 = −7/3
+
+    x₂ = (5 + 19)/6 = 24/6 = 4
+
+    Старший коэффициент положителен. Трёхчлен неположителен при x ∈ [−7/3; 4].
+
+    Между −3 и −2 лежит левая граница −7/3. Первое целое число справа от неё равно −2.
+
+    На оси закрашены концы отрезка от −7/3 до 4. Подписаны целые числа от −2 до 3 внутри отрезка.
+
+    Ответ: В. −2.
+
+    Проверка: при x = −2 слева (−6 + 2)(−2 + 4) = (−4) · 2 = −8, справа −38 + 36 = −2. При x = −3 слева (−9 + 2)(−3 + 4) = −7, справа −57 + 36 = −21, и −7 > −21.
+  html: '<p><math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>≤</mo><mn>19</mn><mi>x</mi><mo>+</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">3x^2+12x+2x+8\le19x+36</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>28</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x^2-5x-28\le0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-5)^2-4\cdot3\cdot(-28)=</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo>=</mo><mn>25</mn><mo>+</mo><mn>336</mn><mo>=</mo><mn>361</mn><mo>=</mo><msup><mn>19</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=25+336=361=19^2</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>19</mn></mrow><mn>6</mn></mfrac><mo>=</mo><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>14</mn></mrow><mn>6</mn></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>7</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x_1=\frac{5-19}{6}=\frac{-14}{6}=-\frac{7}{3}</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>5</mn><mo>+</mo><mn>19</mn></mrow><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>24</mn><mn>6</mn></mfrac><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_2=\frac{5+19}{6}=\frac{24}{6}=4</annotation></semantics></math></p>
+
+    <p>Старший коэффициент положителен. Трёхчлен неположителен при <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>7</mn><mn>3</mn></mfrac><mo separator="true">;</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-\frac{7}{3};4]</annotation></semantics></math>.</p>
+
+    <p>Между <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> лежит левая граница <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>7</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{7}{3}</annotation></semantics></math>. Первое целое число справа от неё равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>.</p>
+
+    <p><img src="images/reducible-inequalities-2-05-solution.png" alt="На оси закрашены концы отрезка от −7/3 до 4. Подписаны целые числа от −2 до 3 внутри отрезка."></p>
+
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math> слева <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">(-6+2)(-2+4)=(-4)\cdot2=-8</annotation></semantics></math>, справа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>38</mn><mo>+</mo><mn>36</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-38+36=-2</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=-3</annotation></semantics></math> слева <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">(-9+2)(-3+4)=-7</annotation></semantics></math>, справа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>57</mn><mo>+</mo><mn>36</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">-57+36=-21</annotation></semantics></math>, и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">-7&gt;-21</annotation></semantics></math>.</p>'
+  images:
+  - file: images/reducible-inequalities-2-05-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: algebraic-expressions
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory
+  hint:
+    text: Раскрой скобки слева и собери все слагаемые в левой части.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: integer-extremes
+  number: 176

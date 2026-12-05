@@ -1,0 +1,84 @@
+status: active
+question:
+  text: |
+    Задумали целое число. Четыре седьмых этого числа больше 20. Если удвоить число и прибавить 2, получится меньше 79. Какие числа могли задумать?
+  html: |
+    <p>Задумали целое число. Четыре седьмых этого числа больше <math><semantics><mn>20</mn><annotation encoding="application/x-tex">20</annotation></semantics></math>. Если удвоить число и прибавить <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, получится меньше <math><semantics><mn>79</mn><annotation encoding="application/x-tex">79</annotation></semantics></math>. Какие числа могли задумать?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      35; 36; 37; 38
+  - id: 2
+    text: >-
+      36; 37; 38
+    correct: true
+  - id: 3
+    text: >-
+      36; 37; 38; 39
+  - id: 4
+    text: >-
+      36; 37
+  - id: 5
+    text: >-
+      36; 37; 38; 39; 40
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+- subject: math
+  concept: word-problems
+learning:
+  hint:
+    text: |
+      Если обозначить задуманное число буквой x, как записать четыре седьмых этого числа?
+    html: |
+      <p>Если обозначить задуманное число буквой <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, как записать четыре седьмых этого числа?</p>
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory
+  - math-by-8:roots:linear-inequality-systems-2:theory-integers
+explanation:
+  text: |
+    Пусть x — задуманное целое число. Запишем оба условия:
+
+    (4/7)x > 20 и 2x + 2 < 79
+
+    Умножим первое неравенство на 7: 4x > 20 · 7 = 140.
+
+    x > 140/4 = 35
+
+    Из второго неравенства 2x < 79 − 2 = 77.
+
+    x < 77/2 = 38,5
+
+    От пустой точки 35 штриховка идёт вправо, от пустой точки 38,5 — влево. В полосе двойной штриховки отмечены целые числа 36, 37 и 38.
+
+    Выпишем целые числа от 35 до 38,5, исключив границы: 36, 37, 38.
+
+    Ответ: Б. 36; 37; 38.
+
+    Проверка: даже для наименьшего числа (4/7) · 36 = 144/7 > 140/7 = 20, а для наибольшего 2 · 38 + 2 = 76 + 2 = 78 < 79. С ростом x оба выражения увеличиваются. Поэтому и при x = 37 выполнены оба условия: (4/7) · 37 > 20 и 2 · 37 + 2 < 79.
+  html: |
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> — задуманное целое число. Запишем оба условия:</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle><mi>x</mi><mo>&gt;</mo><mn>20</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>2</mn><mo>&lt;</mo><mn>79</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}\dfrac{4}{7}x&gt;20\\2x+2&lt;79\end{cases}</annotation></semantics></math></p>
+    <p>Умножим первое неравенство на <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>: <math><semantics><mrow><mn>4</mn><mi>x</mi><mo>&gt;</mo><mn>20</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>140</mn></mrow><annotation encoding="application/x-tex">4x&gt;20\cdot7=140</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>140</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">x&gt;\dfrac{140}{4}=35</annotation></semantics></math></p>
+    <p>Из второго неравенства <math><semantics><mrow><mn>2</mn><mi>x</mi><mo>&lt;</mo><mn>79</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">2x&lt;79-2=77</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>77</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>38,5</mn></mrow><annotation encoding="application/x-tex">x&lt;\dfrac{77}{2}=38{,}5</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-3-06-solution.png" alt="От пустой точки 35 штриховка идёт вправо, от пустой точки 38,5 — влево. В полосе двойной штриховки отмечены целые числа 36, 37 и 38."></p>
+    <p>Выпишем целые числа от <math><semantics><mn>35</mn><annotation encoding="application/x-tex">35</annotation></semantics></math> до <math><semantics><mn>38,5</mn><annotation encoding="application/x-tex">38{,}5</annotation></semantics></math>, исключив границы: <math><semantics><mn>36</mn><annotation encoding="application/x-tex">36</annotation></semantics></math>, <math><semantics><mn>37</mn><annotation encoding="application/x-tex">37</annotation></semantics></math>, <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mn>36</mn><annotation encoding="application/x-tex">36</annotation></semantics></math>; <math><semantics><mn>37</mn><annotation encoding="application/x-tex">37</annotation></semantics></math>; <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>.</p>
+    <p>Проверка: даже для наименьшего числа <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle><mo>⋅</mo><mn>36</mn><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>144</mn><mn>7</mn></mfrac></mstyle><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>140</mn><mn>7</mn></mfrac></mstyle><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">\dfrac{4}{7}\cdot36=\dfrac{144}{7}&gt;\dfrac{140}{7}=20</annotation></semantics></math>, а для наибольшего <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>38</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>76</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>78</mn><mo>&lt;</mo><mn>79</mn></mrow><annotation encoding="application/x-tex">2\cdot38+2=76+2=78&lt;79</annotation></semantics></math>. С ростом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> оба выражения увеличиваются. Поэтому и при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">x=37</annotation></semantics></math> выполнены оба условия: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle><mo>⋅</mo><mn>37</mn><mo>&gt;</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">\dfrac{4}{7}\cdot37&gt;20</annotation></semantics></math> и <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>37</mn><mo>+</mo><mn>2</mn><mo>&lt;</mo><mn>79</mn></mrow><annotation encoding="application/x-tex">2\cdot37+2&lt;79</annotation></semantics></math>.</p>
+  images:
+  - file: images/linear-inequality-systems-3-06-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: word-integer-system
+  number: 301

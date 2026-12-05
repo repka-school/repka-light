@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Найди значение выражения x² − 12x + 41 при x = 3√34 + 6.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>41</mn></mrow><annotation encoding="application/x-tex">x^2-12x+41</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn><msqrt><mn>34</mn></msqrt><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=3\sqrt{34}+6</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        301
+    - id: 2
+      text: >-
+        347
+    - id: 3
+      text: >-
+        311
+      correct: true
+    - id: 4
+      text: >-
+        107
+    - id: 5
+      text: >-
+        270
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-2:theory-combined
+  hint:
+    text: >-
+      Сравни первые два члена многочлена с формулой квадрата разности.
+explanation:
+  text: |
+    Для квадрата разности нужно 6² = 36. Разобьём свободный член на два слагаемых: 41 = 36 + 5.
+
+    x² − 12x + 41 =
+
+    = x² − 2 · 6x + 36 + 5 =
+
+    = (x − 6)² + 5
+
+    При подстановке из двучлена удобно сразу вычесть 6.
+
+    x − 6 = 3√34 + 6 − 6 = 3√34
+
+    (x − 6)² + 5 = (3√34)² + 5 =
+
+    = 9 · 34 + 5 = 306 + 5 = 311
+
+    Ответ: В. 311.
+  html: |
+    <p>Для квадрата разности нужно <math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">6^2=36</annotation></semantics></math>. Разобьём свободный член на два слагаемых: <math><semantics><mrow><mn>41</mn><mo>=</mo><mn>36</mn><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">41=36+5</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>41</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2-12x+41=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>36</mn><mo>+</mo><mn>5</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=x^2-2\cdot6x+36+5=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">=(x-6)^2+5</annotation></semantics></math></p>
+    <p>При подстановке из двучлена удобно сразу вычесть <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>−</mo><mn>6</mn><mo>=</mo><mn>3</mn><msqrt><mn>34</mn></msqrt><mo>+</mo><mn>6</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>3</mn><msqrt><mn>34</mn></msqrt></mrow><annotation encoding="application/x-tex">x-6=3\sqrt{34}+6-6=3\sqrt{34}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>34</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">(x-6)^2+5=(3\sqrt{34})^2+5=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>34</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>306</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>311</mn></mrow><annotation encoding="application/x-tex">=9\cdot34+5=306+5=311</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mn>311</mn><annotation encoding="application/x-tex">311</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 180
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+    type: 'substitute-root-binomial'

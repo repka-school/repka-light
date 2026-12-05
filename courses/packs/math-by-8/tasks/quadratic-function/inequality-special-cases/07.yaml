@@ -1,0 +1,82 @@
+status: active
+question:
+  text: |
+    Реши неравенство (8x − 11)² > 0.
+  html: '<p>Реши неравенство <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(8x-11)^2&gt;0</annotation></semantics></math>.</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−∞; 8/11) ∪ (8/11; +∞)
+  - id: 2
+    text: x ∈ (−∞; +∞)
+  - id: 3
+    text: x = 11/8
+  - id: 4
+    text: x ∈ (−∞; 11/8) ∪ (11/8; +∞)
+    correct: true
+  - id: 5
+    text: x ∈ (11/8; +∞)
+explanation:
+  text: |
+    Найдём нуль двучлена:
+
+    8x − 11 = 0
+
+    8x = 11
+
+    x = 11/8
+
+    В этой точке квадрат равен нулю. На каждом из двух лучей двучлен отличен от нуля, поэтому его квадрат положителен.
+
+    На оси пустой кружок при 11/8, оба луча заштрихованы. Над кружком стоит нуль, над каждым лучом — плюс.
+
+    x ∈ (−∞; 11/8) ∪ (11/8; +∞)
+
+    Ответ: Г. x ∈ (−∞; 11/8) ∪ (11/8; +∞).
+
+    Проверка: при x = 11/8 получим (8 · (11/8) − 11)² = (11 − 11)² = 0.
+  html: '<p>Найдём нуль двучлена:</p>
+
+    <p><math><semantics><mrow><mn>8</mn><mi>x</mi><mo>−</mo><mn>11</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">8x-11=0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>8</mn><mi>x</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">8x=11</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>11</mn><mn>8</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\dfrac{11}{8}</annotation></semantics></math></p>
+
+    <p>В этой точке квадрат равен нулю. На каждом из двух лучей двучлен отличен от нуля, поэтому его квадрат положителен.</p>
+
+    <p><img src="images/inequality-special-cases-07-solution.png" alt="На оси пустой кружок при 11/8, оба луча заштрихованы. Над кружком стоит нуль, над каждым лучом — плюс."></p>
+
+    <p><math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>11</mn><mn>8</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>11</mn><mn>8</mn></mfrac></mstyle><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;\tfrac{11}{8})\cup(\tfrac{11}{8};+\infty)</annotation></semantics></math></p>
+
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>11</mn><mn>8</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>11</mn><mn>8</mn></mfrac></mstyle><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;\tfrac{11}{8})\cup(\tfrac{11}{8};+\infty)</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>11</mn><mn>8</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=\tfrac{11}{8}</annotation></semantics></math> получим <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>⋅</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mn>11</mn><mn>8</mn></mfrac></mstyle><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(8\cdot\tfrac{11}{8}-11)^2=(11-11)^2=0</annotation></semantics></math>.</p>
+
+    '
+  images:
+  - file: images/inequality-special-cases-07-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: powers
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-special-cases:theory-tangent
+  hint:
+    text: При каком значении переменной двучлен в скобках равен нулю?
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-special-cases
+    type: double-zero
+  number: 157

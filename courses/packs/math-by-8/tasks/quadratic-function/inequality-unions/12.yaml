@@ -1,0 +1,141 @@
+status: active
+question:
+  text: |
+    Ползунок графического редактора задаёт длину в сантиметрах: целое число от 7 до 15. Редактор рисует прямоугольник, две соседние стороны которого в сумме равны 16 см. В первом режиме одна из этих сторон равна заданной длине, во втором — на 6 см короче заданной длины.
+
+    При каких значениях ползунка площадь прямоугольника хотя бы в одном режиме не меньше 60 см²?
+  html: |
+    <p>Ползунок графического редактора задаёт длину в сантиметрах: целое число от <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> до <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>. Редактор рисует прямоугольник, две соседние стороны которого в сумме равны <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> см. В первом режиме одна из этих сторон равна заданной длине, во втором — на <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> см короче заданной длины.</p>
+    <p>При каких значениях ползунка площадь прямоугольника хотя бы в одном режиме не меньше <math><semantics><mn>60</mn><annotation encoding="application/x-tex">60</annotation></semantics></math> см²?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: От 6 до 10 или от 12 до 16
+  - id: 2
+    text: От 7 до 15
+  - id: 3
+    text: От 7 до 9 или от 13 до 15
+  - id: 4
+    text: От 7 до 10 или от 12 до 15
+    correct: true
+  - id: 5
+    text: От 7 до 10 или от 12 до 16
+explanation:
+  text: |
+    Пусть n см — длина, заданная ползунком. Другая сторона равна 16 см минус первая. Во втором режиме первая сторона равна n − 6, а другая равна 16 − (n − 6):
+
+    16 − (n − 6) = 16 − n + 6 = 22 − n
+
+    Режим | Сторона, см | Другая, см
+    Первый | n | 16 − n
+    Второй | n − 6 | 22 − n
+
+    В первом режиме n(16 − n) ≥ 60. Выделим полный квадрат в левой части:
+
+    n(16 − n) = 16n − n² = −(n² − 16n) =
+
+    = −(n² − 16n + 64) + 64 =
+
+    = −(n − 8)² + 64 =
+
+    = 64 − (n − 8)²
+
+    64 − (n − 8)² ≥ 60
+
+    64 − 60 ≥ (n − 8)²
+
+    (n − 8)² ≤ 4
+
+    −2 ≤ n − 8 ≤ 2
+
+    6 ≤ n ≤ 10
+
+    Во втором режиме (n − 6)(22 − n) ≥ 60. Выделим полный квадрат так же:
+
+    (n − 6)(22 − n) =
+
+    = 22n − n² − 132 + 6n =
+
+    = −n² + 28n − 132 =
+
+    = −(n² − 28n) − 132 =
+
+    = −(n² − 28n + 196) + 196 − 132 =
+
+    = −(n − 14)² + 64 =
+
+    = 64 − (n − 14)²
+
+    64 − (n − 14)² ≥ 60
+
+    64 − 60 ≥ (n − 14)²
+
+    (n − 14)² ≤ 4
+
+    −2 ≤ n − 14 ≤ 2
+
+    12 ≤ n ≤ 16
+
+    Подходит хотя бы один режим:
+
+    6 ≤ n ≤ 10 или 12 ≤ n ≤ 16
+
+    Ползунок принимает только целые значения от 7 до 15, поэтому из объединения исключаем 6 и 16.
+
+    Ответ: Г. От 7 до 10 или от 12 до 15.
+
+    Проверка: при n = 7 в первом режиме стороны 7 см и 16 − 7 = 9 см, площадь 7 · 9 = 63 см². При n = 15 во втором режиме стороны 15 − 6 = 9 см и 22 − 15 = 7 см, площадь 9 · 7 = 63 см². При n = 11 площади 11 · 5 = 55 см² и 5 · 11 = 55 см², меньше 60 см².
+  html: |
+    <p>Пусть <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> см — длина, заданная ползунком. Другая сторона равна <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> см минус первая. Во втором режиме первая сторона равна <math><semantics><mrow><mi>n</mi><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">n-6</annotation></semantics></math>, а другая равна <math><semantics><mrow><mn>16</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">16-(n-6)</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>16</mn><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>16</mn><mo>−</mo><mi>n</mi><mo>+</mo><mn>6</mn><mo>=</mo><mn>22</mn><mo>−</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">16-(n-6)=16-n+6=22-n</annotation></semantics></math></p>
+    <table><tr><th>Режим</th><th>Сторона, см</th><th>Другая, см</th></tr><tr><td>Первый</td><td><math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math></td><td><math><semantics><mrow><mn>16</mn><mo>−</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">16-n</annotation></semantics></math></td></tr><tr><td>Второй</td><td><math><semantics><mrow><mi>n</mi><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">n-6</annotation></semantics></math></td><td><math><semantics><mrow><mn>22</mn><mo>−</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">22-n</annotation></semantics></math></td></tr></table>
+    <p>В первом режиме <math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>16</mn><mo>−</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">n(16-n)\ge60</annotation></semantics></math>. Выделим полный квадрат в левой части:</p>
+    <p><math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>16</mn><mo>−</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>16</mn><mi>n</mi><mo>−</mo><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">n(16-n)=16n-n^2=-(n^2-16n)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>n</mi><mo>+</mo><mn>64</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>64</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(n^2-16n+64)+64=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>64</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(n-8)^2+64=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>64</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=64-(n-8)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>64</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">64-(n-8)^2\ge60</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>64</mn><mo>−</mo><mn>60</mn><mo>≥</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">64-60\ge(n-8)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(n-8)^2\le4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>≤</mo><mi>n</mi><mo>−</mo><mn>8</mn><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2\le n-8\le2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>6</mn><mo>≤</mo><mi>n</mi><mo>≤</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">6\le n\le10</annotation></semantics></math></p>
+    <p>Во втором режиме <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>22</mn><mo>−</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">(n-6)(22-n)\ge60</annotation></semantics></math>. Выделим полный квадрат так же:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>22</mn><mo>−</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(n-6)(22-n)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>22</mn><mi>n</mi><mo>−</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>132</mn><mo>+</mo><mn>6</mn><mi>n</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">=22n-n^2-132+6n=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>28</mn><mi>n</mi><mo>−</mo><mn>132</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-n^2+28n-132=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>28</mn><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>132</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(n^2-28n)-132=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>28</mn><mi>n</mi><mo>+</mo><mn>196</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>196</mn><mo>−</mo><mn>132</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(n^2-28n+196)+196-132=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>64</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(n-14)^2+64=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>64</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=64-(n-14)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>64</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≥</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">64-(n-14)^2\ge60</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>64</mn><mo>−</mo><mn>60</mn><mo>≥</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">64-60\ge(n-14)^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(n-14)^2\le4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>≤</mo><mi>n</mi><mo>−</mo><mn>14</mn><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2\le n-14\le2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>12</mn><mo>≤</mo><mi>n</mi><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">12\le n\le16</annotation></semantics></math></p>
+    <p>Подходит хотя бы один режим:</p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>6</mn><mo>≤</mo><mi>n</mi><mo>≤</mo><mn>10</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>12</mn><mo>≤</mo><mi>n</mi><mo>≤</mo><mn>16</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}6\le n\le10\\12\le n\le16\end{array}\right.</annotation></semantics></math></p>
+    <p>Ползунок принимает только целые значения от <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> до <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>, поэтому из объединения исключаем <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> и <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>.</p>
+    <p>Ответ: Г. От <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> до <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> или от <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> до <math><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">n=7</annotation></semantics></math> в первом режиме стороны <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> см и <math><semantics><mrow><mn>16</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">16-7=9</annotation></semantics></math> см, площадь <math><semantics><mrow><mn>7</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">7\cdot9=63</annotation></semantics></math> см². При <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">n=15</annotation></semantics></math> во втором режиме стороны <math><semantics><mrow><mn>15</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">15-6=9</annotation></semantics></math> см и <math><semantics><mrow><mn>22</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">22-15=7</annotation></semantics></math> см, площадь <math><semantics><mrow><mn>9</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">9\cdot7=63</annotation></semantics></math> см². При <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">n=11</annotation></semantics></math> площади <math><semantics><mrow><mn>11</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>55</mn></mrow><annotation encoding="application/x-tex">11\cdot5=55</annotation></semantics></math> см² и <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>55</mn></mrow><annotation encoding="application/x-tex">5\cdot11=55</annotation></semantics></math> см², меньше <math><semantics><mn>60</mn><annotation encoding="application/x-tex">60</annotation></semantics></math> см².</p>
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-unions:theory-cases
+  hint:
+    text: Запиши обе соседние стороны прямоугольника для каждого режима через значение ползунка.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: alternative-products
+  number: 219

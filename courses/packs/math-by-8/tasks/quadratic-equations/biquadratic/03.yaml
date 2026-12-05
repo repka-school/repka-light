@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |
+    Реши уравнение 3x⁴ − 147x² = 0.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mn>147</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3x^4-147x^2=0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −7; 7
+    - id: 2
+      text: >-
+        −7; 0; 7
+      correct: true
+    - id: 3
+      text: >-
+        −49; 0; 49
+    - id: 4
+      text: >-
+        0; 7
+    - id: 5
+      text: >-
+        −7√3; 0; 7√3
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: reducible-to-quadratic
+  - subject: math
+    concept: variable-substitution
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:quadratic-equations:biquadratic:theory
+  hint:
+    text: >-
+      Обозначь x² буквой t и вынеси общий множитель за скобки.
+    html: |
+      <p>Обозначь <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> буквой <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> и вынеси общий множитель за скобки.</p>
+explanation:
+  text: |
+    Обозначим t = x², тогда x⁴ = t²:
+
+    3t² − 147t = 0
+
+    Вынесем 3t за скобки: 3t(t − 49) = 0
+
+    Произведение равно нулю, когда хотя бы один множитель равен нулю:
+
+    t₁ = 0, t₂ = 49
+
+    При t = 0 уравнение x² = 0 имеет один корень x = 0.
+
+    При t = 49 уравнение x² = 49 имеет два корня:
+
+    x₁ = −7, x₂ = 7
+
+    Ответ: Б. −7; 0; 7.
+
+    Проверка: при x² = 49 левая часть равна 3 · 49² − 147 · 49 = 7203 − 7203 = 0; при x = 0 оба слагаемых равны нулю.
+  html: |
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t=x^2</annotation></semantics></math>, тогда <math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^4=t^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>147</mn><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3t^2-147t=0</annotation></semantics></math></p>
+    <p>Вынесем <math><semantics><mrow><mn>3</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">3t</annotation></semantics></math> за скобки: <math><semantics><mrow><mn>3</mn><mi>t</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>49</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3t(t-49)=0</annotation></semantics></math></p>
+    <p>Произведение равно нулю, когда хотя бы один множитель равен нулю:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn><mo separator="true">,</mo><mtext> </mtext><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">t_1=0,\ t_2=49</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2=0</annotation></semantics></math> имеет один корень <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">t=49</annotation></semantics></math> уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">x^2=49</annotation></semantics></math> имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo separator="true">,</mo><mtext> </mtext><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_1=-7,\ x_2=7</annotation></semantics></math></p>
+    <p>Ответ: Б. −7; 0; 7.</p>
+    <p>Проверка: при <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">x^2=49</annotation></semantics></math> левая часть равна <math><semantics><mrow><mn>3</mn><mo>⋅</mo><msup><mn>49</mn><mn>2</mn></msup><mo>−</mo><mn>147</mn><mo>⋅</mo><mn>49</mn><mo>=</mo><mn>7203</mn><mo>−</mo><mn>7203</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3\cdot49^2-147\cdot49=7203-7203=0</annotation></semantics></math>; при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> оба слагаемых равны нулю.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 96
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'biquadratic'
+    type: 'solve-biquadratic'

@@ -1,0 +1,87 @@
+status: active
+question:
+  text: |
+    Найди координаты общих точек параболы y = x² − 4x − 7 и прямой y = −x + 3.
+  html: |
+    <p>Найди координаты общих точек параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">y=x^2-4x-7</annotation></semantics></math> и прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y=-x+3</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−2; 0) и (5; 0)
+  - id: 2
+    text: >-
+      (−2; 5) и (5; −2)
+    correct: true
+  - id: 3
+    text: >-
+      (−2; 1) и (5; 8)
+  - id: 4
+    text: >-
+      (−2; 2) и (5; −5)
+  - id: 5
+    text: >-
+      (0; 3) и (3; 0)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: vieta-theorem
+learning:
+  theory:
+  - math-by-8:quadratic-function:graph-algorithm-2:theory
+  - math-by-8:quadratic-equations:vieta-converse:theory
+  hint:
+    text: Запиши равенство для ординат общей точки.
+explanation:
+  text: |
+    Приравняем ординаты параболы и прямой.
+
+    x² − 4x − 7 = −x + 3
+
+    x² − 3x − 10 = 0
+
+    Подберём два числа с суммой 3 и произведением −10: это −2 и 5. По теореме, обратной теореме Виета, оба числа — корни уравнения.
+
+    Подставим каждую абсциссу в уравнение прямой.
+
+    y₁ = −(−2) + 3 = 2 + 3 = 5
+
+    y₂ = −5 + 3 = −2
+
+    Пунктирная прямая пересекает левую ветвь параболы в точке (−2; 5), а правую — в точке (5; −2).
+
+    Ответ: Б. (−2; 5) и (5; −2).
+
+    Проверка: подставим абсциссы в формулу параболы.
+
+    (−2)² − 4 · (−2) − 7 = 4 + 8 − 7 = 5
+
+    5² − 4 · 5 − 7 = 25 − 20 − 7 = −2
+  html: |
+    <p>Приравняем ординаты параболы и прямой.</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>7</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x^2-4x-7=-x+3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>10</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-3x-10=0</annotation></semantics></math></p>
+    <p>Подберём два числа с суммой <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> и произведением <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math>: это <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> и <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>. По теореме, обратной теореме Виета, оба числа — корни уравнения.</p>
+    <p>Подставим каждую абсциссу в уравнение прямой.</p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>3</mn><mo>=</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">y_1=-(-2)+3=2+3=5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y_2=-5+3=-2</annotation></semantics></math></p>
+    <p><img src="images/graph-algorithm-2-04-solution.png" alt="Пунктирная прямая пересекает левую ветвь параболы в точке (−2; 5), а правую — в точке (5; −2)."></p>
+    <p><strong>Ответ:</strong> Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;5)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(5;-2)</annotation></semantics></math>.</p>
+    <p><strong>Проверка:</strong> подставим абсциссы в формулу параболы.</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>7</mn><mo>=</mo><mn>4</mn><mo>+</mo><mn>8</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">(-2)^2-4\cdot(-2)-7=4+8-7=5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>5</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>25</mn><mo>−</mo><mn>20</mn><mo>−</mo><mn>7</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">5^2-4\cdot5-7=25-20-7=-2</annotation></semantics></math></p>
+  images:
+  - file: images/graph-algorithm-2-04-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 77
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+    type: parabola-line-intersections

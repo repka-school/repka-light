@@ -1,0 +1,57 @@
+status: active
+question:
+  text: |
+    Найди значение выражения (√405)/√5.
+  html: |
+    <p>Найди значение выражения <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>405</mn></msqrt><msqrt><mn>5</mn></msqrt></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\sqrt{405}}{\sqrt{5}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        81
+    - id: 2
+      text: >-
+        20
+    - id: 3
+      text: >-
+        1/9
+    - id: 4
+      text: >-
+        9
+      correct: true
+    - id: 5
+      text: >-
+        40,5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Запиши частное корней одним корнем из частного.
+explanation:
+  text: |
+    Подкоренное число числителя неотрицательно, знаменателя — положительно, поэтому частное корней равно корню из частного.
+
+    (√405)/√5 = √(405/5) =
+
+    = √81 = 9
+
+    Ответ: Г. 9.
+  html: |
+    <p>Подкоренное число числителя неотрицательно, знаменателя — положительно, поэтому частное корней равно корню из частного.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>405</mn></msqrt><msqrt><mn>5</mn></msqrt></mfrac></mstyle><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>405</mn><mn>5</mn></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{405}}{\sqrt{5}}=\sqrt{\dfrac{405}{5}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>81</mn></msqrt><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">=\sqrt{81}=9</annotation></semantics></math></p>
+    <p>Ответ: Г. 9.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 74
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-2'
+    type: 'roots-quotient-merge'

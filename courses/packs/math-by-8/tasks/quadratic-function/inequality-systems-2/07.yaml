@@ -1,0 +1,118 @@
+status: active
+question:
+  text: |
+    Реши систему неравенств:
+
+    (x − 2)² ≤ 2(x + 10) и (x + 1)² < −2(x − 11).
+  html: '<p>Реши систему неравенств:</p>
+
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo separator="true">,</mo></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}(x-2)^2\le2(x+10),\\(x+1)^2&lt;-2(x-11)\end{cases}</annotation></semantics></math>.</p>'
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−7; 3)
+  - id: 2
+    text: x ∈ [−2; 8]
+  - id: 3
+    text: x ∈ (−7; 8]
+  - id: 4
+    text: x ∈ [−2; 3)
+    correct: true
+  - id: 5
+    text: x ∈ [−2; 3]
+explanation:
+  text: |
+    Раскроем скобки в первой строке и выделим полный квадрат:
+
+    x² − 4x + 4 ≤ 2x + 20
+
+    x² − 6x ≤ 16
+
+    x² − 6x + 9 ≤ 16 + 9
+
+    (x − 3)² ≤ 25
+
+    −5 ≤ x − 3 ≤ 5
+
+    −2 ≤ x ≤ 8.
+
+    Во второй строке минус перед скобками меняет знак свободного члена:
+
+    x² + 2x + 1 < −2x + 22
+
+    x² + 4x < 21
+
+    x² + 4x + 4 < 21 + 4
+
+    (x + 2)² < 25
+
+    −5 < x + 2 < 5
+
+    −7 < x < 3.
+
+    На оси I выделен отрезок [−2; 8], на оси II — интервал (−7; 3). Двойной штриховкой отмечена общая часть [−2; 3).
+
+    [−2; 8] ∩ (−7; 3) = [−2; 3).
+
+    Ответ: Г. x ∈ [−2; 3).
+
+    Проверка: при x = −2 первая строка даёт 16 ≤ 16, вторая — 1 < 26. При x = 3 во второй строке обе части равны 16.
+  html: '<p>Раскроем скобки в первой строке и выделим полный квадрат:</p>
+
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>≤</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">x^2-4x+4\le2x+20</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x^2-6x\le16</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>x</mi><mo>+</mo><mn>9</mn><mo>≤</mo><mn>16</mn><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x^2-6x+9\le16+9</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>≤</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">(x-3)^2\le25</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>≤</mo><mi>x</mi><mo>−</mo><mn>3</mn><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5\le x-3\le5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-2\le x\le8</annotation></semantics></math>.</p>
+
+    <p>Во второй строке минус перед скобками меняет знак свободного члена:</p>
+
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">x^2+2x+1&lt;-2x+22</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>&lt;</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">x^2+4x&lt;21</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>&lt;</mo><mn>21</mn><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x^2+4x+4&lt;21+4</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">(x+2)^2&lt;25</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo>&lt;</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>&lt;</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5&lt;x+2&lt;5</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-7&lt;x&lt;3</annotation></semantics></math>.</p>
+
+    <p><img src="images/inequality-systems-2-07-solution.png" alt="На оси I выделен отрезок [−2; 8], на оси II — интервал (−7; 3). Двойной штриховкой отмечена общая часть [−2; 3)."></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mn>8</mn><mo form="postfix" stretchy="false">]</mo><mo>∩</mo><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo separator="true">;</mo><mn>3</mn><mo form="postfix" stretchy="false">)</mo><mo>=</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mn>3</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-2;8]\cap(-7;3)=[-2;3)</annotation></semantics></math>.</p>
+
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mn>3</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in[-2;3)</annotation></semantics></math>.</p>
+
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math> первая строка даёт <math><semantics><mrow><mn>16</mn><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">16\le16</annotation></semantics></math>, вторая — <math><semantics><mrow><mn>1</mn><mo>&lt;</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">1&lt;26</annotation></semantics></math>. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> во второй строке обе части равны <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>.</p>'
+  images:
+  - file: images/inequality-systems-2-07-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems:theory
+  hint:
+    text: Раскрой скобки в обеих строках. При выделении полного квадрата прибавляй одно и то же число к обеим частям неравенства.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2
+    type: expand-system
+  number: 203

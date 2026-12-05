@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Параболу y = −2,5x² сдвинули на 1 единицу вправо и на 8 единиц вверх. Какой формулой задаётся получившаяся парабола?
+  html: |
+    <p>Параболу <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-2{,}5x^2</annotation></semantics></math> сдвинули на 1 единицу вправо и на 8 единиц вверх. Какой формулой задаётся получившаяся парабола?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        y = −2,5(x + 1)² + 8
+    - id: 2
+      text: >-
+        y = −2,5(x − 1)² − 8
+    - id: 3
+      text: >-
+        y = −2,5(x − 8)² + 1
+    - id: 4
+      text: >-
+        y = −2,5(x − 1)² + 8
+      correct: true
+    - id: 5
+      text: >-
+        y = −2,5x² + 9
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: quadratic-function
+learning:
+  hint:
+    text: >-
+      Найди, в какую точку перейдёт вершина параболы после двух сдвигов, и запиши формулу параболы с этой вершиной и тем же коэффициентом.
+explanation:
+  text: |
+    Сдвиги не меняют форму параболы, поэтому коэффициент остаётся a = −2,5. Вершина (0; 0) сдвигается на 1 единицу вправо и на 8 единиц вверх:
+
+    (0 + 1; 0 + 8) = (1; 8)
+
+    Парабола с вершиной (m; n) задаётся формулой y = a(x − m)² + n:
+
+    y = −2,5(x − 1)² + 8
+
+    Ответ: Г. y = −2,5(x − 1)² + 8.
+
+    Проверка: возьмём точку параболы y = −2,5x² с абсциссой −2.
+
+    y = −2,5 · (−2)² = −2,5 · 4 = −10
+
+    После сдвигов точка (−2; −10) переходит в (−2 + 1; −10 + 8) = (−1; −2). Подставим x = −1 в ответ:
+
+    y = −2,5 · (−1 − 1)² + 8 =
+
+    = −2,5 · 4 + 8 = −10 + 8 = −2
+  html: |
+    <p>Сдвиги не меняют форму параболы, поэтому коэффициент остаётся <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">a=-2{,}5</annotation></semantics></math>. Вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mtext> </mtext><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;\ 0)</annotation></semantics></math> сдвигается на 1 единицу вправо и на 8 единиц вверх:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>+</mo><mn>1</mn><mo separator="true">;</mo><mtext> </mtext><mn>0</mn><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mtext> </mtext><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(0+1;\ 0+8)=(1;\ 8)</annotation></semantics></math></p>
+    <p>Парабола с вершиной <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>m</mi><mo separator="true">;</mo><mtext> </mtext><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(m;\ n)</annotation></semantics></math> задаётся формулой <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y=-2{,}5(x-1)^2+8</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">y=-2{,}5(x-1)^2+8</annotation></semantics></math>.</p>
+    <p>Проверка: возьмём точку параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-2{,}5x^2</annotation></semantics></math> с абсциссой <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">y=-2{,}5\cdot(-2)^2=-2{,}5\cdot4=-10</annotation></semantics></math></p>
+    <p>После сдвигов точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-2;\ -10)</annotation></semantics></math> переходит в <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>10</mn><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(-2+1;\ -10+8)=(-1;\ -2)</annotation></semantics></math>. Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> в ответ:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>8</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y=-2{,}5\cdot(-1-1)^2+8=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2,5</mn><mo>⋅</mo><mn>4</mn><mo>+</mo><mn>8</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo>+</mo><mn>8</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">=-2{,}5\cdot4+8=-10+8=-2</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 27
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'shift-formula'

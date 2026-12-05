@@ -1,0 +1,76 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Как сократить дробь (19 − 3√19)/(2√19 − 6)?
+
+    Запишем число 19 как произведение двух одинаковых корней. Так в числителе станет виден общий множитель:
+
+    19 − 3√19 = √19 · √19 − 3√19 =
+
+    = √19(√19 − 3)
+
+    В знаменателе вынесем за скобки число 2:
+
+    2√19 − 6 = 2(√19 − 3)
+
+    Так как 19 > 3², то √19 − 3 > 0. Разделим числитель и знаменатель на эту разность:
+
+    (√19(√19 − 3))/(2(√19 − 3)) = (√19)/2
+
+    Чтобы сократить дробь с корнями:
+
+    1. Разложи числитель и знаменатель на множители. Если в дроби есть квадрат двучлена, раскрой его и поищи общий множитель у слагаемых.
+
+    2. Найди общий множитель и убедись, что он отличен от нуля.
+
+    3. Раздели на него числитель и знаменатель.
+
+    Пример. Сократим дробь (√11 + 5)²/(18 + 5√11).
+
+    1. Раскроем квадрат суммы в числителе:
+
+    (√11 + 5)² = 11 + 10√11 + 25 =
+
+    = 36 + 10√11 = 2(18 + 5√11)
+
+    2. Общий множитель равен знаменателю 18 + 5√11. Это сумма положительных чисел.
+
+    3. Сократим дробь:
+
+    (2(18 + 5√11))/(18 + 5√11) = 2
+
+    Обрати внимание: одинаковые слагаемые в числителе и знаменателе нельзя вычёркивать. Сначала найди множитель, на который делятся и числитель целиком, и знаменатель целиком.
+
+    Запомни: сокращая дробь, дели числитель и знаменатель на один и тот же ненулевой множитель.
+  html: |
+    <p>Задача. Как сократить дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>19</mn><mo>−</mo><mn>3</mn><msqrt><mn>19</mn></msqrt></mrow><mrow><mn>2</mn><msqrt><mn>19</mn></msqrt><mo>−</mo><mn>6</mn></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{19-3\sqrt{19}}{2\sqrt{19}-6}</annotation></semantics></math>?</p>
+    <p>Запишем число <math><semantics><mn>19</mn><annotation encoding="application/x-tex">19</annotation></semantics></math> как произведение двух одинаковых корней. Так в числителе станет виден общий множитель:</p>
+    <p><math><semantics><mrow><mn>19</mn><mo>−</mo><mn>3</mn><msqrt><mn>19</mn></msqrt><mo>=</mo><msqrt><mn>19</mn></msqrt><mo>⋅</mo><msqrt><mn>19</mn></msqrt><mo>−</mo><mn>3</mn><msqrt><mn>19</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">19-3\sqrt{19}=\sqrt{19}\cdot\sqrt{19}-3\sqrt{19}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>19</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>19</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=\sqrt{19}(\sqrt{19}-3)</annotation></semantics></math></p>
+    <p>В знаменателе вынесем за скобки число <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>2</mn><msqrt><mn>19</mn></msqrt><mo>−</mo><mn>6</mn><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>19</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">2\sqrt{19}-6=2(\sqrt{19}-3)</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>19</mn><mo>&gt;</mo><msup><mn>3</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">19&gt;3^2</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mn>19</mn></msqrt><mo>−</mo><mn>3</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sqrt{19}-3&gt;0</annotation></semantics></math>. Разделим числитель и знаменатель на эту разность:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>19</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>19</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>19</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>19</mn></msqrt><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{19}(\sqrt{19}-3)}{2(\sqrt{19}-3)}=\dfrac{\sqrt{19}}{2}</annotation></semantics></math></p>
+    <p>Чтобы сократить дробь с корнями:</p>
+    <p>1. Разложи числитель и знаменатель на множители. Если в дроби есть квадрат двучлена, раскрой его и поищи общий множитель у слагаемых.</p>
+    <p>2. Найди общий множитель и убедись, что он отличен от нуля.</p>
+    <p>3. Раздели на него числитель и знаменатель.</p>
+    <p>Пример. Сократим дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mrow><mn>18</mn><mo>+</mo><mn>5</mn><msqrt><mn>11</mn></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{(\sqrt{11}+5)^2}{18+5\sqrt{11}}</annotation></semantics></math>.</p>
+    <p>1. Раскроем квадрат суммы в числителе:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>11</mn><mo>+</mo><mn>10</mn><msqrt><mn>11</mn></msqrt><mo>+</mo><mn>25</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{11}+5)^2=11+10\sqrt{11}+25=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>36</mn><mo>+</mo><mn>10</mn><msqrt><mn>11</mn></msqrt><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>18</mn><mo>+</mo><mn>5</mn><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=36+10\sqrt{11}=2(18+5\sqrt{11})</annotation></semantics></math></p>
+    <p>2. Общий множитель равен знаменателю <math><semantics><mrow><mn>18</mn><mo>+</mo><mn>5</mn><msqrt><mn>11</mn></msqrt></mrow><annotation encoding="application/x-tex">18+5\sqrt{11}</annotation></semantics></math>. Это сумма положительных чисел.</p>
+    <p>3. Сократим дробь:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>18</mn><mo>+</mo><mn>5</mn><msqrt><mn>11</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>18</mn><mo>+</mo><mn>5</mn><msqrt><mn>11</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\dfrac{2(18+5\sqrt{11})}{18+5\sqrt{11}}=2</annotation></semantics></math></p>
+    <p>Обрати внимание: одинаковые слагаемые в числителе и знаменателе нельзя вычёркивать. Сначала найди множитель, на который делятся и числитель целиком, и знаменатель целиком.</p>
+    <p>Запомни: сокращая дробь, дели числитель и знаменатель на один и тот же ненулевой множитель.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-3'
+learning:
+  title: Разложение на множители и сокращение дробей с корнями
+  subject: math

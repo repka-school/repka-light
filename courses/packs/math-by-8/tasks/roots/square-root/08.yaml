@@ -1,0 +1,86 @@
+status: active
+question:
+  text: |
+    Сколько квадратных корней у каждого из чисел: 1) (−0,5)³; 2) (−4) · (−25); 3) (−1)⁵ + 1?
+  html: |
+    <p>Сколько квадратных корней у каждого из чисел: 1) <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><annotation encoding="application/x-tex">(-0{,}5)^3</annotation></semantics></math>; 2) <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(-4)\cdot(-25)</annotation></semantics></math>; 3) <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>5</mn></msup><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(-1)^5+1</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        1) два; 2) два; 3) один
+    - id: 2
+      text: >-
+        1) ни одного; 2) два; 3) один
+      correct: true
+    - id: 3
+      text: >-
+        1) ни одного; 2) ни одного; 3) один
+    - id: 4
+      text: >-
+        1) ни одного; 2) два; 3) два
+    - id: 5
+      text: >-
+        1) ни одного; 2) два; 3) ни одного
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: powers
+learning:
+  hint:
+    text: >-
+      Число квадратных корней зависит от знака числа. Сначала определи знак каждого выражения.
+explanation:
+  text: |
+    Число квадратных корней зависит от знака числа: у положительного их два, у нуля один, у отрицательного ни одного.
+
+    1) Произведение трёх отрицательных множителей отрицательно:
+
+    (−0,5)³ = (−0,5) · (−0,5) · (−0,5) =
+
+    = −0,125 < 0
+
+    Корней нет.
+
+    2) Произведение двух отрицательных чисел положительно:
+
+    (−4) · (−25) = 4 · 25 = 100 > 0
+
+    Корней два.
+
+    3) Отрицательное число в нечётной степени отрицательно:
+
+    (−1)⁵ + 1 = −1 + 1 = 0
+
+    Корень один.
+
+    Ответ: Б. 1) ни одного; 2) два; 3) один.
+
+    Проверка: корни из 100 — это −10 и 10, так как (−10)² = 10² = 100; корень из 0 — это 0, так как 0² = 0.
+  html: |
+    <p>Число квадратных корней зависит от знака числа: у положительного их два, у нуля один, у отрицательного ни одного.</p>
+    <p>1) Произведение трёх отрицательных множителей отрицательно:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(-0{,}5)^3=(-0{,}5)\cdot(-0{,}5)\cdot(-0{,}5)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,125</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">=-0{,}125&lt;0</annotation></semantics></math></p>
+    <p>Корней нет.</p>
+    <p>2) Произведение двух отрицательных чисел положительно:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>25</mn><mo>=</mo><mn>100</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(-4)\cdot(-25)=4\cdot25=100&gt;0</annotation></semantics></math></p>
+    <p>Корней два.</p>
+    <p>3) Отрицательное число в нечётной степени отрицательно:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>5</mn></msup><mo>+</mo><mn>1</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(-1)^5+1=-1+1=0</annotation></semantics></math></p>
+    <p>Корень один.</p>
+    <p>Ответ: Б. 1) ни одного; 2) два; 3) один.</p>
+    <p>Проверка: корни из 100 — это <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math> и 10, так как <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">(-10)^2=10^2=100</annotation></semantics></math>; корень из 0 — это 0, так как <math><semantics><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0^2=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 8
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'root-exists'

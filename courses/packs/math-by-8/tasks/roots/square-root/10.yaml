@@ -1,0 +1,90 @@
+status: active
+question:
+  text: |
+    Квадратная салфетка имеет площадь 576 см². Чему равна длина её стороны?
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −24 см
+    - id: 2
+      text: >-
+        288 см
+    - id: 3
+      text: >-
+        144 см
+    - id: 4
+      text: >-
+        24 см
+      correct: true
+    - id: 5
+      text: >-
+        26 см
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: area-perimeter
+learning:
+  hint:
+    text: >-
+      Обозначь длину стороны буквой и запиши площадь квадрата через неё. Потом подумай, какой из корней может быть длиной.
+explanation:
+  text: |
+    Пусть x см — длина стороны салфетки.
+
+    Площадь квадрата равна квадрату его стороны, поэтому x² = 576.
+
+    Оценим положительный корень:
+
+    20² = 400 < 576 < 900 = 30²
+
+    Квадрат оканчивается цифрой 6, только если число оканчивается цифрой 4 или 6. Между 20 и 30 это 24 и 26.
+
+    26² = 26 · 20 + 26 · 6 =
+
+    = 520 + 156 = 676
+
+    Так как 676 ≠ 576, число 26 не подходит.
+
+    24² = 24 · 20 + 24 · 4 =
+
+    = 480 + 96 = 576
+
+    Корни противоположны:
+
+    x₁ = −24, x₂ = 24
+
+    Длина стороны не бывает отрицательной, поэтому x₁ = −24 не подходит.
+
+    Ответ: Г. 24 см.
+
+    Проверка: квадрат со стороной 24 см имеет площадь 24 · 24 = 576 см².
+  html: |
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — длина стороны салфетки.</p>
+    <p>Площадь квадрата равна квадрату его стороны, поэтому <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>576</mn></mrow><annotation encoding="application/x-tex">x^2=576</annotation></semantics></math>.</p>
+    <p>Оценим положительный корень:</p>
+    <p><math><semantics><mrow><msup><mn>20</mn><mn>2</mn></msup><mo>=</mo><mn>400</mn><mo>&lt;</mo><mn>576</mn><mo>&lt;</mo><mn>900</mn><mo>=</mo><msup><mn>30</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">20^2=400&lt;576&lt;900=30^2</annotation></semantics></math></p>
+    <p>Квадрат оканчивается цифрой 6, только если число оканчивается цифрой 4 или 6. Между 20 и 30 это 24 и 26.</p>
+    <p><math><semantics><mrow><msup><mn>26</mn><mn>2</mn></msup><mo>=</mo><mn>26</mn><mo>⋅</mo><mn>20</mn><mo>+</mo><mn>26</mn><mo>⋅</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">26^2=26\cdot20+26\cdot6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>520</mn><mo>+</mo><mn>156</mn><mo>=</mo><mn>676</mn></mrow><annotation encoding="application/x-tex">=520+156=676</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>676</mn><mo>≠</mo><mn>576</mn></mrow><annotation encoding="application/x-tex">676\ne576</annotation></semantics></math>, число 26 не подходит.</p>
+    <p><math><semantics><mrow><msup><mn>24</mn><mn>2</mn></msup><mo>=</mo><mn>24</mn><mo>⋅</mo><mn>20</mn><mo>+</mo><mn>24</mn><mo>⋅</mo><mn>4</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">24^2=24\cdot20+24\cdot4=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>480</mn><mo>+</mo><mn>96</mn><mo>=</mo><mn>576</mn></mrow><annotation encoding="application/x-tex">=480+96=576</annotation></semantics></math></p>
+    <p>Корни противоположны:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn><mo separator="true">,</mo><mtext> </mtext><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">x_1=-24,\ x_2=24</annotation></semantics></math></p>
+    <p>Длина стороны не бывает отрицательной, поэтому <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">x_1=-24</annotation></semantics></math> не подходит.</p>
+    <p>Ответ: Г. 24 см.</p>
+    <p>Проверка: квадрат со стороной 24 см имеет площадь <math><semantics><mrow><mn>24</mn><mo>⋅</mo><mn>24</mn><mo>=</mo><mn>576</mn></mrow><annotation encoding="application/x-tex">24\cdot24=576</annotation></semantics></math> см².</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 10
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'x2-solve'

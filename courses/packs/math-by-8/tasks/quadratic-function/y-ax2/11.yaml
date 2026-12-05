@@ -1,0 +1,78 @@
+status: active
+question:
+  text: |
+    На рисунке — график функции y = ax². Отмеченная на нём точка лежит в узле сетки. Найди a.
+
+    Клетчатая координатная плоскость, клетка — единица. Парабола с вершиной в начале координат, ветви направлены вниз. На правой ветви отмечена точка в узле сетки: 2 клетки вправо и 3 клетки вниз от начала координат.
+  html: |
+    <p>На рисунке — график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=ax^2</annotation></semantics></math>. Отмеченная на нём точка лежит в узле сетки. Найди <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p><img src="images/y-ax2-coef-grid-question.png" alt="Клетчатая координатная плоскость, клетка — единица. Парабола с вершиной в начале координат, ветви направлены вниз. На правой ветви отмечена точка в узле сетки: 2 клетки вправо и 3 клетки вниз от начала координат."></p>
+  images:
+    - file: images/y-ax2-coef-grid-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −3/2
+    - id: 2
+      text: >-
+        −4/3
+    - id: 3
+      text: >-
+        −12
+    - id: 4
+      text: >-
+        −2/3
+    - id: 5
+      text: >-
+        −3/4
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+learning:
+  hint:
+    text: >-
+      Прочитай по клеткам координаты отмеченной точки и подставь их в формулу функции.
+explanation:
+  text: |
+    Отмеченная точка — (2; −3): от начала координат 2 клетки вправо и 3 клетки вниз.
+
+    Тот же график. Отмеченная точка выделена цветом, от неё проведены пунктиры к осям: к отметке 2 на оси x и к отметке −3 на оси y.
+
+    Точка лежит на графике, поэтому подставим x = 2 и y = −3 в формулу:
+
+    −3 = a · 2²
+
+    −3 = 4a
+
+    a = −3/4
+
+    Ответ: Д. a = −3/4.
+
+    Проверка: −(3/4) · 2² = −(3/4) · 4 = −3, и ветви направлены вниз, как и должно быть при a < 0.
+  html: |
+    <p>Отмеченная точка — <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mtext> </mtext><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(2;\ -3)</annotation></semantics></math>: от начала координат 2 клетки вправо и 3 клетки вниз.</p>
+    <p><img src="images/y-ax2-coef-grid-solution.png" alt="Тот же график. Отмеченная точка выделена цветом, от неё проведены пунктиры к осям: к отметке 2 на оси x и к отметке −3 на оси y."></p>
+    <p>Точка лежит на графике, поэтому подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y=-3</annotation></semantics></math> в формулу:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>=</mo><mi>a</mi><mo>⋅</mo><msup><mn>2</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-3=a\cdot2^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>=</mo><mn>4</mn><mi>a</mi></mrow><annotation encoding="application/x-tex">-3=4a</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">a=-\dfrac{3}{4}</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">a=-\dfrac{3}{4}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo>⋅</mo><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-\dfrac{3}{4}\cdot2^2=-\dfrac{3}{4}\cdot4=-3</annotation></semantics></math>, и ветви направлены вниз, как и должно быть при <math><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&lt;0</annotation></semantics></math>.</p>
+  images:
+    - file: images/y-ax2-coef-grid-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 11
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-coef-by-point'

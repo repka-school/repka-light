@@ -1,0 +1,59 @@
+status: active
+question:
+  text: |
+    Упрости выражение 4√13 − √13 + 6√13.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mn>4</mn><msqrt><mn>13</mn></msqrt><mo>−</mo><msqrt><mn>13</mn></msqrt><mo>+</mo><mn>6</mn><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">4\sqrt{13}-\sqrt{13}+6\sqrt{13}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        10√13
+    - id: 2
+      text: >-
+        11√13
+    - id: 3
+      text: >-
+        9√13
+      correct: true
+    - id: 4
+      text: >-
+        −3√13
+    - id: 5
+      text: >-
+        9√39
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory
+  hint:
+    text: >-
+      Вынеси общий множитель-корень за скобки по распределительному закону.
+explanation:
+  text: |
+    Все три слагаемых — подобные корни: под корнем одно и то же число 13. Коэффициент корня √13 без числа перед ним равен 1.
+
+    4√13 − √13 + 6√13 =
+
+    = (4 − 1 + 6)√13 = 9√13
+
+    Ответ: В. 9√13.
+  html: |
+    <p>Все три слагаемых — подобные корни: под корнем одно и то же число 13. Коэффициент корня <math><semantics><msqrt><mn>13</mn></msqrt><annotation encoding="application/x-tex">\sqrt{13}</annotation></semantics></math> без числа перед ним равен 1.</p>
+    <p><math><semantics><mrow><mn>4</mn><msqrt><mn>13</mn></msqrt><mo>−</mo><msqrt><mn>13</mn></msqrt><mo>+</mo><mn>6</mn><msqrt><mn>13</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">4\sqrt{13}-\sqrt{13}+6\sqrt{13}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><mn>1</mn><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>13</mn></msqrt><mo>=</mo><mn>9</mn><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">=(4-1+6)\sqrt{13}=9\sqrt{13}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mn>9</mn><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">9\sqrt{13}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 157
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'like-roots'

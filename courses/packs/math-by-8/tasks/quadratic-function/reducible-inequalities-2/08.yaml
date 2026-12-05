@@ -1,0 +1,91 @@
+status: active
+question:
+  text: |
+    На прозрачной плёнке две цветные полосы пересекаются под прямым углом. Одна шире другой на 7 см. Площадь их общего прямоугольника не должна превышать 198 см². Какие значения в сантиметрах может принимать ширина узкой полосы?
+
+    Две полосы пересекаются под прямым углом. Их общий прямоугольник заштрихован.
+  html: '<p>На прозрачной плёнке две цветные полосы пересекаются под прямым углом. Одна шире другой на <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> см. Площадь их общего прямоугольника не должна превышать <math><semantics><mn>198</mn><annotation encoding="application/x-tex">198</annotation></semantics></math> см². Какие значения в сантиметрах может принимать
+    ширина узкой полосы?</p>
+
+    <p><img src="images/reducible-inequalities-2-08-question.png" alt="Две полосы пересекаются под прямым углом. Их общий прямоугольник заштрихован."></p>'
+  images:
+  - file: images/reducible-inequalities-2-08-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (0; 11)
+  - id: 2
+    text: '[−18; 11]'
+  - id: 3
+    text: (0; 18]
+  - id: 4
+    text: (0; 11]
+    correct: true
+  - id: 5
+    text: '[11; +∞)'
+explanation:
+  text: |
+    Пусть x см — ширина узкой полосы, тогда ширина другой равна (x + 7) см. Это стороны общего прямоугольника. По условию его площадь не больше 198 см²:
+
+    x(x + 7) ≤ 198
+
+    x² + 7x − 198 ≤ 0
+
+    По обратной теореме Виета найдём нули по сумме −7 и произведению −198:
+
+    −18 + 11 = −7, (−18) · 11 = −198
+
+    x₁ = −18
+
+    x₂ = 11
+
+    Коэффициент при x² равен 1 > 0, поэтому трёхчлен отрицателен между нулями. Нестрогий знак включает оба нуля:
+
+    x ∈ [−18; 11]
+
+    Ширина полосы — положительное число, поэтому отрицательные значения и нуль ширинами быть не могут. Из отрезка остаются только
+
+    0 < x ≤ 11
+
+    Ответ: Г. (0; 11] см.
+
+    Проверка: при ширине 11 см площадь равна 11 · (11 + 7) = 11 · 18 = 198 см². Если увеличить ширину, обе стороны станут больше, и ограничение нарушится. Ширина 0 см полосы не даёт.
+  html: |
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> см — ширина узкой полосы, тогда ширина другой равна <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(x+7)</annotation></semantics></math> см. Это стороны общего прямоугольника. По условию его площадь не больше 198 см²:</p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>198</mn></mrow><annotation encoding="application/x-tex">x(x+7)\le198</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>198</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+7x-198\le0</annotation></semantics></math></p>
+    <p>По обратной теореме Виета найдём нули по сумме <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math> и произведению <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>198</mn></mrow><annotation encoding="application/x-tex">-198</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo>+</mo><mn>11</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-18+11=-7</annotation></semantics></math>, <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mn>11</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>198</mn></mrow><annotation encoding="application/x-tex">(-18)\cdot11=-198</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">x_1=-18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x_2=11</annotation></semantics></math></p>
+    <p>Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен <math><semantics><mrow><mn>1</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1&gt;0</annotation></semantics></math>, поэтому трёхчлен отрицателен между нулями. Нестрогий знак включает оба нуля:</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo separator="true">;</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-18;11]</annotation></semantics></math></p>
+    <p>Ширина полосы — положительное число, поэтому отрицательные значения и нуль ширинами быть не могут. Из отрезка остаются только</p>
+    <p><math><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>≤</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">0&lt;x\le11</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>11</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(0;11]</annotation></semantics></math> см.</p>
+    <p>Проверка: при ширине <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> см площадь равна <math><semantics><mrow><mn>11</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>11</mn><mo>⋅</mo><mn>18</mn><mo>=</mo><mn>198</mn></mrow><annotation encoding="application/x-tex">11\cdot(11+7)=11\cdot18=198</annotation></semantics></math> см². Если увеличить ширину, обе стороны станут больше, и ограничение нарушится. Ширина <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> см полосы не даёт.</p>
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: area-perimeter
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory-model
+  - math-by-8:quadratic-function:quadratic-inequalities:theory
+  hint:
+    text: |
+      Обозначь ширину узкой полосы и вырази через неё ширину другой.
+    html: <p>Обозначь ширину узкой полосы и вырази через неё ширину другой.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: product-model
+  number: 179

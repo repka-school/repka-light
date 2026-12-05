@@ -1,0 +1,56 @@
+status: active
+question:
+  text: |
+    Между какими соседними целыми числами лежит √86?
+  html: |
+    <p>Между какими соседними целыми числами лежит <math><semantics><msqrt><mn>86</mn></msqrt><annotation encoding="application/x-tex">\sqrt{86}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 9 и 10
+    correct: true
+  - id: 2
+    text: 8 и 9
+  - id: 3
+    text: 10 и 11
+  - id: 4
+    text: 42 и 43
+  - id: 5
+    text: 85 и 86
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:functions:square-root-function-2:theory
+  hint:
+    text: Какой полный квадрат ближайший к подкоренному числу снизу? Найди и следующий квадрат.
+explanation:
+  text: |
+    Найдём квадраты, ближайшие к 86 снизу и сверху.
+
+    9² = 81, 10² = 100.
+
+    81 < 86 < 100.
+
+    После извлечения корня порядок сохранится: 9 < √86 < 10.
+
+    Ответ: А. 9 и 10.
+  html: |
+    <p>Найдём квадраты, ближайшие к <math><semantics><mn>86</mn><annotation encoding="application/x-tex">86</annotation></semantics></math> снизу и сверху.</p>
+    <p><math><semantics><mrow><msup><mn>9</mn><mn>2</mn></msup><mo>=</mo><mn>81</mn><mo separator="true">,</mo><mspace width="1em"></mspace><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">9^2=81,\quad 10^2=100</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>81</mn><mo>&lt;</mo><mn>86</mn><mo>&lt;</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">81&lt;86&lt;100</annotation></semantics></math>.</p>
+    <p>После извлечения корня порядок сохранится: <math><semantics><mrow><mn>9</mn><mo>&lt;</mo><msqrt><mn>86</mn></msqrt><mo>&lt;</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">9&lt;\sqrt{86}&lt;10</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> и <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: root-between-integers
+  number: 64

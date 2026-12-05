@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Найди значение выражения (√43 + 8)(√43 − 8).
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>43</mn></msqrt><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>43</mn></msqrt><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(\sqrt{43}+8)(\sqrt{43}-8)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        107
+    - id: 2
+      text: >-
+        35
+    - id: 3
+      text: >-
+        21
+    - id: 4
+      text: >-
+        −21
+      correct: true
+    - id: 5
+      text: >-
+        −15
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-2:theory
+  hint:
+    text: >-
+      Сравни слагаемые в скобках и знаки между ними.
+explanation:
+  text: |
+    Применим формулу (a + b)(a − b) = a² − b²:
+
+    (√43 + 8)(√43 − 8) =
+
+    = (√43)² − 8² = 43 − 64 = −21
+
+    Ответ: Г. −21.
+  html: |
+    <p>Применим формулу <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(a+b)(a-b)=a^2-b^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>43</mn></msqrt><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>43</mn></msqrt><mo>−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{43}+8)(\sqrt{43}-8)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>43</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>43</mn><mo>−</mo><mn>64</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">=(\sqrt{43})^2-8^2=43-64=-21</annotation></semantics></math></p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">-21</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 170
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+    type: 'conjugate-product'

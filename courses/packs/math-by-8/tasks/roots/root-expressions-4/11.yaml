@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Вычисли 6/(√(12 − 2√35)).
+  html: |
+    <p>Вычисли <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><msqrt><mrow><mn>12</mn><mo>−</mo><mn>2</mn><msqrt><mn>35</mn></msqrt></mrow></msqrt></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{6}{\sqrt{12-2\sqrt{35}}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        3√7 − 3√5
+    - id: 2
+      text: >-
+        3√7 + 3√5
+      correct: true
+    - id: 3
+      text: >-
+        6√7 + 6√5
+    - id: 4
+      text: >-
+        0,5√7 + 0,5√5
+    - id: 5
+      text: >-
+        3√7 + √5
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Представь выражение под корнем в знаменателе как квадрат разности.
+  theory:
+    - math-by-8:roots:root-expressions-4:theory-levels
+explanation:
+  text: |
+    Так как 12 = 7 + 5 и 35 = 7 · 5, под корнем стоит квадрат разности:
+
+    12 − 2√35 =
+
+    = 7 − 2√7√5 + 5 =
+
+    = (√7 − √5)²
+
+    Разность √7 − √5 положительна, поэтому знаменатель равен этой разности. Умножим числитель и знаменатель на сопряжённую сумму:
+
+    6/(√7 − √5) =
+
+    = (6(√7 + √5))/(7 − 5) =
+
+    = 3(√7 + √5) = 3√7 + 3√5
+
+    Ответ: Б. 3√7 + 3√5.
+  html: |
+    <p>Так как <math><semantics><mrow><mn>12</mn><mo>=</mo><mn>7</mn><mo>+</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">12=7+5</annotation></semantics></math> и <math><semantics><mrow><mn>35</mn><mo>=</mo><mn>7</mn><mo>⋅</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">35=7\cdot5</annotation></semantics></math>, под корнем стоит квадрат разности:</p>
+    <p><math><semantics><mrow><mn>12</mn><mo>−</mo><mn>2</mn><msqrt><mn>35</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">12-2\sqrt{35}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>7</mn><mo>−</mo><mn>2</mn><msqrt><mn>7</mn></msqrt><msqrt><mn>5</mn></msqrt><mo>+</mo><mn>5</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=7-2\sqrt{7}\sqrt{5}+5=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=(\sqrt{7}-\sqrt{5})^2</annotation></semantics></math></p>
+    <p>Разность <math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>−</mo><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{7}-\sqrt{5}</annotation></semantics></math> положительна, поэтому знаменатель равен этой разности. Умножим числитель и знаменатель на сопряжённую сумму:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mrow><msqrt><mn>7</mn></msqrt><mo>−</mo><msqrt><mn>5</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{6}{\sqrt{7}-\sqrt{5}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>+</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>7</mn><mo>−</mo><mn>5</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{6(\sqrt{7}+\sqrt{5})}{7-5}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>+</mo><msqrt><mn>5</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">=3(\sqrt{7}+\sqrt{5})=3\sqrt{7}+3\sqrt{5}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>3</mn><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{7}+3\sqrt{5}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 204
+  extra:
+    topic: roots
+    lesson: root-expressions-4
+    type: nested-fraction

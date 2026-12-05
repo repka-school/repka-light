@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Как записывается промежуток, заштрихованный на графике 3?
+
+    На графиках подписаны −12 и 6. График 1: штриховка между пустым кружком у −12 и закрашенным у 6. График 2: штриховка вправо от закрашенного кружка у 6. График 3: штриховка влево от закрашенного кружка у 6. График 4: влево от пустого кружка у −12. График 5: между закрашенными кружками у −12 и 6.
+  html: |
+    <p>Как записывается промежуток, заштрихованный на графике 3?</p>
+    <p><img src="images/intervals-07-question.png" alt="На графиках подписаны −12 и 6. График 1: штриховка между пустым кружком у −12 и закрашенным у 6. График 2: штриховка вправо от закрашенного кружка у 6. График 3: штриховка влево от закрашенного кружка у 6. График 4: влево от пустого кружка у −12. График 5: между закрашенными кружками у −12 и 6."></p>
+  images:
+  - file: images/intervals-07-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−12; 6]
+  - id: 2
+    text: '[6; +∞)'
+  - id: 3
+    text: (−∞; −12)
+  - id: 4
+    text: (−∞; 6]
+    correct: true
+  - id: 5
+    text: '[−12; 6]'
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Проследи штриховку на нужном графике от конечной границы.
+  theory:
+  - math-by-8:roots:intervals:theory
+explanation:
+  text: |
+    На графике 3 штриховка тянется влево от 6. Она проходит через отметку −12 и продолжается дальше. Поэтому слева в записи стоит −∞.
+
+    Закрашенный кружок у 6 означает, что это число входит в луч. Справа ставим квадратную скобку.
+
+    Ответ: Г. (−∞; 6].
+  html: |
+    <p>На графике 3 штриховка тянется влево от <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>. Она проходит через отметку <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">-12</annotation></semantics></math> и продолжается дальше. Поэтому слева в записи стоит <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">-\infty</annotation></semantics></math>.</p>
+    <p>Закрашенный кружок у <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> означает, что это число входит в луч. Справа ставим квадратную скобку.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>6</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,6]</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: intervals
+    type: interval-picture-match
+  number: 244

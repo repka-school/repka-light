@@ -1,0 +1,58 @@
+status: active
+question:
+  text: |
+    Найди множество значений функции y = 2x² + 12x + 9.
+  html: |
+    <p>Найди множество значений функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">y=2x^2+12x+9</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (−∞; −9]
+  - id: 2
+    text: (−9; +∞)
+  - id: 3
+    text: '[−3; +∞)'
+  - id: 4
+    text: '[9; +∞)'
+  - id: 5
+    text: '[−9; +∞)'
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-properties
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory-extremum
+  hint:
+    text: Найди абсциссу вершины по коэффициентам.
+explanation:
+  text: |
+    x₀ = −b/(2a) = −12/(2 · 2) = −3
+
+    y₀ = 2 · (−3)² + 12 · (−3) + 9 =
+
+    = 18 − 36 + 9 = −9
+
+    Ветви направлены вверх, так как a = 2. Функция принимает значение −9 в вершине и все значения выше него.
+
+    Ответ: Д. [−9; +∞).
+  html: |
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12</mn><mrow><mn>2</mn><mo>⋅</mo><mn>2</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_0=-\dfrac{b}{2a}=-\dfrac{12}{2\cdot2}=-3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub><mo>=</mo><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>12</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>9</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y_0=2\cdot(-3)^2+12\cdot(-3)+9=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>18</mn><mo>−</mo><mn>36</mn><mo>+</mo><mn>9</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">=18-36+9=-9</annotation></semantics></math></p>
+    <p>Ветви направлены вверх, так как <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">a=2</annotation></semantics></math>. Функция принимает значение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math> в вершине и все значения выше него.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[-9;+\infty)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 56
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: domain-range

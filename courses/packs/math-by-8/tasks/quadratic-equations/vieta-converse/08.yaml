@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    Каждый корень уравнения x² + 4x − 19 = 0 умножили на −3. Составь приведённое уравнение с полученными корнями.
+  html: |
+    <p>Каждый корень уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+4x-19=0</annotation></semantics></math> умножили на −3. Составь приведённое уравнение с полученными корнями.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        y² + 12y − 171 = 0
+    - id: 2
+      text: >-
+        y² − 12y + 57 = 0
+    - id: 3
+      text: >-
+        y² − 12y − 19 = 0
+    - id: 4
+      text: >-
+        y² + 4y − 171 = 0
+    - id: 5
+      text: >-
+        y² − 12y − 171 = 0
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: vieta-theorem
+learning:
+  theory:
+    - math-by-8:quadratic-equations:vieta-converse:theory-new
+  hint:
+    text: >-
+      Вырази сумму новых корней через сумму исходных.
+explanation:
+  text: |
+    По теореме Виета для исходного уравнения:
+
+    x₁ + x₂ = −4, x₁x₂ = −19
+
+    Новые корни равны −3x₁ и −3x₂; обозначим их сумму S, а произведение P:
+
+    S = −3x₁ − 3x₂ = −3(x₁ + x₂) =
+
+    = −3 · (−4) = 12
+
+    P = (−3x₁) · (−3x₂) = 9x₁x₂ =
+
+    = 9 · (−19) = −171
+
+    Неизвестную нового уравнения обозначим y. По сумме и произведению запишем уравнение y² − Sy + P = 0:
+
+    y² − 12y − 171 = 0
+
+    Ответ: Д. y² − 12y − 171 = 0.
+
+    Проверка: подставим x = −y/3 в исходное уравнение: y²/9 − 4y/3 − 19 = 0; умножим на 9: y² − 12y − 171 = 0.
+  html: |
+    <p>По теореме Виета для исходного уравнения:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">,</mo><mtext> </mtext><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">x_1+x_2=-4,\ x_1x_2=-19</annotation></semantics></math></p>
+    <p>Новые корни равны <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msub><mi>x</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">-3x_1</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msub><mi>x</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">-3x_2</annotation></semantics></math>; обозначим их сумму <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>, а произведение <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><mn>3</mn><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>x</mi><mn>2</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">S=-3x_1-3x_2=-3(x_1+x_2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">=-3\cdot(-4)=12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msub><mi>x</mi><mn>1</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msub><mi>x</mi><mn>2</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>9</mn><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo></mrow><annotation encoding="application/x-tex">P=(-3x_1)\cdot(-3x_2)=9x_1x_2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>19</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>171</mn></mrow><annotation encoding="application/x-tex">=9\cdot(-19)=-171</annotation></semantics></math></p>
+    <p>Неизвестную нового уравнения обозначим <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>. По сумме и произведению запишем уравнение <math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mi>S</mi><mi>y</mi><mo>+</mo><mi>P</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y^2-Sy+P=0</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>y</mi><mo>−</mo><mn>171</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y^2-12y-171=0</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>y</mi><mo>−</mo><mn>171</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y^2-12y-171=0</annotation></semantics></math>.</p>
+    <p>Проверка: подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>y</mi><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=-\dfrac{y}{3}</annotation></semantics></math> в исходное уравнение: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mi>y</mi><mn>2</mn></msup><mn>9</mn></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>4</mn><mi>y</mi></mrow><mn>3</mn></mfrac></mstyle><mo>−</mo><mn>19</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\dfrac{y^2}{9}-\dfrac{4y}{3}-19=0</annotation></semantics></math>; умножим на 9: <math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>y</mi><mo>−</mo><mn>171</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y^2-12y-171=0</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 89
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'vieta-converse'
+    type: 'scale-roots'

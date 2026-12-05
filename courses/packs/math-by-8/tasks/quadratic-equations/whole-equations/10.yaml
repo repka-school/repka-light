@@ -1,0 +1,111 @@
+status: active
+question:
+  text: |-
+    Реши уравнение:
+
+    x(x − 7)(x − 9)(x − 16) = −720
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>720</mn></mrow><annotation encoding="application/x-tex">x(x-7)(x-9)(x-16)=-720</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x = 1; x = 4; x = 12; x = 15
+    correct: true
+  - id: 2
+    text: >-
+      x = 0; x = 7; x = 9; x = 16
+  - id: 3
+    text: >-
+      x = −15; x = −12; x = −4; x = −1
+  - id: 4
+    text: >-
+      x = −48; x = −15
+  - id: 5
+    text: >-
+      x = −48; x = −15; x = 1; x = 4; x = 12; x = 15
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: reducible-to-quadratic
+- subject: math
+  concept: factoring
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory-factors
+  hint:
+    text: |-
+      Представь первый множитель как x + 0. Подбери две пары, в которых числа, прибавленные к x, дают одинаковую сумму.
+    html: |
+      <p>Представь первый множитель как <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x+0</annotation></semantics></math>. Подбери две пары, в которых числа, прибавленные к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, дают одинаковую сумму.</p>
+explanation:
+  text: |
+    Суммы 0 + (−16) и −7 + (−9) равны, поэтому перемножим x с x − 16 и x − 7 с x − 9:
+
+    x(x − 16) = x² − 16x
+
+    (x − 7)(x − 9) = x² − 16x + 63
+
+    Обозначим t = x² − 16x:
+
+    t(t + 63) = −720
+
+    t² + 63t + 720 = 0
+
+    D = 63² − 4 · 1 · 720 =
+
+    = 3969 − 2880 = 1089
+
+    Так как D > 0, уравнение имеет два корня:
+
+    t₁ = (−63 − 33)/2 = −48
+
+    t₂ = (−63 + 33)/2 = −15
+
+    Вернёмся к x. При t = −48:
+
+    x² − 16x + 48 = 0
+
+    По теореме, обратной теореме Виета, x₁ = 4, x₂ = 12, так как 4 + 12 = 16 и 4 · 12 = 48.
+
+    При t = −15:
+
+    x² − 16x + 15 = 0
+
+    По теореме, обратной теореме Виета, x₃ = 1, x₄ = 15, так как 1 + 15 = 16 и 1 · 15 = 15.
+
+    Ответ: А. x = 1; x = 4; x = 12; x = 15.
+
+    Проверка: при x = 1 имеем 1 · (1 − 7) · (1 − 9) · (1 − 16) = 1 · (−6) · (−8) · (−15) = −720.
+  html: |
+    <p>Суммы <math><semantics><mrow><mn>0</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">0+(-16)</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">-7+(-9)</annotation></semantics></math> равны, поэтому перемножим <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> с <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x-16</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x-7</annotation></semantics></math> с <math><semantics><mrow><mi>x</mi><mo>−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">x-9</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">x(x-16)=x^2-16x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">(x-7)(x-9)=x^2-16x+63</annotation></semantics></math></p>
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">t=x^2-16x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>t</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>+</mo><mn>63</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>720</mn></mrow><annotation encoding="application/x-tex">t(t+63)=-720</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>63</mn><mi>t</mi><mo>+</mo><mn>720</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2+63t+720=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>63</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>720</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=63^2-4\cdot1\cdot720=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3969</mn><mo>−</mo><mn>2880</mn><mo>=</mo><mn>1089</mn></mrow><annotation encoding="application/x-tex">=3969-2880=1089</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>63</mn><mo>−</mo><mn>33</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">t_1=\dfrac{-63-33}{2}=-48</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>63</mn><mo>+</mo><mn>33</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">t_2=\dfrac{-63+33}{2}=-15</annotation></semantics></math></p>
+    <p>Вернёмся к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">t=-48</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>48</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-16x+48=0</annotation></semantics></math></p>
+    <p>По теореме, обратной теореме Виета, <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_1=4</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x_2=12</annotation></semantics></math>, так как <math><semantics><mrow><mn>4</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4+12=16</annotation></semantics></math> и <math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>12</mn><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">4\cdot12=48</annotation></semantics></math>.</p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">t=-15</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>16</mn><mi>x</mi><mo>+</mo><mn>15</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2-16x+15=0</annotation></semantics></math></p>
+    <p>По теореме, обратной теореме Виета, <math><semantics><mrow><msub><mi>x</mi><mn>3</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_3=1</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>4</mn></msub><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x_4=15</annotation></semantics></math>, так как <math><semantics><mrow><mn>1</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">1+15=16</annotation></semantics></math> и <math><semantics><mrow><mn>1</mn><mo>⋅</mo><mn>15</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">1\cdot15=15</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x=12</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x=15</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math> имеем <math><semantics><mrow><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>−</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>720</mn></mrow><annotation encoding="application/x-tex">1\cdot(1-7)\cdot(1-9)\cdot(1-16)=1\cdot(-6)\cdot(-8)\cdot(-15)=-720</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 108
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: pair-four-factors

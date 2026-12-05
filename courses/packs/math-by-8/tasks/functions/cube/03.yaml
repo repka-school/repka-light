@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Какая из точек лежит на графике функции y = x³?
+  html: |
+    <p>Какая из точек лежит на графике функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        (5; 25)
+    - id: 2
+      text: >-
+        (−3; −9)
+    - id: 3
+      text: >-
+        (−4; −64)
+      correct: true
+    - id: 4
+      text: >-
+        (−12; 144)
+    - id: 5
+      text: >-
+        (4; 12)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: powers
+learning:
+  theory:
+    - math-by-8:functions:cube:theory
+  hint:
+    text: >-
+      Сравни вторую координату точки с кубом первой.
+explanation:
+  text: |
+    У точки графика ордината равна кубу абсциссы. Проверим точку (−4; −64).
+
+    (−4)³ = 16 · (−4) = −64
+
+    Куб абсциссы совпал с ординатой.
+
+    Ответ: В. (−4; −64).
+  html: |
+    <p>У точки графика ордината равна кубу абсциссы. Проверим точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>64</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-4; -64)</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><mn>16</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">(-4)^3=16\cdot(-4)=-64</annotation></semantics></math></p>
+    <p>Куб абсциссы совпал с ординатой.</p>
+    <p>Ответ: В. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>64</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-4; -64)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 35
+  extra:
+    topic: functions
+    lesson: cube
+    type: cube-point-on-graph

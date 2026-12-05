@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    Избавься от иррациональности в знаменателе дроби 10/(4 − √21).
+  html: |
+    <p>Избавься от иррациональности в знаменателе дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mrow><mn>4</mn><mo>−</mo><msqrt><mn>21</mn></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{10}{4-\sqrt{21}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −8 − 2√21
+      correct: true
+    - id: 2
+      text: >-
+        8 + 2√21
+    - id: 3
+      text: >-
+        2√21 − 8
+    - id: 4
+      text: >-
+        −8 − √21
+    - id: 5
+      text: >-
+        (−40 − 10√21)/17
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: abbreviated-multiplication
+learning:
+  hint:
+    text: >-
+      Умножь числитель и знаменатель на выражение, сопряжённое знаменателю, и следи за знаком знаменателя после умножения.
+explanation:
+  text: |
+    Умножим числитель и знаменатель на выражение 4 + √21, сопряжённое знаменателю. Знаменатель найдём по формуле разности квадратов:
+
+    (4 − √21)(4 + √21) =
+
+    = 4² − (√21)² = 16 − 21 = −5
+
+    Знаменатель отрицателен. Сократим дробь на него: 10 : (−5) = −2, и минус перед скобкой меняет знак каждого её слагаемого:
+
+    10/(4 − √21) = (10(4 + √21))/(−5) =
+
+    = −2(4 + √21) = −8 − 2√21
+
+    Ответ: А. −8 − 2√21.
+
+    Проверка: ответ, умноженный на знаменатель, равен числителю:
+
+    (−8 − 2√21)(4 − √21) =
+
+    = −32 + 8√21 − 8√21 + 2 · 21 =
+
+    = −32 + 42 = 10
+  html: |
+    <p>Умножим числитель и знаменатель на выражение <math><semantics><mrow><mn>4</mn><mo>+</mo><msqrt><mn>21</mn></msqrt></mrow><annotation encoding="application/x-tex">4+\sqrt{21}</annotation></semantics></math>, сопряжённое знаменателю. Знаменатель найдём по формуле разности квадратов:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><msqrt><mn>21</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>21</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(4-\sqrt{21})(4+\sqrt{21})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>21</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>16</mn><mo>−</mo><mn>21</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">=4^2-(\sqrt{21})^2=16-21=-5</annotation></semantics></math></p>
+    <p>Знаменатель отрицателен. Сократим дробь на него: <math><semantics><mrow><mn>10</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">10:(-5)=-2</annotation></semantics></math>, и минус перед скобкой меняет знак каждого её слагаемого:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mrow><mn>4</mn><mo>−</mo><msqrt><mn>21</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>10</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>21</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{10}{4-\sqrt{21}}=\dfrac{10(4+\sqrt{21})}{-5}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><msqrt><mn>21</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>−</mo><mn>2</mn><msqrt><mn>21</mn></msqrt></mrow><annotation encoding="application/x-tex">=-2(4+\sqrt{21})=-8-2\sqrt{21}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>−</mo><mn>2</mn><msqrt><mn>21</mn></msqrt></mrow><annotation encoding="application/x-tex">-8-2\sqrt{21}</annotation></semantics></math>.</p>
+    <p>Проверка: ответ, умноженный на знаменатель, равен числителю:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo>−</mo><mn>2</mn><msqrt><mn>21</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>−</mo><msqrt><mn>21</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(-8-2\sqrt{21})(4-\sqrt{21})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>32</mn><mo>+</mo><mn>8</mn><msqrt><mn>21</mn></msqrt><mo>−</mo><mn>8</mn><msqrt><mn>21</mn></msqrt><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>21</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-32+8\sqrt{21}-8\sqrt{21}+2\cdot21=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>32</mn><mo>+</mo><mn>42</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">=-32+42=10</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 155
+  extra:
+    topic: 'roots'
+    lesson: 'rationalize-denominator'
+    type: 'rationalize-conjugate'

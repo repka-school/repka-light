@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств.
+
+    x² + 10x + 29 ≤ 0 или (x − 4)(x + 7) > 0
+  html: |
+    <p>Реши совокупность неравенств.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>29</mn><mo>≤</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}x^2+10x+29\le0\\(x-4)(x+7)&gt;0\end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−7; 4)
+  - id: 2
+    text: Решений нет
+  - id: 3
+    text: x ∈ (−∞; −7] ∪ [4; +∞)
+  - id: 4
+    text: x ∈ (−∞; −7) ∪ (4; +∞)
+    correct: true
+  - id: 5
+    text: x ∈ (−∞; +∞)
+points: 2
+difficulty: medium
+explanation:
+  text: |
+    Выделим квадрат в первой строке.
+
+    x² + 10x + 29 = x² + 10x + 25 + 4
+
+    x² + 10x + 25 + 4 = (x + 5)² + 4
+
+    Квадрат неотрицателен, сумма не меньше 4. Первая строка решений не даёт.
+
+    Во второй строке множители одного знака при x < −7 или x > 4. Объединение с пустым множеством сохраняет оба луча.
+
+    I: пусто. II и объединение: лучи левее −7 и правее 4 с пустыми концами.
+
+    Ответ: Г. x ∈ (−∞; −7) ∪ (4; +∞).
+
+    Проверка: при x = −7 и x = 4 второе произведение равно нулю, поэтому концы не входят. При x = −8 оно равно (−12) · (−1) = 12 > 0, а при x = 5 равно 1 · 12 = 12 > 0.
+  html: |
+    <p>Выделим квадрат в первой строке.</p>
+    <p><math display="block"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>29</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>25</mn><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x^2+10x+29=x^2+10x+25+4</annotation></semantics></math></p>
+    <p><math display="block"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>10</mn><mi>x</mi><mo>+</mo><mn>25</mn><mo>+</mo><mn>4</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x^2+10x+25+4=(x+5)^2+4</annotation></semantics></math></p>
+    <p>Квадрат неотрицателен, сумма не меньше <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>. Первая строка решений не даёт.</p>
+    <p>Во второй строке множители одного знака при <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x&lt;-7</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x&gt;4</annotation></semantics></math>. Объединение с пустым множеством сохраняет оба луча.</p>
+    <p><img src="images/inequality-unions-05-solution.png" alt="I: пусто. II и объединение: лучи левее −7 и правее 4 с пустыми концами."></p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x \in  (-\infty ; -7) \cup  (4; +\infty )</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=-7</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math> второе произведение равно нулю, поэтому концы не входят. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x=-8</annotation></semantics></math> оно равно <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>12</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(-12)\cdot(-1)=12&gt;0</annotation></semantics></math>, а при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math> равно <math><semantics><mrow><mn>1</mn><mo>⋅</mo><mn>12</mn><mo>=</mo><mn>12</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1\cdot12=12&gt;0</annotation></semantics></math>.</p>
+  images:
+  - file: images/inequality-unions-05-solution.png
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-unions:theory
+  hint:
+    text: Выдели полный квадрат в первом трёхчлене.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: union-fixed-sign
+  number: 212

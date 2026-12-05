@@ -1,0 +1,92 @@
+status: active
+question:
+  text: |
+    Сравни значения выражений √(xy) и √(x/y) при x = −0,9 и y = −0,4.
+  html: |
+    <p>Сравни значения выражений <math><semantics><msqrt><mrow><mi>x</mi><mi>y</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{xy}</annotation></semantics></math> и <math><semantics><msqrt><mfrac><mi>x</mi><mi>y</mi></mfrac></msqrt><annotation encoding="application/x-tex">\sqrt{\frac{x}{y}}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,9</mn></mrow><annotation encoding="application/x-tex">x=-0{,}9</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,4</mn></mrow><annotation encoding="application/x-tex">y=-0{,}4</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        √(xy) < √(x/y), так как 0,6 < 2,25
+    - id: 2
+      text: >-
+        √(xy) > √(x/y), так как 0,6 > 0,15
+    - id: 3
+      text: >-
+        √(xy) < √(x/y), так как 0,6 < 1,5
+      correct: true
+    - id: 4
+      text: >-
+        √(xy) < √(x/y), так как 0,06 < 1,5
+    - id: 5
+      text: >-
+        выражения не имеют смысла: x и y отрицательны
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Сначала найди знак произведения xy и частного x/y, а потом извлеки корень из каждого.
+explanation:
+  text: |
+    Произведение двух отрицательных чисел положительно и равно произведению противоположных им чисел:
+
+    xy = (−0,9) · (−0,4) =
+
+    = 0,9 · 0,4 = 0,36
+
+    √(xy) = √0,36 = 0,6
+
+    Частное двух отрицательных чисел тоже положительно и равно частному противоположных им чисел:
+
+    x/y = −0,9/(−0,4) = 0,9/0,4 =
+
+    = 9/4 = 2,25
+
+    √(x/y) = √2,25 = 1,5
+
+    Так как 0,6 < 1,5, то √(xy) < √(x/y).
+
+    Ответ: В. √(xy) < √(x/y), так как 0,6 < 1,5.
+
+    Ошибки в других вариантах.
+
+    А: сравнили с √(xy) само частное 2,25, а не корень из него. Но √2,25 = 1,5, так как 1,5 ≥ 0 и 1,5² = 2,25.
+
+    Б: в корне из 2,25 потеряли запятую: 0,15² = 0,0225, а не 2,25. Поэтому и знак сравнения получился неверный.
+
+    Г: в корне из 0,36 поставили лишний ноль: 0,06² = 0,0036, а не 0,36.
+
+    Д: под корнями стоят не сами x и y, а их произведение и частное. Оба они положительны, поэтому оба выражения имеют смысл.
+  html: |
+    <p>Произведение двух отрицательных чисел положительно и равно произведению противоположных им чисел:</p>
+    <p><math><semantics><mrow><mi>x</mi><mi>y</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">xy=(-0{,}9)\cdot(-0{,}4)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>0,9</mn><mo>⋅</mo><mn>0,4</mn><mo>=</mo><mn>0,36</mn></mrow><annotation encoding="application/x-tex">=0{,}9\cdot0{,}4=0{,}36</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mrow><mi>x</mi><mi>y</mi></mrow></msqrt><mo>=</mo><msqrt><mn>0,36</mn></msqrt><mo>=</mo><mn>0,6</mn></mrow><annotation encoding="application/x-tex">\sqrt{xy}=\sqrt{0{,}36}=0{,}6</annotation></semantics></math></p>
+    <p>Частное двух отрицательных чисел тоже положительно и равно частному противоположных им чисел:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>x</mi><mi>y</mi></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>0,9</mn></mrow><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>0,4</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>0,9</mn><mn>0,4</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{x}{y}=\dfrac{-0{,}9}{-0{,}4}=\dfrac{0{,}9}{0{,}4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>2,25</mn></mrow><annotation encoding="application/x-tex">=\dfrac{9}{4}=2{,}25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>x</mi><mi>y</mi></mfrac></mstyle></msqrt><mo>=</mo><msqrt><mn>2,25</mn></msqrt><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{x}{y}}=\sqrt{2{,}25}=1{,}5</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>0,6</mn><mo>&lt;</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">0{,}6&lt;1{,}5</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mrow><mi>x</mi><mi>y</mi></mrow></msqrt><mo>&lt;</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>x</mi><mi>y</mi></mfrac></mstyle></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{xy}&lt;\sqrt{\dfrac{x}{y}}</annotation></semantics></math>.</p>
+    <p>Ответ: В. <math><semantics><mrow><msqrt><mrow><mi>x</mi><mi>y</mi></mrow></msqrt><mo>&lt;</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>x</mi><mi>y</mi></mfrac></mstyle></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{xy}&lt;\sqrt{\dfrac{x}{y}}</annotation></semantics></math>, так как <math><semantics><mrow><mn>0,6</mn><mo>&lt;</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">0{,}6&lt;1{,}5</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: сравнили с <math><semantics><msqrt><mrow><mi>x</mi><mi>y</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{xy}</annotation></semantics></math> само частное <math><semantics><mn>2,25</mn><annotation encoding="application/x-tex">2{,}25</annotation></semantics></math>, а не корень из него. Но <math><semantics><mrow><msqrt><mn>2,25</mn></msqrt><mo>=</mo><mn>1,5</mn></mrow><annotation encoding="application/x-tex">\sqrt{2{,}25}=1{,}5</annotation></semantics></math>, так как <math><semantics><mrow><mn>1,5</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1{,}5\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>1,5</mn><mn>2</mn></msup><mo>=</mo><mn>2,25</mn></mrow><annotation encoding="application/x-tex">1{,}5^2=2{,}25</annotation></semantics></math>.</p>
+    <p>Б: в корне из <math><semantics><mn>2,25</mn><annotation encoding="application/x-tex">2{,}25</annotation></semantics></math> потеряли запятую: <math><semantics><mrow><msup><mn>0,15</mn><mn>2</mn></msup><mo>=</mo><mn>0,0225</mn></mrow><annotation encoding="application/x-tex">0{,}15^2=0{,}0225</annotation></semantics></math>, а не <math><semantics><mn>2,25</mn><annotation encoding="application/x-tex">2{,}25</annotation></semantics></math>. Поэтому и знак сравнения получился неверный.</p>
+    <p>Г: в корне из <math><semantics><mn>0,36</mn><annotation encoding="application/x-tex">0{,}36</annotation></semantics></math> поставили лишний ноль: <math><semantics><mrow><msup><mn>0,06</mn><mn>2</mn></msup><mo>=</mo><mn>0,0036</mn></mrow><annotation encoding="application/x-tex">0{,}06^2=0{,}0036</annotation></semantics></math>, а не <math><semantics><mn>0,36</mn><annotation encoding="application/x-tex">0{,}36</annotation></semantics></math>.</p>
+    <p>Д: под корнями стоят не сами <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>, а их произведение и частное. Оба они положительны, поэтому оба выражения имеют смысл.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 91
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-3'
+    type: 'compare-prod-quot'

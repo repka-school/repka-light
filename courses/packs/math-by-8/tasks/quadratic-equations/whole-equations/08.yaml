@@ -1,0 +1,100 @@
+status: active
+question:
+  text: |-
+    Реши уравнение:
+
+    (x² + 4x − 1)(x² + 4x − 5) = 77
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">(x^2+4x-1)(x^2+4x-5)=77</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x = −6; x = 12
+  - id: 2
+    text: >-
+      x = −6; x = 2
+    correct: true
+  - id: 3
+    text: >-
+      x = −2; x = 6
+  - id: 4
+    text: >-
+      x = −2√3; x = 2√3
+  - id: 5
+    text: >-
+      x = −3/2; x = 3
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: reducible-to-quadratic
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory-factors
+  hint:
+    text: |-
+      Сравни переменные члены в двух скобках.
+explanation:
+  text: |
+    Обозначим t = x² + 4x:
+
+    (t − 1)(t − 5) = 77
+
+    t² − 6t + 5 = 77
+
+    t² − 6t − 72 = 0
+
+    D = (−6)² − 4 · 1 · (−72) =
+
+    = 36 + 288 = 324
+
+    Так как D > 0, уравнение имеет два корня:
+
+    t₁ = (6 − 18)/2 = −6
+
+    t₂ = (6 + 18)/2 = 12
+
+    Так как t = (x + 2)² − 4 ≥ −4, значение t₁ = −6 не подходит.
+
+    Вернёмся к x:
+
+    x² + 4x = 12
+
+    x² + 4x − 12 = 0
+
+    По теореме, обратной теореме Виета, x₁ = −6, x₂ = 2, так как −6 + 2 = −4 и −6 · 2 = −12.
+
+    Ответ: Б. x = −6; x = 2.
+
+    Проверка: при x = 2 имеем (4 + 8 − 1)(4 + 8 − 5) = 11 · 7 = 77.
+  html: |
+    <p>Обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">t=x^2+4x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">(t-1)(t-5)=77</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>t</mi><mo>+</mo><mn>5</mn><mo>=</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">t^2-6t+5=77</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>6</mn><mi>t</mi><mo>−</mo><mn>72</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2-6t-72=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>72</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-6)^2-4\cdot1\cdot(-72)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>36</mn><mo>+</mo><mn>288</mn><mo>=</mo><mn>324</mn></mrow><annotation encoding="application/x-tex">=36+288=324</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mo>−</mo><mn>18</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">t_1=\dfrac{6-18}{2}=-6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><mo>+</mo><mn>18</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">t_2=\dfrac{6+18}{2}=12</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>≥</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=(x+2)^2-4\ge-4</annotation></semantics></math>, значение <math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">t_1=-6</annotation></semantics></math> не подходит.</p>
+    <p>Вернёмся к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x^2+4x=12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>12</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+4x-12=0</annotation></semantics></math></p>
+    <p>По теореме, обратной теореме Виета, <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x_1=-6</annotation></semantics></math>, <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x_2=2</annotation></semantics></math>, так как <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-6+2=-4</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">-6\cdot2=-12</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x=-6</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math> имеем <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><mn>8</mn><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo>+</mo><mn>8</mn><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>11</mn><mo>⋅</mo><mn>7</mn><mo>=</mo><mn>77</mn></mrow><annotation encoding="application/x-tex">(4+8-1)(4+8-5)=11\cdot7=77</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 106
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: common-quadratic-factors

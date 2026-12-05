@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Найди значение функции y = −4x² + 3x − 1 при x = −2/3.
+  html: |
+    <p>Найди значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=-4x^2+3x-1</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>2</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{2}{3}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −43/9
+      correct: true
+    - id: 2
+      text: >-
+        −7/9
+    - id: 3
+      text: >-
+        37/9
+    - id: 4
+      text: >-
+        −11/9
+    - id: 5
+      text: >-
+        −25/3
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: algebraic-expressions
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory
+  hint:
+    text: >-
+      Подставь дробь в скобках вместе с её знаком. Возводя дробь в квадрат, возведи в квадрат и числитель, и знаменатель.
+explanation:
+  text: |
+    Подставим x = −2/3 в формулу, отрицательное число — в скобках:
+
+    y = −4 · (−2/3)² + 3 · (−2/3) − 1 =
+
+    = −4 · (4/9) − 2 − 1 =
+
+    = −16/9 − 3 =
+
+    = −16/9 − 27/9 = −43/9
+
+    Ответ: А. −43/9.
+  html: |
+    <p>Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x=-\dfrac{2}{3}</annotation></semantics></math> в формулу, отрицательное число — в скобках:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>−</mo><mn>1</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y=-4\cdot\left(-\dfrac{2}{3}\right)^2+3\cdot\left(-\dfrac{2}{3}\right)-1=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>9</mn></mfrac></mstyle><mo>−</mo><mn>2</mn><mo>−</mo><mn>1</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-4\cdot\dfrac{4}{9}-2-1=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>9</mn></mfrac></mstyle><mo>−</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=-\dfrac{16}{9}-3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>9</mn></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>27</mn><mn>9</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>43</mn><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=-\dfrac{16}{9}-\dfrac{27}{9}=-\dfrac{43}{9}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>43</mn><mn>9</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac{43}{9}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 37
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'function-values'

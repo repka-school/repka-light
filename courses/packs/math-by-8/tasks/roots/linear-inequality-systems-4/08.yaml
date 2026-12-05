@@ -1,0 +1,97 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств:
+
+    (x + 7)/4 ≤ (x − 5)/6 или (x − 2)/3 > (x − 16)/2
+  html: |
+    <p>Реши совокупность неравенств:</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>7</mn></mrow><mn>4</mn></mfrac></mstyle><mo>≤</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>5</mn></mrow><mn>6</mn></mfrac></mstyle></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>2</mn></mrow><mn>3</mn></mfrac></mstyle><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>16</mn></mrow><mn>2</mn></mfrac></mstyle></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}\dfrac{x+7}{4}\le\dfrac{x-5}{6}\\\dfrac{x-2}{3}&gt;\dfrac{x-16}{2}\end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (−∞; −31]
+  - id: 2
+    text: >-
+      [−31; 44)
+  - id: 3
+    text: >-
+      (−∞; 44]
+  - id: 4
+    text: >-
+      (44; +∞)
+  - id: 5
+    text: >-
+      (−∞; 44)
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Умножь обе части каждого неравенства на общий знаменатель.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-2:theory-integers
+  - math-by-8:roots:linear-inequality-systems-4:theory
+explanation:
+  text: |
+    Умножим обе части первого неравенства на 12.
+
+    3(x + 7) ≤ 2(x − 5)
+
+    3x + 21 ≤ 2x − 10
+
+    3x − 2x ≤ −10 − 21
+
+    x ≤ −31
+
+    Во втором неравенстве умножим обе части на 6.
+
+    2(x − 2) > 3(x − 16)
+
+    2x − 4 > 3x − 48
+
+    48 − 4 > 3x − 2x
+
+    44 > x
+
+    x < 44
+
+    Сверху два левых луча. Конец −31 закрашен, конец 44 пустой. На нижней прямой выделен луч от 44 влево, без 44.
+
+    Первый луч целиком лежит во втором: при x ≤ −31 верно и x < 44. Объединение — второй луч без точки 44.
+
+    Ответ: Д. (−∞; 44).
+
+    Проверка: при x = 44 в первом неравенстве левая часть больше правой: 51/4 > 39/6. Во втором обе части равны 14, а знак строгий.
+  html: |
+    <p>Умножим обе части первого неравенства на <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">3(x+7)\le2(x-5)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>21</mn><mo>≤</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">3x+21\le2x-10</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn><mo>−</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">3x-2x\le-10-21</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">x\le-31</annotation></semantics></math></p>
+    <p>Во втором неравенстве умножим обе части на <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">2(x-2)&gt;3(x-16)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>−</mo><mn>4</mn><mo>&gt;</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">2x-4&gt;3x-48</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>48</mn><mo>−</mo><mn>4</mn><mo>&gt;</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">48-4&gt;3x-2x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>44</mn><mo>&gt;</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">44&gt;x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">x&lt;44</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-4-08-solution.png" alt="Сверху два левых луча. Конец −31 закрашен, конец 44 пустой. На нижней прямой выделен луч от 44 влево, без 44."></p>
+    <p>Первый луч целиком лежит во втором: при <math><semantics><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>31</mn></mrow><annotation encoding="application/x-tex">x\le-31</annotation></semantics></math> верно и <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">x&lt;44</annotation></semantics></math>. Объединение — второй луч без точки <math><semantics><mn>44</mn><annotation encoding="application/x-tex">44</annotation></semantics></math>.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>44</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;44)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">x=44</annotation></semantics></math> в первом неравенстве левая часть больше правой: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>51</mn><mn>4</mn></mfrac></mstyle><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>39</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{51}{4}&gt;\dfrac{39}{6}</annotation></semantics></math>. Во втором обе части равны <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math>, а знак строгий.</p>
+  images:
+  - file: images/linear-inequality-systems-4-08-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+    type: collection-linear
+  number: 314

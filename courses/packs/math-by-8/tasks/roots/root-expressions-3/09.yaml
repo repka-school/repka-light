@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    Вычисли 39√22 : (66/√22).
+  html: |
+    <p>Вычисли <math><semantics><mrow><mn>39</mn><msqrt><mn>22</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>66</mn><msqrt><mn>22</mn></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">39\sqrt{22}:\dfrac{66}{\sqrt{22}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        2574
+    - id: 2
+      text: >-
+        1/13
+    - id: 3
+      text: >-
+        39
+    - id: 4
+      text: >-
+        13
+      correct: true
+    - id: 5
+      text: >-
+        13/22
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Убери корень из знаменателя дроби, на которую делишь.
+  theory:
+    - math-by-8:roots:root-expressions-3:theory-fractions
+explanation:
+  text: |
+    Корень √22 положителен. Упростим делитель:
+
+    66/√22 = (66√22)/22 = 3√22
+
+    Сократим общий множитель в частном:
+
+    39√22 : (3√22) = (39√22)/(3√22) =
+
+    = 39/3 = 13
+
+    Ответ: Г. 13.
+  html: |
+    <p>Корень <math><semantics><msqrt><mn>22</mn></msqrt><annotation encoding="application/x-tex">\sqrt{22}</annotation></semantics></math> положителен. Упростим делитель:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>66</mn><msqrt><mn>22</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>66</mn><msqrt><mn>22</mn></msqrt></mrow><mn>22</mn></mfrac></mstyle><mo>=</mo><mn>3</mn><msqrt><mn>22</mn></msqrt></mrow><annotation encoding="application/x-tex">\dfrac{66}{\sqrt{22}}=\dfrac{66\sqrt{22}}{22}=3\sqrt{22}</annotation></semantics></math></p>
+    <p>Сократим общий множитель в частном:</p>
+    <p><math><semantics><mrow><mn>39</mn><msqrt><mn>22</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>22</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>39</mn><msqrt><mn>22</mn></msqrt></mrow><mrow><mn>3</mn><msqrt><mn>22</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">39\sqrt{22}:(3\sqrt{22})=\dfrac{39\sqrt{22}}{3\sqrt{22}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>39</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">=\dfrac{39}{3}=13</annotation></semantics></math></p>
+    <p></p>
+    <p>Ответ: Г. <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 189
+  extra:
+    topic: roots
+    lesson: root-expressions-3
+    type: rationalize-then-combine

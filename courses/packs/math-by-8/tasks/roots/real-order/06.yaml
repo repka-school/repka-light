@@ -1,0 +1,56 @@
+status: active
+question:
+  text: |
+    Расположи числа √21, √11 и 4 в порядке возрастания.
+  html: |
+    <p>Расположи числа <math><semantics><msqrt><mn>21</mn></msqrt><annotation encoding="application/x-tex">\sqrt{21}</annotation></semantics></math>, <math><semantics><msqrt><mn>11</mn></msqrt><annotation encoding="application/x-tex">\sqrt{11}</annotation></semantics></math> и <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> в порядке возрастания.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 4 < √11 < √21
+  - id: 2
+    text: √21 < 4 < √11
+  - id: 3
+    text: √11 < 4 < √21
+    correct: true
+  - id: 4
+    text: 4 < √21 < √11
+  - id: 5
+    text: √11 < √21 < 4
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: square-roots
+learning:
+  hint:
+    text: Замени натуральное число корнем из его квадрата.
+  theory:
+  - math-by-8:roots:real-order:theory
+explanation:
+  text: |
+    4² = 16, поэтому 4 = √16.
+
+    11 < 16 < 21
+
+    √11 < √16 < √21
+
+    √11 < 4 < √21
+
+    Ответ: В. √11 < 4 < √21.
+  html: |
+    <p><math><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4^2=16</annotation></semantics></math>, поэтому <math><semantics><mrow><mn>4</mn><mo>=</mo><msqrt><mn>16</mn></msqrt></mrow><annotation encoding="application/x-tex">4=\sqrt{16}</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>11</mn><mo>&lt;</mo><mn>16</mn><mo>&lt;</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">11&lt;16&lt;21</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>11</mn></msqrt><mo>&lt;</mo><msqrt><mn>16</mn></msqrt><mo>&lt;</mo><msqrt><mn>21</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{11}&lt;\sqrt{16}&lt;\sqrt{21}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>11</mn></msqrt><mo>&lt;</mo><mn>4</mn><mo>&lt;</mo><msqrt><mn>21</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{11}&lt;4&lt;\sqrt{21}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><msqrt><mn>11</mn></msqrt><mo>&lt;</mo><mn>4</mn><mo>&lt;</mo><msqrt><mn>21</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{11}&lt;4&lt;\sqrt{21}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 228
+  extra:
+    topic: roots
+    lesson: real-order
+    type: order-roots

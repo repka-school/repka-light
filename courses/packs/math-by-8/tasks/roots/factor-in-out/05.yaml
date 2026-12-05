@@ -1,0 +1,65 @@
+status: active
+question:
+  text: |
+    Упрости выражение (3/5)√50.
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle><msqrt><mn>50</mn></msqrt></mrow><annotation encoding="application/x-tex">\dfrac{3}{5}\sqrt{50}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        15√2
+    - id: 2
+      text: >-
+        0,6√2
+    - id: 3
+      text: >-
+        3√2
+      correct: true
+    - id: 4
+      text: >-
+        3√10
+    - id: 5
+      text: >-
+        0,12√2
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Вынеси множитель за знак корня и умножь на него дробь, которая стоит перед корнем.
+explanation:
+  text: |
+    Вынесем множитель за знак корня: 50 = 25 · 2, и 25 = 5².
+
+    (3/5)√50 = (3/5)√(25 · 2) =
+
+    = (3/5) · 5√2 =
+
+    = ((3 · 5)/5)√2 = 3√2
+
+    Ответ: В. 3√2.
+
+    Проверка: квадрат выражения ((3/5)√50)² = (9/25) · 50 = 9 · 2 = 18, а квадрат ответа (3√2)² = 9 · 2 = 18. Выражение и ответ оба положительны, поэтому из равенства квадратов следует равенство чисел.
+  html: |
+    <p>Вынесем множитель за знак корня: <math><semantics><mrow><mn>50</mn><mo>=</mo><mn>25</mn><mo>⋅</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">50=25\cdot2</annotation></semantics></math>, и <math><semantics><mrow><mn>25</mn><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">25=5^2</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle><msqrt><mn>50</mn></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle><msqrt><mrow><mn>25</mn><mo>⋅</mo><mn>2</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{3}{5}\sqrt{50}=\dfrac{3}{5}\sqrt{25\cdot2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle><mo>⋅</mo><mn>5</mn><msqrt><mn>2</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{3}{5}\cdot5\sqrt{2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>3</mn><mo>⋅</mo><mn>5</mn></mrow><mn>5</mn></mfrac></mstyle><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>3</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">=\dfrac{3\cdot5}{5}\sqrt{2}=3\sqrt{2}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mn>3</mn><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{2}</annotation></semantics></math>.</p>
+    <p>Проверка: квадрат выражения <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle><msqrt><mn>50</mn></msqrt><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>25</mn></mfrac></mstyle><mo>⋅</mo><mn>50</mn><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">\left(\dfrac{3}{5}\sqrt{50}\right)^2=\dfrac{9}{25}\cdot50=9\cdot2=18</annotation></semantics></math>, а квадрат ответа <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">(3\sqrt{2})^2=9\cdot2=18</annotation></semantics></math>. Выражение и ответ оба положительны, поэтому из равенства квадратов следует равенство чисел.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 128
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out'
+    type: 'factor-out-coefficient'

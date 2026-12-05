@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Выбери все верные утверждения о квадратных корнях.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Число 0,2 — квадратный корень из 0,004.
+    - id: 2
+      text: >-
+        Числа −4/5 и 4/5 — квадратные корни из 16/25.
+      correct: true
+    - id: 3
+      text: >-
+        Число −50 — квадратный корень из −2500.
+    - id: 4
+      text: >-
+        Число −0,05 — квадратный корень из 0,0025.
+      correct: true
+    - id: 5
+      text: >-
+        У числа 0 один квадратный корень — само число 0.
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Число b — квадратный корень из a, если b² = a. Возводя десятичную дробь в квадрат, следи, сколько знаков после запятой получится.
+    html: |
+      <p>Число <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> — квадратный корень из <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, если <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>. Возводя десятичную дробь в квадрат, следи, сколько знаков после запятой получится.</p>
+explanation:
+  text: |
+    По определению число b — квадратный корень из числа a, если b² = a. Проверим каждое утверждение возведением в квадрат.
+
+    Квадрат дроби равен квадрату числителя, делённому на квадрат знаменателя, а квадраты противоположных чисел равны:
+
+    (−4/5)² = (4/5)² = 16/25
+
+    Утверждение Б верно.
+
+    В произведении 0,05 · 0,05 после запятой 2 + 2 = 4 знака, а 5 · 5 = 25:
+
+    (−0,05)² = 0,05 · 0,05 = 0,0025
+
+    Утверждение Г верно.
+
+    Квадрат любого числа, кроме нуля, положителен, а 0² = 0. Поэтому у нуля ровно один квадратный корень — число 0, и утверждение Д верно.
+
+    Ответ: Б, Г, Д.
+
+    Ошибки в других вариантах.
+
+    А: 0,2² = 0,04, а не 0,004. В квадрате десятичной дроби знаков после запятой вдвое больше, чем в самом числе: у 0,2 один знак, значит, у квадрата два.
+
+    В: (−50)² = 2500, а не −2500. Квадрат любого числа не меньше нуля, поэтому у отрицательного числа −2500 квадратных корней нет.
+  html: |
+    <p>По определению число <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> — квадратный корень из числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, если <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>. Проверим каждое утверждение возведением в квадрат.</p>
+    <p>Квадрат дроби равен квадрату числителя, делённому на квадрат знаменателя, а квадраты противоположных чисел равны:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>25</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(-\dfrac{4}{5}\right)^2=\left(\dfrac{4}{5}\right)^2=\dfrac{16}{25}</annotation></semantics></math></p>
+    <p>Утверждение Б верно.</p>
+    <p>В произведении <math><semantics><mrow><mn>0,05</mn><mo>⋅</mo><mn>0,05</mn></mrow><annotation encoding="application/x-tex">0{,}05\cdot0{,}05</annotation></semantics></math> после запятой <math><semantics><mrow><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">2+2=4</annotation></semantics></math> знака, а <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">5\cdot5=25</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>0,05</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0,05</mn><mo>⋅</mo><mn>0,05</mn><mo>=</mo><mn>0,0025</mn></mrow><annotation encoding="application/x-tex">(-0{,}05)^2=0{,}05\cdot0{,}05=0{,}0025</annotation></semantics></math></p>
+    <p>Утверждение Г верно.</p>
+    <p>Квадрат любого числа, кроме нуля, положителен, а <math><semantics><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0^2=0</annotation></semantics></math>. Поэтому у нуля ровно один квадратный корень — число 0, и утверждение Д верно.</p>
+    <p>Ответ: Б, Г, Д.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: <math><semantics><mrow><msup><mn>0,2</mn><mn>2</mn></msup><mo>=</mo><mn>0,04</mn></mrow><annotation encoding="application/x-tex">0{,}2^2=0{,}04</annotation></semantics></math>, а не 0,004. В квадрате десятичной дроби знаков после запятой вдвое больше, чем в самом числе: у 0,2 один знак, значит, у квадрата два.</p>
+    <p>В: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>50</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>2500</mn></mrow><annotation encoding="application/x-tex">(-50)^2=2500</annotation></semantics></math>, а не <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2500</mn></mrow><annotation encoding="application/x-tex">-2500</annotation></semantics></math>. Квадрат любого числа не меньше нуля, поэтому у отрицательного числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2500</mn></mrow><annotation encoding="application/x-tex">-2500</annotation></semantics></math> квадратных корней нет.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 7
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'root-word-claims'

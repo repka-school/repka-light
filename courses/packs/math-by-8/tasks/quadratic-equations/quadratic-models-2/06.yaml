@@ -1,0 +1,89 @@
+status: active
+question:
+  text: |-
+    Прямоугольный полигон для испытаний робота занимает 192 м². Его длина втрое больше ширины. По всей границе ставят метки через каждые 4 м, начиная с угла. Сколько меток нужно для замкнутого контура?
+  html: |-
+    <p>Прямоугольный полигон для испытаний робота занимает 192 м². Его длина втрое больше ширины. По всей границе ставят метки через каждые 4 м, начиная с угла. Сколько меток нужно для замкнутого контура?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      17
+  - id: 2
+    text: >-
+      20
+  - id: 3
+    text: >-
+      16
+    correct: true
+  - id: 4
+    text: >-
+      8
+  - id: 5
+    text: >-
+      12
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: area-perimeter
+- subject: math
+  concept: objects-and-gaps
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-2:theory
+  hint:
+    text: |-
+      Представь полный обход контура от первой метки. В какой точке закончится последний шаг?
+explanation:
+  text: |
+    Пусть x м — ширина полигона. Тогда его длина равна 3x м.
+
+    По условию площадь равна 192 м²: x · 3x = 192
+
+    3x² = 192
+
+    x² = 64
+
+    x₁ = −8
+
+    x₂ = 8
+
+    Ширина положительна, поэтому x₁ не подходит. Ширина полигона 8 м, длина 3 · 8 = 24 м, периметр 2 · (8 + 24) = 64 м.
+
+    На контуре укладывается 64 : 4 = 16 промежутков.
+
+    Прямоугольник 24 м на 8 м, по контуру через 4 м стоят 16 меток. Первая метка в углу, последний промежуток выделен: он кончается у первой метки.
+
+    Контур замкнут: последний промежуток (на рисунке выделен) кончается у первой метки, поэтому меток столько же, сколько промежутков.
+
+    Ответ: В. 16.
+
+    Проверка: 8 · 24 = 192 м², 24 = 3 · 8; на каждой длинной стороне 5 меток между углами, на каждой короткой 1, всего 2 · 5 + 2 · 1 + 4 = 16.
+  html: |-
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> м — ширина полигона. Тогда его длина равна <math><semantics><mrow><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">3x</annotation></semantics></math> м.</p>
+    <p>По условию площадь равна 192 м²: <math><semantics><mrow><mi>x</mi><mo>⋅</mo><mn>3</mn><mi>x</mi><mo>=</mo><mn>192</mn></mrow><annotation encoding="application/x-tex">x\cdot3x=192</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>192</mn></mrow><annotation encoding="application/x-tex">3x^2=192</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">x^2=64</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x_1=-8</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x_2=8</annotation></semantics></math></p>
+    <p>Ширина положительна, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Ширина полигона 8 м, длина <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>8</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">3\cdot8=24</annotation></semantics></math> м, периметр <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>+</mo><mn>24</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">2\cdot(8+24)=64</annotation></semantics></math> м.</p>
+    <p>На контуре укладывается <math><semantics><mrow><mn>64</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">64:4=16</annotation></semantics></math> промежутков.</p>
+    <p><img src="images/quadratic-models-2-marks-solution.png" alt="Прямоугольник 24 м на 8 м, по контуру через 4 м стоят 16 меток. Первая метка в углу, последний промежуток выделен: он кончается у первой метки."></p>
+    <p>Контур замкнут: последний промежуток (на рисунке выделен) кончается у первой метки, поэтому меток столько же, сколько промежутков.</p>
+    <p>Ответ: В. 16.</p>
+    <p>Проверка: <math><semantics><mrow><mn>8</mn><mo>⋅</mo><mn>24</mn><mo>=</mo><mn>192</mn></mrow><annotation encoding="application/x-tex">8\cdot24=192</annotation></semantics></math> м², <math><semantics><mrow><mn>24</mn><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">24=3\cdot8</annotation></semantics></math>; на каждой длинной стороне 5 меток между углами, на каждой короткой 1, всего <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>5</mn><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">2\cdot5+2\cdot1+4=16</annotation></semantics></math>.</p>
+  images:
+  - file: images/quadratic-models-2-marks-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 130
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-2
+    type: boundary-spacing

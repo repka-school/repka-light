@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |-
+    Художница дважды увеличила рисунок. Каждый раз его ширина возрастала на один и тот же процент от текущей ширины. Сначала ширина составляла 450 мм, а после двух увеличений — 1152 мм. На сколько процентов возрастала ширина каждый раз?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      156 %
+  - id: 2
+    text: >-
+      1,6 %
+  - id: 3
+    text: >-
+      78 %
+  - id: 4
+    text: >-
+      60 %
+    correct: true
+  - id: 5
+    text: >-
+      160 %
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: percent-ratio
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-3:theory-percent
+  hint:
+    text: |-
+      Обозначь одной буквой число, на которое умножали ширину при каждом увеличении.
+explanation:
+  text: |
+    Пусть при каждом увеличении ширину умножали на k.
+
+    Увеличение | Было, мм | Стало, мм
+    первое | 450 | 450k
+    второе | 450k | 450k²
+
+    По условию после второго увеличения ширина равна 1152 мм:
+
+    450k² = 1152
+
+    k² = 1152/450 = 128/50 = 2,56
+
+    k₁ = −√2,56 = −1,6
+
+    k₂ = √2,56 = 1,6
+
+    Ширина росла, поэтому k > 1 и k₁ не подходит. Так как 1,6 = 1 + 0,6, каждый раз прибавлялось 0,6 текущей ширины, то есть 60 %.
+
+    Ответ: Г. 60 %.
+
+    Проверка: 450 мм → 720 мм (+60 %) → 1152 мм (+60 %): 450 · 1,6 = 720, 720 · 1,6 = 1152.
+  html: |-
+    <p>Пусть при каждом увеличении ширину умножали на <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>.</p>
+    <table>
+    <tr><th>Увеличение</th><th>Было, мм</th><th>Стало, мм</th></tr>
+    <tr><td>первое</td><td>450</td><td><math><semantics><mrow><mn>450</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">450k</annotation></semantics></math></td></tr>
+    <tr><td>второе</td><td><math><semantics><mrow><mn>450</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">450k</annotation></semantics></math></td><td><math><semantics><mrow><mn>450</mn><msup><mi>k</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">450k^2</annotation></semantics></math></td></tr>
+    </table>
+    <p>По условию после второго увеличения ширина равна 1152 мм:</p>
+    <p><math><semantics><mrow><mn>450</mn><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><mn>1152</mn></mrow><annotation encoding="application/x-tex">450k^2=1152</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1152</mn><mn>450</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>128</mn><mn>50</mn></mfrac></mstyle><mo>=</mo><mn>2,56</mn></mrow><annotation encoding="application/x-tex">k^2=\dfrac{1152}{450}=\dfrac{128}{50}=2{,}56</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>k</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>2,56</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">k_1=-\sqrt{2{,}56}=-1{,}6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>k</mi><mn>2</mn></msub><mo>=</mo><msqrt><mn>2,56</mn></msqrt><mo>=</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">k_2=\sqrt{2{,}56}=1{,}6</annotation></semantics></math></p>
+    <p>Ширина росла, поэтому <math><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k&gt;1</annotation></semantics></math> и <math><semantics><msub><mi>k</mi><mn>1</mn></msub><annotation encoding="application/x-tex">k_1</annotation></semantics></math> не подходит. Так как <math><semantics><mrow><mn>1,6</mn><mo>=</mo><mn>1</mn><mo>+</mo><mn>0,6</mn></mrow><annotation encoding="application/x-tex">1{,}6=1+0{,}6</annotation></semantics></math>, каждый раз прибавлялось 0,6 текущей ширины, то есть 60 %.</p>
+    <p>Ответ: Г. 60 %.</p>
+    <p>Проверка: 450 мм → 720 мм (+60 %) → 1152 мм (+60 %): <math><semantics><mrow><mn>450</mn><mo>⋅</mo><mn>1,6</mn><mo>=</mo><mn>720</mn></mrow><annotation encoding="application/x-tex">450\cdot1{,}6=720</annotation></semantics></math>, <math><semantics><mrow><mn>720</mn><mo>⋅</mo><mn>1,6</mn><mo>=</mo><mn>1152</mn></mrow><annotation encoding="application/x-tex">720\cdot1{,}6=1152</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 143
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-3
+    type: same-rate-growth

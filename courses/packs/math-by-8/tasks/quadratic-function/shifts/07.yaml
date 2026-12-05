@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    На рисунке — парабола, полученная сдвигом параболы y = x² или y = −x² вдоль оси Ox. Какой формулой она задаётся?
+
+    Клетчатая координатная плоскость, клетка — единица, засечки 1 подписаны на обеих осях. Парабола с ветвями вниз. Её вершина лежит на оси Ox, в узле сетки на 4 клетки правее начала координат. На одну клетку правее и левее вершины парабола опускается на одну клетку.
+  html: |
+    <p>На рисунке — парабола, полученная сдвигом параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=x^2</annotation></semantics></math> или <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-x^2</annotation></semantics></math> вдоль оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>. Какой формулой она задаётся?</p>
+    <p><img src="images/shifts-07-question.png" alt="Клетчатая координатная плоскость, клетка — единица, засечки 1 подписаны на обеих осях. Парабола с ветвями вниз. Её вершина лежит на оси Ox, в узле сетки на 4 клетки правее начала координат. На одну клетку правее и левее вершины парабола опускается на одну клетку."></p>
+  images:
+    - file: images/shifts-07-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        y = −(x − 4)²
+      correct: true
+    - id: 2
+      text: >-
+        y = (x − 4)²
+    - id: 3
+      text: >-
+        y = −(x + 4)²
+    - id: 4
+      text: >-
+        y = −x² − 4
+    - id: 5
+      text: >-
+        y = (x + 4)²
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: quadratic-function
+learning:
+  hint:
+    text: >-
+      По направлению ветвей определи, какая парабола сдвинута, а по положению вершины — на сколько и в какую сторону.
+explanation:
+  text: |
+    Ветви параболы направлены вниз, поэтому она получена из параболы y = −x²: a = −1.
+
+    Вершина лежит на оси Ox в узле (4; 0). Значит, парабола y = −x² сдвинута на 4 единицы вправо, и m = 4.
+
+    Та же парабола. Отмечены вершина (4; 0) и точка (5; −1), штриховой линией проведена ось симметрии x = 4.
+
+    Подставим a = −1 и m = 4 в формулу y = a(x − m)²:
+
+    y = −(x − 4)²
+
+    Ответ: А. y = −(x − 4)².
+
+    Проверка: узел (5; −1) лежит на параболе, и −(5 − 4)² = −(1²) = −1.
+  html: |
+    <p>Ветви параболы направлены вниз, поэтому она получена из параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-x^2</annotation></semantics></math>: <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a=-1</annotation></semantics></math>.</p>
+    <p>Вершина лежит на оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> в узле <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>0</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(4;\,0)</annotation></semantics></math>. Значит, парабола <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-x^2</annotation></semantics></math> сдвинута на 4 единицы вправо, и <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">m=4</annotation></semantics></math>.</p>
+    <p><img src="images/shifts-07-solution.png" alt="Та же парабола. Отмечены вершина (4; 0) и точка (5; −1), штриховой линией проведена ось симметрии x = 4."></p>
+    <p>Подставим <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a=-1</annotation></semantics></math> и <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">m=4</annotation></semantics></math> в формулу <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=a(x-m)^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-(x-4)^2</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-(x-4)^2</annotation></semantics></math>.</p>
+    <p>Проверка: узел <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(5;\,-1)</annotation></semantics></math> лежит на параболе, и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>1</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-(5-4)^2=-(1^2)=-1</annotation></semantics></math>.</p>
+  images:
+    - file: images/shifts-07-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 22
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'shift-graph-match'

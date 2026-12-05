@@ -1,0 +1,83 @@
+status: active
+question:
+  text: |-
+    Для каждой пары звёзд из каталога астроном записал расстояние между ними. Каждая пара занимает одну строку таблицы. Всего в таблице 210 строк. Сколько звёзд в каталоге?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      15
+  - id: 2
+    text: >-
+      20
+  - id: 3
+    text: >-
+      21
+    correct: true
+  - id: 4
+    text: >-
+      41
+  - id: 5
+    text: >-
+      210
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: double-counting
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models-3:theory
+  hint:
+    text: |-
+      Представь, что у каждой звезды есть свой список расстояний до остальных. В скольких списках встретится одна и та же пара?
+explanation:
+  text: |
+    Пусть n — число звёзд в каталоге. Каждая звезда стоит в паре с каждой из n − 1 остальных.
+
+    Сумма пар всех n звёзд равна n(n − 1), и каждая пара учтена в ней дважды, по разу у каждой своей звезды. По условию пар 210:
+
+    n(n − 1)/2 = 210
+
+    Умножим обе части на 2: n² − n = 420
+
+    n² − n − 420 = 0
+
+    D = (−1)² − 4 · 1 · (−420) =
+
+    = 1 + 1680 = 1681 = 41²
+
+    n₁ = (1 − 41)/2 = −20
+
+    n₂ = (1 + 41)/2 = 21
+
+    Число звёзд натуральное, поэтому n₁ не подходит.
+
+    Ответ: В. 21.
+
+    Проверка: каждая из 21 звезды стоит в паре с 20 другими, строк 21 · 20 : 2 = 210.
+  html: |-
+    <p>Пусть <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — число звёзд в каталоге. Каждая звезда стоит в паре с каждой из <math><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math> остальных.</p>
+    <p>Сумма пар всех <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> звёзд равна <math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">n(n-1)</annotation></semantics></math>, и каждая пара учтена в ней дважды, по разу у каждой своей звезды. По условию пар 210:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>210</mn></mrow><annotation encoding="application/x-tex">\dfrac{n(n-1)}{2}=210</annotation></semantics></math></p>
+    <p>Умножим обе части на 2: <math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mi>n</mi><mo>=</mo><mn>420</mn></mrow><annotation encoding="application/x-tex">n^2-n=420</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mi>n</mi><mo>−</mo><mn>420</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n^2-n-420=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>420</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-1)^2-4\cdot1\cdot(-420)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>1680</mn><mo>=</mo><mn>1681</mn><mo>=</mo><msup><mn>41</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=1+1680=1681=41^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>−</mo><mn>41</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">n_1=\dfrac{1-41}{2}=-20</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>+</mo><mn>41</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">n_2=\dfrac{1+41}{2}=21</annotation></semantics></math></p>
+    <p>Число звёзд натуральное, поэтому <math><semantics><msub><mi>n</mi><mn>1</mn></msub><annotation encoding="application/x-tex">n_1</annotation></semantics></math> не подходит.</p>
+    <p>Ответ: В. 21.</p>
+    <p>Проверка: каждая из 21 звезды стоит в паре с 20 другими, строк <math><semantics><mrow><mn>21</mn><mo>⋅</mo><mn>20</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>210</mn></mrow><annotation encoding="application/x-tex">21\cdot20:2=210</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 139
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-3
+    type: unordered-pairs

@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    При каких значениях t функция f(x) = 3x² − 18x + t положительна при любом x?
+  html: |
+    <p>При каких значениях <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> функция <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>18</mn><mi>x</mi><mo>+</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">f(x)=3x^2-18x+t</annotation></semantics></math> положительна при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      t ≥ 27
+  - id: 2
+    text: >-
+      t < 27
+  - id: 3
+    text: >-
+      t > 0
+  - id: 4
+    text: >-
+      t > −27
+  - id: 5
+    text: >-
+      t > 27
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:general-form-2:theory-extremum
+  - math-by-8:quadratic-function:monotonic-sign-2:theory-formula
+  hint:
+    text: |
+      В какой точке эта функция принимает наименьшее значение?
+explanation:
+  text: |
+    Ветви направлены вверх, так как 3 > 0. Все значения положительны тогда и только тогда, когда положительно наименьшее из них. Оно достигается в вершине.
+
+    x₀ = −(−18)/(2 · 3) = 18/6 = 3
+
+    f(3) = 3 · 3² − 18 · 3 + t =
+
+    = 27 − 54 + t = t − 27
+
+    t − 27 > 0, t > 27
+
+    На границе t = 27 значение в вершине равно 27 − 27 = 0. График касается оси, поэтому строгое условие нарушается.
+
+    При t = 27 ветви направлены вверх. Вершина лежит на оси абсцисс в точке с абсциссой 3.
+
+    Ответ: Д. t > 27.
+  html: |
+    <p>Ветви направлены вверх, так как <math><semantics><mrow><mn>3</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3&gt;0</annotation></semantics></math>. Все значения положительны тогда и только тогда, когда положительно наименьшее из них. Оно достигается в вершине.</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>2</mn><mo>⋅</mo><mn>3</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>18</mn><mn>6</mn></mfrac></mstyle><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x_0=\dfrac{-(-18)}{2\cdot3}=\dfrac{18}{6}=3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>3</mn><mo>⋅</mo><msup><mn>3</mn><mn>2</mn></msup><mo>−</mo><mn>18</mn><mo>⋅</mo><mn>3</mn><mo>+</mo><mi>t</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">f(3)=3\cdot3^2-18\cdot3+t=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>27</mn><mo>−</mo><mn>54</mn><mo>+</mo><mi>t</mi><mo>=</mo><mi>t</mi><mo>−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">=27-54+t=t-27</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>t</mi><mo>−</mo><mn>27</mn><mo>&gt;</mo><mn>0</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mi>t</mi><mo>&gt;</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">t-27&gt;0,\quad t&gt;27</annotation></semantics></math></p>
+    <p>На границе <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">t=27</annotation></semantics></math> значение в вершине равно <math><semantics><mrow><mn>27</mn><mo>−</mo><mn>27</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">27-27=0</annotation></semantics></math>. График касается оси, поэтому строгое условие нарушается.</p>
+    <p><img src="images/monotonic-sign-2-10-solution.png" alt="При t = 27 ветви направлены вверх. Вершина лежит на оси абсцисс в точке с абсциссой 3."></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>t</mi><mo>&gt;</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">t&gt;27</annotation></semantics></math>.</p>
+  images:
+  - file: images/monotonic-sign-2-10-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign-2
+    type: parameter-global-sign
+  number: 120

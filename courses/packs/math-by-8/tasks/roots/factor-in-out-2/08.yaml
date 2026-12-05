@@ -1,0 +1,63 @@
+status: active
+question:
+  text: |
+    Внеси множитель под знак корня: y√6, если y < 0.
+  html: |
+    <p>Внеси множитель под знак корня: <math><semantics><mrow><mi>y</mi><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">y\sqrt{6}</annotation></semantics></math>, если <math><semantics><mrow><mi>y</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&lt;0</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −√(6y²)
+      correct: true
+    - id: 2
+      text: >-
+        √(6y²)
+    - id: 3
+      text: >-
+        −√(6y)
+    - id: 4
+      text: >-
+        √(−6y²)
+    - id: 5
+      text: >-
+        −√(36y²)
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Посмотри на знак множителя. Отрицательное число не равно корню из своего квадрата: подумай, где должен остаться минус.
+explanation:
+  text: |
+    По условию y < 0: множитель отрицателен. Зато число −y положительно, и y = −(−y). Минус оставляем перед корнем, а под корень вносим противоположное число −y:
+
+    y√6 = −(−y)√6 =
+
+    = −√((−y)² · 6) = −√(6y²)
+
+    Здесь (−y)² = y²: квадраты противоположных чисел равны.
+
+    Ответ: А. −√(6y²).
+
+    Проверка: квадрат выражения (y√6)² = y² · 6 = 6y², а квадрат ответа (−√(6y²))² = 6y². При y < 0 выражение и ответ отрицательны, и квадраты у них равны, значит, они равны.
+  html: |
+    <p>По условию <math><semantics><mrow><mi>y</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&lt;0</annotation></semantics></math>: множитель отрицателен. Зато число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">-y</annotation></semantics></math> положительно, и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=-(-y)</annotation></semantics></math>. Минус оставляем перед корнем, а под корень вносим противоположное число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">-y</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><msqrt><mn>6</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>6</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">y\sqrt{6}=-(-y)\sqrt{6}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mn>6</mn></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>6</mn><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{(-y)^2\cdot6}=-\sqrt{6y^2}</annotation></semantics></math></p>
+    <p>Здесь <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>y</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-y)^2=y^2</annotation></semantics></math>: квадраты противоположных чисел равны.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>6</mn><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{6y^2}</annotation></semantics></math>.</p>
+    <p>Проверка: квадрат выражения <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>y</mi><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>y</mi><mn>2</mn></msup><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>6</mn><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(y\sqrt{6})^2=y^2\cdot6=6y^2</annotation></semantics></math>, а квадрат ответа <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>6</mn><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>6</mn><msup><mi>y</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-\sqrt{6y^2})^2=6y^2</annotation></semantics></math>. При <math><semantics><mrow><mi>y</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&lt;0</annotation></semantics></math> выражение и ответ отрицательны, и квадраты у них равны, значит, они равны.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 144
+  extra:
+    topic: 'roots'
+    lesson: 'factor-in-out-2'
+    type: 'bring-in-sign'

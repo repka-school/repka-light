@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Найди сумму значений функции y = −2,1/x при x = √7 и при x = −√7.
+  html: |
+    <p>Найди сумму значений функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2,1</mn><mi>x</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{2{,}1}{x}</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">x=\sqrt7</annotation></semantics></math> и при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">x=-\sqrt7</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        −0,6√7
+    - id: 2
+      text: >-
+        0,6√7
+    - id: 3
+      text: >-
+        0
+      correct: true
+    - id: 4
+      text: >-
+        −4,2√7
+    - id: 5
+      text: >-
+        такой суммы нет
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:functions:inverse-proportion-graph-2:theory
+  hint:
+    text: >-
+      Как связаны значения обратной пропорциональности, если значения аргумента противоположны?
+explanation:
+  text: |
+    Числа √7 и −√7 противоположны. Если у дроби k/x поменять знак знаменателя, частное тоже поменяет знак.
+
+    При x = √7:
+
+    y = −2,1/√7
+
+    При x = −√7 перед дробью минус и знаменатель отрицателен:
+
+    y = −2,1/(−√7) = −(−2,1/√7) =
+
+    = 2,1/√7
+
+    Значения противоположны, поэтому их сумма равна нулю, и освобождаться от корня в знаменателе не нужно:
+
+    −2,1/√7 + 2,1/√7 = 0
+
+    Ответ: В. 0.
+  html: |
+    <p>Числа <math><semantics><msqrt><mn>7</mn></msqrt><annotation encoding="application/x-tex">\sqrt7</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt7</annotation></semantics></math> противоположны. Если у дроби <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>k</mi><mi>x</mi></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{k}{x}</annotation></semantics></math> поменять знак знаменателя, частное тоже поменяет знак.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">x=\sqrt7</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2,1</mn><msqrt><mn>7</mn></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">y=-\dfrac{2{,}1}{\sqrt7}</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">x=-\sqrt7</annotation></semantics></math> перед дробью минус и знаменатель отрицателен:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2,1</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><msqrt><mn>7</mn></msqrt></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2,1</mn><msqrt><mn>7</mn></msqrt></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">y=-\dfrac{2{,}1}{-\sqrt7}=-\left(-\dfrac{2{,}1}{\sqrt7}\right)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2,1</mn><msqrt><mn>7</mn></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{2{,}1}{\sqrt7}</annotation></semantics></math></p>
+    <p>Значения противоположны, поэтому их сумма равна нулю, и освобождаться от корня в знаменателе не нужно:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2,1</mn><msqrt><mn>7</mn></msqrt></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2,1</mn><msqrt><mn>7</mn></msqrt></mfrac></mstyle><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-\dfrac{2{,}1}{\sqrt7}+\dfrac{2{,}1}{\sqrt7}=0</annotation></semantics></math></p>
+    <p>Ответ: В. 0.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 24
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph-2'
+    type: 'odd-sum'

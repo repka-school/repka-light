@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    На фестивале каждый переводчик проведёт одну встречу с каждым гостем. Гостей на 9 больше, чем переводчиков. Переводчиков должно быть не меньше 6, а всего встреч — не больше 220. Какое наибольшее число гостей можно пригласить?
+  html: <p>На фестивале каждый переводчик проведёт одну встречу с каждым гостем. Гостей на <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math> больше, чем переводчиков. Переводчиков должно быть не меньше <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>, а всего встреч — не больше <math><semantics><mn>220</mn><annotation encoding="application/x-tex">220</annotation></semantics></math>. Какое наибольшее число гостей можно пригласить?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 20 гостей
+    correct: true
+  - id: 2
+    text: 11 гостей
+  - id: 3
+    text: 21 гость
+  - id: 4
+    text: 15 гостей
+  - id: 5
+    text: 220 гостей
+explanation:
+  text: |
+    Пусть n — число переводчиков. Тогда гостей n + 9. Числа участников натуральные.
+
+    У каждого из n переводчиков будет n + 9 встреч. Из ограничений на встречи и переводчиков следует система:
+
+    n(n + 9) ≤ 220 и n ≥ 6.
+
+    Разложим 220 на множители с разностью 9: 220 = 11 · 20. С ростом n растут оба множителя:
+
+    11 · (11 + 9) = 11 · 20 = 220
+
+    12 · (12 + 9) = 12 · 21 = 252.
+
+    Значит, подходят все целые n от 6 до 11. Больше всего гостей будет при 11 переводчиках:
+
+    11 + 9 = 20.
+
+    Ответ: А. 20 гостей.
+
+    Проверка: для 20 гостей нужны 20 − 9 = 11 переводчиков, это больше 6. В расписании будет ровно 220 встреч.
+  html: '<p>Пусть <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> — число переводчиков. Тогда гостей <math><semantics><mrow><mi>n</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">n+9</annotation></semantics></math>. Числа участников натуральные.</p>
+
+    <p>У каждого из <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> переводчиков будет <math><semantics><mrow><mi>n</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">n+9</annotation></semantics></math> встреч. Из ограничений на встречи и переводчиков следует система:</p>
+
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>220</mn><mo separator="true">,</mo></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>n</mi><mo>≥</mo><mn>6</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}n(n+9)\le220,\\n\ge6\end{cases}</annotation></semantics></math>.</p>
+
+    <p>Разложим <math><semantics><mn>220</mn><annotation encoding="application/x-tex">220</annotation></semantics></math> на множители с разностью <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>: <math><semantics><mrow><mn>220</mn><mo>=</mo><mn>11</mn><mo>⋅</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">220=11\cdot20</annotation></semantics></math>. С ростом <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> растут оба множителя:</p>
+
+    <p><math><semantics><mrow><mn>11</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>11</mn><mo>⋅</mo><mn>20</mn><mo>=</mo><mn>220</mn></mrow><annotation encoding="application/x-tex">11\cdot(11+9)=11\cdot20=220</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>12</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>12</mn><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>12</mn><mo>⋅</mo><mn>21</mn><mo>=</mo><mn>252</mn></mrow><annotation encoding="application/x-tex">12\cdot(12+9)=12\cdot21=252</annotation></semantics></math>.</p>
+
+    <p>Значит, подходят все целые <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> от <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> до <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>. Больше всего гостей будет при <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> переводчиках:</p>
+
+    <p><math><semantics><mrow><mn>11</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">11+9=20</annotation></semantics></math>.</p>
+
+    <p>Ответ: А. <math><semantics><mn>20</mn><annotation encoding="application/x-tex">20</annotation></semantics></math> гостей.</p>
+
+    <p>Проверка: для <math><semantics><mn>20</mn><annotation encoding="application/x-tex">20</annotation></semantics></math> гостей нужны <math><semantics><mrow><mn>20</mn><mo>−</mo><mn>9</mn><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">20-9=11</annotation></semantics></math> переводчиков, это больше <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>. В расписании будет ровно <math><semantics><mn>220</mn><annotation encoding="application/x-tex">220</annotation></semantics></math> встреч.</p>'
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems-2:theory-model
+  hint:
+    text: Найди число встреч как произведение двух количеств. Проследи, как оно изменится, если прибавить одного переводчика и одного гостя.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2
+    type: integer-product-maximum
+  number: 206

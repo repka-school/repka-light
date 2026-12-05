@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Найди область определения функции g(x) = √(28 − 3x − x²) + √(−2x − 14).
+  html: |
+    <p>Найди область определения функции <math><semantics><mrow><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msqrt><mrow><mn>28</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></msqrt><mo>+</mo><msqrt><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>14</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">g(x)=\sqrt{28-3x-x^2}+\sqrt{-2x-14}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ ∅
+  - id: 2
+    text: x ∈ [−7; 4]
+  - id: 3
+    text: x ∈ {−7}
+    correct: true
+  - id: 4
+    text: x ∈ {4}
+  - id: 5
+    text: x ∈ (−∞; −7]
+points: 2
+difficulty: medium
+explanation:
+  text: |
+    Оба корня существуют, когда выполняются две строки системы.
+
+    28 − 3x − x² ≥ 0 и −2x − 14 ≥ 0
+
+    x² + 3x − 28 ≤ 0 и x ≤ −7
+
+    У трёхчлена сумма корней равна −3, а произведение равно −28. Это числа −7 и 4. Трёхчлен неположителен на отрезке [−7; 4]. Луч второй строки касается этого отрезка в его левом конце.
+
+    I: отрезок от −7 до 4. II: луч левее −7, включая −7. В общей части отмечена только закрашенная точка −7.
+
+    Ответ: В. x ∈ {−7}.
+
+    Проверка: при x = −7 под первым корнем стоит 28 + 21 − 49 = 0, под вторым — 14 − 14 = 0. Сумма корней определена.
+  html: |
+    <p>Оба корня существуют, когда выполняются две строки системы.</p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>28</mn><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>14</mn><mo>≥</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}28-3x-x^2\ge0\\-2x-14\ge0\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>28</mn><mo>≤</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x^2+3x-28\le0\\x\le-7\end{cases}</annotation></semantics></math></p>
+    <p>У трёхчлена сумма корней равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math>, а произведение равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">-28</annotation></semantics></math>. Это числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math> и <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>. Трёхчлен неположителен на отрезке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo separator="true">;</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-7;4]</annotation></semantics></math>. Луч второй строки касается этого отрезка в его левом конце.</p>
+    <p><img src="images/inequality-systems-2-06-solution.png" alt="I: отрезок от −7 до 4. II: луч левее −7, включая −7. В общей части отмечена только закрашенная точка −7."></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow><annotation encoding="application/x-tex">x\in \{-7\}</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=-7</annotation></semantics></math> под первым корнем стоит <math><semantics><mrow><mn>28</mn><mo>+</mo><mn>21</mn><mo>−</mo><mn>49</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">28+21-49=0</annotation></semantics></math>, под вторым — <math><semantics><mrow><mn>14</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">14-14=0</annotation></semantics></math>. Сумма корней определена.</p>
+  images:
+  - file: images/inequality-systems-2-06-solution.png
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-systems-2:theory
+  hint:
+    text: |
+      При каких x выражение под первым корнем равно нулю?
+    html: |
+      <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> выражение под первым корнем равно нулю?</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-systems-2
+    type: radical-domain
+  number: 202

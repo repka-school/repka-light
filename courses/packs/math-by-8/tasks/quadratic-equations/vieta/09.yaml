@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Корни уравнения 6x² + 17x − 3 = 0 обозначены буквами u и v, причём u < 0 < v. У какого корня больше модуль и на сколько?
+  html: |
+    <p>Корни уравнения <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>17</mn><mi>x</mi><mo>−</mo><mn>3</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">6x^2+17x-3=0</annotation></semantics></math> обозначены буквами <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>, причём <math><semantics><mrow><mi>u</mi><mo>&lt;</mo><mn>0</mn><mo>&lt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&lt;0&lt;v</annotation></semantics></math>. У какого корня больше модуль и на сколько?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      У корня v больше на 17/6
+  - id: 2
+    text: >-
+      У корня u больше на 17
+  - id: 3
+    text: >-
+      У корня u больше на 1/2
+  - id: 4
+    text: >-
+      У корня u больше на 19/6
+  - id: 5
+    text: >-
+      У корня u больше на 17/6
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: vieta-theorem
+- subject: math
+  concept: absolute-value
+learning:
+  theory:
+  - math-by-8:quadratic-equations:vieta:theory-signs
+  hint:
+    text: |
+      Вырази сумму корней через их модули с учётом знаков u и v.
+    html: |
+      <p>Вырази сумму корней через их модули с учётом знаков <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>.</p>
+explanation:
+  text: |
+    Так как u < 0 и v > 0, то u = −|u| и v = |v|:
+
+    u + v = |v| − |u|
+
+    По теореме Виета:
+
+    u + v = −b/a = −17/6
+
+    |u| − |v| = −(u + v) = 17/6
+
+    Разность положительна, поэтому модуль больше у корня u.
+
+    Ответ: Д. У корня u больше на 17/6.
+
+    Проверка: D = 17² − 4 · 6 · (−3) = 289 + 72 = 361, по формуле корней u = (−17 − √361)/12 = (−17 − 19)/12 = −3, v = (−17 + 19)/12 = 1/6; |u| − |v| = 3 − 1/6 = 17/6.
+  html: |
+    <p>Так как <math><semantics><mrow><mi>u</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">u&lt;0</annotation></semantics></math> и <math><semantics><mrow><mi>v</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v&gt;0</annotation></semantics></math>, то <math><semantics><mrow><mi>u</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>u</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">u=-\lvert u\rvert</annotation></semantics></math> и <math><semantics><mrow><mi>v</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">v=\lvert v\rvert</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>u</mi><mo>+</mo><mi>v</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>u</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow></mrow><annotation encoding="application/x-tex">u+v=\lvert v\rvert-\lvert u\rvert</annotation></semantics></math></p>
+    <p>По теореме Виета:</p>
+    <p><math><semantics><mrow><mi>u</mi><mo>+</mo><mi>v</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mi>a</mi></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>17</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">u+v=-\dfrac{b}{a}=-\dfrac{17}{6}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>u</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>u</mi><mo>+</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>17</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\lvert u\rvert-\lvert v\rvert=-(u+v)=\dfrac{17}{6}</annotation></semantics></math></p>
+    <p>Разность положительна, поэтому модуль больше у корня <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>.</p>
+    <p>Ответ: Д. У корня <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> больше на <math><semantics><mfrac><mn>17</mn><mn>6</mn></mfrac><annotation encoding="application/x-tex">\frac{17}{6}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>17</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>289</mn><mo>+</mo><mn>72</mn><mo>=</mo><mn>361</mn></mrow><annotation encoding="application/x-tex">D=17^2-4\cdot6\cdot(-3)=289+72=361</annotation></semantics></math>, по формуле корней <math><semantics><mrow><mi>u</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>17</mn><mo>−</mo><msqrt><mn>361</mn></msqrt></mrow><mn>12</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>17</mn><mo>−</mo><mn>19</mn></mrow><mn>12</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">u=\dfrac{-17-\sqrt{361}}{12}=\dfrac{-17-19}{12}=-3</annotation></semantics></math>, <math><semantics><mrow><mi>v</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>17</mn><mo>+</mo><mn>19</mn></mrow><mn>12</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">v=\dfrac{-17+19}{12}=\dfrac{1}{6}</annotation></semantics></math>; <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>u</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">|</mo><mi>v</mi><mo fence="true" form="postfix" stretchy="false">|</mo></mrow><mo>=</mo><mn>3</mn><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>17</mn><mn>6</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\lvert u\rvert-\lvert v\rvert=3-\dfrac{1}{6}=\dfrac{17}{6}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 70
+  extra:
+    topic: quadratic-equations
+    lesson: vieta
+    type: compare-root-moduli

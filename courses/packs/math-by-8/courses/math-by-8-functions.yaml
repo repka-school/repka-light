@@ -1,0 +1,148 @@
+title: Функции y = k/x, y = x³, y = |x|, y = √x
+description: Гипербола, кубическая парабола, графики модуля и корня.
+cover:
+  file: images/cover-math-by-8-functions.png
+  origin: Сгенерировано OpenAI ImageGen для Repka
+tags:
+  topic:
+  - math
+  grade:
+  - '8'
+modules:
+- slug: linear-fn
+  title: Линейные и пропорциональные зависимости
+  lessons:
+  - slug: inverse-proportion-graph
+    title: Функция y = k/x и гипербола
+    tasks:
+    - functions/inverse-proportion-graph/theory
+    - functions/inverse-proportion-graph/01
+    - functions/inverse-proportion-graph/02
+    - functions/inverse-proportion-graph/03
+    - functions/inverse-proportion-graph/04
+    - functions/inverse-proportion-graph/05
+    - functions/inverse-proportion-graph/06
+    - functions/inverse-proportion-graph/07
+    - functions/inverse-proportion-graph/08
+    - functions/inverse-proportion-graph/09
+    - functions/inverse-proportion-graph/theory-coefficient
+    - functions/inverse-proportion-graph/10
+    - functions/inverse-proportion-graph/11
+    - functions/inverse-proportion-graph/12
+    - functions/inverse-proportion-graph/13
+    - functions/inverse-proportion-graph/14
+    - functions/inverse-proportion-graph/15
+    - functions/inverse-proportion-graph/16
+  - slug: inverse-proportion-graph-2
+    title: Свойства функции y = k/x
+    tasks:
+    - functions/inverse-proportion-graph-2/theory
+    - functions/inverse-proportion-graph-2/01
+    - functions/inverse-proportion-graph-2/02
+    - functions/inverse-proportion-graph-2/03
+    - functions/inverse-proportion-graph-2/04
+    - functions/inverse-proportion-graph-2/05
+    - functions/inverse-proportion-graph-2/06
+    - functions/inverse-proportion-graph-2/07
+    - functions/inverse-proportion-graph-2/08
+    - functions/inverse-proportion-graph-2/theory-line
+    - functions/inverse-proportion-graph-2/09
+    - functions/inverse-proportion-graph-2/10
+    - functions/inverse-proportion-graph-2/11
+    - functions/inverse-proportion-graph-2/12
+    - functions/inverse-proportion-graph-2/13
+    - functions/inverse-proportion-graph-2/14
+    - functions/inverse-proportion-graph-2/15
+    - functions/inverse-proportion-graph-2/16
+- slug: power-fn
+  title: Степенные функции и график модуля
+  lessons:
+  - slug: cube
+    title: Функция y = x³
+    tasks:
+    - functions/cube/theory
+    - functions/cube/01
+    - functions/cube/02
+    - functions/cube/03
+    - functions/cube/04
+    - functions/cube/05
+    - functions/cube/06
+    - functions/cube/07
+    - functions/cube/theory-properties
+    - functions/cube/08
+    - functions/cube/09
+    - functions/cube/10
+    - functions/cube/11
+    - functions/cube/12
+    - functions/cube/13
+    - functions/cube/14
+    - functions/cube/15
+    - functions/cube/16
+  - slug: square-root-function
+    title: График квадратного корня
+    tasks:
+    - functions/square-root-function/theory
+    - functions/square-root-function/01
+    - functions/square-root-function/02
+    - functions/square-root-function/03
+    - functions/square-root-function/04
+    - functions/square-root-function/05
+    - functions/square-root-function/06
+    - functions/square-root-function/07
+    - functions/square-root-function/theory-read
+    - functions/square-root-function/08
+    - functions/square-root-function/09
+    - functions/square-root-function/10
+    - functions/square-root-function/11
+    - functions/square-root-function/12
+    - functions/square-root-function/13
+  - slug: square-root-function-2
+    title: Сравнение корней и пересечение графиков
+    tasks:
+    - functions/square-root-function-2/theory
+    - functions/square-root-function-2/01
+    - functions/square-root-function-2/02
+    - functions/square-root-function-2/03
+    - functions/square-root-function-2/04
+    - functions/square-root-function-2/05
+    - functions/square-root-function-2/06
+    - functions/square-root-function-2/07
+    - functions/square-root-function-2/theory-intersections
+    - functions/square-root-function-2/08
+    - functions/square-root-function-2/09
+    - functions/square-root-function-2/10
+    - functions/square-root-function-2/11
+    - functions/square-root-function-2/12
+    - functions/square-root-function-2/13
+    - functions/square-root-function-2/14
+  - slug: absolute-graph
+    title: График модуля и значения функции
+    tasks:
+    - functions/absolute-graph/theory
+    - functions/absolute-graph/01
+    - functions/absolute-graph/02
+    - functions/absolute-graph/03
+    - functions/absolute-graph/04
+    - functions/absolute-graph/05
+    - functions/absolute-graph/06
+    - functions/absolute-graph/theory-values
+    - functions/absolute-graph/07
+    - functions/absolute-graph/08
+    - functions/absolute-graph/09
+    - functions/absolute-graph/10
+    - functions/absolute-graph/11
+  - slug: absolute-graph-2
+    title: Симметрия графика модуля и пересечения
+    tasks:
+    - functions/absolute-graph-2/theory
+    - functions/absolute-graph-2/01
+    - functions/absolute-graph-2/02
+    - functions/absolute-graph-2/03
+    - functions/absolute-graph-2/04
+    - functions/absolute-graph-2/05
+    - functions/absolute-graph-2/theory-graphs
+    - functions/absolute-graph-2/06
+    - functions/absolute-graph-2/07
+    - functions/absolute-graph-2/08
+    - functions/absolute-graph-2/09
+    - functions/absolute-graph-2/10

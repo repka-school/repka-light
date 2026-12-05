@@ -1,0 +1,100 @@
+status: active
+question:
+  text: |
+    Какое утверждение о числе общих точек параболы y = 2 − 0,5(x − 7)² с осью Ox верно?
+  html: |
+    <p>Какое утверждение о числе общих точек параболы <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><mo>−</mo><mn>0,5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=2-0{,}5(x-7)^2</annotation></semantics></math> с осью <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Ни одной: ветви вверх, вершина выше оси Ox
+    - id: 2
+      text: >-
+        Одна: вершина лежит на оси Ox
+    - id: 3
+      text: >-
+        Две: ветви вниз, вершина выше оси Ox
+      correct: true
+    - id: 4
+      text: >-
+        Ни одной: ветви вниз, вершина ниже оси Ox
+    - id: 5
+      text: >-
+        Две: ветви вверх, вершина ниже оси Ox
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-properties
+learning:
+  hint:
+    text: >-
+      Переставь слагаемые так, чтобы формула выглядела как запись параболы с двумя сдвигами. Потом выясни, куда направлены ветви и по какую сторону от оси Ox лежит вершина.
+explanation:
+  text: |
+    Переставим слагаемые, чтобы получить запись y = a(x − m)² + n:
+
+    y = −0,5(x − 7)² + 2
+
+    a = −0,5, m = 7, n = 2
+
+    Так как a = −0,5 < 0, ветви параболы направлены вниз.
+
+    Вершина — точка (7; 2). Она лежит выше оси Ox, так как 2 > 0.
+
+    Ветви идут от вершины вниз и опускаются ниже оси Ox. Например, при x = 11:
+
+    y = 2 − 0,5 · (11 − 7)² =
+
+    = 2 − 0,5 · 16 = 2 − 8 = −6
+
+    Парабола симметрична относительно прямой x = 7, поэтому при x = 3 значение тоже равно −6.
+
+    Каждая ветвь идёт от вершины, которая выше оси Ox, к точкам ниже этой оси. Поэтому каждая ветвь пересекает ось Ox один раз: правая — правее прямой x = 7, левая — левее неё.
+
+    Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Парабола с ветвями вниз, вершина (7; 2) выделена цветом и подписана, через неё проведена пунктирная ось симметрии. Две точки, где ветви пересекают ось x, отмечены пустыми кружками.
+
+    Ответ: В. Две: ветви вниз, вершина выше оси Ox.
+
+    Ошибки в других вариантах.
+
+    А: ветви направлены вниз, потому что коэффициент при (x − 7)² равен −0,5. Число 2 стоит в формуле первым, но это ордината вершины, а не коэффициент a.
+
+    Б: вершина лежит на оси Ox, только когда n = 0. Здесь n = 2: число 2 в начале формулы — тоже слагаемое, его нельзя пропустить.
+
+    Г: ветви направлены вниз верно, но ордината вершины n = 2 > 0, и вершина лежит выше оси Ox, а не ниже.
+
+    Д: число точек названо верно, но причина неверна: ветви направлены вниз, так как a = −0,5 < 0, а вершина (7; 2) лежит выше оси Ox.
+  html: |
+    <p>Переставим слагаемые, чтобы получить запись <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mi>m</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">y=a(x-m)^2+n</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=-0{,}5(x-7)^2+2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo separator="true">,</mo><mtext> </mtext><mi>m</mi><mo>=</mo><mn>7</mn><mo separator="true">,</mo><mtext> </mtext><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">a=-0{,}5,\ m=7,\ n=2</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=-0{,}5&lt;0</annotation></semantics></math>, ветви параболы направлены вниз.</p>
+    <p>Вершина — точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo separator="true">;</mo><mtext> </mtext><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(7;\ 2)</annotation></semantics></math>. Она лежит выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>, так как <math><semantics><mrow><mn>2</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2&gt;0</annotation></semantics></math>.</p>
+    <p>Ветви идут от вершины вниз и опускаются ниже оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>. Например, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=11</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><mo>−</mo><mn>0,5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">y=2-0{,}5\cdot(11-7)^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>−</mo><mn>0,5</mn><mo>⋅</mo><mn>16</mn><mo>=</mo><mn>2</mn><mo>−</mo><mn>8</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">=2-0{,}5\cdot16=2-8=-6</annotation></semantics></math></p>
+    <p>Парабола симметрична относительно прямой <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math>, поэтому при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> значение тоже равно <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math>.</p>
+    <p>Каждая ветвь идёт от вершины, которая выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>, к точкам ниже этой оси. Поэтому каждая ветвь пересекает ось <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> один раз: правая — правее прямой <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x=7</annotation></semantics></math>, левая — левее неё.</p>
+    <p><img src="images/shifts-15-solution.png" alt="Клетчатая координатная плоскость, клетка — единица, подписаны отметки 1 на обеих осях. Парабола с ветвями вниз, вершина (7; 2) выделена цветом и подписана, через неё проведена пунктирная ось симметрии. Две точки, где ветви пересекают ось x, отмечены пустыми кружками."></p>
+    <p>Ответ: В. Две: ветви вниз, вершина выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: ветви направлены вниз, потому что коэффициент при <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(x-7)^2</annotation></semantics></math> равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">-0{,}5</annotation></semantics></math>. Число 2 стоит в формуле первым, но это ордината вершины, а не коэффициент <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p>Б: вершина лежит на оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>, только когда <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n=0</annotation></semantics></math>. Здесь <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n=2</annotation></semantics></math>: число 2 в начале формулы — тоже слагаемое, его нельзя пропустить.</p>
+    <p>Г: ветви направлены вниз верно, но ордината вершины <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n=2&gt;0</annotation></semantics></math>, и вершина лежит выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>, а не ниже.</p>
+    <p>Д: число точек названо верно, но причина неверна: ветви направлены вниз, так как <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=-0{,}5&lt;0</annotation></semantics></math>, а вершина <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mo separator="true">;</mo><mtext> </mtext><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(7;\ 2)</annotation></semantics></math> лежит выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>.</p>
+  images:
+    - file: images/shifts-15-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 30
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'shifts'
+    type: 'shift-zeros-count'

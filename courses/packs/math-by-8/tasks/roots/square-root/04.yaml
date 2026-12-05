@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Какое утверждение верно?
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        Число −15 — квадратный корень из 225.
+      correct: true
+    - id: 2
+      text: >-
+        Число 0,3 — квадратный корень из 0,9.
+    - id: 3
+      text: >-
+        Число −30 — квадратный корень из −900.
+    - id: 4
+      text: >-
+        Число 45 — квадратный корень из 90.
+    - id: 5
+      text: >-
+        Число 400 — квадратный корень из 20.
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Число b — квадратный корень из a, если b² = a. Возведи в квадрат первое число каждого утверждения и сравни со вторым.
+    html: |
+      <p>Число <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> — квадратный корень из <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, если <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>. Возведи в квадрат первое число каждого утверждения и сравни со вторым.</p>
+explanation:
+  text: |
+    По определению число b — квадратный корень из числа a, если b² = a. Поэтому каждое утверждение проверим возведением в квадрат.
+
+    Произведение двух отрицательных чисел положительно:
+
+    (−15)² = (−15) · (−15) = 225
+
+    Значит, −15 — квадратный корень из 225.
+
+    Ответ: А. Число −15 — квадратный корень из 225.
+
+    Ошибки в других вариантах.
+
+    Б: 0,3² = 0,09, а не 0,9. В квадрате десятичной дроби знаков после запятой вдвое больше, чем в самом числе.
+
+    В: (−30)² = 900, а не −900. Квадрат любого числа не меньше нуля, поэтому у отрицательного числа −900 квадратных корней нет.
+
+    Г: 45 — половина числа 90, а не корень: 45² = 2025, а не 90.
+
+    Д: здесь корень и квадрат поменяли местами. Число 400 — квадрат числа 20, а квадратный корень из 20 — число, квадрат которого равен 20; 400² = 160 000, а не 20.
+  html: |
+    <p>По определению число <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> — квадратный корень из числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, если <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>. Поэтому каждое утверждение проверим возведением в квадрат.</p>
+    <p>Произведение двух отрицательных чисел положительно:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">(-15)^2=(-15)\cdot(-15)=225</annotation></semantics></math></p>
+    <p>Значит, <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-15</annotation></semantics></math> — квадратный корень из 225.</p>
+    <p>Ответ: А. Число −15 — квадратный корень из 225.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: <math><semantics><mrow><msup><mn>0,3</mn><mn>2</mn></msup><mo>=</mo><mn>0,09</mn></mrow><annotation encoding="application/x-tex">0{,}3^2=0{,}09</annotation></semantics></math>, а не 0,9. В квадрате десятичной дроби знаков после запятой вдвое больше, чем в самом числе.</p>
+    <p>В: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>30</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">(-30)^2=900</annotation></semantics></math>, а не <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">-900</annotation></semantics></math>. Квадрат любого числа не меньше нуля, поэтому у отрицательного числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">-900</annotation></semantics></math> квадратных корней нет.</p>
+    <p>Г: 45 — половина числа 90, а не корень: <math><semantics><mrow><msup><mn>45</mn><mn>2</mn></msup><mo>=</mo><mn>2025</mn></mrow><annotation encoding="application/x-tex">45^2=2025</annotation></semantics></math>, а не 90.</p>
+    <p>Д: здесь корень и квадрат поменяли местами. Число 400 — квадрат числа 20, а квадратный корень из 20 — число, квадрат которого равен 20; <math><semantics><mrow><msup><mn>400</mn><mn>2</mn></msup><mo>=</mo><mn>160</mn><mspace width="0.1667em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">400^2=160\,000</annotation></semantics></math>, а не 20.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 4
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+    type: 'root-word-claims'

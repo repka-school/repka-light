@@ -1,0 +1,58 @@
+status: active
+question:
+  text: |
+    Ветви параболы направлены вверх, её ось симметрии — прямая x = −5. Найди наибольший промежуток убывания функции.
+  html: |
+    <p>Ветви параболы направлены вверх, её ось симметрии — прямая <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math>. Найди наибольший промежуток убывания функции.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[−5; +∞)'
+  - id: 2
+    text: (−∞; 5]
+  - id: 3
+    text: (−∞; −5]
+    correct: true
+  - id: 4
+    text: '[5; +∞)'
+  - id: 5
+    text: (−∞; 0]
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:general-form-2:theory
+  - math-by-8:quadratic-function:monotonic-sign:theory
+  hint:
+    text: Мысленно пройди по левой ветви к вершине, затем по правой от вершины.
+explanation:
+  text: |
+    Ось проходит через вершину, поэтому абсцисса вершины равна −5.
+
+    Если идти слева направо, график опускается до вершины, а затем поднимается. Промежуток убывания включает все аргументы левее −5 и само число −5.
+
+    Схема изменения. Аргумент растёт слева направо. До отметки −5 жирная стрелка направлена вниз, после этой отметки стрелка направлена вверх.
+
+    Ответ: В. (−∞; −5].
+  html: |
+    <p>Ось проходит через вершину, поэтому абсцисса вершины равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math>.</p>
+    <p>Если идти слева направо, график опускается до вершины, а затем поднимается. Промежуток убывания включает все аргументы левее <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> и само число <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math>.</p>
+    <p><img src="images/monotonic-sign-05-solution.png" alt="Схема изменения. Аргумент растёт слева направо. До отметки −5 жирная стрелка направлена вниз, после этой отметки стрелка направлена вверх."></p>
+    <p><strong>Ответ:</strong> В. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;-5]</annotation></semantics></math>.</p>
+  images:
+  - file: images/monotonic-sign-05-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: monotonicity-from-axis
+  number: 100

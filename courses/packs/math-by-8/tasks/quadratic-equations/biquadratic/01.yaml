@@ -1,0 +1,72 @@
+status: active
+question:
+  text: |
+    Выбери все биквадратные уравнения.
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        15 − 8x² + 6x⁴ = 0
+      correct: true
+    - id: 2
+      text: >-
+        0 · x⁴ + 8x² − 15 = 0
+    - id: 3
+      text: >-
+        12 − 7x⁴ = 0
+      correct: true
+    - id: 4
+      text: >-
+        8x⁴ − 15x + 6 = 0
+    - id: 5
+      text: >-
+        7x⁶ − 12x⁴ + 8x² = 0
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: reducible-to-quadratic
+learning:
+  theory:
+    - math-by-8:quadratic-equations:biquadratic:theory
+  hint:
+    text: >-
+      Посмотри, какие степени x останутся после удаления слагаемых с нулевыми коэффициентами.
+    html: |
+      <p>Посмотри, какие степени <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> останутся после удаления слагаемых с нулевыми коэффициентами.</p>
+explanation:
+  text: |
+    Биквадратное уравнение — это уравнение ax⁴ + bx² + c = 0, где a ≠ 0: старшая степень равна четырём, кроме члена с x⁴ могут быть только член с x² и свободный член.
+
+    В уравнении 15 − 8x² + 6x⁴ = 0 старший член 6x⁴ стоит последним. Другие слагаемые — член второй степени и число, поэтому уравнение биквадратное.
+
+    Уравнение 12 − 7x⁴ = 0 тоже биквадратное: коэффициент при x⁴ равен −7, а члена с x² нет, то есть b = 0.
+
+    Ответ: А, В. 15 − 8x² + 6x⁴ = 0 и 12 − 7x⁴ = 0.
+
+    Ошибки в других вариантах.
+
+    Б: произведение 0 · x⁴ равно нулю при любом x, поэтому остаётся уравнение второй степени 8x² − 15 = 0.
+
+    Г: в уравнении есть член −15x первой степени, поэтому оно не биквадратное.
+
+    Д: все степени чётные, но степень старшего члена 7x⁶ равна шести.
+  html: |
+    <p>Биквадратное уравнение — это уравнение <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mi>b</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^4+bx^2+c=0</annotation></semantics></math>, где <math><semantics><mrow><mi>a</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ne0</annotation></semantics></math>: старшая степень равна четырём, кроме члена с <math><semantics><msup><mi>x</mi><mn>4</mn></msup><annotation encoding="application/x-tex">x^4</annotation></semantics></math> могут быть только член с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> и свободный член.</p>
+    <p>В уравнении <math><semantics><mrow><mn>15</mn><mo>−</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">15-8x^2+6x^4=0</annotation></semantics></math> старший член <math><semantics><mrow><mn>6</mn><msup><mi>x</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">6x^4</annotation></semantics></math> стоит последним. Другие слагаемые — член второй степени и число, поэтому уравнение биквадратное.</p>
+    <p>Уравнение <math><semantics><mrow><mn>12</mn><mo>−</mo><mn>7</mn><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">12-7x^4=0</annotation></semantics></math> тоже биквадратное: коэффициент при <math><semantics><msup><mi>x</mi><mn>4</mn></msup><annotation encoding="application/x-tex">x^4</annotation></semantics></math> равен −7, а члена с <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> нет, то есть <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>.</p>
+    <p>Ответ: А, В. <math><semantics><mrow><mn>15</mn><mo>−</mo><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">15-8x^2+6x^4=0</annotation></semantics></math> и <math><semantics><mrow><mn>12</mn><mo>−</mo><mn>7</mn><msup><mi>x</mi><mn>4</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">12-7x^4=0</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: произведение <math><semantics><mrow><mn>0</mn><mo>⋅</mo><msup><mi>x</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">0\cdot x^4</annotation></semantics></math> равно нулю при любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, поэтому остаётся уравнение второй степени <math><semantics><mrow><mn>8</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>15</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">8x^2-15=0</annotation></semantics></math>.</p>
+    <p>Г: в уравнении есть член <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">-15x</annotation></semantics></math> первой степени, поэтому оно не биквадратное.</p>
+    <p>Д: все степени чётные, но степень старшего члена <math><semantics><mrow><mn>7</mn><msup><mi>x</mi><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">7x^6</annotation></semantics></math> равна шести.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 94
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'biquadratic'
+    type: 'recognize-biquadratic'

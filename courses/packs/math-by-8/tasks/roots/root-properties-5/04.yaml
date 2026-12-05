@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(8,1 · 10⁻⁵).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mn>8,1</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{8{,}1\cdot10^{-5}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        0,0009
+    - id: 2
+      text: >-
+        0,081
+    - id: 3
+      text: >-
+        0,09
+    - id: 4
+      text: >-
+        0,009
+      correct: true
+    - id: 5
+      text: >-
+        0,000009
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: standard-form
+learning:
+  hint:
+    text: >-
+      Перенеси множитель 10 к десятичной дроби так, чтобы под корнем стояло число-квадрат, а показатель степени десяти стал чётным.
+explanation:
+  text: |
+    Показатель −5 нечётный. Перенесём один множитель 10 к дроби: 8,1 · 10 = 81.
+
+    8,1 · 10⁻⁵ = 8,1 · 10 · 10⁻⁶ =
+
+    = 81 · 10⁻⁶
+
+    Показатель −6 чётный: 10⁻⁶ = (10⁻³)². Корень из произведения равен произведению корней:
+
+    √(8,1 · 10⁻⁵) = √(81 · 10⁻⁶) =
+
+    = √81 · √((10⁻³)²) =
+
+    = 9 · 10⁻³ = 0,009
+
+    Ответ: Г. 0,009.
+  html: |
+    <p>Показатель −5 нечётный. Перенесём один множитель 10 к дроби: <math><semantics><mrow><mn>8,1</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">8{,}1\cdot10=81</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mn>8,1</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></msup><mo>=</mo><mn>8,1</mn><mo>⋅</mo><mn>10</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">8{,}1\cdot10^{-5}=8{,}1\cdot10\cdot10^{-6}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>81</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></msup></mrow><annotation encoding="application/x-tex">=81\cdot10^{-6}</annotation></semantics></math></p>
+    <p>Показатель −6 чётный: <math><semantics><mrow><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">10^{-6}=(10^{-3})^2</annotation></semantics></math>. Корень из произведения равен произведению корней:</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>8,1</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn></mrow></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>81</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>6</mn></mrow></msup></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{8{,}1\cdot10^{-5}}=\sqrt{81\cdot10^{-6}}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>81</mn></msqrt><mo>⋅</mo><msqrt><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{81}\cdot\sqrt{(10^{-3})^2}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>⋅</mo><msup><mn>10</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn></mrow></msup><mo>=</mo><mn>0,009</mn></mrow><annotation encoding="application/x-tex">=9\cdot10^{-3}=0{,}009</annotation></semantics></math></p>
+    <p>Ответ: Г. 0,009.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 113
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties-5'
+    type: 'root-powers-of-ten'

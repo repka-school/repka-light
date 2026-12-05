@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Найди значение функции y = 2x² + 7x − 3 при x = −5.
+  html: |
+    <p>Найди значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y=2x^2+7x-3</annotation></semantics></math> при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        62
+    - id: 2
+      text: >-
+        −88
+    - id: 3
+      text: >-
+        −13
+    - id: 4
+      text: >-
+        82
+    - id: 5
+      text: >-
+        12
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form:theory
+  hint:
+    text: >-
+      Подставь аргумент в формулу, отрицательное число — в скобках. Сначала возведи в квадрат, потом умножь на коэффициент.
+explanation:
+  text: |
+    Подставим x = −5 в формулу, отрицательное число — в скобках:
+
+    y = 2 · (−5)² + 7 · (−5) − 3 =
+
+    = 2 · 25 − 35 − 3 =
+
+    = 50 − 35 − 3 = 12
+
+    Ответ: Д. 12.
+  html: |
+    <p>Подставим <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math> в формулу, отрицательное число — в скобках:</p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>7</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y=2\cdot(-5)^2+7\cdot(-5)-3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>25</mn><mo>−</mo><mn>35</mn><mo>−</mo><mn>3</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=2\cdot25-35-3=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>50</mn><mo>−</mo><mn>35</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">=50-35-3=12</annotation></semantics></math></p>
+    <p>Ответ: Д. 12.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 36
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'general-form'
+    type: 'function-values'

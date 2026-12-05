@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Известно, что 2,8 < √8 < 2,9. Между какими соседними сотыми лежит √8?
+  html: |
+    <p>Известно, что <math><semantics><mrow><mn>2,8</mn><mo>&lt;</mo><msqrt><mn>8</mn></msqrt><mo>&lt;</mo><mn>2,9</mn></mrow><annotation encoding="application/x-tex">2{,}8&lt;\sqrt{8}&lt;2{,}9</annotation></semantics></math>. Между какими соседними сотыми лежит <math><semantics><msqrt><mn>8</mn></msqrt><annotation encoding="application/x-tex">\sqrt{8}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: 2,82 и 2,83
+    correct: true
+  - id: 2
+    text: 2,80 и 2,81
+  - id: 3
+    text: 2,84 и 2,85
+  - id: 4
+    text: 2,83 и 2,84
+  - id: 5
+    text: 2,88 и 2,89
+explanation:
+  text: |
+    Начнём с середины данного промежутка: 2,85² = 8,1225. Корень меньше 2,85, поэтому проверим сотые левее.
+
+    2,83² = 8,0089
+
+    2,82² = 7,9524
+
+    7,9524 < 8 < 8,0089
+
+    2,82 < √8 < 2,83
+
+    Ответ: А. 2,82 и 2,83.
+  html: |
+    <p>Начнём с середины данного промежутка: <math><semantics><mrow><msup><mn>2,85</mn><mn>2</mn></msup><mo>=</mo><mn>8,1225</mn></mrow><annotation encoding="application/x-tex">2{,}85^2=8{,}1225</annotation></semantics></math>. Корень меньше <math><semantics><mn>2,85</mn><annotation encoding="application/x-tex">2{,}85</annotation></semantics></math>, поэтому проверим сотые левее.</p>
+    <p><math><semantics><mrow><msup><mn>2,83</mn><mn>2</mn></msup><mo>=</mo><mn>8,0089</mn></mrow><annotation encoding="application/x-tex">2{,}83^2=8{,}0089</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mn>2,82</mn><mn>2</mn></msup><mo>=</mo><mn>7,9524</mn></mrow><annotation encoding="application/x-tex">2{,}82^2=7{,}9524</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>7,9524</mn><mo>&lt;</mo><mn>8</mn><mo>&lt;</mo><mn>8,0089</mn></mrow><annotation encoding="application/x-tex">7{,}9524&lt;8&lt;8{,}0089</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2,82</mn><mo>&lt;</mo><msqrt><mn>8</mn></msqrt><mo>&lt;</mo><mn>2,83</mn></mrow><annotation encoding="application/x-tex">2{,}82&lt;\sqrt{8}&lt;2{,}83</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mn>2,82</mn><annotation encoding="application/x-tex">2{,}82</annotation></semantics></math> и <math><semantics><mn>2,83</mn><annotation encoding="application/x-tex">2{,}83</annotation></semantics></math>.</p>
+difficulty: medium
+points: 2
+classification:
+- subject: math
+  concept: square-roots
+- subject: math
+  concept: real-numbers
+learning:
+  theory:
+  - math-by-8:roots:irrational-numbers:theory-proof
+  hint:
+    text: Проверь квадрат числа в середине данного промежутка. По нему реши, в какой половине искать соседние сотые.
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: irrational-numbers
+    type: root-decimal-bracket
+  number: 211

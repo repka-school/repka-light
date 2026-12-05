@@ -1,0 +1,62 @@
+status: active
+question:
+  text: |
+    Парабола с отмеченной вершиной (−3; 2) раскрыта вверх. Пунктиром проведена горизонтальная прямая y = −1.
+
+    На рисунке изображены парабола y = f(x) и прямая y = −1. Сколько решений уравнения f(x) = −1?
+  html: |
+    <p><img src="images/graph-algorithm-2-01-question.png" alt="Парабола с отмеченной вершиной (−3; 2) раскрыта вверх. Пунктиром проведена горизонтальная прямая y = −1."></p>
+    <p>На рисунке изображены парабола <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=f(x)</annotation></semantics></math> и прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=-1</annotation></semantics></math>. Сколько решений уравнения <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">f(x)=-1</annotation></semantics></math>?</p>
+  images:
+  - file: images/graph-algorithm-2-01-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      1
+  - id: 2
+    text: >-
+      2
+  - id: 3
+    text: >-
+      0
+    correct: true
+  - id: 4
+    text: >-
+      3
+  - id: 5
+    text: >-
+      ∞
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:graph-algorithm-2:theory
+  hint:
+    text: Сравни высоту прямой с высотой вершины параболы.
+explanation:
+  text: |
+    Ветви направлены вверх. Ордината вершины равна 2, поэтому все точки параболы лежат на высоте 2 или выше.
+
+    Прямая проходит ниже вершины: −1 < 2. Ни одна точка параболы на эту прямую не попадает.
+
+    Ответ: В. 0.
+  html: |
+    <p>Ветви направлены вверх. Ордината вершины равна <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, поэтому все точки параболы лежат на высоте <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> или выше.</p>
+    <p>Прямая проходит ниже вершины: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-1&lt;2</annotation></semantics></math>. Ни одна точка параболы на эту прямую не попадает.</p>
+    <p><strong>Ответ:</strong> В. <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 74
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm-2
+    type: level-roots-count

@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Входит ли число 12 в пересечение промежутков [7; 18] и (12; 19]? Выбери верное объяснение.
+  html: '<p>Входит ли число <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> в пересечение промежутков <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>7</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>18</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[7;\,18]</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>12</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>19</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(12;\,19]</annotation></semantics></math>? Выбери верное объяснение.</p>
+
+    '
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: Входит, потому что достаточно первого промежутка
+  - id: 2
+    text: Не входит, потому что лежит вне первого промежутка
+  - id: 3
+    text: Входит, потому что принадлежит обоим промежуткам
+  - id: 4
+    text: Не входит, потому что второй промежуток открыт слева
+    correct: true
+  - id: 5
+    text: Не входит, потому что у этих промежутков нет общих чисел
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Проверь, что означает скобка у числа, совпадающего с границей.
+  theory:
+  - math-by-8:roots:interval-operations:theory
+explanation:
+  text: |
+    Число 12 лежит внутри отрезка: 7 < 12 < 18.
+
+    Во втором промежутке нужны числа строго больше 12. Чтобы число вошло в пересечение, оно должно принадлежать обоим промежуткам.
+
+    Ответ: Г. Не входит, потому что второй промежуток открыт слева.
+
+    Ошибки в других вариантах.
+
+    А: принадлежности одному промежутку недостаточно.
+
+    Б: 12 находится между концами первого промежутка.
+
+    В: круглая скобка у 12 исключает это число из второго промежутка.
+
+    Д: у промежутков есть общие числа, например 13.
+  html: '<p>Число <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> лежит внутри отрезка: <math><semantics><mrow><mn>7</mn><mo>&lt;</mo><mn>12</mn><mo>&lt;</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">7&lt;12&lt;18</annotation></semantics></math>.</p>
+
+    <p>Во втором промежутке нужны числа строго больше <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math>. Чтобы число вошло в пересечение, оно должно принадлежать обоим промежуткам.</p>
+
+    <p>Ответ: Г. Не входит, потому что второй промежуток открыт слева.</p>
+
+    <p>Ошибки в других вариантах.</p>
+
+    <p>А: принадлежности одному промежутку недостаточно.</p>
+
+    <p>Б: <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> находится между концами первого промежутка.</p>
+
+    <p>В: круглая скобка у <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> исключает это число из второго промежутка.</p>
+
+    <p>Д: у промежутков есть общие числа, например <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
+
+    '
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: number-in-combination
+  number: 257

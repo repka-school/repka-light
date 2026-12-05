@@ -1,0 +1,73 @@
+status: active
+question:
+  text: |
+    Выбери все верные утверждения о числе корней неполного квадратного уравнения ax² + bx + c = 0 при a ≠ 0.
+  html: |
+    <p>Выбери все верные утверждения о числе корней неполного квадратного уравнения <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math> при <math><semantics><mrow><mi>a</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\ne0</annotation></semantics></math>.</p>
+answer:
+  kind: multi
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        При b = 0 и c < 0 всегда два корня.
+    - id: 2
+      text: >-
+        При b = c = 0 корень один.
+      correct: true
+    - id: 3
+      text: >-
+        При c = 0 корней может не быть.
+    - id: 4
+      text: >-
+        При b = 0 и ac > 0 корней нет.
+      correct: true
+    - id: 5
+      text: >-
+        При c = 0 и b ≠ 0 корня два.
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:incomplete:theory-roots
+  hint:
+    text: >-
+      Для каждого набора условий выпиши уравнение, опустив слагаемые с нулевыми коэффициентами.
+explanation:
+  text: |
+    Когда b = c = 0, остаётся ax² = 0. Разделим обе части на a: x² = 0. Поэтому корень только один, x = 0.
+
+    Когда b = 0, разделим обе части ax² + c = 0 на a: x² = −c/a. Если ac > 0, то a и c одного знака, поэтому −c/a < 0. Квадрат не может равняться отрицательному числу.
+
+    Когда c = 0, вынесем x за скобки: x(ax + b) = 0. Первый множитель равен нулю при x = 0.
+
+    Второй множитель равен нулю, когда ax + b = 0, то есть при x = −b/a. При b ≠ 0 это число отлично от нуля, поэтому корня два.
+
+    Ответ: Б, Г, Д. При b = c = 0 корень один. При b = 0 и ac > 0 корней нет. При c = 0 и b ≠ 0 корня два.
+
+    Ошибки в других вариантах.
+
+    А: возьмём a = −17, b = 0, c = −29. При любом x слагаемое −17x² ≤ 0, поэтому −17x² − 29 ≤ −29, и левая часть в ноль не обращается.
+
+    В: при c = 0 подстановка x = 0 обращает левую часть в ноль при любых a и b. Значит, хотя бы один корень есть.
+  html: |
+    <p>Когда <math><semantics><mrow><mi>b</mi><mo>=</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=c=0</annotation></semantics></math>, остаётся <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2=0</annotation></semantics></math>. Разделим обе части на <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2=0</annotation></semantics></math>. Поэтому корень только один, <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>.</p>
+    <p>Когда <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>, разделим обе части <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+c=0</annotation></semantics></math> на <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mi>c</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">x^2=-\frac{c}{a}</annotation></semantics></math>. Если <math><semantics><mrow><mi>a</mi><mi>c</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ac&gt;0</annotation></semantics></math>, то <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> одного знака, поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mi>c</mi><mi>a</mi></mfrac><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-\frac{c}{a}&lt;0</annotation></semantics></math>. Квадрат не может равняться отрицательному числу.</p>
+    <p>Когда <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math>, вынесем <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> за скобки: <math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x(ax+b)=0</annotation></semantics></math>. Первый множитель равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>.</p>
+    <p>Второй множитель равен нулю, когда <math><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax+b=0</annotation></semantics></math>, то есть при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mi>b</mi><mi>a</mi></mfrac></mrow><annotation encoding="application/x-tex">x=-\frac{b}{a}</annotation></semantics></math>. При <math><semantics><mrow><mi>b</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ne0</annotation></semantics></math> это число отлично от нуля, поэтому корня два.</p>
+    <p>Ответ: Б, Г, Д. При <math><semantics><mrow><mi>b</mi><mo>=</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=c=0</annotation></semantics></math> корень один. При <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math> и <math><semantics><mrow><mi>a</mi><mi>c</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ac&gt;0</annotation></semantics></math> корней нет. При <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ne0</annotation></semantics></math> корня два.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: возьмём <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">a=-17</annotation></semantics></math>, <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>, <math><semantics><mrow><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">c=-29</annotation></semantics></math>. При любом <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> слагаемое <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn><msup><mi>x</mi><mn>2</mn></msup><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-17x^2\le0</annotation></semantics></math>, поэтому <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>17</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>29</mn><mo>≤</mo><mo form="prefix" stretchy="false">−</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">-17x^2-29\le-29</annotation></semantics></math>, и левая часть в ноль не обращается.</p>
+    <p>В: при <math><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math> подстановка <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> обращает левую часть в ноль при любых <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>. Значит, хотя бы один корень есть.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 12
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'incomplete'
+    type: 'possible-root-counts'

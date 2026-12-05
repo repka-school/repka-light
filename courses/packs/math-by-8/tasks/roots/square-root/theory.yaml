@@ -1,0 +1,52 @@
+kind: theory
+status: active
+question:
+  text: |
+    Задача. Какие числа при возведении в квадрат дают 64?
+
+    Подходит 8, так как 8² = 64. Подходит и −8, так как (−8)² = (−8) · (−8) = 64: произведение двух отрицательных чисел положительно. Квадраты противоположных чисел всегда равны, поэтому таких чисел два.
+
+    Определение. Квадратный корень из числа a — это число, квадрат которого равен a.
+
+    Например, 8 и −8 — квадратные корни из 64. Число 4/25 тоже имеет два квадратных корня: 2/5 и −2/5, так как (2/5)² = 4/25 и (−2/5)² = 4/25.
+
+    Сколько квадратных корней у числа:
+    • у положительного числа их два, и они противоположны;
+    • у нуля один, это 0: квадрат любого другого числа больше нуля;
+    • у отрицательного числа их нет: квадрат любого числа не меньше нуля, поэтому, например, у числа −7 квадратных корней нет.
+
+    Запомни: у положительного числа два квадратных корня, у нуля один, у отрицательного числа ни одного.
+
+    Чтобы найти все квадратные корни из числа a, нужно:
+    1) по знаку a определить, сколько у него корней;
+    2) если a > 0, подобрать положительное число b, у которого b² = a;
+    3) записать корни: −b и b.
+
+    Например, найдём квадратные корни из 12,25. 1) Число 12,25 положительное, поэтому корней два. 2) Так как 3,5² = 12,25, подходит b = 3,5. 3) Корни — это −3,5 и 3,5.
+
+    Проверка возведением в квадрат: 3,5 · 3,5 = 12,25 и (−3,5) · (−3,5) = 12,25.
+
+    Обрати внимание: у десятичной дроби следи за запятой. В квадрате знаков после запятой вдвое больше, чем в самом числе: 3,5 — один знак, 12,25 — два. Поэтому 0,35 не корень из 12,25: 0,35² = 0,1225.
+
+    Обрати внимание: у положительного числа корней два, поэтому назвать только положительный корень — ошибка.
+  html: |
+    <p>Задача. Какие числа при возведении в квадрат дают 64?</p>
+    <p>Подходит 8, так как <math><semantics><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">8^2=64</annotation></semantics></math>. Подходит и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math>, так как <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">(-8)^2=(-8)\cdot(-8)=64</annotation></semantics></math>: произведение двух отрицательных чисел положительно. Квадраты противоположных чисел всегда равны, поэтому таких чисел два.</p>
+    <p>Определение. Квадратный корень из числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> — это число, квадрат которого равен <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.</p>
+    <p>Например, 8 и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-8</annotation></semantics></math> — квадратные корни из 64. Число <math><semantics><mfrac><mn>4</mn><mn>25</mn></mfrac><annotation encoding="application/x-tex">\frac{4}{25}</annotation></semantics></math> тоже имеет два квадратных корня: <math><semantics><mfrac><mn>2</mn><mn>5</mn></mfrac><annotation encoding="application/x-tex">\frac{2}{5}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{2}{5}</annotation></semantics></math>, так как <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>4</mn><mn>25</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(\frac{2}{5}\right)^2=\frac{4}{25}</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mn>4</mn><mn>25</mn></mfrac></mrow><annotation encoding="application/x-tex">\left(-\frac{2}{5}\right)^2=\frac{4}{25}</annotation></semantics></math>.</p>
+    <p>Сколько квадратных корней у числа:<br>• у положительного числа их два, и они противоположны;<br>• у нуля один, это 0: квадрат любого другого числа больше нуля;<br>• у отрицательного числа их нет: квадрат любого числа не меньше нуля, поэтому, например, у числа <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">-7</annotation></semantics></math> квадратных корней нет.</p>
+    <p>Запомни: у положительного числа два квадратных корня, у нуля один, у отрицательного числа ни одного.</p>
+    <p>Чтобы найти все квадратные корни из числа <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, нужно:<br>1) по знаку <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> определить, сколько у него корней;<br>2) если <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>, подобрать положительное число <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, у которого <math><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">b^2=a</annotation></semantics></math>;<br>3) записать корни: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">-b</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.</p>
+    <p>Например, найдём квадратные корни из 12,25. 1) Число 12,25 положительное, поэтому корней два. 2) Так как <math><semantics><mrow><msup><mn>3,5</mn><mn>2</mn></msup><mo>=</mo><mn>12,25</mn></mrow><annotation encoding="application/x-tex">3{,}5^2=12{,}25</annotation></semantics></math>, подходит <math><semantics><mrow><mi>b</mi><mo>=</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">b=3{,}5</annotation></semantics></math>. 3) Корни — это <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">-3{,}5</annotation></semantics></math> и 3,5.</p>
+    <p>Проверка возведением в квадрат: <math><semantics><mrow><mn>3,5</mn><mo>⋅</mo><mn>3,5</mn><mo>=</mo><mn>12,25</mn></mrow><annotation encoding="application/x-tex">3{,}5\cdot3{,}5=12{,}25</annotation></semantics></math> и <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>12,25</mn></mrow><annotation encoding="application/x-tex">(-3{,}5)\cdot(-3{,}5)=12{,}25</annotation></semantics></math>.</p>
+    <p>Обрати внимание: у десятичной дроби следи за запятой. В квадрате знаков после запятой вдвое больше, чем в самом числе: 3,5 — один знак, 12,25 — два. Поэтому 0,35 не корень из 12,25: <math><semantics><mrow><msup><mn>0,35</mn><mn>2</mn></msup><mo>=</mo><mn>0,1225</mn></mrow><annotation encoding="application/x-tex">0{,}35^2=0{,}1225</annotation></semantics></math>.</p>
+    <p>Обрати внимание: у положительного числа корней два, поэтому назвать только положительный корень — ошибка.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  extra:
+    topic: 'roots'
+    lesson: 'square-root'
+learning:
+  title: Квадратный корень из числа
+  subject: math

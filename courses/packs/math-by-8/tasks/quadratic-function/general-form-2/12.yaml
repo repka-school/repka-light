@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Найди множество значений функции y = (11 − x)(x + 2).
+  html: |
+    <p>Найди множество значений функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=(11-x)(x+2)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[42,25; +∞)'
+  - id: 2
+    text: (−∞; 42,25]
+    correct: true
+  - id: 3
+    text: (−∞; 42,25)
+  - id: 4
+    text: (−∞; 4,5]
+  - id: 5
+    text: '[−2; 11]'
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: function-properties
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory-extremum
+  hint:
+    text: Найди нули по множителям. Подумай, как они расположены относительно оси симметрии.
+explanation:
+  text: |
+    Нули функции x₁ = −2 и x₂ = 11 лежат на одинаковом расстоянии от оси симметрии. Абсцисса вершины — их среднее арифметическое:
+
+    x₀ = (−2 + 11)/2 = 9/2 = 4,5
+
+    y₀ = (11 − 4,5)(4,5 + 2) =
+
+    = 6,5 · 6,5 = 42,25
+
+    Старший член произведения равен (−x) · x = −x², поэтому ветви направлены вниз. Функция принимает значение 42,25 и все меньшие значения.
+
+    Ответ: Б. (−∞; 42,25].
+  html: |
+    <p>Нули функции <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x_1=-2</annotation></semantics></math> и <math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x_2=11</annotation></semantics></math> лежат на одинаковом расстоянии от оси симметрии. Абсцисса вершины — их среднее арифметическое:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>2</mn><mo>+</mo><mn>11</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>4,5</mn></mrow><annotation encoding="application/x-tex">x_0=\dfrac{-2+11}{2}=\dfrac{9}{2}=4{,}5</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>4,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4,5</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">y_0=(11-4{,}5)(4{,}5+2)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>6,5</mn><mo>⋅</mo><mn>6,5</mn><mo>=</mo><mn>42,25</mn></mrow><annotation encoding="application/x-tex">=6{,}5\cdot6{,}5=42{,}25</annotation></semantics></math></p>
+    <p>Старший член произведения равен <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-x)\cdot x=-x^2</annotation></semantics></math>, поэтому ветви направлены вниз. Функция принимает значение <math><semantics><mn>42,25</mn><annotation encoding="application/x-tex">42{,}25</annotation></semantics></math> и все меньшие значения.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mn>42,25</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;42{,}25]</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  number: 57
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: domain-range

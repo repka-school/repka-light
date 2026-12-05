@@ -1,0 +1,86 @@
+status: active
+question:
+  text: |
+    При x = 6,5 и y = 6,3 сравни √(x² − y²) и x − y. Обоснуй ответ.
+  html: |
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>6,5</mn></mrow><annotation encoding="application/x-tex">x=6{,}5</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>6,3</mn></mrow><annotation encoding="application/x-tex">y=6{,}3</annotation></semantics></math> сравни <math><semantics><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{x^2-y^2}</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x-y</annotation></semantics></math>. Обоснуй ответ.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        корень равен разности, так как оба равны 0,2
+    - id: 2
+      text: >-
+        корень больше разности, так как корень равен 0,4
+    - id: 3
+      text: >-
+        корень меньше разности, так как корень равен 0,16
+    - id: 4
+      text: >-
+        корень больше разности, так как корень равен 1,6
+      correct: true
+    - id: 5
+      text: >-
+        корень больше разности, так как корень равен 2,56
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Найди значение каждого выражения отдельно и только потом сравни два числа.
+explanation:
+  text: |
+    Для первого выражения найдём квадраты x и y.
+
+    x² = 6,5² = 6,5 · 6,5 = 42,25
+
+    y² = 6,3² = 6,3 · 6,3 = 39,69
+
+    x² − y² = 42,25 − 39,69 = 2,56
+
+    √2,56 = 1,6, так как 1,6 ≥ 0 и 1,6² = 2,56.
+
+    x − y = 6,5 − 6,3 = 0,2
+
+    Так как 1,6 > 0,2, то √(x² − y²) > x − y.
+
+    Ответ: Г. Корень больше разности, так как корень равен 1,6.
+
+    Ошибки в других вариантах.
+
+    А: корень из разности квадратов приняли за разность чисел. Но 0,2² = 0,04, а под корнем 2,56.
+
+    Б: квадраты дробей посчитали по частям: 6² + 0,5² = 36,25 и 6² + 0,3² = 36,09. Тогда под корнем 0,16, а корень 0,4. Знак верный, но 6,5² = 42,25, а не 36,25.
+
+    В: ошибка в запятой: 0,16² = 0,0256, а под корнем 2,56.
+
+    Д: корень не извлекли: 2,56 — подкоренное число, а не значение корня.
+  html: |
+    <p>Для первого выражения найдём квадраты <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> и <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mn>6,5</mn><mn>2</mn></msup><mo>=</mo><mn>6,5</mn><mo>⋅</mo><mn>6,5</mn><mo>=</mo><mn>42,25</mn></mrow><annotation encoding="application/x-tex">x^2=6{,}5^2=6{,}5\cdot6{,}5=42{,}25</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><msup><mn>6,3</mn><mn>2</mn></msup><mo>=</mo><mn>6,3</mn><mo>⋅</mo><mn>6,3</mn><mo>=</mo><mn>39,69</mn></mrow><annotation encoding="application/x-tex">y^2=6{,}3^2=6{,}3\cdot6{,}3=39{,}69</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mn>42,25</mn><mo>−</mo><mn>39,69</mn><mo>=</mo><mn>2,56</mn></mrow><annotation encoding="application/x-tex">x^2-y^2=42{,}25-39{,}69=2{,}56</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>2,56</mn></msqrt><mo>=</mo><mn>1,6</mn></mrow><annotation encoding="application/x-tex">\sqrt{2{,}56}=1{,}6</annotation></semantics></math>, так как <math><semantics><mrow><mn>1,6</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1{,}6\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>1,6</mn><mn>2</mn></msup><mo>=</mo><mn>2,56</mn></mrow><annotation encoding="application/x-tex">1{,}6^2=2{,}56</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>x</mi><mo>−</mo><mi>y</mi><mo>=</mo><mn>6,5</mn><mo>−</mo><mn>6,3</mn><mo>=</mo><mn>0,2</mn></mrow><annotation encoding="application/x-tex">x-y=6{,}5-6{,}3=0{,}2</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>1,6</mn><mo>&gt;</mo><mn>0,2</mn></mrow><annotation encoding="application/x-tex">1{,}6&gt;0{,}2</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt><mo>&gt;</mo><mi>x</mi><mo>−</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">\sqrt{x^2-y^2}&gt;x-y</annotation></semantics></math>.</p>
+    <p>Ответ: Г. Корень больше разности, так как корень равен 1,6.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: корень из разности квадратов приняли за разность чисел. Но <math><semantics><mrow><msup><mn>0,2</mn><mn>2</mn></msup><mo>=</mo><mn>0,04</mn></mrow><annotation encoding="application/x-tex">0{,}2^2=0{,}04</annotation></semantics></math>, а под корнем <math><semantics><mn>2,56</mn><annotation encoding="application/x-tex">2{,}56</annotation></semantics></math>.</p>
+    <p>Б: квадраты дробей посчитали по частям: <math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>0,5</mn><mn>2</mn></msup><mo>=</mo><mn>36,25</mn></mrow><annotation encoding="application/x-tex">6^2+0{,}5^2=36{,}25</annotation></semantics></math> и <math><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>+</mo><msup><mn>0,3</mn><mn>2</mn></msup><mo>=</mo><mn>36,09</mn></mrow><annotation encoding="application/x-tex">6^2+0{,}3^2=36{,}09</annotation></semantics></math>. Тогда под корнем <math><semantics><mn>0,16</mn><annotation encoding="application/x-tex">0{,}16</annotation></semantics></math>, а корень <math><semantics><mn>0,4</mn><annotation encoding="application/x-tex">0{,}4</annotation></semantics></math>. Знак верный, но <math><semantics><mrow><msup><mn>6,5</mn><mn>2</mn></msup><mo>=</mo><mn>42,25</mn></mrow><annotation encoding="application/x-tex">6{,}5^2=42{,}25</annotation></semantics></math>, а не <math><semantics><mn>36,25</mn><annotation encoding="application/x-tex">36{,}25</annotation></semantics></math>.</p>
+    <p>В: ошибка в запятой: <math><semantics><mrow><msup><mn>0,16</mn><mn>2</mn></msup><mo>=</mo><mn>0,0256</mn></mrow><annotation encoding="application/x-tex">0{,}16^2=0{,}0256</annotation></semantics></math>, а под корнем <math><semantics><mn>2,56</mn><annotation encoding="application/x-tex">2{,}56</annotation></semantics></math>.</p>
+    <p>Д: корень не извлекли: <math><semantics><mn>2,56</mn><annotation encoding="application/x-tex">2{,}56</annotation></semantics></math> — подкоренное число, а не значение корня.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 50
+  extra:
+    topic: 'roots'
+    lesson: 'arithmetic-root-3'
+    type: 'compare-root-expr'

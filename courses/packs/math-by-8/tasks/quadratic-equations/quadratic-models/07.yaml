@@ -1,0 +1,79 @@
+status: active
+question:
+  text: |-
+    Квадрат положительного числа умножили на 4. Получили на 203 больше исходного числа. Какое число взяли?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      −7
+  - id: 2
+    text: >-
+      14,5
+  - id: 3
+    text: >-
+      7,125
+  - id: 4
+    text: >-
+      7,25
+    correct: true
+  - id: 5
+    text: >-
+      −7,25
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models:theory
+  hint:
+    text: Обозначь исходное число буквой и запиши, что получится после каждого действия.
+explanation:
+  text: |
+    Пусть взяли число x. Его квадрат, умноженный на 4, равен 4x².
+
+    По условию 4x² на 203 больше x:
+
+    4x² − x = 203
+
+    4x² − x − 203 = 0
+
+    D = (−1)² − 4 · 4 · (−203) =
+
+    = 1 + 3248 = 3249 = 57²
+
+    x₁ = (1 − 57)/8 = −7
+
+    x₂ = (1 + 57)/8 = 58/8 = 7,25
+
+    По условию число положительное, поэтому x₁ = −7 не подходит.
+
+    Ответ: Г. 7,25.
+
+    Проверка: 4 · 7,25² = 4 · 52,5625 = 210,25, 210,25 − 7,25 = 203.
+  html: |
+    <p>Пусть взяли число <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Его квадрат, умноженный на 4, равен <math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4x^2</annotation></semantics></math>.</p>
+    <p>По условию <math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4x^2</annotation></semantics></math> на 203 больше <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>=</mo><mn>203</mn></mrow><annotation encoding="application/x-tex">4x^2-x=203</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mi>x</mi><mo>−</mo><mn>203</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">4x^2-x-203=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>203</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-1)^2-4\cdot4\cdot(-203)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>3248</mn><mo>=</mo><mn>3249</mn><mo>=</mo><msup><mn>57</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=1+3248=3249=57^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>−</mo><mn>57</mn></mrow><mn>8</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{1-57}{8}=-7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>+</mo><mn>57</mn></mrow><mn>8</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>58</mn><mn>8</mn></mfrac></mstyle><mo>=</mo><mn>7,25</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{1+57}{8}=\dfrac{58}{8}=7{,}25</annotation></semantics></math></p>
+    <p>По условию число положительное, поэтому <math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_1=-7</annotation></semantics></math> не подходит.</p>
+    <p>Ответ: Г. 7,25.</p>
+    <p>Проверка: <math><semantics><mrow><mn>4</mn><mo>⋅</mo><msup><mn>7,25</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>52,5625</mn><mo>=</mo><mn>210,25</mn></mrow><annotation encoding="application/x-tex">4\cdot7{,}25^2=4\cdot52{,}5625=210{,}25</annotation></semantics></math>, <math><semantics><mrow><mn>210,25</mn><mo>−</mo><mn>7,25</mn><mo>=</mo><mn>203</mn></mrow><annotation encoding="application/x-tex">210{,}25-7{,}25=203</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 119
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+    type: number-vs-square

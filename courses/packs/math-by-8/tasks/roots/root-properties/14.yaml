@@ -1,0 +1,74 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(3 1/3 · 4 4/5 · (9/121)).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mn>3</mn><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>⋅</mo><mn>4</mn><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>⋅</mo><mfrac><mn>9</mn><mn>121</mn></mfrac></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{3\frac{1}{3}\cdot4\frac{4}{5}\cdot\frac{9}{121}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        12/11
+      correct: true
+    - id: 2
+      text: >-
+        4/11
+    - id: 3
+      text: >-
+        144/121
+    - id: 4
+      text: >-
+        144/11
+    - id: 5
+      text: >-
+        12/121
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+  - subject: math
+    concept: fractions-decimals
+learning:
+  hint:
+    text: >-
+      Сначала обрати смешанные числа в неправильные дроби, запиши произведение под корнем одной дробью и сократи её.
+explanation:
+  text: |
+    Множители 3 1/3 и 4 4/5 — не квадраты, поэтому корень из каждого не извлечь. Обратим смешанные числа в неправильные дроби и упростим произведение под корнем.
+
+    3 1/3 = (9 + 1)/3 = 10/3
+
+    4 4/5 = (20 + 4)/5 = 24/5
+
+    (10/3) · (24/5) · (9/121) =
+
+    = (10 · 24 · 9)/(3 · 5 · 121) =
+
+    = (2 · 8 · 9)/121 = 144/121
+
+    Числитель неотрицателен, знаменатель положителен, поэтому корень из дроби равен корню из числителя, делённому на корень из знаменателя.
+
+    √(144/121) = (√144)/√121 = 12/11
+
+    Ответ: А. 12/11.
+  html: |
+    <p>Множители <math><semantics><mrow><mn>3</mn><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">3\frac{1}{3}</annotation></semantics></math> и <math><semantics><mrow><mn>4</mn><mfrac><mn>4</mn><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">4\frac{4}{5}</annotation></semantics></math> — не квадраты, поэтому корень из каждого не извлечь. Обратим смешанные числа в неправильные дроби и упростим произведение под корнем.</p>
+    <p><math><semantics><mrow><mn>3</mn><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>9</mn><mo>+</mo><mn>1</mn></mrow><mn>3</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>3</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">3\frac{1}{3}=\dfrac{9+1}{3}=\dfrac{10}{3}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>20</mn><mo>+</mo><mn>4</mn></mrow><mn>5</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>24</mn><mn>5</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">4\frac{4}{5}=\dfrac{20+4}{5}=\dfrac{24}{5}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>10</mn><mn>3</mn></mfrac></mstyle><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>24</mn><mn>5</mn></mfrac></mstyle><mo>⋅</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>121</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{10}{3}\cdot\dfrac{24}{5}\cdot\dfrac{9}{121}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>10</mn><mo>⋅</mo><mn>24</mn><mo>⋅</mo><mn>9</mn></mrow><mrow><mn>3</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>121</mn></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">=\dfrac{10\cdot24\cdot9}{3\cdot5\cdot121}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mo>⋅</mo><mn>8</mn><mo>⋅</mo><mn>9</mn></mrow><mn>121</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>144</mn><mn>121</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=\dfrac{2\cdot8\cdot9}{121}=\dfrac{144}{121}</annotation></semantics></math></p>
+    <p>Числитель неотрицателен, знаменатель положителен, поэтому корень из дроби равен корню из числителя, делённому на корень из знаменателя.</p>
+    <p><math><semantics><mrow><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>144</mn><mn>121</mn></mfrac></mstyle></msqrt><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msqrt><mn>144</mn></msqrt><msqrt><mn>121</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>12</mn><mn>11</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\sqrt{\dfrac{144}{121}}=\dfrac{\sqrt{144}}{\sqrt{121}}=\dfrac{12}{11}</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mfrac><mn>12</mn><mn>11</mn></mfrac><annotation encoding="application/x-tex">\frac{12}{11}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 70
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'root-fraction-products'

@@ -1,0 +1,87 @@
+status: active
+question:
+  text: |
+    При каких значениях k прямая y = k и парабола y = −0,25x² имеют две общие точки?
+  html: |
+    <p>При каких значениях <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">y=k</annotation></semantics></math> и парабола <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,25</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-0{,}25x^2</annotation></semantics></math> имеют две общие точки?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        k < 0
+      correct: true
+    - id: 2
+      text: >-
+        k > 0
+    - id: 3
+      text: >-
+        k ≤ 0
+    - id: 4
+      text: >-
+        k ≠ 0
+    - id: 5
+      text: >-
+        k < −0,25
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      В общей точке значения обеих функций равны. Приравняй их и выясни, при каком знаке правой части уравнение x² = … имеет два решения.
+explanation:
+  text: |
+    В общей точке прямой и параболы значения обеих функций равны. Абсциссы общих точек — решения уравнения:
+
+    −0,25x² = k
+
+    Умножим обе части на −4:
+
+    x² = −4k
+
+    Уравнение x² = m имеет два решения при m > 0, одно решение x = 0 при m = 0 и ни одного при m < 0. Поэтому две общие точки будут, когда:
+
+    −4k > 0
+
+    Разделим обе части на −4. Делитель отрицательный, поэтому знак неравенства меняется:
+
+    k < 0
+
+    На рисунке три случая: прямая y = −1 пересекает обе ветви, прямая y = 0 проходит только через вершину, прямая y = 1 лежит выше вершины.
+
+    Парабола y = −0,25x², её ветви направлены вниз. Прямая y = 1 проходит выше параболы. Прямая y = 0 — ось x, общая точка одна: вершина (0; 0). Прямая y = −1 пересекает параболу в точках (−2; −1) и (2; −1).
+
+    Ответ: А. k < 0.
+
+    Проверка: при k = −1 уравнение −0,25x² = −1 сводится к x² = 4 и имеет два решения x = −2 и x = 2.
+  html: |
+    <p>В общей точке прямой и параболы значения обеих функций равны. Абсциссы общих точек — решения уравнения:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,25</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">-0{,}25x^2=k</annotation></semantics></math></p>
+    <p>Умножим обе части на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">x^2=-4k</annotation></semantics></math></p>
+    <p>Уравнение <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">x^2=m</annotation></semantics></math> имеет два решения при <math><semantics><mrow><mi>m</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m&gt;0</annotation></semantics></math>, одно решение <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> при <math><semantics><mrow><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m=0</annotation></semantics></math> и ни одного при <math><semantics><mrow><mi>m</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m&lt;0</annotation></semantics></math>. Поэтому две общие точки будут, когда:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-4k&gt;0</annotation></semantics></math></p>
+    <p>Разделим обе части на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math>. Делитель отрицательный, поэтому знак неравенства меняется:</p>
+    <p><math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math></p>
+    <p>На рисунке три случая: прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=-1</annotation></semantics></math> пересекает обе ветви, прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math> проходит только через вершину, прямая <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=1</annotation></semantics></math> лежит выше вершины.</p>
+    <p><img src="images/y-ax2-level-solution.png" alt="Парабола y = −0,25x², её ветви направлены вниз. Прямая y = 1 проходит выше параболы. Прямая y = 0 — ось x, общая точка одна: вершина (0; 0). Прямая y = −1 пересекает параболу в точках (−2; −1) и (2; −1)."></p>
+    <p>Ответ: А. <math><semantics><mrow><mi>k</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&lt;0</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>k</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=-1</annotation></semantics></math> уравнение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,25</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-0{,}25x^2=-1</annotation></semantics></math> сводится к <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x^2=4</annotation></semantics></math> и имеет два решения <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>.</p>
+  images:
+    - file: images/y-ax2-level-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 14
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'ax2-level-line'

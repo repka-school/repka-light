@@ -1,0 +1,52 @@
+status: active
+question:
+  text: |
+    Какая из точек лежит на графике y = √x?
+  html: |
+    <p>Какая из точек лежит на графике <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: (7,84; 2,8)
+      correct: true
+    - id: 2
+      text: (7,84; −2,8)
+    - id: 3
+      text: (2,8; 7,84)
+    - id: 4
+      text: (0,784; 0,28)
+    - id: 5
+      text: (5,6; 2,8)
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:functions:square-root-function:theory
+  hint:
+    text: Проверь знак ординаты и сравни её квадрат с абсциссой.
+explanation:
+  text: |
+    2,8² = 28²/100 = 784/100 = 7,84.
+
+    Ордината 2,8 положительна и равна √7,84. Поэтому точка (7,84; 2,8) лежит на графике.
+
+    Ответ: А. (7,84; 2,8).
+  html: |
+    <p><math><semantics><mrow><msup><mn>2,8</mn><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><msup><mn>28</mn><mn>2</mn></msup><mn>100</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>784</mn><mn>100</mn></mfrac></mstyle><mo>=</mo><mn>7,84</mn></mrow><annotation encoding="application/x-tex">2{,}8^2=\dfrac{28^2}{100}=\dfrac{784}{100}=7{,}84</annotation></semantics></math>.</p>
+    <p>Ордината <math><semantics><mn>2,8</mn><annotation encoding="application/x-tex">2{,}8</annotation></semantics></math> положительна и равна <math><semantics><msqrt><mn>7,84</mn></msqrt><annotation encoding="application/x-tex">\sqrt{7{,}84}</annotation></semantics></math>. Поэтому точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7,84</mn><mo separator="true">;</mo><mn>2,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(7{,}84;2{,}8)</annotation></semantics></math> лежит на графике.</p>
+    <p>Ответ: А. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7,84</mn><mo separator="true">;</mo><mn>2,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(7{,}84;2{,}8)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: square-root-function
+    type: sqrt-point-on-graph
+  number: 54

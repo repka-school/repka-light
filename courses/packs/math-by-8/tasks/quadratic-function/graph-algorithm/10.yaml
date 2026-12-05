@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    На четырёх единичных сетках показаны параболы одинаковой ширины с ветвями вверх. Вершины отмечены точками. У K вершина (−2; 1), у L — (2; 1), у M — (−1; −2), у N — (1; −5). При смещении от каждой вершины на клетку вправо кривая поднимается на клетку.
+
+    На всех рисунках сторона клетки равна единице. График какой из предложенных функций пропущен?
+  html: |
+    <p><img src="images/graph-algorithm-10-question.png" alt="На четырёх единичных сетках показаны параболы одинаковой ширины с ветвями вверх. Вершины отмечены точками. У K вершина (−2; 1), у L — (2; 1), у M — (−1; −2), у N — (1; −5). При смещении от каждой вершины на клетку вправо кривая поднимается на клетку."></p>
+    <p>На всех рисунках сторона клетки равна единице. График какой из предложенных функций пропущен?</p>
+  images:
+  - file: images/graph-algorithm-10-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      y = (x + 2)² + 1
+  - id: 2
+    text: >-
+      y = (x − 2)² + 1
+  - id: 3
+    text: >-
+      y = (x − 1)² − 2
+    correct: true
+  - id: 4
+    text: >-
+      y = (x + 1)² − 2
+  - id: 5
+    text: >-
+      y = (x − 1)² − 5
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory-read
+  hint:
+    text: |
+      Сравни координаты отмеченных вершин.
+    html: |
+      <p>Сравни координаты отмеченных вершин.</p>
+explanation:
+  text: |
+    Смотрим, где квадрат в каждой формуле обращается в нуль: при этой абсциссе функция принимает наименьшее значение.
+
+    Для y = (x − 1)² − 2 вершиной должна быть точка (1; −2).
+
+    На уровне y = −2 находится вершина только одной параболы, M. Она расположена в точке (−1; −2), слева от оси ординат. Вершины (1; −2) среди отмеченных точек нет.
+
+    Ответ: В. y = (x − 1)² − 2.
+  html: |
+    <p>Смотрим, где квадрат в каждой формуле обращается в нуль: при этой абсциссе функция принимает наименьшее значение.</p>
+    <p>Для <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=(x-1)^2-2</annotation></semantics></math> вершиной должна быть точка <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;-2)</annotation></semantics></math>.</p>
+    <p>На уровне <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=-2</annotation></semantics></math> находится вершина только одной параболы, <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>. Она расположена в точке <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-1;-2)</annotation></semantics></math>, слева от оси ординат. Вершины <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1;-2)</annotation></semantics></math> среди отмеченных точек нет.</p>
+    <p>Ответ: В. <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=(x-1)^2-2</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: graph-to-formula
+  number: 70

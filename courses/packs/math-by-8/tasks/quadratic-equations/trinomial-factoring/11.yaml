@@ -1,0 +1,99 @@
+status: active
+question:
+  text: |
+    Представь −28x² + 13x + 6 произведением двух двучленов с целыми коэффициентами.
+  html: |
+    <p>Представь <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-28x^2+13x+6</annotation></semantics></math> произведением двух двучленов с целыми коэффициентами.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      (3 − 4x)(7x + 2)
+    correct: true
+  - id: 2
+    text: >-
+      (4x − 3)(7x + 2)
+  - id: 3
+    text: >-
+      (−4x − 3)(7x + 2)
+  - id: 4
+    text: >-
+      (3 − 7x)(4x + 2)
+  - id: 5
+    text: >-
+      (3 − 4x)(7x − 2)
+explanation:
+  text: |
+    Найдём корни трёхчлена: −28x² + 13x + 6 = 0
+
+    Умножим обе части на −1: 28x² − 13x − 6 = 0
+
+    D = (−13)² − 4 · 28 · (−6) =
+
+    = 169 + 672 = 841 = 29²
+
+    Так как D > 0, уравнение имеет два корня:
+
+    x₁ = (13 − 29)/56 = −16/56 = −2/7
+
+    x₂ = (13 + 29)/56 = 42/56 = 3/4
+
+    ax² + bx + c = a(x − x₁)(x − x₂)
+
+    −28x² + 13x + 6 =
+
+    = −28(x − (−2/7))(x − 3/4) =
+
+    = −28(x + 2/7)(x − 3/4)
+
+    Знаменатели корней 7 и 4, поэтому запишем −28 = 7 · (−4): первую скобку умножим на 7, вторую — на −4.
+
+    7(x + 2/7) = 7x + 2
+
+    −4(x − 3/4) = −4x + 3 = 3 − 4x
+
+    −28x² + 13x + 6 = (3 − 4x)(7x + 2)
+
+    Ответ: А. (3 − 4x)(7x + 2).
+
+    Проверка: (3 − 4x)(7x + 2) = 21x + 6 − 28x² − 8x = −28x² + 13x + 6.
+  html: |
+    <p>Найдём корни трёхчлена: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-28x^2+13x+6=0</annotation></semantics></math></p>
+    <p>Умножим обе части на −1: <math><semantics><mrow><mn>28</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mi>x</mi><mo>−</mo><mn>6</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">28x^2-13x-6=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>28</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-13)^2-4\cdot28\cdot(-6)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>169</mn><mo>+</mo><mn>672</mn><mo>=</mo><mn>841</mn><mo>=</mo><msup><mn>29</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=169+672=841=29^2</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>13</mn><mo>−</mo><mn>29</mn></mrow><mn>56</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>16</mn><mn>56</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_1=\dfrac{13-29}{56}=-\dfrac{16}{56}=-\dfrac{2}{7}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>13</mn><mo>+</mo><mn>29</mn></mrow><mn>56</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>42</mn><mn>56</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x_2=\dfrac{13+29}{56}=\dfrac{42}{56}=\dfrac{3}{4}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mi>a</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mn>2</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">ax^2+bx+c=a(x-x_1)(x-x_2)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">-28x^2+13x+6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=-28\left(x-\left(-\dfrac{2}{7}\right)\right)\left(x-\dfrac{3}{4}\right)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mi>x</mi><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">=-28\left(x+\dfrac{2}{7}\right)\left(x-\dfrac{3}{4}\right)</annotation></semantics></math></p>
+    <p>Знаменатели корней 7 и 4, поэтому запишем <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn><mo>=</mo><mn>7</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">-28=7\cdot(-4)</annotation></semantics></math>: первую скобку умножим на 7, вторую — на −4.</p>
+    <p><math><semantics><mrow><mn>7</mn><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mi>x</mi><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">7\left(x+\dfrac{2}{7}\right)=7x+2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mi>x</mi><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>3</mn><mo>=</mo><mn>3</mn><mo>−</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">-4\left(x-\dfrac{3}{4}\right)=-4x+3=3-4x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>28</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">-28x^2+13x+6=(3-4x)(7x+2)</annotation></semantics></math></p>
+    <p>Ответ: А. <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(3-4x)(7x+2)</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo>−</mo><mn>4</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>21</mn><mi>x</mi><mo>+</mo><mn>6</mn><mo>−</mo><mn>28</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>13</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">(3-4x)(7x+2)=21x+6-28x^2-8x=-28x^2+13x+6</annotation></semantics></math>.</p>
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: factoring
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-equations:trinomial-factoring:theory-factors
+  hint:
+    text: Для поиска корней удобно сначала изменить знаки всех трёх коэффициентов.
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 158
+  extra:
+    topic: quadratic-equations
+    lesson: trinomial-factoring
+    type: integer-binomials

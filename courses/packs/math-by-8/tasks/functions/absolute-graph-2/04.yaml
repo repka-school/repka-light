@@ -1,0 +1,58 @@
+status: active
+question:
+  text: |
+    Для функции f(x) = |x| вычисли f(−35/15) + f(−√23) − f(7/3).
+  html: |
+    <p>Для функции <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>|</mi><mi>x</mi><mi>|</mi></mrow><annotation encoding="application/x-tex">f(x)=|x|</annotation></semantics></math> вычисли <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>35</mn><mn>15</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>7</mn><mn>3</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">f\left(-\frac{35}{15}\right)+f(-\sqrt{23})-f\left(\frac73\right)</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: √23
+    correct: true
+  - id: 2
+    text: −√23
+  - id: 3
+    text: √23 + 14/3
+  - id: 4
+    text: √23 − 14/3
+  - id: 5
+    text: '23'
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: absolute-value
+- subject: math
+  concept: fractions-decimals
+learning:
+  theory:
+  - math-by-8:functions:absolute-graph-2:theory
+  hint:
+    text: Сократи первую дробь и сравни её с последним аргументом.
+explanation:
+  text: |
+    Сократим дробь: −35/15 = −(7 · 5)/(3 · 5) = −7/3.
+
+    У противоположных аргументов значения равны: f(−7/3) = f(7/3).
+
+    f(−35/15) + f(−√23) − f(7/3) = f(−√23).
+
+    |−√23| = √23.
+
+    Ответ: А. √23.
+  html: |
+    <p>Сократим дробь: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mfrac><mn>35</mn><mn>15</mn></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mrow><mn>7</mn><mo>⋅</mo><mn>5</mn></mrow><mrow><mn>3</mn><mo>⋅</mo><mn>5</mn></mrow></mfrac><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>7</mn><mn>3</mn></mfrac></mrow><annotation encoding="application/x-tex">-\frac{35}{15}=-\frac{7\cdot5}{3\cdot5}=-\frac73</annotation></semantics></math>.</p>
+    <p>У противоположных аргументов значения равны: <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>7</mn><mn>3</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>7</mn><mn>3</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">f\left(-\frac73\right)=f\left(\frac73\right)</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>35</mn><mn>15</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>7</mn><mn>3</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f\left(-\frac{35}{15}\right)+f(-\sqrt{23})-f\left(\frac73\right)=f(-\sqrt{23})</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>|</mi><mo>−</mo><msqrt><mn>23</mn></msqrt><mi>|</mi><mo>=</mo><msqrt><mn>23</mn></msqrt></mrow><annotation encoding="application/x-tex">|-\sqrt{23}|=\sqrt{23}</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><msqrt><mn>23</mn></msqrt><annotation encoding="application/x-tex">\sqrt{23}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  extra:
+    topic: functions
+    lesson: absolute-graph-2
+    type: absolute-expression
+  number: 90

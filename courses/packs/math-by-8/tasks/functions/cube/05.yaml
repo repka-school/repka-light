@@ -1,0 +1,61 @@
+status: active
+question:
+  text: |
+    Какой из пяти графиков соответствует функции y = x³?
+
+    Пять координатных плоскостей. График 1 — дуга с ветвями вверх. График 2 — плавная изогнутая линия из III четверти через начало координат в I. График 3 — две отдельные ветви в I и III четвертях. График 4 — прямая через начало координат из III четверти в I. График 5 — дуга с ветвями вниз.
+  html: |
+    <p>Какой из пяти графиков соответствует функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math>?</p>
+    <p><img src="images/cube-05-question.png" alt="Пять координатных плоскостей. График 1 — дуга с ветвями вверх. График 2 — плавная изогнутая линия из III четверти через начало координат в I. График 3 — две отдельные ветви в I и III четвертях. График 4 — прямая через начало координат из III четверти в I. График 5 — дуга с ветвями вниз."></p>
+  images:
+    - file: images/cube-05-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        График 1
+    - id: 2
+      text: >-
+        График 2
+      correct: true
+    - id: 3
+      text: >-
+        График 3
+    - id: 4
+      text: >-
+        График 4
+    - id: 5
+      text: >-
+        График 5
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: function-graphs
+learning:
+  theory:
+    - math-by-8:functions:cube:theory
+  hint:
+    text: >-
+      Проследи, как линия подходит к началу координат и куда идёт дальше.
+explanation:
+  text: |
+    Когда x отрицателен, куб отрицателен, а когда x положителен, куб положителен. Ищем график в III и I четвертях.
+
+    При x = 0 куб равен нулю. Через начало координат из III четверти в I проходят график 2 и график 4. График 4 — прямая. У графика 2 есть характерный изгиб кубической параболы.
+
+    Ответ: Б. График 2.
+  html: |
+    <p>Когда <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> отрицателен, куб отрицателен, а когда <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> положителен, куб положителен. Ищем график в III и I четвертях.</p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> куб равен нулю. Через начало координат из III четверти в I проходят график 2 и график 4. График 4 — прямая. У графика 2 есть характерный изгиб кубической параболы.</p>
+    <p>Ответ: Б. График 2.</p>
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 37
+  extra:
+    topic: functions
+    lesson: cube
+    type: pick-cube-graph

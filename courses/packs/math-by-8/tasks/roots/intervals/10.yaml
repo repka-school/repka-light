@@ -1,0 +1,55 @@
+status: active
+question:
+  text: |
+    Найди наименьшее целое число в промежутке (−13,6; −9].
+  html: |
+    <p>Найди наименьшее целое число в промежутке <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13,6</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-13{,}6;-9]</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: −14
+  - id: 2
+    text: −13
+    correct: true
+  - id: 3
+    text: −12
+  - id: 4
+    text: −9
+  - id: 5
+    text: '13'
+explanation:
+  text: |
+    Левый конец находится между соседними целыми: −14 < −13,6 < −13. Целое −14 уже слева от промежутка.
+
+    На прямой подписаны целые от −14 до −9. Штриховка начинается между −14 и −13 в пустой точке −13,6 и заканчивается в закрашенной точке −9.
+
+    Первое целое справа от −13,6 — это −13. Оно меньше правого конца −9, значит, входит в промежуток.
+
+    Ответ: Б. −13.
+  html: |
+    <p>Левый конец находится между соседними целыми: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>13,6</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-14&lt;-13{,}6&lt;-13</annotation></semantics></math>. Целое <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-14</annotation></semantics></math> уже слева от промежутка.</p>
+    <p><img src="images/intervals-10-solution.png" alt="На прямой подписаны целые от −14 до −9. Штриховка начинается между −14 и −13 в пустой точке −13,6 и заканчивается в закрашенной точке −9."></p>
+    <p>Первое целое справа от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>13,6</mn></mrow><annotation encoding="application/x-tex">-13{,}6</annotation></semantics></math> — это <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-13</annotation></semantics></math>. Оно меньше правого конца <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">-9</annotation></semantics></math>, значит, входит в промежуток.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">-13</annotation></semantics></math>.</p>
+  images:
+  - file: images/intervals-10-solution.png
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Найди соседние целые по обе стороны от левого конца. Какое из них лежит внутри промежутка?
+  theory:
+  - math-by-8:roots:intervals:theory-numbers
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 247
+  extra:
+    topic: roots
+    lesson: intervals
+    type: extreme-integer

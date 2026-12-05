@@ -1,0 +1,35 @@
+title: Четырёхугольники
+description: Параллелограмм, ромб, трапеция, теорема Фалеса и медианы.
+cover:
+  file: images/cover-math-by-8-quadrilaterals.png
+  origin: Сгенерировано OpenAI ImageGen для Repka
+tags:
+  topic:
+  - math
+  grade:
+  - '8'
+modules:
+- slug: polygon
+  title: Многоугольники и четырёхугольники
+  lessons:
+  - slug: polygons
+    title: Многоугольник и сумма его углов
+    tasks:
+    - quadrilaterals/polygons/theory
+    - quadrilaterals/polygons/01
+    - quadrilaterals/polygons/02
+    - quadrilaterals/polygons/03
+    - quadrilaterals/polygons/04
+    - quadrilaterals/polygons/05
+    - quadrilaterals/polygons/06
+    - quadrilaterals/polygons/07
+    - quadrilaterals/polygons/08
+    - quadrilaterals/polygons/theory-quadrilateral
+    - quadrilaterals/polygons/09
+    - quadrilaterals/polygons/10
+    - quadrilaterals/polygons/11
+    - quadrilaterals/polygons/12
+    - quadrilaterals/polygons/13
+    - quadrilaterals/polygons/14
+    - quadrilaterals/polygons/15
+    - quadrilaterals/polygons/16

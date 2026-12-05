@@ -1,0 +1,71 @@
+status: active
+question:
+  text: |
+    Найди наименьшее значение функции y = 3x² − 12x + 2.
+  html: |
+    <p>Найди наименьшее значение функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=3x^2-12x+2</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        2
+    - id: 2
+      text: >-
+        −16
+    - id: 3
+      text: >-
+        38
+    - id: 4
+      text: >-
+        −22
+    - id: 5
+      text: >-
+        −10
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-properties
+learning:
+  theory:
+    - math-by-8:quadratic-function:general-form-2:theory-extremum
+  hint:
+    text: >-
+      Определи, в какой точке параболы функция достигает наименьшего значения.
+explanation:
+  text: |
+    Ветви направлены вверх, так как a = 3 > 0. Наименьшее значение — ордината вершины.
+
+    b = −12
+
+    x₀ = −b/(2a) = −(−12)/(2 · 3) = 2
+
+    y₀ = 3 · 2² − 12 · 2 + 2 =
+
+    = 12 − 24 + 2 = −10
+
+    Ответ: Д. −10.
+
+    Проверка: 3x² − 12x + 2 = 3(x − 2)² − 10. Квадрат неотрицателен и равен нулю при x = 2.
+  html: |
+    <p>Ветви направлены вверх, так как <math><semantics><mrow><mi>a</mi><mo>=</mo><mn>3</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=3&gt;0</annotation></semantics></math>. Наименьшее значение — ордината вершины.</p>
+    <p><math><semantics><mrow><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">b=-12</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>2</mn><mo>⋅</mo><mn>3</mn></mrow></mfrac></mstyle><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x_0=-\dfrac{b}{2a}=\dfrac{-(-12)}{2\cdot3}=2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>y</mi><mn>0</mn></msub><mo>=</mo><mn>3</mn><mo>⋅</mo><msup><mn>2</mn><mn>2</mn></msup><mo>−</mo><mn>12</mn><mo>⋅</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">y_0=3\cdot2^2-12\cdot2+2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>12</mn><mo>−</mo><mn>24</mn><mo>+</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">=12-24+2=-10</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-10</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>12</mn><mi>x</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">3x^2-12x+2=3(x-2)^2-10</annotation></semantics></math>. Квадрат неотрицателен и равен нулю при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=2</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: general-form-2
+    type: extremum-value
+  number: 53

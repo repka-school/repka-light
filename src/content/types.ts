@@ -114,6 +114,10 @@ export type CourseSummary = {
   cover: string | null;
   coverPicture?: string;
   grades: string[];
+  /** The subject the course list files the course under, «math» or «english». */
+  subject?: string;
+  /** The title of the pack of several courses this one belongs to; the course list folds them under it. */
+  group?: string;
   lessons: number;
   /** Ids of every question of the course, for its progress. */
   questions: string[];
@@ -125,14 +129,18 @@ export type CourseSummary = {
 export type ProgramSection = { slug: string; title: string; picture?: string };
 
 /** A topic of a program, the slug of its section, when it has one, and the points it covers; the list may be empty. */
-export type ProgramTopic = { slug: string; title: string; section?: string; covers: string[] };
+export type ProgramTopic = {
+  slug: string; title: string; section?: string; covers: string[];
+  course?: { slug: string; lessons: number; firstLesson: string; firstLessonTitle: string };
+};
 
-/** A program: the main topics of a school year, in order. It is a plan and names no lessons. */
+/** The main topics of a school year in teaching order. */
 export type Program = { slug: string; title: string; description: string; grades: string[]; sections: ProgramSection[]; topics: ProgramTopic[] };
 
 export type ProgramSummary = Omit<Program, "topics" | "sections"> & {
   /** How many topics the program has. */
   topics: number;
+  topicLessons?: number[];
 };
 
 export type CourseIndex = { courses: CourseSummary[]; programs: ProgramSummary[] };

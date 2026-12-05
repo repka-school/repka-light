@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Разложи на множители √85 − √65.
+  html: |
+    <p>Разложи на множители <math><semantics><mrow><msqrt><mn>85</mn></msqrt><mo>−</mo><msqrt><mn>65</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{85}-\sqrt{65}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        √5(17 − 13)
+    - id: 2
+      text: >-
+        √5(√17 + √13)
+    - id: 3
+      text: >-
+        √5(√13 − √17)
+    - id: 4
+      text: >-
+        5(√17 − √13)
+    - id: 5
+      text: >-
+        √5(√17 − √13)
+      correct: true
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: factoring
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-3:theory
+  hint:
+    text: >-
+      Найди общий делитель чисел под корнями.
+explanation:
+  text: |
+    У чисел под корнями есть общий делитель:
+
+    85 = 5 · 17, 65 = 5 · 13
+
+    √85 − √65 =
+
+    = √5√17 − √5√13 =
+
+    = √5(√17 − √13)
+
+    Ответ: Д. √5(√17 − √13).
+  html: |
+    <p>У чисел под корнями есть общий делитель:</p>
+    <p><math><semantics><mrow><mn>85</mn><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>17</mn><mo separator="true">,</mo><mspace width="1em"></mspace><mn>65</mn><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">85=5\cdot17,\quad65=5\cdot13</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msqrt><mn>85</mn></msqrt><mo>−</mo><msqrt><mn>65</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{85}-\sqrt{65}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>5</mn></msqrt><msqrt><mn>17</mn></msqrt><mo>−</mo><msqrt><mn>5</mn></msqrt><msqrt><mn>13</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt5\sqrt{17}-\sqrt5\sqrt{13}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>5</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>−</mo><msqrt><mn>13</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=\sqrt5(\sqrt{17}-\sqrt{13})</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><msqrt><mn>5</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo>−</mo><msqrt><mn>13</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sqrt5(\sqrt{17}-\sqrt{13})</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 182
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-3'
+    type: 'factor-root-expression'

@@ -1,0 +1,66 @@
+status: active
+question:
+  text: |
+    На рисунке изображён график функции y = f(x).
+
+    Ветви параболы направлены вниз. Вершина находится ниже горизонтальной оси и левее вертикальной.
+
+    Сколько решений у неравенства f(x) < 0?
+  html: |
+    <p>На рисунке изображён график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=f(x)</annotation></semantics></math>.</p>
+    <p><img src="images/inequality-special-cases-01-question.png" alt="Ветви параболы направлены вниз. Вершина находится ниже горизонтальной оси и левее вертикальной."></p>
+    <p>Сколько решений у неравенства <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(x)&lt;0</annotation></semantics></math>?</p>
+  images:
+  - file: images/inequality-special-cases-01-question.png
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      Ни одного решения
+  - id: 2
+    text: >-
+      Одно решение
+  - id: 3
+    text: >-
+      Два решения
+  - id: 4
+    text: >-
+      Бесконечно много
+    correct: true
+  - id: 5
+    text: >-
+      Три решения
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-special-cases:theory
+  hint:
+    text: Какая часть графика соответствует отрицательным значениям функции?
+explanation:
+  text: |
+    Вершина ниже оси Ox, и от неё обе ветви уходят вниз. Значит, у каждой точки параболы ордината отрицательна.
+
+    Каждой абсциссе соответствует такая точка. Подходит любое значение x, поэтому решений бесконечно много.
+
+    Ответ: Г. Бесконечно много.
+  html: |
+    <p>Вершина ниже оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>, и от неё обе ветви уходят вниз. Значит, у каждой точки параболы ордината отрицательна.</p>
+    <p>Каждой абсциссе соответствует такая точка. Подходит любое значение <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, поэтому решений бесконечно много.</p>
+    <p><strong>Ответ:</strong> Г. Бесконечно много.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025
+    № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-special-cases
+    type: graph-count
+  number: 151

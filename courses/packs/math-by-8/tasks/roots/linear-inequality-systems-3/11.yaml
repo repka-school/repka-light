@@ -1,0 +1,102 @@
+status: active
+question:
+  text: |
+    Мастерская оцифровывает киноплёнку. При заказе платят за настройку и за каждую минуту записи. Длительность считают в целых минутах.
+
+    Тариф | Настройка, р. | Минута, коп.
+    Кадр | 24 | 5
+    Луч | 17 | 9
+    Экран | 31 | 3
+
+    При какой длительности записи тариф «Кадр» дешевле каждого из двух других?
+  html: |
+    <p>Мастерская оцифровывает киноплёнку. При заказе платят за настройку и за каждую минуту записи. Длительность считают в целых минутах.</p>
+    <table><tr><th>Тариф</th><th>Настройка, р.</th><th>Минута, коп.</th></tr><tr><td>Кадр</td><td>24</td><td>5</td></tr><tr><td>Луч</td><td>17</td><td>9</td></tr><tr><td>Экран</td><td>31</td><td>3</td></tr></table>
+    <p>При какой длительности записи тариф «Кадр» дешевле каждого из двух других?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      176–349 мин
+    correct: true
+  - id: 2
+    text: >-
+      175–350 мин
+  - id: 3
+    text: >-
+      От 176 мин
+  - id: 4
+    text: >-
+      До 349 мин
+  - id: 5
+    text: >-
+      18–34 мин
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Вырази стоимость настройки по каждому тарифу в копейках.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-3:theory-word
+explanation:
+  text: |
+    Пусть x мин — длительность записи. Переведём все цены в копейки.
+
+    Тариф | Настройка, коп. | Всего, коп.
+    Кадр | 2400 | 2400 + 5x
+    Луч | 1700 | 1700 + 9x
+    Экран | 3100 | 3100 + 3x
+
+    Сравним цену «Кадра» с ценой «Луча» и с ценой «Экрана»: 2400 + 5x < 1700 + 9x и 2400 + 5x < 3100 + 3x
+
+    2400 − 1700 < 9x − 5x
+
+    700 < 4x
+
+    x > 700/4 = 175
+
+    Сравним «Кадр» с «Экраном».
+
+    5x − 3x < 3100 − 2400
+
+    2x < 700
+
+    x < 700/2 = 350
+
+    Двойная штриховка между пустыми точками 175 и 350.
+
+    Между 175 и 350 лежат целые числа от 176 до 349 включительно.
+
+    Ответ: А. 176–349 мин.
+
+    Проверка: за 200 минут «Кадр» стоит 2400 + 5 · 200 = 3400 коп., «Луч» — 1700 + 9 · 200 = 3500 коп., «Экран» — 3100 + 3 · 200 = 3700 коп. Обе суммы больше 3400 коп.
+  html: |
+    <p>Пусть <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> мин — длительность записи. Переведём все цены в копейки.</p>
+    <table><tr><th>Тариф</th><th>Настройка, коп.</th><th>Всего, коп.</th></tr><tr><td>Кадр</td><td>2400</td><td><math><semantics><mrow><mn>2400</mn><mo>+</mo><mn>5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">2400+5x</annotation></semantics></math></td></tr><tr><td>Луч</td><td>1700</td><td><math><semantics><mrow><mn>1700</mn><mo>+</mo><mn>9</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">1700+9x</annotation></semantics></math></td></tr><tr><td>Экран</td><td>3100</td><td><math><semantics><mrow><mn>3100</mn><mo>+</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">3100+3x</annotation></semantics></math></td></tr></table>
+    <p>Сравним цену «Кадра» с ценой «Луча» и с ценой «Экрана»: <math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>2400</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>&lt;</mo><mn>1700</mn><mo>+</mo><mn>9</mn><mi>x</mi></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>2400</mn><mo>+</mo><mn>5</mn><mi>x</mi><mo>&lt;</mo><mn>3100</mn><mo>+</mo><mn>3</mn><mi>x</mi></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}2400+5x&lt;1700+9x\\2400+5x&lt;3100+3x\end{cases}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2400</mn><mo>−</mo><mn>1700</mn><mo>&lt;</mo><mn>9</mn><mi>x</mi><mo>−</mo><mn>5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">2400-1700&lt;9x-5x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>700</mn><mo>&lt;</mo><mn>4</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">700&lt;4x</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>700</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>175</mn></mrow><annotation encoding="application/x-tex">x&gt;\dfrac{700}{4}=175</annotation></semantics></math></p>
+    <p>Сравним «Кадр» с «Экраном».</p>
+    <p><math><semantics><mrow><mn>5</mn><mi>x</mi><mo>−</mo><mn>3</mn><mi>x</mi><mo>&lt;</mo><mn>3100</mn><mo>−</mo><mn>2400</mn></mrow><annotation encoding="application/x-tex">5x-3x&lt;3100-2400</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>&lt;</mo><mn>700</mn></mrow><annotation encoding="application/x-tex">2x&lt;700</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>700</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>350</mn></mrow><annotation encoding="application/x-tex">x&lt;\dfrac{700}{2}=350</annotation></semantics></math></p>
+    <p><img src="images/linear-inequality-systems-3-11-solution.png" alt="Двойная штриховка между пустыми точками 175 и 350."></p>
+    <p>Между 175 и 350 лежат целые числа от 176 до 349 включительно.</p>
+    <p>Ответ: А. 176–349 мин.</p>
+    <p>Проверка: за 200 минут «Кадр» стоит <math><semantics><mrow><mn>2400</mn><mo>+</mo><mn>5</mn><mo>⋅</mo><mn>200</mn><mo>=</mo><mn>3400</mn></mrow><annotation encoding="application/x-tex">2400+5\cdot200=3400</annotation></semantics></math> коп., «Луч» — <math><semantics><mrow><mn>1700</mn><mo>+</mo><mn>9</mn><mo>⋅</mo><mn>200</mn><mo>=</mo><mn>3500</mn></mrow><annotation encoding="application/x-tex">1700+9\cdot200=3500</annotation></semantics></math> коп., «Экран» — <math><semantics><mrow><mn>3100</mn><mo>+</mo><mn>3</mn><mo>⋅</mo><mn>200</mn><mo>=</mo><mn>3700</mn></mrow><annotation encoding="application/x-tex">3100+3\cdot200=3700</annotation></semantics></math> коп. Обе суммы больше 3400 коп.</p>
+  images:
+  - file: images/linear-inequality-systems-3-11-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-3
+    type: word-tariff-system
+  number: 306

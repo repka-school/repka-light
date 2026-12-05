@@ -1,0 +1,99 @@
+status: active
+question:
+  text: |
+    Из круглого листа резины вырезали круглое отверстие с тем же центром. Получилось кольцо шириной 9 мм. Площадь кольца на 56 % больше площади отверстия. Чему равен радиус отверстия?
+
+    Две окружности с общим центром. Ширина кольца между окружностями вдоль радиуса равна 9 мм.
+  html: |-
+    <p>Из круглого листа резины вырезали круглое отверстие с тем же центром. Получилось кольцо шириной 9 мм. Площадь кольца на 56 % больше площади отверстия. Чему равен радиус отверстия?</p>
+    <p><img src="images/quadratic-models-3-annulus-question.png" alt="Две окружности с общим центром. Ширина кольца между окружностями вдоль радиуса равна 9 мм."></p>
+  images:
+    - file: images/quadratic-models-3-annulus-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        24 мм
+    - id: 2
+      text: >-
+        7,5 мм
+    - id: 3
+      text: >-
+        9 мм
+    - id: 4
+      text: >-
+        15 мм
+      correct: true
+    - id: 5
+      text: >-
+        30 мм
+points: 3
+difficulty: hard
+classification:
+  - subject: math
+    concept: area-perimeter
+  - subject: math
+    concept: percent-ratio
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:quadratic-models-3:theory-percent
+  hint:
+    text: >-
+      Обозначь радиус отверстия через r и вырази через него радиус исходного листа.
+    html: |-
+      <p>Обозначь радиус отверстия через <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> и вырази через него радиус исходного листа.</p>
+explanation:
+  text: |
+    Пусть r мм — радиус отверстия. Тогда радиус листа равен (r + 9) мм.
+
+    На том же кольце от центра вправо проведён радиус отверстия r, его продолжает ширина кольца 9 мм; вниз — радиус листа r + 9.
+
+    Площадь отверстия равна πr², площадь кольца на 56 % больше: 1,56πr².
+
+    Лист состоит из отверстия и кольца, поэтому его площадь равна сумме их площадей:
+
+    π(r + 9)² = πr² + 1,56πr²
+
+    Разделим обе части на π: (r + 9)² = 2,56r²
+
+    (r + 9)² = (1,6r)²
+
+    Числа r + 9 и 1,6r положительны, а квадраты положительных чисел равны, только когда равны сами числа:
+
+    r + 9 = 1,6r
+
+    0,6r = 9
+
+    r = 9 : 0,6 = 15
+
+    Ответ: Г. 15 мм.
+
+    Проверка: радиус листа 24 мм, площадь кольца π(24² − 15²) = 351π мм², площадь отверстия 225π мм², а 351 : 225 = 1,56.
+  html: |-
+    <p>Пусть <math><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> мм — радиус отверстия. Тогда радиус листа равен <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(r+9)</annotation></semantics></math> мм.</p>
+    <p><img src="images/quadratic-models-3-annulus-solution.png" alt="На том же кольце от центра вправо проведён радиус отверстия r, его продолжает ширина кольца 9 мм; вниз — радиус листа r + 9."></p>
+    <p>Площадь отверстия равна <math><semantics><mrow><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\pi r^2</annotation></semantics></math>, площадь кольца на 56 % больше: <math><semantics><mrow><mn>1,56</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1{,}56\pi r^2</annotation></semantics></math>.</p>
+    <p>Лист состоит из отверстия и кольца, поэтому его площадь равна сумме их площадей:</p>
+    <p><math><semantics><mrow><mi>π</mi><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mo>+</mo><mn>1,56</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\pi(r+9)^2=\pi r^2+1{,}56\pi r^2</annotation></semantics></math></p>
+    <p>Разделим обе части на <math><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>2,56</mn><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(r+9)^2=2{,}56r^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi><mo>+</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,6</mn><mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(r+9)^2=(1{,}6r)^2</annotation></semantics></math></p>
+    <p>Числа <math><semantics><mrow><mi>r</mi><mo>+</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">r+9</annotation></semantics></math> и <math><semantics><mrow><mn>1,6</mn><mi>r</mi></mrow><annotation encoding="application/x-tex">1{,}6r</annotation></semantics></math> положительны, а квадраты положительных чисел равны, только когда равны сами числа:</p>
+    <p><math><semantics><mrow><mi>r</mi><mo>+</mo><mn>9</mn><mo>=</mo><mn>1,6</mn><mi>r</mi></mrow><annotation encoding="application/x-tex">r+9=1{,}6r</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>0,6</mn><mi>r</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">0{,}6r=9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>r</mi><mo>=</mo><mn>9</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>0,6</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">r=9:0{,}6=15</annotation></semantics></math></p>
+    <p>Ответ: Г. 15 мм.</p>
+    <p>Проверка: радиус листа 24 мм, площадь кольца <math><semantics><mrow><mi>π</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mn>24</mn><mn>2</mn></msup><mo>−</mo><msup><mn>15</mn><mn>2</mn></msup><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>351</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">\pi(24^2-15^2)=351\pi</annotation></semantics></math> мм², площадь отверстия <math><semantics><mrow><mn>225</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">225\pi</annotation></semantics></math> мм², а <math><semantics><mrow><mn>351</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>225</mn><mo>=</mo><mn>1,56</mn></mrow><annotation encoding="application/x-tex">351:225=1{,}56</annotation></semantics></math>.</p>
+  images:
+    - file: images/quadratic-models-3-annulus-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 147
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models-3
+    type: annulus-percent

@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Пусть h, u и v — положительные числа. Уравнение hx² + 2ux − v = 0 привели к виду x² + px + q = 0. По каким формулам найти p и q?
+  html: |
+    <p>Пусть <math><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>, <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> — положительные числа. Уравнение <math><semantics><mrow><mi>h</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>u</mi><mi>x</mi><mo>−</mo><mi>v</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">hx^2+2ux-v=0</annotation></semantics></math> привели к виду <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>x</mi><mo>+</mo><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+px+q=0</annotation></semantics></math>. По каким формулам найти <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> и <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        p = 2u/h, q = v/h
+    - id: 2
+      text: >-
+        p = h/(2u), q = −h/v
+    - id: 3
+      text: >-
+        p = 2u/h, q = −v/h
+      correct: true
+    - id: 4
+      text: >-
+        p = −v/h, q = 2u/h
+    - id: 5
+      text: >-
+        p = 2u, q = −v/h
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: quadratic-equations
+learning:
+  theory:
+    - math-by-8:quadratic-equations:reduced:theory
+  hint:
+    text: |
+      Сопоставь коэффициенты при одинаковых степенях x после деления.
+    html: |
+      <p>Сопоставь коэффициенты при одинаковых степенях <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> после деления.</p>
+explanation:
+  text: |
+    Старший коэффициент h не равен нулю, так как h > 0. Разделим на него каждый член уравнения:
+
+    hx²/h + 2ux/h − v/h = 0
+
+    x² + (2u/h)x − v/h = 0
+
+    В записи x² + px + q = 0 буква p — коэффициент при x, а q — свободный член вместе с его знаком:
+
+    p = 2u/h, q = −v/h
+
+    Ответ: В. p = 2u/h, q = −v/h.
+
+    Проверка: h · (x² + (2u/h)x − v/h) = hx² + 2ux − v.
+  html: |
+    <p>Старший коэффициент <math><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> не равен нулю, так как <math><semantics><mrow><mi>h</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h&gt;0</annotation></semantics></math>. Разделим на него каждый член уравнения:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>h</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><mi>h</mi></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>u</mi><mi>x</mi></mrow><mi>h</mi></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>v</mi><mi>h</mi></mfrac></mstyle><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\dfrac{hx^2}{h}+\dfrac{2ux}{h}-\dfrac{v}{h}=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>u</mi></mrow><mi>h</mi></mfrac></mstyle><mi>x</mi><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>v</mi><mi>h</mi></mfrac></mstyle><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+\dfrac{2u}{h}x-\dfrac{v}{h}=0</annotation></semantics></math></p>
+    <p>В записи <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>p</mi><mi>x</mi><mo>+</mo><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+px+q=0</annotation></semantics></math> буква <math><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> — коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, а <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> — свободный член вместе с его знаком:</p>
+    <p><math><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>u</mi></mrow><mi>h</mi></mfrac></mstyle><mo separator="true">,</mo><mtext> </mtext><mi>q</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>v</mi><mi>h</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">p=\dfrac{2u}{h},\ q=-\dfrac{v}{h}</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>u</mi></mrow><mi>h</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">p=\dfrac{2u}{h}</annotation></semantics></math>, <math><semantics><mrow><mi>q</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>v</mi><mi>h</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">q=-\dfrac{v}{h}</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mi>h</mi><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>2</mn><mi>u</mi></mrow><mi>h</mi></mfrac></mstyle><mi>x</mi><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mi>v</mi><mi>h</mi></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo><mi>h</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>u</mi><mi>x</mi><mo>−</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">h\cdot\left(x^2+\dfrac{2u}{h}x-\dfrac{v}{h}\right)=hx^2+2ux-v</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 59
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'reduced'
+    type: 'make-monic'

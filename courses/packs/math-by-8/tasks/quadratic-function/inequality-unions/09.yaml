@@ -1,0 +1,135 @@
+status: active
+question:
+  text: |
+    На координатной плоскости построен график функции y = x² + 4x − 3 и проведены две горизонтальные прямые.
+
+    На координатной плоскости изображена парабола с ветвями вверх. Проведены две горизонтальные прямые. Верхняя подписана 9, нижняя −4. Каждая пересекает обе ветви.
+
+    При каких x график лежит строго выше верхней прямой или строго ниже нижней?
+  html: '<p>На координатной плоскости построен график функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y=x^2+4x-3</annotation></semantics></math> и проведены две горизонтальные прямые.</p>
+
+    <p><img src="images/inequality-unions-09-question.png" alt="На координатной плоскости изображена парабола с ветвями вверх. Проведены две горизонтальные прямые. Верхняя подписана 9, нижняя −4. Каждая пересекает обе ветви."></p>
+
+    <p>При каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> график лежит строго выше верхней прямой или строго ниже нижней?</p>'
+  images:
+  - file: images/inequality-unions-09-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−∞; −6] ∪ [−2 − √3; −2 + √3] ∪ [2; +∞)
+  - id: 2
+    text: x ∈ (−6; −2 − √3) ∪ (−2 + √3; 2)
+  - id: 3
+    text: x ∈ (−∞; −6) ∪ (−2 − √3; −2 + √3) ∪ (2; +∞)
+    correct: true
+  - id: 4
+    text: x ∈ (−∞; −6) ∪ (2; +∞)
+  - id: 5
+    text: x ∈ (−∞; −2) ∪ (2 − √3; 2 + √3) ∪ (6; +∞)
+explanation:
+  text: |
+    С рисунка читаем уровни: y = 9 и y = −4. Требуется совокупность:
+
+    x² + 4x − 3 > 9 или x² + 4x − 3 < −4
+
+    Выделим полный квадрат:
+
+    x² + 4x − 3 = x² + 4x + 4 − 7 =
+
+    = (x + 2)² − 7
+
+    Первая строка:
+
+    (x + 2)² − 7 > 9
+
+    (x + 2)² > 9 + 7
+
+    (x + 2)² > 16
+
+    Так как 16 = 4², квадрат больше 16, когда выражение в скобках меньше −4 или больше 4:
+
+    x + 2 < −4 или x + 2 > 4
+
+    x < −6 или x > 2
+
+    Вторая строка:
+
+    (x + 2)² − 7 < −4
+
+    (x + 2)² < −4 + 7
+
+    (x + 2)² < 3
+
+    −√3 < x + 2 < √3
+
+    −2 − √3 < x < −2 + √3
+
+    Так как √3 < 4, то −6 < −2 − √3 и −2 + √3 < 2: интервал лежит между лучами.
+
+    I: открытые лучи левее −6 и правее 2. II: интервал от −2 − √3 до −2 + √3 без концов. I ∪ II: оба луча и интервал между ними, все концы пустые.
+
+    Ответ: В. x ∈ (−∞; −6) ∪ (−2 − √3; −2 + √3) ∪ (2; +∞).
+
+    Проверка: при x = −2 ордината ниже нижней прямой:
+
+    (−2)² + 4 · (−2) − 3 = 4 − 8 − 3 = −7 < −4
+
+    При x = 3 ордината выше верхней:
+
+    3² + 4 · 3 − 3 = 9 + 12 − 3 = 18 > 9
+
+    При x = 0 ордината между прямыми:
+
+    0² + 4 · 0 − 3 = −3
+  html: |
+    <p>С рисунка читаем уровни: <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">y=9</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=-4</annotation></semantics></math>. Требуется совокупность:</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>3</mn><mo>&gt;</mo><mn>9</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>3</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}x^2+4x-3&gt;9\\x^2+4x-3&lt;-4\end{array}\right.</annotation></semantics></math></p>
+    <p>Выделим полный квадрат:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>3</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn><mo>−</mo><mn>7</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">x^2+4x-3=x^2+4x+4-7=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">=(x+2)^2-7</annotation></semantics></math></p>
+    <p>Первая строка:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>7</mn><mo>&gt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">(x+2)^2-7&gt;9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>9</mn><mo>+</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">(x+2)^2&gt;9+7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">(x+2)^2&gt;16</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>16</mn><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">16=4^2</annotation></semantics></math>, квадрат больше <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>, когда выражение в скобках меньше <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math> или больше <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mo>&gt;</mo><mn>4</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}x+2&lt;-4\\x+2&gt;4\end{array}\right.</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&gt;</mo><mn>2</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}x&lt;-6\\x&gt;2\end{array}\right.</annotation></semantics></math></p>
+    <p>Вторая строка:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>7</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(x+2)^2-7&lt;-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>+</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">(x+2)^2&lt;-4+7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">(x+2)^2&lt;3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>3</mn></msqrt><mo>&lt;</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>&lt;</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt3&lt;x+2&lt;\sqrt3</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>−</mo><msqrt><mn>3</mn></msqrt><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">-2-\sqrt3&lt;x&lt;-2+\sqrt3</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><msqrt><mn>3</mn></msqrt><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sqrt3&lt;4</annotation></semantics></math>, то <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>−</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">-6&lt;-2-\sqrt3</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo>&lt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2+\sqrt3&lt;2</annotation></semantics></math>: интервал лежит между лучами.</p>
+    <p><img src="images/inequality-unions-09-solution.png" alt="I: открытые лучи левее −6 и правее 2. II: интервал от −2 − √3 до −2 + √3 без концов. I ∪ II: оба луча и интервал между ними, все концы пустые."></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>−</mo><msqrt><mn>3</mn></msqrt><mo separator="true">;</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>+</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>∪</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo separator="true">;</mo><mo form="prefix" stretchy="false">+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-\infty;-6)\cup(-2-\sqrt3;-2+\sqrt3)\cup(2;+\infty)</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x=-2</annotation></semantics></math> ордината ниже нижней прямой:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>3</mn><mo>=</mo><mn>4</mn><mo>−</mo><mn>8</mn><mo>−</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(-2)^2+4\cdot(-2)-3=4-8-3=-7&lt;-4</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> ордината выше верхней:</p>
+    <p><math><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>9</mn><mo>+</mo><mn>12</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>18</mn><mo>&gt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">3^2+4\cdot3-3=9+12-3=18&gt;9</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> ордината между прямыми:</p>
+    <p><math><semantics><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>⋅</mo><mn>0</mn><mo>−</mo><mn>3</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">0^2+4\cdot0-3=-3</annotation></semantics></math></p>
+  images:
+  - file: images/inequality-unions-09-solution.png
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-unions:theory-cases
+  hint:
+    text: Прочитай ординаты обеих прямых и сравни с ними значение функции.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: outside-horizontal-levels
+  number: 216

@@ -1,0 +1,88 @@
+status: active
+question:
+  text: |
+    Реши уравнение 3z(2z − 9) = 54.
+  html: |
+    <p>Реши уравнение <math><semantics><mrow><mn>3</mn><mi>z</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>z</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>54</mn></mrow><annotation encoding="application/x-tex">3z(2z-9)=54</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        z = 0; z = 9/2
+    - id: 2
+      text: >-
+        z = −6; z = 3/2
+    - id: 3
+      text: >-
+        z = −3/2; z = 6
+      correct: true
+    - id: 4
+      text: >-
+        z = −3; z = 12
+    - id: 5
+      text: >-
+        корней нет
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-equations
+  - subject: math
+    concept: polynomials
+learning:
+  theory:
+    - math-by-8:quadratic-equations:root-formula:theory-expressions
+    - math-by-8:quadratic-equations:root-formula:theory
+  hint:
+    text: |
+      Число 3 — общий множитель обеих частей. Как упростится уравнение, если разделить на 3 до раскрытия скобок?
+    html: |
+      <p>Число 3 — общий множитель обеих частей. Как упростится уравнение, если разделить на 3 до раскрытия скобок?</p>
+explanation:
+  text: |
+    Разделим обе части на 3: z(2z − 9) = 18
+
+    2z² − 9z = 18
+
+    2z² − 9z − 18 = 0
+
+    a = 2, b = −9, c = −18
+
+    D = b² − 4ac = (−9)² − 4 · 2 · (−18) =
+
+    = 81 + 144 = 225
+
+    Так как D > 0, уравнение имеет два корня:
+
+    z₁ = (−b − √D)/(2a) = (9 − 15)/4 =
+
+    = −6/4 = −3/2
+
+    z₂ = (−b + √D)/(2a) = (9 + 15)/4 = 6
+
+    Ответ: В. z = −3/2; z = 6.
+
+    Проверка: 3 · 6 · (2 · 6 − 9) = 18 · 3 = 54.
+  html: |
+    <p>Разделим обе части на 3: <math><semantics><mrow><mi>z</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>z</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">z(2z-9)=18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>z</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi>z</mi><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">2z^2-9z=18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>2</mn><msup><mi>z</mi><mn>2</mn></msup><mo>−</mo><mn>9</mn><mi>z</mi><mo>−</mo><mn>18</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2z^2-9z-18=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn><mo separator="true">,</mo><mtext> </mtext><mi>b</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo separator="true">,</mo><mtext> </mtext><mi>c</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">a=2,\ b=-9,\ c=-18</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=b^2-4ac=(-9)^2-4\cdot2\cdot(-18)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>81</mn><mo>+</mo><mn>144</mn><mo>=</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">=81+144=225</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>z</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>−</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>9</mn><mo>−</mo><mn>15</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">z_1=\dfrac{-b-\sqrt{D}}{2a}=\dfrac{9-15}{4}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">=-\dfrac{6}{4}=-\dfrac{3}{2}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>z</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mi>b</mi><mo>+</mo><msqrt><mi>D</mi></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>9</mn><mo>+</mo><mn>15</mn></mrow><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">z_2=\dfrac{-b+\sqrt{D}}{2a}=\dfrac{9+15}{4}=6</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mi>z</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mfrac><mn>3</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">z=-\frac{3}{2}</annotation></semantics></math>; <math><semantics><mrow><mi>z</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">z=6</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>6</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mo>⋅</mo><mn>6</mn><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>18</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>54</mn></mrow><annotation encoding="application/x-tex">3\cdot6\cdot(2\cdot6-9)=18\cdot3=54</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные уравнения'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».'
+  number: 46
+  extra:
+    topic: 'quadratic-equations'
+    lesson: 'root-formula'
+    type: 'expand-products'

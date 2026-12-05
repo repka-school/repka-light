@@ -1,0 +1,69 @@
+status: active
+question:
+  text: |
+    Какая из формул задаёт обратную пропорциональность?
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y = x/7
+    - id: 2
+      text: >-
+        y = 7/x
+      correct: true
+    - id: 3
+      text: >-
+        y = 7x²
+    - id: 4
+      text: >-
+        y = (1/7)x + 2
+    - id: 5
+      text: >-
+        y = 7x
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: inverse-proportion
+  - subject: math
+    concept: linear-function
+learning:
+  hint:
+    text: >-
+      Вспомни, где стоит аргумент в формуле обратной пропорциональности: в числителе или в знаменателе.
+explanation:
+  text: |
+    Обратную пропорциональность задаёт формула y = k/x, где k ≠ 0: число делится на аргумент.
+
+    В формуле y = 7/x число 7 делится на x. Это обратная пропорциональность с коэффициентом k = 7.
+
+    Ответ: Б. y = 7/x.
+
+    Ошибки в других вариантах.
+
+    А: в формуле y = x/7 аргумент делится на число, а не число на аргумент. Это y = (1/7)x, прямая пропорциональность.
+
+    В: y = 7x² — квадратичная функция, её график — парабола.
+
+    Г: y = (1/7)x + 2 — линейная функция. Дробь в ней — коэффициент при x, а x стоит не в знаменателе.
+
+    Д: y = 7x — прямая пропорциональность. Когда x увеличивается в 2 раза, её значение тоже увеличивается в 2 раза.
+  html: |
+    <p>Обратную пропорциональность задаёт формула <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mi>k</mi><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{k}{x}</annotation></semantics></math>, где <math><semantics><mrow><mi>k</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k\ne0</annotation></semantics></math>: число делится на аргумент.</p>
+    <p>В формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>7</mn><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{7}{x}</annotation></semantics></math> число 7 делится на <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Это обратная пропорциональность с коэффициентом <math><semantics><mrow><mi>k</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">k=7</annotation></semantics></math>.</p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>7</mn><mi>x</mi></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{7}{x}</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: в формуле <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mi>x</mi><mn>7</mn></mfrac></mrow><annotation encoding="application/x-tex">y=\frac{x}{7}</annotation></semantics></math> аргумент делится на число, а не число на аргумент. Это <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>7</mn></mfrac><mi>x</mi></mrow><annotation encoding="application/x-tex">y=\frac{1}{7}x</annotation></semantics></math>, прямая пропорциональность.</p>
+    <p>В: <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=7x^2</annotation></semantics></math> — квадратичная функция, её график — парабола.</p>
+    <p>Г: <math><semantics><mrow><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>7</mn></mfrac><mi>x</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=\frac{1}{7}x+2</annotation></semantics></math> — линейная функция. Дробь в ней — коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, а <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> стоит не в знаменателе.</p>
+    <p>Д: <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>7</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y=7x</annotation></semantics></math> — прямая пропорциональность. Когда <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> увеличивается в 2 раза, её значение тоже увеличивается в 2 раза.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».'
+  number: 1
+  extra:
+    topic: 'functions'
+    lesson: 'inverse-proportion-graph'
+    type: 'recognize-inverse'

@@ -1,0 +1,85 @@
+status: active
+question:
+  text: |
+    Пункт проката может сдать на день от одного до 18 грузовых велосипедов. За каждый велосипед платят 52 рубля. Если сдано n велосипедов, дневные затраты пункта в рублях равны 2n² + 8n + 30. Какую наибольшую прибыль за день может получить пункт проката?
+  html: |
+    <p>Пункт проката может сдать на день от одного до <math><semantics><mn>18</mn><annotation encoding="application/x-tex">18</annotation></semantics></math> грузовых велосипедов. За каждый велосипед платят <math><semantics><mn>52</mn><annotation encoding="application/x-tex">52</annotation></semantics></math> рубля. Если сдано <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> велосипедов, дневные затраты пункта в рублях равны <math><semantics><mrow><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>n</mi><mo>+</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">2n^2+8n+30</annotation></semantics></math>. Какую наибольшую прибыль за день может получить пункт проката?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        212 руб.
+      correct: true
+    - id: 2
+      text: >-
+        242 руб.
+    - id: 3
+      text: >-
+        572 руб.
+    - id: 4
+      text: >-
+        360 руб.
+    - id: 5
+      text: >-
+        182 руб.
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: word-problems
+learning:
+  theory:
+    - math-by-8:quadratic-function:extremum-models:theory
+    - math-by-8:quadratic-function:extremum-models:theory-vertex
+  hint:
+    text: >-
+      Запиши, сколько заплатят все клиенты и сколько из этой суммы уйдёт на затраты.
+explanation:
+  text: |
+    Выручка за n велосипедов равна 52n рублей. Чтобы найти прибыль, вычтем затраты:
+
+    P(n) = 52n − (2n² + 8n + 30)
+
+    P(n) = −2n² + 44n − 30
+
+    Ветви параболы направлены вниз. Найдём абсциссу вершины:
+
+    n = −44/(2 · (−2)) = 44/4 = 11
+
+    Число 11 целое и лежит между 1 и 18, значит, наибольшая прибыль достижима.
+
+    P(11) = −2 · 121 + 44 · 11 − 30 =
+
+    = −242 + 484 − 30 = 212
+
+    Прибыль для каждого целого количества велосипедов от 1 до 18 отмечена отдельной точкой. Самая высокая точка соответствует 11 велосипедам и 212 рублям.
+
+    Ответ: А. 212 руб.
+
+    Проверка: за 11 велосипедов заплатят 52 · 11 = 572 рубля. Затраты составят 242 + 88 + 30 = 360 рублей. Останется 572 − 360 = 212 рублей.
+  html: |
+    <p>Выручка за <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> велосипедов равна <math><semantics><mrow><mn>52</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">52n</annotation></semantics></math> рублей. Чтобы найти прибыль, вычтем затраты:</p>
+    <p><math><semantics><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>52</mn><mi>n</mi><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>n</mi><mo>+</mo><mn>30</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(n)=52n-(2n^2+8n+30)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>44</mn><mi>n</mi><mo>−</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">P(n)=-2n^2+44n-30</annotation></semantics></math></p>
+    <p>Ветви параболы направлены вниз. Найдём абсциссу вершины:</p>
+    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>44</mn></mrow><mrow><mn>2</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>44</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">n=\dfrac{-44}{2\cdot(-2)}=\dfrac{44}{4}=11</annotation></semantics></math></p>
+    <p>Число <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> целое и лежит между <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> и <math><semantics><mn>18</mn><annotation encoding="application/x-tex">18</annotation></semantics></math>, значит, наибольшая прибыль достижима.</p>
+    <p><math><semantics><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mo>⋅</mo><mn>121</mn><mo>+</mo><mn>44</mn><mo>⋅</mo><mn>11</mn><mo>−</mo><mn>30</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">P(11)=-2\cdot121+44\cdot11-30=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>242</mn><mo>+</mo><mn>484</mn><mo>−</mo><mn>30</mn><mo>=</mo><mn>212</mn></mrow><annotation encoding="application/x-tex">=-242+484-30=212</annotation></semantics></math></p>
+    <img src="images/extremum-models-06-solution.png" alt="Прибыль для каждого целого количества велосипедов от 1 до 18 отмечена отдельной точкой. Самая высокая точка соответствует 11 велосипедам и 212 рублям.">
+    <p>Ответ: А. <math><semantics><mn>212</mn><annotation encoding="application/x-tex">212</annotation></semantics></math> руб.</p>
+    <p>Проверка: за <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> велосипедов заплатят <math><semantics><mrow><mn>52</mn><mo>⋅</mo><mn>11</mn><mo>=</mo><mn>572</mn></mrow><annotation encoding="application/x-tex">52\cdot11=572</annotation></semantics></math> рубля. Затраты составят <math><semantics><mrow><mn>242</mn><mo>+</mo><mn>88</mn><mo>+</mo><mn>30</mn><mo>=</mo><mn>360</mn></mrow><annotation encoding="application/x-tex">242+88+30=360</annotation></semantics></math> рублей. Останется <math><semantics><mrow><mn>572</mn><mo>−</mo><mn>360</mn><mo>=</mo><mn>212</mn></mrow><annotation encoding="application/x-tex">572-360=212</annotation></semantics></math> рублей.</p>
+  images:
+    - file: images/extremum-models-06-solution.png
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 137
+  extra:
+    topic: quadratic-function
+    lesson: extremum-models
+    type: extremum-word

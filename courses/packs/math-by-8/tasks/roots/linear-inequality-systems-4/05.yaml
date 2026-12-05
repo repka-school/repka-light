@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Решением какой совокупности неравенств является любое число?
+  html: |
+    <p>Решением какой совокупности неравенств является любое число?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      x < 6 или x ≥ 6
+    correct: true
+  - id: 2
+    text: >-
+      x < 6 или x > 6
+  - id: 3
+    text: >-
+      x ≤ −6 или x ≥ 6
+  - id: 4
+    text: >-
+      x ≤ 6 или x < −6
+  - id: 5
+    text: >-
+      Ни одной из них
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: linear-inequalities
+learning:
+  hint:
+    text: Поищи у каждой пары лучей точку, которую не покрывает ни один из них.
+  theory:
+  - math-by-8:roots:linear-inequality-systems-4:theory
+explanation:
+  text: |
+    Чтобы получить всю прямую, надо охватить числа по обе стороны от границы и саму границу.
+
+    Левый луч x < 6 охватывает числа меньше 6. Правый луч x ≥ 6 охватывает остальные числа, в том числе 6.
+
+    Ответ: А. x < 6 или x ≥ 6.
+
+    Ошибки в других вариантах.
+
+    Б: число 6 не принадлежит ни одному из двух открытых лучей.
+
+    В: между −6 и 6 есть пропуск. Например, 0 не подходит.
+
+    Г: оба луча направлены влево и пропускают, например, 7.
+
+    Д: совокупность А подходит. Ответ «ни одной» получается, если искать у лучей общую часть, как у системы: у лучей x < 6 и x ≥ 6 её нет.
+  html: |
+    <p>Чтобы получить всю прямую, надо охватить числа по обе стороны от границы и саму границу.</p>
+    <p>Левый луч <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x&lt;6</annotation></semantics></math> охватывает числа меньше <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>. Правый луч <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x\ge6</annotation></semantics></math> охватывает остальные числа, в том числе <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>.</p>
+    <p>Ответ: А. <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x &lt; 6</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x \ge  6</annotation></semantics></math>.</p>
+    <p>Ошибки в других вариантах.</p>
+    <p>Б: число <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> не принадлежит ни одному из двух открытых лучей.</p>
+    <p>В: между <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-6</annotation></semantics></math> и <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> есть пропуск. Например, <math><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> не подходит.</p>
+    <p>Г: оба луча направлены влево и пропускают, например, <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>.</p>
+    <p>Д: совокупность А подходит. Ответ «ни одной» получается, если искать у лучей общую часть, как у системы: у лучей <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x&lt;6</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">x\ge6</annotation></semantics></math> её нет.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: linear-inequality-systems-4
+    type: compose-collection
+  number: 311

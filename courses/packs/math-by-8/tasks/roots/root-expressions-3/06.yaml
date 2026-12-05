@@ -1,0 +1,75 @@
+status: active
+question:
+  text: |
+    Сократи дробь (15√7 − 40)/(√7 − 3)².
+  html: |
+    <p>Сократи дробь <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>15</mn><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>40</mn></mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{15\sqrt7-40}{(\sqrt7-3)^2}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        5/2
+    - id: 2
+      text: >-
+        −2/5
+    - id: 3
+      text: >-
+        −5/2
+      correct: true
+    - id: 4
+      text: >-
+        −5/4
+    - id: 5
+      text: >-
+        −1/2
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: rational-fractions
+  - subject: math
+    concept: factoring
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-3:theory
+  hint:
+    text: >-
+      Раскрой квадрат разности в знаменателе.
+explanation:
+  text: |
+    (√7 − 3)² = (√7)² − 2 · 3√7 + 3² =
+
+    = 7 − 6√7 + 9 = 16 − 6√7 =
+
+    = 2(8 − 3√7)
+
+    Вынесем из числителя отрицательный множитель, чтобы получить ту же скобку:
+
+    15√7 − 40 = −5(8 − 3√7)
+
+    Так как 7 < 9, то √7 < 3 и (√7 − 3)² > 0. Значит, множитель 8 − 3√7 отличен от нуля.
+
+    (−5(8 − 3√7))/(2(8 − 3√7)) = −5/2
+
+    Ответ: В. −5/2.
+  html: |
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo>+</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt7-3)^2=(\sqrt7)^2-2\cdot3\sqrt7+3^2=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>7</mn><mo>−</mo><mn>6</mn><msqrt><mn>7</mn></msqrt><mo>+</mo><mn>9</mn><mo>=</mo><mn>16</mn><mo>−</mo><mn>6</mn><msqrt><mn>7</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=7-6\sqrt7+9=16-6\sqrt7=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">=2(8-3\sqrt7)</annotation></semantics></math></p>
+    <p>Вынесем из числителя отрицательный множитель, чтобы получить ту же скобку:</p>
+    <p><math><semantics><mrow><mn>15</mn><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>40</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">15\sqrt7-40=-5(8-3\sqrt7)</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mn>7</mn><mo>&lt;</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">7&lt;9</annotation></semantics></math>, то <math><semantics><mrow><msqrt><mn>7</mn></msqrt><mo>&lt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\sqrt7&lt;3</annotation></semantics></math> и <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>7</mn></msqrt><mo>−</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(\sqrt7-3)^2&gt;0</annotation></semantics></math>. Значит, множитель <math><semantics><mrow><mn>8</mn><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt></mrow><annotation encoding="application/x-tex">8-3\sqrt7</annotation></semantics></math> отличен от нуля.</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mrow><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>8</mn><mo>−</mo><mn>3</mn><msqrt><mn>7</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{-5(8-3\sqrt7)}{2(8-3\sqrt7)}=-\dfrac52</annotation></semantics></math></p>
+    <p>Ответ: В. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac52</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 186
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-3'
+    type: 'reduce-square-fraction'

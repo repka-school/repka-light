@@ -1,0 +1,60 @@
+status: active
+question:
+  text: |
+    Найди значение выражения √(36 · 289).
+  html: |
+    <p>Найди значение выражения <math><semantics><msqrt><mrow><mn>36</mn><mo>⋅</mo><mn>289</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{36\cdot289}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        23
+    - id: 2
+      text: >-
+        102
+      correct: true
+    - id: 3
+      text: >-
+        306
+    - id: 4
+      text: >-
+        1734
+    - id: 5
+      text: >-
+        10 404
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Не перемножай числа под корнем: извлеки корень из каждого множителя отдельно.
+explanation:
+  text: |
+    Оба множителя неотрицательны, поэтому корень из произведения равен произведению корней из множителей.
+
+    √289 = 17, так как 17 ≥ 0 и 17² = 289.
+
+    √(36 · 289) = √36 · √289 =
+
+    = 6 · 17 = 102
+
+    Ответ: Б. 102.
+  html: |
+    <p>Оба множителя неотрицательны, поэтому корень из произведения равен произведению корней из множителей.</p>
+    <p><math><semantics><mrow><msqrt><mn>289</mn></msqrt><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">\sqrt{289}=17</annotation></semantics></math>, так как <math><semantics><mrow><mn>17</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">17\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>17</mn><mn>2</mn></msup><mo>=</mo><mn>289</mn></mrow><annotation encoding="application/x-tex">17^2=289</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><msqrt><mrow><mn>36</mn><mo>⋅</mo><mn>289</mn></mrow></msqrt><mo>=</mo><msqrt><mn>36</mn></msqrt><mo>⋅</mo><msqrt><mn>289</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{36\cdot289}=\sqrt{36}\cdot\sqrt{289}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>17</mn><mo>=</mo><mn>102</mn></mrow><annotation encoding="application/x-tex">=6\cdot17=102</annotation></semantics></math></p>
+    <p>Ответ: Б. 102.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 64
+  extra:
+    topic: 'roots'
+    lesson: 'root-properties'
+    type: 'root-of-product'

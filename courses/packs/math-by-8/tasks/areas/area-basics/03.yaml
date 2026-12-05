@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Фигуру разрезали на три части, как на рисунке. Площадь всей фигуры 38 см², площади двух частей подписаны на рисунке. Найди площадь третьей части.
+
+    Фигура в форме домика разрезана на три части: сверху треугольник с подписью 9 см², под ним две части рядом — левая с вопросительным знаком и правая с подписью 14 см².
+  html: |
+    <p>Фигуру разрезали на три части, как на рисунке. Площадь всей фигуры 38 см², площади двух частей подписаны на рисунке. Найди площадь третьей части.</p>
+    <p><img src="images/area-basics-03-question.png" alt="Фигура в форме домика разрезана на три части: сверху треугольник с подписью 9 см², под ним две части рядом — левая с вопросительным знаком и правая с подписью 14 см²."></p>
+  images:
+    - file: images/area-basics-03-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        23 см²
+    - id: 2
+      text: >-
+        15 см²
+      correct: true
+    - id: 3
+      text: >-
+        61 см²
+    - id: 4
+      text: >-
+        24 см²
+    - id: 5
+      text: >-
+        33 см²
+points: 1
+difficulty: easy
+classification:
+  - subject: math
+    concept: area-perimeter
+learning:
+  hint:
+    text: >-
+      Площадь фигуры равна сумме площадей частей, на которые она разрезана. Обозначь неизвестную площадь буквой и составь равенство.
+  theory:
+    - math-by-8:areas:area-basics:theory
+explanation:
+  text: |
+    Площадь фигуры равна сумме площадей частей, на которые она разбита. Обозначим площадь третьей части S см²:
+
+    S + 14 + 9 = 38
+
+    S + 23 = 38
+
+    S = 38 − 23 = 15
+
+    Ответ: Б. 15 см².
+
+    Проверка: 15 + 14 + 9 = 38.
+  html: |
+    <p>Площадь фигуры равна сумме площадей частей, на которые она разбита. Обозначим площадь третьей части <math><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> см²:</p>
+    <p><math><semantics><mrow><mi>S</mi><mo>+</mo><mn>14</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">S+14+9=38</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>S</mi><mo>+</mo><mn>23</mn><mo>=</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">S+23=38</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>S</mi><mo>=</mo><mn>38</mn><mo>−</mo><mn>23</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">S=38-23=15</annotation></semantics></math></p>
+    <p>Ответ: Б. 15 см².</p>
+    <p>Проверка: <math><semantics><mrow><mn>15</mn><mo>+</mo><mn>14</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">15+14+9=38</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Площади многоугольников'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Площади многоугольников».'
+  number: 3
+  extra:
+    topic: 'areas'
+    lesson: 'area-basics'
+    type: 'area-additivity'

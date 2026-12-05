@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |
+    На единичной сетке у параболы с ветвями вниз отмечены три точки пересечения с осями. На горизонтальной оси это −2 и 4, на вертикальной оси — 4.
+
+    Найди формулу квадратичной функции по трём отмеченным точкам.
+  html: |
+    <p><img src="images/graph-algorithm-12-question.png" alt="На единичной сетке у параболы с ветвями вниз отмечены три точки пересечения с осями. На горизонтальной оси это −2 и 4, на вертикальной оси — 4."></p>
+    <p>Найди формулу квадратичной функции по трём отмеченным точкам.</p>
+  images:
+  - file: images/graph-algorithm-12-question.png
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      y = 0,5(x + 2)(x − 4)
+  - id: 2
+    text: >-
+      y = −0,5(x − 2)(x + 4)
+  - id: 3
+    text: >-
+      y = −2(x + 2)(x − 4)
+  - id: 4
+    text: >-
+      y = −0,5(x + 2)(x − 4)
+    correct: true
+  - id: 5
+    text: >-
+      y = −(x + 2)(x − 4)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: quadratic-function
+- subject: math
+  concept: factoring
+- subject: math
+  concept: function-graphs
+learning:
+  theory:
+    - math-by-8:quadratic-function:graph-algorithm:theory-read
+  hint:
+    text: |
+      Запиши множители, которые обращаются в нуль в точках пересечения с горизонтальной осью.
+    html: |
+      <p>Запиши множители, которые обращаются в нуль в точках пересечения с горизонтальной осью.</p>
+explanation:
+  text: |
+    Нули функции равны −2 и 4, поэтому её формула имеет вид y = a(x + 2)(x − 4).
+
+    Третья точка на рисунке — (0; 4). Подставим её координаты:
+
+    4 = a(0 + 2)(0 − 4)
+
+    4 = −8a
+
+    a = 4/(−8) = −0,5
+
+    Подставим коэффициент в произведение: y = −0,5(x + 2)(x − 4).
+
+    Ответ: Г. y = −0,5(x + 2)(x − 4).
+  html: |
+    <p>Нули функции равны <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> и <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>, поэтому её формула имеет вид <math><semantics><mrow><mi>y</mi><mo>=</mo><mi>a</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=a(x+2)(x-4)</annotation></semantics></math>.</p>
+    <p>Третья точка на рисунке — <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo separator="true">;</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(0;4)</annotation></semantics></math>. Подставим её координаты:</p>
+    <p><math><semantics><mrow><mn>4</mn><mo>=</mo><mi>a</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">4=a(0+2)(0-4)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>8</mn><mi>a</mi></mrow><annotation encoding="application/x-tex">4=-8a</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>a</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>4</mn><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>8</mn></mrow></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn></mrow><annotation encoding="application/x-tex">a=\dfrac{4}{-8}=-0{,}5</annotation></semantics></math></p>
+    <p>Подставим коэффициент в произведение: <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=-0{,}5(x+2)(x-4)</annotation></semantics></math>.</p>
+    <p>Ответ: Г. <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,5</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y=-0{,}5(x+2)(x-4)</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: graph-algorithm
+    type: coef-from-graph
+  number: 72

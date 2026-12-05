@@ -1,0 +1,95 @@
+status: active
+question:
+  text: |
+    У функции y = −0,6x² обозначим значения при x = −3,5 и x = 2,5 через y(−3,5) и y(2,5) соответственно. Какое утверждение об этих значениях верно?
+  html: |
+    <p>У функции <math><semantics><mrow><mi>y</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">y=-0{,}6x^2</annotation></semantics></math> обозначим значения при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">x=-3{,}5</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x=2{,}5</annotation></semantics></math> через <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-3{,}5)</annotation></semantics></math> и <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(2{,}5)</annotation></semantics></math> соответственно. Какое утверждение об этих значениях верно?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+    - id: 1
+      text: >-
+        y(−3,5) > y(2,5), так как 3,5 > 2,5
+    - id: 2
+      text: >-
+        y(−3,5) < y(2,5), так как 3,5 > 2,5 и −0,6 < 0
+      correct: true
+    - id: 3
+      text: >-
+        y(−3,5) < y(2,5), так как −3,5 < 2,5
+    - id: 4
+      text: >-
+        y(−3,5) > y(2,5), так как −3,5 < 2,5 и −0,6 < 0
+    - id: 5
+      text: >-
+        y(−3,5) > y(2,5), так как −0,6 · (−3,5) > −0,6 · 2,5
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: quadratic-function
+  - subject: math
+    concept: function-properties
+learning:
+  hint:
+    text: >-
+      Значения этой функции в противоположных точках равны. Замени отрицательный аргумент противоположным, сравни квадраты аргументов и вспомни о знаке коэффициента.
+explanation:
+  text: |
+    Значения функции в противоположных точках равны, потому что (−x)² = x². Поэтому значение при x = −3,5 такое же, как при x = 3,5:
+
+    y(−3,5) = y(3,5)
+
+    Остаётся сравнить значения при x = 3,5 и x = 2,5. У большего положительного числа больше квадрат:
+
+    3,5² > 2,5²
+
+    Умножим обе части на −0,6. Множитель отрицательный, поэтому знак неравенства меняется:
+
+    −0,6 · 3,5² < −0,6 · 2,5²
+
+    y(−3,5) < y(2,5)
+
+    Ответ: Б. y(−3,5) < y(2,5), так как 3,5 > 2,5 и −0,6 < 0.
+
+    Проверка: y(−3,5) = −0,6 · 12,25 = −7,35
+
+    y(2,5) = −0,6 · 6,25 = −3,75
+
+    −7,35 < −3,75
+
+    Ошибки в других вариантах.
+
+    А: больший модуль аргумента даёт большее значение только при a > 0. Здесь a = −0,6 < 0, и при умножении на a знак неравенства меняется.
+
+    В: знак верный, а причина нет: значение зависит от x², поэтому сравнивают модули аргументов, а не сами аргументы. Для x = −1 та же причина дала бы y(−1) < y(2,5), а на деле y(−1) = −0,6, y(2,5) = −3,75 и −0,6 > −3,75.
+
+    Г: сравнили сами аргументы, а не их модули. Значение зависит от квадрата: (−3,5)² = 12,25 больше, чем 2,5² = 6,25.
+
+    Д: аргумент забыли возвести в квадрат и сравнили −0,6x вместо −0,6x².
+  html: |
+    <p>Значения функции в противоположных точках равны, потому что <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(-x)^2=x^2</annotation></semantics></math>. Поэтому значение при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">x=-3{,}5</annotation></semantics></math> такое же, как при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">x=3{,}5</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-3{,}5)=y(3{,}5)</annotation></semantics></math></p>
+    <p>Остаётся сравнить значения при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">x=3{,}5</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">x=2{,}5</annotation></semantics></math>. У большего положительного числа больше квадрат:</p>
+    <p><math><semantics><mrow><msup><mn>3,5</mn><mn>2</mn></msup><mo>&gt;</mo><msup><mn>2,5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3{,}5^2&gt;2{,}5^2</annotation></semantics></math></p>
+    <p>Умножим обе части на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn></mrow><annotation encoding="application/x-tex">-0{,}6</annotation></semantics></math>. Множитель отрицательный, поэтому знак неравенства меняется:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><mo>⋅</mo><msup><mn>3,5</mn><mn>2</mn></msup><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><mo>⋅</mo><msup><mn>2,5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-0{,}6\cdot3{,}5^2&lt;-0{,}6\cdot2{,}5^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-3{,}5)&lt;y(2{,}5)</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-3{,}5)&lt;y(2{,}5)</annotation></semantics></math>, так как <math><semantics><mrow><mn>3,5</mn><mo>&gt;</mo><mn>2,5</mn></mrow><annotation encoding="application/x-tex">3{,}5&gt;2{,}5</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-0{,}6&lt;0</annotation></semantics></math>.</p>
+    <p>Проверка: <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><mo>⋅</mo><mn>12,25</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7,35</mn></mrow><annotation encoding="application/x-tex">y(-3{,}5)=-0{,}6\cdot12{,}25=-7{,}35</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><mo>⋅</mo><mn>6,25</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,75</mn></mrow><annotation encoding="application/x-tex">y(2{,}5)=-0{,}6\cdot6{,}25=-3{,}75</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>7,35</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>3,75</mn></mrow><annotation encoding="application/x-tex">-7{,}35&lt;-3{,}75</annotation></semantics></math></p>
+    <p>Ошибки в других вариантах.</p>
+    <p>А: больший модуль аргумента даёт большее значение только при <math><semantics><mrow><mi>a</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a&gt;0</annotation></semantics></math>. Здесь <math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=-0{,}6&lt;0</annotation></semantics></math>, и при умножении на <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> знак неравенства меняется.</p>
+    <p>В: знак верный, а причина нет: значение зависит от <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>, поэтому сравнивают модули аргументов, а не сами аргументы. Для <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math> та же причина дала бы <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">y(-1)&lt;y(2{,}5)</annotation></semantics></math>, а на деле <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn></mrow><annotation encoding="application/x-tex">y(-1)=-0{,}6</annotation></semantics></math>, <math><semantics><mrow><mi>y</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3,75</mn></mrow><annotation encoding="application/x-tex">y(2{,}5)=-3{,}75</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>3,75</mn></mrow><annotation encoding="application/x-tex">-0{,}6&gt;-3{,}75</annotation></semantics></math>.</p>
+    <p>Г: сравнили сами аргументы, а не их модули. Значение зависит от квадрата: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>3,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>12,25</mn></mrow><annotation encoding="application/x-tex">(-3{,}5)^2=12{,}25</annotation></semantics></math> больше, чем <math><semantics><mrow><msup><mn>2,5</mn><mn>2</mn></msup><mo>=</mo><mn>6,25</mn></mrow><annotation encoding="application/x-tex">2{,}5^2=6{,}25</annotation></semantics></math>.</p>
+    <p>Д: аргумент забыли возвести в квадрат и сравнили <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">-0{,}6x</annotation></semantics></math> вместо <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>0,6</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">-0{,}6x^2</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратичная функция'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».'
+  number: 12
+  extra:
+    topic: 'quadratic-function'
+    lesson: 'y-ax2'
+    type: 'compare-symmetric-values'

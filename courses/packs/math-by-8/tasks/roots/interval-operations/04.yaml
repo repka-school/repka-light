@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Найди пересечение лучей (−∞; √14] и (3; +∞).
+  html: '<p>Найди пересечение лучей <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><msqrt><mn>14</mn></msqrt><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,\sqrt{14}]</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3;\,+\infty)</annotation></semantics></math>.</p>
+
+    '
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: (3; √14]
+    correct: true
+  - id: 2
+    text: ∅
+  - id: 3
+    text: '[3; √14]'
+  - id: 4
+    text: (3; √14)
+  - id: 5
+    text: (−∞; +∞)
+points: 1
+difficulty: easy
+classification:
+- subject: math
+  concept: linear-inequalities
+- subject: math
+  concept: real-numbers
+learning:
+  hint:
+    text: |
+      Сравни 14 с квадратом числа 3.
+    html: '<p>Сравни <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> с квадратом числа <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+
+      '
+  theory:
+  - math-by-8:roots:real-order:theory
+  - math-by-8:roots:interval-operations:theory
+explanation:
+  text: |
+    Сравним число 14 с квадратами соседних целых чисел.
+
+    3² = 9 < 14 < 16 = 4².
+
+    3 < √14 < 4.
+
+    Сверху луч идёт влево от закрашенной точки √14, снизу вправо от пустого кружка 3. На оси между 3 и √14 выделен общий участок.
+
+    Оба луча покрывают числа между 3 и √14. Число 3 не входит во второй луч, а √14 входит в оба.
+
+    Ответ: А. (3; √14].
+  html: '<p>Сравним число <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> с квадратами соседних целых чисел.</p>
+
+    <p><math><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn><mo>&lt;</mo><mn>14</mn><mo>&lt;</mo><mn>16</mn><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">3^2=9&lt;14&lt;16=4^2</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><mn>3</mn><mo>&lt;</mo><msqrt><mn>14</mn></msqrt><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">3&lt;\sqrt{14}&lt;4</annotation></semantics></math>.</p>
+
+    <p><img src="images/roots-interval-operations-04-solution.png" alt="Сверху луч идёт влево от закрашенной точки √14, снизу вправо от пустого кружка 3. На оси между
+    3 и √14 выделен общий участок."></p>
+
+    <p>Оба луча покрывают числа между <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> и <math><semantics><msqrt><mn>14</mn></msqrt><annotation encoding="application/x-tex">\sqrt{14}</annotation></semantics></math>. Число <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> не входит во второй луч, а <math><semantics><msqrt><mn>14</mn></msqrt><annotation encoding="application/x-tex">\sqrt{14}</annotation></semantics></math> входит в оба.</p>
+
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><msqrt><mn>14</mn></msqrt><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(3;\,\sqrt{14}]</annotation></semantics></math>.</p>
+
+    '
+  images:
+  - file: images/roots-interval-operations-04-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема
+    «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: interval-operations
+    type: interval-intersection
+  number: 256

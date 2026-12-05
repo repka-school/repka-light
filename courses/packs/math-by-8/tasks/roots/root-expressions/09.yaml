@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Найди значение выражения (√75 + √243 − √108) : √3.
+  html: |
+    <p>Найди значение выражения <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>75</mn></msqrt><mo>+</mo><msqrt><mn>243</mn></msqrt><mo>−</mo><msqrt><mn>108</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">(\sqrt{75}+\sqrt{243}-\sqrt{108}):\sqrt{3}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        5 + 3√3
+    - id: 2
+      text: >-
+        20
+    - id: 3
+      text: >-
+        √70
+    - id: 4
+      text: >-
+        24
+    - id: 5
+      text: >-
+        8
+      correct: true
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions:theory-brackets
+  hint:
+    text: >-
+      Раздели на √3 каждый корень в скобках по отдельности: частное корней равно корню из частного.
+explanation:
+  text: |
+    Разделим на √3 каждый корень в скобках, частное корней — корень из частного:
+
+    (√75 + √243 − √108) : √3 =
+
+    = √(75 : 3) + √(243 : 3) − √(108 : 3) =
+
+    = √25 + √81 − √36 =
+
+    = 5 + 9 − 6 = 8
+
+    Ответ: Д. 8.
+
+    Проверка: вынесем множители из-под корней в скобках.
+
+    √75 + √243 − √108 =
+
+    = 5√3 + 9√3 − 6√3 = 8√3
+
+    8√3 : √3 = 8
+  html: |
+    <p>Разделим на <math><semantics><msqrt><mn>3</mn></msqrt><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math> каждый корень в скобках, частное корней — корень из частного:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>75</mn></msqrt><mo>+</mo><msqrt><mn>243</mn></msqrt><mo>−</mo><msqrt><mn>108</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>3</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{75}+\sqrt{243}-\sqrt{108}):\sqrt{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>75</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>3</mn></mrow></msqrt><mo>+</mo><msqrt><mrow><mn>243</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>3</mn></mrow></msqrt><mo>−</mo><msqrt><mrow><mn>108</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>3</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{75:3}+\sqrt{243:3}-\sqrt{108:3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>25</mn></msqrt><mo>+</mo><msqrt><mn>81</mn></msqrt><mo>−</mo><msqrt><mn>36</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{25}+\sqrt{81}-\sqrt{36}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>5</mn><mo>+</mo><mn>9</mn><mo>−</mo><mn>6</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">=5+9-6=8</annotation></semantics></math></p>
+    <p>Ответ: Д. 8.</p>
+    <p>Проверка: вынесем множители из-под корней в скобках.</p>
+    <p><math><semantics><mrow><msqrt><mn>75</mn></msqrt><mo>+</mo><msqrt><mn>243</mn></msqrt><mo>−</mo><msqrt><mn>108</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{75}+\sqrt{243}-\sqrt{108}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>+</mo><mn>9</mn><msqrt><mn>3</mn></msqrt><mo>−</mo><mn>6</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><mn>8</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">=5\sqrt{3}+9\sqrt{3}-6\sqrt{3}=8\sqrt{3}</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mn>8</mn><msqrt><mn>3</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>3</mn></msqrt><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">8\sqrt{3}:\sqrt{3}=8</annotation></semantics></math></p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 165
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions'
+    type: 'distribute-root'

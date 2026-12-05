@@ -1,0 +1,64 @@
+status: active
+question:
+  text: |
+    Реши совокупность неравенств.
+
+    (x + 1,8)(x − 0,6) < 0 или (0,6 − x)(x − 3,2) ≥ 0
+  html: |
+    <p>Реши совокупность неравенств.</p>
+    <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>1,8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>0,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0,6</mn><mo>−</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>3,2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}(x+1{,}8)(x-0{,}6)&lt;0\\(0{,}6-x)(x-3{,}2)\ge0\end{array}\right.</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: x ∈ (−1,8; 0,6) ∪ (0,6; 3,2]
+  - id: 2
+    text: x ∈ [−1,8; 3,2]
+  - id: 3
+    text: x ∈ (−1,8; 0,6)
+  - id: 4
+    text: x ∈ (−1,8; 3,2)
+  - id: 5
+    text: x ∈ (−1,8; 3,2]
+    correct: true
+points: 2
+difficulty: medium
+explanation:
+  text: |
+    Первое произведение отрицательно между своими нулями: x ∈ (−1,8; 0,6).
+
+    Во второй строке между нулями оба множителя отрицательны, снаружи — разных знаков. Равенство допускается: x ∈ [0,6; 3,2].
+
+    Вторая строка принимает 0,6, поэтому участки соединяются.
+
+    I: (−1,8; 0,6). II: [0,6; 3,2]. На нижней оси один участок (−1,8; 3,2].
+
+    Ответ: Д. x ∈ (−1,8; 3,2].
+
+    Проверка: при x = 0,6 оба произведения равны нулю, и условие второй строки выполнено. При x = 3,2 оно тоже выполнено. При x = −1,8 первое произведение равно нулю, второе равно 2,4 · (−5) = −12.
+  html: |
+    <p>Первое произведение отрицательно между своими нулями: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn><mo separator="true">;</mo><mn>0,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(-1{,}8;0{,}6)</annotation></semantics></math>.</p>
+    <p>Во второй строке между нулями оба множителя отрицательны, снаружи — разных знаков. Равенство допускается: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>0,6</mn><mo separator="true">;</mo><mn>3,2</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[0{,}6;3{,}2]</annotation></semantics></math>.</p>
+    <p>Вторая строка принимает <math><semantics><mn>0,6</mn><annotation encoding="application/x-tex">0{,}6</annotation></semantics></math>, поэтому участки соединяются.</p>
+    <p><img src="images/inequality-unions-02-solution.png" alt="I: (−1,8; 0,6). II: [0,6; 3,2]. На нижней оси один участок (−1,8; 3,2]."></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn><mo separator="true">;</mo><mn>3,2</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">x \in  (-1{,}8; 3{,}2]</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0,6</mn></mrow><annotation encoding="application/x-tex">x=0{,}6</annotation></semantics></math> оба произведения равны нулю, и условие второй строки выполнено. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3,2</mn></mrow><annotation encoding="application/x-tex">x=3{,}2</annotation></semantics></math> оно тоже выполнено. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn></mrow><annotation encoding="application/x-tex">x=-1{,}8</annotation></semantics></math> первое произведение равно нулю, второе равно <math><semantics><mrow><mn>2,4</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">2{,}4\cdot(-5)=-12</annotation></semantics></math>.</p>
+  images:
+  - file: images/inequality-unions-02-solution.png
+classification:
+- subject: math
+  concept: quadratic-inequalities
+learning:
+  theory:
+  - math-by-8:quadratic-function:inequality-unions:theory
+  hint:
+    text: Определи знак каждого произведения между его нулями.
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: inequality-unions
+    type: quadratic-union
+  number: 209

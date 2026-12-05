@@ -1,0 +1,118 @@
+status: active
+question:
+  text: |-
+    Реши уравнение:
+
+    (x² − 4x)² + 20 = 5(x − 2)²
+  html: |
+    <p>Реши уравнение:</p>
+    <p><math display="block"><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>20</mn><mo>=</mo><mn>5</mn><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(x^2-4x)^2+20=5(x-2)^2</annotation></semantics></math></p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      x = 4; x = 9
+  - id: 2
+    text: >-
+      x = −5; x = −4; x = 0; x = 1
+  - id: 3
+    text: >-
+      x = −7; x = −2; x = 6; x = 11
+  - id: 4
+    text: >-
+      x = 1; x = 2; x = 6; x = 7
+  - id: 5
+    text: >-
+      x = −1; x = 0; x = 4; x = 5
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: reducible-to-quadratic
+- subject: math
+  concept: abbreviated-multiplication
+learning:
+  theory:
+  - math-by-8:quadratic-equations:whole-equations:theory-factors
+  hint:
+    text: |-
+      Раскрой квадрат двучлена справа и сравни его с выражением в левых скобках.
+explanation:
+  text: |
+    Так как (x − 2)² = x² − 4x + 4, обозначим t = (x − 2)²:
+
+    x² − 4x = t − 4
+
+    (t − 4)² + 20 = 5t
+
+    t² − 8t + 16 + 20 = 5t
+
+    t² − 13t + 36 = 0
+
+    D = (−13)² − 4 · 1 · 36 =
+
+    = 169 − 144 = 25
+
+    Так как D > 0, уравнение имеет два корня:
+
+    t₁ = (13 − 5)/2 = 4
+
+    t₂ = (13 + 5)/2 = 9
+
+    Вернёмся к x. При t = 4:
+
+    (x − 2)² = 4
+
+    x − 2 = −2 или x − 2 = 2
+
+    x₁ = 0
+
+    x₂ = 4
+
+    При t = 9:
+
+    (x − 2)² = 9
+
+    x − 2 = −3 или x − 2 = 3
+
+    x₃ = −1
+
+    x₄ = 5
+
+    Ответ: Д. x = −1; x = 0; x = 4; x = 5.
+
+    Проверка: при x = 5 левая часть равна (25 − 20)² + 20 = 45, правая равна 5 · (5 − 2)² = 45.
+  html: |
+    <p>Так как <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(x-2)^2=x^2-4x+4</annotation></semantics></math>, обозначим <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t=(x-2)^2</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>=</mo><mi>t</mi><mo>−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x^2-4x=t-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>20</mn><mo>=</mo><mn>5</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">(t-4)^2+20=5t</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>8</mn><mi>t</mi><mo>+</mo><mn>16</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>5</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">t^2-8t+16+20=5t</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mn>13</mn><mi>t</mi><mo>+</mo><mn>36</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2-13t+36=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>36</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-13)^2-4\cdot1\cdot36=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>169</mn><mo>−</mo><mn>144</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">=169-144=25</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>13</mn><mo>−</mo><mn>5</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t_1=\dfrac{13-5}{2}=4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>t</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>13</mn><mo>+</mo><mn>5</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">t_2=\dfrac{13+5}{2}=9</annotation></semantics></math></p>
+    <p>Вернёмся к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">t=4</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(x-2)^2=4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>−</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>−</mo><mn>2</mn><mo>=</mo><mn>2</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}x-2=-2\\x-2=2\end{array}\right.</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x_1=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_2=4</annotation></semantics></math></p>
+    <p>При <math><semantics><mrow><mi>t</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">t=9</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">(x-2)^2=9</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">[</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>−</mo><mn>2</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>−</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\left[\begin{array}{l}x-2=-3\\x-2=3\end{array}\right.</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>3</mn></msub><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_3=-1</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>4</mn></msub><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x_4=5</annotation></semantics></math></p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=-1</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x=4</annotation></semantics></math>; <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math>.</p>
+    <p>Проверка: при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=5</annotation></semantics></math> левая часть равна <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>25</mn><mo>−</mo><mn>20</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>20</mn><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">(25-20)^2+20=45</annotation></semantics></math>, правая равна <math><semantics><mrow><mn>5</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">5\cdot(5-2)^2=45</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 109
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+    type: square-offset-substitution

@@ -1,0 +1,36 @@
+kind: theory
+status: active
+question:
+  text: |-
+    Как короче записать произведение (x² + x − 13)(x² + x + 8)? В обеих скобках есть x² + x. Назови эту сумму буквой t и получишь (t − 13)(t + 8). Каждая скобка сохранила свою постоянную часть.
+
+    Иногда одинаковая часть скрыта в произведении четырёх множителей. Вспомни формулу (x + a)(x + b) = x² + (a + b)x + ab. Коэффициент при x равен сумме чисел a и b.
+
+    Чтобы выбрать замену, действуй так. 1) Подбери две пары множителей с одинаковой суммой чисел, прибавленных к x. 2) Перемножь скобки в каждой паре. 3) Обозначь буквой общую часть двух многочленов.
+
+    Например, в произведении (x + 4)(x − 9)(x + 6)(x − 7) соедини первую скобку с последней, а две средние — друг с другом. Суммы 4 − 7 и −9 + 6 равны −3.
+
+    Первая пара даёт x² − 3x − 28, вторая — x² − 3x − 54. При t = x² − 3x всё произведение принимает вид (t − 28)(t − 54). Если известно его значение, можно составить квадратное уравнение для t.
+
+    Обрати внимание: при ненулевом значении произведения приравнивать множители к нулю нельзя.
+
+    Запомни: одинаковые суммы чисел в двух парах дают одинаковые линейные члены при раскрытии скобок.
+  html: |
+    <p>Как короче записать произведение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x^2+x-13)(x^2+x+8)</annotation></semantics></math>? В обеих скобках есть <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">x^2+x</annotation></semantics></math>. Назови эту сумму буквой <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> и получишь <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>13</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(t-13)(t+8)</annotation></semantics></math>. Каждая скобка сохранила свою постоянную часть.</p>
+    <p>Иногда одинаковая часть скрыта в произведении четырёх множителей. Вспомни формулу <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mi>a</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">(x+a)(x+b)=x^2+(a+b)x+ab</annotation></semantics></math>. Коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен сумме чисел <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.</p>
+    <p>Чтобы выбрать замену, действуй так. 1) Подбери две пары множителей с одинаковой суммой чисел, прибавленных к <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. 2) Перемножь скобки в каждой паре. 3) Обозначь буквой общую часть двух многочленов.</p>
+    <p>Например, в произведении <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>9</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x+4)(x-9)(x+6)(x-7)</annotation></semantics></math> соедини первую скобку с последней, а две средние — друг с другом. Суммы <math><semantics><mrow><mn>4</mn><mo>−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">4-7</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>9</mn><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">-9+6</annotation></semantics></math> равны −3.</p>
+    <p>Первая пара даёт <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">x^2-3x-28</annotation></semantics></math>, вторая — <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>54</mn></mrow><annotation encoding="application/x-tex">x^2-3x-54</annotation></semantics></math>. При <math><semantics><mrow><mi>t</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">t=x^2-3x</annotation></semantics></math> всё произведение принимает вид <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>28</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>−</mo><mn>54</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(t-28)(t-54)</annotation></semantics></math>. Если известно его значение, можно составить квадратное уравнение для <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.</p>
+    <p>Обрати внимание: при ненулевом значении произведения приравнивать множители к нулю нельзя.</p>
+    <p>Запомни: одинаковые суммы чисел в двух парах дают одинаковые линейные члены при раскрытии скобок.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  extra:
+    topic: quadratic-equations
+    lesson: whole-equations
+learning:
+  title: Как найти общую часть множителей
+  subject: math
+  prerequisites:
+  - math-by-8:quadratic-equations:whole-equations:theory-return

@@ -1,0 +1,67 @@
+status: active
+question:
+  text: |
+    Упрости выражение (√13 + 2√6)(3√13 − √6).
+  html: |
+    <p>Упрости выражение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>13</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>13</mn></msqrt><mo>−</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(\sqrt{13}+2\sqrt{6})(3\sqrt{13}-\sqrt{6})</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        51 + 5√78
+    - id: 2
+      text: >-
+        27 + 5√78
+      correct: true
+    - id: 3
+      text: >-
+        27 + 7√78
+    - id: 4
+      text: >-
+        27 + 2√78
+    - id: 5
+      text: >-
+        27 + 5√19
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: algebraic-expressions
+  - subject: math
+    concept: square-roots
+learning:
+  theory:
+    - math-by-8:roots:root-expressions-2:theory
+  hint:
+    text: >-
+      Умножь каждый член первой скобки на каждый член второй.
+explanation:
+  text: |
+    Раскроем скобки почленно. При умножении разных корней используем равенство √13 · √6 = √(13 · 6) = √78:
+
+    (√13 + 2√6)(3√13 − √6) =
+
+    = √13(3√13 − √6) + 2√6(3√13 − √6) =
+
+    = 3 · 13 − √78 + 6√78 − 2 · 6 =
+
+    = 39 − 12 + (6 − 1)√78 = 27 + 5√78
+
+    Ответ: Б. 27 + 5√78.
+  html: |
+    <p>Раскроем скобки почленно. При умножении разных корней используем равенство <math><semantics><mrow><msqrt><mn>13</mn></msqrt><mo>⋅</mo><msqrt><mn>6</mn></msqrt><mo>=</mo><msqrt><mrow><mn>13</mn><mo>⋅</mo><mn>6</mn></mrow></msqrt><mo>=</mo><msqrt><mn>78</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{13}\cdot\sqrt{6}=\sqrt{13\cdot6}=\sqrt{78}</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>13</mn></msqrt><mo>+</mo><mn>2</mn><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>13</mn></msqrt><mo>−</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{13}+2\sqrt{6})(3\sqrt{13}-\sqrt{6})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msqrt><mn>13</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>13</mn></msqrt><mo>−</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>2</mn><msqrt><mn>6</mn></msqrt><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>13</mn></msqrt><mo>−</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{13}(3\sqrt{13}-\sqrt{6})+2\sqrt{6}(3\sqrt{13}-\sqrt{6})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>13</mn><mo>−</mo><msqrt><mn>78</mn></msqrt><mo>+</mo><mn>6</mn><msqrt><mn>78</mn></msqrt><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>6</mn><mo>=</mo></mrow><annotation encoding="application/x-tex">=3\cdot13-\sqrt{78}+6\sqrt{78}-2\cdot6=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>39</mn><mo>−</mo><mn>12</mn><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msqrt><mn>78</mn></msqrt><mo>=</mo><mn>27</mn><mo>+</mo><mn>5</mn><msqrt><mn>78</mn></msqrt></mrow><annotation encoding="application/x-tex">=39-12+(6-1)\sqrt{78}=27+5\sqrt{78}</annotation></semantics></math></p>
+    <p>Ответ: Б. <math><semantics><mrow><mn>27</mn><mo>+</mo><mn>5</mn><msqrt><mn>78</mn></msqrt></mrow><annotation encoding="application/x-tex">27+5\sqrt{78}</annotation></semantics></math>.</p>
+source:
+  name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
+  attribution: 'Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'
+  number: 175
+  extra:
+    topic: 'roots'
+    lesson: 'root-expressions-2'
+    type: 'multiply-binomials'

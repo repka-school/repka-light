@@ -1,0 +1,80 @@
+status: active
+question:
+  text: |-
+    Для значка выбирают рамку и надпись. Вариантов надписи на 8 больше, чем вариантов рамки. К любой рамке подходит любая надпись, так что всего можно составить 384 разных значка. Сколько рамок и сколько надписей на выбор?
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      Рамок 24, надписей 16
+  - id: 2
+    text: >-
+      Рамок 16, надписей 8
+  - id: 3
+    text: >-
+      Рамок 48, надписей 56
+  - id: 4
+    text: >-
+      Рамок 188, надписей 196
+  - id: 5
+    text: >-
+      Рамок 16, надписей 24
+    correct: true
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-equations
+- subject: math
+  concept: word-problems
+learning:
+  theory:
+  - math-by-8:quadratic-equations:quadratic-models:theory
+  hint:
+    text: |-
+      Представь, что для каждой рамки ты перебираешь все надписи. Как посчитать все сочетания?
+explanation:
+  text: |
+    Пусть рамок на выбор x. Тогда надписей x + 8.
+
+    Каждая рамка даёт x + 8 значков, а всего их 384:
+
+    x(x + 8) = 384
+
+    x² + 8x − 384 = 0
+
+    D = 8² − 4 · 1 · (−384) =
+
+    = 64 + 1536 = 1600 = 40²
+
+    x₁ = (−8 − 40)/2 = −24
+
+    x₂ = (−8 + 40)/2 = 16
+
+    Число рамок положительно, поэтому x₁ не подходит. Надписей 16 + 8 = 24.
+
+    Ответ: Д. Рамок 16, надписей 24.
+
+    Проверка: 16 · 24 = 384, 24 − 16 = 8.
+  html: |
+    <p>Пусть рамок на выбор <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Тогда надписей <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x+8</annotation></semantics></math>.</p>
+    <p>Каждая рамка даёт <math><semantics><mrow><mi>x</mi><mo>+</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">x+8</annotation></semantics></math> значков, а всего их 384:</p>
+    <p><math><semantics><mrow><mi>x</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>8</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>384</mn></mrow><annotation encoding="application/x-tex">x(x+8)=384</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>x</mi><mo>−</mo><mn>384</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+8x-384=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>8</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>384</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=8^2-4\cdot1\cdot(-384)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>64</mn><mo>+</mo><mn>1536</mn><mo>=</mo><mn>1600</mn><mo>=</mo><msup><mn>40</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">=64+1536=1600=40^2</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>8</mn><mo>−</mo><mn>40</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-8-40}{2}=-24</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>8</mn><mo>+</mo><mn>40</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-8+40}{2}=16</annotation></semantics></math></p>
+    <p>Число рамок положительно, поэтому <math><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> не подходит. Надписей <math><semantics><mrow><mn>16</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">16+8=24</annotation></semantics></math>.</p>
+    <p>Ответ: Д. Рамок 16, надписей 24.</p>
+    <p>Проверка: <math><semantics><mrow><mn>16</mn><mo>⋅</mo><mn>24</mn><mo>=</mo><mn>384</mn></mrow><annotation encoding="application/x-tex">16\cdot24=384</annotation></semantics></math>, <math><semantics><mrow><mn>24</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">24-16=8</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные уравнения
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».
+  number: 115
+  extra:
+    topic: quadratic-equations
+    lesson: quadratic-models
+    type: difference-product

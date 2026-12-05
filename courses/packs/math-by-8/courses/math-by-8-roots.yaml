@@ -1,0 +1,486 @@
+title: Квадратные корни. Действительные числа
+description: Корни, действительные числа, промежутки и неравенства.
+cover:
+  file: images/cover-math-by-8-roots.png
+  origin: Сгенерировано OpenAI ImageGen для Repka
+tags:
+  topic:
+  - math
+  grade:
+  - '8'
+modules:
+- slug: roots
+  title: Корни и радикалы
+  lessons:
+  - slug: square-root
+    title: Квадратный корень из числа
+    tasks:
+    - roots/square-root/theory
+    - roots/square-root/01
+    - roots/square-root/02
+    - roots/square-root/03
+    - roots/square-root/04
+    - roots/square-root/05
+    - roots/square-root/06
+    - roots/square-root/07
+    - roots/square-root/08
+    - roots/square-root/theory-equation
+    - roots/square-root/09
+    - roots/square-root/10
+    - roots/square-root/11
+    - roots/square-root/12
+    - roots/square-root/13
+    - roots/square-root/14
+    - roots/square-root/15
+  - slug: arithmetic-root
+    title: Арифметический квадратный корень
+    tasks:
+    - roots/arithmetic-root/theory
+    - roots/arithmetic-root/01
+    - roots/arithmetic-root/02
+    - roots/arithmetic-root/03
+    - roots/arithmetic-root/04
+    - roots/arithmetic-root/05
+    - roots/arithmetic-root/06
+    - roots/arithmetic-root/07
+    - roots/arithmetic-root/08
+    - roots/arithmetic-root/theory-extract
+    - roots/arithmetic-root/09
+    - roots/arithmetic-root/10
+    - roots/arithmetic-root/11
+    - roots/arithmetic-root/12
+    - roots/arithmetic-root/13
+    - roots/arithmetic-root/14
+    - roots/arithmetic-root/15
+  - slug: arithmetic-root-2
+    title: Вычисления с корнями
+    tasks:
+    - roots/arithmetic-root-2/theory
+    - roots/arithmetic-root-2/01
+    - roots/arithmetic-root-2/02
+    - roots/arithmetic-root-2/03
+    - roots/arithmetic-root-2/04
+    - roots/arithmetic-root-2/05
+    - roots/arithmetic-root-2/06
+    - roots/arithmetic-root-2/07
+    - roots/arithmetic-root-2/theory-inside
+    - roots/arithmetic-root-2/08
+    - roots/arithmetic-root-2/09
+    - roots/arithmetic-root-2/10
+    - roots/arithmetic-root-2/11
+    - roots/arithmetic-root-2/12
+    - roots/arithmetic-root-2/13
+  - slug: arithmetic-root-3
+    title: Корень в выражениях с переменными и в задачах
+    tasks:
+    - roots/arithmetic-root-3/theory
+    - roots/arithmetic-root-3/01
+    - roots/arithmetic-root-3/02
+    - roots/arithmetic-root-3/03
+    - roots/arithmetic-root-3/04
+    - roots/arithmetic-root-3/05
+    - roots/arithmetic-root-3/06
+    - roots/arithmetic-root-3/07
+    - roots/arithmetic-root-3/theory-problems
+    - roots/arithmetic-root-3/08
+    - roots/arithmetic-root-3/09
+    - roots/arithmetic-root-3/10
+    - roots/arithmetic-root-3/11
+    - roots/arithmetic-root-3/12
+    - roots/arithmetic-root-3/13
+  - slug: root-properties
+    title: Квадрат корня. Корень из произведения и частного
+    tasks:
+    - roots/root-properties/theory
+    - roots/root-properties/01
+    - roots/root-properties/02
+    - roots/root-properties/03
+    - roots/root-properties/04
+    - roots/root-properties/05
+    - roots/root-properties/06
+    - roots/root-properties/07
+    - roots/root-properties/theory-product
+    - roots/root-properties/08
+    - roots/root-properties/09
+    - roots/root-properties/10
+    - roots/root-properties/11
+    - roots/root-properties/12
+    - roots/root-properties/13
+    - roots/root-properties/14
+  - slug: root-properties-2
+    title: Произведение и частное корней
+    tasks:
+    - roots/root-properties-2/theory
+    - roots/root-properties-2/01
+    - roots/root-properties-2/02
+    - roots/root-properties-2/03
+    - roots/root-properties-2/04
+    - roots/root-properties-2/05
+    - roots/root-properties-2/06
+    - roots/root-properties-2/theory-coefficients
+    - roots/root-properties-2/07
+    - roots/root-properties-2/08
+    - roots/root-properties-2/09
+    - roots/root-properties-2/10
+    - roots/root-properties-2/11
+    - roots/root-properties-2/12
+  - slug: root-properties-3
+    title: Свойства корней в вычислениях
+    tasks:
+    - roots/root-properties-3/theory
+    - roots/root-properties-3/01
+    - roots/root-properties-3/02
+    - roots/root-properties-3/03
+    - roots/root-properties-3/04
+    - roots/root-properties-3/05
+    - roots/root-properties-3/06
+    - roots/root-properties-3/07
+    - roots/root-properties-3/08
+    - roots/root-properties-3/theory-compare
+    - roots/root-properties-3/09
+    - roots/root-properties-3/10
+    - roots/root-properties-3/11
+    - roots/root-properties-3/12
+    - roots/root-properties-3/13
+    - roots/root-properties-3/14
+    - roots/root-properties-3/15
+  - slug: root-properties-4
+    title: Корень из квадрата и модуль
+    tasks:
+    - roots/root-properties-4/theory
+    - roots/root-properties-4/01
+    - roots/root-properties-4/02
+    - roots/root-properties-4/03
+    - roots/root-properties-4/04
+    - roots/root-properties-4/05
+    - roots/root-properties-4/06
+    - roots/root-properties-4/theory-open
+    - roots/root-properties-4/07
+    - roots/root-properties-4/08
+    - roots/root-properties-4/09
+    - roots/root-properties-4/10
+    - roots/root-properties-4/11
+    - roots/root-properties-4/12
+  - slug: root-properties-5
+    title: Корень из чётной степени
+    tasks:
+    - roots/root-properties-5/theory
+    - roots/root-properties-5/01
+    - roots/root-properties-5/02
+    - roots/root-properties-5/03
+    - roots/root-properties-5/04
+    - roots/root-properties-5/05
+    - roots/root-properties-5/06
+    - roots/root-properties-5/07
+    - roots/root-properties-5/08
+    - roots/root-properties-5/09
+    - roots/root-properties-5/10
+    - roots/root-properties-5/theory-binomial
+    - roots/root-properties-5/11
+    - roots/root-properties-5/12
+    - roots/root-properties-5/13
+    - roots/root-properties-5/14
+  - slug: factor-in-out
+    title: Вынесение множителя за знак корня
+    tasks:
+    - roots/factor-in-out/theory
+    - roots/factor-in-out/01
+    - roots/factor-in-out/02
+    - roots/factor-in-out/03
+    - roots/factor-in-out/04
+    - roots/factor-in-out/05
+    - roots/factor-in-out/06
+    - roots/factor-in-out/07
+    - roots/factor-in-out/theory-sign
+    - roots/factor-in-out/08
+    - roots/factor-in-out/09
+    - roots/factor-in-out/10
+    - roots/factor-in-out/11
+    - roots/factor-in-out/12
+    - roots/factor-in-out/13
+  - slug: factor-in-out-2
+    title: Внесение множителя под знак корня
+    tasks:
+    - roots/factor-in-out-2/theory
+    - roots/factor-in-out-2/01
+    - roots/factor-in-out-2/02
+    - roots/factor-in-out-2/03
+    - roots/factor-in-out-2/04
+    - roots/factor-in-out-2/05
+    - roots/factor-in-out-2/06
+    - roots/factor-in-out-2/theory-letter
+    - roots/factor-in-out-2/07
+    - roots/factor-in-out-2/08
+    - roots/factor-in-out-2/09
+    - roots/factor-in-out-2/10
+    - roots/factor-in-out-2/11
+    - roots/factor-in-out-2/12
+  - slug: rationalize-denominator
+    title: Избавление от иррациональности в знаменателе
+    tasks:
+    - roots/rationalize-denominator/theory
+    - roots/rationalize-denominator/01
+    - roots/rationalize-denominator/02
+    - roots/rationalize-denominator/03
+    - roots/rationalize-denominator/04
+    - roots/rationalize-denominator/theory-conjugate
+    - roots/rationalize-denominator/05
+    - roots/rationalize-denominator/06
+    - roots/rationalize-denominator/07
+    - roots/rationalize-denominator/08
+  - slug: root-expressions
+    title: Подобные корни
+    tasks:
+    - roots/root-expressions/theory
+    - roots/root-expressions/01
+    - roots/root-expressions/02
+    - roots/root-expressions/03
+    - roots/root-expressions/04
+    - roots/root-expressions/05
+    - roots/root-expressions/06
+    - roots/root-expressions/07
+    - roots/root-expressions/theory-brackets
+    - roots/root-expressions/08
+    - roots/root-expressions/09
+    - roots/root-expressions/10
+    - roots/root-expressions/11
+    - roots/root-expressions/12
+    - roots/root-expressions/13
+  - slug: root-expressions-2
+    title: Формулы сокращённого умножения с корнями
+    tasks:
+    - roots/root-expressions-2/theory
+    - roots/root-expressions-2/01
+    - roots/root-expressions-2/02
+    - roots/root-expressions-2/03
+    - roots/root-expressions-2/04
+    - roots/root-expressions-2/05
+    - roots/root-expressions-2/06
+    - roots/root-expressions-2/theory-combined
+    - roots/root-expressions-2/07
+    - roots/root-expressions-2/08
+    - roots/root-expressions-2/09
+    - roots/root-expressions-2/10
+    - roots/root-expressions-2/11
+  - slug: root-expressions-3
+    title: Дроби с корнями
+    tasks:
+    - roots/root-expressions-3/theory
+    - roots/root-expressions-3/01
+    - roots/root-expressions-3/02
+    - roots/root-expressions-3/03
+    - roots/root-expressions-3/04
+    - roots/root-expressions-3/05
+    - roots/root-expressions-3/06
+    - roots/root-expressions-3/07
+    - roots/root-expressions-3/theory-fractions
+    - roots/root-expressions-3/08
+    - roots/root-expressions-3/09
+    - roots/root-expressions-3/10
+    - roots/root-expressions-3/11
+    - roots/root-expressions-3/12
+    - roots/root-expressions-3/13
+  - slug: root-expressions-4
+    title: Корень из квадрата двучлена с корнем и вложенные корни
+    tasks:
+    - roots/root-expressions-4/theory
+    - roots/root-expressions-4/01
+    - roots/root-expressions-4/02
+    - roots/root-expressions-4/03
+    - roots/root-expressions-4/04
+    - roots/root-expressions-4/05
+    - roots/root-expressions-4/06
+    - roots/root-expressions-4/theory-levels
+    - roots/root-expressions-4/07
+    - roots/root-expressions-4/08
+    - roots/root-expressions-4/09
+    - roots/root-expressions-4/10
+    - roots/root-expressions-4/11
+- slug: real
+  title: Действительные числа
+  lessons:
+  - slug: irrational-numbers
+    title: Иррациональные числа
+    tasks:
+    - roots/irrational-numbers/theory
+    - roots/irrational-numbers/01
+    - roots/irrational-numbers/02
+    - roots/irrational-numbers/03
+    - roots/irrational-numbers/04
+    - roots/irrational-numbers/05
+    - roots/irrational-numbers/theory-proof
+    - roots/irrational-numbers/06
+    - roots/irrational-numbers/07
+    - roots/irrational-numbers/08
+    - roots/irrational-numbers/09
+  - slug: real-numbers
+    title: Действительные числа на координатной прямой
+    tasks:
+    - roots/real-numbers/theory
+    - roots/real-numbers/01
+    - roots/real-numbers/02
+    - roots/real-numbers/03
+    - roots/real-numbers/04
+    - roots/real-numbers/05
+    - roots/real-numbers/theory-line
+    - roots/real-numbers/06
+    - roots/real-numbers/07
+    - roots/real-numbers/08
+    - roots/real-numbers/09
+  - slug: real-order
+    title: Сравнение действительных чисел
+    tasks:
+    - roots/real-order/theory
+    - roots/real-order/01
+    - roots/real-order/02
+    - roots/real-order/03
+    - roots/real-order/04
+    - roots/real-order/05
+    - roots/real-order/06
+    - roots/real-order/07
+    - roots/real-order/08
+    - roots/real-order/theory-decimals
+    - roots/real-order/09
+    - roots/real-order/10
+    - roots/real-order/11
+    - roots/real-order/12
+    - roots/real-order/13
+    - roots/real-order/14
+    - roots/real-order/15
+- slug: sets
+  title: Множества и операции над ними
+  lessons:
+  - slug: intervals
+    title: Числовые промежутки
+    tasks:
+    - roots/intervals/theory
+    - roots/intervals/01
+    - roots/intervals/02
+    - roots/intervals/03
+    - roots/intervals/04
+    - roots/intervals/05
+    - roots/intervals/06
+    - roots/intervals/07
+    - roots/intervals/08
+    - roots/intervals/theory-numbers
+    - roots/intervals/09
+    - roots/intervals/10
+    - roots/intervals/11
+    - roots/intervals/12
+    - roots/intervals/13
+    - roots/intervals/14
+    - roots/intervals/15
+  - slug: interval-operations
+    title: Объединение и пересечение числовых промежутков
+    tasks:
+    - roots/interval-operations/theory
+    - roots/interval-operations/01
+    - roots/interval-operations/02
+    - roots/interval-operations/03
+    - roots/interval-operations/04
+    - roots/interval-operations/05
+    - roots/interval-operations/06
+    - roots/interval-operations/07
+    - roots/interval-operations/theory-union
+    - roots/interval-operations/08
+    - roots/interval-operations/09
+    - roots/interval-operations/10
+    - roots/interval-operations/11
+    - roots/interval-operations/12
+    - roots/interval-operations/13
+- slug: inequalities
+  title: Числовые и линейные неравенства
+  lessons:
+  - slug: linear-inequality-systems
+    title: Неравенство, промежуток и система простейших неравенств
+    tasks:
+    - roots/linear-inequality-systems/theory
+    - roots/linear-inequality-systems/01
+    - roots/linear-inequality-systems/02
+    - roots/linear-inequality-systems/03
+    - roots/linear-inequality-systems/04
+    - roots/linear-inequality-systems/theory-system
+    - roots/linear-inequality-systems/05
+    - roots/linear-inequality-systems/06
+    - roots/linear-inequality-systems/07
+    - roots/linear-inequality-systems/08
+    - roots/linear-inequality-systems/theory-cases
+    - roots/linear-inequality-systems/09
+    - roots/linear-inequality-systems/10
+    - roots/linear-inequality-systems/11
+    - roots/linear-inequality-systems/12
+    - roots/linear-inequality-systems/13
+    - roots/linear-inequality-systems/14
+    - roots/linear-inequality-systems/15
+  - slug: linear-inequality-systems-2
+    title: Системы линейных неравенств
+    tasks:
+    - roots/linear-inequality-systems-2/theory
+    - roots/linear-inequality-systems-2/01
+    - roots/linear-inequality-systems-2/02
+    - roots/linear-inequality-systems-2/03
+    - roots/linear-inequality-systems-2/04
+    - roots/linear-inequality-systems-2/05
+    - roots/linear-inequality-systems-2/06
+    - roots/linear-inequality-systems-2/07
+    - roots/linear-inequality-systems-2/theory-integers
+    - roots/linear-inequality-systems-2/08
+    - roots/linear-inequality-systems-2/09
+    - roots/linear-inequality-systems-2/10
+    - roots/linear-inequality-systems-2/11
+    - roots/linear-inequality-systems-2/12
+    - roots/linear-inequality-systems-2/13
+    - roots/linear-inequality-systems-2/14
+    - roots/linear-inequality-systems-2/15
+  - slug: linear-inequality-systems-3
+    title: Системы неравенств в задачах
+    tasks:
+    - roots/linear-inequality-systems-3/theory
+    - roots/linear-inequality-systems-3/01
+    - roots/linear-inequality-systems-3/02
+    - roots/linear-inequality-systems-3/03
+    - roots/linear-inequality-systems-3/04
+    - roots/linear-inequality-systems-3/05
+    - roots/linear-inequality-systems-3/06
+    - roots/linear-inequality-systems-3/theory-word
+    - roots/linear-inequality-systems-3/07
+    - roots/linear-inequality-systems-3/08
+    - roots/linear-inequality-systems-3/09
+    - roots/linear-inequality-systems-3/10
+    - roots/linear-inequality-systems-3/11
+  - slug: linear-inequality-systems-4
+    title: Совокупности неравенств и системы с параметром
+    tasks:
+    - roots/linear-inequality-systems-4/theory
+    - roots/linear-inequality-systems-4/01
+    - roots/linear-inequality-systems-4/02
+    - roots/linear-inequality-systems-4/03
+    - roots/linear-inequality-systems-4/04
+    - roots/linear-inequality-systems-4/05
+    - roots/linear-inequality-systems-4/06
+    - roots/linear-inequality-systems-4/07
+    - roots/linear-inequality-systems-4/08
+    - roots/linear-inequality-systems-4/theory-parameter
+    - roots/linear-inequality-systems-4/09
+    - roots/linear-inequality-systems-4/10
+    - roots/linear-inequality-systems-4/11
+    - roots/linear-inequality-systems-4/12
+    - roots/linear-inequality-systems-4/13
+    - roots/linear-inequality-systems-4/14
+  - slug: double-inequality
+    title: Решение двойных неравенств
+    tasks:
+    - roots/double-inequality/theory
+    - roots/double-inequality/01
+    - roots/double-inequality/02
+    - roots/double-inequality/03
+    - roots/double-inequality/04
+    - roots/double-inequality/05
+    - roots/double-inequality/06
+    - roots/double-inequality/theory-range
+    - roots/double-inequality/07
+    - roots/double-inequality/08
+    - roots/double-inequality/09
+    - roots/double-inequality/10
+    - roots/double-inequality/11
+    - roots/double-inequality/12

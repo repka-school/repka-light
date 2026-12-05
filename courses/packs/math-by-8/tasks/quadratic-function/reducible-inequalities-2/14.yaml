@@ -1,0 +1,81 @@
+status: active
+question:
+  text: |
+    При каких значениях q уравнение 0,5x² + (2q − 7)x + 8 = 0 не имеет корней?
+  html: <p>При каких значениях <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> уравнение <math><semantics><mrow><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>q</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}5x^2+(2q-7)x+8=0</annotation></semantics></math> не имеет корней?</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: '[1,5; 5,5]'
+  - id: 2
+    text: (1,5; 5,5)
+    correct: true
+  - id: 3
+    text: (−∞; 1,5) ∪ (5,5; +∞)
+  - id: 4
+    text: (3; 11)
+  - id: 5
+    text: (−0,5; 7,5)
+explanation:
+  text: |
+    При любом q коэффициент при x² отличен от нуля. Корней нет, когда дискриминант отрицателен:
+
+    (2q − 7)² − 4 · 0,5 · 8 < 0
+
+    (2q − 7)² < 16
+
+    −4 < 2q − 7 < 4
+
+    3 < 2q < 11
+
+    1,5 < q < 5,5
+
+    На оси q заштрихован интервал от 1,5 до 5,5. Обе граничные точки пустые.
+
+    Ответ: Б. (1,5; 5,5).
+
+    Проверка: внутри интервала при q = 3,5 уравнение принимает вид 0,5x² + 8 = 0 и не имеет корней. На обеих границах коэффициент при x равен −4 либо 4, поэтому D = 16 − 16 = 0 и один корень есть.
+  html: '<p>При любом <math><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> отличен от нуля. Корней нет, когда дискриминант отрицателен:</p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>q</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>0,5</mn><mo>⋅</mo><mn>8</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(2q-7)^2-4\cdot0{,}5\cdot8&lt;0</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>q</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>&lt;</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">(2q-7)^2&lt;16</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn><mo>&lt;</mo><mn>2</mn><mi>q</mi><mo>−</mo><mn>7</mn><mo>&lt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4&lt;2q-7&lt;4</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>3</mn><mo>&lt;</mo><mn>2</mn><mi>q</mi><mo>&lt;</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">3&lt;2q&lt;11</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>1,5</mn><mo>&lt;</mo><mi>q</mi><mo>&lt;</mo><mn>5,5</mn></mrow><annotation encoding="application/x-tex">1{,}5&lt;q&lt;5{,}5</annotation></semantics></math></p>
+
+    <p><img src="images/reducible-inequalities-2-14-solution.png" alt="На оси q заштрихован интервал от 1,5 до 5,5. Обе граничные точки пустые."></p>
+
+    <p>Ответ: Б. <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1,5</mn><mo separator="true">;</mo><mn>5,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1{,}5;5{,}5)</annotation></semantics></math>.</p>
+
+    <p>Проверка: внутри интервала при <math><semantics><mrow><mi>q</mi><mo>=</mo><mn>3,5</mn></mrow><annotation encoding="application/x-tex">q=3{,}5</annotation></semantics></math> уравнение принимает вид <math><semantics><mrow><mn>0,5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0{,}5x^2+8=0</annotation></semantics></math> и не имеет корней. На обеих границах коэффициент при <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> равен <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math> либо <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>D</mi><mo>=</mo><mn>16</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D=16-16=0</annotation></semantics></math> и один корень есть.</p>'
+  images:
+  - file: images/reducible-inequalities-2-14-solution.png
+points: 3
+difficulty: hard
+classification:
+- subject: math
+  concept: quadratic-inequalities
+- subject: math
+  concept: quadratic-equations
+learning:
+  theory:
+  - math-by-8:quadratic-function:reducible-inequalities-2:theory-model
+  - math-by-8:quadratic-function:quadratic-inequalities:theory
+  hint:
+    text: |
+      Определи, какой знак дискриминанта соответствует отсутствию корней.
+    html: <p>Определи, какой знак дискриминанта соответствует отсутствию корней.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: reducible-inequalities-2
+    type: discriminant-parameter
+  number: 185

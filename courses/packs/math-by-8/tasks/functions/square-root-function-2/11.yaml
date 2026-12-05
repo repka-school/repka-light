@@ -1,0 +1,70 @@
+status: active
+question:
+  text: |
+    Найди все общие точки прямой y = 0,4 − √1,96 и графика y = √x.
+  html: |
+    <p>Найди все общие точки прямой <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,4</mn><mo>−</mo><msqrt><mn>1,96</mn></msqrt></mrow><annotation encoding="application/x-tex">y=0{,}4-\sqrt{1{,}96}</annotation></semantics></math> и графика <math><semantics><mrow><mi>y</mi><mo>=</mo><msqrt><mrow><mi>x</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">y=\sqrt{x}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+  - id: 1
+    text: >-
+      одна, (1; −1)
+  - id: 2
+    text: >-
+      одна, (−1; 1)
+  - id: 3
+    text: >-
+      ни одной
+    correct: true
+  - id: 4
+    text: >-
+      одна, (1; 1)
+  - id: 5
+    text: >-
+      одна, (−1; −1)
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-graphs
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:roots:arithmetic-root:theory-extract
+  - math-by-8:functions:square-root-function-2:theory-intersections
+  hint:
+    text: >-
+      Сначала определи знак ординаты прямой. Может ли график корня проходить на такой высоте?
+explanation:
+  text: |
+    Определим, на какой высоте проходит прямая.
+
+    √1,96 = 1,4
+
+    y = 0,4 − 1,4 = −1
+
+    На прямой все ординаты отрицательны, а на графике корня все ординаты неотрицательны.
+
+    Горизонтальная прямая проходит ниже оси x на уровне −1, кривая корня начинается в нуле и поднимается над осью.
+
+    Ответ: В. Общих точек нет.
+  html: |
+    <p>Определим, на какой высоте проходит прямая.</p>
+    <p><math><semantics><mrow><msqrt><mn>1,96</mn></msqrt><mo>=</mo><mn>1,4</mn></mrow><annotation encoding="application/x-tex">\sqrt{1{,}96}=1{,}4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0,4</mn><mo>−</mo><mn>1,4</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y=0{,}4-1{,}4=-1</annotation></semantics></math></p>
+    <p>На прямой все ординаты отрицательны, а на графике корня все ординаты неотрицательны.</p>
+    <p><img src="images/square-root-function-2-11-solution.png" alt="Горизонтальная прямая проходит ниже оси x на уровне −1, кривая корня начинается в нуле и поднимается над осью."></p>
+    <p>Ответ: В. Общих точек нет.</p>
+  images:
+  - file: images/square-root-function-2-11-solution.png
+source:
+  name: Repka. Математика, 8 класс. Функции y = k/x, y = x³, y = |x|, y = √x
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Функции y = k/x, y = x³, y = |x|, y = √x».
+  number: 72
+  extra:
+    topic: functions
+    lesson: square-root-function-2
+    type: sqrt-horizontal-line

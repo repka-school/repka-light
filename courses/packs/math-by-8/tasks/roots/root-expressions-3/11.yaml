@@ -1,0 +1,77 @@
+status: active
+question:
+  text: |
+    Вычисли 14/(√30 − √23) − 14/(√30 + √23).
+  html: |
+    <p>Вычисли <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>14</mn><mrow><msqrt><mn>30</mn></msqrt><mo>−</mo><msqrt><mn>23</mn></msqrt></mrow></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>14</mn><mrow><msqrt><mn>30</mn></msqrt><mo>+</mo><msqrt><mn>23</mn></msqrt></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{14}{\sqrt{30}-\sqrt{23}}-\dfrac{14}{\sqrt{30}+\sqrt{23}}</annotation></semantics></math>.</p>
+answer:
+  kind: single
+  hide: true
+  options:
+    - id: 1
+      text: >-
+        4√30
+    - id: 2
+      text: >-
+        2√23
+    - id: 3
+      text: >-
+        4√23
+      correct: true
+    - id: 4
+      text: >-
+        −4√23
+    - id: 5
+      text: >-
+        28√23
+points: 2
+difficulty: medium
+classification:
+  - subject: math
+    concept: abbreviated-multiplication
+  - subject: math
+    concept: square-roots
+learning:
+  hint:
+    text: >-
+      Найди общий знаменатель как разность квадратов.
+  theory:
+    - math-by-8:roots:root-expressions-3:theory-fractions
+explanation:
+  text: |
+    Произведение знаменателей отлично от нуля:
+
+    (√30 − √23)(√30 + √23) =
+
+    = 30 − 23 = 7
+
+    Приведём дроби к этому знаменателю и сократим числовой множитель:
+
+    (14(√30 + √23) − 14(√30 − √23))/7 =
+
+    = 2((√30 + √23) − (√30 − √23)) =
+
+    = 2(√30 + √23 − √30 + √23) =
+
+    = 2 · 2√23 = 4√23
+
+    Ответ: В. 4√23.
+  html: |
+    <p>Произведение знаменателей отлично от нуля:</p>
+    <p><math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>30</mn></msqrt><mo>−</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>30</mn></msqrt><mo>+</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{30}-\sqrt{23})(\sqrt{30}+\sqrt{23})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>30</mn><mo>−</mo><mn>23</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">=30-23=7</annotation></semantics></math></p>
+    <p>Приведём дроби к этому знаменателю и сократим числовой множитель:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>14</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>30</mn></msqrt><mo>+</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mn>14</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>30</mn></msqrt><mo>−</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>7</mn></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{14(\sqrt{30}+\sqrt{23})-14(\sqrt{30}-\sqrt{23})}{7}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>30</mn></msqrt><mo>+</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>30</mn></msqrt><mo>−</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=2((\sqrt{30}+\sqrt{23})-(\sqrt{30}-\sqrt{23}))=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>30</mn></msqrt><mo>+</mo><msqrt><mn>23</mn></msqrt><mo>−</mo><msqrt><mn>30</mn></msqrt><mo>+</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=2(\sqrt{30}+\sqrt{23}-\sqrt{30}+\sqrt{23})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>2</mn><msqrt><mn>23</mn></msqrt><mo>=</mo><mn>4</mn><msqrt><mn>23</mn></msqrt></mrow><annotation encoding="application/x-tex">=2\cdot2\sqrt{23}=4\sqrt{23}</annotation></semantics></math></p>
+    <p></p>
+    <p>Ответ: В. <math><semantics><mrow><mn>4</mn><msqrt><mn>23</mn></msqrt></mrow><annotation encoding="application/x-tex">4\sqrt{23}</annotation></semantics></math>.</p>
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  number: 191
+  extra:
+    topic: roots
+    lesson: root-expressions-3
+    type: conjugate-fractions-sum

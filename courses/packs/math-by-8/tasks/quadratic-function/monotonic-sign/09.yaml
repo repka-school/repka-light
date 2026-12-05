@@ -1,0 +1,68 @@
+status: active
+question:
+  text: |
+    Для функции f(x) = c − (x − 2)² обозначили u = f(3,25) и v = f(3,6). Как соотносятся u и v при разных значениях c?
+  html: |
+    <p>Для функции <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mi>c</mi><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">f(x)=c-(x-2)^2</annotation></semantics></math> обозначили <math><semantics><mrow><mi>u</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3,25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">u=f(3{,}25)</annotation></semantics></math> и <math><semantics><mrow><mi>v</mi><mo>=</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">v=f(3{,}6)</annotation></semantics></math>. Как соотносятся <math><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> и <math><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> при разных значениях <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>?</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: >-
+      u < v при любом c
+  - id: 2
+    text: >-
+      u = v при любом c
+  - id: 3
+    text: >-
+      u > v только при c > 0
+  - id: 4
+    text: >-
+      u = v при c = 0
+  - id: 5
+    text: >-
+      u > v при любом c
+    correct: true
+points: 2
+difficulty: medium
+classification:
+- subject: math
+  concept: function-properties
+- subject: math
+  concept: quadratic-function
+learning:
+  theory:
+  - math-by-8:quadratic-function:monotonic-sign:theory-compare
+  - math-by-8:quadratic-function:shifts:theory
+  hint:
+    text: |
+      Найди абсциссу вершины и определи, как меняются значения на ветви с обеими точками.
+explanation:
+  text: |
+    Знак минус перед квадратом направляет ветви вниз. Справа от вершины с абсциссой 2 функция убывает.
+
+    2 < 3,25 < 3,6, поэтому f(3,25) > f(3,6).
+
+    Эскиз для c = 3. От делений 3,25 и 3,6 проведены вертикали к правой ветви. Точка с ординатой u находится выше точки с ординатой v.
+
+    Изменение c сдвигает обе точки вверх или вниз на одну и ту же величину и сохраняет порядок ординат.
+
+    Ответ: Д. u > v при любом c.
+  html: |
+    <p>Знак минус перед квадратом направляет ветви вниз. Справа от вершины с абсциссой <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> функция убывает.</p>
+    <p><math><semantics><mrow><mn>2</mn><mo>&lt;</mo><mn>3,25</mn><mo>&lt;</mo><mn>3,6</mn></mrow><annotation encoding="application/x-tex">2&lt;3{,}25&lt;3{,}6</annotation></semantics></math>, поэтому <math><semantics><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3,25</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&gt;</mo><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3,6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(3{,}25)&gt;f(3{,}6)</annotation></semantics></math>.</p>
+    <p><img src="images/monotonic-sign-09-solution.png" alt="Эскиз для c = 3. От делений 3,25 и 3,6 проведены вертикали к правой ветви. Точка с ординатой u находится выше точки с ординатой v."></p>
+    <p>Изменение <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> сдвигает обе точки вверх или вниз на одну и ту же величину и сохраняет порядок ординат.</p>
+    <p>Ответ: Д. <math><semantics><mrow><mi>u</mi><mo>&gt;</mo><mi>v</mi></mrow><annotation encoding="application/x-tex">u&gt;v</annotation></semantics></math> при любом <math><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>.</p>
+  images:
+  - file: images/monotonic-sign-09-solution.png
+source:
+  name: Repka. Математика, 8 класс. Квадратичная функция
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики
+    Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратичная функция».
+  extra:
+    topic: quadratic-function
+    lesson: monotonic-sign
+    type: compare-one-branch
+  number: 104

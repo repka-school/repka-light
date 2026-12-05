@@ -1,0 +1,76 @@
+status: active
+question:
+  text: |
+    Известно, что 4,6 < √22 < 4,7 и 7,6 < √58 < 7,7. Найди самые точные границы разности d = 4√22 − 3√58, которые можно получить из этих двух оценок.
+  html: <p>Известно, что <math><semantics><mrow><mn>4,6</mn><mo>&lt;</mo><msqrt><mn>22</mn></msqrt><mo>&lt;</mo><mn>4,7</mn></mrow><annotation encoding="application/x-tex">4{,}6&lt;\sqrt{22}&lt;4{,}7</annotation></semantics></math> и <math><semantics><mrow><mn>7,6</mn><mo>&lt;</mo><msqrt><mn>58</mn></msqrt><mo>&lt;</mo><mn>7,7</mn></mrow><annotation encoding="application/x-tex">7{,}6&lt;\sqrt{58}&lt;7{,}7</annotation></semantics></math>. Найди самые точные границы разности <math><semantics><mrow><mi>d</mi><mo>=</mo><mn>4</mn><msqrt><mn>22</mn></msqrt><mo>−</mo><mn>3</mn><msqrt><mn>58</mn></msqrt></mrow><annotation encoding="application/x-tex">d=4\sqrt{22}-3\sqrt{58}</annotation></semantics></math>, которые можно получить из этих двух оценок.</p>
+answer:
+  kind: single
+  hide: false
+  options:
+  - id: 1
+    text: −4,7 < d < −4,0
+    correct: true
+  - id: 2
+    text: −4,4 < d < −4,3
+  - id: 3
+    text: 10,7 < d < 11,2
+  - id: 4
+    text: −18,5 < d < −18,1
+  - id: 5
+    text: 4,0 < d < 4,7
+explanation:
+  text: |
+    Оценим уменьшаемое и вычитаемое по отдельности.
+
+    18,4 < 4√22 < 18,8
+
+    22,8 < 3√58 < 23,1
+
+    При смене знака границы меняются местами:
+
+    −23,1 < −3√58 < −22,8
+
+    Сложим эту оценку с оценкой для 4√22.
+
+    18,4 − 23,1 < d < 18,8 − 22,8
+
+    −4,7 < d < −4,0
+
+    Ответ: А. −4,7 < d < −4,0.
+  html: '<p>Оценим уменьшаемое и вычитаемое по отдельности.</p>
+
+    <p><math><semantics><mrow><mn>18,4</mn><mo>&lt;</mo><mn>4</mn><msqrt><mn>22</mn></msqrt><mo>&lt;</mo><mn>18,8</mn></mrow><annotation encoding="application/x-tex">18{,}4&lt;4\sqrt{22}&lt;18{,}8</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mn>22,8</mn><mo>&lt;</mo><mn>3</mn><msqrt><mn>58</mn></msqrt><mo>&lt;</mo><mn>23,1</mn></mrow><annotation encoding="application/x-tex">22{,}8&lt;3\sqrt{58}&lt;23{,}1</annotation></semantics></math></p>
+
+    <p>При смене знака границы меняются местами:</p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>23,1</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msqrt><mn>58</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>22,8</mn></mrow><annotation encoding="application/x-tex">-23{,}1&lt;-3\sqrt{58}&lt;-22{,}8</annotation></semantics></math></p>
+
+    <p>Сложим эту оценку с оценкой для <math><semantics><mrow><mn>4</mn><msqrt><mn>22</mn></msqrt></mrow><annotation encoding="application/x-tex">4\sqrt{22}</annotation></semantics></math>.</p>
+
+    <p><math><semantics><mrow><mn>18,4</mn><mo>−</mo><mn>23,1</mn><mo>&lt;</mo><mi>d</mi><mo>&lt;</mo><mn>18,8</mn><mo>−</mo><mn>22,8</mn></mrow><annotation encoding="application/x-tex">18{,}4-23{,}1&lt;d&lt;18{,}8-22{,}8</annotation></semantics></math></p>
+
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,7</mn><mo>&lt;</mo><mi>d</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4,0</mn></mrow><annotation encoding="application/x-tex">-4{,}7&lt;d&lt;-4{,}0</annotation></semantics></math></p>
+
+    <p>Ответ: А. <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,7</mn><mo>&lt;</mo><mi>d</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4,0</mn></mrow><annotation encoding="application/x-tex">-4{,}7&lt;d&lt;-4{,}0</annotation></semantics></math>.</p>'
+difficulty: medium
+points: 2
+classification:
+- subject: math
+  concept: inequalities
+- subject: math
+  concept: square-roots
+learning:
+  theory:
+  - math-by-8:roots:real-order:theory-decimals
+  hint:
+    text: Какую границу вычитаемого нужно взять, чтобы разность стала меньше?
+source:
+  name: Repka. Математика, 8 класс. Квадратные корни. Действительные числа
+  attribution: Авторская задача Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».
+  extra:
+    topic: roots
+    lesson: real-order
+    type: estimate-expression
+  number: 236
