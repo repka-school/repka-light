@@ -188,6 +188,7 @@ function LessonRow({ number, course, lesson, saved, primary }: { number: number;
         {state === "finished" ? "✓" : number}
       </span>
       <div className="lesson-row">
+        {lesson.thumbnail && <img className="lesson-thumbnail" src={lesson.thumbnail} width={104} height={78} alt="" loading="lazy" decoding="async" />}
         <span className="lesson-text">
           <span className="lesson-title">
             {lesson.title}

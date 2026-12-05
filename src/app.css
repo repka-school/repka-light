@@ -1946,6 +1946,14 @@ select,
 .lesson-item.is-next .lesson-row {
   border: 2px solid var(--primary);
 }
+.lesson-row:has(.lesson-thumbnail) {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+.lesson-thumbnail {
+  width: 104px;
+  height: auto;
+  border-radius: 10px;
+}
 .lesson-row:hover {
   transform: translateY(-1px);
   border-color: color-mix(in srgb, var(--primary) 35%, var(--border));
@@ -2021,6 +2029,16 @@ select,
   .lesson-row {
     grid-template-columns: 1fr;
     padding: 14px 16px;
+  }
+  .lesson-row:has(.lesson-thumbnail) {
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 12px;
+  }
+  .lesson-thumbnail {
+    width: clamp(52px, 16vw, 80px);
+  }
+  .lesson-row:has(.lesson-thumbnail) .lesson-start {
+    grid-column: 1 / -1;
   }
   .lesson-progress {
     max-width: none;

@@ -18,7 +18,7 @@ const stringList = list(string);
 const link = fields({ title: string, url: string });
 const practice = optional((value) => value === "recognition" || value === "applied" || value === "reasoning");
 const scored = fields({ id: string, points: nullable(number), practice });
-const lessonSummary = fields<LessonSummary>({ slug: string, title: string, questions: list(scored), theoryCount: number, speakingCount: optional(number), drill: optional(string), untimed: optional(boolean) });
+const lessonSummary = fields<LessonSummary>({ slug: string, title: string, thumbnail: optional(string), questions: list(scored), theoryCount: number, speakingCount: optional(number), drill: optional(string), untimed: optional(boolean) });
 const module = fields<Module>({ slug: string, title: string, lessons: list(lessonSummary) });
 const courseFields = { slug: string, title: string, description: string, grades: stringList, cover: nullable(string), coverPicture: optional(string) };
 const source = fields<CourseSource>({

@@ -71,6 +71,7 @@ export type Lesson = { slug: string; title: string; cards: Card[]; audio?: Pick<
 export type LessonSummary = {
   slug: string;
   title: string;
+  thumbnail?: string;
   questions: Pick<QuestionCard, "id" | "points" | "practice">[];
   theoryCount: number;
   speakingCount?: number;

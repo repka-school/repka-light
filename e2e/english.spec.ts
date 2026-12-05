@@ -1,6 +1,23 @@
 import AxeBuilder from "@axe-core/playwright";
 import { test, expect, type Page } from "@playwright/test";
 
+test("each English lesson has its own thumbnail and clicking it opens the lesson", async ({ page }) => {
+  await page.goto("course/english-2");
+  const rows = page.locator(".lesson-item");
+  await expect(rows.first()).toBeVisible();
+  const thumbnails = rows.locator(".lesson-thumbnail");
+  await expect(thumbnails).toHaveCount(await rows.count());
+  const sources = await thumbnails.evaluateAll((images) => images.map((image) => image.getAttribute("src")));
+  expect(new Set(sources).size).toBe(sources.length);
+  for (const thumbnail of await thumbnails.all()) {
+    await thumbnail.scrollIntoViewIfNeeded();
+    await expect.poll(() => thumbnail.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
+  }
+  // The row's stretched link receives the pointer event at the image's position.
+  await rows.filter({ hasText: "Что в рюкзаке?" }).locator(".lesson-thumbnail").click({ force: true });
+  await expect(page).toHaveURL(/\/course\/english-2\/lesson\/school$/);
+});
+
 // Navigate by the authored key so adding practice before a card does not move the test.
 async function goToTask(page: Page, key: string) {
   const slug = key.split("/")[0];

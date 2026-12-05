@@ -14,6 +14,7 @@ import { escapeHtml, parseMarkup, renderMarkup } from "./content-markup.mjs";
 import { readPronunciations } from "./pronunciation.mjs";
 import { presentOptions } from "./content-options.mjs";
 import { drillCards } from "./drill-content.mjs";
+import { lessonPictureFile } from "./lesson-thumbnails.mjs";
 
 const courseSlug = (slug) => typeof slug === "string" && /^[a-z0-9][a-z0-9-]*$/i.test(slug);
 const LETTERS = ["А", "Б", "В", "Г", "Д", "Е"];
@@ -280,10 +281,18 @@ function readPack(packDir, packId, base, allowEditorialNotes) {
   const writeMedia = (put) => {
     for (const [file, bytes] of media) put(path.join("media", packId, file), bytes);
   };
-  return { packDir, title: String(pack.title ?? packId), card, image, body, writeMedia, pronunciations: readPronunciations(packDir, packId, base, media) };
+  const lessonThumbnail = (course, lesson) => {
+    const file = lessonPictureFile(packId, course, lesson);
+    if (!file) return;
+    image(file, `${course}/${lesson}`);
+    const thumbnail = `thumbnails/${lesson}.webp`;
+    media.set(thumbnail, new Transformer(media.get(file)).resize(208, 156).webpSync(82));
+    return `${base}content/media/${packId}/${thumbnail}`;
+  };
+  return { packDir, title: String(pack.title ?? packId), card, image, body, writeMedia, lessonThumbnail, pronunciations: readPronunciations(packDir, packId, base, media) };
 }
 
-function coursesOf(packId, { packDir, title: packTitle, image, body, pronunciations }, cardFor, courseFile) {
+function coursesOf(packId, { packDir, title: packTitle, image, body, pronunciations, lessonThumbnail }, cardFor, courseFile) {
   const coursesDir = path.join(packDir, "courses");
   const packFiles = fs.existsSync(coursesDir) ? fs.readdirSync(coursesDir).filter((f) => f.endsWith(".yaml")) : [];
   const courseFiles = courseFile ? [courseFile] : packFiles;
@@ -322,7 +331,7 @@ function coursesOf(packId, { packDir, title: packTitle, image, body, pronunciati
         }
         const cards = (lesson.tasks ?? []).map((taskId) => cardFor(packId, taskId)).filter(Boolean);
         if (!cards.some((c) => c.kind === "question")) throw new Error(`${slug}/${lesson.slug}: a lesson without questions`);
-        return { slug: lesson.slug, title: lesson.title, cards, ...(pronunciations && { audio: pronunciations.lessonAudio(cards) }) };
+        return { slug: lesson.slug, title: lesson.title, thumbnail: lessonThumbnail(slug, lesson.slug), cards, ...(pronunciations && { audio: pronunciations.lessonAudio(cards) }) };
       }),
     }));
     if (lessonSlugs.size === 0) throw new Error(`${slug}: a course without lessons`);
@@ -477,7 +486,7 @@ export function buildContent({ root, out, base = "/", selection, allowEditorialN
     const credits = new Map();
     const modules = course.modules.map((module) => ({
       ...module,
-      lessons: module.lessons.map((lesson) => {
+      lessons: module.lessons.map(({ thumbnail, ...lesson }) => {
         if (!course.audioVoice) {
           for (const recording of lesson.audio ?? []) credits.set(recording.src, recording);
         }
@@ -487,7 +496,7 @@ export function buildContent({ root, out, base = "/", selection, allowEditorialN
         const drill = lesson.cards.find((card) => card.kind === "drill");
         const theoryCount = lesson.cards.filter((card) => card.kind === "theory" && !card.speakingModel).length;
         const speakingCount = lesson.cards.filter((card) => card.speakingModel).length;
-        return { slug: lesson.slug, title: lesson.title, questions, theoryCount, ...(speakingCount && { speakingCount }), ...(drill ? { drill: drill.id } : {}), ...(drill?.untimed && { untimed: true }) };
+        return { slug: lesson.slug, title: lesson.title, thumbnail, questions, theoryCount, ...(speakingCount && { speakingCount }), ...(drill ? { drill: drill.id } : {}), ...(drill?.untimed && { untimed: true }) };
       }),
     }));
     put(path.join("courses", `${course.slug}.json`), JSON.stringify({ ...course, modules, ...(source ? { source } : {}), ...(credits.size && { audioCredits: [...credits.values()].sort((a, b) => a.word.localeCompare(b.word, "en")) }) }));
