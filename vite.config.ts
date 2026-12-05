@@ -124,5 +124,7 @@ export default defineConfig({
   build: { outDir: "dist", emptyOutDir: true },
   // The browser tests build a site and write their traces under .e2e/; a dev server running beside them does not reload for those.
   server: { watch: { ignored: ["**/.e2e/**"] } },
-  test: { environment: "node", include: ["src/**/*.test.ts", "scripts/**/*.test.mjs"] },
+  // The CI runner has two cores and runs the test files side by side: the property and
+  // content tests that take a second or two here pass 5 s there. The limit only catches a hang.
+  test: { environment: "node", include: ["src/**/*.test.ts", "scripts/**/*.test.mjs"], testTimeout: 30_000 },
 });

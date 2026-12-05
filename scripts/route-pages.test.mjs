@@ -44,7 +44,7 @@ const titleOf = (html) => /<title>([^<]*)<\/title>/.exec(html)?.[1];
 const tagsOf = (html, pattern) => html.match(pattern) ?? [];
 
 describe("the pages of the addresses", () => {
-  it("are one for each fixed screen, course, lesson and program, each with its own title", { timeout: 15_000 }, () => {
+  it("are one for each fixed screen, course, lesson and program, each with its own title", () => {
     const { out, index } = site();
     const routes = writeRoutePages(out);
     const lessons = index.courses.reduce((n, course) => n + course.lessons, 0);
@@ -66,7 +66,7 @@ describe("the pages of the addresses", () => {
     for (const route of routes) expect(body(read(out, `${route}.html`)), route).toBe(body(built));
   });
 
-  it("carry one title and one description each, however often they are written", { timeout: 15_000 }, () => {
+  it("carry one title and one description each, however often they are written", () => {
     const { out } = site();
     const routes = writeRoutePages(out, { site: "https://example.org" });
     const first = Object.fromEntries(["index", "404", ...routes].map((route) => [route, read(out, `${route}.html`)]));
@@ -79,7 +79,7 @@ describe("the pages of the addresses", () => {
     }
   });
 
-  it("name themselves and the share picture when the build knows the site's address", { timeout: 15_000 }, () => {
+  it("name themselves and the share picture when the build knows the site's address", () => {
     const { out } = site();
     const routes = writeRoutePages(out, { site: "https://example.org" });
     expect(read(out, "index.html")).toContain('<link rel="canonical" href="https://example.org/" />');
