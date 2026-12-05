@@ -8,6 +8,7 @@ import { Button } from "@/ui/components/ui/button";
 import { TheoryPicture } from "@/ui/pictures/TheoryPicture";
 import { Eyebrow, Page } from "@/components/Chrome";
 import { LoadError, Loading, NotFound } from "@/components/LoadState";
+import { pageTitle } from "@/content/head";
 import { ContentNotFound, loadCourse, useLoaded } from "@/content/load";
 import { lessonPath } from "@/content/paths";
 import { lessonsOf, type Course, type CourseSource, type LessonSummary } from "@/content/types";
@@ -38,7 +39,7 @@ export default function CourseScreen() {
   const course = useLoaded(`course:${slug}`, () => loadCourse(slug));
   // The heading comes with the course: the key changes when it has loaded, so focus moves to it then.
   return (
-    <Page focusKey={`course:${slug}:${course.loading ? "loading" : "shown"}`} busy={course.loading}>
+    <Page focusKey={`course:${slug}:${course.loading ? "loading" : "shown"}`} busy={course.loading} title={course.data && pageTitle(course.data.title)}>
       {course.loading && <Loading />}
       {course.error && (course.error instanceof ContentNotFound ? <NotFound /> : <LoadError onRetry={course.retry} />)}
       {course.data && <CourseOutline course={course.data} />}

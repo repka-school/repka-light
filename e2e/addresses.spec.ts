@@ -26,6 +26,77 @@ test("every screen opens by its address, and again after a reload", async ({ pag
   }
 });
 
+test("every address is named in its file as its screen names it in the tab", async ({ page, site, request, baseURL }) => {
+  const lesson = site.lessons[0];
+  const program = site.index.programs[0];
+  const addresses = ["", "courses", "programs", ...(program ? [`program/${program.slug}`] : []), coursePath(site), lessonPath(site, lesson), "profile", "homestead"];
+  await page.goto("");
+  // What a search engine or a messenger reads: the file of the address, before any script runs.
+  const written: Record<string, { title: string; canonical: string | null; robots: string | null; picture: string | null }> = {};
+  for (const address of addresses) {
+    const html = await (await request.get(address)).text();
+    written[address] = await page.evaluate((source) => {
+      const file = new DOMParser().parseFromString(source, "text/html");
+      const meta = (selector: string) => file.querySelector(selector)?.getAttribute("content") ?? null;
+      return { title: file.title, canonical: file.querySelector('link[rel="canonical"]')?.getAttribute("href") ?? null, robots: meta('meta[name="robots"]'), picture: meta('meta[property="og:image"]') };
+    }, html);
+  }
+  const titles = addresses.map((address) => written[address].title);
+  expect(new Set(titles).size, titles.join(" | ")).toBe(titles.length);
+  expect(written[coursePath(site)].title).toContain(site.course.title);
+  expect(written[lessonPath(site, lesson)].title).toContain(lesson.title);
+  // Each file names its own address, but for the visitor's own screen, which is kept out of search.
+  for (const address of addresses) {
+    expect(written[address].canonical, address).toBe(address === "profile" ? null : `${baseURL}${address}`);
+    expect(written[address].robots, address).toBe(address === "profile" ? "noindex" : null);
+  }
+
+  // A shared link shows a picture: the course's own for the course and its lessons, the site's for the rest.
+  for (const address of addresses) {
+    const own = address.startsWith(coursePath(site)) ? `share/${site.course.slug}.png` : "share.png";
+    expect(written[address].picture, address).toBe(address === "profile" ? null : `${baseURL}${own}`);
+  }
+  for (const picture of new Set(addresses.map((address) => written[address].picture).filter((url): url is string => !!url))) {
+    const response = await request.get(picture);
+    expect(response.status(), picture).toBe(200);
+    expect(response.headers()["content-type"], picture).toBe("image/png");
+  }
+
+  // Moving between screens loads no file, so the tab's title is the screen's doing.
+  const tab = (address: string) => expect.poll(() => page.title(), address).toBe(written[address].title);
+  await tab("");
+  await page.locator("#nav-courses").click();
+  await tab("courses");
+  await page.locator(`[data-course="${site.course.slug}"] a.course-title`).click();
+  await tab(coursePath(site));
+  await page.locator("#course-primary-start").click();
+  await tab(lessonPath(site, lesson));
+  await page.locator("#nav-profile").click();
+  await tab("profile");
+  await page.locator("#nav-homestead").click();
+  await tab("homestead");
+  await page.locator("#brand").click();
+  await tab("");
+  // The rest are opened by their address: the title is the file's and stays so once the screen is up.
+  for (const address of ["programs", ...(program ? [`program/${program.slug}`] : [])]) {
+    await page.goto(address);
+    await expect(heading(page)).toBeVisible();
+    await expect(page.locator("#app")).toHaveAttribute("aria-busy", "false");
+    await tab(address);
+  }
+});
+
+test("the sitemap lists the addresses a search engine may keep", async ({ request, site, baseURL }) => {
+  const sitemap = await (await request.get("sitemap.xml")).text();
+  const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+  const lessons = site.index.courses.reduce((n, course) => n + course.lessons, 0);
+  // The index, the course list, the programs, the homestead, then every program, course and lesson.
+  expect(listed).toHaveLength(4 + site.index.programs.length + site.index.courses.length + lessons);
+  expect(listed).toEqual(expect.arrayContaining([baseURL!, `${baseURL}courses`, `${baseURL}${coursePath(site)}`, `${baseURL}${lessonPath(site, site.lessons[0])}`]));
+  expect(listed).not.toContain(`${baseURL}profile`);
+  for (const address of listed.slice(0, 12)) expect((await request.get(address)).status(), address).toBe(200);
+});
+
 test("an address the site does not have says so and leads to the courses", async ({ page, site, baseURL }) => {
   const unusedCourses = ["course/no-such-course"];
   if (!site.index.courses.some((course) => course.slug === "index")) unusedCourses.push("course/index");
@@ -35,6 +106,7 @@ test("an address the site does not have says so and leads to the courses", async
     // The host answers with its «not found» page, which is the site.
     expect(response?.status(), address).toBe(404);
     await expect(heading(page)).toHaveText("Такой страницы нет.");
+    await expect(page).toHaveTitle(/^Страница не найдена/);
   }
   await page.getByRole("link", { name: "Ко всем курсам" }).click();
   await expect(page).toHaveURL(`${baseURL}courses`);

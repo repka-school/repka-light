@@ -1,12 +1,10 @@
 // Every user-visible string. The interface is in Russian.
 import { count } from "@/ui/i18n/plural";
+import { drillMeta, gradesLine, lessonCounts, lessonForms, pageNames, SITE_TITLE, taskForms } from "@/content/head";
 import { DRILL_ROUNDS } from "@/lesson/drill";
 import { STEADY_LEVEL } from "@/store/xp";
 
-const taskForms = ["задание", "задания", "заданий"] as const;
 const taskOfForms = ["задания", "заданий", "заданий"] as const;
-const theoryForms = ["теория", "теории", "теорий"] as const;
-const lessonForms = ["урок", "урока", "уроков"] as const;
 const lessonOfForms = ["урока", "уроков", "уроков"] as const;
 const courseForms = ["курс", "курса", "курсов"] as const;
 const topicForms = ["тема", "темы", "тем"] as const;
@@ -18,9 +16,6 @@ function drillDuration(tenths: number) {
   const seconds = amount((tenths % 600) / 10);
   return minutes ? `${minutes} мин ${seconds} с` : `${seconds} с`;
 }
-
-/** «2 класс», «2–4 класс», or nothing when no grade is named. */
-const gradesLine = (grades: string[]) => (grades.length === 0 ? "" : grades.length === 1 ? `${grades[0]} класс` : `${grades[0]}–${grades[grades.length - 1]} класс`);
 
 export const t = {
   brand: "репка",
@@ -60,8 +55,7 @@ export const t = {
 
   // The index page. Its words address no one, so a parent and a child read them alike.
   landingEyebrow: "ШКОЛЬНЫЕ И ОЛИМПИАДНЫЕ ЗАДАЧИ · БЕЗ РЕГИСТРАЦИИ",
-  // A no-break space keeps the dash on the line of «Репка», as Russian typesetting wants.
-  landingTitle: "Репка\u00A0— тренажёр для школьников",
+  landingTitle: SITE_TITLE,
   landingLead: "Курсы со школьными и олимпиадными задачами. Уроки короткие, ответ проверяется сразу, а после ошибки есть подсказка и вторая попытка.",
   landingStart: "Начать заниматься",
   landingContinue: "Продолжить",
@@ -91,7 +85,7 @@ export const t = {
   samplesDots: "Выбор примера",
   sampleLetters: ["А", "Б", "В", "Г", "Д"] as const,
 
-  catalogTitle: "Все курсы",
+  catalogTitle: pageNames.courses,
   catalogIntro: "Выбери курс и решай задачи урок за уроком. Прогресс сохраняется сам.",
   openCourse: "Открыть курс",
   continueCourse: "Продолжить",
@@ -109,7 +103,7 @@ export const t = {
   listSwitchLabel: "Курсы и программы",
   switchCourses: "Курсы",
   switchPrograms: "Программы",
-  programsTitle: "Программы",
+  programsTitle: pageNames.programs,
   programsIntro: "Программа\u00A0— это главные темы учебного года по порядку.",
   programsEmpty: "Программ пока нет.",
   programEyebrow: "ПРОГРАММА",
@@ -128,11 +122,7 @@ export const t = {
   courseNextNew: "С чего начать",
   courseNextStarted: "Твой прогресс",
   courseNextDone: "Курс пройден!",
-  lessonCounts: (theory: number, questions: number, speaking = 0) => [
-    theory && count(theory, theoryForms),
-    count(questions, taskForms),
-    speaking && count(speaking, ["устная карточка", "устные карточки", "устных карточек"]),
-  ].filter(Boolean).join(", "),
+  lessonCounts,
   lessonProgress: (done: number, total: number) => `${done} из ${total}`,
   lessonFinished: "Пройден",
   startLesson: "Начать урок",
@@ -181,8 +171,8 @@ export const t = {
         ? `Сегодня эта игра уже дала ${paidToday} XP — больше за день не бывает.`
         : `Сегодня эта игра уже дала ${paidToday} XP. Больше будет за результат выше.`;
     },
-    lessonMeta: "Таблица и игра на время",
-    untimedLessonMeta: "Примеры и игра",
+    lessonMeta: drillMeta.timed,
+    untimedLessonMeta: drillMeta.untimed,
     best: (score: number, rounds: number, bestTime?: number) => {
       const result = `Лучший результат — ${score} из ${rounds}`;
       return bestTime === undefined ? result : `${result} (${drillDuration(bestTime)})`;
@@ -274,7 +264,7 @@ export const t = {
   lessonXp: (n: number) => `За урок: +${amount(n)} опыта`,
 
   profileEyebrow: "ПРОФИЛЬ",
-  profileTitle: "Мой профиль",
+  profileTitle: pageNames.profile,
   profileLabel: (name: string) => `${name}, профиль`,
   guest: "Гость",
   nickname: "Никнейм",

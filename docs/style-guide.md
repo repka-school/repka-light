@@ -191,7 +191,10 @@ Build it from the blocks listed in the [project reference](project-reference.md#
 
 ## Copy
 
-The interface is in Russian, and all of it is in `src/strings.ts`.
+The interface is in Russian, and all of it is in `src/strings.ts`. What an
+address is called outside its screen (the tab's title, the description in a
+search result and a link preview) is in `src/content/head.ts`, and follows
+the same rules.
 
 - **Address the learner as «ты»**: «Выбери ответ», «Твой прогресс», «Обнови
   страницу». The index page may speak impersonally («Начать можно сразу»), but

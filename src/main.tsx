@@ -31,7 +31,7 @@ function NavigationScroll() {
 }
 
 // Routes are plain paths under the site's base path. The host serves the
-// same page for every one of them (see the 404.html copy in vite.config.ts).
+// same page for every one of them (scripts/route-pages.mjs writes the copies).
 const app = (
   <StrictMode>
     <Announcer />

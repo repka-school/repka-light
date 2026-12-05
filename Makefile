@@ -1,4 +1,4 @@
-.PHONY: start local test test-e2e figures sync
+.PHONY: start local test test-e2e figures share-pictures sync
 
 # CONTENT is the authoring bundle courses/ is exported from. Set it in
 # local.mk (gitignored) or on the command line.
@@ -30,6 +30,12 @@ test-e2e: node_modules
 PACK ?= math-olympiad-2
 figures: node_modules
 	node scripts/figures/render.mjs $(PACK) $(if $(CHECK),--check)
+
+# Draw the pictures of shared links: the site's and one for each course, into
+# public/. Only the missing and the stale ones are drawn; ALL=1 draws them all.
+# Run it after a course is added or renamed, or its cover or grades change.
+share-pictures: node_modules
+	node scripts/share-pictures/draw.mjs $(if $(ALL),--all)
 
 # Replace courses/ with a fresh export of CONTENT (scripts/export-content.mjs).
 # Stops when courses/ has uncommitted edits that the export would overwrite:

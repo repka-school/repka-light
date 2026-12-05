@@ -6,6 +6,7 @@ import { Page } from "@/components/Chrome";
 import { ListSwitch } from "@/components/ListSwitch";
 import { LoadError, Loading } from "@/components/LoadState";
 import { TopicRing } from "@/components/TopicRing";
+import { pageNames, pageTitle } from "@/content/head";
 import { loadIndex, useLoaded } from "@/content/load";
 import type { ProgramSummary } from "@/content/types";
 import { t } from "@/strings";
@@ -17,7 +18,7 @@ export default function ProgramsScreen() {
   const index = useLoaded("index", loadIndex);
   const programs = index.data?.programs;
   return (
-    <Page focusKey="programs" busy={index.loading}>
+    <Page focusKey="programs" busy={index.loading} title={pageTitle(pageNames.programs)}>
       <section className="courses-page">
         <ListSwitch />
         <div className="courses-heading">

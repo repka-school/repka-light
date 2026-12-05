@@ -5,6 +5,7 @@ import { PageHeading } from "@/ui/components/PageHeading";
 import { Button } from "@/ui/components/ui/button";
 import { Eyebrow, Page } from "@/components/Chrome";
 import { SampleCards } from "@/components/SampleCards";
+import { pageTitle } from "@/content/head";
 import { reach, start } from "@/content/landing";
 import { loadIndex, useLoaded } from "@/content/load";
 import { useSaved } from "@/store/store";
@@ -26,7 +27,7 @@ export function LandingScreen() {
   const total = courses ? reach(courses) : null;
   const to = next && next.kind !== "choose" ? `/course/${encodeURIComponent(next.course.slug)}` : "/courses";
   return (
-    <Page focusKey="landing">
+    <Page focusKey="landing" title={pageTitle()}>
       <section className="landing-layout">
         <div className="landing-text">
           <Eyebrow>{t.landingEyebrow}</Eyebrow>

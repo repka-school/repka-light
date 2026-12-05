@@ -2,9 +2,11 @@ import { EnglishLesson } from "@/ui/components/LessonText";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router";
 import { Announcer, announce } from "@/ui/components/Announcer";
+import { useDocumentTitle } from "@/ui/hooks/useDocumentTitle";
 import { Button } from "@/ui/components/ui/button";
 import { Page, SiteFooter, SiteHeader } from "@/components/Chrome";
 import { LoadError, Loading, NotFound } from "@/components/LoadState";
+import { lessonName, pageTitle } from "@/content/head";
 import { ContentNotFound, loadCourseLesson, useLoaded } from "@/content/load";
 import { drillOf, isQuestion, lessonsOf, type Course, type Lesson } from "@/content/types";
 import { hasMistakes, lessonPick, lessonStep, open, outcomeOf, picked, reduce, type Action } from "@/lesson/session";
@@ -21,6 +23,8 @@ export default function LessonScreen() {
   const { slug = "", lesson: lessonSlug = "" } = useParams();
   const key = `${slug}/${lessonSlug}`;
   const resource = useLoaded(key, () => loadCourseLesson(slug, lessonSlug));
+  // A running lesson has no shared chrome to name it, so the tab is named here, for every kind of lesson.
+  useDocumentTitle(resource.data && pageTitle(lessonName(resource.data.lesson.title, resource.data.course.title)));
   if (resource.data) {
     const { course, lesson } = resource.data;
     const drill = drillOf(lesson);

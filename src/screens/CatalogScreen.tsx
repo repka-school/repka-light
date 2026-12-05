@@ -8,6 +8,7 @@ import { TheoryPicture } from "@/ui/pictures/TheoryPicture";
 import { Page } from "@/components/Chrome";
 import { ListSwitch } from "@/components/ListSwitch";
 import { LoadError, Loading } from "@/components/LoadState";
+import { pageNames, pageTitle } from "@/content/head";
 import { loadIndex, useLoaded } from "@/content/load";
 import { splitCourses, type CourseProgress } from "@/content/progress";
 import { useSaved } from "@/store/store";
@@ -22,7 +23,7 @@ export default function CatalogScreen() {
   const saved = useSaved();
   const { started, others } = splitCourses(index.data?.courses ?? [], saved);
   return (
-    <Page focusKey="catalog" busy={index.loading}>
+    <Page focusKey="catalog" busy={index.loading} title={pageTitle(pageNames.courses)}>
       <section className="courses-page">
         {/* The way to the programs; left out while there are none. */}
         {!!index.data?.programs.length && <ListSwitch />}

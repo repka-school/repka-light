@@ -5,6 +5,7 @@ import { PageHeading } from "@/ui/components/PageHeading";
 import { Button } from "@/ui/components/ui/button";
 import { useFocusAfter } from "@/ui/hooks/useFocusAfter";
 import { Page } from "@/components/Chrome";
+import { pageNames, pageTitle } from "@/content/head";
 import { CHOOSER_CHIP_ID, HarvestShelf, LAND_CHIP_ID, Tray } from "@/homestead/Panels";
 import { apply, dayOf, harvestTotal, heldSeeds, levelOf, nextPlot, seedTotal, stockOf, targetOf, thingAt, type Action, type Homestead, type Quality, type Thing, type Tile } from "@/homestead/rules";
 import type { Burst } from "@/homestead/IsoScene";
@@ -38,7 +39,7 @@ export default function HomesteadScreen() {
   const saved = useSaved();
   const { hash } = useLocation();
   return (
-    <Page focusKey="homestead" focusSelector={hash === "#birdhouse" ? "#birdhouse-heading" : undefined} className="homestead-page">
+    <Page focusKey="homestead" title={pageTitle(pageNames.homestead)} focusSelector={hash === "#birdhouse" ? "#birdhouse-heading" : undefined} className="homestead-page">
       <section className="homestead-shell">
         <PageHeading>{w.title}</PageHeading>
         <Loaded home={homesteadOf(saved)} free={freeXpOf(saved)} level={levelOf(totalXp(saved.xp))} birdhouse={birdhouseOpen(saved)} />

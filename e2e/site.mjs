@@ -25,7 +25,8 @@ await build({ root: project, logLevel: "warn", build: { outDir: out, emptyOutDir
 // The build copied whatever content public/ held; this is the content for this sub-path.
 buildContent({ root: path.join(project, "courses"), out: path.join(out, "content"), base });
 // The pages of the addresses, again: the build wrote them for the content public/ held.
-writeRoutePages(out);
+// They are told where the site is, as the published build is.
+writeRoutePages(out, { site: `http://127.0.0.1:${port}${base}` });
 
 const types = {
   ".html": "text/html; charset=utf-8",
@@ -33,6 +34,7 @@ const types = {
   ".css": "text/css; charset=utf-8",
   ".json": "application/json; charset=utf-8",
   ".txt": "text/plain; charset=utf-8",
+  ".xml": "application/xml; charset=utf-8",
   ".svg": "image/svg+xml",
   ".mp3": "audio/mpeg",
   ".ogg": "audio/ogg",

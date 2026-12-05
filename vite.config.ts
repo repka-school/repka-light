@@ -89,26 +89,29 @@ function yamlData(): Plugin {
   };
 }
 
+// Routes are plain paths, so the build has to know the path the site is
+// served from: BASE_PATH, "/" when unset. The content build reads it too.
+const base = `/${(process.env.BASE_PATH ?? "").replace(/^\/+|\/+$/g, "")}/`.replace("//", "/");
+
+// The address the site is published at, when the build is told its host
+// (SITE_ORIGIN, as the deploy workflow does). A local build has none.
+const site = process.env.SITE_ORIGIN ? new URL(base, process.env.SITE_ORIGIN).href : undefined;
+
 // GitHub Pages has no rewrite rules: an address it has no file for gets
 // 404.html, with the status 404. Every address the site has gets a copy of
 // the page under its own name, so it opens with the status 200, and a copy
-// in 404.html shows the site's own «not found» screen for the rest.
+// in 404.html shows the site's own «not found» screen for the rest. Each
+// copy has its own title and description; with the site's address the build
+// also writes the sitemap (scripts/route-pages.mjs).
 function routePages(): Plugin {
   let outDir = "dist";
   return {
     name: "route-pages",
     apply: "build",
     configResolved: (config) => void (outDir = path.resolve(config.root, config.build.outDir)),
-    closeBundle: () => {
-      fs.copyFileSync(path.join(outDir, "index.html"), path.join(outDir, "404.html"));
-      writeRoutePages(outDir);
-    },
+    closeBundle: () => void writeRoutePages(outDir, { site }),
   };
 }
-
-// Routes are plain paths, so the build has to know the path the site is
-// served from: BASE_PATH, "/" when unset. The content build reads it too.
-const base = `/${(process.env.BASE_PATH ?? "").replace(/^\/+|\/+$/g, "")}/`.replace("//", "/");
 
 const withAnalytics = process.env.ANALYTICS === "1";
 

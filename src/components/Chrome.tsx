@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { Link, NavLink } from "react-router";
+import { useDocumentTitle } from "@/ui/hooks/useDocumentTitle";
 import { useFocusHeading } from "@/ui/hooks/useFocusHeading";
 import { Picture } from "@/ui/pictures/Picture";
 import { LevelBadge } from "@/components/LevelBadge";
@@ -80,9 +81,10 @@ export function Eyebrow({ children, className }: { children: string; className?:
   return <p className={className ? `eyebrow ${className}` : "eyebrow"}>{children}</p>;
 }
 
-/** The chrome of every screen but a running lesson; focus moves to the heading when `focusKey` changes. */
-export function Page({ children, busy = false, focusKey, focusSelector, className }: { children: ReactNode; busy?: boolean; focusKey: string; focusSelector?: string; className?: string }) {
+/** The chrome of every screen but a running lesson; focus moves to the heading when `focusKey` changes. `title` names the screen in the tab once the screen knows it. */
+export function Page({ children, busy = false, focusKey, focusSelector, className, title }: { children: ReactNode; busy?: boolean; focusKey: string; focusSelector?: string; className?: string; title?: string }) {
   useFocusHeading(focusKey, { selector: focusSelector });
+  useDocumentTitle(title);
   return (
     <>
       <SiteHeader />

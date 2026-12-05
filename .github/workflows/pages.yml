@@ -41,11 +41,18 @@ jobs:
         env:
           ANALYTICS: "1"
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
       - name: Check the analytics scripts are in the page
         run: |
           grep -q 'googletagmanager.com/gtm.js?id=GTM-PGV3K8LL' dist/index.html
           grep -q 'static.cloudflareinsights.com/beacon.min.js' dist/index.html
           grep -q 'd29c42e7f1ff408d90a2294f73db3bd1' dist/index.html
+      - name: Check the pages name themselves and the sitemap lists them
+        run: |
+          grep -q '<link rel="canonical" href="https://' dist/courses.html
+          grep -q '<meta property="og:image" content="https://' dist/index.html
+          grep -q '<meta property="og:image" content="https://[^"]*/share/[^"]*\.png"' dist/course/*.html
+          grep -q '<loc>https://' dist/sitemap.xml
       - name: Check the third-party licences are published
         run: grep -q '^react@' dist/third-party-licenses.txt
       - name: Upload artifact

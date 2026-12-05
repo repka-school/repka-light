@@ -8,6 +8,7 @@
 | `make local COURSE=<path> PROGRESS=<file>` | Opens one course, pack or bundle at `http://127.0.0.1:4174` and saves progress to a JSON backup file. Restart it to pick up content changes. Editorial notes are allowed here. |
 | `make sync` | Replaces `courses/` with a fresh export of the authoring bundle (see [Content](#content)). |
 | `make figures PACK=<pack>` | Draws `figures/` into `images/`. `CHECK=1` only checks. |
+| `make share-pictures` | Draws the pictures of shared links that are missing or stale. `ALL=1` draws them all. |
 | `npm test` | Unit tests. |
 | `make test-e2e` | Playwright on desktop, phone and phone WebKit, against a build served like GitHub Pages under `/repka-light/`. Output is in `.e2e/`, and the report opens with `npx playwright show-report .e2e/report`. The first run needs `npx playwright install chromium webkit`. Run it by hand, not in CI. |
 | `npm run build` / `npm run preview` | Production site in `dist/`. Use `BASE_PATH=/repka-light` to build for a sub-path. |
@@ -19,7 +20,8 @@
 | `courses/` | Packs and programs: an export, not edited by hand. |
 | `scripts/build-content.mjs` | Builds `courses/` into `public/content/` (not committed). |
 | `scripts/export-content.mjs` | Exports `courses/` from the authoring bundle. |
-| `scripts/route-pages.mjs` | Writes a page copy for every address, plus `404.html`. |
+| `scripts/route-pages.mjs` | Writes a page copy for every address, each with its own title and description, plus `404.html` and the sitemap. |
+| `scripts/share-pictures/` | Draws the pictures of shared links into `public/`. |
 | `src/screens/` | Screens: index, courses, course, lesson, programs, program, profile, homestead. |
 | `src/lesson/` | Lesson rules (two tries, progress, summary). No DOM. |
 | `src/store/` | `localStorage` record, backups, XP and levels, practice days. |
@@ -27,13 +29,48 @@
 | `src/content/` | Types and loader for the built content. |
 | `src/ui/` | Shared components and design tokens. |
 | `src/strings.ts` | User-facing strings (Russian). Homestead strings are in `src/homestead/`. |
+| `src/content/head.ts` | What each address is called in a tab, a search result and a link preview. |
 | `e2e/` | Browser tests. |
 | `docs/style-guide.md` | Type, colours, components, copy. |
 
 Routes: `/`, `/courses`, `/course/<course>`, `/course/<course>/lesson/<lesson>`,
 `/programs`, `/program/<program>`, `/profile`, `/homestead`. Each one is
 written as a `.html` copy so it opens with status 200 on a static host. To add
-a fixed route, add it to `scripts/route-pages.mjs`.
+a fixed route, add it to `scripts/route-pages.mjs` and name it in
+`src/content/head.ts`.
+
+## Titles, previews and the sitemap
+
+A search engine or a messenger reads an address's file before any script
+runs, so each copy carries its own head, written by `scripts/route-pages.mjs`:
+
+- **Title and description.** The words are in `src/content/head.ts`. The
+  screens set the tab's title from the same file (`title` on `Page`, or
+  `useDocumentTitle`), so a file and its screen agree. A course's
+  description is its own plus its grades and counts, a lesson's names its
+  course and what it holds, and a program's lists its topics. That file
+  imports nothing but the plural forms, because the build script loads it as
+  it is.
+- **Link preview.** Open Graph tags with a picture, 1200×630: a course and
+  its lessons show the course's own, `public/share/<course>.png`, with its
+  title, grades and cover; every other address shows the site's,
+  `public/share.png`. A course with no picture in the build falls back to
+  the site's.
+- **Drawing the pictures.** `make share-pictures` opens the card page
+  (`scripts/share-pictures/card.html`) for the site and for each course and
+  saves what it shows. The pictures are committed, because their type
+  depends on the fonts of the machine that draws them. Each one is noted in
+  `scripts/share-pictures/drawn.json` with a print of what it shows: the
+  course's title, grades and cover, and the card's own files. A unit test
+  compares the prints, so after a course is added or renamed, or its cover
+  or grades change, `npm test` fails until the pictures are drawn again.
+- **Kept out of search.** The profile and `404.html` say `noindex` and have
+  no preview.
+- **The site's address.** With `SITE_ORIGIN` (the host, such as
+  `https://example.org`) the build also writes each page's canonical address
+  and the picture's, `sitemap.xml` with every address but the profile, and,
+  for a site at the root of its host, `robots.txt` pointing to the sitemap.
+  The deploy workflow sets it. A local build has none of these.
 
 ## Content
 
@@ -147,4 +184,7 @@ and the first garden. `src/homestead/design.test.ts` checks the file.
 `dist/` on every push to `main`. The build checks a 39 KiB gzip budget for
 the homestead. Analytics (ids in `vite.config.ts`) are added only when
 `ANALYTICS=1` is set, which the workflow does. Keep `footerAnalytics` in
-`src/strings.ts` true to the services in use.
+`src/strings.ts` true to the services in use. The workflow also gives the
+build the site's host as `SITE_ORIGIN` and checks that the pages name their
+addresses and that the sitemap is there (see
+[Titles, previews and the sitemap](#titles-previews-and-the-sitemap)).

@@ -8,6 +8,7 @@ import { AvatarPicker } from "@/ui/pictures/AvatarPicker";
 import { FramePicker } from "@/ui/pictures/FramePicker";
 import { Picture } from "@/ui/pictures/Picture";
 import { Eyebrow, Page } from "@/components/Chrome";
+import { pageNames, pageTitle } from "@/content/head";
 import { NAME_MAX } from "@/store/storage";
 import { readBackup, type ImportError } from "@/store/backup";
 import { replaceSaved, resetHomestead, resetProgress, saveProfile, useSaved } from "@/store/store";
@@ -86,7 +87,7 @@ export default function ProfileScreen() {
     announce(t.gardenResetDone);
   };
   return (
-    <Page focusKey="profile">
+    <Page focusKey="profile" title={pageTitle(pageNames.profile)}>
       <section className="settings-page">
         <Eyebrow>{t.profileEyebrow}</Eyebrow>
         <PageHeading>{t.profileTitle}</PageHeading>

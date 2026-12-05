@@ -1,6 +1,7 @@
 // The homestead's words, kept with it so they load with its screen. The
 // rest of the site's strings are in src/strings.ts. The interface is in Russian.
 import { count } from "@/ui/i18n/plural";
+import { pageNames } from "@/content/head";
 import { GROW_STEPS, STAGES, type Kind, type Quality, type Reason } from "./rules";
 
 const amount = (n: number) => n.toLocaleString("ru-RU");
@@ -21,7 +22,7 @@ function dayWords(day: string): string {
 }
 
 export const w = {
-  title: "Мой огород",
+  title: pageNames.homestead,
   toCourses: "К курсам",
   kinds: kindNames,
   /** A turnip's growth stages, by stage number − 1. */

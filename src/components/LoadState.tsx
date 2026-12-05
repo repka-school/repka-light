@@ -1,6 +1,8 @@
 import { PageHeading } from "@/ui/components/PageHeading";
 import { Button } from "@/ui/components/ui/button";
 import { Link } from "react-router";
+import { useDocumentTitle } from "@/ui/hooks/useDocumentTitle";
+import { pageNames, pageTitle } from "@/content/head";
 import { t } from "@/strings";
 
 export function Loading() {
@@ -24,6 +26,7 @@ export function LoadError({ onRetry }: { onRetry: () => void }) {
 }
 
 export function NotFound() {
+  useDocumentTitle(pageTitle(pageNames.notFound));
   return (
     <div className="status-card">
       <PageHeading>{t.notFound}</PageHeading>

@@ -5,6 +5,7 @@ import { Button } from "@/ui/components/ui/button";
 import { Eyebrow, Page } from "@/components/Chrome";
 import { LoadError, Loading, NotFound } from "@/components/LoadState";
 import { TopicRing } from "@/components/TopicRing";
+import { pageTitle, programName } from "@/content/head";
 import { ContentNotFound, loadProgram, useLoaded } from "@/content/load";
 import { TheoryPicture } from "@/ui/pictures/TheoryPicture";
 import type { Program, ProgramSection, ProgramTopic } from "@/content/types";
@@ -16,7 +17,7 @@ export default function ProgramScreen() {
   const program = useLoaded(`program:${slug}`, () => loadProgram(slug));
   // The heading comes with the program: the key changes when it has loaded, so focus moves to it then.
   return (
-    <Page focusKey={`program:${slug}:${program.loading ? "loading" : "shown"}`} busy={program.loading}>
+    <Page focusKey={`program:${slug}:${program.loading ? "loading" : "shown"}`} busy={program.loading} title={program.data && pageTitle(programName(program.data.title))}>
       {program.loading && <Loading />}
       {program.error && (program.error instanceof ContentNotFound ? <NotFound /> : <LoadError onRetry={program.retry} />)}
       {program.data && <ProgramOutline program={program.data} />}
