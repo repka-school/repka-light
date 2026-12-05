@@ -2,7 +2,8 @@
 // the learner's profile, the result of each task they have finished, when
 // they last practised each course, the experience those tasks gave, the
 // answers of each lesson pass they are in the middle of, and their homestead.
-// Nothing here leaves the browser.
+// Nothing here leaves the browser but the profile's random id, which the
+// published site sends with its lesson events (src/analytics.ts).
 //
 // In the page the state is plain objects keyed by full ids (`Saved`). It is
 // written in a short form (`Stored`): grouped by course, so the course slug
@@ -14,6 +15,7 @@ import { pack, unpack, type PackedHomestead } from "@/homestead/saved";
 import { DRILL_ROUNDS } from "@/lesson/drill";
 import { taskXp, totalXp } from "./xp";
 import { DAILY_XP_GOAL, readPracticeDays, type PracticeDays } from "./practiceDays";
+import { UUID_PATTERN } from "./uuid";
 
 /** The key stays as it is; the shape of what is under it is `Stored["version"]`. */
 export const STORAGE_KEY = "repka-light.v1";
@@ -33,6 +35,8 @@ export type Profile = {
   /** An avatar id, or null until one is picked. */
   avatar: string | null;
   frame: string;
+  /** A random UUIDv7 that names the learner in lesson events, made with the first of them. It travels with a backup and survives a reset. */
+  id?: string;
 };
 
 /** One card's answers in a lesson pass: a wrong first try, the set that settled it, and what was seen and opened. */
@@ -126,10 +130,11 @@ export function cleanName(name: string): string {
 function cleanProfile(raw: unknown): Profile {
   const profile = { ...emptyProfile };
   if (!isRecord(raw)) return profile;
-  const { name, avatar, frame } = raw as Partial<Profile>;
+  const { name, avatar, frame, id } = raw as Partial<Profile>;
   if (typeof name === "string") profile.name = cleanName(name);
   if (typeof avatar === "string" && avatarIds.includes(avatar)) profile.avatar = avatar;
   if (typeof frame === "string" && frameIds.includes(frame)) profile.frame = frame;
+  if (typeof id === "string" && UUID_PATTERN.test(id)) profile.id = id;
   return profile;
 }
 

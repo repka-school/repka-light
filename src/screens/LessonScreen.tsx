@@ -9,7 +9,8 @@ import { LoadError, Loading, NotFound } from "@/components/LoadState";
 import { lessonName, pageTitle } from "@/content/head";
 import { ContentNotFound, loadCourseLesson, useLoaded } from "@/content/load";
 import { drillOf, isQuestion, lessonsOf, type Course, type Lesson } from "@/content/types";
-import { hasMistakes, lessonPick, lessonStep, open, outcomeOf, picked, reduce, type Action } from "@/lesson/session";
+import { cardState, countOf, hasMistakes, lessonPick, lessonStep, open, outcomeOf, picked, questionNumber, reduce, type Action, type State } from "@/lesson/session";
+import { track } from "@/analytics";
 import { spokenVerdict } from "@/lesson/words";
 import { lessonPath } from "@/content/paths";
 import { QuestionView } from "@/screens/QuestionView";
@@ -44,6 +45,24 @@ export default function LessonScreen() {
 type Reward = { gains: Record<string, number>; level: number | null };
 const noReward: Reward = { gains: {}, level: null };
 const verdictRegion = "lesson-verdict";
+const checkResult = { waiting: "retry", first: "right_first", second: "right_second", wrong: "wrong" } as const;
+
+/** The lesson events a step sends: a restart, a checked task, the summary reached. */
+function trackStep(course: Course, lesson: Lesson, before: State, after: State, action: Action) {
+  const ids = { course: course.slug, lesson: lesson.slug };
+  if (action.type === "restart" || action.type === "retryMistakes") {
+    track({ event: "lesson_start", ...ids, lesson_kind: "cards", mode: action.type === "restart" ? "again" : "mistakes" });
+  }
+  const card = lesson.cards[before.index];
+  const cs = cardState(after.entries[before.index]);
+  if (action.type === "check" && isQuestion(card) && cs !== "unanswered") {
+    track({ event: "task_check", ...ids, task_number: questionNumber(lesson, before.index), task_id: card.id, result: checkResult[cs] });
+  }
+  if (before.phase === "solving" && after.phase === "summary") {
+    const tasks = lesson.cards.filter(isQuestion).length;
+    track({ event: "lesson_finish", ...ids, lesson_kind: "cards", tasks, right_first: countOf(lesson, after, "first"), right_second: countOf(lesson, after, "second"), wrong: countOf(lesson, after, "wrong") });
+  }
+}
 
 function LessonRun({ course, lesson }: { course: Course; lesson: Lesson }) {
   const runKey = `${course.slug}/${lesson.slug}`;
@@ -58,6 +77,13 @@ function LessonRun({ course, lesson }: { course: Course; lesson: Lesson }) {
   };
   const [state, setState] = useState(readRun);
   const current = useRef(state);
+  // Opening a finished lesson shows its summary: that is no start.
+  useEffect(() => {
+    const opened = current.current;
+    if (opened.phase === "summary") return;
+    const mode = opened.entries.some((entry) => entry.first || entry.final || entry.seen) ? "resume" : "new";
+    track({ event: "lesson_start", course: course.slug, lesson: lesson.slug, lesson_kind: "cards", mode });
+  }, [course.slug, lesson.slug]);
   const pending = useRef<Promise<void> | null>(null);
   const mounted = useRef(true);
   const [saving, setSaving] = useState(false);
@@ -82,6 +108,7 @@ function LessonRun({ course, lesson }: { course: Course; lesson: Lesson }) {
         : await saveRun(change);
       const committed = readRun();
       current.current = committed;
+      trackStep(course, lesson, before, committed, action);
       if (!mounted.current) return;
       setState(committed);
       if (restart) setReward(noReward);

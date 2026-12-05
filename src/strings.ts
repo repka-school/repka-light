@@ -26,9 +26,19 @@ export const t = {
   memoryOnly: "Браузер не может сохранить изменения. Перед выходом или обновлением страницы скачай копию прогресса.",
   fileUnavailable: "Файл прогресса недоступен. Перед выходом или обновлением страницы скачай копию прогресса.",
   /** Shown only in a build that loads the analytics scripts. */
-  footerAnalytics: "Статистика посещений: Google Analytics, Cloudflare.",
+  footerAnalytics: "Статистика посещений и уроков, под случайным номером профиля: Google Analytics, Cloudflare.",
   footerContent: "Задания и иллюстрации",
   footerCode: "код",
+  /** The footer's link to a new GitHub issue (src/report.ts). */
+  report: {
+    link: "Сообщить об ошибке",
+    linkNote: "откроется GitHub",
+    title: "Ошибка на сайте",
+    taskTitle: (n: number) => `Ошибка в задании ${n}`,
+    pageLine: (page: string) => `Страница: ${page}`,
+    taskLine: (n: number, id: string) => `Задание ${n} (${id})`,
+    prompt: "Что не так:",
+  },
   loading: "Загружаем…",
   loadError: "Не удалось загрузить страницу.",
   retry: "Попробовать снова",

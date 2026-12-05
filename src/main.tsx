@@ -7,7 +7,8 @@ import { Page } from "@/components/Chrome";
 import { Loading, NotFound } from "@/components/LoadState";
 import { SecondaryScreen } from "@/components/SecondaryScreen";
 import { LandingScreen } from "@/screens/LandingScreen";
-import { loadProgressFile } from "@/store/store";
+import { learnerId, loadProgressFile } from "@/store/store";
+import { identifyWith } from "@/analytics";
 import { illustrationDialogLabels } from "@/strings";
 import "./index.css";
 
@@ -75,6 +76,8 @@ const app = (
     </IllustrationDialogProvider>
   </StrictMode>
 );
+
+if (__ANALYTICS__) identifyWith(learnerId);
 
 const render = () => createRoot(document.getElementById("root")!).render(app);
 if (__PROGRESS_URL__) void loadProgressFile().then(render);

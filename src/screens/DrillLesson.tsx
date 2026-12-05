@@ -8,6 +8,7 @@ import { lessonsOf } from "@/content/types";
 import { DRILL_ROUNDS, DRILL_SECONDS, drillQuestions, type DrillQuestion } from "@/lesson/drill";
 import { lessonPath } from "@/content/paths";
 import { saveDrillResult, type DrillSaved } from "@/store/store";
+import { track } from "@/analytics";
 import { bodyLabels, t } from "@/strings";
 import { PageHeading } from "@/ui/components/PageHeading";
 import { RichBody } from "@/ui/components/RichBody";
@@ -64,6 +65,10 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
   }, [phase]);
 
   useEffect(() => {
+    track({ event: "lesson_start", course: course.slug, lesson: lesson.slug, lesson_kind: "drill", mode: "new" });
+  }, [course.slug, lesson.slug]);
+
+  useEffect(() => {
     if (!question || deadline === undefined) return;
     const advance = () => {
       const cardStartedAt = performance.now();
@@ -97,14 +102,16 @@ export function DrillLesson({ course, lesson, theory, drill }: { course: Course;
   useEffect(() => {
     if (!finished || savedRun.current === run) return;
     savedRun.current = run;
+    track({ event: "lesson_finish", course: course.slug, lesson: lesson.slug, lesson_kind: "drill", tasks: run.questions.length, score: run.score });
     const tenths = untimed ? undefined : Math.round(run.totalAnswerMs / 100);
     void saveDrillResult(drill.id, run.score, tenths).then((result) => {
       if (savedRun.current === run) setOutcome({ tenths, ...result });
     });
     return () => { savedRun.current = null; };
-  }, [drill.id, finished, run, untimed]);
+  }, [course.slug, drill.id, finished, lesson.slug, run, untimed]);
 
   const start = () => {
+    if (run) track({ event: "lesson_start", course: course.slug, lesson: lesson.slug, lesson_kind: "drill", mode: "again" });
     const questions = drillQuestions(drill);
     const cardStartedAt = performance.now();
     savedRun.current = null;

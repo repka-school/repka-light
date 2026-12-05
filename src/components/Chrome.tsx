@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import { Link, NavLink } from "react-router";
+import { Link, NavLink, useHref, useLocation } from "react-router";
+import { reportUrl, type ReportAbout } from "@/report";
 import { useDocumentTitle } from "@/ui/hooks/useDocumentTitle";
 import { useFocusHeading } from "@/ui/hooks/useFocusHeading";
 import { Picture } from "@/ui/pictures/Picture";
@@ -58,10 +59,17 @@ export function SiteHeader() {
 const CONTENT_LICENSE = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru";
 const CODE_LICENSE = "https://github.com/repka-school/repka-light/blob/main/LICENSE";
 
-export function SiteFooter() {
+/** The footer of every screen. On a task, `task` puts its number and id into the report. */
+export function SiteFooter({ task }: { task?: ReportAbout["task"] }) {
+  const { pathname, search } = useLocation();
+  const page = new URL(useHref({ pathname, search }), window.location.origin).href;
   return (
     <footer className="site-footer">
       <span>{__PROGRESS_URL__ ? t.footerFileNote : t.footerNote}</span>
+      <a id="report-mistake" href={reportUrl({ page, task })} target="_blank" rel="noopener">
+        {t.report.link}
+        <span className="sr-only"> ({t.report.linkNote})</span>
+      </a>
       {__ANALYTICS__ && <span id="footer-analytics">{t.footerAnalytics}</span>}
       <span className="footer-license">
         {t.footerContent}:{" "}

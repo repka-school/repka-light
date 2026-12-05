@@ -4,6 +4,7 @@ import { drillPaidOn, parse, STORAGE_KEY, toStored, withoutResults, withDailyXp,
 import { standingOf, totalXp } from "./xp";
 import { withWriteLock } from "./writeLock";
 import { readProgressFile, writeProgressFile } from "./progressFile";
+import { uuidv7 } from "./uuid";
 
 // One copy of the saved state for the page, written through to its storage.
 // If storage fails, ordinary practice lasts until the page is closed.
@@ -206,9 +207,18 @@ export async function resetProgress() {
 export async function resetHomestead() {
   return (await commit(({ homestead: _gone, ...saved }) => saved, { durableOnly: true })).persisted;
 }
-/** An imported backup: it takes the place of everything saved in this browser. */
+/** An imported backup: it takes the place of everything saved in this browser. A backup made before profiles had an id keeps this browser's. */
 export async function replaceSaved(next: Saved) {
-  return (await commit(() => next, { durableOnly: true })).persisted;
+  const keepId = (saved: Saved) => (next.profile.id || !saved.profile.id ? next : withProfile(next, { id: saved.profile.id }));
+  return (await commit(keepId, { durableOnly: true })).persisted;
+}
+/** The learner's random id, made and saved the first time it is asked for. If another tab saved one first, that one is kept. */
+export function learnerId(): string {
+  const id = getSaved().profile.id;
+  if (id) return id;
+  const fresh = uuidv7();
+  void commit((saved) => (saved.profile.id ? saved : withProfile(saved, { id: fresh })));
+  return fresh;
 }
 
 const STARTER = starter();

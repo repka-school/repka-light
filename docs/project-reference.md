@@ -188,3 +188,16 @@ the homestead. Analytics (ids in `vite.config.ts`) are added only when
 build the site's host as `SITE_ORIGIN` and checks that the pages name their
 addresses and that the sitemap is there (see
 [Titles, previews and the sitemap](#titles-previews-and-the-sitemap)).
+
+The same build pushes lesson events to `dataLayer` (`src/analytics.ts`):
+`lesson_start` (with `mode`: `new`, `resume`, `again`, `mistakes`),
+`task_check` (with `task_number`, `task_id` and `result`) and
+`lesson_finish` (with the counts, or a drill's `score`). Each event carries
+`course`, `lesson`, `lesson_kind` and `learner_id`: a random UUIDv7 kept in
+the profile, made with the first event, carried by backups and kept by a
+reset. Tag Manager sends them on only if the container has a Custom Event
+trigger and a GA4 event tag for them; the tag gives `learner_id` both as
+GA4's `user_id` and as a parameter.
+
+«Сообщить об ошибке» in the footer opens a new GitHub issue filled in with
+the page and, on a task, its number and id (`src/report.ts`).

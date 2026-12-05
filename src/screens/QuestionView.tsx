@@ -99,7 +99,7 @@ export function QuestionView({ lesson, state, coursePath, courseTitle, gained, o
               </Button>
             </div>
             <div className="solving-rest" ref={layout.rest} aria-hidden="true" />
-            <SiteFooter />
+            <SiteFooter task={card.kind === "question" ? { number: questionNumber(lesson, state.index), id: card.id } : undefined} />
           </div>
         </div>
         <QuestionNavigator lesson={lesson} state={state} wide={layout.wide} onGoTo={chooseNumber} />

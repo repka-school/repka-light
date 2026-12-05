@@ -24,6 +24,16 @@ describe("parse", () => {
     expect(saved.results).toEqual({ "c/a": { outcome: "first", choices: [2] } });
   });
 
+  it("keeps the profile's id only when it is a UUID", () => {
+    const id = "0190e1f2-3a4b-7c5d-8e6f-0123456789ab";
+    expect(sanitize({ version: 2, profile: { id }, courses: {} }).profile.id).toBe(id);
+    expect(sanitize({ version: 2, profile: { id: "Маша" }, courses: {} }).profile).not.toHaveProperty("id");
+    const saved = withProfile(empty(), { id });
+    expect(parse(written(saved)).profile.id).toBe(id);
+    expect(withoutResults(saved).profile.id).toBe(id);
+    expect(withProfile(saved, { name: "Петя" }).profile.id).toBe(id);
+  });
+
   it("round-trips what it wrote", () => {
     const saved = withPractice(withResult(withProfile(empty(), { name: "Петя", avatar: "kitten", frame: "stars" }), "p/l/t", result("second", [3])), "p/l/t", "2026-01-01T00:00:00.000Z");
     expect(parse(written(saved))).toEqual(saved);
