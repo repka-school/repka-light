@@ -15,11 +15,11 @@ question:
 
     Определение. График функции y = x³ называется кубической параболой.
 
-    В куб можно возвести любое число. Значением куба тоже может быть любое число: прямая, проведённая горизонтально на любой высоте, встретит график.
+    В куб можно возвести любое число. Значением куба тоже может быть любое число. На рисунке это видно для высот от −27 до 64: прямая, проведённая горизонтально на такой высоте, встретит график. Для остальных высот примем это без доказательства.
 
     Чтобы проверить, лежит ли точка на графике, нужно: 1) возвести её абсциссу в куб; 2) сравнить результат с ординатой.
 
-    Например, у точки (1/2; 1/8) куб абсциссы равен (1 · 1 · 1)/(2 · 2 · 2) = 1/8. Он совпал с ординатой, значит, точка лежит на кубической параболе.
+    Например, проверим вводную точку (3/2; 27/8) и точку (3/2; 9/4). 1) Куб абсциссы у обеих точек равен 27/8. 2) У первой точки он совпал с ординатой, значит, она лежит на кубической параболе. У второй точки ордината — квадрат абсциссы, а не куб: 9/4 = 18/8 ≠ 27/8. Вторая точка лежит вне графика.
 
     Обрати внимание: у отрицательного числа квадрат положителен, но ещё один отрицательный множитель даёт отрицательный куб. При положительном аргументе и куб положителен.
 
@@ -33,12 +33,14 @@ question:
     </table>
     <p>Отметим точки из таблицы. При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> получаем <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>, поэтому отдельно отметим начало координат. Проведём через точки плавную кривую.</p>
     <p><img src="images/cube-theory-question.png" alt="Одна клетка по горизонтали — 1, по вертикали — 8. Плавная кривая идёт из III четверти в I. На ней цветом отмечены точки (−3; −27), (3/2; 27/8) и (4; 64), а тёмной точкой — начало координат."></p>
-    <p>Определение. График функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math> называется кубической параболой.</p>
-    <p>В куб можно возвести любое число. Значением куба тоже может быть любое число: прямая, проведённая горизонтально на любой высоте, встретит график.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> График функции <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">y=x^3</annotation></semantics></math> называется кубической параболой.</p></blockquote>
+    <p>В куб можно возвести любое число. Значением куба тоже может быть любое число. На рисунке это видно для высот от <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">-27</annotation></semantics></math> до <math><semantics><mn>64</mn><annotation encoding="application/x-tex">64</annotation></semantics></math>: прямая, проведённая горизонтально на такой высоте, встретит график. Для остальных высот примем это без доказательства.</p>
+    <hr>
     <p>Чтобы проверить, лежит ли точка на графике, нужно: 1) возвести её абсциссу в куб; 2) сравнить результат с ординатой.</p>
-    <p>Например, у точки <math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo separator="true">;</mo><mfrac><mn>1</mn><mn>8</mn></mfrac><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left(\frac12;\frac18\right)</annotation></semantics></math> куб абсциссы равен <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>2</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{1\cdot1\cdot1}{2\cdot2\cdot2}=\dfrac18</annotation></semantics></math>. Он совпал с ординатой, значит, точка лежит на кубической параболе.</p>
-    <p>Обрати внимание: у отрицательного числа квадрат положителен, но ещё один отрицательный множитель даёт отрицательный куб. При положительном аргументе и куб положителен.</p>
-    <p>Запомни: точка лежит на кубической параболе, если её ордината равна кубу абсциссы.</p>
+    <p>Например, проверим вводную точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><mo separator="true">;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>27</mn><mn>8</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left(\dfrac32;\dfrac{27}{8}\right)</annotation></semantics></math> и точку <math><semantics><mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle><mo separator="true">;</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>4</mn></mfrac></mstyle><mo fence="true" form="postfix" stretchy="true">)</mo></mrow><annotation encoding="application/x-tex">\left(\dfrac32;\dfrac94\right)</annotation></semantics></math>. 1) Куб абсциссы у обеих точек равен <math><semantics><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>27</mn><mn>8</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{27}{8}</annotation></semantics></math>. 2) У первой точки он совпал с ординатой, значит, она лежит на кубической параболе. У второй точки ордината — квадрат абсциссы, а не куб: <math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>9</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>18</mn><mn>8</mn></mfrac></mstyle><mo>≠</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>27</mn><mn>8</mn></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac94=\dfrac{18}{8}\ne\dfrac{27}{8}</annotation></semantics></math>. Вторая точка лежит вне графика.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> у отрицательного числа квадрат положителен, но ещё один отрицательный множитель даёт отрицательный куб. При положительном аргументе и куб положителен.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> точка лежит на кубической параболе, если её ордината равна кубу абсциссы.</p></blockquote>
   images:
     - file: images/cube-theory-question.png
 source:

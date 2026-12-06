@@ -475,9 +475,19 @@ select,
   bottom: 0;
   z-index: 1;
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: flex-end;
+  gap: 6px 16px;
   padding: 12px 0 calc(12px + env(safe-area-inset-bottom));
   background: var(--background);
+}
+/* Why the action is held: beside it on a wide screen, over it on a phone. */
+.solving-hint {
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: var(--type-sm);
+  text-align: center;
 }
 .solving-action[data-stuck] {
   box-shadow: 0 -1px 0 var(--border);
@@ -953,6 +963,215 @@ select,
   font-weight: 600;
   line-height: 1.5;
 }
+/* A task of a formula card: its solution is paragraphs and formula lines, not one bold line. */
+.theory-task .theory-try-text {
+  margin-bottom: 16px;
+}
+.theory-task .theory-try-text > :last-child {
+  margin-bottom: 0;
+}
+.theory-solution:not(:empty) {
+  display: block;
+}
+.theory-solution p {
+  margin: 0.5em 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+.theory-solution .rich-body > :first-child {
+  margin-top: 0;
+}
+.theory-solution .rich-body > :last-child {
+  margin-bottom: 0;
+}
+.theory-solution > .theory-solution-label {
+  margin: 0 0 6px;
+  font-size: var(--type-xs);
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+/* A theory card shown a screen at a time: a bar of its screens, the screens side by side, the arrows under them. */
+.theory-card {
+  scroll-margin-top: 12px;
+}
+.theory-progress {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+.theory-segment {
+  flex: 1;
+  min-width: 0;
+  height: 24px;
+  padding: 9px 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.theory-segment::before {
+  content: "";
+  display: block;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--progress-track);
+  transition: background 0.2s;
+}
+.theory-segment:is([data-done], [aria-current])::before {
+  background: var(--progress-fill);
+}
+/* A screen further than the next unseen one is not opened from the bar. */
+.theory-segment:disabled {
+  cursor: default;
+}
+/* The last piece stands for the whole card: a dashed one. */
+.theory-segment[data-whole] {
+  flex: 0 0 30px;
+}
+.theory-segment[data-whole]::before {
+  background: repeating-linear-gradient(to right, var(--progress-track) 0 6px, transparent 6px 9px);
+}
+.theory-segment[data-whole][aria-current]::before {
+  background: repeating-linear-gradient(to right, var(--progress-fill) 0 6px, transparent 6px 9px);
+}
+.theory-segment:focus-visible,
+.theory-arrow:focus-visible,
+.theory-deck:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
+}
+.theory-deck {
+  display: flex;
+  align-items: flex-start;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  border-radius: 6px;
+  transition: height 0.25s ease;
+}
+.theory-deck::-webkit-scrollbar {
+  display: none;
+}
+.theory-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+/* The whole card: its screens one under another, a line between them. */
+.theory-whole {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+}
+.theory-whole > * + * {
+  padding-top: 18px;
+  border-top: 1px solid var(--divider);
+}
+.theory-whole > .theory-task + *,
+.theory-whole > * + .theory-task {
+  padding-top: 0;
+  border-top: 0;
+}
+.theory-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+.theory-arrow {
+  flex: none;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--control-border);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--primary);
+  cursor: pointer;
+}
+.theory-arrow:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: var(--accent);
+}
+.theory-arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.theory-count {
+  margin: 0;
+  font-size: var(--type-sm);
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted-foreground);
+}
+.theory-screens .theory-try {
+  margin: 0;
+  --scroll-surface: var(--warm-soft);
+}
+.theory-screens .theory-answer {
+  --scroll-surface: var(--card);
+}
+.theory-screens .rich-body > :first-child {
+  margin-top: 0;
+}
+.theory-screens .rich-body > :last-child {
+  margin-bottom: 0;
+}
+/* A rule's steps wear their numbers as badges, and the sentence that opens the rule is its heading. */
+.theory-screens .rich-body > ol {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+  counter-reset: theory-step;
+}
+.theory-screens .rich-body > ol > li {
+  counter-increment: theory-step;
+  position: relative;
+  min-height: 30px;
+  padding-inline-start: 42px;
+  line-height: 1.6;
+}
+.theory-screens .rich-body > ol > li::before {
+  content: counter(theory-step);
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.05em;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: var(--type-sm);
+  font-weight: 700;
+}
+.theory-screens .rich-body > p:has(+ ol) {
+  font-weight: 600;
+  color: var(--foreground);
+}
+.theory-screens .rich-body th {
+  background: var(--muted);
+  font-size: var(--type-sm);
+  text-align: start;
+}
+@media (prefers-reduced-motion: reduce) {
+  .theory-deck,
+  .theory-segment::before {
+    transition: none;
+  }
+}
 .theory-tip {
   display: flex;
   align-items: center;
@@ -1152,6 +1371,9 @@ select,
   }
   .solving-action .primary {
     max-width: none;
+  }
+  .solving-hint {
+    flex: 1 1 100%;
   }
   .solving-action {
     padding-block: 8px calc(8px + env(safe-area-inset-bottom));

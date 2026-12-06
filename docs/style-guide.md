@@ -238,6 +238,36 @@ Build it from the blocks listed in the [project reference](project-reference.md#
 - Blocks arrive one after another and the guide hops once; with reduced motion
   everything is simply there.
 
+### A card in screens
+
+A long card of an older course (Grade 8 mathematics) is read one idea at a
+time: all of it at once is a wall of text before the first task.
+
+- **One screen at a time**, as tall as what it holds. A finger swipes it, and
+  the round arrows under it, the bar over it and the arrow keys move it. A
+  mouse does not drag it: a drag selects the text, as anywhere else.
+- **In order, the first time.** The bar opens the screen after the furthest
+  one seen and nothing beyond it. «Дальше» stays the lesson's own button and
+  is disabled until the last screen has been in view, with «Сначала пролистай
+  все экраны» beside it (over it on a phone). The lesson's numbers still lead
+  to any card.
+- **The bar** has a segment per screen and a dashed one for the whole card:
+  filled in `--primary` up to the screen in view. The count between the arrows
+  says «Экран 2 из 5», then «Вся карточка».
+- **The whole card** is the last move: every screen on one page, a hairline
+  between them, every solution open. A card the learner has been through
+  opens there, as a page to look something up in.
+- **A task** opens its screen on the `--warm-soft` panel. Its solution stays
+  closed until «Показать решение» and opens on `--card` under the button.
+- **A frame** has a bar on its left and a word over it in `--type-xs` capitals:
+  «ОПРЕДЕЛЕНИЕ», «ПРАВИЛО», «СВОЙСТВО» on `--accent`, «ЗАПОМНИ» and «ОБРАТИ
+  ВНИМАНИЕ» in the rule and note colours. A definition's example is its second
+  paragraph, under a hairline.
+- **Steps to follow** are a numbered list with the number in a `--primary`
+  disc, under a bold line that says what they are for.
+- A formula or a table wider than the screen scrolls inside the screen and
+  keeps the arrow keys for itself.
+
 ## Copy
 
 The interface is in Russian, and all of it is in `src/strings.ts`. What an

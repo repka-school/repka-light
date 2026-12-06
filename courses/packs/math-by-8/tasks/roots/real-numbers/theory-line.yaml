@@ -13,19 +13,14 @@ question:
     Сверху точки −√19 и √19 лежат по разные стороны от нуля на одинаковом расстоянии. Снизу увеличен участок между 4,3 и 4,4 с точкой √19.
 
     Обрати внимание: правая точка лежит между отметками 4,3 и 4,4. Ни одна из этих десятых не равна √19.
-  html: '<p>Как отметить на прямой <math><semantics><msqrt><mn>19</mn></msqrt><annotation encoding="application/x-tex">\sqrt{19}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{19}</annotation></semantics></math>? Каждому действительному числу соответствует ровно одна точка координатной прямой. Само число — точная координата этой точки. На рисунке положение точки можно показать приближённо.</p>
-
+  html: |
+    <p>Как отметить на прямой <math><semantics><msqrt><mn>19</mn></msqrt><annotation encoding="application/x-tex">\sqrt{19}</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{19}</annotation></semantics></math>? Каждому действительному числу соответствует ровно одна точка координатной прямой. Само число — точная координата этой точки. На рисунке положение точки можно показать приближённо.</p>
+    <hr>
     <p>1) Найдём соседние целые числа, между которыми лежит корень. Из <math><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>&lt;</mo><mn>19</mn><mo>&lt;</mo><msup><mn>5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4^2&lt;19&lt;5^2</annotation></semantics></math> следует <math><semantics><mrow><mn>4</mn><mo>&lt;</mo><msqrt><mn>19</mn></msqrt><mo>&lt;</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">4&lt;\sqrt{19}&lt;5</annotation></semantics></math>.</p>
-
     <p>2) Уточним положение точки по десятым. Проверим квадраты: <math><semantics><mrow><msup><mn>4,3</mn><mn>2</mn></msup><mo>=</mo><mn>18,49</mn></mrow><annotation encoding="application/x-tex">4{,}3^2=18{,}49</annotation></semantics></math> и <math><semantics><mrow><msup><mn>4,4</mn><mn>2</mn></msup><mo>=</mo><mn>19,36</mn></mrow><annotation encoding="application/x-tex">4{,}4^2=19{,}36</annotation></semantics></math>. Значит, <math><semantics><mrow><mn>4,3</mn><mo>&lt;</mo><msqrt><mn>19</mn></msqrt><mo>&lt;</mo><mn>4,4</mn></mrow><annotation encoding="application/x-tex">4{,}3&lt;\sqrt{19}&lt;4{,}4</annotation></semantics></math>. Нижняя шкала показывает этот участок крупнее.</p>
-
     <p>3) Чтобы отметить <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt></mrow><annotation encoding="application/x-tex">-\sqrt{19}</annotation></semantics></math>, отложим от нуля такое же расстояние влево. Получим <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4,4</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>19</mn></msqrt><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>4,3</mn></mrow><annotation encoding="application/x-tex">-4{,}4&lt;-\sqrt{19}&lt;-4{,}3</annotation></semantics></math>.</p>
-
     <p><img src="images/real-numbers-line-question.png" alt="Сверху точки −√19 и √19 лежат по разные стороны от нуля на одинаковом расстоянии. Снизу увеличен участок между 4,3 и 4,4 с точкой √19."></p>
-
-    <p>Обрати внимание: правая точка лежит между отметками <math><semantics><mn>4,3</mn><annotation encoding="application/x-tex">4{,}3</annotation></semantics></math> и <math><semantics><mn>4,4</mn><annotation encoding="application/x-tex">4{,}4</annotation></semantics></math>. Ни одна из этих десятых не равна <math><semantics><msqrt><mn>19</mn></msqrt><annotation encoding="application/x-tex">\sqrt{19}</annotation></semantics></math>.</p>
-
-    '
+    <blockquote><p><strong>Обрати внимание:</strong> правая точка лежит между отметками <math><semantics><mn>4,3</mn><annotation encoding="application/x-tex">4{,}3</annotation></semantics></math> и <math><semantics><mn>4,4</mn><annotation encoding="application/x-tex">4{,}4</annotation></semantics></math>. Ни одна из этих десятых не равна <math><semantics><msqrt><mn>19</mn></msqrt><annotation encoding="application/x-tex">\sqrt{19}</annotation></semantics></math>.</p></blockquote>
   images:
   - file: images/real-numbers-line-question.png
 learning:

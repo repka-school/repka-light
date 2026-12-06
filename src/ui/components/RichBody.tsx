@@ -48,9 +48,13 @@ function wrapDisplay(root: HTMLElement) {
   });
 }
 
+// A frame is marked by a sign («✓», «!»), which stays a sign, or by a word, which becomes the frame's label.
 const theoryCallouts = [
-  { kind: "remember", symbol: "✓", legacyHeading: "Запомни:", label: t.theoryRule },
-  { kind: "attention", symbol: "!", legacyHeading: "Обрати внимание:", label: t.theoryWarning },
+  { kind: "remember", symbol: "✓", word: "Запомни:", label: t.theoryRule },
+  { kind: "attention", symbol: "!", word: "Обрати внимание:", label: t.theoryWarning },
+  { kind: "definition", word: "Определение." },
+  { kind: "definition", word: "Правило." },
+  { kind: "definition", word: "Свойство." },
 ];
 
 function markCallouts(root: HTMLElement) {
@@ -58,14 +62,25 @@ function markCallouts(root: HTMLElement) {
     const marker = block.querySelector(":scope > p:first-child > strong:first-child");
     if (!marker || marker.previousSibling?.textContent?.trim()) continue;
     const text = marker.textContent?.trim();
-    const callout = theoryCallouts.find(({ symbol, legacyHeading }) => text === symbol || text === legacyHeading);
-    if (!callout) continue;
+    const callout = theoryCallouts.find(({ symbol, word }) => text === symbol || text === word);
+    if (!callout || !text) continue;
 
     block.dataset.callout = callout.kind;
     block.setAttribute("role", "group");
-    block.setAttribute("aria-label", callout.label);
     marker.setAttribute("aria-hidden", "true");
-    marker.textContent = callout.symbol;
+    if (text === callout.symbol) {
+      block.setAttribute("aria-label", callout.label ?? text);
+      continue;
+    }
+    // The word stands over the frame's text, which then starts with a capital letter.
+    const label = text.slice(0, -1);
+    block.setAttribute("aria-label", label);
+    marker.classList.add("callout-label");
+    marker.textContent = label;
+    const next = marker.nextSibling;
+    if (next?.nodeType === Node.TEXT_NODE && next.textContent) {
+      next.textContent = next.textContent.replace(/^\s+/, "").replace(/^\p{Ll}/u, (letter) => letter.toUpperCase());
+    }
   }
 }
 

@@ -66,6 +66,7 @@
   --note-text: #7a5a1e;
   --warm-soft: #fbf1e0;
   --theory-rule-bg: #dceaf8;
+  --theory-rule-text: #1f4f80;
   --theory-caution-bg: #fff0cf;
   --selected: #21382d;
   --selected-foreground: #ffffff;
@@ -384,11 +385,42 @@
     --callout-accent: var(--note-text);
     --callout-background: var(--theory-caution-bg);
   }
+  .rich-body blockquote[data-callout="definition"] {
+    --callout-accent: var(--primary);
+    --callout-background: var(--accent);
+  }
+  .rich-body blockquote {
+    --scroll-surface: var(--accent);
+  }
   .rich-body blockquote[data-callout] {
+    --scroll-surface: var(--callout-background);
     border-inline-start-color: var(--callout-accent);
     background: var(--callout-background);
   }
-  .rich-body blockquote[data-callout] > p:first-child > strong:first-child {
+  /* A frame marked by a word: the word stands over the text as its label. */
+  .rich-body blockquote[data-callout] > p:first-child > strong.callout-label {
+    display: block;
+    margin-bottom: 0.2em;
+    font-size: var(--type-xs);
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    line-height: 1.4;
+    text-transform: uppercase;
+    color: var(--callout-label, var(--callout-accent));
+  }
+  .rich-body blockquote[data-callout="remember"] {
+    --callout-label: var(--theory-rule-text);
+  }
+  /* In a definition the bold words are the term, and what follows the definition is its example. */
+  .rich-body blockquote[data-callout="definition"] strong:not(.callout-label) {
+    color: var(--primary);
+  }
+  .rich-body blockquote[data-callout="definition"] > p + p {
+    margin-top: 0.7em;
+    padding-top: 0.7em;
+    border-top: 1px solid color-mix(in srgb, var(--primary) 22%, transparent);
+  }
+  .rich-body blockquote[data-callout] > p:first-child > strong:first-child:not(.callout-label) {
     display: inline-grid;
     place-items: center;
     width: 1.15em;

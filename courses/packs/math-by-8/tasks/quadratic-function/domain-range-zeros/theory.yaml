@@ -20,12 +20,16 @@ question:
   html: |
     <p>Как прочитать координаты отмеченной точки параболы? Проведи от неё вертикаль до оси <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> — получишь абсциссу <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>. Горизонталь до оси <math><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> покажет ординату <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>. Значит, при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> значение функции равно <math><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math>.</p>
     <p><img src="images/domain-range-zeros-theory-question.png" alt="Ветви параболы продолжаются вверх. Вершина находится в точке (1; 6). Из точки (3; 8) пунктир опущен на горизонтальную ось и проведён влево до вертикальной оси."></p>
-    <p><strong>Определение.</strong> Область определения функции — все значения аргумента, при которых функция задана. На графике это абсциссы его точек. Множество значений функции — все значения, которые принимает функция. На графике это ординаты его точек.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> Область определения функции — все значения аргумента, при которых функция задана. На графике это абсциссы его точек. Множество значений функции — все значения, которые принимает функция. На графике это ординаты его точек.</p></blockquote>
+    <hr>
     <p>Продолжим обе ветви за край рисунка. Левой ветви соответствуют всё меньшие абсциссы, правой — всё большие. Для любого числа на оси <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> найдётся точка параболы с такой абсциссой. Область определения квадратичной функции — все действительные числа.</p>
+    <hr>
     <p>Теперь мысленно проведём горизонтальные прямые. Ниже вершины у них нет общих точек с этой параболой. На высоте <math><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math> прямая касается вершины, а выше встречает обе ветви. Значит, функция принимает все значения <math><semantics><mrow><mi>y</mi><mo>≥</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">y\ge 6</annotation></semantics></math>.</p>
+    <hr>
     <p>Вертикальная прямая через вершину делит параболу на две зеркально равные части. Это её ось симметрии. На рисунке абсцисса вершины равна <math><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, поэтому уравнение оси симметрии — <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>.</p>
-    <p><strong>Обрати внимание:</strong> край рисунка ограничивает видимую часть ветви. Сама ветвь продолжается дальше.</p>
-    <p><strong>Запомни:</strong> ордината вершины входит в множество значений и служит его нижней границей при ветвях вверх или верхней при ветвях вниз.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> край рисунка ограничивает видимую часть ветви. Сама ветвь продолжается дальше.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> ордината вершины входит в множество значений и служит его нижней границей при ветвях вверх или верхней при ветвях вниз.</p></blockquote>
   images:
   - file: images/domain-range-zeros-theory-question.png
 source:

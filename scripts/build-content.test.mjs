@@ -660,6 +660,20 @@ describe("a theory card", () => {
     expect(built(`${head}question:\n  text: Читай\n`)).toEqual({ id: "demo/a/theory", kind: "theory", title: "T", body: "<p>Читай</p>", blocks: [] });
   });
 
+  it("keeps the rules between a body's screens and a task frame that opens one", () => {
+    const html = "<blockquote><p><strong>Задача.</strong> Сколько?</p></blockquote><p>Два.</p><hr><p>Правило.</p>";
+    expect(built(`${head}question:\n  text: T\n  html: '${html}'\n`).body.replace(/\n/g, "")).toBe(html);
+  });
+
+  it.each([
+    ["an empty screen", "<p>Раз.</p><hr><hr><p>Два.</p>", /screen 2 is empty/],
+    ["a rule that ends the body", "<p>Раз.</p><hr>", /screen 2 is empty/],
+    ["a rule inside a frame", "<blockquote><p>Раз.</p><hr><p>Два.</p></blockquote>", /inside a frame/],
+    ["a task frame in the middle of a screen", "<p>Раз.</p><blockquote><p><strong>Задача.</strong> Сколько?</p></blockquote>", /must open its screen/],
+  ])("refuses %s", (_, html, message) => {
+    expect(() => built(`${head}question:\n  text: T\n  html: '${html}'\n`)).toThrow(message);
+  });
+
   it("builds blocks alone, with an empty body", () => {
     const blocks = [
       "blocks:",

@@ -26,17 +26,17 @@ question:
 
     Запомни: сумма углов выпуклого n-угольника равна 180° · (n − 2).
 
-    Если известна сумма углов, число сторон находят из уравнения. Пусть сумма углов выпуклого многоугольника равна 1980°:
+    Если известна сумма углов, число сторон находят из уравнения. Пусть известно только, что сумма углов выпуклого многоугольника равна 1080°. Сколько у него сторон? Обозначим их число буквой n:
 
-    180° · (n − 2) = 1980°
+    180° · (n − 2) = 1080°
 
     Разделим обе части на 180°:
 
-    n − 2 = 1980° : 180° = 198 : 18 = 11
+    n − 2 = 1080° : 180° = 108 : 18 = 6
 
-    n = 11 + 2 = 13
+    n = 6 + 2 = 8
 
-    Это тринадцатиугольник.
+    Это восьмиугольник: уравнение вернуло те же шесть треугольников и восемь сторон, что на рисунке.
 
     Обрати внимание: треугольников на 2 меньше, чем сторон. Сумма углов равна 180° · (n − 2), а не 180° · n.
   html: |
@@ -44,21 +44,25 @@ question:
     <p><img src="images/polygons-theory-question.png" alt="Выпуклый восьмиугольник. Из его левой нижней вершины проведены штриховые отрезки ко всем пяти несоседним вершинам. Они делят восьмиугольник на шесть треугольников, пронумерованных от 1 до 6."></p>
     <p>Сумма углов каждого треугольника равна 180°:</p>
     <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mn>6</mn><mo>=</mo><msup><mn>1080</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot6=1080^\circ</annotation></semantics></math></p>
-    <p><strong>Определение.</strong> Многоугольник — фигура, ограниченная замкнутой ломаной без самопересечений. Вершины ломаной — вершины многоугольника, её звенья — его стороны. Многоугольник с <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> вершинами называют <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольником: у него <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> сторон и <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> углов.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> Многоугольник — фигура, ограниченная замкнутой ломаной без самопересечений. Вершины ломаной — вершины многоугольника, её звенья — его стороны. Многоугольник с <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> вершинами называют <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольником: у него <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> сторон и <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> углов.</p></blockquote>
     <p>Две стороны с общей вершиной называют соседними. Две вершины, которые служат концами одной стороны, тоже соседние. Сумма длин всех сторон — периметр многоугольника.</p>
     <p>Например, в пятиугольнике <math><semantics><mrow><mi>M</mi><mi>N</mi><mi>P</mi><mi>Q</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">MNPQR</annotation></semantics></math> на рисунке ниже стороны <math><semantics><mrow><mi>M</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">MN</annotation></semantics></math> и <math><semantics><mrow><mi>N</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">NP</annotation></semantics></math> соседние, вершины <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> и <math><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> соседние, а вершины <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> и <math><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> — нет.</p>
-    <p><strong>Определение.</strong> Многоугольник выпуклый, если он лежит по одну сторону от каждой прямой, содержащей его сторону. Все углы выпуклого многоугольника меньше 180°. У невыпуклого многоугольника есть угол больше развёрнутого, то есть больше 180°, и прямая, содержащая сторону этого угла, проходит через многоугольник.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> Многоугольник выпуклый, если он лежит по одну сторону от каждой прямой, содержащей его сторону. Все углы выпуклого многоугольника меньше 180°. У невыпуклого многоугольника есть угол больше развёрнутого, то есть больше 180°, и прямая, содержащая сторону этого угла, проходит через многоугольник.</p></blockquote>
     <p><img src="images/polygons-theory-convex-question.png" alt="Слева выпуклый пятиугольник MNPQR, прямая, содержащая сторону NP, проведена штрихом за обе вершины, и весь пятиугольник лежит по одну сторону от неё. Справа невыпуклый пятиугольник с выемкой сверху: дугой отмечен его угол больше развёрнутого, а прямая, содержащая сторону этого угла, проходит через пятиугольник."></p>
-    <p><strong>Определение.</strong> Диагональ многоугольника — отрезок, который соединяет две его несоседние вершины. В задаче про восьмиугольник мы провели все диагонали из одной вершины.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> Диагональ многоугольника — отрезок, который соединяет две его несоседние вершины. В задаче про восьмиугольник мы провели все диагонали из одной вершины.</p></blockquote>
     <p>Так можно разрезать любой выпуклый <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольник. У каждого треугольника ровно одна сторона лежит напротив выбранной вершины. Это одна из сторон многоугольника, которые не выходят из этой вершины. Таких сторон <math><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n-2</annotation></semantics></math>, значит, и треугольников <math><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n-2</annotation></semantics></math>.</p>
-    <p><strong>Запомни:</strong> сумма углов выпуклого <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольника равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)</annotation></semantics></math>.</p>
-    <p>Если известна сумма углов, число сторон находят из уравнения. Пусть сумма углов выпуклого многоугольника равна 1980°:</p>
-    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>1980</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)=1980^\circ</annotation></semantics></math></p>
+    <blockquote><p><strong>Запомни:</strong> сумма углов выпуклого <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-угольника равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)</annotation></semantics></math>.</p></blockquote>
+    <hr>
+    <p>Если известна сумма углов, число сторон находят из уравнения. Пусть известно только, что сумма углов выпуклого многоугольника равна 1080°. Сколько у него сторон? Обозначим их число буквой <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>:</p>
+    <p><math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><msup><mn>1080</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)=1080^\circ</annotation></semantics></math></p>
     <p>Разделим обе части на 180°:</p>
-    <p><math><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn><mo>=</mo><msup><mn>1980</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>=</mo><mn>198</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>18</mn><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">n-2=1980^\circ:180^\circ=198:18=11</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><mn>11</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">n=11+2=13</annotation></semantics></math></p>
-    <p>Это тринадцатиугольник.</p>
-    <p><strong>Обрати внимание:</strong> треугольников на 2 меньше, чем сторон. Сумма углов равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)</annotation></semantics></math>, а не <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">180^\circ\cdot n</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn><mo>=</mo><msup><mn>1080</mn><mo>∘</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msup><mn>180</mn><mo>∘</mo></msup><mo>=</mo><mn>108</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>18</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">n-2=1080^\circ:180^\circ=108:18=6</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>n</mi><mo>=</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">n=6+2=8</annotation></semantics></math></p>
+    <p>Это восьмиугольник: уравнение вернуло те же шесть треугольников и восемь сторон, что на рисунке.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> треугольников на 2 меньше, чем сторон. Сумма углов равна <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">180^\circ\cdot(n-2)</annotation></semantics></math>, а не <math><semantics><mrow><msup><mn>180</mn><mo>∘</mo></msup><mo>⋅</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">180^\circ\cdot n</annotation></semantics></math>.</p></blockquote>
   images:
     - file: images/polygons-theory-question.png
     - file: images/polygons-theory-convex-question.png

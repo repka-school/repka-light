@@ -41,53 +41,30 @@ question:
     Обрати внимание: если при делении на −2 оставить знак >, штриховка пойдёт вправо от 16. Тогда она не захватит даже проверенное число 13.
 
     Запомни: число служит решением системы, если каждое из её неравенств при этом числе верно.
-  html: '<p>Как узнать, при каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> верны оба неравенства?</p>
-
+  html: |
+    <p>Как узнать, при каких <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> верны оба неравенства?</p>
     <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mn>3</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≥</mo><mn>12</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mn>5</mn><mo>−</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}3(x-7)\ge12\\5-2x&gt;-27\end{cases}</annotation></semantics></math></p>
-
-    <p>Например, <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">x=13</annotation></semantics></math> подходит: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>13</mn><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>18</mn><mo>≥</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">3\cdot(13-7)=18\ge12</annotation></semantics></math> и <math><semantics><mrow><mn>5</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>13</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">5-2\cdot13=-21&gt;-27</annotation></semantics></math>. Подстановка проверяет одно число. Чтобы
-    найти все решения, построим два луча.</p>
-
+    <p>Например, <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">x=13</annotation></semantics></math> подходит: <math><semantics><mrow><mn>3</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>13</mn><mo>−</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>18</mn><mo>≥</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">3\cdot(13-7)=18\ge12</annotation></semantics></math> и <math><semantics><mrow><mn>5</mn><mo>−</mo><mn>2</mn><mo>⋅</mo><mn>13</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>21</mn><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">5-2\cdot13=-21&gt;-27</annotation></semantics></math>. Подстановка проверяет одно число. Чтобы найти все решения, построим два луча.</p>
+    <hr>
     <p>В первом неравенстве раскроем скобки:</p>
-
     <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mn>21</mn><mo>≥</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">3x-21\ge12</annotation></semantics></math></p>
-
     <p><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>≥</mo><mn>33</mn></mrow><annotation encoding="application/x-tex">3x\ge33</annotation></semantics></math></p>
-
     <p><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x\ge11</annotation></semantics></math></p>
-
     <p>Во втором неравенстве:</p>
-
     <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>27</mn><mo>−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-2x&gt;-27-5</annotation></semantics></math></p>
-
     <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><mi>x</mi><mo>&gt;</mo><mo form="prefix" stretchy="false">−</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">-2x&gt;-32</annotation></semantics></math></p>
-
     <p>Делитель <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> отрицателен, поэтому <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">x&lt;16</annotation></semantics></math>.</p>
-
+    <hr>
     <p>Заштрихуем луч от <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> вправо, а луч от <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> влево.</p>
-
-    <p><img src="images/linear-inequality-systems-2-theory-question.png" alt="От 11 штрихи идут вправо, от 16 — влево.
-    В 11 точка закрашена, в 16 кружок пустой."></p>
-
-    <p>Двойная штриховка лежит между отметками. Число <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> подходит, а <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> исключено вторым условием. Решения системы
-    образуют полуинтервал <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>11</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>16</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[11;\,16)</annotation></semantics></math>.</p>
-
+    <p><img src="images/linear-inequality-systems-2-theory-question.png" alt="От 11 штрихи идут вправо, от 16 — влево. В 11 точка закрашена, в 16 кружок пустой."></p>
+    <p>Двойная штриховка лежит между отметками. Число <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math> подходит, а <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math> исключено вторым условием. Решения системы образуют полуинтервал <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>11</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>16</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[11;\,16)</annotation></semantics></math>.</p>
+    <hr>
     <p>Так можно решить и другую систему.</p>
-
-    <p>1) Реши каждое неравенство. Если есть скобки, раскрой их. Перенеси слагаемые с переменной в одну часть и приведи
-    подобные. При делении на отрицательное число измени знак неравенства.</p>
-
-    <p>2) Изобрази оба луча на одной прямой разной штриховкой. При строгом знаке оставь кружок пустым, при нестрогом
-    закрась его.</p>
-
+    <p>1) Реши каждое неравенство. Если есть скобки, раскрой их. Перенеси слагаемые с переменной в одну часть и приведи подобные. При делении на отрицательное число измени знак неравенства.</p>
+    <p>2) Изобрази оба луча на одной прямой разной штриховкой. При строгом знаке оставь кружок пустым, при нестрогом закрась его.</p>
     <p>3) Найди общую часть лучей и запиши ответ.</p>
-
-    <p>Обрати внимание: если при делении на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> оставить знак <math><semantics><mo lspace="0em" rspace="0em">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math>, штриховка пойдёт вправо от <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>. Тогда она не захватит
-    даже проверенное число <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p>
-
-    <p>Запомни: число служит решением системы, если каждое из её неравенств при этом числе верно.</p>
-
-    '
+    <blockquote><p><strong>Обрати внимание:</strong> если при делении на <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math> оставить знак <math><semantics><mo lspace="0em" rspace="0em">&gt;</mo><annotation encoding="application/x-tex">&gt;</annotation></semantics></math>, штриховка пойдёт вправо от <math><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>. Тогда она не захватит даже проверенное число <math><semantics><mn>13</mn><annotation encoding="application/x-tex">13</annotation></semantics></math>.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> число служит решением системы, если каждое из её неравенств при этом числе верно.</p></blockquote>
   images:
   - file: images/linear-inequality-systems-2-theory-question.png
 source:

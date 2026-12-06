@@ -1,7 +1,8 @@
 // A lesson in the browser: its cards one at a time, two tries per question,
 // the summary, and the pass kept through a reload.
+import type { Page } from "@playwright/test";
 import type { QuestionCard } from "../src/content/types";
-import { answer, coursePath, expect, expectNumber, feedback, findCard, goToCard, inCourse, isQuestion, onCard, openLesson, option, passLesson, primary, questionsOf, rightLetters, solve, stored, summary, test, tile, wrongLetters, xpOf, amount } from "./support";
+import { answer, coursePath, expect, expectNumber, feedback, findCard, goToCard, inCourse, isQuestion, onCard, openLesson, option, passLesson, primary, questionsOf, rightLetters, solve, stored, summary, test, tile, wrongLetters, xpOf, amount, type Site } from "./support";
 
 test("a lesson solved on the first try ends in a perfect summary and is marked finished in the course", async ({ page, site }) => {
   const lesson = site.lessons[0];
@@ -201,7 +202,8 @@ test("theory HTML distinguishes warnings, rules and definitions and shows list m
     body: [
       "<blockquote><p><strong>!</strong> Длину пути считай по рёбрам.</p></blockquote>",
       "<blockquote><p><strong>Кратчайший путь</strong> имеет наименьшую длину.</p></blockquote>",
-      "<blockquote><p><strong>Запомни:</strong> Цикл замыкается.</p></blockquote>",
+      "<blockquote><p><strong>✓</strong> Цикл замыкается.</p></blockquote>",
+      "<blockquote><p><strong>Обрати внимание:</strong> петель нет.</p></blockquote>",
       "<ol><li>Сосчитай рёбра.</li></ol>",
       "<ul><li>Проверь ответ.</li></ul>",
     ].join(""),
@@ -218,8 +220,100 @@ test("theory HTML distinguishes warnings, rules and definitions and shows list m
   await expect(warning).toHaveCSS("background-color", "rgb(255, 240, 207)");
   await expect(rule).toHaveCSS("background-color", "rgb(220, 234, 248)");
   await expect(definition).toHaveCSS("background-color", "rgb(230, 240, 234)");
+  // A frame marked by a word wears the word as its label, and its text starts with a capital letter.
+  const worded = page.getByRole("group", { name: "Обрати внимание" });
+  await expect(worded.locator("strong.callout-label")).toHaveText("Обрати внимание");
+  await expect(worded).toContainText("Петель нет.");
+  await expect(worded).toHaveCSS("background-color", "rgb(255, 240, 207)");
   await expect(page.locator(".rich-body ol")).toHaveCSS("list-style-type", "decimal");
   await expect(page.locator(".rich-body ul")).toHaveCSS("list-style-type", "disc");
+});
+
+/** The first lesson with its first card replaced by a theory card of three screens: a task, a definition, a rule. */
+async function openScreens(page: Page, site: Site) {
+  const lesson = site.lessons[0];
+  const body = [
+    "<blockquote><p><strong>Задача.</strong> Какие числа в квадрате дают 64?</p></blockquote>",
+    "<p>Это 8 и −8.</p>",
+    "<hr>",
+    "<blockquote><p><strong>Определение.</strong> <strong>Квадратный корень</strong> из числа — число, квадрат которого равен ему.</p><p>Например, 8.</p></blockquote>",
+    "<hr>",
+    "<p>Чтобы найти корни, нужно:</p>",
+    "<ol><li>определить знак;</li><li>подобрать число.</li></ol>",
+    "<blockquote><p><strong>Запомни:</strong> корней два.</p></blockquote>",
+  ].join("\n");
+  const cards = lesson.cards.map((card, index) => index === 0 ? { id: card.id, kind: "theory", title: "Теория", body, blocks: [] } : card);
+  await page.route(`**/content/lessons/${site.course.slug}/${lesson.slug}.json`, (route) => route.fulfill({ json: { ...lesson, cards } }));
+  await openLesson(page, site, lesson);
+  return lesson;
+}
+
+test("a theory card in screens moves by its arrows and keys, holds «Дальше» until its last screen, keeps a task's solution until asked and ends with the whole card", async ({ page, site }) => {
+  const lesson = await openScreens(page, site);
+  const count = page.locator(".theory-count");
+  const slide = (n: number) => page.locator(".theory-slide").nth(n);
+  const previous = page.locator("#theory-previous");
+  const following = page.locator("#theory-following");
+  await expect(count).toHaveText("Экран 1 из 3");
+  await expect(previous).toBeDisabled();
+  const segments = page.locator(".theory-segment");
+  await expect(segments).toHaveCount(4);
+  // The screens are met in order: the bar opens the next one, nothing further, and the lesson waits.
+  await expect(segments.nth(1)).toBeEnabled();
+  await expect(segments.nth(2)).toBeDisabled();
+  await expect(segments.nth(3)).toBeDisabled();
+  await expect(primary(page)).toBeDisabled();
+  await expect(primary(page)).toHaveAccessibleDescription("Сначала пролистай все экраны");
+
+  const task = slide(0).locator(".theory-task");
+  await expect(task.locator("h2")).toHaveText("Задача");
+  await expect(task.locator(".theory-try-text")).toHaveText("Какие числа в квадрате дают 64?");
+  await expect(task.locator(".theory-solution")).toBeEmpty();
+  await task.getByRole("button", { name: "Показать решение" }).click();
+  await expect(task.locator(".theory-solution")).toHaveText("Это 8 и −8.");
+  await task.getByRole("button", { name: "Скрыть решение" }).click();
+  await expect(task.locator(".theory-solution")).toBeEmpty();
+
+  await following.click();
+  await expect(count).toHaveText("Экран 2 из 3");
+  await expect(slide(0)).toHaveAttribute("inert", "");
+  const definition = slide(1).getByRole("group", { name: "Определение" });
+  await expect(definition.locator("strong.callout-label")).toHaveText("Определение");
+  await expect(definition).toContainText("Например, 8.");
+  await expect(definition).toBeInViewport();
+  await expect(segments.nth(3)).toBeDisabled();
+  await expect(primary(page)).toBeDisabled();
+
+  await page.locator(".theory-deck").focus();
+  await page.keyboard.press("ArrowRight");
+  await expect(count).toHaveText("Экран 3 из 3");
+  // The last screen is in view: the lesson goes on, and stays free on the way back.
+  await expect(primary(page)).toBeEnabled();
+  await expect(page.locator("#primary-hint")).toHaveCount(0);
+  await expect(slide(2).getByRole("group", { name: "Запомни" })).toContainText("Корней два.");
+  await expect(slide(2).locator("ol > li")).toHaveCount(2);
+  await page.keyboard.press("ArrowLeft");
+  await expect(count).toHaveText("Экран 2 из 3");
+  await expect(primary(page)).toBeEnabled();
+
+  // The dashed end of the bar opens the whole card: every screen, the solution in the open.
+  await page.locator(".theory-segment").last().click();
+  await expect(count).toHaveText("Вся карточка");
+  await expect(following).toBeDisabled();
+  const whole = page.locator(".theory-whole");
+  await expect(whole.locator(".theory-solution")).toContainText("Это 8 и −8.");
+  await expect(whole.getByRole("button", { name: "Показать решение" })).toHaveCount(0);
+  await expect(whole.getByRole("group", { name: "Определение" })).toBeVisible();
+  await expect(whole.getByRole("group", { name: "Запомни" })).toBeVisible();
+
+  // A card the learner has been through opens whole when they come back to it.
+  await previous.click();
+  await expect(count).toHaveText("Экран 3 из 3");
+  await primary(page).click();
+  await onCard(page, lesson, 1);
+  await goToCard(page, lesson, 0);
+  await expect(count).toHaveText("Вся карточка");
+  await expect(page.locator(".theory-whole")).toBeInViewport();
 });
 
 test("an illustration opens in a window of its own and closes back to the card", async ({ page, site }) => {

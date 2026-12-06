@@ -99,6 +99,7 @@ The build fails on:
 - a missing task or picture;
 - a question without a right answer;
 - an unknown theory block or drawing;
+- a theory card's screens that do not hold: an empty screen, a rule inside a frame, a task frame that does not open its screen;
 - MathML outside the supported subset;
 - a remaining `note` field.
 
@@ -111,6 +112,7 @@ Answers are checked in the browser, so the published files contain them.
 - **Drills:** a lesson with `drill` instead of `tasks`. The settings, each lesson's seconds per question and the pool are in `scripts/drill-content.mjs`. A pool has at most 120 facts, sampled the same way on every build. A fact may carry `near`, the likely wrong answers the game picks from, and `trap`, a mistake that is always offered. Otherwise the wrong answers are the answers of nearby facts. A game has ten questions; 10/10 finishes the lesson. A new setting also goes into Repka's Light course schema.
 - **Sequence drills:** `drill: { sequence: … }` is a row of numbers with one to find; the rules and their settings are in `scripts/sequence-drills.mjs`. A fact carries the row as `terms`, with `null` at the gap, and what the game draws on its tiles once it is answered: `hops`, `rows`, `marks` and `rule`. The builder publishes a row only when no other rule a learner may read in it gives another number (`continuations`). The game has no countdown and keeps no time. A right answer moves on in two seconds, and a wrong one waits for «Дальше». The lesson's first card shows solved rows from the same pool in place of a table.
 - **Theory cards:** `kind: theory`, with `question` markup and/or `blocks` (`says`, `steps`, `facts`, `tiles`, `image`, `try`, `tip`). A new drawing has to be added both to `src/ui/pictures/TheoryPicture.tsx` and to `THEORY_PICTURES`. A test checks the two lists match.
+- **Screens of a theory card:** a rule `<hr>` at the top level of `question.html` cuts the card into screens, shown one at a time and then whole (`src/lesson/theoryScreens.ts`); «Дальше» waits for the last of them the first time through. A frame is a `<blockquote>` whose first paragraph opens with a bold label: `Определение.`, `Правило.`, `Свойство.`, `Запомни:` or `Обрати внимание:`. A screen that opens with a `Задача.` or `Попробуй.` frame is a task: the rest of the screen is its solution, closed until asked for. A card without a rule and without a task frame is shown as one page. How an author cuts a card is in repka-content's `docs/style/math.md`, «Экраны и рамки».
 - **Word order:** `answer.kind: order`, with the right sequence of option ids in `order`.
 - **Audio:** `audio/words.json` holds recordings and their credits; `targets.json` and `phrases.json` set the playback after an answer, the example phrases and the speaking cards.
 - A program lists the school year's topics in order. A published course named `<program-slug>-<topic-slug>` appears under its topic, with its lesson count. The program links directly to the first available lesson. Topics without a published course show their planned coverage.

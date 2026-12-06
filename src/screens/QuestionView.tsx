@@ -1,7 +1,7 @@
 import { LessonText } from "@/ui/components/LessonText";
 import { PracticeAudio } from "@/components/PracticeAudio";
 import { Link } from "react-router";
-import { useRef, type RefObject } from "react";
+import { useMemo, useRef, useState, type RefObject } from "react";
 import { AnswerAudio } from "@/components/AnswerAudio";
 import { WordBank } from "@/components/WordBank";
 import { ChoiceGroup } from "@/ui/components/ChoiceGroup";
@@ -16,6 +16,7 @@ import { BirdhouseNotice } from "@/components/BirdhouseNotice";
 import { XpTag } from "@/components/XpTag";
 import { TheoryCardView } from "@/components/TheoryCardView";
 import type { Lesson, QuestionCard } from "@/content/types";
+import { inScreens } from "@/lesson/theoryScreens";
 import { cardState, checkable, doneCount, marksOf, picked, primaryAction, questionNumber, sameAsFirst, type Entry, type State } from "@/lesson/session";
 import { useLessonLayout } from "@/lesson/useLessonLayout";
 import { actionWords, answersPhrase, correctPhrase, verdictWords } from "@/lesson/words";
@@ -46,6 +47,9 @@ export function QuestionView({ lesson, state, coursePath, courseTitle, gained, o
   const entry = state.entries[state.index];
   const layout = useLessonLayout(state.index, `${state.index}:${cardState(entry)}`);
   const action = primaryAction(lesson, state);
+  // A theory card in screens holds «Дальше» until its last screen has been reached, the first time through.
+  const [read, setRead] = useState<string | null>(null);
+  const unread = useMemo(() => card.kind === "theory" && inScreens(card.body), [card]) && !entry.seen && read !== card.id;
   const checks = action === "check" || action === "checkAgain";
   const done = doneCount(lesson, state);
   const chooseNumber = (index: number) => {
@@ -76,7 +80,7 @@ export function QuestionView({ lesson, state, coursePath, courseTitle, gained, o
         </div>
         <div className="practice-main">
           <div className="solving-scroll" ref={layout.content}>
-            {card.kind === "theory" && <TheoryCardView card={card} />}
+            {card.kind === "theory" && <TheoryCardView key={card.id} card={card} seen={entry.seen} onRead={() => setRead(card.id)} />}
             {card.kind === "question" && (
               <article className="question-card">
                 <div className="question-heading">
@@ -92,7 +96,8 @@ export function QuestionView({ lesson, state, coursePath, courseTitle, gained, o
               </article>
             )}
             <div ref={layout.action} className="solving-action" data-stuck={layout.stuck || undefined}>
-              <Button type="button" className="primary" id="primary-action" disabled={checks && !checkable(card, state)} onClick={checks ? () => onCheck(() => playWord.current?.()) : onNext}>
+              {unread && <p className="solving-hint" id="primary-hint">{t.theoryReadFirst}</p>}
+              <Button type="button" className="primary" id="primary-action" disabled={unread || (checks && !checkable(card, state))} aria-describedby={unread ? "primary-hint" : undefined} onClick={checks ? () => onCheck(() => playWord.current?.()) : onNext}>
                 {actionWords(action)}
                 <span aria-hidden="true">→</span>
               </Button>

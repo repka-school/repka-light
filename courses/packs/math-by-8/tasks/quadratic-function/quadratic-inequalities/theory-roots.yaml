@@ -10,7 +10,7 @@ question:
 
     2) Отметь нули на оси. У параболы с ветвями вверх значения отрицательны между нулями и положительны снаружи. У параболы с ветвями вниз знаки противоположны.
 
-    3) Выбери промежутки с нужным знаком. При нестрогом сравнении добавь оба нуля. Если нужны целые решения, выпиши все целые числа внутри выбранного промежутка. Проверь обе границы: если граница целая и входит в промежуток, добавь её к ответу. На луче подойдут все целые числа в направлении стрелки.
+    3) Выбери промежутки с нужным знаком. При нестрогом сравнении добавь оба нуля. Если нужны целые решения, выпиши все целые числа внутри выбранного промежутка. Проверь обе границы: если граница целая и входит в промежуток, добавь её к ответу.
 
     В нашем примере старший коэффициент равен 1. Отметим между 10 и 12 знак «минус», а по обе стороны — «плюс». Строгое сравнение исключает обе границы.
 
@@ -23,15 +23,17 @@ question:
     Запомни: при двух разных корнях знак трёхчлена меняется у каждого корня.
   html: |
     <p>При каких целых <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> произведение <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(x-10)(x-12)</annotation></semantics></math> отрицательно? При <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">x=10</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">x=12</annotation></semantics></math> произведение равно нулю. Слева от <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> оба множителя отрицательны, справа от <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math> оба положительны. Разные знаки у них только между <math><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math> и <math><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math>. Здесь одно целое число — <math><semantics><mn>11</mn><annotation encoding="application/x-tex">11</annotation></semantics></math>.</p>
+    <hr>
     <p>Нули квадратного трёхчлена — это корни уравнения <math><semantics><mrow><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ax^2+bx+c=0</annotation></semantics></math>. Если корней два, они делят числовую прямую на три промежутка.</p>
     <p>1) Найди нули. Если трёхчлен разложен на множители, приравняй каждый линейный множитель к нулю. Для трёхчлена в общем виде можно воспользоваться дискриминантом.</p>
     <p>2) Отметь нули на оси. У параболы с ветвями вверх значения отрицательны между нулями и положительны снаружи. У параболы с ветвями вниз знаки противоположны.</p>
-    <p>3) Выбери промежутки с нужным знаком. При нестрогом сравнении добавь оба нуля. Если нужны целые решения, выпиши все целые числа внутри выбранного промежутка. Проверь обе границы: если граница целая и входит в промежуток, добавь её к ответу. На луче подойдут все целые числа в направлении стрелки.</p>
+    <p>3) Выбери промежутки с нужным знаком. При нестрогом сравнении добавь оба нуля. Если нужны целые решения, выпиши все целые числа внутри выбранного промежутка. Проверь обе границы: если граница целая и входит в промежуток, добавь её к ответу.</p>
+    <hr>
     <p>В нашем примере старший коэффициент равен 1. Отметим между 10 и 12 знак «минус», а по обе стороны — «плюс». Строгое сравнение исключает обе границы.</p>
     <p><img src="images/quadratic-inequalities-roots-question.png" alt="На оси отмечены пустые точки 10 и 12. Между ними штриховка и знак минус, снаружи стоят плюсы. Деление 11 находится внутри интервала."></p>
     <p>Проверим знак внутри интервала при <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">x=11</annotation></semantics></math>: <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>10</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo>−</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(11-10)(11-12)=1\cdot(-1)=-1</annotation></semantics></math>.</p>
-    <p>Обрати внимание: нули трёхчлена указывают границы. Чтобы решить неравенство, нужно ещё выбрать промежутки.</p>
-    <p>Запомни: при двух разных корнях знак трёхчлена меняется у каждого корня.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> нули трёхчлена указывают границы. Чтобы решить неравенство, нужно ещё выбрать промежутки.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> при двух разных корнях знак трёхчлена меняется у каждого корня.</p></blockquote>
   images:
   - file: images/quadratic-inequalities-roots-question.png
 source:

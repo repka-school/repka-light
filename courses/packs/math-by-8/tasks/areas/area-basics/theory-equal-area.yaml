@@ -35,21 +35,25 @@ question:
     Обрати внимание: площадь фигуры равна сумме площадей её частей, а периметр — нет.
   html: |
     <p>Прямоугольник из 2 рядов по 3 клетки и полоска из 6 клеток в один ряд занимают по 6 клеток, поэтому их площади равны. Но наложением их не совместить: у прямоугольника стороны 3 и 2 клетки, а у полоски 6 и 1.</p>
-    <p><strong>Определение.</strong> Фигуры, площади которых равны, называют равновеликими.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> Фигуры, площади которых равны, называют равновеликими.</p></blockquote>
     <p>Равные фигуры равновелики, потому что равные фигуры имеют равные площади. Обратное неверно: прямоугольник и полоска из примера равновелики, но не равны.</p>
+    <hr>
     <p>У равновеликих фигур периметры могут быть разными. Периметр прямоугольника в длинах сторон клетки:</p>
     <p><math><semantics><mrow><mn>3</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">3+2+3+2=10</annotation></semantics></math></p>
     <p>Периметр полоски:</p>
     <p><math><semantics><mrow><mn>6</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">6+1+6+1=14</annotation></semantics></math></p>
+    <hr>
     <p>Периметр фигуры не равен и сумме периметров её частей. Разрежем прямоугольник на две полоски по 3 клетки. Периметр каждой из них:</p>
     <p><math><semantics><mrow><mn>3</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">3+1+3+1=8</annotation></semantics></math></p>
     <p>Сумма периметров частей равна <math><semantics><mrow><mn>8</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">8+8=16</annotation></semantics></math>, а периметр прямоугольника 10: линия разреза вошла в периметр обеих частей, а в периметр прямоугольника не входит.</p>
+    <hr>
     <p>Чтобы обосновать, что две фигуры равновелики, их разбивают на попарно равные части: каждой части одной фигуры соответствует равная ей часть другой. Площади равных частей равны, поэтому площадь каждой фигуры — сумма одних и тех же чисел.</p>
     <p>Например, диагональ <math><semantics><mrow><mi>A</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AC</annotation></semantics></math> делит прямоугольник <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">ABCD</annotation></semantics></math> на треугольники <math><semantics><mrow><mi>A</mi><mi>B</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">ABC</annotation></semantics></math> и <math><semantics><mrow><mi>C</mi><mi>D</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">CDA</annotation></semantics></math>. Они равны по трём сторонам: <math><semantics><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">AB=CD</annotation></semantics></math> и <math><semantics><mrow><mi>B</mi><mi>C</mi><mo>=</mo><mi>D</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">BC=DA</annotation></semantics></math> как противоположные стороны прямоугольника, а сторона <math><semantics><mrow><mi>A</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">AC</annotation></semantics></math> общая.</p>
     <p><img src="images/area-basics-theory-equal-area-question.png" alt="Слева прямоугольник ABCD с диагональю AC: треугольник ABC подписан цифрой 1, треугольник CDA — цифрой 2. Справа те же два треугольника приложены друг к другу равными сторонами AB и CD и вместе образуют параллелограмм; их общая сторона показана штрихом, у её верхнего конца подписаны B (треугольник 1) и C (треугольник 2), у нижнего — A и D."></p>
     <p>Приложим эти треугольники друг к другу по-другому — равными сторонами <math><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> и <math><semantics><mrow><mi>C</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">CD</annotation></semantics></math>, как на рисунке справа: получится параллелограмм. Прямоугольник и параллелограмм составлены из одних и тех же равных треугольников, поэтому они равновелики, хотя и не равны.</p>
-    <p><strong>Запомни:</strong> диагональ делит прямоугольник на два равных треугольника.</p>
-    <p><strong>Обрати внимание:</strong> площадь фигуры равна сумме площадей её частей, а периметр — нет.</p>
+    <blockquote><p><strong>Запомни:</strong> диагональ делит прямоугольник на два равных треугольника.</p></blockquote>
+    <blockquote><p><strong>Обрати внимание:</strong> площадь фигуры равна сумме площадей её частей, а периметр — нет.</p></blockquote>
   images:
     - file: images/area-basics-theory-equal-area-question.png
 source:

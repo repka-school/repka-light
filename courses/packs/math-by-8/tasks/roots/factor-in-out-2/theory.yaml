@@ -14,19 +14,24 @@ question:
 
     Определение. Внести неотрицательный множитель под знак корня — значит записать его корнем из его квадрата и перемножить корни.
 
-    Отрицательный множитель так записать нельзя: корень не бывает отрицательным. Поэтому минус оставляем перед корнем, а под корень вносим противоположное число:
+    Отрицательный множитель так записать нельзя: корень не бывает отрицательным. Поэтому минус оставляем перед корнем, а под корень вносим противоположное число. Возьмём в задаче множитель −3 вместо 3:
 
-    −2√10 = −(2√10) =
+    −3√23 = −(3√23) =
 
-    = −(√4 · √10) =
+    = −(√9 · √23) =
 
-    = −√(4 · 10) = −√40
+    = −√(9 · 23) = −√207
+
+    Под корнем то же число 207, что в задаче, а минус остался перед корнем.
 
     Под корнем может стоять и буква. Множитель вносим так же: 2√(7y) = √(4 · 7y) = √(28y).
 
     Порядок действий при внесении множителя под знак корня такой:
+
     1) если множитель отрицательный, оставить минус перед корнем, а дальше работать с противоположным числом;
+
     2) записать неотрицательный множитель корнем из его квадрата;
+
     3) заменить произведение двух корней одним корнем, под которым стоит произведение подкоренных чисел, и вычислить это произведение.
 
     Внесение помогает сравнивать выражения вида k√a. Сравним 3√6 и 2√13. Внесём множители под знак корня:
@@ -41,24 +46,29 @@ question:
 
     Запомни: b√a = √(b²a) при b ≥ 0 и b√a = −√(b²a) при b < 0.
   html: |
-    <p>Задача. Запишем <math><semantics><mrow><mn>3</mn><msqrt><mn>23</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{23}</annotation></semantics></math> одним корнем, без числа перед ним.</p>
+    <blockquote><p><strong>Задача.</strong> Запишем <math><semantics><mrow><mn>3</mn><msqrt><mn>23</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{23}</annotation></semantics></math> одним корнем, без числа перед ним.</p></blockquote>
     <p>Число 3 неотрицательно, поэтому его можно записать корнем: <math><semantics><mrow><mn>3</mn><mo>=</mo><msqrt><mn>9</mn></msqrt></mrow><annotation encoding="application/x-tex">3=\sqrt{9}</annotation></semantics></math>, так как <math><semantics><mrow><mn>3</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3\ge0</annotation></semantics></math> и <math><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">3^2=9</annotation></semantics></math>. Произведение корней из неотрицательных чисел равно корню из произведения этих чисел, поэтому:</p>
     <p><math><semantics><mrow><mn>3</mn><msqrt><mn>23</mn></msqrt><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>⋅</mo><msqrt><mn>23</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">3\sqrt{23}=\sqrt{9}\cdot\sqrt{23}=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>23</mn></mrow></msqrt><mo>=</mo><msqrt><mn>207</mn></msqrt></mrow><annotation encoding="application/x-tex">=\sqrt{9\cdot23}=\sqrt{207}</annotation></semantics></math></p>
+    <hr>
     <p>Такое преобразование называют внесением множителя под знак корня. Оно обратно вынесению: вынося множитель из <math><semantics><mrow><msqrt><mn>207</mn></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>23</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{207}=\sqrt{9\cdot23}</annotation></semantics></math>, мы снова получим <math><semantics><mrow><mn>3</mn><msqrt><mn>23</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{23}</annotation></semantics></math>.</p>
-    <p>Определение. Внести неотрицательный множитель под знак корня — значит записать его корнем из его квадрата и перемножить корни.</p>
-    <p>Отрицательный множитель так записать нельзя: корень не бывает отрицательным. Поэтому минус оставляем перед корнем, а под корень вносим противоположное число:</p>
-    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn><msqrt><mn>10</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><msqrt><mn>10</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">-2\sqrt{10}=-(2\sqrt{10})=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>4</mn></msqrt><mo>⋅</mo><msqrt><mn>10</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(\sqrt{4}\cdot\sqrt{10})=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>10</mn></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>40</mn></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{4\cdot10}=-\sqrt{40}</annotation></semantics></math></p>
+    <blockquote><p><strong>Определение.</strong> Внести неотрицательный множитель под знак корня — значит записать его корнем из его квадрата и перемножить корни.</p></blockquote>
+    <hr>
+    <p>Отрицательный множитель так записать нельзя: корень не бывает отрицательным. Поэтому минус оставляем перед корнем, а под корень вносим противоположное число. Возьмём в задаче множитель <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math> вместо 3:</p>
+    <p><math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>3</mn><msqrt><mn>23</mn></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>3</mn><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">-3\sqrt{23}=-(3\sqrt{23})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>9</mn></msqrt><mo>⋅</mo><msqrt><mn>23</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=-(\sqrt{9}\cdot\sqrt{23})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>23</mn></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mn>207</mn></msqrt></mrow><annotation encoding="application/x-tex">=-\sqrt{9\cdot23}=-\sqrt{207}</annotation></semantics></math></p>
+    <p>Под корнем то же число 207, что в задаче, а минус остался перед корнем.</p>
     <p>Под корнем может стоять и буква. Множитель вносим так же: <math><semantics><mrow><mn>2</mn><msqrt><mrow><mn>7</mn><mi>y</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>7</mn><mi>y</mi></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>28</mn><mi>y</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{7y}=\sqrt{4\cdot7y}=\sqrt{28y}</annotation></semantics></math>.</p>
-    <p>Порядок действий при внесении множителя под знак корня такой:<br>1) если множитель отрицательный, оставить минус перед корнем, а дальше работать с противоположным числом;<br>2) записать неотрицательный множитель корнем из его квадрата;<br>3) заменить произведение двух корней одним корнем, под которым стоит произведение подкоренных чисел, и вычислить это произведение.</p>
+    <hr>
+    <p>Порядок действий при внесении множителя под знак корня такой:</p><ol><li>если множитель отрицательный, оставить минус перед корнем, а дальше работать с противоположным числом;</li><li>записать неотрицательный множитель корнем из его квадрата;</li><li>заменить произведение двух корней одним корнем, под которым стоит произведение подкоренных чисел, и вычислить это произведение.</li></ol>
+    <hr>
     <p>Внесение помогает сравнивать выражения вида <math><semantics><mrow><mi>k</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">k\sqrt{a}</annotation></semantics></math>. Сравним <math><semantics><mrow><mn>3</mn><msqrt><mn>6</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{6}</annotation></semantics></math> и <math><semantics><mrow><mn>2</mn><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{13}</annotation></semantics></math>. Внесём множители под знак корня:</p>
     <p><math><semantics><mrow><mn>3</mn><msqrt><mn>6</mn></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><mo>⋅</mo><mn>6</mn></mrow></msqrt><mo>=</mo><msqrt><mn>54</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{6}=\sqrt{9\cdot6}=\sqrt{54}</annotation></semantics></math></p>
     <p><math><semantics><mrow><mn>2</mn><msqrt><mn>13</mn></msqrt><mo>=</mo><msqrt><mrow><mn>4</mn><mo>⋅</mo><mn>13</mn></mrow></msqrt><mo>=</mo><msqrt><mn>52</mn></msqrt></mrow><annotation encoding="application/x-tex">2\sqrt{13}=\sqrt{4\cdot13}=\sqrt{52}</annotation></semantics></math></p>
     <p>Из двух неотрицательных чисел у большего числа больший корень. Так как <math><semantics><mrow><mn>54</mn><mo>&gt;</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">54&gt;52</annotation></semantics></math>, то <math><semantics><mrow><mn>3</mn><msqrt><mn>6</mn></msqrt><mo>&gt;</mo><mn>2</mn><msqrt><mn>13</mn></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{6}&gt;2\sqrt{13}</annotation></semantics></math>.</p>
-    <p>Обрати внимание: под корень идёт квадрат множителя, а не сам множитель. <math><semantics><mrow><mn>8</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><msqrt><mrow><mn>64</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">8\sqrt{3}=\sqrt{64\cdot3}</annotation></semantics></math>, а не <math><semantics><msqrt><mrow><mn>8</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{8\cdot3}</annotation></semantics></math>. У дроби в квадрат возводим и числитель, и знаменатель.</p>
-    <p>Запомни: <math><semantics><mrow><mi>b</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mi>a</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">b\sqrt{a}=\sqrt{b^2a}</annotation></semantics></math> при <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mi>a</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">b\sqrt{a}=-\sqrt{b^2a}</annotation></semantics></math> при <math><semantics><mrow><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&lt;0</annotation></semantics></math>.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> под корень идёт квадрат множителя, а не сам множитель. <math><semantics><mrow><mn>8</mn><msqrt><mn>3</mn></msqrt><mo>=</mo><msqrt><mrow><mn>64</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">8\sqrt{3}=\sqrt{64\cdot3}</annotation></semantics></math>, а не <math><semantics><msqrt><mrow><mn>8</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{8\cdot3}</annotation></semantics></math>. У дроби в квадрат возводим и числитель, и знаменатель.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> <math><semantics><mrow><mi>b</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mi>a</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">b\sqrt{a}=\sqrt{b^2a}</annotation></semantics></math> при <math><semantics><mrow><mi>b</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b\ge0</annotation></semantics></math> и <math><semantics><mrow><mi>b</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mo form="prefix" stretchy="false">−</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mi>a</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">b\sqrt{a}=-\sqrt{b^2a}</annotation></semantics></math> при <math><semantics><mrow><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&lt;0</annotation></semantics></math>.</p></blockquote>
 source:
   name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
   attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'

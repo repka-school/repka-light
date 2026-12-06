@@ -29,33 +29,24 @@ question:
     Обрати внимание: чем больше вычитаем, тем меньше разность. Поэтому для нижней границы разности из нижней границы первого числа вычитаем верхнюю границу второго.
 
     Запомни: если границы известны слишком грубо для сравнения, уточни их до разряда, который разделит числа.
-  html: '<p>Как сравнить <math><semantics><msqrt><mn>23</mn></msqrt><annotation encoding="application/x-tex">\sqrt{23}</annotation></semantics></math> и <math><semantics><mn>4,792</mn><annotation encoding="application/x-tex">4{,}792</annotation></semantics></math>? Найдём первые три цифры корня после запятой. Для этого сравним <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math> с квадратами соседних тысячных.</p>
-
+  html: |
+    <p>Как сравнить <math><semantics><msqrt><mn>23</mn></msqrt><annotation encoding="application/x-tex">\sqrt{23}</annotation></semantics></math> и <math><semantics><mn>4,792</mn><annotation encoding="application/x-tex">4{,}792</annotation></semantics></math>? Найдём первые три цифры корня после запятой. Для этого сравним <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math> с квадратами соседних тысячных.</p>
     <p><math><semantics><mrow><msup><mn>4,795</mn><mn>2</mn></msup><mo>=</mo><mn>22,992025</mn><mo>&lt;</mo><mn>23</mn><mo>&lt;</mo><mn>23,001616</mn><mo>=</mo><msup><mn>4,796</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4{,}795^2=22{,}992025&lt;23&lt;23{,}001616=4{,}796^2</annotation></semantics></math></p>
-
     <p><math><semantics><mrow><mn>4,795</mn><mo>&lt;</mo><msqrt><mn>23</mn></msqrt><mo>&lt;</mo><mn>4,796</mn></mrow><annotation encoding="application/x-tex">4{,}795&lt;\sqrt{23}&lt;4{,}796</annotation></semantics></math></p>
-
     <p>Запись корня начинается с <math><semantics><mn>4,795</mn><annotation encoding="application/x-tex">4{,}795</annotation></semantics></math>. У обоих чисел целая часть <math><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math>, в десятых стоит <math><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math>, в сотых — <math><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>. В тысячных у корня стоит <math><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math>, а у второго числа — <math><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>, поэтому <math><semantics><mrow><msqrt><mn>23</mn></msqrt><mo>&gt;</mo><mn>4,792</mn></mrow><annotation encoding="application/x-tex">\sqrt{23}&gt;4{,}792</annotation></semantics></math>.</p>
-
+    <hr>
     <p><strong>Чтобы сравнить два положительных числа:</strong> 1) сравни их целые части; 2) если они равны, сравнивай десятые, сотые и следующие разряды по порядку. В первом различающемся разряде больше цифра у большего числа. У конечной дроби справа можно дописывать нули.</p>
-
+    <hr>
     <p>Границы помогают и тогда, когда нужно оценить сумму или разность. Пусть <math><semantics><mrow><mn>6,3</mn><mo>&lt;</mo><mi>a</mi><mo>&lt;</mo><mn>6,4</mn></mrow><annotation encoding="application/x-tex">6{,}3&lt;a&lt;6{,}4</annotation></semantics></math> и <math><semantics><mrow><mn>1,8</mn><mo>&lt;</mo><mi>b</mi><mo>&lt;</mo><mn>1,9</mn></mrow><annotation encoding="application/x-tex">1{,}8&lt;b&lt;1{,}9</annotation></semantics></math>.</p>
-
     <p>Для суммы сложи отдельно нижние и отдельно верхние границы:</p>
-
     <p><math><semantics><mrow><mn>6,3</mn><mo>+</mo><mn>1,8</mn><mo>&lt;</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>&lt;</mo><mn>6,4</mn><mo>+</mo><mn>1,9</mn></mrow><annotation encoding="application/x-tex">6{,}3+1{,}8&lt;a+b&lt;6{,}4+1{,}9</annotation></semantics></math></p>
-
     <p><math><semantics><mrow><mn>8,1</mn><mo>&lt;</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>&lt;</mo><mn>8,3</mn></mrow><annotation encoding="application/x-tex">8{,}1&lt;a+b&lt;8{,}3</annotation></semantics></math></p>
-
+    <hr>
     <p>Чтобы оценить разность, сначала смени знак у второго числа: <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>1,9</mn><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mi>b</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>1,8</mn></mrow><annotation encoding="application/x-tex">-1{,}9&lt;-b&lt;-1{,}8</annotation></semantics></math>. Теперь сложи границы для <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> и <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">-b</annotation></semantics></math>.</p>
-
     <p><math><semantics><mrow><mn>6,3</mn><mo>−</mo><mn>1,9</mn><mo>&lt;</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>&lt;</mo><mn>6,4</mn><mo>−</mo><mn>1,8</mn></mrow><annotation encoding="application/x-tex">6{,}3-1{,}9&lt;a-b&lt;6{,}4-1{,}8</annotation></semantics></math></p>
-
     <p><math><semantics><mrow><mn>4,4</mn><mo>&lt;</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>&lt;</mo><mn>4,6</mn></mrow><annotation encoding="application/x-tex">4{,}4&lt;a-b&lt;4{,}6</annotation></semantics></math></p>
-
-    <p><strong>Обрати внимание:</strong> чем больше вычитаем, тем меньше разность. Поэтому для нижней границы разности из нижней границы первого числа вычитаем верхнюю границу второго.</p>
-
-    <p><strong>Запомни:</strong> если границы известны слишком грубо для сравнения, уточни их до разряда, который разделит числа.</p>'
+    <blockquote><p><strong>Обрати внимание:</strong> чем больше вычитаем, тем меньше разность. Поэтому для нижней границы разности из нижней границы первого числа вычитаем верхнюю границу второго.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> если границы известны слишком грубо для сравнения, уточни их до разряда, который разделит числа.</p></blockquote>
 learning:
   title: Десятичные приближения и оценка
   subject: math

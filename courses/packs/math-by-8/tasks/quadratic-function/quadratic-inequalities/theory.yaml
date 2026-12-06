@@ -2,15 +2,17 @@ kind: theory
 status: active
 question:
   text: |
-    У параболы на рисунке найди часть, для которой y ≤ 0.
+    На рисунке парабола y = x² + 2x − 15. Найди её часть, для которой y ≤ 0.
 
-    Парабола с ветвями вверх пересекает ось x при −5 и 3. Нижняя точка имеет координаты (−1; −2).
+    Парабола y = x² + 2x − 15 с ветвями вверх пересекает ось x при −5 и 3. Вершина лежит на уровне −16. По оси x клетка равна 1, по оси y — 4.
 
     Дуга между точками пересечения лежит ниже оси Ox. На концах дуги y = 0, поэтому они тоже подходят. Абсциссы точек этой дуги заполняют отрезок [−5; 3].
 
     Определение. Квадратным называют неравенство, которое после переноса всех слагаемых влево и приведения подобных сравнивает с нулём многочлен второй степени с одной переменной.
 
     Например, x² + 2x ≤ 15 равносильно x² + 2x − 15 ≤ 0. Коэффициент при x² равен единице. Линейный член или свободный член могут отсутствовать: x² > 0 тоже квадратное неравенство.
+
+    Квадратное неравенство решают по параболе — графику его левой части. Для x² + 2x − 15 ≤ 0 это парабола с рисунка, и нужны те x, при которых y ≤ 0: об этом и спрашивала вводная задача.
 
     Чтобы прочитать решение по графику:
 
@@ -20,22 +22,38 @@ question:
 
     3) Прочитай на оси Ox соответствующие аргументы. Если допускается равенство, включи нули функции.
 
-    На том же рисунке парабола пересекает ось при x = −5 и x = 3. Выше оси лежат обе ветви за этими точками. Поэтому при y > 0 подходят x < −5 или x > 3.
+    Решим по этим шагам неравенство x² + 2x − 15 ≤ 0.
+
+    1) Нули — корни уравнения x² + 2x − 15 = 0. По теореме, обратной теореме Виета, их сумма равна −2, а произведение −15: это −5 и 3. Именно в этих точках парабола на рисунке пересекает ось Ox.
+
+    2) Нужны значения y ≤ 0: дуга ниже оси вместе с точками на оси.
+
+    3) Равенство допускается, нули включаем: x ∈ [−5; 3]. Это ответ вводной задачи.
+
+    Для x² + 2x − 15 > 0 на шаге 2 нужны точки выше оси: обе ветви за точками −5 и 3. Сравнение строгое, поэтому подходят x < −5 или x > 3.
 
     Обрати внимание: у точек на оси ордината равна нулю. При строгом сравнении эти точки исключаются, даже если прилегающая дуга подходит.
 
     Запомни: выше оси Ox значения функции положительны, ниже оси — отрицательны, а на самой оси равны нулю.
   html: |
-    <p>У параболы на рисунке найди часть, для которой <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\le 0</annotation></semantics></math>.</p>
-    <p><img src="images/quadratic-inequalities-theory-question.png" alt="Парабола с ветвями вверх пересекает ось x при −5 и 3. Нижняя точка имеет координаты (−1; −2)."></p>
+    <p>На рисунке парабола <math><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">y=x^2+2x-15</annotation></semantics></math>. Найди её часть, для которой <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\le 0</annotation></semantics></math>.</p>
+    <p><img src="images/quadratic-inequalities-theory-question.png" alt="Парабола y = x² + 2x − 15 с ветвями вверх пересекает ось x при −5 и 3. Вершина лежит на уровне −16. По оси x клетка равна 1, по оси y — 4."></p>
     <p>Дуга между точками пересечения лежит ниже оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>. На концах дуги <math><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y=0</annotation></semantics></math>, поэтому они тоже подходят. Абсциссы точек этой дуги заполняют отрезок <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo separator="true">;</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[-5;3]</annotation></semantics></math>.</p>
-    <p><strong>Определение.</strong> Квадратным называют неравенство, которое после переноса всех слагаемых влево и приведения подобных сравнивает с нулём многочлен второй степени с одной переменной.</p>
-    <p>Например, <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>≤</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x^2+2x\le 15</annotation></semantics></math> равносильно <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+2x-15\le 0</annotation></semantics></math>. Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен единице. Линейный член или свободный член могут отсутствовать: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2&gt;0</annotation></semantics></math> тоже квадратное неравенство.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> Квадратным называют неравенство, которое после переноса всех слагаемых влево и приведения подобных сравнивает с нулём многочлен второй степени с одной переменной.</p><p>Например, <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>≤</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">x^2+2x\le 15</annotation></semantics></math> равносильно <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+2x-15\le 0</annotation></semantics></math>. Коэффициент при <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math> равен единице. Линейный член или свободный член могут отсутствовать: <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2&gt;0</annotation></semantics></math> тоже квадратное неравенство.</p></blockquote>
+    <hr>
+    <p>Квадратное неравенство решают по параболе — графику его левой части. Для <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+2x-15\le 0</annotation></semantics></math> это парабола с рисунка, и нужны те <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, при которых <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\le 0</annotation></semantics></math>: об этом и спрашивала вводная задача.</p>
     <p>Чтобы прочитать решение по графику:</p>
     <ol><li>Найди точки пересечения параболы с осью <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>.</li><li>Для положительных значений выбери часть параболы выше оси, для отрицательных — ниже.</li><li>Прочитай на оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> соответствующие аргументы. Если допускается равенство, включи нули функции.</li></ol>
-    <p>На том же рисунке парабола пересекает ось при <math><semantics><mrow><mi>x</mi><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x=-5</annotation></semantics></math> и <math><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math>. Выше оси лежат обе ветви за этими точками. Поэтому при <math><semantics><mrow><mi>y</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&gt;0</annotation></semantics></math> подходят <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x&lt;-5</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x&gt;3</annotation></semantics></math>.</p>
-    <p><strong>Обрати внимание:</strong> у точек на оси ордината равна нулю. При строгом сравнении эти точки исключаются, даже если прилегающая дуга подходит.</p>
-    <p><strong>Запомни:</strong> выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> значения функции положительны, ниже оси — отрицательны, а на самой оси равны нулю.</p>
+    <hr>
+    <p>Решим по этим шагам неравенство <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+2x-15\le 0</annotation></semantics></math>.</p>
+    <p>1) Нули — корни уравнения <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+2x-15=0</annotation></semantics></math>. По теореме, обратной теореме Виета, их сумма равна <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>, а произведение <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">-15</annotation></semantics></math>: это <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> и <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>. Именно в этих точках парабола на рисунке пересекает ось <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math>.</p>
+    <p>2) Нужны значения <math><semantics><mrow><mi>y</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\le 0</annotation></semantics></math>: дуга ниже оси вместе с точками на оси.</p>
+    <p>3) Равенство допускается, нули включаем: <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn><mo separator="true">;</mo><mn>3</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[-5;3]</annotation></semantics></math>. Это ответ вводной задачи.</p>
+    <hr>
+    <p>Для <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>15</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^2+2x-15&gt;0</annotation></semantics></math> на шаге 2 нужны точки выше оси: обе ветви за точками <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">-5</annotation></semantics></math> и <math><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>. Сравнение строгое, поэтому подходят <math><semantics><mrow><mi>x</mi><mo>&lt;</mo><mo form="prefix" stretchy="false">−</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x&lt;-5</annotation></semantics></math> или <math><semantics><mrow><mi>x</mi><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x&gt;3</annotation></semantics></math>.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> у точек на оси ордината равна нулю. При строгом сравнении эти точки исключаются, даже если прилегающая дуга подходит.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> выше оси <math><semantics><mrow><mi>O</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">Ox</annotation></semantics></math> значения функции положительны, ниже оси — отрицательны, а на самой оси равны нулю.</p></blockquote>
   images:
   - file: images/quadratic-inequalities-theory-question.png
 source:

@@ -21,13 +21,14 @@ question:
     <p>Антенну можно закрепить в одном из семи отверстий на стойке. В отверстии с номером <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> индикатор показывает силу сигнала в баллах: <math><semantics><mrow><mn>32</mn><mo>−</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>4,5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">32-(n-4{,}5)^2</annotation></semantics></math>. Где закрепить антенну, чтобы сигнал был самым сильным?</p>
     <p>У параболы ветви направлены вниз. Её вершина соответствовала бы <math><semantics><mn>32</mn><annotation encoding="application/x-tex">32</annotation></semantics></math> баллам, но между четвёртым и пятым отверстиями крепления нет. Их номера одинаково близки к <math><semantics><mn>4,5</mn><annotation encoding="application/x-tex">4{,}5</annotation></semantics></math>. В обоих положениях сигнал равен <math><semantics><mrow><mn>32</mn><mo>−</mo><msup><mn>0,5</mn><mn>2</mn></msup><mo>=</mo><mn>31,75</mn></mrow><annotation encoding="application/x-tex">32-0{,}5^2=31{,}75</annotation></semantics></math> балла. В остальных отверстиях вычитается больший квадрат.</p>
     <img src="images/extremum-models-theory-vertex-question.png" alt="Семь точек показывают силу сигнала в отверстиях с номерами от 1 до 7. Четвёртая и пятая точки лежат на одной высоте выше остальных. Между ними проходит штриховая ось симметрии.">
+    <hr>
     <p>Чтобы найти наибольшее или наименьшее значение в задаче:</p>
     <ol>
     <li>Найди вершину параболы. При ветвях вниз в вершине достигается максимум, при ветвях вверх — минимум.</li>
     <li>Проверь допустимые значения. Если вершина за пределами заданного отрезка, сравни значения на концах. Если ветви направлены вниз, минимум на отрезке тоже ищи на его концах. Если ветви направлены вверх, сравни значения на концах отрезка, чтобы найти максимум. Если вершина попала между двумя допустимыми целыми, проверь оба числа.</li>
     <li>Посмотри, о чём спрашивают. В примере на вопрос «где?» ответим: в четвёртом или пятом отверстии. На вопрос «какой сигнал?» — <math><semantics><mn>31,75</mn><annotation encoding="application/x-tex">31{,}75</annotation></semantics></math> балла.</li>
     </ol>
-    <p>Обрати внимание: округление абсциссы до одного целого может скрыть второй, столь же удачный вариант.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> округление абсциссы до одного целого может скрыть второй, столь же удачный вариант.</p></blockquote>
   images:
     - file: images/extremum-models-theory-vertex-question.png
 source:

@@ -22,13 +22,15 @@ question:
   html: |
     <p>Какие целые числа лежат в полуинтервале <math><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mn>20</mn><mo separator="true">;</mo><mn>24</mn><mo form="postfix" stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">(20;24]</annotation></semantics></math>? На прямой точка <math><semantics><mn>20</mn><annotation encoding="application/x-tex">20</annotation></semantics></math> пустая, а точка <math><semantics><mn>24</mn><annotation encoding="application/x-tex">24</annotation></semantics></math> закрашена. Поэтому счёт начинается с <math><semantics><mn>21</mn><annotation encoding="application/x-tex">21</annotation></semantics></math> и заканчивается на <math><semantics><mn>24</mn><annotation encoding="application/x-tex">24</annotation></semantics></math>.</p>
     <p><img src="images/intervals-theory-numbers-question.png" alt="На числовой прямой подписаны целые от 20 до 25. Штриховка идёт от пустой точки 20 до закрашенной точки 24."></p>
+    <hr>
     <p>Любое число между концами промежутка принадлежит ему. Чтобы проверить сам конец, посмотри на скобку рядом с ним: квадратная включает конец, круглая исключает.</p>
+    <hr>
     <p><strong>Как сосчитать целые числа в ограниченном промежутке?</strong></p>
     <p>1) Начни с левого конца. Если это целое число и конец включён, возьми его. Иначе возьми ближайшее целое справа.</p>
     <p>2) Сравни выбранное целое с правым концом. Если оно правее или совпало с исключённым концом, в промежутке нет целых чисел.</p>
     <p>3) Если целое вошло в промежуток, найди последнее целое. Когда правый конец целый и включён, возьми его. В остальных случаях возьми ближайшее целое слева от правого конца.</p>
     <p>4) Вычти первое целое из последнего и прибавь единицу. В нашем примере это числа <math><semantics><mn>21</mn><annotation encoding="application/x-tex">21</annotation></semantics></math>, <math><semantics><mn>22</mn><annotation encoding="application/x-tex">22</annotation></semantics></math>, <math><semantics><mn>23</mn><annotation encoding="application/x-tex">23</annotation></semantics></math> и <math><semantics><mn>24</mn><annotation encoding="application/x-tex">24</annotation></semantics></math>, всего <math><semantics><mrow><mn>24</mn><mo>−</mo><mn>21</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">24-21+1=4</annotation></semantics></math>.</p>
-    <p><strong>Обрати внимание:</strong> на луче, уходящем влево, нет наименьшего целого: от любого целого на этом луче можно сделать ещё шаг влево. По той же причине у луча, уходящего вправо, нет наибольшего целого.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> на луче, уходящем влево, нет наименьшего целого: от любого целого на этом луче можно сделать ещё шаг влево. По той же причине у луча, уходящего вправо, нет наибольшего целого.</p></blockquote>
   images:
   - file: images/intervals-theory-numbers-question.png
 learning:

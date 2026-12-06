@@ -47,13 +47,16 @@ question:
     Обрати внимание: для суммы свойства корня нет. Корень из суммы 37 + 63 находим, когда сумма уже сосчитана, а не складываем корни из слагаемых.
 
     Чтобы найти значение выражения с несколькими корнями, нужно:
+
     1) если под корнем стоит другой корень, начать с внутреннего;
+
     2) каждый корень найти своим свойством;
+
     3) сложить, вычесть или сравнить найденные числа.
 
     Запомни: в выражении с несколькими корнями сначала находим значение каждой части, начиная с внутреннего корня, а складываем, вычитаем и сравниваем уже числа.
   html: |
-    <p>Задача. Найдём значение выражения <math><semantics><mrow><msqrt><mrow><mn>2,56</mn><mo>⋅</mo><mn>81</mn></mrow></msqrt><mo>−</mo><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>92</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2{,}56\cdot81}-\sqrt{(-23)\cdot(-92)}</annotation></semantics></math>.</p>
+    <blockquote><p><strong>Задача.</strong> Найдём значение выражения <math><semantics><mrow><msqrt><mrow><mn>2,56</mn><mo>⋅</mo><mn>81</mn></mrow></msqrt><mo>−</mo><msqrt><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>23</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>92</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2{,}56\cdot81}-\sqrt{(-23)\cdot(-92)}</annotation></semantics></math>.</p></blockquote>
     <p>Корни устроены по-разному, поэтому каждый находим своим свойством. В первом под корнем произведение двух квадратов, и корень из произведения равен произведению корней:</p>
     <p><math><semantics><mrow><msqrt><mrow><mn>2,56</mn><mo>⋅</mo><mn>81</mn></mrow></msqrt><mo>=</mo><msqrt><mn>2,56</mn></msqrt><mo>⋅</mo><msqrt><mn>81</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{2{,}56\cdot81}=\sqrt{2{,}56}\cdot\sqrt{81}=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><mn>1,6</mn><mo>⋅</mo><mn>9</mn><mo>=</mo><mn>14,4</mn></mrow><annotation encoding="application/x-tex">=1{,}6\cdot9=14{,}4</annotation></semantics></math></p>
@@ -62,11 +65,13 @@ question:
     <p><math><semantics><mrow><mo>=</mo><msqrt><mrow><mn>23</mn><mo>⋅</mo><mn>23</mn><mo>⋅</mo><mn>4</mn></mrow></msqrt><mo>=</mo><mn>23</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>46</mn></mrow><annotation encoding="application/x-tex">=\sqrt{23\cdot23\cdot4}=23\cdot2=46</annotation></semantics></math></p>
     <p>Вычитаем, когда оба корня найдены:</p>
     <p><math><semantics><mrow><mn>14,4</mn><mo>−</mo><mn>46</mn><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>31,6</mn></mrow><annotation encoding="application/x-tex">14{,}4-46=-31{,}6</annotation></semantics></math></p>
+    <hr>
     <p>Сравнение. Чтобы сравнить выражения с корнями или расположить их по порядку, находим значение каждого и сравниваем числа. Сравним <math><semantics><mrow><mi>m</mi><mo>=</mo><msqrt><mn>261</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>29</mn></msqrt></mrow><annotation encoding="application/x-tex">m=\sqrt{261}:\sqrt{29}</annotation></semantics></math> и <math><semantics><mrow><mi>n</mi><mo>=</mo><mn>4,5</mn><msqrt><mn>0,49</mn></msqrt></mrow><annotation encoding="application/x-tex">n=4{,}5\sqrt{0{,}49}</annotation></semantics></math>. Частное корней соберём под один корень:</p>
     <p><math><semantics><mrow><mi>m</mi><mo>=</mo><msqrt><mn>261</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>29</mn></msqrt><mo>=</mo><msqrt><mrow><mn>261</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>29</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">m=\sqrt{261}:\sqrt{29}=\sqrt{261:29}=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">=\sqrt{9}=3</annotation></semantics></math></p>
     <p><math><semantics><mrow><mi>n</mi><mo>=</mo><mn>4,5</mn><mo>⋅</mo><msqrt><mn>0,49</mn></msqrt><mo>=</mo><mn>4,5</mn><mo>⋅</mo><mn>0,7</mn><mo>=</mo><mn>3,15</mn></mrow><annotation encoding="application/x-tex">n=4{,}5\cdot\sqrt{0{,}49}=4{,}5\cdot0{,}7=3{,}15</annotation></semantics></math></p>
     <p><math><semantics><mrow><mn>3</mn><mo>&lt;</mo><mn>3,15</mn></mrow><annotation encoding="application/x-tex">3&lt;3{,}15</annotation></semantics></math>, значит, <math><semantics><mrow><mi>m</mi><mo>&lt;</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">m&lt;n</annotation></semantics></math>. По записи <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> и <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> этого не угадать: в <math><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> числа под корнями больше.</p>
+    <hr>
     <p>Вложенный корень. Внешний корень можно извлечь только тогда, когда известно число под ним. Поэтому начинаем с внутреннего корня:</p>
     <p><math><semantics><mrow><msup><mn>65</mn><mn>2</mn></msup><mo>−</mo><msup><mn>16</mn><mn>2</mn></msup><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>65</mn><mo>−</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>65</mn><mo>+</mo><mn>16</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">65^2-16^2=(65-16)(65+16)=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><mn>49</mn><mo>⋅</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">=49\cdot81</annotation></semantics></math></p>
@@ -74,9 +79,10 @@ question:
     <p>Теперь подставим его значение во внешний корень:</p>
     <p><math><semantics><mrow><msqrt><mrow><mn>37</mn><mo>+</mo><msqrt><mrow><msup><mn>65</mn><mn>2</mn></msup><mo>−</mo><msup><mn>16</mn><mn>2</mn></msup></mrow></msqrt></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>37</mn><mo>+</mo><mn>63</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">\sqrt{37+\sqrt{65^2-16^2}}=\sqrt{37+63}=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">=\sqrt{100}=10</annotation></semantics></math></p>
-    <p>Обрати внимание: для суммы свойства корня нет. Корень из суммы <math><semantics><mrow><mn>37</mn><mo>+</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">37+63</annotation></semantics></math> находим, когда сумма уже сосчитана, а не складываем корни из слагаемых.</p>
-    <p>Чтобы найти значение выражения с несколькими корнями, нужно:<br>1) если под корнем стоит другой корень, начать с внутреннего;<br>2) каждый корень найти своим свойством;<br>3) сложить, вычесть или сравнить найденные числа.</p>
-    <p>Запомни: в выражении с несколькими корнями сначала находим значение каждой части, начиная с внутреннего корня, а складываем, вычитаем и сравниваем уже числа.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> для суммы свойства корня нет. Корень из суммы <math><semantics><mrow><mn>37</mn><mo>+</mo><mn>63</mn></mrow><annotation encoding="application/x-tex">37+63</annotation></semantics></math> находим, когда сумма уже сосчитана, а не складываем корни из слагаемых.</p></blockquote>
+    <hr>
+    <p>Чтобы найти значение выражения с несколькими корнями, нужно:</p><ol><li>если под корнем стоит другой корень, начать с внутреннего;</li><li>каждый корень найти своим свойством;</li><li>сложить, вычесть или сравнить найденные числа.</li></ol>
+    <blockquote><p><strong>Запомни:</strong> в выражении с несколькими корнями сначала находим значение каждой части, начиная с внутреннего корня, а складываем, вычитаем и сравниваем уже числа.</p></blockquote>
 source:
   name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
   attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'

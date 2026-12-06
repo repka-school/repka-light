@@ -39,6 +39,23 @@ export const textToHtml = (text) => `<p>${escapeHtml(text.trim()).replace(/\n/g,
  * a row of tiles, a picture of the pack, a riddle with a hidden answer, a tip.
  * Their text is plain. `image` turns a picture's file into its address.
  */
+/**
+ * A theory body is cut into screens at its rules (<hr>), and a screen that
+ * opens with a «Задача.» or «Попробуй.» frame hides the rest of itself as the
+ * solution (src/lesson/theoryScreens.ts). So no screen is empty, a rule never
+ * stands inside a frame, and such a frame only opens a screen.
+ */
+export function checkTheoryScreens(html, where) {
+  html.split(/<hr\s*\/?>/).forEach((part, i, parts) => {
+    const screen = part.trim();
+    const at = parts.length > 1 ? `${where}: screen ${i + 1}` : where;
+    if (!screen && parts.length > 1) throw new Error(`${at} is empty: a rule (<hr>) stands between two screens`);
+    if (screen.split("<blockquote>").length !== screen.split("</blockquote>").length) throw new Error(`${at}: a rule (<hr>) inside a frame`);
+    const task = screen.search(/<blockquote>\s*<p>\s*<strong>(Задача|Попробуй)\.<\/strong>/);
+    if (task > 0) throw new Error(`${at}: a task frame must open its screen; put a rule (<hr>) before it`);
+  });
+}
+
 export function theoryBlocks(blocks, where, image) {
   if (blocks === undefined) return [];
   if (!Array.isArray(blocks) || blocks.length === 0) throw new Error(`${where}: blocks is not a list of blocks`);
@@ -222,7 +239,9 @@ function readPack(packDir, packId, base, allowEditorialNotes) {
     if (task.kind === "theory") {
       // A theory card shows a body, blocks, or both.
       const blocks = theoryBlocks(task.blocks, where, image);
-      return { id, kind: "theory", title: task.learning?.title ?? "", body: blocks.length && !task.question ? "" : body(task.question, where, { sourceURL, role: "Иллюстрация к теории" }), blocks };
+      const text = blocks.length && !task.question ? "" : body(task.question, where, { sourceURL, role: "Иллюстрация к теории" });
+      checkTheoryScreens(text, where);
+      return { id, kind: "theory", title: task.learning?.title ?? "", body: text, blocks };
     }
 
     const answer = task.answer;

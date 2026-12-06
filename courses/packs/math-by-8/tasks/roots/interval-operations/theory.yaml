@@ -21,29 +21,20 @@ question:
     Обрати внимание: когда два промежутка только соприкасаются концами, у них может быть одна общая точка. Если оба включают точку a, их пересечение — множество из одного числа {a}. Если хотя бы один исключает её, общих точек нет. Пустое множество обозначают ∅.
 
     Запомни: число входит в пересечение, только если оно входит в каждый из двух промежутков.
-  html: '<p>Любое ли число больше <math><semantics><mn>35</mn><annotation encoding="application/x-tex">35</annotation></semantics></math> принадлежит лучу <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>32</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[32;\,+\infty)</annotation></semantics></math>? Да, ведь каждое такое число больше и <math><semantics><mn>32</mn><annotation encoding="application/x-tex">32</annotation></semantics></math>.</p>
-
-    <p>Определение. Пересечение двух промежутков состоит из чисел, принадлежащих обоим промежуткам. Знак пересечения — <math><semantics><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">∩</mo><annotation encoding="application/x-tex">\cap</annotation></semantics></math>.</p>
-
+  html: |
+    <p>Любое ли число больше <math><semantics><mn>35</mn><annotation encoding="application/x-tex">35</annotation></semantics></math> принадлежит лучу <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>32</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[32;\,+\infty)</annotation></semantics></math>? Да, ведь каждое такое число больше и <math><semantics><mn>32</mn><annotation encoding="application/x-tex">32</annotation></semantics></math>.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> Пересечение двух промежутков состоит из чисел, принадлежащих обоим промежуткам. Знак пересечения — <math><semantics><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">∩</mo><annotation encoding="application/x-tex">\cap</annotation></semantics></math>.</p></blockquote>
+    <hr>
     <p>Чтобы найти пересечение на прямой, действуй так.</p>
-
     <p>1) Заштрихуй первый промежуток над осью, а второй под ней.</p>
-
     <p>2) Найди часть оси со штриховкой с обеих сторон. Проверь её концы по скобкам обоих промежутков.</p>
-
     <p>Сравни лучи <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>32</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[32;\,+\infty)</annotation></semantics></math> и <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>35</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(35;\,+\infty)</annotation></semantics></math> на рисунке. Общая штриховка идёт вправо от <math><semantics><mn>35</mn><annotation encoding="application/x-tex">35</annotation></semantics></math>. Само число <math><semantics><mn>35</mn><annotation encoding="application/x-tex">35</annotation></semantics></math> входит только в верхний луч.</p>
-
-    <p><img src="images/roots-interval-operations-theory-question.png" alt="Сверху отмечен правый луч с закрашенной точкой 32, снизу — правый луч с пустым кружком
-    35. На оси выделен правый луч с пустым кружком 35."></p>
-
+    <p><img src="images/roots-interval-operations-theory-question.png" alt="Сверху отмечен правый луч с закрашенной точкой 32, снизу — правый луч с пустым кружком 35. На оси выделен правый луч с пустым кружком 35."></p>
     <p><math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>32</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo><mo>∩</mo><mo form="prefix" stretchy="false">(</mo><mn>35</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo><mo>=</mo><mo form="prefix" stretchy="false">(</mo><mn>35</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[32;\,+\infty)\cap(35;\,+\infty)=(35;\,+\infty)</annotation></semantics></math>.</p>
-
-    <p>Обрати внимание: когда два промежутка только соприкасаются концами, у них может быть одна общая точка. Если оба включают точку <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, их пересечение — множество
-    из одного числа <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{a\}</annotation></semantics></math>. Если хотя бы один исключает её, общих точек нет. Пустое множество обозначают <math><semantics><mi>⌀</mi><annotation encoding="application/x-tex">\varnothing</annotation></semantics></math>.</p>
-
-    <p>Запомни: число входит в пересечение, только если оно входит в каждый из двух промежутков.</p>
-
-    '
+    <hr>
+    <blockquote><p><strong>Обрати внимание:</strong> когда два промежутка только соприкасаются концами, у них может быть одна общая точка. Если оба включают точку <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, их пересечение — множество из одного числа <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mi>a</mi><mo fence="true" form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">\{a\}</annotation></semantics></math>. Если хотя бы один исключает её, общих точек нет. Пустое множество обозначают <math><semantics><mi>⌀</mi><annotation encoding="application/x-tex">\varnothing</annotation></semantics></math>.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> число входит в пересечение, только если оно входит в каждый из двух промежутков.</p></blockquote>
   images:
   - file: images/roots-interval-operations-theory-question.png
 source:

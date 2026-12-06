@@ -29,33 +29,24 @@ question:
     Обрати внимание: если промежутки соприкасаются только концами, общая точка есть лишь тогда, когда обе строки её включают. Если хотя бы одна исключает этот конец, пересечение пусто.
 
     Запомни: фигурная скобка означает «и» — число должно подходить для обеих строк.
-  html: '<p>Задача. Первое неравенство верно при <math><semantics><mrow><mn>11</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">11&lt;x&lt;18</annotation></semantics></math>, второе — при <math><semantics><mrow><mn>14</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">14\le x\le18</annotation></semantics></math>. Какие числа подходят сразу для обоих?</p>
-
+  html: |
+    <blockquote><p><strong>Задача.</strong> Первое неравенство верно при <math><semantics><mrow><mn>11</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">11&lt;x&lt;18</annotation></semantics></math>, второе — при <math><semantics><mrow><mn>14</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">14\le x\le18</annotation></semantics></math>. Какие числа подходят сразу для обоих?</p></blockquote>
     <p>Число <math><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> лежит в обоих промежутках. Правее него подходят все числа до <math><semantics><mn>18</mn><annotation encoding="application/x-tex">18</annotation></semantics></math>. Само число <math><semantics><mn>18</mn><annotation encoding="application/x-tex">18</annotation></semantics></math> первое неравенство исключает. Получаем <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mn>14</mn><mo separator="true">;</mo><mn>18</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in[14;18)</annotation></semantics></math>.</p>
-
-    <p>Определение. Решение системы неравенств — значение переменной, при котором верна каждая строка под фигурной скобкой. Множество решений системы — пересечение множеств решений её строк.</p>
-
+    <hr>
+    <blockquote><p><strong>Определение.</strong> Решение системы неравенств — значение переменной, при котором верна каждая строка под фигурной скобкой. Множество решений системы — пересечение множеств решений её строк.</p></blockquote>
+    <hr>
     <p>Чтобы решить систему:</p>
-
     <p>1) Реши каждое неравенство отдельно.</p>
-
     <p>2) Отметь решения строк на соседних осях в одном масштабе. Пустой кружок исключает конец, закрашенный включает.</p>
-
     <p>3) Перенеси на третью ось только общие точки. Включённому концу соответствует квадратная скобка, исключённому — круглая. У бесконечности всегда ставь круглую скобку.</p>
-
+    <hr>
     <p>Пример. Запишем систему, которая даёт промежутки из задачи:</p>
-
     <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>11</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&lt;</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>14</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}(x-11)(x-18)&lt;0\\(x-14)(x-18)\le0\end{cases}</annotation></semantics></math></p>
-
     <p>Оба произведения отрицательны между своими нулями. Первая строка даёт <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>11</mn><mo separator="true">;</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\in(11;18)</annotation></semantics></math>, вторая допускает и нули, поэтому <math><semantics><mrow><mi>x</mi><mo>∈</mo><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mn>14</mn><mo separator="true">;</mo><mn>18</mn><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow><annotation encoding="application/x-tex">x\in[14;18]</annotation></semantics></math>.</p>
-
     <p><img src="images/inequality-systems-theory-question.png" alt="На первой оси заштрихован интервал от 11 до 18 с пустыми концами. На второй — отрезок от 14 до 18 с закрашенными концами. На третьей двойная штриховка от закрашенной точки 14 до пустой точки 18."></p>
-
     <p>Подпись <math><semantics><mrow><mrow><mi mathvariant="normal">I</mi><mspace></mspace></mrow><mo>∩</mo><mpadded lspace="0"><mi>II</mi></mpadded></mrow><annotation encoding="application/x-tex">\mathrm{I}\cap\mathrm{II}</annotation></semantics></math> означает пересечение, то есть общую часть решений двух строк. Двойная штриховка даёт <math><semantics><mrow><mi>x</mi><mo>∈</mo><mo form="prefix" stretchy="false">[</mo><mn>14</mn><mo separator="true">;</mo><mn>18</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x\in[14;18)</annotation></semantics></math>. У правого конца первая строка строже второй.</p>
-
-    <p>Обрати внимание: если промежутки соприкасаются только концами, общая точка есть лишь тогда, когда обе строки её включают. Если хотя бы одна исключает этот конец, пересечение пусто.</p>
-
-    <p>Запомни: фигурная скобка означает «и» — число должно подходить для обеих строк.</p>'
+    <blockquote><p><strong>Обрати внимание:</strong> если промежутки соприкасаются только концами, общая точка есть лишь тогда, когда обе строки её включают. Если хотя бы одна исключает этот конец, пересечение пусто.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> фигурная скобка означает «и» — число должно подходить для обеих строк.</p></blockquote>
   images:
   - file: images/inequality-systems-theory-question.png
 source:

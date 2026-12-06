@@ -19,29 +19,18 @@ question:
     Обрати внимание: 40 принадлежит правому лучу, но лежит за границей левого. Одной штриховки для решения системы недостаточно.
 
     Запомни: решить систему — значит найти пересечение множеств решений всех её неравенств.
-  html: '<p>Число должно быть не меньше <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math> и меньше <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>. Подойдёт ли <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>? Первое условие выполнено, а второе требует числа строго меньше <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>.
-    Поэтому <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math> не подходит.</p>
-
-    <p>Определение. Система неравенств задаёт несколько условий, которые должны выполняться одновременно. Неравенства объединяют фигурной скобкой.
-    Решение системы — число, удовлетворяющее каждому из них.</p>
-
+  html: |
+    <p>Число должно быть не меньше <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math> и меньше <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>. Подойдёт ли <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>? Первое условие выполнено, а второе требует числа строго меньше <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>. Поэтому <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math> не подходит.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> Система неравенств задаёт несколько условий, которые должны выполняться одновременно. Неравенства объединяют фигурной скобкой. Решение системы — число, удовлетворяющее каждому из них.</p></blockquote>
     <p>Запишем условия задачи системой.</p>
-
     <p><math display="block"><semantics><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>≥</mo><mn>31</mn></mrow></mtd></mtr><mtr><mtd columnalign="left"><mrow><mi>x</mi><mo>&lt;</mo><mn>38</mn></mrow></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow><annotation encoding="application/x-tex">\begin{cases}x\ge31\\x&lt;38\end{cases}</annotation></semantics></math></p>
-
+    <hr>
     <p>1) Первое неравенство задаёт луч <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>31</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mo>+</mo><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[31;\,+\infty)</annotation></semantics></math>, второе — луч <math><semantics><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mi>∞</mi><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>38</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(-\infty;\,38)</annotation></semantics></math>. Отметим их разной штриховкой на одной прямой.</p>
-
-    <p><img src="images/linear-inequality-systems-theory-system-question.png" alt="Штриховка одного луча идёт вправо от закрашенной точки 31, другого
-    — влево от пустого кружка 38. Между отметками штрихи пересекаются."></p>
-
-    <p>2) Общая часть лучей идёт от <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math> до <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>. Число <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math> подходит по обоим условиям, а <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math> исключено вторым. Все решения системы образуют полуинтервал
-    <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>31</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>38</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[31;\,38)</annotation></semantics></math>.</p>
-
-    <p>Обрати внимание: <math><semantics><mn>40</mn><annotation encoding="application/x-tex">40</annotation></semantics></math> принадлежит правому лучу, но лежит за границей левого. Одной штриховки для решения системы недостаточно.</p>
-
-    <p>Запомни: решить систему — значит найти пересечение множеств решений всех её неравенств.</p>
-
-    '
+    <p><img src="images/linear-inequality-systems-theory-system-question.png" alt="Штриховка одного луча идёт вправо от закрашенной точки 31, другого — влево от пустого кружка 38. Между отметками штрихи пересекаются."></p>
+    <p>2) Общая часть лучей идёт от <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math> до <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math>. Число <math><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math> подходит по обоим условиям, а <math><semantics><mn>38</mn><annotation encoding="application/x-tex">38</annotation></semantics></math> исключено вторым. Все решения системы образуют полуинтервал <math><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>31</mn><mo separator="true">;</mo><mspace width="0.1667em"></mspace><mn>38</mn><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">[31;\,38)</annotation></semantics></math>.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> <math><semantics><mn>40</mn><annotation encoding="application/x-tex">40</annotation></semantics></math> принадлежит правому лучу, но лежит за границей левого. Одной штриховки для решения системы недостаточно.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> решить систему — значит найти пересечение множеств решений всех её неравенств.</p></blockquote>
   images:
   - file: images/linear-inequality-systems-theory-system-question.png
 source:

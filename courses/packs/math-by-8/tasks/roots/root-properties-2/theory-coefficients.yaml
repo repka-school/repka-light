@@ -17,23 +17,26 @@ question:
     Число k в записи k√a называют коэффициентом перед корнем.
 
     Чтобы перемножить выражения k√a и m√b, нужно:
+
     1) перемножить коэффициенты;
+
     2) собрать корни под один корень: √a · √b = √(ab);
+
     3) извлечь корень и умножить его на произведение коэффициентов.
 
     k√a · m√b = km√(ab)
 
     Частное находят так же: коэффициент делят на коэффициент, а корень на корень.
 
-    52√722 : (26√2) =
+    24√48 : (6√3) =
 
-    = (52 : 26) · (√722 : √2) =
+    = (24 : 6) · (√48 : √3) =
 
-    = 2 · √(722 : 2) = 2 · √361 =
+    = 4 · √(48 : 3) = 4 · √16 =
 
-    = 2 · 19 = 38
+    = 4 · 4 = 16
 
-    Обрати внимание: коэффициент делят только на коэффициент, а подкоренное число — только на подкоренное число. Число 52 перед корнем и число 722 под корнем друг на друга не сокращают.
+    Обрати внимание: коэффициент делят только на коэффициент, а подкоренное число — только на подкоренное число. Число 24 перед корнем и число 48 под корнем друг на друга не сокращают.
 
     Нечётная степень корня. Куб корня запишем как квадрат корня, умноженный на этот же корень:
 
@@ -41,27 +44,27 @@ question:
 
     Квадрат корня равен подкоренному числу, а оставшийся корень перемножаем с другими корнями:
 
-    (√17)³ · √68 =
+    (√48)³ · √3 =
 
-    = (√17)² · √17 · √68 =
+    = (√48)² · √48 · √3 =
 
-    = 17 · √(17 · 68) =
+    = 48 · √(48 · 3) =
 
-    = 17 · √1156 = 17 · 34 = 578
+    = 48 · √144 = 48 · 12 = 576
 
-    Обрати внимание: (√17)³ не равно 17. Это 17√17: один корень остаётся.
+    Обрати внимание: (√48)³ не равно 48. Это 48√48: один корень остаётся.
 
-    В кубе выражения k√a в куб возводят и коэффициент: (k√a)³ = k³ · (√a)³. Например:
+    В кубе выражения k√a в куб возводят и коэффициент: (k√a)³ = k³ · (√a)³. Возьмём множитель 5√3 из задачи:
 
-    (5√6)³ : √6 =
+    (5√3)³ : √3 =
 
-    = 5³ · (√6)³ : √6 =
+    = 5³ · (√3)³ : √3 =
 
-    = 125 · (√6)² · √6 : √6 =
+    = 125 · (√3)² · √3 : √3 =
 
-    Корень √6, делённый на √6, даёт 1:
+    Корень √3, делённый на √3, даёт 1:
 
-    = 125 · (√6)² = 125 · 6 = 750
+    = 125 · (√3)² = 125 · 3 = 375
 
     Дробь из произведений корней. Корни числителя и знаменателя собираем под один корень, сокращаем дробь под корнем и только потом извлекаем корень:
 
@@ -81,35 +84,40 @@ question:
 
     Запомни: коэффициенты — отдельно, корни — отдельно, под одним корнем.
   html: |
-    <p>Задача. Найдём значение выражения <math><semantics><mrow><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>⋅</mo><mn>2</mn><msqrt><mn>48</mn></msqrt></mrow><annotation encoding="application/x-tex">5\sqrt{3}\cdot2\sqrt{48}</annotation></semantics></math>.</p>
+    <blockquote><p><strong>Задача.</strong> Найдём значение выражения <math><semantics><mrow><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>⋅</mo><mn>2</mn><msqrt><mn>48</mn></msqrt></mrow><annotation encoding="application/x-tex">5\sqrt{3}\cdot2\sqrt{48}</annotation></semantics></math>.</p></blockquote>
     <p>Каждый множитель — число, умноженное на корень. Множители произведения можно переставлять, поэтому перемножим отдельно числа перед корнями и отдельно корни:</p>
     <p><math><semantics><mrow><mn>5</mn><msqrt><mn>3</mn></msqrt><mo>⋅</mo><mn>2</mn><msqrt><mn>48</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">5\sqrt{3}\cdot2\sqrt{48}=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><mn>5</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>⋅</mo><msqrt><mn>48</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=5\cdot2\cdot\sqrt{3}\cdot\sqrt{48}=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><mn>10</mn><mo>⋅</mo><msqrt><mrow><mn>3</mn><mo>⋅</mo><mn>48</mn></mrow></msqrt><mo>=</mo><mn>10</mn><mo>⋅</mo><msqrt><mn>144</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=10\cdot\sqrt{3\cdot48}=10\cdot\sqrt{144}=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><mn>10</mn><mo>⋅</mo><mn>12</mn><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">=10\cdot12=120</annotation></semantics></math></p>
+    <hr>
     <p>Число <math><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> в записи <math><semantics><mrow><mi>k</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">k\sqrt{a}</annotation></semantics></math> называют коэффициентом перед корнем.</p>
-    <p>Чтобы перемножить выражения <math><semantics><mrow><mi>k</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">k\sqrt{a}</annotation></semantics></math> и <math><semantics><mrow><mi>m</mi><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">m\sqrt{b}</annotation></semantics></math>, нужно:<br>1) перемножить коэффициенты;<br>2) собрать корни под один корень: <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt><mo>=</mo><msqrt><mrow><mi>a</mi><mi>b</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a}\cdot\sqrt{b}=\sqrt{ab}</annotation></semantics></math>;<br>3) извлечь корень и умножить его на произведение коэффициентов.</p>
+    <p>Чтобы перемножить выражения <math><semantics><mrow><mi>k</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">k\sqrt{a}</annotation></semantics></math> и <math><semantics><mrow><mi>m</mi><msqrt><mi>b</mi></msqrt></mrow><annotation encoding="application/x-tex">m\sqrt{b}</annotation></semantics></math>, нужно:</p><ol><li>перемножить коэффициенты;</li><li>собрать корни под один корень: <math><semantics><mrow><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt><mo>=</mo><msqrt><mrow><mi>a</mi><mi>b</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{a}\cdot\sqrt{b}=\sqrt{ab}</annotation></semantics></math>;</li><li>извлечь корень и умножить его на произведение коэффициентов.</li></ol>
     <p><math display="block"><semantics><mrow><mi>k</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><mi>m</mi><msqrt><mi>b</mi></msqrt><mo>=</mo><mi>k</mi><mi>m</mi><msqrt><mrow><mi>a</mi><mi>b</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">k\sqrt{a}\cdot m\sqrt{b}=km\sqrt{ab}</annotation></semantics></math></p>
+    <hr>
     <p>Частное находят так же: коэффициент делят на коэффициент, а корень на корень.</p>
-    <p><math><semantics><mrow><mn>52</mn><msqrt><mn>722</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>26</mn><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">52\sqrt{722}:(26\sqrt{2})=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>52</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>26</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>722</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>2</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=(52:26)\cdot(\sqrt{722}:\sqrt{2})=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><msqrt><mrow><mn>722</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn></mrow></msqrt><mo>=</mo><mn>2</mn><mo>⋅</mo><msqrt><mn>361</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=2\cdot\sqrt{722:2}=2\cdot\sqrt{361}=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>19</mn><mo>=</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">=2\cdot19=38</annotation></semantics></math></p>
-    <p>Обрати внимание: коэффициент делят только на коэффициент, а подкоренное число — только на подкоренное число. Число 52 перед корнем и число 722 под корнем друг на друга не сокращают.</p>
+    <p><math><semantics><mrow><mn>24</mn><msqrt><mn>48</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>6</mn><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">24\sqrt{48}:(6\sqrt{3})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>24</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>6</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>48</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">=(24:6)\cdot(\sqrt{48}:\sqrt{3})=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mo>⋅</mo><msqrt><mrow><mn>48</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>3</mn></mrow></msqrt><mo>=</mo><mn>4</mn><mo>⋅</mo><msqrt><mn>16</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=4\cdot\sqrt{48:3}=4\cdot\sqrt{16}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">=4\cdot4=16</annotation></semantics></math></p>
+    <blockquote><p><strong>Обрати внимание:</strong> коэффициент делят только на коэффициент, а подкоренное число — только на подкоренное число. Число 24 перед корнем и число 48 под корнем друг на друга не сокращают.</p></blockquote>
+    <hr>
     <p>Нечётная степень корня. Куб корня запишем как квадрат корня, умноженный на этот же корень:</p>
     <p><math display="block"><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>=</mo><mi>a</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">(\sqrt{a})^3=(\sqrt{a})^2\cdot\sqrt{a}=a\sqrt{a}</annotation></semantics></math></p>
     <p>Квадрат корня равен подкоренному числу, а оставшийся корень перемножаем с другими корнями:</p>
-    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>⋅</mo><msqrt><mn>68</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{17})^3\cdot\sqrt{68}=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msqrt><mn>17</mn></msqrt><mo>⋅</mo><msqrt><mn>68</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=(\sqrt{17})^2\cdot\sqrt{17}\cdot\sqrt{68}=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><mn>17</mn><mo>⋅</mo><msqrt><mrow><mn>17</mn><mo>⋅</mo><mn>68</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=17\cdot\sqrt{17\cdot68}=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><mn>17</mn><mo>⋅</mo><msqrt><mn>1156</mn></msqrt><mo>=</mo><mn>17</mn><mo>⋅</mo><mn>34</mn><mo>=</mo><mn>578</mn></mrow><annotation encoding="application/x-tex">=17\cdot\sqrt{1156}=17\cdot34=578</annotation></semantics></math></p>
-    <p>Обрати внимание: <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>17</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><annotation encoding="application/x-tex">(\sqrt{17})^3</annotation></semantics></math> не равно 17. Это <math><semantics><mrow><mn>17</mn><msqrt><mn>17</mn></msqrt></mrow><annotation encoding="application/x-tex">17\sqrt{17}</annotation></semantics></math>: один корень остаётся.</p>
-    <p>В кубе выражения <math><semantics><mrow><mi>k</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">k\sqrt{a}</annotation></semantics></math> в куб возводят и коэффициент: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mi>k</mi><mn>3</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">(k\sqrt{a})^3=k^3\cdot(\sqrt{a})^3</annotation></semantics></math>. Например:</p>
-    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>6</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(5\sqrt{6})^3:\sqrt{6}=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><msup><mn>5</mn><mn>3</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>6</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=5^3\cdot(\sqrt{6})^3:\sqrt{6}=</annotation></semantics></math></p>
-    <p><math><semantics><mrow><mo>=</mo><mn>125</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msqrt><mn>6</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>6</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=125\cdot(\sqrt{6})^2\cdot\sqrt{6}:\sqrt{6}=</annotation></semantics></math></p>
-    <p>Корень <math><semantics><msqrt><mn>6</mn></msqrt><annotation encoding="application/x-tex">\sqrt{6}</annotation></semantics></math>, делённый на <math><semantics><msqrt><mn>6</mn></msqrt><annotation encoding="application/x-tex">\sqrt{6}</annotation></semantics></math>, даёт 1:</p>
-    <p><math><semantics><mrow><mo>=</mo><mn>125</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>6</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>125</mn><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>750</mn></mrow><annotation encoding="application/x-tex">=125\cdot(\sqrt{6})^2=125\cdot6=750</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>48</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(\sqrt{48})^3\cdot\sqrt{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>48</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msqrt><mn>48</mn></msqrt><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=(\sqrt{48})^2\cdot\sqrt{48}\cdot\sqrt{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>48</mn><mo>⋅</mo><msqrt><mrow><mn>48</mn><mo>⋅</mo><mn>3</mn></mrow></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=48\cdot\sqrt{48\cdot3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>48</mn><mo>⋅</mo><msqrt><mn>144</mn></msqrt><mo>=</mo><mn>48</mn><mo>⋅</mo><mn>12</mn><mo>=</mo><mn>576</mn></mrow><annotation encoding="application/x-tex">=48\cdot\sqrt{144}=48\cdot12=576</annotation></semantics></math></p>
+    <blockquote><p><strong>Обрати внимание:</strong> <math><semantics><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>48</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><annotation encoding="application/x-tex">(\sqrt{48})^3</annotation></semantics></math> не равно 48. Это <math><semantics><mrow><mn>48</mn><msqrt><mn>48</mn></msqrt></mrow><annotation encoding="application/x-tex">48\sqrt{48}</annotation></semantics></math>: один корень остаётся.</p></blockquote>
+    <hr>
+    <p>В кубе выражения <math><semantics><mrow><mi>k</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow><annotation encoding="application/x-tex">k\sqrt{a}</annotation></semantics></math> в куб возводят и коэффициент: <math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>k</mi><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo>=</mo><msup><mi>k</mi><mn>3</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">(k\sqrt{a})^3=k^3\cdot(\sqrt{a})^3</annotation></semantics></math>. Возьмём множитель <math><semantics><mrow><mn>5</mn><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">5\sqrt{3}</annotation></semantics></math> из задачи:</p>
+    <p><math><semantics><mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>5</mn><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>3</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">(5\sqrt{3})^3:\sqrt{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><msup><mn>5</mn><mn>3</mn></msup><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>3</mn></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>3</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=5^3\cdot(\sqrt{3})^3:\sqrt{3}=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>125</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><msqrt><mn>3</mn></msqrt><mo lspace="0.2222em" rspace="0.2222em">:</mo><msqrt><mn>3</mn></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=125\cdot(\sqrt{3})^2\cdot\sqrt{3}:\sqrt{3}=</annotation></semantics></math></p>
+    <p>Корень <math><semantics><msqrt><mn>3</mn></msqrt><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math>, делённый на <math><semantics><msqrt><mn>3</mn></msqrt><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math>, даёт 1:</p>
+    <p><math><semantics><mrow><mo>=</mo><mn>125</mn><mo>⋅</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msqrt><mn>3</mn></msqrt><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>125</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>375</mn></mrow><annotation encoding="application/x-tex">=125\cdot(\sqrt{3})^2=125\cdot3=375</annotation></semantics></math></p>
+    <hr>
     <p>Дробь из произведений корней. Корни числителя и знаменателя собираем под один корень, сокращаем дробь под корнем и только потом извлекаем корень:</p>
     <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><msqrt><mn>69</mn></msqrt><mo>⋅</mo><msqrt><mn>161</mn></msqrt></mrow><msqrt><mn>21</mn></msqrt></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{\sqrt{69}\cdot\sqrt{161}}{\sqrt{21}}=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>69</mn><mo>⋅</mo><mn>161</mn></mrow><mn>21</mn></mfrac></mstyle></msqrt><mo>=</mo></mrow><annotation encoding="application/x-tex">=\sqrt{\dfrac{69\cdot161}{21}}=</annotation></semantics></math></p>
@@ -118,7 +126,7 @@ question:
     <p>Если перед корнями стоят коэффициенты, их собирают в отдельную дробь и сокращают её отдельно:</p>
     <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>6</mn><msqrt><mrow><mi>a</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt><mo>⋅</mo><msqrt><mi>b</mi></msqrt></mrow><mrow><mn>2</mn><msqrt><mrow><mi>c</mi><mspace width="0em" height="0.5em"></mspace></mrow></msqrt></mrow></mfrac></mstyle><mo>=</mo></mrow><annotation encoding="application/x-tex">\dfrac{6\sqrt{a}\cdot\sqrt{b}}{2\sqrt{c}}=</annotation></semantics></math></p>
     <p><math><semantics><mrow><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mn>6</mn><mn>2</mn></mfrac></mstyle><mo>⋅</mo><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>a</mi><mi>b</mi></mrow><mi>c</mi></mfrac></mstyle></msqrt><mo>=</mo><mn>3</mn><msqrt><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>a</mi><mi>b</mi></mrow><mi>c</mi></mfrac></mstyle></msqrt></mrow><annotation encoding="application/x-tex">=\dfrac{6}{2}\cdot\sqrt{\dfrac{ab}{c}}=3\sqrt{\dfrac{ab}{c}}</annotation></semantics></math></p>
-    <p>Запомни: коэффициенты — отдельно, корни — отдельно, под одним корнем.</p>
+    <blockquote><p><strong>Запомни:</strong> коэффициенты — отдельно, корни — отдельно, под одним корнем.</p></blockquote>
 source:
   name: 'Repka. Математика, 8 класс. Квадратные корни. Действительные числа'
   attribution: 'Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные корни. Действительные числа».'

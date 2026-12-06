@@ -1,14 +1,32 @@
 kind: theory
 status: active
 question:
-  text: |-
-    Почему при разложении a³ + 12a² удобно начать со степени a? В обоих слагаемых есть a². Выносим её и получаем a²(a + 12).
-
-    Общим множителем может быть и целая скобка. Распределительное свойство действует для любого многочлена M: pM + qM = M(p + q).
+  text: |
+    Почему при разложении x⁴ + 3x³ − 28x² удобно начать со степени x? В каждом слагаемом есть x². Выносим её и получаем x²(x² + 3x − 28). В скобке остался квадратный трёхчлен, а его ты уже умеешь раскладывать.
 
     1. Найди множитель, который входит в каждое слагаемое, и вынеси его за скобки.
 
     2. Проверь каждый полученный квадратный множитель. Два разных корня дают две разные линейные скобки. При одном двойном корне скобка повторяется. Если корней нет, оставь квадратный множитель целиком.
+
+    В примере шаг 1 уже сделан. Шаг 2: найдём корни трёхчлена x² + 3x − 28.
+
+    D = 3² − 4 · 1 · (−28) =
+
+    = 9 + 112 = 121
+
+    Так как D > 0, корней два:
+
+    x₁ = (−3 − 11)/2 = −7
+
+    x₂ = (−3 + 11)/2 = 4
+
+    Корни разные, поэтому скобок две:
+
+    x² + 3x − 28 = (x + 7)(x − 4)
+
+    x⁴ + 3x³ − 28x² = x²(x + 7)(x − 4)
+
+    Общим множителем может быть и целая скобка. Распределительное свойство действует для любого многочлена M: pM + qM = M(p + q).
 
     Разложим 4t²(t² + 5) + 60t(t² + 5) + 225(t² + 5). Сначала вынесем повторяющуюся скобку. Получим (t² + 5)(4t² + 60t + 225).
 
@@ -17,15 +35,27 @@ question:
     Обрати внимание: когда выносишь общую скобку из нескольких слагаемых, запиши её перед новой скобкой один раз.
 
     Запомни: после вынесения общего множителя проверь, что ещё можно разложить в каждой скобке.
-  html: |-
-    <p>Почему при разложении <math><semantics><mrow><msup><mi>a</mi><mn>3</mn></msup><mo>+</mo><mn>12</mn><msup><mi>a</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^3 + 12a^2</annotation></semantics></math> удобно начать со степени <math><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>? В обоих слагаемых есть <math><semantics><msup><mi>a</mi><mn>2</mn></msup><annotation encoding="application/x-tex">a^2</annotation></semantics></math>. Выносим её и получаем <math><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>a</mi><mo>+</mo><mn>12</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">a^2(a + 12)</annotation></semantics></math>.</p>
-    <p>Общим множителем может быть и целая скобка. Распределительное свойство действует для любого многочлена <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>: <math><semantics><mrow><mi>p</mi><mi>M</mi><mo>+</mo><mi>q</mi><mi>M</mi><mo>=</mo><mi>M</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">pM + qM = M(p + q)</annotation></semantics></math>.</p>
+  html: |
+    <p>Почему при разложении <math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>3</mn><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>28</mn><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">x^4 + 3x^3 - 28x^2</annotation></semantics></math> удобно начать со степени <math><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>? В каждом слагаемом есть <math><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>. Выносим её и получаем <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>28</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x^2(x^2 + 3x - 28)</annotation></semantics></math>. В скобке остался квадратный трёхчлен, а его ты уже умеешь раскладывать.</p>
+    <hr>
     <p>1. Найди множитель, который входит в каждое слагаемое, и вынеси его за скобки.</p>
     <p>2. Проверь каждый полученный квадратный множитель. Два разных корня дают две разные линейные скобки. При одном двойном корне скобка повторяется. Если корней нет, оставь квадратный множитель целиком.</p>
+    <hr>
+    <p>В примере шаг 1 уже сделан. Шаг 2: найдём корни трёхчлена <math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">x^2 + 3x - 28</annotation></semantics></math>.</p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>28</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=3^2-4\cdot1\cdot(-28)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>9</mn><mo>+</mo><mn>112</mn><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">=9+112=121</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, корней два:</p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn><mo>−</mo><mn>11</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">x_1=\dfrac{-3-11}{2}=-7</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mo form="prefix" stretchy="false" lspace="0em" rspace="0em">−</mo><mn>3</mn><mo>+</mo><mn>11</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">x_2=\dfrac{-3+11}{2}=4</annotation></semantics></math></p>
+    <p>Корни разные, поэтому скобок две:</p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><mn>28</mn><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x^2+3x-28=(x+7)(x-4)</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>3</mn><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>28</mn><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>+</mo><mn>7</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">x^4+3x^3-28x^2=x^2(x+7)(x-4)</annotation></semantics></math></p>
+    <hr>
+    <p>Общим множителем может быть и целая скобка. Распределительное свойство действует для любого многочлена <math><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>: <math><semantics><mrow><mi>p</mi><mi>M</mi><mo>+</mo><mi>q</mi><mi>M</mi><mo>=</mo><mi>M</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">pM + qM = M(p + q)</annotation></semantics></math>.</p>
     <p>Разложим <math><semantics><mrow><mn>4</mn><msup><mi>t</mi><mn>2</mn></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>60</mn><mi>t</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>+</mo><mn>225</mn><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">4t^2(t^2 + 5) + 60t(t^2 + 5) + 225(t^2 + 5)</annotation></semantics></math>. Сначала вынесем повторяющуюся скобку. Получим <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>4</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>60</mn><mi>t</mi><mo>+</mo><mn>225</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">(t^2 + 5)(4t^2 + 60t + 225)</annotation></semantics></math>.</p>
     <p>Теперь рассмотрим оба множителя. Первый положителен при любом <math><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>, потому что <math><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t^2 \ge  0</annotation></semantics></math>. Во втором узнаём квадрат суммы. Его средний член равен <math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>2</mn><mi>t</mi><mo>⋅</mo><mn>15</mn><mo>=</mo><mn>60</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">2 \cdot 2t \cdot 15 = 60t</annotation></semantics></math>, поэтому <math><semantics><mrow><mn>4</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>60</mn><mi>t</mi><mo>+</mo><mn>225</mn><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>t</mi><mo>+</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4t^2 + 60t + 225 = (2t + 15)^2</annotation></semantics></math>. Получаем <math><semantics><mrow><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>2</mn><mi>t</mi><mo>+</mo><mn>15</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(t^2 + 5)(2t + 15)^2</annotation></semantics></math>.</p>
-    <p>Обрати внимание: когда выносишь общую скобку из нескольких слагаемых, запиши её перед новой скобкой один раз.</p>
-    <p>Запомни: после вынесения общего множителя проверь, что ещё можно разложить в каждой скобке.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> когда выносишь общую скобку из нескольких слагаемых, запиши её перед новой скобкой один раз.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> после вынесения общего множителя проверь, что ещё можно разложить в каждой скобке.</p></blockquote>
 source:
   name: Repka. Математика, 8 класс. Квадратные уравнения
   attribution: Авторская теория Repka по учебной программе «Математика» (Постановление Министерства образования Республики Беларусь 29.07.2025 № 132), 8 класс, тема «Квадратные уравнения».

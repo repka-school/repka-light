@@ -12,23 +12,57 @@ question:
 
     Чтобы восстановить число объектов, 1) проверь, меняется ли результат при перестановке, 2) приравняй подходящее выражение к числу пар, 3) выбери натуральный корень.
 
-    Например, художница смешивает краски из двух разных банок в равных долях. Для каждой пары банок она сделала один пробный мазок. Порядок смешивания не важен, поэтому для 153 мазков получаем n(n − 1)/2 = 153.
+    Проверим правило на тех же рисунках. Пусть известно только, что два рисунка можно положить в конверт 10 способами. Сколько всего рисунков?
 
-    Умножим обе части уравнения на 2. Получится n(n − 1) = 306. Разложим 306 на соседние множители: 306 = 17 · 18. Больший из них равен n. Значит, банок 18. Проверка: 18 · 17 : 2 = 153.
+    1) В конверте порядок рисунков ничего не меняет, поэтому пары неупорядоченные.
+
+    2) Пусть рисунков n. Приравняем число неупорядоченных пар к 10:
+
+    n(n − 1)/2 = 10
+
+    Умножим обе части на 2: n² − n = 20
+
+    n² − n − 20 = 0
+
+    D = (−1)² − 4 · 1 · (−20) =
+
+    = 1 + 80 = 81
+
+    Так как D > 0, уравнение имеет два корня:
+
+    n₁ = (1 − 9)/2 = −4
+
+    n₂ = (1 + 9)/2 = 5
+
+    3) Число рисунков натуральное, поэтому корень −4 не подходит. Рисунков 5, как и было. Проверка: 5 · 4 : 2 = 10.
 
     Обрати внимание: если поменять местами начало и конец пути, направление изменится. Тогда оба порядка нужно учесть.
 
     Запомни: дели число упорядоченных пар разных объектов пополам, если оба порядка дают один результат.
-  html: |-
+  html: |
     <p>У тебя пять разных рисунков. Сколько вариантов получится, если один рисунок поместить на лицевую сторону тетради, а другой — на оборот? Для лицевой стороны есть пять вариантов, для оборота остаётся четыре. Всего <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">5\cdot4=20</annotation></semantics></math> вариантов.</p>
     <p>Если просто положить два рисунка в конверт, выбор останется тем же, в каком бы порядке ты их ни положил. Каждый набор рисунков встречался на тетрадях дважды. Значит, для конверта есть <math><semantics><mrow><mn>20</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">20:2=10</annotation></semantics></math> вариантов.</p>
     <p><img src="images/quadratic-models-3-pairs-question.png" alt="Пять рисунков — пять точек А, Б, В, Г, Д; каждые две соединены отрезком. Отрезок А–Б выделен стрелками в обе стороны: А → Б и Б → А. Подписи: 5 · 4 = 20 для тетради, 20 : 2 = 10 для конверта."></p>
-    <p>Определение. В упорядоченной паре важно, какой объект первый, а какой второй. Из <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> объектов можно составить <math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">n(n-1)</annotation></semantics></math> таких пар без повторения объекта. В неупорядоченной паре перестановка ничего не меняет. Таких пар <math><semantics><mfrac><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{n(n-1)}{2}</annotation></semantics></math>.</p>
+    <hr>
+    <blockquote><p><strong>Определение.</strong> В упорядоченной паре важно, какой объект первый, а какой второй. Из <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> объектов можно составить <math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">n(n-1)</annotation></semantics></math> таких пар без повторения объекта. В неупорядоченной паре перестановка ничего не меняет. Таких пар <math><semantics><mfrac><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{n(n-1)}{2}</annotation></semantics></math>.</p></blockquote>
+    <hr>
     <p>Чтобы восстановить число объектов, 1) проверь, меняется ли результат при перестановке, 2) приравняй подходящее выражение к числу пар, 3) выбери натуральный корень.</p>
-    <p>Например, художница смешивает краски из двух разных банок в равных долях. Для каждой пары банок она сделала один пробный мазок. Порядок смешивания не важен, поэтому для 153 мазков получаем <math><semantics><mrow><mfrac><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>2</mn></mfrac><mo>=</mo><mn>153</mn></mrow><annotation encoding="application/x-tex">\frac{n(n-1)}{2}=153</annotation></semantics></math>.</p>
-    <p>Умножим обе части уравнения на 2. Получится <math><semantics><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo><mn>306</mn></mrow><annotation encoding="application/x-tex">n(n-1)=306</annotation></semantics></math>. Разложим 306 на соседние множители: <math><semantics><mrow><mn>306</mn><mo>=</mo><mn>17</mn><mo>⋅</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">306=17\cdot18</annotation></semantics></math>. Больший из них равен <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>. Значит, банок 18. Проверка: <math><semantics><mrow><mn>18</mn><mo>⋅</mo><mn>17</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>153</mn></mrow><annotation encoding="application/x-tex">18\cdot17:2=153</annotation></semantics></math>.</p>
-    <p>Обрати внимание: если поменять местами начало и конец пути, направление изменится. Тогда оба порядка нужно учесть.</p>
-    <p>Запомни: дели число упорядоченных пар разных объектов пополам, если оба порядка дают один результат.</p>
+    <hr>
+    <p>Проверим правило на тех же рисунках. Пусть известно только, что два рисунка можно положить в конверт 10 способами. Сколько всего рисунков?</p>
+    <p>1) В конверте порядок рисунков ничего не меняет, поэтому пары неупорядоченные.</p>
+    <p>2) Пусть рисунков <math><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>. Приравняем число неупорядоченных пар к 10:</p>
+    <p><math><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mi>n</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\dfrac{n(n-1)}{2}=10</annotation></semantics></math></p>
+    <hr>
+    <p>Умножим обе части на 2: <math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mi>n</mi><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">n^2-n=20</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mi>n</mi><mo>−</mo><mn>20</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n^2-n-20=0</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mi>D</mi><mo>=</mo><msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>⋅</mo><mn>1</mn><mo>⋅</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mo form="prefix" stretchy="false">−</mo><mn>20</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow><annotation encoding="application/x-tex">D=(-1)^2-4\cdot1\cdot(-20)=</annotation></semantics></math></p>
+    <p><math><semantics><mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>80</mn><mo>=</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">=1+80=81</annotation></semantics></math></p>
+    <p>Так как <math><semantics><mrow><mi>D</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D&gt;0</annotation></semantics></math>, уравнение имеет два корня:</p>
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>−</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n_1=\dfrac{1-9}{2}=-4</annotation></semantics></math></p>
+    <p><math><semantics><mrow><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn><mo>+</mo><mn>9</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">n_2=\dfrac{1+9}{2}=5</annotation></semantics></math></p>
+    <p>3) Число рисунков натуральное, поэтому корень <math><semantics><mrow><mo form="prefix" stretchy="false">−</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math> не подходит. Рисунков 5, как и было. Проверка: <math><semantics><mrow><mn>5</mn><mo>⋅</mo><mn>4</mn><mo lspace="0.2222em" rspace="0.2222em">:</mo><mn>2</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">5\cdot4:2=10</annotation></semantics></math>.</p>
+    <blockquote><p><strong>Обрати внимание:</strong> если поменять местами начало и конец пути, направление изменится. Тогда оба порядка нужно учесть.</p></blockquote>
+    <blockquote><p><strong>Запомни:</strong> дели число упорядоченных пар разных объектов пополам, если оба порядка дают один результат.</p></blockquote>
   images:
     - file: images/quadratic-models-3-pairs-question.png
 source:
