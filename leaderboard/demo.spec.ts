@@ -1,6 +1,15 @@
 import fs from "node:fs";
 import path from "node:path";
+import type { Page } from "@playwright/test";
 import { test, expect, goToCard, openLesson, findCard, isQuestion, rightLetters, answer, xpOf } from "../e2e/support";
+
+const membership = (page: Page) => page.getByRole("switch", { name: "Участвовать в рейтинге" });
+/** Turns the switch off through its question: «Выйти из рейтинга» for a named learner, «Не участвовать» before the name. */
+async function stopTakingPart(page: Page, confirm: string) {
+  await membership(page).click();
+  await page.getByRole("dialog").getByRole("button", { name: confirm, exact: true }).click();
+  await expect(membership(page)).not.toBeChecked();
+}
 
 test("Events shows both illustrated destinations side by side on a narrow phone", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
@@ -82,8 +91,7 @@ test("new XP survives a lost acknowledgement and appears once in all three ranki
   await page.getByRole("link", { name: "Рейтинг", exact: true }).click();
   await expect(page.getByText("Ромашка", { exact: true })).toBeVisible();
   // A learner takes part without asking: the board names them with their first XP.
-  await expect(page.getByRole("button", { name: "Не участвовать", exact: true })).toBeVisible();
-  await expect(page.locator(".site-footer")).toContainText("отправляются в рейтинг");
+  await expect(membership(page)).toBeChecked();
   let joins = 0;
   page.on("request", (req) => { if (req.url().endsWith("/join") && req.method() === "POST") joins++; });
   const pictureSent = page.waitForRequest((req) => req.url().endsWith("/picture") && req.method() === "POST");
@@ -150,8 +158,7 @@ test("new XP survives a lost acknowledgement and appears once in all three ranki
     await visitor.close();
   }
   await page.goto("leaderboard");
-  await page.getByRole("button", { name: "Выйти из рейтинга" }).click();
-  await expect(page.getByRole("button", { name: "Участвовать", exact: true })).toBeVisible();
+  await stopTakingPart(page, "Выйти из рейтинга");
   const board = await request.get("http://127.0.0.1:8787/board?period=week");
   expect((await board.json()).entries.map((row: { nickname: string }) => row.nickname)).not.toContain(nickname);
 });
@@ -211,9 +218,13 @@ test("a learner who declines sends nothing, and takes part again with the next X
   const calls: string[] = [];
   page.on("request", (req) => { if (req.method() === "POST" && req.url().startsWith("http://127.0.0.1:8787/")) calls.push(new URL(req.url()).pathname); });
   await page.goto("leaderboard");
-  await page.getByRole("button", { name: "Не участвовать", exact: true }).click();
-  await expect(page.getByRole("button", { name: "Участвовать", exact: true })).toBeVisible();
-  await expect(page.locator(".site-footer")).toContainText("только в этом браузере");
+  // One tap does not opt out: the switch asks first, and «Остаться» changes nothing.
+  await membership(page).click();
+  await expect(page.getByRole("dialog")).toContainText("Не участвовать в рейтинге?");
+  await page.getByRole("dialog").getByRole("button", { name: "Остаться", exact: true }).click();
+  await expect(membership(page)).toBeChecked();
+  await expect(membership(page)).toBeFocused();
+  await stopTakingPart(page, "Не участвовать");
   const first = findCard(site, isQuestion);
   const second = findCard(site, (card) => isQuestion(card) && card.id !== first.card.id && xpOf(card, "first") > 0);
   if (!isQuestion(first.card) || !isQuestion(second.card)) throw new Error("expected two questions");
@@ -222,11 +233,13 @@ test("a learner who declines sends nothing, and takes part again with the next X
   await answer(page, rightLetters(first.card));
   // The choice outlives the visit, and the XP earned under it is never sent.
   await page.goto("leaderboard");
-  await expect(page.getByRole("button", { name: "Участвовать", exact: true })).toBeVisible();
+  await expect(membership(page)).not.toBeChecked();
   await expect(page.locator(".board-self")).toHaveCount(0);
   expect(calls).toEqual([]);
-  await page.getByRole("button", { name: "Участвовать", exact: true }).click();
-  await expect(page.getByRole("button", { name: "Не участвовать", exact: true })).toBeVisible();
+  // Taking part again loses nothing, so it asks nothing.
+  await membership(page).click();
+  await expect(membership(page)).toBeChecked();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
   expect(calls).toEqual([]);
   try {
     const sent = page.waitForResponse((response) => response.url().endsWith("/award") && response.status() === 204);
@@ -239,8 +252,7 @@ test("a learner who declines sends nothing, and takes part again with the next X
     await expect(page.locator(".board-self strong")).toHaveText(xpOf(second.card, "first") + " XP");
   } finally {
     await page.goto("leaderboard");
-    await page.getByRole("button", { name: "Выйти из рейтинга" }).click();
-    await expect(page.getByRole("button", { name: "Участвовать", exact: true })).toBeVisible();
+    await stopTakingPart(page, "Выйти из рейтинга");
   }
 });
 
@@ -280,7 +292,6 @@ test("a member below the listed rows sees their own place, and an award for an u
   } finally {
     await page.unrouteAll({ behavior: "ignoreErrors" });
     await page.goto("leaderboard");
-    await page.getByRole("button", { name: "Выйти из рейтинга" }).click();
-    await expect(page.getByRole("button", { name: "Участвовать", exact: true })).toBeVisible();
+    await stopTakingPart(page, "Выйти из рейтинга");
   }
 });

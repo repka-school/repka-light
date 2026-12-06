@@ -26,8 +26,8 @@ The launcher opens the course in your browser. Use the same progress file next t
 
 Run `make leaderboard` and open [События](http://127.0.0.1:5175/events), then select **Рейтинг**.
 Finish a task or drill, then open **События → Рейтинг** to
-see your XP alongside three fictional learners. **Не участвовать** on that page
-opts out. **День**, **Неделя**, and
+see your XP alongside three fictional learners. The switch **Участвовать в рейтинге** on that page
+opts out after a confirmation. **День**, **Неделя**, and
 **Месяц** each open live standings. Use the left arrow beside the date to see
 who won the last completed UTC period. The demo uses a
 local Cloudflare Worker and D1 database and requires no Cloudflare account.

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Page } from "@/components/Chrome";
 import { PageHeading } from "@/ui/components/PageHeading";
@@ -8,6 +8,7 @@ import { leaveBoard, readBoard, readStanding, rejoinBoard } from "@/store/leader
 import { useSaved } from "@/store/store";
 import { t } from "@/strings";
 import { Button } from "@/ui/components/ui/button";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/ui/components/ui/dialog";
 import { Picture } from "@/ui/pictures/Picture";
 
 const labels = t.leaderboard;
@@ -40,6 +41,8 @@ export default function LeaderboardScreen() {
   const [revision, refresh] = useState(0);
   const [changing, setChanging] = useState(false);
   const [membershipError, setMembershipError] = useState(false);
+  const [confirming, setConfirming] = useState(false);
+  const membership = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     const controller = new AbortController();
     async function load() {
@@ -64,12 +67,14 @@ export default function LeaderboardScreen() {
     return () => { controller.abort(); clearInterval(timer); };
   }, [period, previous, revision, token, nickname]);
 
-  async function toggleMembership() {
+  // Leaving cannot be undone, so it asks first; taking part again does not.
+  async function setMembership(takePart: boolean) {
     setChanging(true);
     setMembershipError(false);
     try {
-      if (left) await rejoinBoard();
+      if (takePart) await rejoinBoard();
       else await leaveBoard(member?.token ?? "");
+      setConfirming(false);
     } catch { setMembershipError(true); }
     finally { setChanging(false); }
   }
@@ -109,11 +114,30 @@ export default function LeaderboardScreen() {
               </div><strong>{entry.xp} XP</strong>
             </li>)}</ol>}
         <div className="settings-row">
-          <p className="settings-row-text">{left ? labels.left : member ? labels.joined(member.nickname) : labels.invite}</p>
-          <Button type="button" variant="outline" onClick={toggleMembership} disabled={changing}>{left ? labels.join : member ? labels.leave : labels.decline}</Button>
+          <p className="settings-row-text">
+            <strong id="board-membership">{labels.takePart}</strong>
+            <span id="board-membership-state">{left ? labels.left : member ? labels.joined(member.nickname) : labels.invite}</span>
+          </p>
+          <button ref={membership} type="button" role="switch" className="board-switch" aria-checked={!left}
+            aria-labelledby="board-membership" aria-describedby="board-membership-state" disabled={changing}
+            onClick={() => { setMembershipError(false); if (left) void setMembership(true); else setConfirming(true); }} />
+          <Dialog open={confirming} onOpenChange={(open) => { if (!changing) { setMembershipError(false); setConfirming(open); } }}>
+            <DialogContent className="reset-dialog" onCloseAutoFocus={() => membership.current?.focus()}>
+              <DialogHeader>
+                <DialogTitle>{member ? labels.leaveTitle : labels.declineTitle}</DialogTitle>
+                <DialogDescription>{member ? labels.leaveText(member.nickname) : labels.declineText}</DialogDescription>
+              </DialogHeader>
+              {membershipError && <p className="inline-error" role="alert">{labels.changeFailed}</p>}
+              <DialogFooter closeLabel={changing ? undefined : labels.stay}>
+                <Button type="button" variant="destructive" disabled={changing} onClick={() => setMembership(false)}>
+                  {member ? labels.leave : labels.decline}
+                </Button>
+              </DialogFooter>
+            </DialogContent>
+          </Dialog>
         </div>
         {!!queued && <p className="field-hint" role="status">{labels.pending}</p>}
-        {membershipError && <p role="alert">{labels.changeFailed}</p>}
+        {membershipError && !confirming && <p className="inline-error" role="alert">{labels.changeFailed}</p>}
       </section>
     </Page>
   );

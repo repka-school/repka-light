@@ -3804,6 +3804,38 @@ div.topic {
 .board-medal[data-place="2"] { --medal-fill: var(--medal-silver); --medal-ink: var(--medal-silver-ink); }
 .board-medal[data-place="3"] { --medal-fill: var(--medal-bronze); --medal-ink: var(--medal-bronze-ink); }
 .board-winner { display: block; color: var(--primary); font-size: var(--type-label); font-weight: 600; }
+/* Taking part in the board: a 52×32 track inside a 44px target. */
+.board-switch {
+  flex: none;
+  position: relative;
+  width: 52px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.board-switch::before {
+  content: "";
+  position: absolute;
+  inset: 6px 0;
+  border-radius: 16px;
+  background: var(--input);
+  transition: background-color .15s;
+}
+.board-switch::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--card);
+  transition: translate .15s;
+}
+.board-switch[aria-checked="true"]::before { background: var(--primary); }
+.board-switch[aria-checked="true"]::after { translate: 20px; }
+.board-switch:disabled { opacity: .5; }
 
 /* Each event is a single illustrated link, including its caption. */
 .event-icons {

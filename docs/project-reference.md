@@ -196,9 +196,9 @@ place has no caption. All tied winners appear even
 when they exceed 20. A participant below the listed rows sees their own place
 and XP as a last row. Both views use the daily totals of current participants.
 Each row shows the learner's preset avatar
-and frame. Every learner takes part unless they choose **Не участвовать** on
-the leaderboard page; the choice is kept in the browser, and **Участвовать**
-undoes it. When a learner's first award is ready to send, the Worker assigns a
+and frame. Every learner takes part unless they turn off the switch **Участвовать
+в рейтинге** on the leaderboard page. Turning it off asks first and says what is
+lost; turning it on again asks nothing. The choice is kept in the browser. When a learner's first award is ready to send, the Worker assigns a
 nickname from a fixed list plus a number and issues a browser-only submission
 token. The free-text profile name stays local. Task and drill improvements enqueue their
 positive XP delta together with the local progress write. The browser sends
