@@ -1,4 +1,4 @@
-import { boardApi } from "@/store/leaderboard";
+import { boardApi, boardOf } from "@/store/leaderboard";
 import type { ReactNode } from "react";
 import { Link, NavLink, useHref, useLocation } from "react-router";
 import { reportUrl, type ReportAbout } from "@/report";
@@ -69,9 +69,10 @@ const CODE_LICENSE = "https://github.com/repka-school/repka-light/blob/main/LICE
 export function SiteFooter({ task }: { task?: ReportAbout["task"] }) {
   const { pathname, search } = useLocation();
   const page = new URL(useHref({ pathname, search }), window.location.origin).href;
+  const left = boardOf(useSaved())?.left;
   return (
     <footer className="site-footer">
-      <span>{__PROGRESS_URL__ ? t.footerFileNote : boardApi ? t.footerBoardNote : t.footerNote}</span>
+      <span>{__PROGRESS_URL__ ? t.footerFileNote : boardApi && !left ? t.footerBoardNote : t.footerNote}</span>
       <a id="report-mistake" href={reportUrl({ page, task })} target="_blank" rel="noopener">
         {t.report.link}
         <span className="sr-only"> ({t.report.linkNote})</span>

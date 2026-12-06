@@ -8,6 +8,7 @@ import { SampleCards } from "@/components/SampleCards";
 import { pageTitle } from "@/content/head";
 import { subjectsOf } from "@/content/catalog";
 import { reach, start } from "@/content/landing";
+import { coursePath, lessonPath } from "@/content/paths";
 import { loadIndex, useLoaded } from "@/content/load";
 import { useSaved } from "@/store/store";
 import { t } from "@/strings";
@@ -16,9 +17,9 @@ const stepIcons = [BookOpen, Lightbulb, ListChecks, Bookmark];
 
 /**
  * The index page: what the site is, a way into the courses, and a few sample
- * tasks. The main button leads back into a started course, into the only
- * course, or to the course list; until the course list has loaded it leads
- * to the list, so it is never a dead button.
+ * tasks. The main button leads back into the next lesson of a started
+ * course, into the only course, or to the course list; until the course
+ * list has loaded it leads to the list, so it is never a dead button.
  */
 export function LandingScreen() {
   const index = useLoaded("index", loadIndex);
@@ -27,7 +28,7 @@ export function LandingScreen() {
   const next = courses ? start(courses, saved) : null;
   const total = courses ? reach(courses) : null;
   const subjects = courses ? subjectsOf(courses) : [];
-  const to = next && next.kind !== "choose" ? `/course/${encodeURIComponent(next.course.slug)}` : "/courses";
+  const to = !next || next.kind === "choose" ? "/courses" : next.kind === "continue" && next.lesson ? lessonPath(next.course.slug, next.lesson) : coursePath(next.course.slug);
   return (
     <Page focusKey="landing" title={pageTitle()}>
       <section className="landing-layout">

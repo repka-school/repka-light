@@ -1,4 +1,4 @@
-import type { Card, Choice, Course, CourseIndex, CourseSource, CourseSummary, DrillFact, Lesson, LessonSummary, Module, Program, ProgramSection, ProgramSummary, ProgramTopic, Pronunciation, TheoryBlock, TheoryItem } from "./types";
+import type { Card, Choice, Course, CourseIndex, CourseSource, CourseSummary, DrillFact, Lesson, LessonStep, LessonSummary, Module, Program, ProgramSection, ProgramSummary, ProgramTopic, Pronunciation, TheoryBlock, TheoryItem } from "./types";
 
 // Validate static JSON before caching it. A stale or incomplete deployment can return
 // a different resource at a valid URL. The build sanitizes rich bodies before publication.
@@ -30,7 +30,8 @@ const recording = fields<Pronunciation>({
   license: string, licenseUrl: string, changes: optional(string),
 });
 export const isCourse = fields<Course>({ ...courseFields, modules: list(module), source: optional(source), audioCredits: optional(list(recording)), audioVoice: optional(fields({ attribution: string, source: string, license: string, licenseUrl: string })) });
-const courseSummary = fields<CourseSummary>({ ...courseFields, subject: optional(string), group: optional(string), lessons: number, questions: stringList, drills: optional(stringList) });
+const step = fields<LessonStep>({ lesson: string, questions: number, drills: optional(number) });
+const courseSummary = fields<CourseSummary>({ ...courseFields, subject: optional(string), group: optional(string), lessons: number, questions: stringList, drills: optional(stringList), path: optional(list(step)) });
 
 const programFields = { slug: string, title: string, description: string, grades: stringList };
 const programSummary = fields<ProgramSummary>({ ...programFields, topics: number, topicLessons: optional(list(number)) });

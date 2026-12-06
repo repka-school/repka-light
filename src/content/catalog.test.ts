@@ -37,6 +37,12 @@ describe("shelves", () => {
     ]);
   });
 
+  it("keeps a started course on its shelf and in its pack", () => {
+    const saved = { results: { "add/1": { outcome: "first" as const, choices: [1] } }, last: { add: "2026-01-01T10:00:00.000Z" } };
+    const list = shelves(all.map((c) => courseProgress(c, saved)), { subject: "math", grade: null });
+    expect(outline(list)).toEqual([["math", [["Арифметика", ["add", "divide"]], "olympiad", "graphs"]]]);
+  });
+
   it("keeps only the courses for the chosen grade and subject", () => {
     expect(outline(shelves(progress(...all), { subject: null, grade: [3, 3] }))).toEqual([["math", ["divide"]]]);
     expect(outline(shelves(progress(...all), { subject: "english", grade: null }))).toEqual([["english", ["english"]]]);
@@ -65,6 +71,17 @@ describe("readFilter", () => {
   it("reads a range and ignores reversed, malformed or unavailable endpoints", () => {
     expect(read("grade=3-8")).toEqual({ subject: null, grade: [3, 8] });
     for (const grade of ["8-3", "3-", "1-5", "2-3-7", "08"]) expect(read("grade=" + grade).grade).toBeNull();
+  });
+
+  it("falls back to the learner's own grade when the address names none the list can show", () => {
+    const mine = (search: string, grade: number) => readFilter(all, new URLSearchParams(search), grade);
+    expect(mine("", 2)).toEqual({ subject: null, grade: [2, 2] });
+    expect(mine("subject=math", 8)).toEqual({ subject: "math", grade: [8, 8] });
+    expect(mine("grade=7", 2)).toEqual({ subject: null, grade: [7, 7] });
+    expect(mine("grade=5", 2)).toEqual({ subject: null, grade: [2, 2] });
+    // No course of the subject, or of the list, is for it: every grade shows.
+    expect(mine("subject=english", 8)).toEqual({ subject: "english", grade: null });
+    expect(mine("", 5)).toEqual({ subject: null, grade: null });
   });
 
   it("drops a subject the list does not have and a grade no course of the subject is for", () => {

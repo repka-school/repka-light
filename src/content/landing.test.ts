@@ -52,12 +52,17 @@ describe("start", () => {
 
   it("continues the unfinished course practised last", () => {
     const saved = results(["a/1", "first", "2026-01-01T10:00:00.000Z"], ["b/1", "wrong", "2026-01-02T10:00:00.000Z"]);
-    expect(start([a, b], saved)).toEqual({ kind: "continue", course: b });
+    expect(start([a, b], saved)).toEqual({ kind: "continue", course: b, lesson: null });
+  });
+
+  it("names the next lesson of that course when the course lists its lessons", () => {
+    const listed = { ...a, path: [{ lesson: "one", questions: 1 }, { lesson: "two", questions: 1 }] };
+    expect(start([listed, b], results(["a/1", "first", "2026-01-01T10:00:00.000Z"]))).toEqual({ kind: "continue", course: listed, lesson: "two" });
   });
 
   it("skips a finished course", () => {
     const saved = results(["a/1", "second", "2026-01-01T10:00:00.000Z"], ["b/1", "first", "2026-01-02T10:00:00.000Z"]);
-    expect(start([a, b], saved)).toEqual({ kind: "continue", course: a });
+    expect(start([a, b], saved)).toEqual({ kind: "continue", course: a, lesson: null });
   });
 
   it("leads to the course list once the only course is finished", () => {

@@ -3,7 +3,7 @@
 // already saved in a browser, read by the page as it loads.
 import type { QuestionCard } from "../src/content/types";
 import { standingOf } from "../src/store/xp";
-import { amount, coursePath, expect, expectNumber, feedback, goToCard, heading, inCourse, isQuestion, openLesson, passLesson, questionsOf, solve, STORAGE_KEY, stored, test, xpOf } from "./support";
+import { amount, coursePath, expect, expectNumber, feedback, goToCard, heading, inCourse, isQuestion, lessonPath, openLesson, passLesson, questionsOf, solve, STORAGE_KEY, stored, test, xpOf } from "./support";
 
 test("the index page leads into the courses, and back into a started one", async ({ page, site, baseURL }) => {
   const only = site.index.courses.length === 1;
@@ -23,8 +23,9 @@ test("the index page leads into the courses, and back into a started one", async
   await page.locator("#brand").click();
   await expect(page.locator("#landing-start")).toHaveText("Продолжить");
   await expect(page.locator(".landing-line")).toHaveText(`Начатый курс: «${site.course.title}»`);
+  // «Продолжить» leads straight into the lesson that is not finished yet.
   await page.locator("#landing-start").click();
-  await expect(page).toHaveURL(`${baseURL}${coursePath(site)}`);
+  await expect(page).toHaveURL(`${baseURL}${lessonPath(site, lesson)}`);
 });
 
 test("the course list and the course count what is answered", async ({ page, site }) => {
@@ -32,8 +33,11 @@ test("the course list and the course count what is answered", async ({ page, sit
   const questions = questionsOf(lesson);
   const total = site.index.courses[0].questions.length;
   await page.goto("courses");
-  const card = page.locator(`[data-course="${site.course.slug}"]`);
+  // A started course gets a row on top and keeps its card on the shelf.
+  const row = page.locator(`.started-row[data-course="${site.course.slug}"]`);
+  const card = page.locator(`.catalog-card[data-course="${site.course.slug}"]`);
   await expect(card).not.toHaveClass(/is-started/);
+  await expect(row).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Начатые курсы" })).toHaveCount(0);
 
   await openLesson(page, site, lesson);
@@ -42,15 +46,20 @@ test("the course list and the course count what is answered", async ({ page, sit
   await page.locator("#nav-courses").click();
   await expect(page.getByRole("heading", { name: "Начатые курсы" })).toBeVisible();
   await expect(card).toHaveClass(/is-started/);
-  await expect(card.getByRole("progressbar")).toHaveAttribute("aria-valuetext", new RegExp(`^${questions.length} из ${total} .* · ${questions.length - 1} с первого раза$`));
-  await card.getByRole("link", { name: /^Продолжить/ }).click();
+  const counted = new RegExp(`^${questions.length} из ${total} .* · ${questions.length - 1} с первого раза$`);
+  for (const place of [row, card]) {
+    await expect(place.getByRole("progressbar")).toHaveAttribute("aria-valuetext", counted);
+    // The lesson is not finished while one task took two tries, so «Продолжить» leads back into it.
+    await expect(place.getByRole("link", { name: /^Продолжить/ })).toHaveAttribute("href", new RegExp(`/${lessonPath(site, lesson)}$`));
+  }
+  await row.getByRole("link", { name: site.course.title, exact: true }).click();
 
-  // In the course: the lesson is not finished while one task took two tries, and it stays the next thing to do.
+  // In the course it stays the next thing to do.
   await expect(heading(page)).toHaveText(site.course.title);
   await expect(page.locator(".course-next-title")).toHaveText("Твой прогресс");
-  const row = page.locator(`[data-lesson="${lesson.slug}"]`);
-  await expect(row).toHaveClass(/is-partial/);
-  await expect(row.getByRole("progressbar")).toHaveAttribute("aria-valuetext", `${questions.length} из ${questions.length}`);
+  const outline = page.locator(`[data-lesson="${lesson.slug}"]`);
+  await expect(outline).toHaveClass(/is-partial/);
+  await expect(outline.getByRole("progressbar")).toHaveAttribute("aria-valuetext", `${questions.length} из ${questions.length}`);
   await expect(page.locator("#course-primary-start")).toContainText(lesson.title);
 });
 

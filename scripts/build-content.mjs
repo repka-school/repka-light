@@ -467,6 +467,11 @@ export function buildContent({ root, out, base = "/", selection, allowEditorialN
         lessons: lessons.length,
         questions: cards.filter((c) => c.kind === "question").map((c) => c.id),
         ...(drills.length ? { drills } : {}),
+        // Each lesson's share of the two lists above, in order: the course list finds the next lesson with it.
+        path: lessons.map((lesson) => {
+          const games = lesson.cards.filter((c) => c.kind === "drill").length;
+          return { lesson: lesson.slug, questions: lesson.cards.filter((c) => c.kind === "question").length, ...(games ? { drills: games } : {}) };
+        }),
       };
     }),
     programs: programs.map(({ slug, title, description, grades, topics }) => ({

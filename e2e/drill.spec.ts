@@ -193,6 +193,8 @@ test("the new arithmetic courses open from the catalog and the mixed game awards
   await page.clock.install({ time: new Date("2026-01-01T00:00:00Z") });
   for (const [title, sample] of [["Сложение", "1 + 1"], ["Вычитание", "2 − 1"], ["Деление", "20 ÷ 2"], ["Сложение и вычитание", "1 + 1"]]) {
     await page.goto("courses");
+    // The arithmetic courses are folded under their pack.
+    await page.locator('.catalog-group[data-group="Арифметика"] summary').click();
     await page.getByRole("link", { name: title, exact: true }).click();
     await page.locator("#course-primary-start").click();
     await expect(page.getByRole("rowheader", { name: sample, exact: true })).toBeVisible();

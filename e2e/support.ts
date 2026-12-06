@@ -12,6 +12,18 @@ export const STORAGE_KEY = "repka-light.v1";
 export type Site = { index: CourseIndex; course: Course; lessons: Lesson[] };
 
 export const test = base.extend<object, { site: Site }>({
+  // The tests play the recorded clips; nobody needs to hear them. Every clip
+  // is muted before it starts, in Chromium and WebKit alike.
+  context: async ({ context }, use) => {
+    await context.addInitScript(() => {
+      const play = HTMLMediaElement.prototype.play;
+      HTMLMediaElement.prototype.play = function (this: HTMLMediaElement) {
+        this.muted = true;
+        return play.call(this);
+      };
+    });
+    await use(context);
+  },
   site: [
     async ({ playwright }, use, info) => {
       const api = await playwright.request.newContext({ baseURL: info.project.use.baseURL });

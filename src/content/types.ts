@@ -124,7 +124,12 @@ export type CourseSummary = {
   questions: string[];
   /** Ids of repeatable games whose best score counts towards progress. */
   drills?: string[];
+  /** The lessons in order, so the course list can lead straight into the next one. */
+  path?: LessonStep[];
 };
+
+/** A lesson of a course summary: its slug, and how many of the course's `questions` and `drills`, taken in order, are its own. */
+export type LessonStep = { lesson: string; questions: number; drills?: number };
 
 /** A part of the subject a program's topics belong to, «Алгебра» or «Геометрия», and the built-in drawing it is told by. */
 export type ProgramSection = { slug: string; title: string; picture?: string };

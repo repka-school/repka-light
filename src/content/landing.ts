@@ -18,15 +18,15 @@ export function reach(courses: CourseSummary[]): Reach | null {
 
 /**
  * Where the main button leads: back into the course practised last that is
- * not finished yet; into the only course, when nothing is started; otherwise
- * to the course list.
+ * not finished yet, at its next lesson when the course lists its lessons;
+ * into the only course, when nothing is started; otherwise to the course list.
  */
-export type Start = { kind: "continue"; course: CourseSummary } | { kind: "open"; course: CourseSummary } | { kind: "choose" };
+export type Start = { kind: "continue"; course: CourseSummary; lesson: string | null } | { kind: "open"; course: CourseSummary } | { kind: "choose" };
 
 export function start(courses: CourseSummary[], saved: Practice): Start {
   const { started, others } = splitCourses(courses, saved);
   const current = started.find((progress) => !progress.finished);
-  if (current) return { kind: "continue", course: current.course };
+  if (current) return { kind: "continue", course: current.course, lesson: current.next };
   if (courses.length === 1 && others.length === 1) return { kind: "open", course: others[0].course };
   return { kind: "choose" };
 }

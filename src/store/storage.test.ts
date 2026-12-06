@@ -34,6 +34,15 @@ describe("parse", () => {
     expect(withProfile(saved, { name: "Петя" }).profile.id).toBe(id);
   });
 
+  it("keeps the learner's grade when it is a school grade, and forgets it when asked", () => {
+    expect(sanitize({ version: 2, profile: { grade: 8 }, courses: {} }).profile.grade).toBe(8);
+    for (const grade of [0, 12, 2.5, "8", null]) expect(sanitize({ version: 2, profile: { grade }, courses: {} }).profile).not.toHaveProperty("grade");
+    const saved = withProfile(empty(), { grade: 2 });
+    expect(parse(written(saved)).profile.grade).toBe(2);
+    expect(withoutResults(saved).profile.grade).toBe(2);
+    expect(withProfile(saved, { grade: undefined }).profile).not.toHaveProperty("grade");
+  });
+
   it("round-trips what it wrote", () => {
     const saved = withPractice(withResult(withProfile(empty(), { name: "Петя", avatar: "kitten", frame: "stars" }), "p/l/t", result("second", [3])), "p/l/t", "2026-01-01T00:00:00.000Z");
     expect(parse(written(saved))).toEqual(saved);

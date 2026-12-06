@@ -2,7 +2,7 @@
 // the learner's profile, the result of each task they have finished, when
 // they last practised each course, the experience those tasks gave, the
 // answers of each lesson pass they are in the middle of, and their homestead.
-// Opted-in learners share new XP awards with the leaderboard. Published
+// Learners share new XP awards with the leaderboard unless they opt out. Published
 // analytics use a separate random profile id (src/analytics.ts).
 //
 // In the page the state is plain objects keyed by full ids (`Saved`). It is
@@ -21,6 +21,8 @@ import { UUID_PATTERN } from "./uuid";
 /** The key stays as it is; the shape of what is under it is `Stored["version"]`. */
 export const STORAGE_KEY = __PREVIEW_LEVEL__ ? `repka-light.v1.preview-${__PREVIEW_LEVEL__}` : "repka-light.v1";
 export const NAME_MAX = 32;
+/** The school grades a learner can choose from. */
+export const GRADE_MAX = 11;
 
 /** How a task ended: right on the first try, right on the second, or wrong on both. */
 export type Outcome = "first" | "second" | "wrong";
@@ -38,6 +40,8 @@ export type Profile = {
   frame: string;
   /** A random UUIDv7 that names the learner in lesson events, made with the first of them. It travels with a backup and survives a reset. */
   id?: string;
+  /** The school grade the learner chose in the course list, which offers them its courses first. It stays in this browser and in a backup. */
+  grade?: number;
 };
 
 /** One card's answers in a lesson pass: a wrong first try, the set that settled it, and what was seen and opened. */
@@ -59,7 +63,7 @@ export type SavedEntry = {
 export type SavedRun = { cards: string; index: number; phase: "solving" | "summary"; entries: SavedEntry[] };
 
 export type Saved = {
-  /** Browser-only leaderboard identity and unsent awards, excluded from backup files. */
+  /** Browser-only leaderboard identity and unsent awards, or the choice not to take part; excluded from backup files. */
   board?: Membership;
   practiceDays?: PracticeDays;
   profile: Profile;
@@ -133,11 +137,12 @@ export function cleanName(name: string): string {
 function cleanProfile(raw: unknown): Profile {
   const profile = { ...emptyProfile };
   if (!isRecord(raw)) return profile;
-  const { name, avatar, frame, id } = raw as Partial<Profile>;
+  const { name, avatar, frame, id, grade } = raw as Partial<Profile>;
   if (typeof name === "string") profile.name = cleanName(name);
   if (typeof avatar === "string" && avatarIds.includes(avatar)) profile.avatar = avatar;
   if (typeof frame === "string" && frameIds.includes(frame)) profile.frame = frame;
   if (typeof id === "string" && UUID_PATTERN.test(id)) profile.id = id;
+  if (Number.isInteger(grade) && grade! >= 1 && grade! <= GRADE_MAX) profile.grade = grade;
   return profile;
 }
 

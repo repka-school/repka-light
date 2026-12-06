@@ -4,7 +4,7 @@ import { drillPaidOn, parse, STORAGE_KEY, toStored, withoutResults, withDailyXp,
 import { levelStart, standingOf, totalXp } from "./xp";
 import { withWriteLock } from "./writeLock";
 import { readProgressFile, writeProgressFile } from "./progressFile";
-import { boardApi, memberOf, queueGain, withPictureChange, type Membership } from "./leaderboard";
+import { boardApi, boardOf, queueGain, withPictureChange, type Membership } from "./leaderboard";
 import { uuidv7 } from "./uuid";
 
 // One copy of the saved state for the page, written through to its storage.
@@ -200,16 +200,16 @@ export async function saveDrillResult(id: string, score: number, tenths?: number
     gained: (after.xp[id] ?? 0) - (before.xp[id] ?? 0),
   };
 }
-/** Only a durable write may release its awards to the network. */
+/** Only a durable write may release its awards to the network. A learner who left has nothing to release. */
 export function committedBoard() {
-  const member = memberOf(state);
-  if (!memoryOnly && member) return { member, profile: state.profile };
+  const member = boardOf(state);
+  if (!memoryOnly && member && !member.left) return { member, profile: state.profile };
 }
 
 export async function updateMembership(change: (member?: Membership) => Membership | undefined) {
   if (!boardApi) return false;
   return (await commit((saved) => {
-    const current = memberOf(saved);
+    const current = boardOf(saved);
     const board = change(current);
     return board === current ? saved : { ...saved, board };
   }, { durableOnly: true })).persisted;

@@ -188,6 +188,7 @@ function LessonRun({ course, lesson }: { course: Course; lesson: Lesson }) {
       </>
     );
   }
+  const shown = lesson.cards[state.index];
   return (
     <div className="solving-page">
       <SiteHeader />
@@ -206,6 +207,7 @@ function LessonRun({ course, lesson }: { course: Course; lesson: Lesson }) {
           onNext={() => apply({ type: "next" })}
         />
       </main>
+      <SiteFooter task={shown.kind === "question" ? { number: questionNumber(lesson, state.index), id: shown.id } : undefined} />
     </div>
   );
 }

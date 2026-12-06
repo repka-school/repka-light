@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
-import { test, expect, type Page } from "@playwright/test";
+import { type Page } from "@playwright/test";
+import { expect, test } from "./support";
 
 test("each English lesson has its own thumbnail and clicking it opens the lesson", async ({ page }) => {
   await page.goto("course/english-2");

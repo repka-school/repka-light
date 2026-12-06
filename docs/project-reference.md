@@ -104,7 +104,7 @@ The build fails on:
 
 Answers are checked in the browser, so the published files contain them.
 
-- **The course list** files a course under its subject, the first of its `tags.topic` (`math`, `english`), and by the youngest of its `tags.grade`. A course without a topic stands on a shelf «Другое» at the end. The courses of a pack with more than one course are folded under the pack's `title`, so that title is what a visitor reads. A new subject's name goes into `t.subject` in `src/strings.ts`. The layout is in `src/content/catalog.ts`.
+- **The course list** files a course under its subject, the first of its `tags.topic` (`math`, `english`), and by the youngest of its `tags.grade`. A course without a topic stands on a shelf «Другое» at the end. The courses of a pack with more than one course are folded under the pack's `title`, so that title is what a visitor reads. A new subject's name goes into `t.subject` in `src/strings.ts`. The layout is in `src/content/catalog.ts`. Each course in `content/index.json` carries `path`, its lessons in order with their share of the course's questions and games, so the list and the index page can lead straight into the next lesson (`nextLesson` in `src/content/progress.ts`).
 
 - **Questions:** `single`/`multi` options marked `correct`, an optional hint and solution. Formatted answer lines go in `question.html` with bold labels; `answer.picture` is one image showing all the options. Every question image needs `alt` text that a learner could solve from.
 - **Course members:** `other-pack:group:task` uses a question from another listed pack. Draft, voided and retired tasks are skipped.
@@ -125,7 +125,8 @@ Progress is stored in the `localStorage` key `repka-light.v1`, with the format
 in `src/store/storage.ts`. Per course it holds `results` (the best outcome:
 `first`, `second` or `wrong`), `runs` (the latest pass through each lesson,
 restored on reload), `drills` and `drillDays`, and `xp`. Outside the courses it
-holds the profile, `homestead` and `practiceDays`.
+holds the profile, `homestead` and `practiceDays`. The profile also keeps
+`grade`, the school grade chosen in the course list; it is never sent anywhere.
 
 - «Сбросить прогресс» clears results, runs and drills, and keeps XP, homestead and practice days.
 - «Начать огород заново», also in the profile, drops the saved homestead: the starter garden again, what the levels have given in stock, the spent XP free. It also brings a homestead saved before the levels under them.
@@ -193,9 +194,11 @@ place has no caption. All tied winners appear even
 when they exceed 20. A participant below the listed rows sees their own place
 and XP as a last row. Both views use the daily totals of current participants.
 Each row shows the learner's preset avatar
-and frame. On joining, the Worker assigns a nickname from a fixed list plus a
-number and issues a browser-only submission token. The free-text profile name
-stays local. Task and drill improvements enqueue their
+and frame. Every learner takes part unless they choose **Не участвовать** on
+the leaderboard page; the choice is kept in the browser, and **Участвовать**
+undoes it. When a learner's first award is ready to send, the Worker assigns a
+nickname from a fixed list plus a number and issues a browser-only submission
+token. The free-text profile name stays local. Task and drill improvements enqueue their
 positive XP delta together with the local progress write. The browser sends
 awards on save and retries after reconnecting or reopening the site. D1 credits
 each event once, on its receipt date. The Worker caps what a learner can be
@@ -204,7 +207,8 @@ games' rounds in a UTC day, because two of the learner's calendar days can
 overlap one. An award above the cap is cut to what is left of it. An award for a
 card the Worker's build does not know is answered with 409: the browser keeps
 it for 7 days and tries it again on each visit. Backup imports and historic XP
-grants do not submit awards. Leaving removes the learner and their scores.
+grants do not submit awards, and neither does XP earned while opted out. Leaving removes the learner and their scores; taking part again
+starts under a new nickname.
 Hosted boards can show cached scores for up to 60 seconds.
 
 Use `make leaderboard` for the seeded local Worker and database. The test

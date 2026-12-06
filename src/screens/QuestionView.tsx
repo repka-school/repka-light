@@ -11,7 +11,6 @@ import { RichBody } from "@/ui/components/RichBody";
 import { Button } from "@/ui/components/ui/button";
 import { Dialog, DialogTrigger } from "@/ui/components/ui/dialog";
 import { Progress } from "@/ui/components/ui/progress";
-import { SiteFooter } from "@/components/Chrome";
 import { QuestionNavigator } from "@/components/QuestionNavigator";
 import { BirdhouseNotice } from "@/components/BirdhouseNotice";
 import { XpTag } from "@/components/XpTag";
@@ -99,7 +98,6 @@ export function QuestionView({ lesson, state, coursePath, courseTitle, gained, o
               </Button>
             </div>
             <div className="solving-rest" ref={layout.rest} aria-hidden="true" />
-            <SiteFooter task={card.kind === "question" ? { number: questionNumber(lesson, state.index), id: card.id } : undefined} />
           </div>
         </div>
         <QuestionNavigator lesson={lesson} state={state} wide={layout.wide} onGoTo={chooseNumber} />

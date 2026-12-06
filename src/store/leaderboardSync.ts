@@ -1,21 +1,23 @@
-import { boardApi } from "./leaderboard";
+import { boardApi, leftBoard } from "./leaderboard";
 import { committedBoard, subscribe, updateMembership } from "./store";
 import type { Pictured } from "@/ui/pictures/Picture";
 
 const options = { credentials: "omit", redirect: "error", referrerPolicy: "no-referrer" } as const;
 
-export async function joinBoard() {
-  const response = await fetch(boardApi + "/join", { ...options, method: "POST" });
-  if (!response.ok) throw new Error("join");
-  const { token, nickname } = await response.json();
-  if (typeof token !== "string" || typeof nickname !== "string") throw new Error("membership");
-  if (!await updateMembership((current) => current ?? { api: boardApi, token, nickname, pending: [], pictureVersion: 1, picturePending: true })) throw new Error("storage");
+const forget = (token: string) => fetch(boardApi + "/leave", { ...options, method: "POST", headers: { Authorization: "Bearer " + token } });
+
+/** Stops taking part: the board forgets the learner, and this browser sends it nothing more. */
+export async function leaveBoard(token: string) {
+  if (token) {
+    const response = await forget(token);
+    if (!response.ok && response.status !== 401) throw new Error("leave");
+  }
+  if (!await updateMembership(leftBoard)) throw new Error("storage");
 }
 
-export async function leaveBoard(token: string) {
-  const response = await fetch(boardApi + "/leave", { ...options, method: "POST", headers: { Authorization: "Bearer " + token } });
-  if (!response.ok && response.status !== 401) throw new Error("leave");
-  if (!await updateMembership((current) => current?.token === token ? undefined : current)) throw new Error("storage");
+/** Takes part again: the board gives a new name with the next XP. */
+export async function rejoinBoard() {
+  if (!await updateMembership((current) => (current?.left ? undefined : current))) throw new Error("storage");
 }
 
 export async function readBoard(period: string, previous: boolean, signal: AbortSignal): Promise<{ entries: (Pictured & { nickname: string; xp: number; place: number })[]; start: string; day: string }> {
@@ -49,6 +51,19 @@ export function startBoardSync() {
         if (!board) break;
         const { member, profile } = board;
         const award = member.pending.find((a) => !unknown.has(a.event));
+        if (!member.token) {
+          // The board names a learner when their first XP is ready to go.
+          if (!award) break;
+          const joined = await fetch(boardApi + "/join", { ...options, method: "POST", signal: AbortSignal.timeout(15000) });
+          if (!joined.ok) throw new Error("retry");
+          const { token, nickname } = await joined.json();
+          if (typeof token !== "string" || !token || typeof nickname !== "string") throw new Error("retry");
+          const saved = await updateMembership((current) => (current && !current.left && !current.token ? { ...current, token, nickname } : current));
+          // Another tab was named first, or the learner left meanwhile: this name is not needed.
+          if (committedBoard()?.member.token !== token) void forget(token).catch(() => undefined);
+          if (!saved) break;
+          continue;
+        }
         if (!award && (!member.picturePending || unknownPicture === member.pictureVersion)) break;
         const body = award ? { event: award.event, card: award.card, xp: award.xp }
           : { avatar: profile.avatar, frame: profile.frame, version: member.pictureVersion };

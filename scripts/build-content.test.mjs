@@ -501,7 +501,7 @@ describe("a pack", () => {
 
   it("builds the course index with each course's lessons and questions", () => {
     const index = buildContent({ root: fixture(), out: temp() });
-    expect(index).toEqual({ courses: [{ slug: "demo", title: "Demo", description: "", cover: null, grades: [], lessons: 1, questions: ["demo/a/one"] }], programs: [] });
+    expect(index).toEqual({ courses: [{ slug: "demo", title: "Demo", description: "", cover: null, grades: [], lessons: 1, questions: ["demo/a/one"], path: [{ lesson: "l", questions: 1 }] }], programs: [] });
   });
 
   it("files a course under the first of its topics, and a pack of several courses as a group under its title", () => {

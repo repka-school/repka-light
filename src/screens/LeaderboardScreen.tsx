@@ -3,8 +3,8 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Page } from "@/components/Chrome";
 import { PageHeading } from "@/ui/components/PageHeading";
 import { pageTitle } from "@/content/head";
-import { memberOf } from "@/store/leaderboard";
-import { joinBoard, leaveBoard, readBoard, readStanding } from "@/store/leaderboardSync";
+import { boardOf, memberOf } from "@/store/leaderboard";
+import { leaveBoard, readBoard, readStanding, rejoinBoard } from "@/store/leaderboardSync";
 import { useSaved } from "@/store/store";
 import { t } from "@/strings";
 import { Button } from "@/ui/components/ui/button";
@@ -28,6 +28,8 @@ function Place({ place }: { place: number }) {
 export default function LeaderboardScreen() {
   const saved = useSaved();
   const member = memberOf(saved);
+  const left = boardOf(saved)?.left;
+  const queued = boardOf(saved)?.pending.length;
   const token = member?.token;
   const nickname = member?.nickname;
   const [period, setPeriod] = useState<typeof periods[number]>("day");
@@ -66,8 +68,8 @@ export default function LeaderboardScreen() {
     setChanging(true);
     setMembershipError(false);
     try {
-      if (member) await leaveBoard(member.token);
-      else await joinBoard();
+      if (left) await rejoinBoard();
+      else await leaveBoard(member?.token ?? "");
     } catch { setMembershipError(true); }
     finally { setChanging(false); }
   }
@@ -107,10 +109,10 @@ export default function LeaderboardScreen() {
               </div><strong>{entry.xp} XP</strong>
             </li>)}</ol>}
         <div className="settings-row">
-          <p className="settings-row-text">{member ? labels.joined(member.nickname) : labels.invite}</p>
-          <Button type="button" variant="outline" onClick={toggleMembership} disabled={changing}>{member ? labels.leave : labels.join}</Button>
+          <p className="settings-row-text">{left ? labels.left : member ? labels.joined(member.nickname) : labels.invite}</p>
+          <Button type="button" variant="outline" onClick={toggleMembership} disabled={changing}>{left ? labels.join : member ? labels.leave : labels.decline}</Button>
         </div>
-        {member && member.pending.length > 0 && <p className="field-hint" role="status">{labels.pending}</p>}
+        {!!queued && <p className="field-hint" role="status">{labels.pending}</p>}
         {membershipError && <p role="alert">{labels.changeFailed}</p>}
       </section>
     </Page>

@@ -1,6 +1,6 @@
 // How the course list is laid out: by subject, narrowed to a grade, with the
-// courses of one pack folded under the pack's title. Keys only; the screen
-// turns them into words.
+// courses of one pack folded under the pack's title. Every course stands on
+// its shelf, started or not. Keys only; the screen turns them into words.
 import type { CourseProgress } from "./progress";
 import type { CourseSummary } from "./types";
 
@@ -42,8 +42,10 @@ export function inFilter(course: Pick<CourseSummary, "subject" | "grades">, { su
 /**
  * The filter a page address asks for, with what the list cannot show dropped:
  * an unknown subject, and a grade no course of the chosen subject is for.
+ * When the address names no grade the list can show, the learner's own grade
+ * (`mine`) stands in, if the subject has a course for it.
  */
-export function readFilter(courses: Pick<CourseSummary, "subject" | "grades">[], params: URLSearchParams): CatalogFilter {
+export function readFilter(courses: Pick<CourseSummary, "subject" | "grades">[], params: URLSearchParams, mine: number | null = null): CatalogFilter {
   const askedSubject = params.get("subject");
   const subject = askedSubject !== null && subjectsOf(courses).includes(askedSubject) ? askedSubject : null;
   // Existing grade=8 links select both endpoints. A range uses grade=7-9.
@@ -56,7 +58,7 @@ export function readFilter(courses: Pick<CourseSummary, "subject" | "grades">[],
       return { subject, grade: [Number(min), Number(max)] };
     }
   }
-  return { subject, grade: null };
+  return { subject, grade: mine !== null && grades.includes(String(mine)) ? [mine, mine] : null };
 }
 
 /**

@@ -81,10 +81,12 @@ test("new XP survives a lost acknowledgement and appears once in all three ranki
   await expect(page.getByRole("link", { name: "Огород", exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Рейтинг", exact: true }).click();
   await expect(page.getByText("Ромашка", { exact: true })).toBeVisible();
+  // A learner takes part without asking: the board names them with their first XP.
+  await expect(page.getByRole("button", { name: "Не участвовать", exact: true })).toBeVisible();
+  await expect(page.locator(".site-footer")).toContainText("отправляются в рейтинг");
+  let joins = 0;
+  page.on("request", (req) => { if (req.url().endsWith("/join") && req.method() === "POST") joins++; });
   const pictureSent = page.waitForRequest((req) => req.url().endsWith("/picture") && req.method() === "POST");
-  await page.getByRole("button", { name: "Участвовать", exact: true }).click();
-  expect((await pictureSent).postDataJSON()).toEqual({ avatar: "kitten", frame: "sea", version: 1 });
-  await expect(page.getByRole("button", { name: "Выйти из рейтинга" })).toBeVisible();
 
   const { lesson, index, card } = findCard(site, isQuestion);
   if (!isQuestion(card)) throw new Error("expected a question");
@@ -108,11 +110,15 @@ test("new XP survives a lost acknowledgement and appears once in all three ranki
   await context.setOffline(true);
   await answer(page, rightLetters(card));
   expect(submitted).toBe(0);
+  expect(joins).toBe(0);
   await context.setOffline(false);
   await expect.poll(() => submitted).toBe(1);
+  expect(joins).toBe(1);
   // A new document retries its durable queue even without another XP gain.
   await page.goto("leaderboard");
   await expect.poll(() => submitted).toBe(2);
+  expect((await pictureSent).postDataJSON()).toEqual({ avatar: "kitten", frame: "sea", version: 1 });
+  expect(joins).toBe(1);
   for (const period of ["День", "Неделя", "Месяц"]) {
     await page.getByRole("button", { name: period, exact: true }).click();
     await expect(page.locator(".board-self strong")).toHaveText(xpOf(card, "first") + " XP");
@@ -201,10 +207,45 @@ test("the Worker checks the site origin, token and per-card XP limit", async ({ 
   }
 });
 
+test("a learner who declines sends nothing, and takes part again with the next XP", async ({ page, site }) => {
+  const calls: string[] = [];
+  page.on("request", (req) => { if (req.method() === "POST" && req.url().startsWith("http://127.0.0.1:8787/")) calls.push(new URL(req.url()).pathname); });
+  await page.goto("leaderboard");
+  await page.getByRole("button", { name: "Не участвовать", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Участвовать", exact: true })).toBeVisible();
+  await expect(page.locator(".site-footer")).toContainText("только в этом браузере");
+  const first = findCard(site, isQuestion);
+  const second = findCard(site, (card) => isQuestion(card) && card.id !== first.card.id && xpOf(card, "first") > 0);
+  if (!isQuestion(first.card) || !isQuestion(second.card)) throw new Error("expected two questions");
+  await openLesson(page, site, first.lesson);
+  await goToCard(page, first.lesson, first.index);
+  await answer(page, rightLetters(first.card));
+  // The choice outlives the visit, and the XP earned under it is never sent.
+  await page.goto("leaderboard");
+  await expect(page.getByRole("button", { name: "Участвовать", exact: true })).toBeVisible();
+  await expect(page.locator(".board-self")).toHaveCount(0);
+  expect(calls).toEqual([]);
+  await page.getByRole("button", { name: "Участвовать", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Не участвовать", exact: true })).toBeVisible();
+  expect(calls).toEqual([]);
+  try {
+    const sent = page.waitForResponse((response) => response.url().endsWith("/award") && response.status() === 204);
+    await openLesson(page, site, second.lesson);
+    await goToCard(page, second.lesson, second.index);
+    await answer(page, rightLetters(second.card));
+    await sent;
+    expect(calls.slice(0, 2)).toEqual(["/join", "/award"]);
+    await page.goto("leaderboard");
+    await expect(page.locator(".board-self strong")).toHaveText(xpOf(second.card, "first") + " XP");
+  } finally {
+    await page.goto("leaderboard");
+    await page.getByRole("button", { name: "Выйти из рейтинга" }).click();
+    await expect(page.getByRole("button", { name: "Участвовать", exact: true })).toBeVisible();
+  }
+});
+
 test("a member below the listed rows sees their own place, and an award for an unknown card waits", async ({ page, site }) => {
   await page.goto("leaderboard");
-  await page.getByRole("button", { name: "Участвовать", exact: true }).click();
-  await expect(page.getByRole("button", { name: "Выйти из рейтинга" })).toBeVisible();
   try {
     const { lesson, index, card } = findCard(site, isQuestion);
     if (!isQuestion(card)) throw new Error("expected a question");

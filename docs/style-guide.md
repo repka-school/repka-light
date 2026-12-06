@@ -67,7 +67,7 @@ never write a hex value in `app.css`.
 | `--background`, `--card` | The page; anything raised from it |
 | `--foreground`, `--card-foreground` | Text |
 | `--muted-foreground` | Secondary text: leads, meta, hints |
-| `--primary` | Links, the filled button, the active step, a started course's border |
+| `--primary` | Links, the filled button, the active step |
 | `--accent` | Soft green panels: «Твой прогресс», a perfect lesson's result |
 | `--accent-warm` | Focus outlines, warm highlights in cover backgrounds |
 | `--muted` | Chips and quiet fills |
@@ -140,15 +140,35 @@ on the tag says the same as the colour.
 
 ## The course list
 
-- **Shelves.** The courses not yet started stand on a shelf per subject, each
-  headed by an `h2` with the subject's name. The heading is left out when
-  there is one shelf and nothing started above it.
-- The catalog filters sit between the started courses and the shelves. Subject chips select the available grades. A compact two-handle slider shares the subject row where it fits, spans those grades and shows the selected interval beside the track. Both handles can meet to select one grade. A filter appears when there is more than one choice. The address keeps the subject and grades, for example `?subject=math&grade=7-9` or `?grade=8`.
+- **The order of the page**: the filters, the learner's started courses, the
+  finished ones folded, then the shelves.
+- **The filters** (`.catalog-filters`) stand above everything. Subject chips
+  are links; the grade is one select drawn as a chip, «Все классы» first. The
+  chosen subject sets the grades on offer, and a filter appears only when
+  there is more than one choice. The address keeps both, for example
+  `?subject=math&grade=8`; a shared `?grade=7-9` shows as a choice of its own.
+  The grade chosen in the select is remembered as the learner's own and
+  narrows the list on the next visit; «Все классы» forgets it. The subject
+  narrows the started courses too; the grade narrows only the shelves, so a
+  started course never drops out of sight.
+- **Started courses** (`.started-row`) are rows, not cards: a 64px cover, the
+  title, the progress bar and «Продолжить», which leads into the next lesson
+  not finished. The latest row carries the page's one filled button. Three
+  rows show; «Показать все начатые · N» opens the rest. Finished courses are
+  folded under them as «Пройденные курсы». On a phone the cover and title
+  share the first line and the progress and a smaller button the second.
+- **Shelves.** Every course stands on a shelf per subject, started or not,
+  each headed by an `h2` with the subject's name. The heading is left out
+  when there is one shelf and no started course above it. A started course's
+  card shows its progress and «Продолжить» as an outlined button.
 - **A group** (`.catalog-group`) is a card that opens into the course cards
   of one pack: the covers of up to four of them as a 2×2 mosaic (left out on
   a phone), the pack's title in the course-title size, the count and grades
-  as a meta chip, and the courses' titles in `--muted-foreground`. Opened,
-  its cards stand on `--muted`.
+  as a meta chip, «Начато 2 из 6» as a second one once some are started, and
+  the courses' titles in `--muted-foreground`. Opened, its cards stand on
+  `--muted`. A group is open by itself under a chosen grade. What the learner
+  opens or closes is kept with the page's place in history, so Back from a
+  course shows the list as it was left.
 - **The index page** names the subjects under the counts, each a link to
   the list narrowed to it, when there is more than one.
 
