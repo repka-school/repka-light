@@ -15,11 +15,11 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
+# The site is published by a second job. Asked for in the same job, the
+# artifact was at times not listed yet a moment after its upload, and the
+# deployment failed.
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -71,6 +71,13 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
