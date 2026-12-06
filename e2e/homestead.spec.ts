@@ -299,10 +299,14 @@ test("both illustrated pets swing diagonal leg pairs and sit for reduced motion"
     if (reduced.matches) reduced.addEventListener("change", () => heard(), { once: true });
     else heard();
   }));
-  await page.clock.runFor(6500);
 
   for (const kind of ["cat", "dog"]) {
     const pet = page.locator(`.roaming-pet[data-pet="${kind}"]`);
+    // Each pet sets off after its own wait and sits again at the end of its walk, so the
+    // clock moves in short steps until this one is on its way, rather than by a fixed time
+    // that may land just after the walk is over.
+    for (let ms = 0; ms < 15000 && !(await pet.getAttribute("data-walking")); ms += 250) await page.clock.runFor(250);
+    await expect(pet).toHaveAttribute("data-walking", "true");
     await expect(pet.locator(".p-leg")).toHaveCount(4);
     const angles = await pet.locator(".p-leg").evaluateAll((legs) => {
       const animations = legs.map((leg) => leg.getAnimations()[0]);

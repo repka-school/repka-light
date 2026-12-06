@@ -20,6 +20,7 @@ const LessonScreen = lazy(() => import("@/screens/LessonScreen"));
 const EventsScreen = lazy(() => import("@/screens/EventsScreen"));
 const LeaderboardScreen = lazy(() => import("@/screens/LeaderboardScreen"));
 const ProfileScreen = lazy(() => import("@/screens/ProfileScreen"));
+const AboutScreen = lazy(() => import("@/screens/AboutScreen"));
 const ProgramScreen = lazy(() => import("@/screens/ProgramScreen"));
 const ProgramsScreen = lazy(() => import("@/screens/ProgramsScreen"));
 
@@ -55,6 +56,7 @@ const app = (
             <Route path="/events" element={<EventsScreen />} />
             {boardApi && <Route path="/leaderboard" element={<LeaderboardScreen />} />}
             <Route path="/profile" element={<ProfileScreen />} />
+            <Route path="/about" element={<AboutScreen />} />
           </Route>
           <Route
             path="/homestead"

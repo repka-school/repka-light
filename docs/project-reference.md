@@ -35,7 +35,7 @@
 | `docs/style-guide.md` | Type, colours, components, copy. |
 
 Routes: `/`, `/courses`, `/course/<course>`, `/course/<course>/lesson/<lesson>`,
-`/programs`, `/program/<program>`, `/profile`, `/events`, `/homestead`, and `/leaderboard` when enabled. Each one is
+`/programs`, `/program/<program>`, `/profile`, `/events`, `/about`, `/homestead`, and `/leaderboard` when enabled. Each one is
 written as a `.html` copy so it opens with status 200 on a static host. To add
 a fixed route, add it to `scripts/route-pages.mjs` and name it in
 `src/content/head.ts`.
@@ -244,7 +244,7 @@ knows each new card before the site can send it. Without
 `.github/workflows/pages.yml` runs the unit tests and builds and publishes
 `dist/` on every push to `main`. The build checks a 39 KiB gzip budget for
 the homestead. Analytics (ids in `vite.config.ts`) are added only when
-`ANALYTICS=1` is set, which the workflow does. Keep `footerAnalytics` in
+`ANALYTICS=1` is set, which the workflow does. Keep `about.analytics` in
 `src/strings.ts` true to the services in use. The workflow also gives the
 build the site's host as `SITE_ORIGIN` and checks that the pages name their
 addresses and that the sitemap is there (see
@@ -260,5 +260,9 @@ reset. Tag Manager sends them on only if the container has a Custom Event
 trigger and a GA4 event tag for them; the tag gives `learner_id` both as
 GA4's `user_id` and as a parameter.
 
-«Сообщить об ошибке» in the footer opens a new GitHub issue filled in with
-the page and, on a task, its number and id (`src/report.ts`).
+The footer of every screen, a lesson's included, is two links. «Сообщить об
+ошибке» opens a new GitHub issue filled in with the page and, on a task, its
+number and id (`src/report.ts`). «Данные и лицензии» (`/about`) says where
+progress is kept, what goes to the leaderboard and the statistics, and the
+licences. A running lesson scrolls as a whole page: its action bar sticks to
+the bottom of the window, and the footer comes after it.

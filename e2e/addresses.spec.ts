@@ -1,7 +1,7 @@
 // The site's addresses, on a host that only has files: every screen opens by
 // its own address under the sub-path and is found there, links stay inside
 // it, and the page asks for nothing outside its origin.
-import { coursePath, expect, heading, lessonPath, test } from "./support";
+import { coursePath, expect, findCard, heading, isQuestion, lessonPath, test } from "./support";
 
 test("every screen opens by its address, and again after a reload", async ({ page, site, baseURL }) => {
   const lesson = site.lessons[0];
@@ -15,6 +15,7 @@ test("every screen opens by its address, and again after a reload", async ({ pag
     ["events", () => expect(heading(page)).toHaveText("События")],
     ["profile", () => expect(heading(page)).toHaveText("Мой профиль")],
     ["homestead", () => expect(heading(page)).toHaveText("Мой огород")],
+    ["about", () => expect(heading(page)).toHaveText("Данные и лицензии")],
   ];
   for (const [address, shows] of screens) {
     const response = await page.goto(address);
@@ -95,8 +96,8 @@ test("the sitemap lists the addresses a search engine may keep", async ({ reques
   const sitemap = await (await request.get("sitemap.xml")).text();
   const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
   const lessons = site.index.courses.reduce((n, course) => n + course.lessons, 0);
-  // The index, the course list, the programs, the homestead, the events, then every program, course and lesson.
-  expect(listed).toHaveLength(5 + site.index.programs.length + site.index.courses.length + lessons);
+  // The index, the course list, the programs, the homestead, the events, «Данные и лицензии», then every program, course and lesson.
+  expect(listed).toHaveLength(6 + site.index.programs.length + site.index.courses.length + lessons);
   expect(listed).toEqual(expect.arrayContaining([baseURL!, `${baseURL}courses`, `${baseURL}${coursePath(site)}`, `${baseURL}${lessonPath(site, site.lessons[0])}`]));
   expect(listed).not.toContain(`${baseURL}profile`);
   for (const address of listed.slice(0, 12)) expect((await request.get(address)).status(), address).toBe(200);
@@ -252,4 +253,25 @@ test("missing or malformed data for a listed lesson can be repaired and retried"
   await expect(heading(page)).toHaveText("Не удалось загрузить страницу.");
   await page.getByRole("button", { name: "Попробовать снова" }).click();
   await expect(page.locator(".lesson-title-line")).toHaveText(lesson.title);
+});
+
+test("the footer leads to «Данные и лицензии», and in a lesson reports the task shown", async ({ page, site }) => {
+  await page.goto("courses");
+  const footer = page.locator(".site-footer");
+  await expect(footer.getByRole("link")).toHaveText(["Данные и лицензии", /Сообщить об ошибке/]);
+  await footer.getByRole("link", { name: "Данные и лицензии" }).click();
+  await expect(heading(page)).toHaveText("Данные и лицензии");
+  await expect(page.getByRole("link", { name: "CC BY-NC-SA 4.0" })).toHaveAttribute("rel", "license");
+
+  const { lesson, index } = findCard(site, isQuestion);
+  await page.goto(lessonPath(site, lesson));
+  for (let i = 0; i < index; i++) await page.locator("#primary-action").click();
+  await expect(page.locator(".question-heading h1")).toBeVisible();
+  const report = page.locator("#report-mistake");
+  await expect.poll(async () => decodeURIComponent((await report.getAttribute("href")) ?? "")).toContain(`(${lesson.cards[index].id})`);
+  // The lesson scrolls as a page: no box inside it has a scroll of its own, and the footer comes after the action bar.
+  expect(await page.locator(".solving-scroll").evaluate((box) => box.scrollHeight - box.clientHeight)).toBe(0);
+  const action = (await page.locator(".solving-action").boundingBox())!;
+  const below = (await page.locator(".site-footer").boundingBox())!;
+  expect(below.y).toBeGreaterThanOrEqual(action.y + action.height - 1);
 });

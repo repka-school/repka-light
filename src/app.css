@@ -88,7 +88,7 @@ main {
   max-width: 1280px;
   margin: 0 auto;
   border-top: 1px solid var(--border);
-  padding: 23px 56px;
+  padding: 8px 56px calc(8px + env(safe-area-inset-bottom));
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
@@ -98,18 +98,37 @@ main {
   font-size: var(--footer-text);
   color: var(--muted-foreground);
 }
-/* The report link keeps its 44px tap height; its text sits in the middle of it. */
+/* Each link keeps its 44px tap height; its text sits in the middle of it. */
 .site-footer > a {
   display: inline-flex;
   align-items: center;
 }
-.footer-license a {
-  color: inherit;
+.site-footer > a:hover {
+  color: var(--primary);
+}
+/* «Данные и лицензии»: short sections of plain text. */
+.about-page {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.about-page h1 {
+  font-size: var(--type-page-title);
+  margin: 0 0 8px;
+}
+.about-page h2 {
+  font-size: var(--type-section-title);
+  margin: 24px 0 6px;
+}
+.about-page p {
+  margin: 0;
+}
+.about-page a {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
-.footer-license a:hover {
-  color: var(--primary);
+.settings-note {
+  margin: 0;
 }
 .eyebrow {
   font-size: var(--type-xs);
@@ -378,29 +397,27 @@ select,
 .explanation .rich-body {
   font-size: var(--type-base);
 }
+/* A running lesson scrolls as a whole page: the card, its action bar, which
+   sticks to the bottom of the window while the card goes on under it, then the
+   footer. No box inside the page has a scroll of its own. */
 .solving-page {
-  height: 100vh;
-  height: 100dvh;
+  flex: 1 0 auto;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
 }
-.solving-page .site-header {
+.solving-page > * {
   flex: none;
 }
 .solving-page > main {
-  flex: 1;
-  min-height: 0;
+  flex: 1 0 auto;
   width: 100%;
   padding: 12px 24px 0;
-  overflow: hidden;
 }
 .solving-shell {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
   gap: 12px 24px;
-  height: 100%;
   max-width: 1200px;
 }
 .solving-shell .question-top {
@@ -420,24 +437,13 @@ select,
 }
 .solving-shell .practice-main {
   min-width: 0;
-  min-height: 0;
   display: flex;
   flex-direction: column;
 }
 .solving-scroll {
-  overflow-anchor: none;
-  flex: 1;
-  min-height: 0;
   display: flex;
   flex-direction: column;
-  overflow-y: auto;
-  overscroll-behavior-y: contain;
-  padding: 3px;
-  scrollbar-gutter: stable;
-}
-/* The stuck action bar meets the scroller's bottom edge, so no card text shows under it. */
-.solving-scroll {
-  padding-bottom: 0;
+  padding: 3px 3px 0;
 }
 .solving-shell .question-card {
   padding: 20px 24px;
@@ -464,17 +470,13 @@ select,
 .solving-scroll > * {
   flex: none;
 }
-.solving-page > .site-footer {
-  flex: none;
-  padding: 10px 24px calc(10px + env(safe-area-inset-bottom));
-}
 .solving-action {
   position: sticky;
   bottom: 0;
   z-index: 1;
   display: flex;
   justify-content: flex-end;
-  padding: 12px 0;
+  padding: 12px 0 calc(12px + env(safe-area-inset-bottom));
   background: var(--background);
 }
 .solving-action[data-stuck] {
@@ -1092,10 +1094,15 @@ select,
     grid-column: 2;
     grid-row: 1 / -1;
   }
+  /* The numbers stay in view while a long card scrolls the page. */
   .solving-shell .practice-rail {
     min-height: 0;
     grid-column: 1;
     grid-row: 2;
+    align-self: start;
+    position: sticky;
+    top: 12px;
+    max-height: calc(100dvh - 24px);
     display: flex;
     flex-direction: column;
   }
@@ -1147,10 +1154,7 @@ select,
     max-width: none;
   }
   .solving-action {
-    padding-block: 8px;
-  }
-  .solving-page > .site-footer {
-    padding: 2px 12px calc(4px + env(safe-area-inset-bottom));
+    padding-block: 8px calc(8px + env(safe-area-inset-bottom));
   }
 }
 .summary-shell {
@@ -1437,7 +1441,7 @@ select,
     padding: 38px 30px 60px;
   }
   .site-footer {
-    padding: 23px 30px;
+    padding-inline: 30px;
   }
 }
 @media (max-width: 700px) {
@@ -1461,8 +1465,7 @@ select,
     margin-bottom: 17px;
   }
   .site-footer {
-    padding: 8px 12px;
-    gap: 0 16px;
+    padding-inline: 20px;
   }
   .question-card {
     padding: 22px 18px;

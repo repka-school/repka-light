@@ -21,8 +21,6 @@ export const t = {
   brand: "репка",
   brandLabel: "Репка — на главную",
   brandNote: "Растём с каждой задачей",
-  footerNote: "Прогресс хранится только в этом браузере.",
-  footerBoardNote: "Прогресс хранится в браузере; XP, аватар и рамка идут в рейтинг под игровым именем (отключается на странице «Рейтинг»).",
   leaderboard: {
     title: pageNames.leaderboard, period: "Период рейтинга", day: "День", week: "Неделя", month: "Месяц",
     current: { day: "Сегодня", week: "Эта неделя", month: "Этот месяц" },
@@ -38,14 +36,29 @@ export const t = {
     joined: (name: string) => `Твоё игровое имя — ${name}. Новые XP идут в рейтинг.`,
     pending: "Есть XP в очереди на отправку.", changeFailed: "Не удалось сохранить участие. Попробуй ещё раз.",
   },
-  footerFileNote: "Прогресс хранится в локальном файле.",
   memoryOnly: "Браузер не может сохранить изменения. Перед выходом или обновлением страницы скачай копию прогресса.",
   fileUnavailable: "Файл прогресса недоступен. Перед выходом или обновлением страницы скачай копию прогресса.",
-  /** Shown only in a build that loads the analytics scripts. */
-  footerAnalytics: "Статистика под случайным номером: Google Analytics, Cloudflare.",
-  footerContent: "Материалы",
-  footerCode: "код",
-  /** The footer's link to a new GitHub issue (src/report.ts). */
+  /** The page «Данные и лицензии» (src/screens/AboutScreen.tsx), linked from every footer. */
+  about: {
+    title: pageNames.about,
+    storageHeading: "Где хранится прогресс",
+    storage: "Прогресс, профиль и огород хранятся только в этом браузере. Чтобы перенести их на другое устройство или не потерять при очистке браузера, скачай файл на странице",
+    storageFile: "Прогресс, профиль и огород сохраняются в локальный файл.",
+    boardHeading: "Рейтинг",
+    board: "Пока ты участвуешь в рейтинге, новые XP, аватар и рамка отправляются в него под игровым именем. Выйти из него можно на странице",
+    /** Shown only in a build that loads the analytics scripts. */
+    analyticsHeading: "Статистика",
+    analytics: "Сайт считает посещения и пройденные уроки под случайным номером профиля, без имени: Google Analytics, Cloudflare.",
+    licenseHeading: "Лицензии",
+    contentLicense: "Задания и иллюстрации",
+    codeLicense: "код",
+    reportHeading: "Нашли ошибку?",
+    report: "Напиши о ней на GitHub: ссылка «Сообщить об ошибке» есть внизу каждой страницы и под каждым заданием.",
+  },
+  /** Under the profile's progress heading: where it is kept. */
+  storageNote: "Прогресс хранится только в этом браузере.",
+  storageFileNote: "Прогресс хранится в локальном файле.",
+  /** The link to a new GitHub issue (src/report.ts), in the footer and under a lesson's card. */
   report: {
     link: "Сообщить об ошибке",
     linkNote: "откроется GitHub",

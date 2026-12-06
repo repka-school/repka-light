@@ -20,7 +20,7 @@ import { SHARE_PICTURE, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, descriptions, l
 import { coursePicture, SITE_PICTURE, SIZE } from "./share-pictures/cards.mjs";
 
 /** The screens with a fixed address (src/main.tsx). */
-const FIXED = ["courses", "programs", "profile", "homestead", "events"];
+const FIXED = ["courses", "programs", "profile", "homestead", "events", "about"];
 /** Screens that hold only the visitor's own data: nothing there for a search engine. */
 const PERSONAL = new Set(["profile"]);
 /** The picture of a shared link when an address has none of its own: the site's (public/share.png). */

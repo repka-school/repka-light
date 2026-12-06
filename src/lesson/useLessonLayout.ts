@@ -1,21 +1,25 @@
 import { useEffect, useRef, useState } from "react";
 
 const RAIL_QUERY = "(min-width: 1280px)";
+/** A verdict scrolled into view keeps this much room above it. */
+const VERDICT_MARGIN = 12;
 
-/** Where the visible card content ends: the action bar's top while it is stuck over the content, else the scroller's bottom. */
-function visibleBottom(visible: DOMRect, action: DOMRect | undefined): number {
-  return action && action.top < visible.bottom && action.bottom > visible.top ? Math.min(visible.bottom, action.top) : visible.bottom;
+/** Where the visible card content ends: the action bar's top while it is stuck over the content, else the window's bottom. */
+function visibleBottom(action: DOMRect | undefined): number {
+  const bottom = window.innerHeight;
+  return action && action.top < bottom && action.bottom > 0 ? Math.min(bottom, action.top) : bottom;
 }
 
 /**
  * The scrolling and layout mechanics of the lesson screen, with no lesson
  * rules: whether the numbers sit in a side rail or a dialog, whether the
- * action bar is stuck to the bottom, and where the content scrolls when the
- * card or its verdict changes.
+ * action bar is stuck to the bottom of the window, and where the page scrolls
+ * when the card or its verdict changes. The page scrolls as a whole: the card,
+ * the action bar under it and then the footer.
  */
 export function useLessonLayout(index: number, verdictKey: string) {
   const content = useRef<HTMLDivElement>(null);
-  // A mark under the card: while it is below the visible content, the action bar is stuck.
+  // A mark under the card: while it is below the window, the action bar is stuck.
   const rest = useRef<HTMLDivElement>(null);
   const action = useRef<HTMLDivElement>(null);
   const [stuck, setStuck] = useState(false);
@@ -34,15 +38,14 @@ export function useLessonLayout(index: number, verdictKey: string) {
   }, [wide]);
 
   useEffect(() => {
-    const box = content.current;
     const mark = rest.current;
-    if (!box || !mark || typeof IntersectionObserver === "undefined") return;
+    if (!mark || typeof IntersectionObserver === "undefined") return;
     const observer = new IntersectionObserver(
       ([entry]) => {
         const below = !!entry.rootBounds && entry.boundingClientRect.top >= entry.rootBounds.bottom;
         setStuck(!entry.isIntersecting && below);
       },
-      { root: box, threshold: 0 },
+      { threshold: 0 },
     );
     observer.observe(mark);
     return () => observer.disconnect();
@@ -53,7 +56,7 @@ export function useLessonLayout(index: number, verdictKey: string) {
   useEffect(() => {
     if (shown.current === index) return;
     shown.current = index;
-    if (content.current) content.current.scrollTop = 0;
+    window.scrollTo(0, 0);
     document.getElementById("screen-title")?.focus({ preventScroll: true });
   }, [index]);
 
@@ -69,9 +72,8 @@ export function useLessonLayout(index: number, verdictKey: string) {
     const box = content.current;
     const verdict = box?.querySelector<HTMLElement>("#task-feedback");
     if (!box || !verdict) return;
-    const visible = box.getBoundingClientRect();
     const top = verdict.getBoundingClientRect().top;
-    if (top < visible.top || top >= visibleBottom(visible, action.current?.getBoundingClientRect())) box.scrollTop += top - visible.top;
+    if (top < 0 || top >= visibleBottom(action.current?.getBoundingClientRect())) window.scrollBy(0, top - VERDICT_MARGIN);
     const focused = document.activeElement;
     if (!focused || focused === document.body || (focused instanceof HTMLButtonElement && focused.disabled)) {
       box.querySelector<HTMLElement>(".answer-fieldset input:not(:disabled), .word-bank button")?.focus({ preventScroll: true });

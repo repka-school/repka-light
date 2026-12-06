@@ -48,6 +48,7 @@ export const pageNames = {
   leaderboard: "Рейтинг по опыту",
   homestead: "Мой огород",
   notFound: "Страница не найдена",
+  about: "Данные и лицензии",
 } as const;
 
 /** A lesson's name in a tab: its own title, then its course's. */
@@ -88,6 +89,7 @@ export const descriptions = {
   leaderboard: "Рейтинг участников Репки по заработанному опыту за день, неделю и месяц.",
   homestead: "Огород Репки: здесь из семечка растёт репка. Для роста нужен опыт, а его дают за решённые задачи.",
   notFound: SITE_DESCRIPTION,
+  about: "Где Репка хранит прогресс, что уходит в рейтинг и статистику, и на каких условиях можно брать задания и код.",
 
   /** A course's own words, then how much there is of it: «… 2 класс · 35 уроков · 195 заданий.» */
   course: (course: { description: string; grades: readonly string[]; lessons: number; questions: number }) =>

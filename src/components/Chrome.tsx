@@ -1,4 +1,4 @@
-import { boardApi, boardOf } from "@/store/leaderboard";
+import { boardApi } from "@/store/leaderboard";
 import type { ReactNode } from "react";
 import { Link, NavLink, useHref, useLocation } from "react-router";
 import { reportUrl, type ReportAbout } from "@/report";
@@ -61,33 +61,19 @@ export function SiteHeader() {
 /** A link with this state changes the page in place, as a filter does, and keeps the scroll. */
 export const KEEP_SCROLL = { keepScroll: true } as const;
 
-// The course content is CC BY-NC-SA 4.0 (courses/LICENSE.md), the code MIT (LICENSE).
-const CONTENT_LICENSE = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru";
-const CODE_LICENSE = "https://github.com/repka-school/repka-light/blob/main/LICENSE";
-
-/** The footer of every screen. On a task, `task` puts its number and id into the report. */
+/** The footer of every screen: what the site keeps and its licences are on a page of their own. On a task, `task` puts its number and id into the report. */
 export function SiteFooter({ task }: { task?: ReportAbout["task"] }) {
   const { pathname, search } = useLocation();
   const page = new URL(useHref({ pathname, search }), window.location.origin).href;
-  const left = boardOf(useSaved())?.left;
   return (
     <footer className="site-footer">
-      <span>{__PROGRESS_URL__ ? t.footerFileNote : boardApi && !left ? t.footerBoardNote : t.footerNote}</span>
+      <Link to="/about" id="footer-about">
+        {t.about.title}
+      </Link>
       <a id="report-mistake" href={reportUrl({ page, task })} target="_blank" rel="noopener">
         {t.report.link}
         <span className="sr-only"> ({t.report.linkNote})</span>
       </a>
-      {__ANALYTICS__ && <span id="footer-analytics">{t.footerAnalytics}</span>}
-      <span className="footer-license">
-        {t.footerContent}:{" "}
-        <a rel="license" href={CONTENT_LICENSE}>
-          CC BY-NC-SA 4.0
-        </a>{" "}
-        · {t.footerCode}:{" "}
-        <a rel="license" href={CODE_LICENSE}>
-          MIT
-        </a>
-      </span>
     </footer>
   );
 }

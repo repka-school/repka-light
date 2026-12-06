@@ -123,6 +123,7 @@ export default function ProfileScreen() {
           <div className="settings-group-head">
             <h2>{t.progressHeading}</h2>
           </div>
+          <p className="muted settings-note" id="storage-note">{__PROGRESS_URL__ ? t.storageFileNote : t.storageNote}</p>
           <div className="settings-list">
             <div className="settings-row">
               <span className="settings-row-text">{played ? t.drill.saved(played) + (saved ? ` ${t.solvedTotal(saved)}` : "") : t.solvedTotal(saved)}</span>
