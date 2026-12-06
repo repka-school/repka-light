@@ -1,3 +1,4 @@
+import { boardApi } from "@/store/leaderboard";
 import type { ReactNode } from "react";
 import { Link, NavLink, useHref, useLocation } from "react-router";
 import { reportUrl, type ReportAbout } from "@/report";
@@ -10,11 +11,13 @@ import { downloadBackup } from "@/ui/lib/downloadBackup";
 import { t } from "@/strings";
 
 // The header, the same on every screen: the brand, which leads to the index
-// page, the tagline, links to the course list and the homestead, the
+// page, the tagline, links to courses and events, the
 // learner's level, and their picture and nickname, which lead to the profile.
 export function SiteHeader() {
   const { profile } = useSaved();
   const memoryOnly = useMemoryOnly();
+  const { pathname } = useLocation();
+  const onEventPage = pathname === "/homestead" || (boardApi && pathname === "/leaderboard");
   const name = profile.name || t.guest;
   return (
     <>
@@ -34,8 +37,8 @@ export function SiteHeader() {
           <NavLink className="header-link" to="/courses" id="nav-courses">
             {t.navCourses}
           </NavLink>
-          <NavLink className="header-link" to="/homestead" id="nav-homestead">
-            {t.navHomestead}
+          <NavLink className="header-link" to="/events" id="nav-events" data-active={onEventPage || undefined}>
+            {t.navEvents}
           </NavLink>
           <LevelBadge />
           <Link className="header-profile" to="/profile" id="nav-profile" aria-label={t.profileLabel(name)}>
@@ -68,7 +71,7 @@ export function SiteFooter({ task }: { task?: ReportAbout["task"] }) {
   const page = new URL(useHref({ pathname, search }), window.location.origin).href;
   return (
     <footer className="site-footer">
-      <span>{__PROGRESS_URL__ ? t.footerFileNote : t.footerNote}</span>
+      <span>{__PROGRESS_URL__ ? t.footerFileNote : boardApi ? t.footerBoardNote : t.footerNote}</span>
       <a id="report-mistake" href={reportUrl({ page, task })} target="_blank" rel="noopener">
         {t.report.link}
         <span className="sr-only"> ({t.report.linkNote})</span>

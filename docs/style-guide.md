@@ -152,6 +152,23 @@ on the tag says the same as the colour.
 - **The index page** names the subjects under the counts, each a link to
   the list narrowed to it, when there is more than one.
 
+## Events
+
+The permanent events share one row of illustrated links. Keep each picture
+and its caption inside the same link. The homestead and leaderboard pictures use
+transparent backgrounds so their silhouettes stay clear at phone sizes.
+
+The [rating illustration](../src/ui/assets/rating-preview.webp) was made with
+built-in ImageGen using this prompt.
+
+> A transparent storybook game event tile for a friendly Russian educational garden game leaderboard. Three oversized round prize medals form one compact arrangement, a central gold medal raised above a silver medal to the left and a bronze medal to the right. Small folded muted green and terracotta ribbons, a simple embossed leaf on each medallion. Warm brown hand-drawn outlines, soft painted highlights, simple chunky shapes, gentle isometric depth, instantly readable at 100 pixels. Wide 3:2 composition, centered with tight consistent padding. No letters, numbers, stage, arena, landscape or background.
+
+The [arena illustration](../src/ui/assets/arena-preview.webp) is saved for a
+future event. It was made with
+built-in ImageGen using this prompt.
+
+> A friendly isometric village arena on a grass tile, with a gold trophy on a small stepped podium and two pennants. Match the homestead icon’s simple storybook shapes, muted greens, terracotta, and warm outlines. Wide 3:2 composition, centered and fully visible, legible at 120 pixels. Transparent background, no lettering or numerals.
+
 ## Programs
 
 A program is a plan of topics, so its pages reuse the course's pieces and

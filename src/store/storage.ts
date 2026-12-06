@@ -2,12 +2,13 @@
 // the learner's profile, the result of each task they have finished, when
 // they last practised each course, the experience those tasks gave, the
 // answers of each lesson pass they are in the middle of, and their homestead.
-// Nothing here leaves the browser but the profile's random id, which the
-// published site sends with its lesson events (src/analytics.ts).
+// Opted-in learners share new XP awards with the leaderboard. Published
+// analytics use a separate random profile id (src/analytics.ts).
 //
 // In the page the state is plain objects keyed by full ids (`Saved`). It is
 // written in a short form (`Stored`): grouped by course, so the course slug
 // is not repeated on every id, with results and passes as short lists.
+import { readMembership, type Membership } from "./leaderboard";
 import { avatarIds, frameIds } from "@/ui/pictures/set";
 import type { QuestionCard } from "@/content/types";
 import { levelOf, ownedOf, type Homestead } from "@/homestead/rules";
@@ -18,7 +19,7 @@ import { DAILY_XP_GOAL, readPracticeDays, type PracticeDays } from "./practiceDa
 import { UUID_PATTERN } from "./uuid";
 
 /** The key stays as it is; the shape of what is under it is `Stored["version"]`. */
-export const STORAGE_KEY = "repka-light.v1";
+export const STORAGE_KEY = __PREVIEW_LEVEL__ ? `repka-light.v1.preview-${__PREVIEW_LEVEL__}` : "repka-light.v1";
 export const NAME_MAX = 32;
 
 /** How a task ended: right on the first try, right on the second, or wrong on both. */
@@ -58,6 +59,8 @@ export type SavedEntry = {
 export type SavedRun = { cards: string; index: number; phase: "solving" | "summary"; entries: SavedEntry[] };
 
 export type Saved = {
+  /** Browser-only leaderboard identity and unsent awards, excluded from backup files. */
+  board?: Membership;
   practiceDays?: PracticeDays;
   profile: Profile;
   /** The best outcome of each finished task, by task id: what progress counts. */
@@ -307,7 +310,10 @@ export function upgradeV1({ results, runs, xp, version: _version, ...rest }: Rec
 /** Whatever was stored, in either shape, made safe to use. */
 export function sanitize(raw: unknown): Saved {
   if (!isRecord(raw)) return empty();
-  return fromStored(raw.version === STORED_VERSION ? raw : upgradeV1(raw));
+  const saved = fromStored(raw.version === STORED_VERSION ? raw : upgradeV1(raw));
+  const board = readMembership(raw.board);
+  if (board) saved.board = board;
+  return saved;
 }
 
 export function parse(text: string | null): Saved {

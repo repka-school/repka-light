@@ -1,4 +1,4 @@
-.PHONY: start local test test-e2e figures share-pictures sync
+.PHONY: start leaderboard local test test-e2e figures share-pictures sync
 
 # CONTENT is the authoring bundle courses/ is exported from. Set it in
 # local.mk (gitignored) or on the command line.
@@ -9,8 +9,12 @@ node_modules: package.json package-lock.json
 	@touch node_modules
 
 # Run the site locally (dev server). Analytics is never added here.
+start leaderboard: export REPKA_PREVIEW_LEVEL := $(value LEVEL)
 start: node_modules
 	env -u ANALYTICS npm run dev
+
+leaderboard: node_modules
+	bash scripts/leaderboard-local.sh
 
 local: export REPKA_LOCAL_COURSE := $(value COURSE)
 local: export REPKA_LOCAL_PROGRESS := $(value PROGRESS)

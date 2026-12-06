@@ -20,6 +20,8 @@ const file = (text: string) => ({ name: "progress.json", mimeType: "application/
 
 test("a nickname and a picture are saved as they change and shown in the header", async ({ page }) => {
   await page.goto("profile");
+  await expect(page.locator("#nickname")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Рейтинг по опыту" })).toHaveCount(0);
   await expect(page.locator("#nav-profile")).toHaveAccessibleName("Гость, профиль");
   await page.locator("#nickname").fill("  Маша   К.  ");
   // Kept as one trimmed line, whatever was typed.

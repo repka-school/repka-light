@@ -21,3 +21,19 @@ make local COURSE=courses/packs/graph-theory PROGRESS="$HOME/repka/graphs-progre
 The launcher opens the course in your browser. Use the same progress file next time to resume.
 
 [Project reference](docs/project-reference.md) · [Code licence (MIT)](LICENSE) · [Course content licence (CC BY-NC-SA 4.0)](courses/LICENSE.md)
+
+## Try the XP leaderboard locally
+
+Run `make leaderboard` and open [События](http://127.0.0.1:5175/events), then select **Рейтинг**.
+Choose **Участвовать**, finish a task or drill, then open **События → Рейтинг** to
+see your XP alongside three fictional learners. **День**, **Неделя**, and
+**Месяц** each open live standings. Use the left arrow beside the date to see
+who won the last completed UTC period. The demo uses a
+local Cloudflare Worker and D1 database and requires no Cloudflare account.
+`make start` and `make local` keep leaderboard participation disabled.
+
+Run `make leaderboard LEVEL=5` to try the leaderboard demo with a level 5 profile
+and 412 starting XP. Use `make start LEVEL=5` for the same preview on the
+ordinary site. Each level has its own browser save. Starting XP unlocks
+homestead items, and only XP earned after joining counts toward the leaderboard.
+Restart without `LEVEL` to return to your usual profile.

@@ -5,6 +5,7 @@
 | Command | What it does |
 |---|---|
 | `make start` | Dev server. |
+| `make leaderboard` | Local leaderboard demo with a seeded D1 database. |
 | `make local COURSE=<path> PROGRESS=<file>` | Opens one course, pack or bundle at `http://127.0.0.1:4174` and saves progress to a JSON backup file. Restart it to pick up content changes. Editorial notes are allowed here. |
 | `make sync` | Replaces `courses/` with a fresh export of the authoring bundle (see [Content](#content)). |
 | `make figures PACK=<pack>` | Draws `figures/` into `images/`. `CHECK=1` only checks. |
@@ -22,7 +23,7 @@
 | `scripts/export-content.mjs` | Exports `courses/` from the authoring bundle. |
 | `scripts/route-pages.mjs` | Writes a page copy for every address, each with its own title and description, plus `404.html` and the sitemap. |
 | `scripts/share-pictures/` | Draws the pictures of shared links into `public/`. |
-| `src/screens/` | Screens: index, courses, course, lesson, programs, program, profile, homestead. |
+| `src/screens/` | Index, courses, course, lesson, programs, program, profile, events, homestead, and leaderboard screens. |
 | `src/lesson/` | Lesson rules (two tries, progress, summary). No DOM. |
 | `src/store/` | `localStorage` record, backups, XP and levels, practice days. |
 | `src/homestead/` | The homestead game and the birdhouse. |
@@ -34,7 +35,7 @@
 | `docs/style-guide.md` | Type, colours, components, copy. |
 
 Routes: `/`, `/courses`, `/course/<course>`, `/course/<course>/lesson/<lesson>`,
-`/programs`, `/program/<program>`, `/profile`, `/homestead`. Each one is
+`/programs`, `/program/<program>`, `/profile`, `/events`, `/homestead`, and `/leaderboard` when enabled. Each one is
 written as a `.html` copy so it opens with status 200 on a static host. To add
 a fixed route, add it to `scripts/route-pages.mjs` and name it in
 `src/content/head.ts`.
@@ -181,6 +182,60 @@ and the first garden. `src/homestead/design.test.ts` checks the file.
   imports it).
 
 ## Deploy
+
+### XP leaderboard
+
+**События** in the header opens a page with illustrated links to **Огород** and, when the leaderboard is enabled, **Рейтинг**.
+The leaderboard at `/leaderboard` shows the top 20 for today, the week starting Monday, and the
+calendar month. Each tab also shows the previous completed UTC period and
+captions its winner. Equal XP shares a place and medal, and a shared first
+place has no caption. All tied winners appear even
+when they exceed 20. A participant below the listed rows sees their own place
+and XP as a last row. Both views use the daily totals of current participants.
+Each row shows the learner's preset avatar
+and frame. On joining, the Worker assigns a nickname from a fixed list plus a
+number and issues a browser-only submission token. The free-text profile name
+stays local. Task and drill improvements enqueue their
+positive XP delta together with the local progress write. The browser sends
+awards on save and retries after reconnecting or reopening the site. D1 credits
+each event once, on its receipt date. The Worker caps what a learner can be
+credited for one card: a task's first-try XP in all, and for a timed game two
+games' rounds in a UTC day, because two of the learner's calendar days can
+overlap one. An award above the cap is cut to what is left of it. An award for a
+card the Worker's build does not know is answered with 409: the browser keeps
+it for 7 days and tries it again on each visit. Backup imports and historic XP
+grants do not submit awards. Leaving removes the learner and their scores.
+Hosted boards can show cached scores for up to 60 seconds.
+
+Use `make leaderboard` for the seeded local Worker and database. The test
+site runs at `http://127.0.0.1:5175/leaderboard` and uses only port 8787 for its
+API. Ordinary local runs omit the board. The published frontend requires both
+a configured API and an exact match for the published site origin.
+
+Run `npx playwright test -c leaderboard/playwright.config.ts` to exercise the
+seeded local leaderboard, including a retry after a lost acknowledgement.
+
+To enable the hosted board, run these steps once from the repository root
+with a Cloudflare account that can deploy Workers and manage D1.
+
+1. Run `npx wrangler d1 create repka-leaderboard`, set the returned
+   `database_id` on the existing `DB` binding in `leaderboard/wrangler.jsonc`,
+   and commit it.
+2. Run `npx wrangler d1 migrations apply DB --remote --config leaderboard/wrangler.jsonc`.
+3. Run `npx wrangler deploy --config leaderboard/wrangler.jsonc --var SITE_ORIGIN:https://YOUR-PAGES-HOST`.
+   Use the exact site origin without a path or trailing slash.
+4. Give the repository's GitHub Actions the secret `CLOUDFLARE_API_TOKEN` (a
+   token that can edit Workers and D1) and the variable `CLOUDFLARE_ACCOUNT_ID`.
+5. Set the GitHub Actions variable `LEADERBOARD_API_URL` to the Worker's HTTPS
+   origin without a trailing slash and rerun the Pages deployment.
+
+From then on every Pages deployment applies new migrations and deploys the
+Worker before it publishes the site. The Worker build reads the course catalog
+to generate the per-card XP limits (`leaderboard/limits.json`), so the board
+knows each new card before the site can send it. Without
+`LEADERBOARD_API_URL` the workflow skips the Worker and the site has no board.
+
+### GitHub Pages
 
 `.github/workflows/pages.yml` runs the unit tests and builds and publishes
 `dist/` on every push to `main`. The build checks a 39 KiB gzip budget for

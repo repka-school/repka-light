@@ -1,9 +1,10 @@
 import { useSyncExternalStore } from "react";
 import { dayOf, freeXp, starter, type Homestead } from "@/homestead/rules";
 import { drillPaidOn, parse, STORAGE_KEY, toStored, withoutResults, withDailyXp, withDrillResult, withPractice, withProfile, withResult, withXp, type Outcome, type Profile, type Saved, type Scored } from "./storage";
-import { standingOf, totalXp } from "./xp";
+import { levelStart, standingOf, totalXp } from "./xp";
 import { withWriteLock } from "./writeLock";
 import { readProgressFile, writeProgressFile } from "./progressFile";
+import { boardApi, memberOf, queueGain, withPictureChange, type Membership } from "./leaderboard";
 import { uuidv7 } from "./uuid";
 
 // One copy of the saved state for the page, written through to its storage.
@@ -17,8 +18,14 @@ function readRaw(): string | null | undefined {
   }
 }
 
+function readBrowserSave(raw: string | null) {
+  const saved = parse(raw);
+  if (__PREVIEW_LEVEL__ && raw === null) saved.xp["preview/starting-xp"] = levelStart(__PREVIEW_LEVEL__);
+  return saved;
+}
+
 let raw = __PROGRESS_URL__ ? undefined : readRaw();
-let state = parse(raw ?? null);
+let state = readBrowserSave(raw ?? null);
 let visible = state;
 let memoryOnly = raw === undefined;
 const listeners = new Set<() => void>();
@@ -29,7 +36,7 @@ const pending = new Set<Action>();
 // this one recovers. Clear the changes only after a successful durable write.
 const unsaved: Change[] = [];
 
-function reconcile(stored: string | null | undefined, decode = parse) {
+function reconcile(stored: string | null | undefined, decode = readBrowserSave) {
   if (stored === undefined || stored === raw) return state;
   raw = stored;
   state = unsaved.reduce((saved, change) => change(saved), decode(stored));
@@ -73,7 +80,7 @@ function writeToBrowser(action: Action) {
     if (!needsWrite(action, before, after)) return settle(action, before, after, true);
     let text: string;
     try {
-      text = JSON.stringify(toStored(after));
+      text = JSON.stringify({ ...toStored(after), board: after.board });
       window.localStorage.setItem(STORAGE_KEY, text);
     } catch {
       return settle(action, before, after, false);
@@ -139,7 +146,7 @@ if (__PROGRESS_URL__) {
   });
 }
 
-function subscribe(listener: () => void) {
+export function subscribe(listener: () => void) {
   listeners.add(listener);
   return () => {
     listeners.delete(listener);
@@ -161,11 +168,13 @@ export async function saveResult(task: Scored, outcome: Outcome, choices: number
   const now = new Date();
   const at = now.toISOString();
   const day = dayOf(now);
+  const event = boardApi ? crypto.randomUUID() : "";
   const { before, after } = await commit((saved) => {
     const pass = step ? step(saved) : saved;
     const result = withResult(pass, task.id, { outcome, choices });
     const awarded = withXp(withPractice(result, task.id, at), [task]);
-    return withDailyXp(awarded, day, (awarded.xp[task.id] ?? 0) - (saved.xp[task.id] ?? 0));
+    const practiced = withDailyXp(awarded, day, (awarded.xp[task.id] ?? 0) - (saved.xp[task.id] ?? 0));
+    return queueGain(saved, practiced, task.id, event);
   });
   const gained = (after.xp[task.id] ?? 0) - (before.xp[task.id] ?? 0);
   const total = totalXp(after.xp);
@@ -182,7 +191,8 @@ export type DrillSaved = { previous?: { score: number; tenths?: number }; paidTo
 export async function saveDrillResult(id: string, score: number, tenths?: number): Promise<DrillSaved> {
   const now = new Date();
   const day = dayOf(now);
-  const { before, after } = await commit((saved) => withDrillResult(saved, id, score, tenths, now.toISOString(), day));
+  const event = boardApi ? crypto.randomUUID() : "";
+  const { before, after } = await commit((saved) => queueGain(saved, withDrillResult(saved, id, score, tenths, now.toISOString(), day), id, event));
   const previousScore = before.drills?.[id];
   return {
     previous: previousScore === undefined ? undefined : { score: previousScore, tenths: before.bestAnswerTimeTenths?.[id] },
@@ -190,8 +200,22 @@ export async function saveDrillResult(id: string, score: number, tenths?: number
     gained: (after.xp[id] ?? 0) - (before.xp[id] ?? 0),
   };
 }
+/** Only a durable write may release its awards to the network. */
+export function committedBoard() {
+  const member = memberOf(state);
+  if (!memoryOnly && member) return { member, profile: state.profile };
+}
+
+export async function updateMembership(change: (member?: Membership) => Membership | undefined) {
+  if (!boardApi) return false;
+  return (await commit((saved) => {
+    const current = memberOf(saved);
+    const board = change(current);
+    return board === current ? saved : { ...saved, board };
+  }, { durableOnly: true })).persisted;
+}
 export async function saveProfile(patch: Partial<Profile>) {
-  await commit((saved) => withProfile(saved, patch));
+  await commit((saved) => withPictureChange(saved, withProfile(saved, patch)));
 }
 export async function saveRun(step: Change) {
   await commit(step);
@@ -210,7 +234,10 @@ export async function resetHomestead() {
 /** An imported backup: it takes the place of everything saved in this browser. A backup made before profiles had an id keeps this browser's. */
 export async function replaceSaved(next: Saved) {
   const keepId = (saved: Saved) => (next.profile.id || !saved.profile.id ? next : withProfile(next, { id: saved.profile.id }));
-  return (await commit(keepId, { durableOnly: true })).persisted;
+  return (await commit((saved) => {
+    const imported = keepId(saved);
+    return withPictureChange(saved, imported.board === saved.board ? imported : { ...imported, board: saved.board });
+  }, { durableOnly: true })).persisted;
 }
 /** The learner's random id, made and saved the first time it is asked for. If another tab saved one first, that one is kept. */
 export function learnerId(): string {

@@ -8,6 +8,8 @@ import { Loading, NotFound } from "@/components/LoadState";
 import { SecondaryScreen } from "@/components/SecondaryScreen";
 import { LandingScreen } from "@/screens/LandingScreen";
 import { learnerId, loadProgressFile } from "@/store/store";
+import { boardApi } from "@/store/leaderboard";
+import { startBoardSync } from "@/store/leaderboardSync";
 import { identifyWith } from "@/analytics";
 import { illustrationDialogLabels } from "@/strings";
 import "./index.css";
@@ -15,6 +17,8 @@ import "./index.css";
 const CatalogScreen = lazy(() => import("@/screens/CatalogScreen"));
 const CourseScreen = lazy(() => import("@/screens/CourseScreen"));
 const LessonScreen = lazy(() => import("@/screens/LessonScreen"));
+const EventsScreen = lazy(() => import("@/screens/EventsScreen"));
+const LeaderboardScreen = lazy(() => import("@/screens/LeaderboardScreen"));
 const ProfileScreen = lazy(() => import("@/screens/ProfileScreen"));
 const ProgramScreen = lazy(() => import("@/screens/ProgramScreen"));
 const ProgramsScreen = lazy(() => import("@/screens/ProgramsScreen"));
@@ -48,6 +52,8 @@ const app = (
             <Route path="/course/:slug/lesson/:lesson" element={<LessonScreen />} />
             <Route path="/programs" element={<ProgramsScreen />} />
             <Route path="/program/:slug" element={<ProgramScreen />} />
+            <Route path="/events" element={<EventsScreen />} />
+            {boardApi && <Route path="/leaderboard" element={<LeaderboardScreen />} />}
             <Route path="/profile" element={<ProfileScreen />} />
           </Route>
           <Route
@@ -78,6 +84,7 @@ const app = (
   </StrictMode>
 );
 
+if (boardApi) startBoardSync();
 if (__ANALYTICS__) identifyWith(learnerId);
 
 const render = () => createRoot(document.getElementById("root")!).render(app);

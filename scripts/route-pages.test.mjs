@@ -48,9 +48,9 @@ describe("the pages of the addresses", () => {
     const { out, index } = site();
     const routes = writeRoutePages(out);
     const lessons = index.courses.reduce((n, course) => n + course.lessons, 0);
-    expect(routes).toHaveLength(4 + index.courses.length + lessons + index.programs.length);
+    expect(routes).toHaveLength(5 + index.courses.length + lessons + index.programs.length);
     expect(new Set(routes).size).toBe(routes.length);
-    expect(routes).toEqual(expect.arrayContaining(["courses", "programs", "profile", "homestead", ...index.courses.map((course) => `course/${course.slug}`), ...index.programs.map((program) => `program/${program.slug}`)]));
+    expect(routes).toEqual(expect.arrayContaining(["courses", "programs", "profile", "homestead", "events", ...index.courses.map((course) => `course/${course.slug}`), ...index.programs.map((program) => `program/${program.slug}`)]));
 
     const titles = ["index", ...routes].map((route) => titleOf(read(out, `${route}.html`)));
     expect(titles[0]).toBe(SITE_TITLE);
@@ -64,6 +64,14 @@ describe("the pages of the addresses", () => {
     // Apart from its head, every copy is the page itself.
     const body = (html) => html.slice(html.indexOf("<script"));
     for (const route of routes) expect(body(read(out, `${route}.html`)), route).toBe(body(built));
+  });
+
+  it("publishes the leaderboard's direct address when its API is enabled", () => {
+    const out = temp();
+    fs.writeFileSync(path.join(out, "index.html"), built);
+    expect(writeRoutePages(out)).not.toContain("leaderboard");
+    expect(writeRoutePages(out, { leaderboard: true })).toContain("leaderboard");
+    expect(titleOf(read(out, "leaderboard.html"))).toBe(pageTitle(pageNames.leaderboard));
   });
 
   it("carry one title and one description each, however often they are written", () => {
@@ -138,8 +146,8 @@ describe("the pages of the addresses", () => {
   it("are only the fixed screens when no content is built, with no address of their own when the site's is not known", () => {
     const out = temp();
     fs.writeFileSync(path.join(out, "index.html"), built);
-    expect(writeRoutePages(out)).toEqual(["courses", "programs", "profile", "homestead"]);
-    expect(fs.readdirSync(out).sort()).toEqual(["404.html", "courses.html", "homestead.html", "index.html", "profile.html", "programs.html"]);
+    expect(writeRoutePages(out)).toEqual(["courses", "programs", "profile", "homestead", "events"]);
+    expect(fs.readdirSync(out).sort()).toEqual(["404.html", "courses.html", "events.html", "homestead.html", "index.html", "profile.html", "programs.html"]);
     const page = read(out, "courses.html");
     expect(titleOf(page)).toBe(pageTitle(pageNames.courses));
     expect(page).toContain('<meta property="og:title" content="Все курсы" />');
@@ -172,6 +180,6 @@ describe("the pages of the addresses", () => {
     fs.mkdirSync(path.join(content, "programs"));
     fs.writeFileSync(path.join(content, "courses", "maths.json"), JSON.stringify({ modules: [{ lessons: [lesson("one"), lesson("a/b"), lesson("два")] }] }));
     fs.writeFileSync(path.join(content, "programs", "year-8.json"), JSON.stringify({ ...program("year-8"), topics: [] }));
-    expect(routesOf(content)).toEqual(["courses", "programs", "profile", "homestead", "program/year-8", "course/maths", "course/maths/lesson/one"]);
+    expect(routesOf(content)).toEqual(["courses", "programs", "profile", "homestead", "events", "program/year-8", "course/maths", "course/maths/lesson/one"]);
   });
 });

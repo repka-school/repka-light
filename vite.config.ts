@@ -7,6 +7,7 @@ import tailwindcss from "@tailwindcss/vite";
 import { parse as parseYaml } from "yaml";
 import { homesteadBudget } from "./scripts/homestead-budget.ts";
 import { writeRoutePages } from "./scripts/route-pages.mjs";
+import { levelStart } from "./src/store/xp.ts";
 
 const GTM_URL = "https://www.googletagmanager.com/gtm.js?id=GTM-PGV3K8LL";
 const CF_URL = "https://static.cloudflareinsights.com/beacon.min.js";
@@ -103,28 +104,42 @@ const site = process.env.SITE_ORIGIN ? new URL(base, process.env.SITE_ORIGIN).hr
 // in 404.html shows the site's own «not found» screen for the rest. Each
 // copy has its own title and description; with the site's address the build
 // also writes the sitemap (scripts/route-pages.mjs).
-function routePages(): Plugin {
+function routePages(leaderboard: boolean): Plugin {
   let outDir = "dist";
   return {
     name: "route-pages",
     apply: "build",
     configResolved: (config) => void (outDir = path.resolve(config.root, config.build.outDir)),
-    closeBundle: () => void writeRoutePages(outDir, { site }),
+    closeBundle: () => void writeRoutePages(outDir, { site, leaderboard }),
   };
 }
 
 const withAnalytics = process.env.ANALYTICS === "1";
 
-export default defineConfig({
-  base,
-  // The footer names the analytics services only in a build that loads them.
-  define: { __ANALYTICS__: JSON.stringify(withAnalytics), __PROGRESS_URL__: JSON.stringify("") },
-  plugins: [react(), tailwindcss(), yamlData(), routePages(), thirdPartyNotices(), homesteadBudget(), ...(withAnalytics ? [analytics()] : [])],
-  resolve: { alias: { "@": path.resolve(import.meta.dirname, "src") } },
-  build: { outDir: "dist", emptyOutDir: true },
-  // The browser tests build a site and write their traces under .e2e/; a dev server running beside them does not reload for those.
-  server: { watch: { ignored: ["**/.e2e/**"] } },
-  // The CI runner has two cores and runs the test files side by side: the property and
-  // content tests that take a second or two here pass 5 s there. The limit only catches a hang.
-  test: { environment: "node", include: ["src/**/*.test.ts", "scripts/**/*.test.mjs"], testTimeout: 30_000 },
+export default defineConfig(({ command, mode }) => {
+  const demo = command === "serve" && mode === "leaderboard-local";
+  const requested = command === "serve" && (mode === "development" || demo) ? process.env.REPKA_PREVIEW_LEVEL : undefined;
+  const previewLevel = requested ? Number(requested) : 0;
+  if (requested && (!/^\d+$/.test(requested) || previewLevel < 1 || !Number.isSafeInteger(levelStart(previewLevel + 1)))) {
+    throw new Error("LEVEL must be a positive whole number within the XP range.");
+  }
+  const api = demo ? "http://127.0.0.1:8787" : command === "build" && site ? process.env.LEADERBOARD_API_URL : undefined;
+  const origin = demo ? "http://127.0.0.1:5175" : site && new URL(site).origin;
+  return {
+    base,
+    // The footer names the analytics services only in a build that loads them.
+    define: {
+      __ANALYTICS__: JSON.stringify(withAnalytics), __PROGRESS_URL__: JSON.stringify(""),
+      __PREVIEW_LEVEL__: JSON.stringify(previewLevel),
+      __LEADERBOARD_API__: JSON.stringify(api || ""), __LEADERBOARD_ORIGIN__: JSON.stringify(origin || ""),
+    },
+    plugins: [react(), tailwindcss(), yamlData(), routePages(!!api), thirdPartyNotices(), homesteadBudget(), ...(withAnalytics ? [analytics()] : [])],
+    resolve: { alias: { "@": path.resolve(import.meta.dirname, "src") } },
+    build: { outDir: "dist", emptyOutDir: true },
+    // The browser tests build a site and write their traces under .e2e/; a dev server running beside them does not reload for those.
+    server: { watch: { ignored: ["**/.e2e/**"] } },
+    // The CI runner has two cores and runs the test files side by side: the property and
+    // content tests that take a second or two here pass 5 s there. The limit only catches a hang.
+    test: { environment: "node", include: ["src/**/*.test.ts", "scripts/**/*.test.mjs"], testTimeout: 30_000 },
+  };
 });

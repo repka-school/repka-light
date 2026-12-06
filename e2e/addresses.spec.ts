@@ -12,6 +12,7 @@ test("every screen opens by its address, and again after a reload", async ({ pag
     ...site.index.programs.slice(0, 1).map((program): [string, () => Promise<void>] => [`program/${program.slug}`, () => expect(heading(page)).toHaveText(program.title)]),
     [coursePath(site), () => expect(heading(page)).toHaveText(site.course.title)],
     [lessonPath(site, lesson), () => expect(page.locator(".lesson-title-line")).toHaveText(lesson.title)],
+    ["events", () => expect(heading(page)).toHaveText("События")],
     ["profile", () => expect(heading(page)).toHaveText("Мой профиль")],
     ["homestead", () => expect(heading(page)).toHaveText("Мой огород")],
   ];
@@ -29,7 +30,7 @@ test("every screen opens by its address, and again after a reload", async ({ pag
 test("every address is named in its file as its screen names it in the tab", async ({ page, site, request, baseURL }) => {
   const lesson = site.lessons[0];
   const program = site.index.programs[0];
-  const addresses = ["", "courses", "programs", ...(program ? [`program/${program.slug}`] : []), coursePath(site), lessonPath(site, lesson), "profile", "homestead"];
+  const addresses = ["", "courses", "programs", ...(program ? [`program/${program.slug}`] : []), coursePath(site), lessonPath(site, lesson), "profile", "events", "homestead"];
   await page.goto("");
   // What a search engine or a messenger reads: the file of the address, before any script runs.
   const written: Record<string, { title: string; canonical: string | null; robots: string | null; picture: string | null }> = {};
@@ -73,7 +74,11 @@ test("every address is named in its file as its screen names it in the tab", asy
   await tab(lessonPath(site, lesson));
   await page.locator("#nav-profile").click();
   await tab("profile");
-  await page.locator("#nav-homestead").click();
+  await page.locator("#nav-events").click();
+  await expect(page.getByRole("heading", { name: "События" })).toBeVisible();
+  await tab("events");
+  await expect(page.getByRole("link", { name: "Рейтинг" })).toHaveCount(0);
+  await page.getByRole("link", { name: "Огород", exact: true }).click();
   await tab("homestead");
   await page.locator("#brand").click();
   await tab("");
@@ -90,8 +95,8 @@ test("the sitemap lists the addresses a search engine may keep", async ({ reques
   const sitemap = await (await request.get("sitemap.xml")).text();
   const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
   const lessons = site.index.courses.reduce((n, course) => n + course.lessons, 0);
-  // The index, the course list, the programs, the homestead, then every program, course and lesson.
-  expect(listed).toHaveLength(4 + site.index.programs.length + site.index.courses.length + lessons);
+  // The index, the course list, the programs, the homestead, the events, then every program, course and lesson.
+  expect(listed).toHaveLength(5 + site.index.programs.length + site.index.courses.length + lessons);
   expect(listed).toEqual(expect.arrayContaining([baseURL!, `${baseURL}courses`, `${baseURL}${coursePath(site)}`, `${baseURL}${lessonPath(site, site.lessons[0])}`]));
   expect(listed).not.toContain(`${baseURL}profile`);
   for (const address of listed.slice(0, 12)) expect((await request.get(address)).status(), address).toBe(200);

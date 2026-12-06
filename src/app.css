@@ -2423,6 +2423,7 @@ select,
   text-decoration: none;
   border-radius: 8px;
 }
+.header-link[data-active],
 .header-link:hover,
 .header-link[aria-current="page"] {
   text-decoration: underline;
@@ -3332,3 +3333,90 @@ div.topic {
 .birdhouse-notice svg { width: 2.2rem; height: 2.8rem; flex-shrink: 0; }
 .birdhouse-notice > span:first-of-type { display: grid; }
 .birdhouse-notice > span:last-of-type { color: var(--primary); }
+
+.board-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  border-bottom: 1px solid var(--divider);
+  padding-bottom: .85rem;
+}
+.board-periods {
+  display: inline-flex;
+  align-items: stretch;
+  padding: 3px;
+  border-radius: 2rem;
+  background: var(--muted);
+}
+.board-periods button {
+  min-height: 40px;
+  padding: 0 .95rem;
+  border-radius: inherit;
+  font-weight: 600;
+  color: var(--muted-foreground);
+}
+.board-periods button:hover { color: var(--primary); }
+.board-periods button[aria-pressed="true"] { background: var(--primary); color: var(--primary-foreground); }
+.board-calendar { display: flex; align-items: center; gap: .25rem; }
+.board-calendar button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--primary);
+}
+.board-calendar button:enabled:hover { background: var(--accent); }
+.board-calendar button:disabled { opacity: .3; }
+.board-toolbar button:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.board-date { min-width: 9.5rem; text-align: center; }
+.board-date strong, .board-date small { display: block; }
+.board-date small { min-height: 1.4em; color: var(--muted-foreground); font-size: var(--type-label); }
+@media (max-width: 36rem) {
+  .board-toolbar { flex-direction: column; align-items: stretch; }
+  .board-periods button { flex: 1; }
+  .board-calendar { justify-content: space-between; }
+}
+.board-rows { list-style: none; padding: 0; margin: 0; }
+.board-rows li { display: grid; grid-template-columns: 2rem auto 1fr auto; align-items: center; gap: .5rem; padding: .65rem .75rem; font-variant-numeric: tabular-nums; }
+.board-rows li > :first-child { color: var(--muted-foreground); }
+.board-rows .board-self { background: var(--accent); }
+.board-rows .board-own { border-top: 2px dashed var(--border); }
+.board-medal[data-place="1"] { --medal-fill: var(--medal-gold); --medal-ink: var(--medal-gold-ink); }
+.board-medal[data-place="2"] { --medal-fill: var(--medal-silver); --medal-ink: var(--medal-silver-ink); }
+.board-medal[data-place="3"] { --medal-fill: var(--medal-bronze); --medal-ink: var(--medal-bronze-ink); }
+.board-winner { display: block; color: var(--primary); font-size: var(--type-label); font-weight: 600; }
+
+/* Each event is a single illustrated link, including its caption. */
+.event-icons {
+  display: flex;
+  gap: clamp(12px, 3vw, 24px);
+}
+.event-icon {
+  flex: 0 1 200px;
+  min-width: 0;
+  display: grid;
+  align-content: end;
+  justify-items: center;
+  gap: 8px;
+  padding: clamp(8px, 2vw, 16px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+  color: var(--primary);
+  font-size: var(--type-card-title);
+  font-weight: 600;
+  text-decoration: none;
+}
+.event-icon:hover, .event-icon:focus-visible {
+  border-color: var(--primary);
+  background: var(--tile);
+  text-decoration: underline;
+}
+.event-icon img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+}

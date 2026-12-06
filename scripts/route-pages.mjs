@@ -20,7 +20,7 @@ import { SHARE_PICTURE, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, descriptions, l
 import { coursePicture, SITE_PICTURE, SIZE } from "./share-pictures/cards.mjs";
 
 /** The screens with a fixed address (src/main.tsx). */
-const FIXED = ["courses", "programs", "profile", "homestead"];
+const FIXED = ["courses", "programs", "profile", "homestead", "events"];
 /** Screens that hold only the visitor's own data: nothing there for a search engine. */
 const PERSONAL = new Set(["profile"]);
 /** The picture of a shared link when an address has none of its own: the site's (public/share.png). */
@@ -36,8 +36,9 @@ const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
  * leading slash, its name and its description; `noindex` marks a personal one.
  * A course and its lessons also name the course's picture for a shared link.
  */
-export function pagesOf(contentDir) {
-  const pages = FIXED.map((route) => ({ route, name: pageNames[route], description: descriptions[route], ...(PERSONAL.has(route) && { noindex: true }) }));
+export function pagesOf(contentDir, leaderboard = false) {
+  const fixed = leaderboard ? [...FIXED, "leaderboard"] : FIXED;
+  const pages = fixed.map((route) => ({ route, name: pageNames[route], description: descriptions[route], ...(PERSONAL.has(route) && { noindex: true }) }));
   const indexFile = path.join(contentDir, "index.json");
   if (!fs.existsSync(indexFile)) return pages;
   const index = readJson(indexFile);
@@ -120,13 +121,13 @@ function siteAddress(site) {
  * the address the site is published at, it also writes sitemap.xml and, for a
  * site at the root of its host, robots.txt. Returns the addresses besides the index.
  */
-export function writeRoutePages(outDir, { site } = {}) {
+export function writeRoutePages(outDir, { site, leaderboard = false } = {}) {
   const address = siteAddress(site);
   if (address && !fs.existsSync(path.join(outDir, SITE_PICTURE))) throw new Error(`route pages: ${SITE_PICTURE}, the picture of a shared link, is not in the build`);
   const indexFile = path.join(outDir, "index.html");
   const page = fs.readFileSync(indexFile, "utf8");
   // A course whose picture is not in the build is shown by the site's.
-  const pages = pagesOf(path.join(outDir, "content")).map(({ picture, ...head }) => (picture && fs.existsSync(path.join(outDir, picture.file)) ? { ...head, picture } : head));
+  const pages = pagesOf(path.join(outDir, "content"), leaderboard).map(({ picture, ...head }) => (picture && fs.existsSync(path.join(outDir, picture.file)) ? { ...head, picture } : head));
   fs.writeFileSync(indexFile, withHead(page, { route: "", description: SITE_DESCRIPTION }, address));
   fs.writeFileSync(path.join(outDir, "404.html"), withHead(page, { route: "", name: pageNames.notFound, description: descriptions.notFound, noindex: true }, address));
   for (const head of pages) {

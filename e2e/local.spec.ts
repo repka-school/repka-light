@@ -45,6 +45,9 @@ test("the local launcher saves a lesson to disk and restores it in a fresh brows
     const indexInLesson = lesson.cards.indexOf(question);
     const lessonUrl = `${origin}/course/${slug}/lesson/${lesson.slug}`;
 
+    await page.goto(origin + "/profile");
+    await expect(page.locator("#nickname")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Рейтинг по опыту" })).toHaveCount(0);
     await page.goto(lessonUrl);
     await goToCard(page, lesson, indexInLesson);
     await solve(page, question);
