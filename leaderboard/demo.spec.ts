@@ -131,7 +131,9 @@ test("new XP survives a lost acknowledgement and appears once in all three ranki
     await page.getByRole("button", { name: period, exact: true }).click();
     await expect(page.locator(".board-self strong")).toHaveText(xpOf(card, "first") + " XP");
   }
-  const nickname = (await page.locator(".board-self .board-name").innerText()).replace(" (ты)", "");
+  // The learner's own row carries their profile name; everyone else sees the board's name.
+  await expect(page.locator(".board-self .board-name")).toHaveText("Только локальное имя (ты)");
+  const nickname = (await page.locator("#board-membership-state").innerText()).match(/именем (.+ №\d+)\./)![1];
   const visitor = await browser.newPage();
   try {
     await visitor.goto("http://127.0.0.1:5175/leaderboard");

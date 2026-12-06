@@ -200,7 +200,8 @@ and frame. Every learner takes part unless they turn off the switch **Участ
 в рейтинге** on the leaderboard page. Turning it off asks first and says what is
 lost; turning it on again asks nothing. The choice is kept in the browser. When a learner's first award is ready to send, the Worker assigns a
 nickname from a fixed list plus a number and issues a browser-only submission
-token. The free-text profile name stays local. Task and drill improvements enqueue their
+token. The free-text profile name stays local: the learner's own row shows it
+in place of the board nickname, in their browser only. Task and drill improvements enqueue their
 positive XP delta together with the local progress write. The browser sends
 awards on save and retries after reconnecting or reopening the site. D1 credits
 each event once, on its receipt date. The Worker caps what a learner can be

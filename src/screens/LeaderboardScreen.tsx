@@ -109,7 +109,8 @@ export default function LeaderboardScreen() {
             <li key={entry.nickname} className={entry.nickname !== nickname ? undefined : index < board.entries.length ? "board-self" : "board-self board-own"}>
               <Place place={entry.place} />
               <Picture of={entry.nickname === nickname ? saved.profile : entry} size={36} />
-              <div><span className="board-name">{entry.nickname}{entry.nickname === nickname && labels.you}</span>
+              {/* The learner's own row carries their profile name: it is shown in this browser only, and the board never gets it. */}
+              <div><span className="board-name">{entry.nickname === nickname ? (saved.profile.name || entry.nickname) + labels.you : entry.nickname}</span>
                 {previous && entry.place === 1 && rows[1]?.place !== 1 && <small className="board-winner">{labels.winner}</small>}
               </div><strong>{entry.xp} XP</strong>
             </li>)}</ol>}
